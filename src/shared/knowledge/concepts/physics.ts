@@ -843,7 +843,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }],
     terms: ['rms-value', 'alternating-current', 'direct-current'],
     sources: ['hyperphysics-ac-power', 'utexas-fitzpatrick-circuits', 'hyperphysics-ac-resistor', 'kuphaldt-ac-ch1',
-      'hyperphysics-household-wiring', 'hyperphysics-ac-phase'],
+      'hyperphysics-household-wiring', 'hyperphysics-ac-phase', 'physics-info-alternating-current'],
     keywords: ['mains', 'transformer', 'sine wave', 'power factor', 'rectifier'],
   },
   {

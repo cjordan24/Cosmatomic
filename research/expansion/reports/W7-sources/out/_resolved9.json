@@ -1,0 +1,17 @@
+{
+  "wave": "W9", "date": "2026-12-13", "cache": "fresh (scratchpad/cache9), robots.txt first, all pages HTTP 200",
+  "loose_w8_sentences": [
+    {"sid": "alternating-and-direct-current#4", "decision": "KEEP (supported)", "src": "kuphaldt-ac-ch1",
+     "page_text": ["certain sources of electricity (most notably, rotary electro-mechanical generators) naturally produce voltages alternating in polarity", "the transformer's ability to step AC voltage up or down with ease gives AC an advantage unmatched by DC in the realm of power distribution"]},
+    {"sid": "rc-time-constant#11", "decision": "KEEP (supported)", "src": "kuphaldt-dc-ch13-capacitors",
+     "page_text": ["because capacitors store the potential energy of accumulated electrons in the form of an electric field", "a capacitor left untouched will indefinitely maintain whatever state of voltage charge that its been left with"]}
+  ],
+  "held_equations": [
+    {"sid": "alternating-and-direct-current#14", "decision": "KEEP original, cite new source", "expr": "V(t) = V_peak · sin(2π f t)", "src": "physics-info-alternating-current",
+     "page_text": "V(t) = V sin(2πft + φ) where ... V = maximum voltage (voltage amplitude) [V]", "note": "original is the φ = 0 case"},
+    {"sid": "alternating-and-direct-current#18", "decision": "KEEP original", "expr": "V_rms = V_peak / √2", "src": ["kuphaldt-ac-ch1", "physics-info-alternating-current"],
+     "page_text": ["Sinusoidal waveforms have an RMS value of 0.707 (the reciprocal of the square root of 2)", "x_rms = x/√2 ... V_rms = V/√2 (stacked fraction, flattened by text extraction)"]},
+    {"sid": "electric-field#16", "decision": "KEEP original", "expr": "V = E · d (V = potential difference; validity: average field)", "src": "physics-info-electric-potential",
+     "page_text": "Ed = ∆V", "note": "variable list already defines V as potential difference and validity says average field"}
+  ]
+}
