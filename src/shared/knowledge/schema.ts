@@ -68,6 +68,13 @@ export interface Concept {
   history?: { text: string; source: string }[];
   /** clearly labelled unresolved questions / active research */
   openQuestions?: string[];
+  /**
+   * "In other fields" (Wave 4, user decision 2026-12-13): when the same idea is a separate concept in another
+   * discipline, explain how it operates there: what that field uses it for, the conventions it brings, and how
+   * the two pages relate. One entry per discipline. `concept` must be a real slug in that discipline, and
+   * the page linked back should list this one. Text follows the same sourcing rule as the body.
+   */
+  crossField?: { discipline: Discipline; concept: Slug; text: string[] }[];
   /** concept slugs to read first */
   prerequisites: Slug[];
   /** concept slugs that are related but not prerequisites */

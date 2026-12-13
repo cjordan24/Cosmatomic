@@ -65,7 +65,18 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [CIRCUITS_VIEW],
     terms: ['ohmic-device', 'load-resistance'],
-    sources: ['ohm-1827'],
+    sources: ['ohm-1827', 'hyperphysics-ohm', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits'],
+    crossField: [
+      {
+        discipline: 'physics',
+        concept: 'current-voltage-resistance',
+        text: [
+          'The physics page explains what current, voltage and resistance are and treats Ohm’s law as a property of materials: a material is called ohmic when the ratio V/I stays constant over a wide range of voltages. It asks why charge flows and when the straight-line relation holds.',
+          'Here the same relation is a design rule. In circuit courses such as MIT’s 6.002 the resistor is one of a few ideal lumped elements — resistor V = IR, voltage source V = V₀, current source I = I₀ — and current is counted positive flowing into an element’s + terminal, so the power v·i it consumes comes out positive (6.002 calls this the associated variables discipline).',
+          'Engineers also allow for parts that are not ideal: a real battery has internal resistance, so its terminal voltage drops as it delivers current, and resistors are made to a stated tolerance, marked on colour-coded resistors as 5 % (gold band) or 10 % (silver).',
+        ],
+      },
+    ],
     keywords: ['resistor', 'current', 'voltage', 'ohm', 'circuit'],
   },
   {
@@ -123,7 +134,17 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [CIRCUITS_VIEW],
     terms: ['circuit-node', 'circuit-loop', 'nodal-analysis'],
-    sources: ['kirchhoff-1845'],
+    sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits'],
+    crossField: [
+      {
+        discipline: 'physics',
+        concept: 'kirchhoffs-circuit-rules',
+        text: [
+          'The physics page derives the two rules from conservation. The junction rule holds because otherwise charge would build up at the junction; the loop rule holds because the electrostatic force is conservative, so no net work is done carrying a charge round a closed loop. It then uses them to explain series and parallel circuits.',
+          'MIT’s 6.002 course shows how engineering inherits these laws: under the lumped matter discipline — no changing magnetic flux outside the elements and no net charge building up inside them — Maxwell’s equations reduce to the algebraic KVL and KCL. Engineers then organise the work with the node method: choose a ground node, take the other node voltages as unknowns, write KCL at every node except ground, and solve the resulting linear system.',
+        ],
+      },
+    ],
     keywords: ['KCL', 'KVL', 'node', 'mesh', 'network analysis'],
   },
   {
@@ -136,19 +157,21 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'In a series circuit, parts are connected one after another in a single path, so the same current flows through each. If one breaks, everything stops — like old strings of fairy lights.',
-          'In a parallel circuit, each part has its own path across the supply, so each gets the full voltage. Household sockets are wired in parallel: switching off one lamp does not turn off the others.',
+          'In a series circuit, parts are connected one after another with no branches, so the same current passes through each. A break anywhere opens the only path, and an open circuit carries no current.',
+          'In a parallel circuit, each part is connected across the same two points, so each has the same voltage across it. Loads such as lamps and heaters are generally connected in parallel across the power supply.',
         ],
       },
       intermediate: {
         body: [
-          'Series: the current is the same in each resistor, the supply voltage is divided among them, and the equivalent resistance is the sum R₁ + R₂ + …',
-          'Parallel: the voltage across each branch is the same, the supply current is divided among the branches, and the equivalent resistance is found from 1/R = 1/R₁ + 1/R₂ + …. Adding a branch in parallel always lowers the total resistance.',
+          'Series: because charge is conserved, the current is the same in each resistor; the voltage drops add up to the supply voltage, and the equivalent resistance is the sum R₁ + R₂ + … If one resistance is much larger than the others, it sets most of the total.',
+          'Parallel: the voltage across each branch is the same, the supply current divides among the branches, and the equivalent resistance follows from 1/R = 1/R₁ + 1/R₂ + …. Every branch adds a term, so an extra branch lowers the total. If one branch has a much smaller resistance than the rest, almost all the current takes it — which is why a short circuit draws nearly all the current.',
+          'Circuit engineers often work with conductance G = 1/R. In parallel, conductances simply add: G = G₁ + G₂ + …',
         ],
       },
       advanced: {
         body: [
-          'Real networks are reduced step by step, replacing series and parallel groups by their equivalents; networks that are neither (bridges, delta and star connections) need Kirchhoff’s laws or a delta–star transformation. Each source and meter adds its own internal resistance, which must be included when it is not small compared with the load.',
+          'Real networks are reduced step by step, replacing series and parallel groups by their equivalents. A network that is not made only of such groups, such as a bridge, is solved with Kirchhoff’s laws or the node method.',
+          'Sources and meters have resistance of their own. A real battery has internal resistance, so its terminal voltage falls as it delivers current; an ideal ammeter would have zero resistance and an ideal voltmeter infinite resistance. When these resistances are not negligible, they must be included in the network.',
         ],
       },
     },
@@ -173,7 +196,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [CIRCUITS_VIEW],
     terms: ['equivalent-resistance'],
-    sources: [],
+    sources: ['mit-802-ch7-dc-circuits', 'mit-6002-l2-kvl-kcl'],
     keywords: ['series', 'parallel', 'resistor network', 'equivalent'],
   },
   {
@@ -187,18 +210,19 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Put two resistors one after the other across a battery and the battery’s voltage is shared between them. The bigger resistor gets the bigger share.',
-          'A volume knob is a kind of divider: turning it changes how the voltage is shared, and so how much signal goes on to the amplifier.',
+          'Dividers are often used to get a voltage different from the one the available battery gives.',
         ],
       },
       intermediate: {
         body: [
-          'Because the same current flows through both series resistors, each one’s voltage is proportional to its resistance. The output taken across R₂ is V_in·R₂/(R₁ + R₂).',
-          'Replacing one resistor with a sensor whose resistance changes with light or temperature turns the divider into a sensor circuit whose output voltage follows the quantity measured.',
+          'The same current flows through both series resistors, I = V_in/(R₁ + R₂), so the output taken across R₂ is V_out = I·R₂ = V_in·R₂/(R₁ + R₂). The ratio V_out/V_in is fixed by the two resistors alone.',
+          'Making R₂ larger compared with R₁ gives a larger output voltage.',
         ],
       },
       advanced: {
         body: [
-          'The formula assumes nothing draws current from the output. A load R_L across R₂ is in parallel with it and lowers the output; engineers keep R_L much larger than R₂ or add a buffer amplifier. A divider wastes power continuously, so it is used for signals and references, not for supplying power.',
+          'The formula assumes nothing draws current from the output. A load R_L connected across R₂ is in parallel with it, so the output is set by R₂ and R_L in parallel. A load smaller than R₂ pulls the output down and makes the supply deliver more current and power.',
+          'Circuit analysis makes this precise. If a current I is fed into the output node, the node voltage is e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂). Seen from its output, the divider therefore behaves like a source of V·R₂/(R₁ + R₂) behind a resistance R₁R₂/(R₁ + R₂) — its Thévenin equivalent — and that internal resistance is why loading lowers the output.',
         ],
       },
     },
@@ -211,7 +235,7 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'V_out', meaning: 'voltage across R₂', unit: 'V' },
           { symbol: 'R₁, R₂', meaning: 'the two series resistances', unit: 'Ω' },
         ],
-        validity: 'No current drawn at the output (load resistance ≫ R₂).',
+        validity: 'No current drawn at the output. A load across R₂ is in parallel with it and lowers V_out.',
       },
     ],
     prerequisites: ['series-parallel-resistors'],
@@ -219,7 +243,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [CIRCUITS_VIEW],
     terms: [],
-    sources: [],
+    sources: ['mit-802-ch7-dc-circuits', 'hyperphysics-voltage-divider', 'mit-6002-l3-thevenin'],
     keywords: ['divider', 'potentiometer', 'sensor', 'reference voltage'],
   },
   {
@@ -289,19 +313,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A capacitor stores electric charge, a little like a small rechargeable reservoir. Charged through a resistor, it fills fast at first and then more and more slowly as it nears full.',
-          'Camera flashes use this: a capacitor charges over a few seconds, then dumps its energy into the flash almost instantly.',
+          'A capacitor stores electric charge. Connected to a battery through a resistor, it charges quickly at first and then more and more slowly as it nears full.',
+          'The charge already on the capacitor makes it harder to add more, so the charging current keeps falling and drops to zero once the capacitor is full.',
         ],
       },
       intermediate: {
         body: [
-          'As the capacitor charges, its voltage opposes the supply, so the current — and the rate of charging — falls. The charge approaches its maximum exponentially.',
-          'The time constant τ = RC sets the pace: after one τ the capacitor has reached about 63 % of full charge (1 − 1/e); discharge falls to about 37 % (1/e) in one τ. Larger R or larger C means slower charging.',
+          'As the capacitor charges, the voltage across it (q/C) rises and less of the supply voltage is left across the resistor, so the current — and the rate of charging — falls. The charge approaches its final value Q = C·V exponentially.',
+          'The time constant τ = RC sets the pace and is measured in seconds. After one τ the capacitor voltage has reached 1 − e⁻¹ ≈ 0.632 of its final value; in each τ the charging current falls by a factor e⁻¹ ≈ 0.368, and so does the voltage of a discharging capacitor. Larger R or larger C means slower charging.',
         ],
       },
       advanced: {
         body: [
-          'Applying the loop law gives the first-order differential equation R·dq/dt + q/C = V, whose solution is the exponential below. RC networks set timing in oscillators, filter signals (a low-pass corner at f = 1/(2πRC)), and debounce switches. Real capacitors add leakage resistance and equivalent series resistance, so measured τ can differ from the nominal RC.',
+          'In circuit analysis the capacitor is an ideal lumped element with q = C·v and i = C·dv/dt. It stores energy ½C·v², so its voltage carries a memory of what happened before. Applying the node method to a source v_I driving R and C in series gives RC·dv_C/dt + v_C = v_I.',
+          'For a step input V_I and a starting voltage V₀, the solution is v_C = V_I + (V₀ − V_I)·e^(−t/RC), which covers both charging and discharging. This is why digital circuits have delays: the gate of a MOSFET behaves as a capacitor, so a logic signal driven through a resistance rises and falls along these exponentials instead of switching instantly.',
         ],
       },
     },
@@ -333,7 +358,17 @@ export const CONCEPTS: Concept[] = [
     simulations: ['rc-capacitor'],
     views: [CIRCUITS_VIEW],
     terms: ['time-constant', 'capacitance-term'],
-    sources: [],
+    sources: ['mit-802-ch7-dc-circuits', 'mit-6002-l12-rc'],
+    crossField: [
+      {
+        discipline: 'physics',
+        concept: 'rc-circuit-time-constant',
+        text: [
+          'The physics page starts from what a capacitor is — charge stored on two plates, so much charge per volt — and derives the exponential charging and discharging from Kirchhoff’s loop rule. Its interest is the exponential itself: τ = RC has units of seconds, and each τ shrinks the discharge by the same factor e⁻¹ ≈ 0.368.',
+          'This page uses the same first-order equation, RC·dv/dt + v = v_I, as a working tool. Engineers usually reach it with the node method, solve it once in the general form v_C = V_I + (V₀ − V_I)·e^(−t/RC), and read τ as the delay a circuit introduces — for example, why a logic gate cannot switch instantly when its input behaves like a capacitor.',
+        ],
+      },
+    ],
     keywords: ['capacitor', 'RC', 'filter', 'timing', 'exponential'],
   },
   {

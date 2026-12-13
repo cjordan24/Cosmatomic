@@ -121,28 +121,31 @@ export const CONCEPTS: Concept[] = [
     summary: 'As a cell grows its volume rises faster than its surface, so the membrane eventually cannot supply it; this limits cell size.',
     levels: {
       foundational: { body: [
-        'Everything a cell eats or throws away must cross its surface (the membrane). If a cell doubles in width, its surface grows four times but its volume, the part that needs feeding, grows eight times.',
-        'Crushed ice melts faster than one big block for the same reason: more surface for its size. Cells stay small, or become flat or folded, to keep enough surface.',
+        'Everything a cell takes in or gets rid of must cross its surface, the membrane. As a cell grows, its volume (the part that needs supplying) grows faster than its surface, so a big cell has less surface for its size.',
+        'Inside the cell, molecules mostly get around by diffusion, which is fast over tiny distances and very slow over long ones. Both facts help explain why cells are so small.',
       ] },
       intermediate: { body: [
-        'Surface area scales with the square of a length and volume with its cube, so the ratio A/V falls as size increases. A 1 mm³ cube has A/V = 6:1; an 8 mm³ cube has 3:1. Large cells respond by dividing, flattening, folding their membranes or developing internal transport.',
+        'For a roughly spherical cell, volume grows with the cube of the radius and surface area with its square, so the surface-to-volume ratio falls as the cell gets bigger. Elongated or donut-shaped cells have a higher ratio than a sphere of the same volume.',
+        'Diffusion sets a second limit: a typical protein crosses a bacterium about 1 µm wide in roughly 0.01 s, but would take more than six hours to move 1 cm.',
       ] },
       advanced: { body: [
-        'For a sphere of radius r the ratio is A/V = 3/r. Diffusion time also grows roughly with the square of distance, compounding the penalty for size (see the transport view). The sphere is an idealisation; real cells are irregular and use active transport and cytoplasmic streaming.',
+        'Shapes and structures show the trade-off. Red blood cells, about 8 µm across, are biconcave discs, which gives them more surface without more volume. Eukaryotic cells can be larger partly because organelles split them into compartments that keep reacting molecules close together.',
+        'The giant bacterium Thiomargarita magnifica can exceed 1 cm by filling 65–80 % of its volume with an empty vacuole, which pushes its working molecules to the edge and keeps diffusion distances short.',
       ] },
     },
     equations: [
       { expr: 'A = 4πr²,  V = 4πr³/3,  A/V = 3/r', name: 'Sphere surface area, volume and ratio',
         variables: [{ symbol: 'A', meaning: 'surface area', unit: 'm²' }, { symbol: 'V', meaning: 'volume', unit: 'm³' }, { symbol: 'r', meaning: 'radius', unit: 'm' }],
-        validity: 'Exact for a sphere; real cells only approximate this shape.' },
+        validity: 'Exact for a sphere; real cells only approximate this shape, and elongated or donut shapes have a higher ratio.' },
     ],
-    analogy: { text: 'A town supplied only by roads at its boundary: double its width and the population to feed grows much faster than the border.', limits: 'Cells also use internal membranes and active transport, so the limit is soft, not a fixed maximum size.' },
+    examples: ['Red blood cells: ~8 µm biconcave discs.', 'Thiomargarita magnifica: a bacterium over 1 cm wide, mostly vacuole.'],
+    analogy: { text: 'A town supplied only by roads at its boundary: as the town grows, the population to feed grows faster than the border.', limits: 'Cells also change shape and use internal compartments, so the limit is soft, not a fixed maximum size.' },
     prerequisites: ['cell-types-prokaryote-eukaryote'],
     related: ['membrane-diffusion-osmosis', 'cell-cycle'],
     simulations: ['diffusion-osmosis'],
     views: [V.cellScaling, V.diffusion],
     terms: ['surface-area-to-volume-ratio'],
-    sources: [],
+    sources: ['mccarty-2025-cell-size', 'kimball-bio-membrane-transport'],
   },
   {
     slug: 'endosymbiotic-theory',
@@ -152,19 +155,25 @@ export const CONCEPTS: Concept[] = [
     summary: 'Mitochondria and chloroplasts are thought to descend from bacteria that were engulfed by ancestral cells and kept alive inside them.',
     levels: {
       foundational: { body: [
-        'Mitochondria and chloroplasts look like bacteria living inside our cells and plant cells. The leading explanation, endosymbiosis (one organism living inside another), says that long ago a host cell swallowed bacteria without digesting them, and over a very long time they became permanent partners.',
+        'Mitochondria and chloroplasts carry their own DNA, and it resembles the DNA of bacteria. The endosymbiosis theory (one organism living inside another) says that long ago bacteria came to live inside ancestral cells and, over a very long time, became permanent parts of them.',
       ] },
       intermediate: { body: [
-        'Evidence: both organelles have their own DNA and ribosomes and are similar in size to bacteria. Mitochondria are traced to aerobic bacteria and chloroplasts to photosynthetic cyanobacteria.',
+        'The theory traces mitochondria to an aerobic bacterium, probably related to the rickettsias, and the chloroplasts of red algae, green algae and plants to a cyanobacterium living inside a host cell that already had mitochondria.',
+        'Evidence: both organelles arise only from pre-existing ones; each has its own genome, a single circular DNA molecule without histones, like a bacterium’s; and each has its own protein-making machinery that resembles bacteria’s more than the eukaryotic cytoplasm’s.',
+      ] },
+      advanced: { body: [
+        'Antibiotics such as streptomycin that block bacterial protein synthesis also block it inside mitochondria and chloroplasts but not in the cytoplasm, and organelle proteins start with fMet as bacterial proteins do.',
+        'Many genes have moved to the nucleus. Human mitochondrial DNA has 16,569 base pairs coding for 2 rRNAs, 22 tRNAs and 13 polypeptides, while more than 900 proteins made from nuclear genes are imported. Some algae got their chloroplasts by secondary endosymbiosis, engulfing an already photosynthetic eukaryote.',
       ] },
     },
+    examples: ['Cryptomonad algae keep a nucleomorph, the shrunken nucleus of an engulfed red alga (secondary endosymbiosis).'],
     openQuestions: ['The order of events in early eukaryote origin (which host, and whether mitochondria came before or after other eukaryotic features) is an active research question.'],
     prerequisites: ['eukaryotic-organelles'],
     related: ['cell-types-prokaryote-eukaryote', 'cellular-respiration', 'photosynthesis'],
     simulations: [],
     views: [V.cells],
     terms: ['endosymbiosis', 'mitochondrion', 'chloroplast'],
-    sources: [],
+    sources: ['kimball-bio-endosymbiosis', 'kimball-bio-respiration'],
   },
 
   // ═══════════════════════════ MEMBRANES AND TRANSPORT ═══════════════════════════
@@ -244,24 +253,29 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: { body: [
         'Sometimes a cell needs to collect something that is already more crowded inside than outside, like pumping water uphill. That costs energy, so cells use pump proteins powered by ATP, the cell’s energy currency.',
-        'The most important pump swaps sodium and potassium: it pushes sodium out and pulls potassium in. Nerves rely on the gradients it builds.',
+        'A key pump swaps sodium and potassium: it pushes sodium out and pulls potassium in. The gradients it builds prepare nerve and muscle cells to send signals.',
       ] },
       intermediate: { body: [
-        'Active transport moves substances against their electrochemical gradient (concentration difference plus charge difference). Primary active transport uses ATP directly: the Na⁺/K⁺-ATPase moves Na⁺ out and K⁺ in, more positive charge out than in, which helps keep the inside negative.',
-        'Secondary active transport (cotransport) uses the Na⁺ gradient instead of ATP: Na⁺ flowing back in drags glucose or amino acids against their gradients. Carriers are uniporters (one substance), symporters (two, same direction) or antiporters (two, opposite directions).',
+        'Active transport pumps molecules or ions against their concentration gradient. It needs a transmembrane protein, a transporter, and energy, usually from ATP. Direct (primary) active transport uses ATP hydrolysis itself: the Na⁺/K⁺ ATPase pumps 3 Na⁺ out for every 2 K⁺ in, which helps make the inside of the cell negative.',
+        'Indirect (secondary) active transport uses the energy stored in a gradient built by a direct pump, usually the Na⁺ gradient. In symport, Na⁺ and the pumped molecule cross in the same direction (the Na⁺/glucose transporter); in antiport they cross in opposite directions (Ca²⁺ pumped out by Na⁺-driven antiporters).',
+      ] },
+      advanced: { body: [
+        'In animal cells cytosolic K⁺ can be up to 20 times higher than in the extracellular fluid, and extracellular Na⁺ up to 10 times higher than in the cytosol. Pumping Na⁺ out also keeps the cell from swelling with water. Almost one-third of the energy made by mitochondria in animal cells goes to running the Na⁺/K⁺ pump.',
+        'Other ATP-driven pumps include the H⁺/K⁺ ATPase that stomach parietal cells use to make acid gastric juice, Ca²⁺ ATPases, and ABC transporters, some of which pump chemotherapy drugs out of cancer cells.',
       ] },
     },
-    analogy: { text: 'The Na⁺/K⁺ pump charges a battery; cotransporters then run off that battery.', limits: 'The gradient is a stored electrochemical potential across a membrane, not a closed electrical circuit; energy accounting differs in detail.' },
+    examples: ['The Na⁺/glucose symporter pulls glucose out of the intestine and kidney tubules into the blood.', 'ABC transporters: the human genome has 48 genes for them, including CFTR.'],
+    analogy: { text: 'The Na⁺/K⁺ pump charges a battery; cotransporters then run off that battery.', limits: 'The stored energy is an ion gradient across a membrane, not a closed electrical circuit.' },
     misconceptions: [
-      { claim: 'Secondary active transport does not use energy.', correction: 'It uses energy indirectly — the gradient it spends was built by ATP-powered pumps.' },
+      { claim: 'Secondary active transport does not use energy.', correction: 'It uses energy indirectly: the gradient it spends was built by ATP-powered pumps.' },
     ],
     prerequisites: ['membrane-diffusion-osmosis'],
     related: ['resting-membrane-potential', 'oxidative-phosphorylation'],
     simulations: [],
     views: [V.potential, V.membranes],
     terms: ['sodium-potassium-pump', 'cotransport'],
-    sources: [],
-    keywords: ['ATPase', 'symporter', 'antiporter', 'uniporter', 'electrochemical gradient'],
+    sources: ['kimball-bio-membrane-transport'],
+    keywords: ['ATPase', 'symporter', 'antiporter', 'electrochemical gradient'],
   },
 
   // ═══════════════════════════ CELL ENERGY ═══════════════════════════
@@ -352,20 +366,28 @@ export const CONCEPTS: Concept[] = [
     summary: 'In the cytoplasm, glucose is split into pyruvate with a small net gain of ATP and NADH, without using oxygen directly.',
     levels: {
       foundational: { body: [
-        'Glycolysis means “sugar splitting”. In the fluid (cytoplasm) of the cell, a glucose molecule is broken into two smaller pieces called pyruvate. The cell gains a small amount of usable energy as ATP.',
-        'It needs no oxygen, which is why it is found in almost all living things, from yeast to you.',
+        'Glycolysis means “sugar splitting”. In the fluid of the cell (the cytosol), one glucose molecule is broken into two smaller molecules of pyruvic acid (pyruvate). The cell captures a small amount of usable energy as 2 ATP.',
+        'It needs no oxygen, and it happens in virtually all cells.',
       ] },
       intermediate: { body: [
-        'An energy-investment phase spends ATP; an energy-payoff phase makes more ATP than was spent, plus NADH. ATP here is made by substrate-level phosphorylation (a phosphate is moved directly from an intermediate to ADP).',
-        'Glycolysis needs a steady supply of NAD⁺. With oxygen, NADH is reoxidised by the electron transport chain; without it, fermentation does the job.',
+        'Overall, glucose plus 2 NAD⁺ gives 2 pyruvic acid plus 2 NADH. The two pyruvates hold somewhat less free energy than the glucose did; part of the difference is captured in 2 ATP, which are made directly at two steps of the pathway rather than by a proton gradient.',
+        'What happens next depends on the cell. In mitochondria, pyruvic acid is oxidised completely to carbon dioxide and water (cellular respiration). In yeast it becomes ethanol and CO₂, and in red blood cells and hard-working muscle it becomes lactic acid; both of these fermentations use NADH and give back NAD⁺.',
+      ] },
+      advanced: { body: [
+        'Fermentation is energetically wasteful: in alcoholic fermentation some 95 % of the free energy of glucose stays in the ethanol. When pyruvic acid is instead oxidised in mitochondria, about 40 % of the energy in the original glucose is trapped in ATP.',
       ] },
     },
+    equations: [
+      { expr: 'C₆H₁₂O₆ + 2 NAD⁺ → 2 C₃H₄O₃ + 2 NADH + 2 H⁺', name: 'Net glycolysis (glucose → 2 pyruvic acid)',
+        variables: [{ symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NAD⁺', meaning: 'oxidised electron carrier' }, { symbol: 'NADH', meaning: 'reduced electron carrier' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }],
+        validity: 'Carbon and NAD balance only; the 2 ATP gained are not shown.' },
+    ],
     prerequisites: ['enzyme-function'],
     related: ['cellular-respiration', 'citric-acid-cycle', 'fermentation'],
     simulations: ['cellular-respiration'],
     views: [],
     terms: ['nadh'],
-    sources: [],
+    sources: ['kimball-bio-glycolysis', 'kimball-bio-respiration'],
   },
   {
     slug: 'citric-acid-cycle',
@@ -375,10 +397,14 @@ export const CONCEPTS: Concept[] = [
     summary: 'In the mitochondrial matrix, pyruvate becomes acetyl CoA and is oxidised to CO₂, loading electrons onto NADH and FADH₂.',
     levels: {
       foundational: { body: [
-        'After glycolysis, the pyruvate pieces move into the mitochondria. There a looping series of reactions (a cycle) strips off their carbon as carbon dioxide — the CO₂ you breathe out — and loads high-energy electrons onto carrier molecules for the final stage.',
+        'After glycolysis, the pyruvate moves into the mitochondria. There a looping series of reactions (a cycle) releases its carbon as carbon dioxide and loads pairs of electrons onto carrier molecules, NADH and FADH₂, for the final stage.',
       ] },
       intermediate: { body: [
-        'Each pyruvate loses a carbon as CO₂ and becomes acetyl CoA, producing NADH. Each turn of the cycle releases CO₂ and loads electrons onto NADH and FADH₂, with a little ATP (or GTP) made directly. The cycle runs in the mitochondrial matrix.',
+        'In the mitochondrial matrix each pyruvic acid is oxidised by NAD⁺ (making NADH) and loses one carbon as CO₂; the remaining 2-carbon acetate is bound to coenzyme A as acetyl-CoA. The acetyl group is handed to oxaloacetic acid, making citric acid, which gives the cycle its name; the last step regenerates oxaloacetic acid so the cycle can turn again.',
+        'Counting from the pyruvate that entered: each of its 3 carbons leaves as CO₂, NAD⁺ is reduced to NADH at 4 steps, and FAD is reduced to FADH₂ at one step (from succinic acid). The electrons of NADH and FADH₂ go on to the electron transport chain.',
+      ] },
+      advanced: { body: [
+        'Only one step of the cycle makes ATP directly, the conversion of alpha-ketoglutaric acid to succinic acid, giving 2 ATP per glucose. Most of the ATP from glucose comes later, from the proton gradient built by the electron transport chain.',
       ] },
     },
     prerequisites: ['glycolysis'],
@@ -386,7 +412,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['cellular-respiration'],
     views: [],
     terms: ['acetyl-coa', 'nadh'],
-    sources: [],
+    sources: ['kimball-bio-respiration'],
   },
   {
     slug: 'oxidative-phosphorylation',
@@ -396,23 +422,30 @@ export const CONCEPTS: Concept[] = [
     summary: 'Electrons from NADH and FADH₂ pass along membrane proteins to oxygen; the energy pumps protons, whose return through ATP synthase makes ATP.',
     levels: {
       foundational: { body: [
-        'This is where most of the energy from food is captured. Electrons carried from earlier stages are passed down a chain of proteins in the mitochondrion’s inner membrane, like a bucket brigade.',
-        'Their energy pumps protons (hydrogen ions) to one side. The protons rush back through a rotating enzyme, ATP synthase — a molecular turbine — which makes ATP. Oxygen catches the electrons at the end, forming water.',
+        'This is where most of the ATP from food is made. Electrons carried by NADH and FADH₂ from earlier stages are passed step by step along protein complexes in the mitochondrion’s inner membrane, like a bucket brigade.',
+        'The energy released pumps protons (hydrogen ions) across the membrane. The protons can only flow back through a rotating enzyme, ATP synthase, which uses their flow to make ATP. Oxygen takes the electrons at the end, forming water.',
       ] },
       intermediate: { body: [
-        'Complexes I–IV and mobile carriers (ubiquinone, cytochrome c) sit in the inner membrane. NADH electrons enter at complex I, FADH₂ electrons at complex II (so they pump fewer protons). Complexes pump protons into the intermembrane space; the electrochemical gradient drives protons back through ATP synthase (chemiosmosis). Complex IV reduces O₂ to water.',
-        'Chemiosmosis yields most of the ATP made in aerobic glucose breakdown.',
+        'The chain is made of three protein complexes, NADH dehydrogenase (I), cytochrome c reductase (III) and cytochrome c oxidase (IV), plus two mobile carriers, ubiquinone and cytochrome c, that shuttle electrons between them. Complexes I, III and IV pump protons from the matrix into the intermembrane space; about 20 protons are pumped for the 4 electrons needed to reduce one O₂ to water.',
+        'The only way back for the protons is through ATP synthase (complex V), and the energy they release flowing down their gradient makes ATP. This is chemiosmosis.',
+      ] },
+      advanced: { body: [
+        'Three to four protons passing through ATP synthase make one ATP from ADP and phosphate. The flow turns the membrane part of the enzyme and its stalk at about 6000 rpm, and one complex can make more than 100 ATP a second.',
+        'In theory each electron pair from NADH yields 3 ATP and each pair from FADH₂ only 2, giving 34 ATP per glucose, or 38 with the 4 made directly in glycolysis and the cycle. The gradient also powers other transport and NADH has other uses, so the real yield varies and probably seldom exceeds 30.',
       ] },
     },
     misconceptions: [
-      { claim: 'Oxygen is turned into carbon dioxide.', correction: 'The O₂ you breathe ends up in water; the CO₂ comes from the carbon of food, released in the citric acid cycle.' },
+      { claim: 'Oxygen is turned into carbon dioxide.', correction: 'The O₂ you breathe ends up in water; the CO₂ comes from the carbon of food, released as pyruvate is broken down in the mitochondria.' },
+    ],
+    history: [
+      { text: 'Half of the 1997 Nobel Prize in Chemistry went to Paul D. Boyer and John E. Walker for discovering how ATP synthase works.', source: 'kimball-bio-respiration' },
     ],
     prerequisites: ['citric-acid-cycle', 'active-transport'],
     related: ['cellular-respiration', 'photosynthesis'],
     simulations: ['cellular-respiration'],
     views: [],
     terms: ['electron-transport-chain', 'chemiosmosis', 'atp-synthase'],
-    sources: [],
+    sources: ['kimball-bio-respiration', 'kimball-bio-atp-synthase'],
   },
   {
     slug: 'fermentation',
@@ -554,11 +587,15 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: { body: [
         'Cells do not divide whenever they like. At checkpoints the cell checks things such as whether its DNA is damaged before it continues, like a pilot’s pre-flight checklist.',
-        'When the checks fail — for example when the genes for the “brakes” are damaged — cells can divide out of control. That uncontrolled division is the basis of cancer.',
+        'When the checks fail, for example because genes for the “brakes” are damaged, a cell can keep dividing despite the damage. Mutations in checkpoint genes have been linked to cancer.',
       ] },
       intermediate: { body: [
-        'G1 checkpoint: commit to divide? (size, nutrients, DNA damage). G2 checkpoint: is DNA fully and correctly replicated? M (spindle) checkpoint: are all sister chromatids attached to opposite poles?',
-        'Positive regulators: cyclins (levels rise and fall each cycle) bind cyclin-dependent kinases (Cdks); active complexes phosphorylate targets that push the cell on. Negative regulators: Rb holds the transcription factor E2F until phosphorylated; p53 halts the cycle on DNA damage and can trigger apoptosis; p21, induced by p53, inhibits Cdk–cyclin complexes.',
+        'DNA-damage checkpoints act before S phase (G1 checkpoint) and after it (G2 checkpoint): damage before S phase blocks Cdk2, and damage after it blocks Cdk1, stopping the cycle until repair. If the damage cannot be repaired, the cell destroys itself by apoptosis. Spindle checkpoints hold the cell in metaphase until every kinetochore is attached to spindle fibres.',
+        'Cyclins, whose levels rise and fall through the cycle, bind and activate cyclin-dependent kinases (Cdks), which add phosphate groups to proteins that drive the cycle. Brakes include Rb, which while unphosphorylated binds the transcription factors E2F and keeps the cell out of S phase; p53, which halts the cycle when DNA is damaged; and p16INK4a, which inhibits Cdk4.',
+      ] },
+      advanced: { body: [
+        'Mitosis is set going when M-phase promoting factor (mitotic B cyclins with Cdk1) enters the nucleus. It then activates the anaphase-promoting complex (APC/C), which destroys securin so that separase can cut the cohesin holding sister chromatids together, and also destroys the B cyclins.',
+        'Tumour suppressor genes such as RB and p53 behave as recessives: a cell loses the brake only when both copies fail. More than half of all human cancers carry p53 mutations and have no working p53 protein.',
       ] },
     },
     openQuestions: ['How the many mutations in a given tumour interact to escape checkpoint control differs between cancers and is an active research area.'],
@@ -567,8 +604,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['cell-cycle'],
     views: [],
     terms: ['cell-cycle-checkpoint', 'cyclin'],
-    sources: [],
-    keywords: ['Rb', 'p53', 'p21', 'apoptosis', 'Cdk', 'cancer'],
+    sources: ['kimball-bio-cell-cycle', 'kimball-bio-tumor-suppressors'],
+    keywords: ['Rb', 'p53', 'p16', 'apoptosis', 'Cdk', 'cancer'],
   },
   {
     slug: 'meiosis',
@@ -796,34 +833,36 @@ export const CONCEPTS: Concept[] = [
     summary: 'With no evolutionary forces acting, allele frequencies stay constant and genotype frequencies are p², 2pq and q² — a null model for evolution.',
     levels: {
       foundational: { body: [
-        'A population’s gene pool is all the gene versions (alleles) its members carry. If nothing pushes it — no selection, no migration, no new mutations, a huge population and random mating — the proportions of each allele stay the same generation after generation.',
-        'Biologists use this “nothing happening” baseline like a spirit level: if a real population is off it, something is causing evolution.',
+        'A population’s gene pool is all the genes its members carry. If mating is random and nothing else pushes on it — no mutation, no gene flow from other populations, no genetic drift and no natural selection — the share of each gene version (allele) stays the same generation after generation. This is the Hardy–Weinberg law.',
+        'Evolution is change in the gene pool, so a population in Hardy–Weinberg equilibrium is not evolving. Looking at how the law fails shows which forces cause evolution.',
       ] },
       intermediate: { body: [
         'For one gene with alleles A (frequency p) and a (frequency q), p + q = 1, and after one round of random mating the genotype frequencies are AA = p², Aa = 2pq, aa = q².',
-        'Assumptions: infinitely large population; no mutation; no migration; no selection for or against any genotype (and random mating). No real population meets them all, which is the point: departures reveal evolution.',
+        'Example: if 80% of a hamster population’s gametes carry B (black coat) and 20% carry b (gray), random mating gives 64% BB, 32% Bb and 4% bb. Those hamsters again make 80% B and 20% b gametes, so the starting situation repeats exactly.',
+        'The law fails in five situations: mutation, gene flow, genetic drift, nonrandom mating and natural selection. Each is a way the gene pool can change.',
       ] },
       advanced: { body: [
-        'Testing: count genotypes in a sample, estimate p, compute expected p²N, 2pqN, q²N and compare with a χ² test (1 degree of freedom for two alleles). Note that HWE can hold for one gene while others are under selection, and that a population can return to HWE genotype proportions after one generation of random mating even when allele frequencies have changed.',
+        'The algebra also works backwards. When B is fully dominant, BB and Bb look alike, so the allele frequencies come from the recessive phenotype: 4% gray hamsters means q² = 0.04, so q = 0.2 and p = 0.8, and 2pq = 0.32 of the population are hidden heterozygous carriers.',
+        'Because heterozygotes keep passing on the recessive allele, a recessive allele is not lost from the population however rare it is. Under Hardy–Weinberg conditions the population keeps a reservoir of variation, including genes with no present selective value, that selection can act on if conditions change.',
       ] },
     },
     equations: [
       { expr: 'p + q = 1', name: 'Allele frequencies (two alleles)',
         variables: [{ symbol: 'p', meaning: 'frequency of allele A' }, { symbol: 'q', meaning: 'frequency of allele a' }] },
-      { expr: 'p² + 2pq + q² = 1', name: 'Hardy–Weinberg genotype frequencies',
+      { expr: '(p + q)² = p² + 2pq + q² = 1', name: 'Hardy–Weinberg genotype frequencies',
         variables: [{ symbol: 'p²', meaning: 'frequency of AA homozygotes' }, { symbol: '2pq', meaning: 'frequency of Aa heterozygotes' }, { symbol: 'q²', meaning: 'frequency of aa homozygotes' }],
-        validity: 'Random mating, infinite population, no mutation, migration or selection; one locus, two alleles, diploid.' },
+        validity: 'Random mating with no mutation, gene flow, genetic drift or natural selection; one gene with two alleles.' },
     ],
     misconceptions: [
-      { claim: 'Dominant alleles will spread until they take over.', correction: 'Without selection, allele frequencies stay constant whether alleles are dominant or recessive.' },
+      { claim: 'A rare recessive allele will gradually disappear from a population.', correction: 'Under Hardy–Weinberg conditions it does not: heterozygous carriers pass it on, so its frequency stays the same each generation.' },
     ],
     prerequisites: ['mendelian-inheritance'],
     related: ['natural-selection', 'genetic-drift', 'sources-of-genetic-variation'],
     simulations: ['natural-selection'],
     views: [],
     terms: ['gene-pool', 'allele-frequency', 'allele'],
-    sources: [],
-    keywords: ['microevolution', 'null model', 'chi-square'],
+    sources: ['kimball-hardy-weinberg'],
+    keywords: ['microevolution', 'null model'],
   },
   {
     slug: 'genetic-drift',
@@ -955,24 +994,29 @@ export const CONCEPTS: Concept[] = [
     summary: 'New species form when populations become reproductively isolated — usually after geographic separation (allopatric), sometimes without it (sympatric).',
     levels: {
       foundational: { body: [
-        'A species is, roughly, a group whose members can breed together in nature and have fertile young. New species form when one population splits and the parts stop interbreeding.',
-        'Often a barrier such as a river or mountain range separates them; each side changes in its own way until, even if they meet again, they can no longer produce fertile offspring together.',
+        'A species is, roughly, a group of populations whose members do or could interbreed, and that do not interbreed with other such groups when they have the chance. A horse and a donkey can mate, but their offspring, the mule, is sterile.',
+        'New species usually form when part of a population is cut off, for example on a separate island. Each part changes in its own way. If they later meet again and no longer interbreed, they have become separate species.',
       ] },
       intermediate: { body: [
-        'Allopatric speciation: a geographic barrier cuts gene flow; separate mutations, drift and selection accumulate. Sympatric speciation: divergence in the same place, e.g. by polyploidy (extra chromosome sets, more common in plants than animals) or by shifting to different foods or habitats.',
-        'Reproductive isolation may be prezygotic (temporal, habitat, behavioural, gametic or mechanical barriers) or postzygotic (hybrid inviability or sterility). Adaptive radiation is rapid diversification of one ancestor into many species filling different niches.',
+        'Allopatric speciation: geographic isolation of subpopulations lets natural selection, genetic drift and founder effects build distinct gene pools. Darwin’s finches are the classic case: one ancestral species reaching the Galápagos gave rise to at least 13 species. Sympatric speciation happens without geographic separation; some biologists doubt it occurs, but three-spined sticklebacks in British Columbian lakes are best explained by it.',
+        'Isolating mechanisms may be prezygotic, acting before fertilization (mate choice, different habitats, different flowering times, differences in the sex organs, sperm failing to reach or fuse with the egg), or postzygotic, acting after it (hybrids less viable or less fertile, as with the mule). Adaptive radiation is the formation of many diverse species from a single ancestral one.',
+      ] },
+      advanced: { body: [
+        'In flowering plants, hybridization followed by a doubling of the chromosome number (polyploidy) has often produced new species: the polyploids are fertile with each other but cannot breed with either parent. Hybrids can also become new species without polyploidy, as in three sunflower species descended from ancient crosses of Helianthus annuus and H. petiolaris.',
+        'When separated species meet again, natural selection can make their isolating mechanisms stricter, because individuals that avoid producing less-fit hybrids are favoured. This is called reinforcement.',
+        'Speciation can also happen along a cline, a gradual change across a large range. If the range bends round so that its two ends meet and cannot interbreed, they form a ring species (parapatric speciation), as proposed for the Ensatina salamanders of California.',
       ] },
     },
     misconceptions: [
-      { claim: 'Animals that look alike are the same species.', correction: 'Under the biological species concept, interbreeding matters, not appearance: dogs of very different looks are one species.' },
+      { claim: 'Animals that look alike are the same species.', correction: 'What matters is whether they interbreed. The medium and large tree finches would be counted as subspecies of one species, but on Floreana Island they live together and keep separate, so they are two species.' },
     ],
-    openQuestions: ['The biological species concept does not apply cleanly to asexual organisms or fossils; how best to define species across all life remains debated.'],
+    openQuestions: ['Some biologists think that forming new species always requires geographic isolation, and some doubt that sympatric speciation ever occurs; indirect evidence such as the stickleback lakes suggests it can.'],
     prerequisites: ['natural-selection', 'genetic-drift'],
     related: ['evidence-for-evolution', 'sources-of-genetic-variation'],
     simulations: [],
     views: [],
     terms: ['biological-species-concept', 'reproductive-isolation'],
-    sources: [],
+    sources: ['kimball-speciation'],
     keywords: ['polyploidy', 'hybrid', 'reproductive isolation'],
   },
 
@@ -985,31 +1029,35 @@ export const CONCEPTS: Concept[] = [
     summary: 'With unlimited resources a population grows by a constant proportion per unit time, giving a J-shaped curve.',
     levels: {
       foundational: { body: [
-        'If every bacterium splits in two, and so do its offspring, numbers double again and again: 1, 2, 4, 8, 16… This is exponential growth, and it gets fast very quickly — a J-shaped curve.',
-        'It only lasts while food and space are effectively unlimited, such as when bacteria first land in a fresh dish of nutrients.',
+        'A population grows like money earning compound interest: new individuals soon have offspring of their own, so the bigger the population, the faster it grows. Plotted over time this gives a steeply rising exponential curve.',
+        'It cannot last. Sooner or later resources such as food run short. Paramecia or yeast in a culture grow exponentially at first, then level off.',
       ] },
       intermediate: { body: [
-        'The growth rate is proportional to population size: dN/dt = r_max·N, where r_max is the per-capita (per-individual) rate under ideal conditions — the biotic potential. Bacteria are the textbook example, but no real population sustains it because resources run out.',
+        'The growth rate is proportional to population size: dN/dt = rN. Here r is the rate of natural increase, the per-capita birth rate minus the per-capita death rate (r = b − d). As long as r is positive, the population grows exponentially.',
+        'For people, r is often given per year. Example: with 18 births and 6 deaths per 1000 people per year, Sri Lanka in 2012 had r = 12/1000 = 1.2% per year.',
       ] },
       advanced: { body: [
-        'Solving gives N(t) = N₀·e^(r·t), with doubling time ln 2 / r. In practice r is estimated from counts over time as the slope of ln N against t during the early phase. Discrete breeding seasons are better described by Nₜ₊₁ = λNₜ.',
+        'Solving gives N(t) = N₀·e^(rt). Setting N = 2N₀ gives the doubling time t = ln 2 / r ≈ 0.69 / r. For Sri Lanka, 0.69 / 0.012 ≈ 57.5 years. That forecast assumes r stays the same, which it almost certainly will not.',
       ] },
     },
     equations: [
-      { expr: 'dN/dt = r_max·N   ⇒   N(t) = N₀·e^(r_max·t)', name: 'Exponential growth',
-        variables: [{ symbol: 'N', meaning: 'population size', unit: 'individuals' }, { symbol: 'N₀', meaning: 'initial population size', unit: 'individuals' }, { symbol: 'r_max', meaning: 'maximum per-capita growth rate', unit: 'time⁻¹' }, { symbol: 't', meaning: 'time' }],
-        validity: 'Unlimited resources, continuous breeding, no immigration or emigration, constant per-capita rate.' },
+      { expr: 'dN/dt = rN,  r = b − d   ⇒   N(t) = N₀·e^(rt)', name: 'Exponential (Malthusian) growth',
+        variables: [{ symbol: 'N', meaning: 'population size', unit: 'individuals' }, { symbol: 'N₀', meaning: 'initial population size', unit: 'individuals' }, { symbol: 'r', meaning: 'rate of natural increase (per-capita birth rate b minus death rate d)', unit: 'time⁻¹' }, { symbol: 't', meaning: 'time' }],
+        validity: 'Constant per-capita birth and death rates; unrealistic over long times, because growth is eventually checked by running out of resources.' },
+      { expr: 't_double = ln 2 / r ≈ 0.69 / r', name: 'Doubling time',
+        variables: [{ symbol: 't_double', meaning: 'time for the population to double' }, { symbol: 'r', meaning: 'rate of natural increase', unit: 'time⁻¹' }],
+        validity: 'Only while r stays constant.' },
     ],
     misconceptions: [
-      { claim: 'Exponential means simply “very fast”.', correction: 'Exponential means growth proportional to current size; it can start slowly, but it always accelerates.' },
+      { claim: 'Exponential means simply “very fast”.', correction: 'Exponential means growth in proportion to current size, like compound interest. A small r can mean slow growth at first, but as long as r is positive the growth keeps speeding up.' },
     ],
     prerequisites: [],
     related: ['logistic-growth', 'predator-prey'],
     simulations: ['population-dynamics'],
     views: [],
     terms: ['intrinsic-growth-rate'],
-    sources: [],
-    keywords: ['doubling time', 'J curve', 'biotic potential'],
+    sources: ['kimball-human-population', 'chasnov-malthusian-growth', 'chasnov-logistic-equation', 'kimball-population-growth'],
+    keywords: ['doubling time', 'J curve'],
   },
   {
     slug: 'logistic-growth',
@@ -1020,30 +1068,31 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: { body: [
         'Real populations cannot grow forever: food, space and other resources run short. Growth is fast at first, then slows, and the population levels off at the most the environment can support — the carrying capacity.',
-        'Yeast in a test tube follows this S-shaped curve, levelling off as nutrients are used up.',
+        'Yeast growing in a culture follows this S-shaped curve. It levels off as the food runs out and the alcohol the yeast make builds up.',
       ] },
       intermediate: { body: [
-        'The logistic model multiplies exponential growth by the fraction of capacity still unused: dN/dt = r_max·N·(K − N)/K. When N is small growth is nearly exponential; when N approaches K growth falls to zero. Growth is fastest at N = K/2.',
-        'Wild populations such as sheep and harbour seals overshoot and fall below K, oscillating around it. The model ignores differences between individuals, waste build-up that can lower K, and time lags.',
+        'The logistic model multiplies exponential growth by a “growth realization factor”, (K − N)/K: dN/dt = rN(K − N)/K. When N is far below K the factor is close to 1 and growth is nearly exponential; as N approaches K it falls to zero and growth stops. Growth is fastest at N = K/2, which fisheries managers call the maximum sustainable yield.',
+        'Real populations are unlikely to follow the curve exactly. Reindeer on St Paul Island in the Bering Sea, for example, went through a severe boom-and-bust cycle. Population growth is held back by density-dependent checks (competition, predation, parasitism, emigration) and by density-independent ones such as droughts, floods and fires.',
       ] },
       advanced: { body: [
-        'Solution: N(t) = K / (1 + ((K − N₀)/N₀)·e^(−r·t)). The equilibrium N = K is stable and N = 0 unstable. Adding a time delay or discrete generations can produce overshoot, cycles or chaos, which the basic continuous model cannot. K is estimated by fitting census time series; it is a property of a population in a given environment, not a fixed constant.',
+        'Solution: N(t) = N₀ / (N₀/K + (1 − N₀/K)·e^(−rt)). It starts at N₀, tends to K as t grows, and becomes ordinary exponential growth if K is very large. The fixed point N = 0 is unstable and N = K is stable.',
+        'K depends on the environment, not just the species. Adding fresh medium to a yeast culture restarts exponential growth until a new, higher plateau is reached. For the same reason, cutting off rats’ food lowers K and makes their population fall, and losing habitat lowers K for an endangered species.',
       ] },
     },
     equations: [
-      { expr: 'dN/dt = r_max·N·(K − N)/K', name: 'Logistic growth',
-        variables: [{ symbol: 'N', meaning: 'population size', unit: 'individuals' }, { symbol: 'r_max', meaning: 'maximum per-capita growth rate', unit: 'time⁻¹' }, { symbol: 'K', meaning: 'carrying capacity', unit: 'individuals' }, { symbol: 't', meaning: 'time' }],
-        validity: 'Simplification: identical individuals, instant density feedback, constant K and r; real populations often oscillate.' },
+      { expr: 'dN/dt = rN(K − N)/K', name: 'Logistic growth',
+        variables: [{ symbol: 'N', meaning: 'population size', unit: 'individuals' }, { symbol: 'r', meaning: 'rate of natural increase (growth rate when N is small)', unit: 'time⁻¹' }, { symbol: 'K', meaning: 'carrying capacity', unit: 'individuals' }, { symbol: 't', meaning: 'time' }],
+        validity: 'Simplest model with a carrying capacity: per-capita growth falls in a straight line from r at N = 0 to zero at N = K; r and K constant. Real populations are unlikely to follow it exactly.' },
     ],
     misconceptions: [
-      { claim: 'Populations sit exactly at carrying capacity.', correction: 'Real populations fluctuate around K, and K itself changes with the environment.' },
+      { claim: 'Populations sit exactly at carrying capacity.', correction: 'Real populations rarely follow the logistic curve exactly; some boom and crash. K itself changes when the environment changes, for example when food is added or habitat is lost.' },
     ],
     prerequisites: ['exponential-population-growth'],
     related: ['predator-prey', 'species-interactions'],
     simulations: ['population-dynamics'],
     views: [],
     terms: ['carrying-capacity', 'intrinsic-growth-rate'],
-    sources: [],
+    sources: ['kimball-population-growth', 'chasnov-logistic-equation'],
     keywords: ['S curve', 'sigmoid', 'density-dependent', 'K'],
   },
   {
@@ -1054,31 +1103,33 @@ export const CONCEPTS: Concept[] = [
     summary: 'Predator and prey numbers can rise and fall in linked cycles, with the predator peak lagging the prey peak.',
     levels: {
       foundational: { body: [
-        'When prey such as hares are plentiful, predators such as lynx eat well and raise more young. More predators then eat more prey, the prey crash, the predators starve, and the cycle starts again.',
-        'Long fur-trapping records of lynx and snowshoe hare in North America are the classic example of such linked cycles.',
+        'When prey are plentiful, predators catch more of them and raise more young. More predators then eat more prey, so the prey decline; with less to eat, the predators decline too, and the prey can recover. The cycle starts again.',
+        'The classic example is the snowshoe hare and the lynx. Pelt records from Hudson Bay Company trading posts in Canada show both rising and falling in roughly 10-year cycles, with lynx numbers closely following hare numbers.',
       ] },
       intermediate: { body: [
-        'Predator numbers follow prey numbers with a delay, so the two curves are out of step. Food supply for the hares and density-dependent effects on hare reproduction also contribute, so the cycle is not driven by predation alone.',
+        'Predator numbers follow prey numbers with a delay, so the two curves are out of step. In Greenland, lemmings cycle every 4 years and their main predator, the stoat, follows with a 1-year lag.',
+        'Predation is not always the cause of a cycle. When all predators were removed from test areas in Finland, the 3-year vole cycles stopped, so predation was driving them. For the snowshoe hare the causes are still debated, and lynx predation was probably only one factor.',
       ] },
       advanced: { body: [
-        'The Lotka–Volterra model: prey grow exponentially without predators and are removed at a rate proportional to encounters; predators convert eaten prey into offspring and die at a constant rate. It produces neutral closed cycles whose amplitude depends on the starting point, an unrealistic feature; adding prey density dependence or a saturating functional response gives damped or limit cycles. It is a teaching model, not a quantitative fit to the lynx–hare data.',
+        'Lotka and Volterra independently proposed this model in the 1920s. Prey grow exponentially when there are no predators. Predators decline exponentially when there is no prey. Contact between the two removes prey and, through a conversion factor, adds new predators.',
+        'Besides (0, 0), the only fixed point is U* = β/(eγ), V* = α/γ. Small disturbances around it neither grow nor fade but oscillate, with period 2π/√(αβ). The long-term solution depends on the starting numbers, which is usually considered a flaw of the model. In the solutions, predator peaks lag prey peaks.',
       ] },
     },
     equations: [
-      { expr: 'dN/dt = r·N − a·N·P,   dP/dt = b·a·N·P − m·P', name: 'Lotka–Volterra predator–prey equations',
-        variables: [{ symbol: 'N', meaning: 'prey population' }, { symbol: 'P', meaning: 'predator population' }, { symbol: 'r', meaning: 'prey per-capita growth rate without predators', unit: 'time⁻¹' }, { symbol: 'a', meaning: 'attack (capture) rate per predator per prey', unit: 'time⁻¹' }, { symbol: 'b', meaning: 'conversion efficiency of eaten prey into new predators' }, { symbol: 'm', meaning: 'predator per-capita death rate', unit: 'time⁻¹' }],
-        validity: 'Simplification: unlimited prey food, predators eat without limit (linear functional response), no age structure, space or randomness.' },
+      { expr: 'dU/dt = αU − γUV,   dV/dt = eγUV − βV', name: 'Lotka–Volterra predator–prey equations',
+        variables: [{ symbol: 'U', meaning: 'prey population' }, { symbol: 'V', meaning: 'predator population' }, { symbol: 'α', meaning: 'prey per-capita birth rate without predators', unit: 'time⁻¹' }, { symbol: 'γ', meaning: 'fraction of prey caught per predator per unit time', unit: 'time⁻¹' }, { symbol: 'e', meaning: 'conversion factor from eaten prey to newborn predators' }, { symbol: 'β', meaning: 'predator per-capita death rate without prey', unit: 'time⁻¹' }],
+        validity: 'Simplification: prey have unlimited food, predators starve without prey, and contact between the two is the only coupling. Long-term behaviour depends on the starting numbers.' },
     ],
     misconceptions: [
-      { claim: 'Predators simply wipe out their prey.', correction: 'In many systems the two persist together, with prey decline causing predator decline in turn.' },
+      { claim: 'Predators simply wipe out their prey.', correction: 'Sometimes they do: in flour-beetle cultures, Tribolium ate Oryzaephilus eggs and pupae until Oryzaephilus died out. But when pieces of glass tubing gave the prey a refuge, the two species coexisted indefinitely. Hare and lynx have cycled together for decades.' },
     ],
-    openQuestions: ['The relative roles of predation, food supply and density-dependent reproduction in driving the hare cycle are still debated.'],
+    openQuestions: ['What drives the snowshoe hare’s boom-and-bust cycle is still debated; lynx predation was probably only one factor.'],
     prerequisites: ['logistic-growth'],
     related: ['species-interactions', 'trophic-levels-energy-flow'],
     simulations: ['population-dynamics'],
     views: [],
     terms: [],
-    sources: [],
+    sources: ['chasnov-lotka-volterra', 'kimball-population-growth'],
     keywords: ['lynx', 'snowshoe hare', 'oscillation', 'Lotka', 'Volterra'],
   },
   {
@@ -1089,21 +1140,26 @@ export const CONCEPTS: Concept[] = [
     summary: 'Species compete, prey on, help or exploit each other; keystone species hold whole communities together.',
     levels: {
       foundational: { body: [
-        'No species lives alone. Some compete for the same food; some eat others; some help each other — termites rely on gut microbes to digest wood; some, like tapeworms, live off a host and harm it.',
-        'A keystone species is one whose loss changes the whole community, like removing the keystone from an arch.',
+        'No species lives alone. Most interactions between species are about food: competing for it, eating others and avoiding being eaten. Some species live closely together for a long time: plant roots and fungi help each other, and a tapeworm lives inside a host and harms it.',
+        'A keystone species dramatically affects the structure of its whole community. Sea otters eat sea urchins; with fewer urchins grazing the kelp, the coastal ecosystem is more diverse.',
       ] },
       intermediate: { body: [
-        'Competitive exclusion: two species needing exactly the same resources in the same place cannot coexist indefinitely; one outcompetes the other. Resource partitioning (different foods, places or times) allows coexistence.',
-        'Symbiosis covers mutualism (both benefit), commensalism (one benefits, the other unaffected) and parasitism (one benefits, the host is harmed). A keystone predator can keep a dominant competitor in check; removing it lets that competitor spread and biodiversity falls.',
+        'Competition: when two species’ niches overlap, they compete. In G. F. Gause’s experiments, two Paramecium species each thrived alone, but grown together P. caudatum declined to extinction. In more varied natural habitats the weaker competitor is usually not driven out, and competition can drive character displacement: the two species evolve apart in the trait they use to share a resource.',
+        'Symbiosis is a long, close association in which at least one partner benefits: mutualism (both benefit, e.g. mycorrhizal fungi helping plant roots absorb nitrogen and phosphorus), commensalism (one benefits, the other is unaffected, e.g. a remora picking up a shark’s scraps) and parasitism (the parasite feeds on the host and harms it).',
+      ] },
+      advanced: { body: [
+        'A simple competition model couples two logistic equations: dN₁/dt = r₁N₁(1 − (N₁ + α₁₂N₂)/K₁), and likewise for N₂. If both species fill the same niche and use resources at the same rate, they cannot coexist and the one with the larger carrying capacity wins. Stable coexistence is possible only if α₁₂K₂ < K₁ and α₂₁K₁ < K₂.',
+        'Character displacement has been watched happening. On Daphne Major in the Galápagos, the large ground finch competed with the larger-beaked medium ground finches for big seeds during the 2003–2004 drought. The medium ground finches born in 2005 had beaks on average over 5% smaller than their parents’ generation.',
+        'Hosts and parasites evolve together. After myxoma virus was released against rabbits in Australia in 1950, the rabbits became more resistant and the virus became less virulent. Relationships can also shift over time: amoebas infected with bacteria in K. W. Jeon’s lab became dependent on them within five years, turning parasitism into mutualism.',
       ] },
     },
-    analogy: { text: 'A keystone at the top of an arch: small, but remove it and the structure collapses.', limits: 'Ecosystems rarely “collapse” all at once; they reorganise, and keystone status depends on context.' },
+    analogy: { text: 'A keystone at the top of an arch: small, but it holds the structure in shape.', limits: 'A community that loses a keystone species changes rather than falling down. Without sea otters, urchins graze down the kelp and the nearshore ecosystem becomes less diverse.' },
     prerequisites: ['logistic-growth'],
     related: ['predator-prey', 'trophic-levels-energy-flow', 'natural-selection'],
     simulations: ['population-dynamics'],
     views: [],
     terms: ['keystone-species', 'symbiosis', 'competitive-exclusion'],
-    sources: [],
+    sources: ['kimball-symbiosis', 'kimball-population-growth', 'chasnov-species-competition', 'nps-sean-sea-otters'],
     keywords: ['niche', 'resource partitioning', 'commensalism'],
   },
   {
@@ -1114,27 +1170,30 @@ export const CONCEPTS: Concept[] = [
     summary: 'Energy enters ecosystems through producers and is mostly lost as heat at each feeding step, which limits food chains to a few links.',
     levels: {
       foundational: { body: [
-        'Energy flows through living things along food chains: grass is eaten by a rabbit, the rabbit by a fox. Each feeding step is a trophic level.',
-        'At every step most of the energy is used for living and lost as heat, so there is far less energy for the animals at the top. That is why big predators are rare.',
+        'Energy flows through living things along food chains: grass is eaten by a grasshopper, the grasshopper by a toad, the toad by a snake and the snake by a hawk. Each feeding step is a trophic level.',
+        'At every step a large part of the energy is lost, ultimately as heat, so there is far less energy for the animals higher up. Predators are usually bigger than their prey and have less total biomass, so there are far fewer of them.',
       ] },
       intermediate: { body: [
-        'Producers (autotrophs) capture energy from sunlight (photoautotrophs) or chemicals (chemoautotrophs, e.g. at deep-sea vents). Gross primary productivity is the total captured; net primary productivity, after the producers’ own respiration, is what is available to consumers. Food chains interlink into food webs.',
-        'Trophic-level transfer efficiency — the share of energy passed from one level to the next — is low and varies between ecosystems, which is the main reason food chains have only a few links.',
+        'All food comes from producers (autotrophs), mainly plants doing photosynthesis. Some bacteria, called chemoautotrophs, instead make food from carbon dioxide using energy from oxidizing inorganic substances such as hydrogen sulfide. Herbivores are primary consumers; carnivores are secondary, tertiary or higher consumers. Most food chains interconnect into food webs.',
+        'Gross productivity is the energy trapped in organic matter at a trophic level over a set time. Net productivity is what remains after that level’s own respiration. A cattail marsh traps only 2.2% of the visible sunlight falling on it, and at least half of that is used in the plants’ own respiration.',
+        'Conversion efficiency is the ratio of net production at one level to net production at the level below. In H. T. Odum’s study of Silver Springs, Florida, it was 17% from producers to primary consumers and 4.5% from primary to secondary consumers.',
       ] },
       advanced: { body: [
-        'Losses follow from the second law of thermodynamics: metabolic work degrades energy to heat. Net production efficiency is typically much lower in endotherms than in ectotherms, because endotherms spend much of their energy on body heat. Productivity is measured by harvest methods, gas exchange (O₂ or CO₂) and satellite estimates of plant activity.',
+        'Across ecosystems, about 10% is a typical average conversion efficiency from producers to herbivores, and herbivores to carnivores averages about 1%. At Silver Springs the gap between gross and net production was larger for animals than for producers, reflecting the animals’ greater activity. The steady loss at each level gives the pyramids of energy, biomass and numbers.',
+        'Net productivity can be measured by harvesting and weighing the plant material grown on 1 m² over a set time; a gram of plant material yields about 4.25 kcal when burned. Values vary widely: about 500 kcal/m²/year for desert, about 15,000 for tropical rain forest, and 25,000 for sugar cane in Hawaii.',
+        'In a mature ecosystem little or no energy is stored from year to year. At Silver Springs, all of the producers’ gross production was eventually lost to respiration, decay and export downstream. Some ecosystems do store energy, such as a growing young forest, or a bog where slow decay lets peat build up.',
       ] },
     },
     misconceptions: [
-      { claim: 'Energy is recycled in an ecosystem, like nutrients.', correction: 'Energy flows one way and leaves as heat; it is matter (carbon, nitrogen…) that cycles.' },
-      { claim: 'Exactly 10 % of energy passes to each level.', correction: 'The “10 % rule” is a rough rule of thumb; measured efficiencies vary widely between ecosystems and organisms.' },
+      { claim: 'Energy is recycled in an ecosystem.', correction: 'Energy is not recycled. At every link of a food chain a large part is dissipated, ultimately as heat, and all the light energy trapped by photosynthesis is eventually released as heat.' },
+      { claim: 'Exactly 10 % of energy passes to each level.', correction: 'About 10% is only an average for producers to herbivores. At Silver Springs it was 17%, the next step was 4.5%, and herbivores to carnivores averages about 1%.' },
     ],
     prerequisites: ['photosynthesis'],
     related: ['nutrient-cycles-ecology', 'predator-prey', 'species-interactions', 'cellular-respiration'],
     simulations: [],
     views: [V.oceans],
     terms: ['trophic-level', 'net-primary-productivity'],
-    sources: [],
+    sources: ['kimball-food-chains', 'kimball-ecosystem-productivity', 'kimball-symbiosis'],
     keywords: ['producer', 'consumer', 'decomposer', 'autotroph', 'heterotroph', 'GPP', 'NPP'],
   },
   {
@@ -1175,24 +1234,31 @@ export const CONCEPTS: Concept[] = [
     summary: 'Bodies keep internal conditions near set points by negative feedback (sensor → control centre → effector); positive feedback amplifies.',
     levels: {
       foundational: { body: [
-        'Homeostasis is the body’s way of keeping conditions inside steady — temperature, blood sugar, water — even when the outside changes.',
-        'It works like a home thermostat: when you get too hot you sweat and your skin flushes to lose heat; when too cold you shiver to make heat.',
+        'Homeostasis is the body’s ability to keep conditions inside relatively stable, such as temperature and blood sugar, even when the outside world changes.',
+        'It works like a home thermostat: when you get too hot, you sweat and the blood vessels in your skin widen to lose heat; when you are too cold, those vessels narrow and your muscles shiver to make heat.',
       ] },
       intermediate: { body: [
-        'Negative feedback reverses a change: a sensor detects it, a control centre (usually the brain) compares it with the set point, and an effector (muscle or gland) responds. After a meal, insulin lowers blood glucose; when glucose is low, glucagon raises it. Low blood calcium triggers parathyroid hormone.',
-        'Positive feedback amplifies a change and is rarer: in blood clotting, thrombin activates factors that make more thrombin; in childbirth, oxytocin and contractions reinforce each other. Set points can shift, as in fever, when pyrogens raise the hypothalamic set point.',
+        'A receptor (sensor) detects a change in a variable and signals a control centre, often in the brain, which compares it with the set point and directs an effector to correct it. For body temperature the control centre is the hypothalamus, and the effectors include skeletal muscle, sweat glands and skin blood vessels.',
+        'Negative feedback reverses a change, bringing the variable back toward its set point. Hormones work this way too: insulin lowers blood glucose when it has risen and glucagon raises it when it has fallen; low blood calcium stimulates parathyroid hormone and high calcium suppresses it.',
+      ] },
+      advanced: { body: [
+        'Positive feedback pushes a variable further from its set point. It is often a sign that negative feedback has failed, as when severe blood loss weakens the heart, but it is useful in childbirth: oxytocin strengthens uterine contractions, stretching of the cervix triggers more oxytocin, and the loop continues until birth.',
+        'Set points can move. In an infection the set point for body temperature can rise for a while, which is a fever.',
       ] },
     },
-    analogy: { text: 'A home thermostat switching heating on and off to hold a set temperature.', limits: 'Bodies use many overlapping, graded controls, not a single on/off switch, and set points themselves can move.' },
+    analogy: { text: 'A home thermostat switching heating on and off to hold a set temperature.', limits: 'Bodies use many overlapping controls, not a single on/off switch, and set points themselves can move.' },
     misconceptions: [
-      { claim: 'Homeostasis means conditions never change.', correction: 'Values fluctuate around a set point; homeostasis is dynamic correction, not constancy.' },
+      { claim: 'Homeostasis means conditions never change.', correction: 'Walter Cannon stressed that homeostasis “means a condition that may vary, but which is relatively constant”: values are kept within a normal range, not fixed.' },
+    ],
+    history: [
+      { text: 'Claude Bernard described the body’s automatic regulation of its internal conditions in 1854, and Walter Cannon named it homeostasis in 1926.', source: 'byui-homeostasis-explained' },
     ],
     prerequisites: [],
     related: ['enzyme-function', 'synaptic-transmission'],
     simulations: [],
     views: [V.systems, V.body],
     terms: ['homeostatic-set-point', 'negative-feedback-physiology'],
-    sources: [],
+    sources: ['byui-homeostasis-explained', 'byui-homeostasis-feedback', 'kimball-bio-human-hormones', 'seer-body-functions'],
     keywords: ['insulin', 'glucagon', 'thermostat', 'hypothalamus', 'fever', 'endotherm', 'ectotherm'],
   },
   {

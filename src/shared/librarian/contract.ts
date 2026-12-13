@@ -10,6 +10,8 @@
  * titles or answers. Comparisons return the two concept docs (+ an existing comparison view if any).
  */
 
+import type { Fidelity } from '@/shared/knowledge/schema';
+
 export type LibDocType = 'concept' | 'simulation' | 'glossary' | 'view' | 'entity' | 'encyclopedia' | 'index-section';
 
 export interface LibDoc {
@@ -28,6 +30,8 @@ export interface LibDoc {
   /** concept slugs (for related suggestions / "what before X") */
   prerequisites?: string[];
   related?: string[];
+  /** simulation docs: the spec's fidelity badge (W4 contract change, proposed by T-E4) */
+  fidelity?: Fidelity;
 }
 
 export type Intent = 'explain' | 'define' | 'show' | 'open' | 'find' | 'compare' | 'research' | 'simulate' | 'learn-before' | 'equation' | 'browse-index' | 'unknown';

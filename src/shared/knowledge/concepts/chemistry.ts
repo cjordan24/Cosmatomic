@@ -103,32 +103,38 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A chemical bond is the attraction that holds atoms together. Atoms bond by moving or sharing their outermost electrons.',
-          'In table salt, sodium gives an electron to chlorine, and the opposite charges hold them together (ionic bond). In water, oxygen and hydrogen share electrons (covalent bond). In metals, electrons roam freely through the whole solid, which is why metals conduct electricity.',
+          'A chemical bond is the attraction that holds atoms together. Atoms bond by moving or sharing their outermost (valence) electrons.',
+          'In table salt, electrons move from sodium to chlorine, and the resulting positive and negative ions attract each other (ionic bond). In a hydrogen molecule, two atoms share a pair of electrons (covalent bond). In metals, electrons are not tied to any one atom and move freely through the solid, which is why metals conduct heat and electricity (metallic bond).',
         ],
       },
       intermediate: {
         body: [
-          'Electronegativity is an atom’s pull on shared electrons. A big difference between two atoms favours ionic bonding; a small one, covalent. Unequal sharing makes a polar covalent bond, as in water.',
-          'Bonds form because the bonded arrangement has lower energy than the separate atoms; breaking a bond always takes energy.',
+          'Electronegativity is an atom’s ability to draw the electrons in a bond toward itself. When two atoms differ greatly in electronegativity, the bond is ionic; when they are about equal, they share the electrons and the bond is covalent. A common rule of thumb: a difference below about 1.2 is covalent, above about 1.8 ionic, and in between polar covalent. Water (difference 1.24) is polar: its electrons are shared unequally, leaving one end slightly positive and the other slightly negative.',
+          'Atoms bond because the bonded atoms have lower total energy than the separated atoms, so pulling them apart takes energy.',
         ],
       },
       advanced: {
         body: [
-          'Bonding is a continuum rather than three boxes; quantum mechanics describes covalent bonds with molecular orbitals formed by overlapping atomic orbitals. Bond lengths and energies are measured by spectroscopy and diffraction.',
-          'Weaker intermolecular forces (hydrogen bonds, dipole interactions, dispersion forces) act between molecules and set melting and boiling points.',
+          'Bonding is a range rather than three boxes: the bonding in many compounds falls between the ionic and covalent extremes, and the electronegativity rule has limits. BF₃ and SiF₄ have differences above 1.8 yet are covalent gases at room temperature; the problem is that each element is given a single electronegativity value for all its compounds.',
+          'In H₂ the shared electron pair sits between the two nuclei, so each electron’s attraction to the other atom’s nucleus outweighs the repulsion between the nuclei; the bond is strongest at a nuclear separation of about 0.074 nm. Metallic bonds are neither ionic nor covalent, because the electrons involved are not localised on particular atoms.',
+          'Weaker intermolecular forces such as hydrogen bonds act between molecules and decide melting and boiling. Breaking the H–O bonds inside water molecules takes 464 kJ/mol, but only 19 kJ/mol separates neighbouring molecules; a hydrogen bond has about 5% to 10% of the strength of a covalent bond.',
         ],
       },
     },
+    examples: [
+      'Sodium chloride (ionic) melts at 801 °C and its water solution conducts electricity; chlorine, Cl₂ (covalent), is a gas at room temperature.',
+      'Methane, CH₄: electronegativity difference 0.35, covalent, a gas at room temperature.',
+    ],
     misconceptions: [
-      { claim: 'Breaking bonds releases energy.', correction: 'Breaking a bond always absorbs energy; energy is released when new, stronger bonds form.' },
+      { claim: 'Breaking bonds releases energy.', correction: 'Bonded atoms have lower energy than separated ones, so breaking a bond takes energy: for example, 464 kJ/mol to break the H–O bonds within water molecules.' },
+      { claim: 'Every compound is either ionic or covalent.', correction: 'The bonding in many compounds falls between those two extremes; water, for example, is polar.' },
     ],
     prerequisites: ['periodic-table-organisation'],
     related: ['ph-acids-and-bases'],
     simulations: [],
     views: [{ label: 'Molecule viewer', route: '#/atomic/molecules' }, { label: 'Molecular laboratory', route: '#/atomic/lab' }, { label: 'Materials', route: '#/atomic/materials' }],
     terms: ['electronegativity', 'covalent-bond', 'ionic-bond'],
-    sources: [],
+    sources: ['hyperphysics-chemical-bonds', 'purdue-covalent-bond', 'purdue-intermolecular-forces'],
     keywords: ['molecule', 'ion', 'electron sharing', 'polar', 'hydrogen bond'],
   },
   {

@@ -78,7 +78,7 @@ export default function SelectionView() {
   const g0 = hist.current[0][0];
 
   return (
-    <SimShell spec={spec} clock={clock} onReset={() => restart()} controls={controls} readouts={readouts} presets={presets} labels={{ value: labels, onChange: setLabels }}
+    <SimShell spec={spec} clock={clock} timeUnit="generations" onReset={() => restart()} controls={controls} readouts={readouts} presets={presets} labels={{ value: labels, onChange: setLabels }}
       annotations={[
         'With equal fitness and no drift, allele and genotype frequencies stay fixed: the Hardy–Weinberg equilibrium.',
         'Selection against a recessive allele slows as it becomes rare, because most copies hide in heterozygotes.',

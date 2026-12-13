@@ -145,7 +145,7 @@ export default function MagneticFieldView() {
   const readouts: Readout[] = mode === 'wire'
     ? [
       { label: 'B at probe', value: si(Bwire, 'T') },
-      { label: 'B at probe', value: `${Number((Bwire * 1e6).toPrecision(4))}`, unit: 'µT' },
+      { label: 'B at probe (µT)', value: `${Number((Bwire * 1e6).toPrecision(4))}`, unit: 'µT' },
       { label: 'Field direction', value: I === 0 ? 'none' : out ? 'counter-clockwise' : 'clockwise', hint: 'as seen looking at the page' },
     ]
     : [

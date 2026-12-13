@@ -59,23 +59,29 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A mineral is a naturally formed solid whose atoms are arranged in a regular, repeating pattern (a crystal) and which has a definite chemical make-up. Quartz and table salt (halite) are minerals.',
-          'A rock is a mixture of mineral grains, or sometimes of other material such as shell fragments. Granite, for example, is speckled because you can see different minerals in it. Geologists sort rocks into three families by how they formed: igneous, sedimentary and metamorphic.',
+          'A mineral is a naturally occurring element or compound with an orderly internal structure and its own characteristic chemical make-up, crystal form and physical properties. Quartz, feldspar, mica and calcite are minerals.',
+          'A rock is an aggregate of one or more minerals. Granite, basalt, limestone and sandstone are common rocks. Geologists sort rocks into three families by how they formed: igneous (from cooled magma or lava), sedimentary (from pieces of older rock or of once-living organisms) and metamorphic (rock changed by heat, pressure and hot fluids without melting).',
         ],
       },
       intermediate: {
         body: [
-          'Mineral identity is fixed by composition plus crystal structure: the same chemistry with a different atomic arrangement is a different mineral (graphite and diamond are both carbon). Rocks are classified first by origin and then by texture and mineral content, which together record the conditions they formed in.',
+          'A mineral is defined by both its chemistry and its structure. Diamond is one crystalline form of carbon, with a density of 3.51 g/cm³; graphite is another form of carbon, with a density of only 2.26 g/cm³. Diamond is the hardest substance, rating 10 on the hardness scale.',
+          'Rocks are grouped by origin and then described by texture and minerals. Igneous rock that cools slowly underground is coarse-grained, while lava that cools quickly at the surface makes fine-grained or glassy rock. Clastic sedimentary rocks are named by grain size, and many metamorphic rocks show foliation, a layering made by aligned flat minerals.',
+        ],
+      },
+      advanced: {
+        body: [
+          'Texture records history. Intrusive igneous rocks such as granite cooled slowly over thousands or millions of years, giving large grains; extrusive rocks such as basalt and obsidian cooled fast. Some limestone forms from accumulated organisms and some by precipitating directly from water. Metamorphism makes rock denser and creates new minerals without melting it; contact metamorphism happens where hot magma bakes nearby rock without added pressure.',
         ],
       },
     },
-    examples: ['Granite: interlocking crystals of several minerals visible by eye.', 'Graphite and diamond: same element, different crystal structure, different minerals.'],
+    examples: ['Granite, basalt, limestone and sandstone: common rocks, each an aggregate of minerals.', 'Diamond and graphite: two forms of carbon with different densities (3.51 vs 2.26 g/cm³).'],
     prerequisites: [],
     related: ['rock-cycle', 'igneous-rock', 'sedimentary-rock', 'metamorphic-rock'],
     simulations: [],
     views: [{ label: 'Materials and crystals', route: '#/atomic/materials' }],
     terms: ['mineral'],
-    sources: [],
+    sources: ['usgs-faq-rock-vs-mineral', 'hyperphysics-diamond', 'usgs-faq-igneous', 'usgs-faq-sedimentary', 'usgs-faq-metamorphic'],
   },
   {
     slug: 'rock-cycle',
@@ -579,32 +585,37 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A fossil is evidence of ancient life preserved in rock: the remains of an organism (a shell, bone or leaf) or a trace of what it did (a footprint, burrow or trail). Most living things rot away. Fossils usually form when something is buried quickly in mud or sand, for example a shell settling on a quiet lake bed, before it can decay.',
+          'A fossil is evidence of life preserved in a geologic context: all or part of an ancient organism (a shell, bone or leaf), or a trace of what it did (such as a footprint left in wet sand). Most living things never become fossils. The odds improve when remains are buried by sediment soon after death, for example on a lake or sea bottom where gravel, sand and mud settle.',
         ],
       },
       intermediate: {
         body: [
-          'Body fossils preserve the organism itself, sometimes changed: hard parts may be filled or replaced by minerals (permineralisation), or remains may be frozen or dried. Trace fossils record behaviour. Rapid burial protects remains from scavengers and decay by oxygen-using bacteria, and hard parts such as shells, bones and teeth survive best, so the fossil record over-represents hard-bodied organisms in quiet, sediment-receiving waters.',
-          'Fossils are found mainly in sedimentary rock, and the order in which they appear through rock layers underpins the relative geologic time scale.',
+          'There are two main kinds of fossil. Body fossils are parts or all of the body of past animals, plants and microorganisms; trace fossils are evidence of activity, such as footprints, made by an organism while it was alive. Rapid burial prevents decomposition, weathering and scavenging, and hard parts such as shells, bones, teeth and wood are more durable than soft tissue, so they are much more likely to be preserved.',
+          'As more sediment piles up, the buried layers become rock, and animal skeletons and plant pieces can become fossils. Because different layers hold different kinds of fossils, fossils help put rocks in time order.',
+        ],
+      },
+      advanced: {
+        body: [
+          'Fossilisation can happen in several ways: permineralisation and replacement, recrystallisation, molds and casts, impressions and compressions, and preserved remains (dried, frozen, or trapped in amber or natural asphalt). Taphonomy studies what happens to an organism between death and fossil.',
+          'The fossil record is rich but incomplete. Fossils are much more likely where sediment was actively building up, so marine and river-floodplain organisms are much more common as fossils than those from mountains or other uplands, and fossils of winged and land insects and of birds (except some water birds) are fairly rare.',
         ],
         steps: [
           'An organism dies or leaves a trace.',
-          'Sediment buries it quickly, shielding it from decay and scavengers.',
-          'Over time, burial turns sediment into rock; minerals may fill or replace hard parts.',
-          'Uplift and erosion expose the fossil at the surface.',
+          'Sediment buries it soon after death, protecting it from decomposition, weathering and scavengers.',
+          'More sediment accumulates and the buried layers become rock; skeletons and plant pieces can become fossils.',
         ],
       },
     },
     misconceptions: [
-      { claim: 'The fossil record is a complete sample of past life.', correction: 'Preservation strongly favours hard parts and rapid burial; soft-bodied organisms and some environments are rarely recorded.' },
-      { claim: 'Fossils are always original bone or shell.', correction: 'Many fossils are minerals that have filled or replaced the original material, or are only impressions or traces.' },
+      { claim: 'The fossil record is a complete sample of past life.', correction: 'It is incomplete: rapid burial, hard parts and places with active sedimentation make preservation much more likely, so upland life and organisms without hard parts are under-represented.' },
+      { claim: 'Fossils are always original bone or shell.', correction: 'Fossilisation processes include permineralisation and replacement, molds and casts, and impressions, and trace fossils preserve only an activity such as a footprint.' },
     ],
     prerequisites: ['sedimentary-rock'],
     related: ['relative-dating', 'geologic-time-scale', 'continental-drift'],
     simulations: [],
     views: [DEEPTIME],
     terms: ['body-fossil', 'trace-fossil'],
-    sources: [],
+    sources: ['nps-how-fossils-form', 'usgs-gip-rocks-layers', 'usgs-gip-fossil-succession', 'usgs-gip-fossils-and-rocks'],
   },
   {
     slug: 'relative-dating',
@@ -616,24 +627,35 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'In a pile of laundry that nobody has disturbed, the clothes at the bottom went in first. Rock layers work the same way: in undisturbed layers of sedimentary rock, the lowest layer is the oldest and each layer above is younger. This lets geologists put events in order, even when they do not know exactly how many years ago each happened.',
+          'In a pile of laundry that nobody has disturbed, the clothes at the bottom went in first. Sedimentary rock builds up the same way, particle by particle and bed by bed, so in a sequence of layers each bed is older than the one above it. This lets geologists put events in order even when they do not know how many years ago each happened.',
         ],
       },
       intermediate: {
         body: [
-          'Principles of relative dating: superposition (younger on top in undisturbed sequences), original horizontality (sediment is laid down roughly flat, so tilted layers were tilted later), cross-cutting relationships (a fault or intrusion is younger than the rocks it cuts), and faunal succession (fossil assemblages change in a consistent order, so distinctive fossils correlate layers between distant places). Gaps in the record (unconformities) mark times of erosion or no deposition.',
+          'Main principles of relative dating: superposition (the lowest bed is the oldest and the highest the youngest); original horizontality (sediment is first laid down nearly flat, so folded or steeply tilted layers were moved later by mountain building, faults or plate tectonics); cross-cutting relationships (an intrusion or fault is younger than the rocks it cuts); and fossil succession (the kinds of fossils change through time, so the same kinds of fossils in rocks from different places mean the rocks are the same age).',
+        ],
+      },
+      advanced: {
+        body: [
+          'Superposition also applies to other surface-deposited materials such as lava flows and volcanic ash beds. An erosional surface is younger than the rocks it erodes. Index fossils, which existed for a short, well-known time, let geologists date rocks closely and match layers between places.',
+          'Fossils can also reveal gaps: three microfossil species occur in a South Carolina rock core but only two in Virginia, showing that the record of the early part of the middle Eocene is missing in Virginia. Numeric ages from lava flows and dikes, combined with relative ages from fossils in the surrounding rocks, contribute to the geologic time scale.',
         ],
       },
     },
+    history: [
+      { text: 'In 1669 Nicolaus Steno made the first clear statement that layered rocks have histories, and recognised superposition and original horizontality.', source: 'nps-geologic-principles-superposition' },
+      { text: 'James Hutton showed that the basalt of Salisbury Crag, Edinburgh, had been intruded as hot magma into sedimentary rocks long after they were deposited, an example of cross-cutting relationships.', source: 'nps-geologic-principles-cross-cutting' },
+      { text: 'In the late 1700s and early 1800s William Smith, Georges Cuvier and Alexandre Brongniart found that rocks of the same age may contain the same fossils even when far apart.', source: 'usgs-gip-fossils-and-rocks' },
+    ],
     misconceptions: [
-      { claim: 'The bottom layer is always the oldest.', correction: 'Only in undisturbed sequences; folding can overturn layers and faults can push older rock over younger.' },
+      { claim: 'The bottom layer is always the oldest, whatever has happened to the rocks.', correction: 'Superposition describes layers as deposited. Layers that are folded or steeply tilted were moved after deposition, so geologists check for such disturbance and use cross-cutting features (faults, intrusions) too.' },
     ],
     prerequisites: ['sedimentary-rock'],
     related: ['fossils', 'geologic-time-scale'],
     simulations: [],
     views: [DEEPTIME],
     terms: ['law-of-superposition'],
-    sources: [],
+    sources: ['nps-geologic-principles-superposition', 'nps-geologic-principles-cross-cutting', 'usgs-gip-rocks-layers', 'usgs-gip-fossil-succession', 'usgs-gip-superposition-cross-cutting', 'usgs-gip-fossils-and-rocks'],
   },
   {
     slug: 'geologic-time-scale',

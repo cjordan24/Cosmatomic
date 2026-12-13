@@ -95,7 +95,7 @@ export default function FrontView() {
   const aria = `Weather front cross-section, system moving left to right. ${s.occluded ? 'The cold front has caught the warm front and the warm air is lifted off the ground.' : 'From left: cold air, the cold front, the warm sector, the warm front, then cool air.'} The observer is ${info.label.toLowerCase()}: ${info.weather}`;
 
   return (
-    <SimShell spec={spec} clock={clock} onReset={() => setT(0)} controls={controls} readouts={readouts} presets={presets}
+    <SimShell spec={spec} clock={clock} timeUnit="model s" onReset={() => setT(0)} controls={controls} readouts={readouts} presets={presets}
       stages={{ list: stages, current: stageIdx, onSelect: selectStage }} labels={{ value: labels, onChange: setLabels }} annotations={annotations}>
       <div className="sim-canvas-wrap">
         <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={aria}>

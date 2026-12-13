@@ -390,47 +390,50 @@ export const CONCEPTS: Concept[] = [
     aliases: ['thermal wind balance', 'thermal wind relation', 'vertical wind shear'],
     discipline: 'atmosphere',
     taxonomy: [...MOTION, 'global-circulation'],
-    summary: 'Where temperature changes across a region, the geostrophic wind must change with height; this is why westerlies strengthen upward into the jet streams.',
+    summary: 'Where temperature changes across a region, the geostrophic wind must change with height; that difference between two levels is the thermal wind.',
     levels: {
       foundational: {
         body: [
-          'Cold air is denser than warm air, so pressure falls off faster with height over cold regions than over warm ones. That means that even if surface pressure were the same everywhere, a pressure difference would build up aloft, with lower pressure over the cold side. The higher you go, the bigger that difference and the stronger the wind. Because the poles are colder than the tropics, winds high up blow strongly from the west.',
+          'Cold air is denser than warm air, so any given air pressure is found at a lower altitude over cold regions than over warm ones. The tropics are warmer than the poles, so at any fixed height the pressure is higher toward the tropics. That pressure difference pushes air toward the poles, and Earth’s rotation turns it to the right in the Northern Hemisphere, so in mid-latitudes the upper winds blow mostly from the west.',
+          'Where the temperature contrast is greatest, the winds aloft are strongest: jet streams follow the boundaries between hot and cold air, and they are strongest in winter, when those boundaries are sharpest.',
         ],
       },
       intermediate: {
         body: [
-          'The thermal wind is not a wind you can feel by itself; it is the difference between the geostrophic wind at two heights. It blows parallel to the lines of equal average temperature in the layer, with cold air on the left in the Northern Hemisphere (on the right in the Southern). Strong temperature contrasts, as across fronts and in winter, give strong vertical wind shear and fast jet streams.',
+          'The thermal wind is not really a wind; it is the difference between the geostrophic winds at two heights (the upper one minus the lower one). It blows parallel to the thickness lines of the layer, which mark its average temperature, with cold air on the left in the Northern Hemisphere; in the Southern Hemisphere the warm air is on the left. The closer together the thickness lines, the stronger the thermal wind.',
+          'If the geostrophic wind turns counterclockwise with height (backing), cold air is being carried in; if it turns clockwise (veering), warm air is being carried in.',
         ],
       },
       advanced: {
         body: [
-          'Combining geostrophic and hydrostatic balance gives the relation below. It is a diagnostic balance: given the temperature field it tells you the vertical shear, but it does not say what set up the temperature field or explain the meanders of the jet. It works poorly near the equator, where f → 0, and in strongly curved or rapidly changing flow.',
+          'Combining geostrophic balance, the hydrostatic equation and the ideal gas law gives the thermal wind equations below, written with pressure as the vertical coordinate. They hold where the geostrophic and hydrostatic approximations are valid, which is the case for large-scale flow in the free atmosphere.',
+          'Their power is that temperature measurements alone, which are relatively easy to make, give the change of the horizontal wind with height.',
         ],
       },
     },
     equations: [
       {
-        expr: '∂u_g/∂z ≈ −(g/(f·T))·∂T/∂y', name: 'Thermal wind (zonal component, height coordinates, simplified)',
+        expr: '∂u_g/∂ln p = (R/f)·(∂T/∂y)_p ;  ∂v_g/∂ln p = −(R/f)·(∂T/∂x)_p', name: 'Thermal wind equations (pressure coordinates)',
         variables: [
-          { symbol: 'u_g', meaning: 'west-to-east geostrophic wind', unit: 'm s⁻¹' },
-          { symbol: 'z', meaning: 'height', unit: 'm' },
-          { symbol: 'g', meaning: 'gravitational acceleration', unit: 'm s⁻²' },
-          { symbol: 'f', meaning: 'Coriolis parameter 2Ω sin φ', unit: 's⁻¹' },
-          { symbol: 'T', meaning: 'absolute temperature', unit: 'K' },
-          { symbol: 'y', meaning: 'northward distance', unit: 'm' },
+          { symbol: 'u_g, v_g', meaning: 'eastward and northward components of the geostrophic wind', unit: 'm s⁻¹' },
+          { symbol: 'p', meaning: 'pressure (vertical coordinate)', unit: 'Pa' },
+          { symbol: 'R', meaning: 'gas constant for air in the ideal gas law', unit: 'J kg⁻¹ K⁻¹' },
+          { symbol: 'f', meaning: 'Coriolis parameter', unit: 's⁻¹' },
+          { symbol: 'T', meaning: 'temperature', unit: 'K' },
+          { symbol: 'x, y', meaning: 'eastward and northward distance on a pressure surface', unit: 'm' },
         ],
-        validity: 'Geostrophic and hydrostatic balance; small relative temperature variations; mid-latitudes.',
+        validity: 'Geostrophic and hydrostatic approximations valid: large-scale flow in the free atmosphere.',
       },
     ],
     misconceptions: [
-      { claim: 'The thermal wind is a wind caused by heating, like a sea breeze.', correction: 'It is the change of the balanced wind with height that a horizontal temperature gradient requires; it is not a separate local breeze.' },
+      { claim: 'The thermal wind is a wind caused by heating, like a sea breeze.', correction: 'It is not really a wind: it is the difference between the geostrophic winds at two heights, set by the horizontal temperature gradient.' },
     ],
     prerequisites: ['geostrophic-wind', 'air-pressure'],
     related: ['jet-stream', 'weather-fronts', 'global-circulation-cells'],
     simulations: ['jet-stream'],
     views: [V.circulation],
     terms: ['geostrophic-balance'],
-    sources: [],
+    sources: ['psu-meteo300-thermal-wind', 'nws-glossary-thermal-wind', 'noaa-jetstream-constant-pressure', 'noaa-jetstream-jet-stream'],
   },
   {
     slug: 'atmospheric-convection',

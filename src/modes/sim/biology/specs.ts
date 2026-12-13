@@ -2,8 +2,8 @@ import type { SimulationSpec } from '@/shared/knowledge/schema';
 
 /**
  * Cell-biology simulations (Expansion T-C2). Source ids must exist in src/shared/sources/sources.ts.
- * Pending orchestrator merge (verified 2026-12-13, see research/expansion/reports/T-C2.md): kimball-bio-* ,
- * nickle-barrette-ng-dna-content, nigms-new-genetics-2010, nhgri-glossary-cell-division. Add them here once merged.
+ * The T-C2 sources (kimball-bio-*, nickle-barrette-ng-dna-content, nigms-new-genetics-2010,
+ * nhgri-glossary-cell-division) were merged in W4 (src/shared/knowledge/sources/w4-orchestrator.ts).
  */
 export const SPECS: SimulationSpec[] = [
   {
@@ -20,7 +20,7 @@ export const SPECS: SimulationSpec[] = [
     ],
     concepts: ['mitosis', 'cell-cycle'],
     keywords: ['prophase', 'metaphase', 'anaphase', 'telophase', 'cytokinesis', 'sister chromatids', 'centromere', 'spindle', 'cell division'],
-    sources: ['nigms-inside-the-cell'],
+    sources: ['nigms-inside-the-cell', 'nickle-barrette-ng-dna-content', 'nhgri-glossary-cell-division'],
     load: () => import('./MitosisView'),
   },
   {
@@ -37,7 +37,7 @@ export const SPECS: SimulationSpec[] = [
     ],
     concepts: ['meiosis', 'mitosis'],
     keywords: ['crossing over', 'chiasma', 'homologous chromosomes', 'bivalent', 'independent assortment', 'gametes', 'haploid', 'diploid', 'recombination'],
-    sources: ['nigms-inside-the-cell'],
+    sources: ['nigms-inside-the-cell', 'kimball-bio-meiosis', 'nickle-barrette-ng-dna-content', 'nhgri-glossary-cell-division'],
     load: () => import('./MeiosisView'),
   },
   {
@@ -60,7 +60,7 @@ export const SPECS: SimulationSpec[] = [
     ],
     concepts: ['cell-cycle', 'mitosis', 'dna-replication'],
     keywords: ['interphase', 'G1', 'S phase', 'G2', 'M phase', 'checkpoint', 'spindle checkpoint', 'DNA damage', 'cell division'],
-    sources: ['nigms-inside-the-cell'],
+    sources: ['nigms-inside-the-cell', 'kimball-bio-cell-cycle', 'nhgri-glossary-cell-division'],
     load: () => import('./CellCycleView'),
   },
   {
@@ -84,7 +84,7 @@ export const SPECS: SimulationSpec[] = [
     ],
     concepts: ['dna-replication', 'cell-cycle'],
     keywords: ['replication fork', 'helicase', 'primase', 'primer', 'DNA polymerase', 'leading strand', 'lagging strand', 'Okazaki fragment', 'ligase', 'origin of replication', 'semiconservative', 'Meselson Stahl'],
-    sources: [],
+    sources: ['kimball-bio-dna-replication', 'kimball-bio-meselson-stahl', 'nigms-new-genetics-2010', 'nhgri-glossary-cell-division'],
     load: () => import('./DnaReplicationView'),
   },
   {
@@ -105,7 +105,7 @@ export const SPECS: SimulationSpec[] = [
     ],
     concepts: ['cellular-respiration'],
     keywords: ['glycolysis', 'Krebs cycle', 'citric acid cycle', 'electron transport chain', 'ATP synthase', 'mitochondria', 'NADH', 'FADH2', 'pyruvate', 'acetyl-CoA', 'oxidative phosphorylation'],
-    sources: ['berg-biochemistry-2019', 'nigms-inside-the-cell'],
+    sources: ['berg-biochemistry-2019', 'nigms-inside-the-cell', 'kimball-bio-glycolysis', 'kimball-bio-respiration'],
     load: () => import('./RespirationView'),
   },
 ];

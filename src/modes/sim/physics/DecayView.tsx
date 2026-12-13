@@ -74,7 +74,7 @@ export default function DecayView() {
   const aria = `Decay at time ${t.toFixed(1)}: ${s.remaining} of ${n0} nuclei remain; ${expN.toFixed(0)} expected from the half-life of ${halfLife}.`;
 
   return (
-    <SimShell spec={spec} clock={clock} onReset={() => restart()} controls={controls} readouts={readouts} presets={presets}
+    <SimShell spec={spec} clock={clock} timeUnit="time units" onReset={() => restart()} controls={controls} readouts={readouts} presets={presets}
       annotations={[
         'No nucleus "knows" its age: each step, every remaining nucleus has the same chance to decay.',
         'After each half-life about half of the remaining nuclei are left, but the exact number varies from run to run.',

@@ -140,7 +140,7 @@ export default function PopulationView() {
   }
 
   return (
-    <SimShell spec={spec} clock={clock} onReset={() => restart(initial(mode))} controls={controls} readouts={readouts} presets={presets}
+    <SimShell spec={spec} clock={clock} timeUnit="time units" onReset={() => restart(initial(mode))} controls={controls} readouts={readouts} presets={presets}
       annotations={mode === 'logistic'
         ? ['Growth is fastest at N = K/2 and slows to zero as N approaches K.', 'The solid curve is integrated step by step; the dashed curve is the exact solution. They overlap if the method is accurate.', 'Changing r or K mid-run continues from the current N; the dashed exact curve then no longer applies.']
         : ['Predator peaks lag behind prey peaks.', 'Orbits are closed: the conserved quantity V stays constant, so the cycle neither grows nor decays.', 'Starting exactly at the equilibrium gives no oscillation at all.']}>

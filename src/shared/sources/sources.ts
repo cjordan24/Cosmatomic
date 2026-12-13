@@ -12,7 +12,7 @@
  * tests/science/sources.test.ts checks that every dataset manifest and every record citation maps to
  * an entry here.
  */
-import { KNOWLEDGE_SOURCES } from '@/shared/knowledge/sources';
+import { KNOWLEDGE_SOURCES, USED_FOR_EXTENSIONS } from '@/shared/knowledge/sources';
 
 export type SourceKind = 'journal-article' | 'book' | 'database' | 'standard' | 'software' | 'report';
 
@@ -1928,6 +1928,7 @@ export const SOURCES: Source[] = [
 
 // Expansion hook (T-INT): knowledge-layer sources (manifest D3), merged before the lookup map is built.
 SOURCES.push(...KNOWLEDGE_SOURCES);
+for (const s of SOURCES) if (USED_FOR_EXTENSIONS[s.id]) s.usedFor = [...(s.usedFor ?? []), ...USED_FOR_EXTENSIONS[s.id]];
 
 const BY_ID = new Map(SOURCES.map((s) => [s.id, s]));
 export const getSource = (id: string) => BY_ID.get(id);

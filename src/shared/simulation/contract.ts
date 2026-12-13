@@ -51,6 +51,8 @@ export interface SimShellProps {
   spec: SimulationSpec;
   /** omit for purely stage-driven (conceptual) demos */
   clock?: SimClock;
+  /** unit shown after the clock time (W4 contract change, proposed by T-C2/T-C4/T-C5); default 's' */
+  timeUnit?: string;
   onReset?: () => void;
   controls?: ControlDef[];
   readouts?: Readout[];

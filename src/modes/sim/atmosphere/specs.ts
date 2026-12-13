@@ -52,7 +52,7 @@ export const SPECS: SimulationSpec[] = [
     ],
     concepts: ['weather-fronts', 'air-masses', 'mid-latitude-cyclones'],
     keywords: ['cold front', 'warm front', 'occlusion', 'warm sector', 'stratus', 'cumulonimbus', 'frontal passage'],
-    sources: ['nws-glossary', 'nws-zhu-winds'],
+    sources: ['nws-glossary', 'nws-zhu-winds', 'noaa-jetstream-air-masses', 'noaa-jetstream-wxmaps'],
     load: () => import('./FrontView'),
   },
   {
@@ -107,7 +107,7 @@ export const SPECS: SimulationSpec[] = [
     ],
     concepts: ['jet-stream', 'thermal-wind', 'geostrophic-wind'],
     keywords: ['jet stream', 'thermal wind', 'polar jet', 'tropopause', 'westerlies', 'temperature gradient', 'thickness'],
-    sources: ['nws-zhu-winds', 'ussa-1976'],
+    sources: ['nws-zhu-winds', 'ussa-1976', 'noaa-jetstream-jet-stream'],
     load: () => import('./JetStreamView'),
   },
 ];

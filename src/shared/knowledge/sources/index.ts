@@ -8,7 +8,18 @@ import { SOURCES as physical } from './physical';
 import { SOURCES as biology } from './biology';
 import { SOURCES as earth } from './earth';
 import { SOURCES as applied } from './applied';
+import { SOURCES as w4BioCell } from './w4-bio-cell';
+import { SOURCES as w4BioEvo } from './w4-bio-evo';
+import { SOURCES as w4EarthChem } from './w4-earth-chem';
+import { SOURCES as w4Math } from './w4-math';
+import { SOURCES as w4Eng } from './w4-eng';
+import { SOURCES as w4Orch, USED_FOR_EXTENSIONS } from './w4-orchestrator';
+
+export { USED_FOR_EXTENSIONS };
 
 export type KnowledgeSource = Source & { verifiedOn: string };
 
-export const KNOWLEDGE_SOURCES: KnowledgeSource[] = [...physical, ...biology, ...earth, ...applied];
+export const KNOWLEDGE_SOURCES: KnowledgeSource[] = [
+  ...physical, ...biology, ...earth, ...applied,
+  ...w4Orch, ...w4BioCell, ...w4BioEvo, ...w4EarthChem, ...w4Math, ...w4Eng,
+];

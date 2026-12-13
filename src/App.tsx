@@ -27,7 +27,12 @@ const DarkMatterView = lazy(() => import('@/modes/cosmic/universe/DarkMatterView
 const GwView = lazy(() => import('@/modes/cosmic/universe/GwView'));
 const NotebookView = lazy(() => import('@/ui/NotebookView'));
 const ScaleView = lazy(() => import('@/modes/scale/ScaleView'));
-const RelationsView = lazy(() => import('@/modes/relations/RelationsView'));
+// Expansion W4: concepts and simulations join the relationship graph only when Relationships opens (user
+// decision 2026-12-13), so the knowledge chunk stays out of the main bundle. registerKnowledgeEntities is idempotent.
+const RelationsView = lazy(() => Promise.all([
+  import('@/modes/relations/RelationsView'),
+  import('@/shared/knowledge').then((k) => k.registerKnowledgeEntities()),
+]).then(([view]) => view));
 const WaveLab = lazy(() => import('@/modes/spectral/laboratory/WaveLab'));
 const SpectralAtlas = lazy(() => import('@/modes/spectral/atlas/SpectralAtlas'));
 const FieldsView = lazy(() => import('@/modes/spectral/fields/FieldsView'));

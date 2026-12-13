@@ -78,6 +78,7 @@ export default function CellCycleView() {
     <SimShell
       spec={SPEC}
       clock={clock}
+      timeUnit="s of animation"
       onReset={reset}
       labels={{ value: labels, onChange: setLabels }}
       controls={[

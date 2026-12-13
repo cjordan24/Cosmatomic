@@ -72,6 +72,25 @@ export default function ConceptPage({ slug, level: requested }: { slug: string; 
         {text.steps?.length ? <><h2>Step by step</h2><ol>{text.steps.map((s, i) => <li key={i}>{s}</li>)}</ol></> : null}
       </section>
 
+      {c.crossField?.length ? (
+        <section aria-labelledby="ix-cross" className="ix-cross">
+          <h2 id="ix-cross">In other fields</h2>
+          <p className="note">The same idea has its own page in another discipline. How it operates there, and how the two pages relate:</p>
+          {c.crossField.map((x) => {
+            const other = getConcept(x.concept);
+            return (
+              <div key={x.concept} className="ix-cross-item">
+                <h3>
+                  {DISCIPLINE_LABEL[x.discipline]}:{' '}
+                  {other ? <a href={conceptRoute(other.slug)}>{other.title}</a> : <span>{x.concept}</span>}
+                </h3>
+                {x.text.map((p, i) => <p key={i}>{p}</p>)}
+              </div>
+            );
+          })}
+        </section>
+      ) : null}
+
       <ConceptExtras c={c} />
 
       <div className="ix-grid">

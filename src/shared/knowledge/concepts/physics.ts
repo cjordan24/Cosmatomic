@@ -645,7 +645,18 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [{ label: 'Circuits', route: '#/engineering/machines?tab=circuits' }],
     terms: ['electric-current', 'voltage', 'resistance', 'conventional-current'],
-    sources: ['hyperphysics-ohm', 'ohm-1827'],
+    sources: ['hyperphysics-ohm', 'ohm-1827', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits'],
+    crossField: [
+      {
+        discipline: 'engineering',
+        concept: 'ohms-law-engineering',
+        text: [
+          'Physics asks why charge flows and when V = IR holds at all; the engineering page uses the same relation as a design tool — to find the current a load draws or to choose a resistor that limits current.',
+          'Engineers model each part as an ideal lumped element with its own law: resistor V = IR, ideal voltage source V = V₀, ideal current source I = I₀. They count current as positive flowing into an element’s + terminal, so the power v·i the element consumes is positive (MIT 6.002 calls this the associated variables discipline).',
+          'Real parts are then allowed for: a real battery has internal resistance r, so its terminal voltage is ε − Ir, and resistors are made to a stated tolerance — 5 % for a gold band, 10 % for silver.',
+        ],
+      },
+    ],
     keywords: ['amp', 'volt', 'ohm', 'power', 'electron flow', 'conventional current', 'resistor'],
   },
   {
@@ -691,7 +702,18 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [{ label: 'Circuits', route: '#/engineering/machines?tab=circuits' }],
     terms: ['series-circuit', 'parallel-circuit'],
-    sources: ['kirchhoff-1845'],
+    sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-6002-l3-thevenin'],
+    crossField: [
+      {
+        discipline: 'engineering',
+        concept: 'kirchhoff-circuit-laws',
+        text: [
+          'In engineering the same two rules are called KCL and KVL — Σi = 0 at every node, Σv = 0 round every loop — and are the starting point of systematic circuit analysis. MIT’s 6.002 course presents them as what Maxwell’s equations reduce to under the lumped matter discipline: no changing magnetic flux outside the circuit elements and no net charge building up inside them.',
+          'Instead of labelling a current in every branch, engineers usually use the node method: pick a ground node, take the other node voltages as the unknowns, write KCL at every node except ground, and solve the linear system G·e = S (conductance matrix times node voltages equals the sources). Each element’s voltage and current are labelled so that current enters the + terminal, which makes v·i the power the element consumes.',
+          'The engineering page focuses on this method; series and parallel combinations and the voltage divider have their own engineering pages.',
+        ],
+      },
+    ],
     keywords: ['node', 'loop', 'branch', 'voltage divider', 'nodal analysis'],
   },
   {
@@ -737,7 +759,17 @@ export const CONCEPTS: Concept[] = [
     simulations: ['rc-capacitor'],
     views: [{ label: 'Circuits', route: '#/engineering/machines?tab=circuits' }],
     terms: ['capacitor', 'time-constant'],
-    sources: ['hyperphysics-capacitor-discharge'],
+    sources: ['hyperphysics-capacitor-discharge', 'mit-6002-l12-rc', 'mit-6002-l3-thevenin'],
+    crossField: [
+      {
+        discipline: 'engineering',
+        concept: 'rc-time-constant',
+        text: [
+          'In engineering the RC time constant is a timing quantity. MIT’s 6.002 course introduces capacitors through a practical problem: the gate of a MOSFET behaves as a capacitor, so a chain of logic gates cannot switch instantly and each stage adds a delay set by RC charging.',
+          'Engineers treat the capacitor as an ideal lumped element, i = C·dv/dt, and replace the rest of the circuit by its Thévenin equivalent — one source behind one resistance. Every such circuit then obeys RC·dv_C/dt + v_C = v_I, with the general step response v_C = V_I + (V₀ − V_I)·e^(−t/RC) covering charging and discharging alike. The engineering page works from this form.',
+        ],
+      },
+    ],
     keywords: ['capacitance', 'farad', 'exponential', 'flash', 'filter'],
   },
   {

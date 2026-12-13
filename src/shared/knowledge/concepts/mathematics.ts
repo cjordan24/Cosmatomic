@@ -78,34 +78,34 @@ export const CONCEPTS: Concept[] = [
     aliases: ['integration', 'area under a curve', 'Riemann sum'],
     discipline: 'mathematics',
     taxonomy: ['mathematics', 'calculus', 'accumulation'],
-    summary: 'Adding up a quantity that changes continuously — for example, total distance from a changing speed — as the area under a curve.',
+    summary: 'Adding up a quantity that changes continuously — for example, the work done by a varying force — as the net area under a curve.',
     levels: {
       foundational: {
         body: [
-          'An integral adds up many tiny pieces to find a total. If you know how fast a tap fills a bath at every moment, the integral of that flow rate over time is the total amount of water in the bath.',
-          'On a graph, the integral is the area between the curve and the horizontal axis. Areas below the axis count as negative.',
+          'An integral adds up many thin pieces to find a total. To find the area under a curve, you can cover it with narrow rectangles and add their areas; using more, thinner rectangles gives a better estimate.',
+          'On a graph, the integral is the net area between the curve and the horizontal axis: areas above the axis count as positive and areas below it count as negative.',
         ],
       },
       intermediate: {
         body: [
-          'Split the interval [a, b] into n thin strips of width Δx, multiply the function’s height in each strip by Δx, and add the rectangles: this is a Riemann sum. As the strips get thinner the sum approaches a single value, the definite integral.',
-          'Because strips below the axis contribute negative terms, the integral is the net signed area: area above the axis minus area below it.',
+          'Split the interval [a, b] into n strips of width Δx = (b − a)/n, take the function’s height at a point in each strip, multiply by Δx, and add the rectangles: this sum is called a Riemann sum. Letting n go to infinity gives the exact value, the definite integral.',
+          'Some simple rules follow from the definition: swapping the limits a and b flips the sign, an integral from a to a is 0, and the integral of a constant c from a to b is c(b − a).',
         ],
       },
       advanced: {
         body: [
-          'The definite integral is the limit of Riemann sums (below), provided that limit exists; continuous functions on a closed interval are integrable. Numerical methods (rectangle, trapezoidal, Simpson rules) approximate the limit with a finite number of strips; the error shrinks as the strip width shrinks.',
-          'Physical uses: work is the integral of force over distance, charge is the integral of current over time, and probability is the integral of a probability density over a range.',
+          'For a function continuous on [a, b], the definite integral is defined as the limit of Riemann sums (below). Not every integral can be worked out exactly, so numerical rules (midpoint, trapezoid, Simpson’s) estimate it with a finite number of strips; their error bounds shrink as n grows (as 1/n² for midpoint and trapezoid, 1/n⁴ for Simpson’s).',
+          'Physical and statistical uses: the work done by a force F(x) moving an object from x = a to x = b is ∫ₐᵇ F(x) dx, and the probability that a continuous random variable lies between a and b is the integral of its probability density from a to b.',
         ],
       },
     },
     analogy: {
-      text: 'Counting coins dropped into a jar each second tells you the total in the jar.',
-      limits: 'Coins arrive in whole units; an integral handles a rate that varies smoothly and continuously.',
+      text: 'Estimating the area of an oddly shaped field by laying narrow strips of carpet across it and adding up the area of each strip.',
+      limits: 'Real strips have a finite width, so the total is only an estimate; the integral is the exact value reached as the strips become infinitely thin.',
     },
     examples: [
-      'Distance travelled = integral of speed over time.',
-      'Charge stored on a capacitor = integral of the charging current over time.',
+      'Work done by a varying force F(x) from x = a to x = b: W = ∫ₐᵇ F(x) dx.',
+      'Probability that a continuous random variable lies between a and b: P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx, where f is its probability density.',
     ],
     equations: [
       {
@@ -118,18 +118,18 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'Δx', meaning: 'strip width, (b − a)/n' },
           { symbol: 'xᵢ*', meaning: 'a sample point inside the i-th strip' },
         ],
-        validity: 'Holds when the limit exists; it does for any function continuous on [a, b].',
+        validity: 'Stated here for a function continuous on [a, b].',
       },
     ],
     misconceptions: [
-      { claim: 'An integral is always a positive area.', correction: 'It is a net signed area: parts of the curve below the axis subtract.' },
+      { claim: 'An integral is always a positive area.', correction: 'It is a net area: areas below the axis count as negative, so parts of the curve below the axis subtract.' },
     ],
     prerequisites: ['derivative'],
     related: ['fundamental-theorem-of-calculus', 'differential-equations'],
     simulations: [],
     views: [],
     terms: ['integral-term', 'riemann-sum', 'antiderivative'],
-    sources: [],
+    sources: ['lamar-definite-integral', 'lamar-area-problem', 'lamar-approximating-integrals', 'lamar-work', 'lamar-probability'],
     keywords: ['calculus', 'area', 'accumulate', 'sum', 'integrate'],
   },
   {
@@ -263,26 +263,26 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Exponential change means a quantity grows or shrinks by the same fraction in every equal time step. Money earning compound interest is an everyday example: each year the interest is added and then itself earns interest.',
-          'Growth: the amount keeps doubling every “doubling time.” Decay: the amount keeps halving every “half-life.” It never quite reaches zero.',
+          'Exponential change means a quantity is multiplied by the same factor in every equal time step. Money earning compound interest is an everyday example.',
+          'Growth: the amount keeps doubling every “doubling time.” Decay: the amount keeps halving every “half-life,” shrinking toward zero.',
         ],
       },
       intermediate: {
         body: [
-          'If the rate of change is proportional to the amount present (dy/dt = ky), the solution is y = y₀e^(kt). With k > 0 it grows; with k < 0 it decays.',
-          'Doubling time (growth) and half-life (decay) are both ln 2 / |k|, and they do not depend on how much you start with. Plotted on a logarithmic vertical axis, exponential change is a straight line.',
+          'If a quantity grows at a rate proportional to its current size, the solution is y = y₀e^(kt). With k > 0 it grows without bound; with k < 0 it decays toward zero.',
+          'Setting y = 2y₀ in y = y₀e^(kt) gives a doubling time T = ln 2 / k; the starting amount y₀ cancels, so T does not depend on how much you start with. For decay the half-life is ln 2 times the mean lifetime 1/λ, about 0.693/λ. A worked example that models carbon-14 decay as Q = Q₀e^(−0.000124t), t in years, gives a half-life of about 5,590 years.',
         ],
       },
       advanced: {
         body: [
-          'The model is valid only while the proportional rate holds. Real populations run out of resources (the logistic model adds a carrying capacity); radioactive decay is exponential only on average — individual decays are random and small samples fluctuate.',
-          'Rate constants are measured by fitting ln y against t: the slope is k. Capacitor discharge (time constant τ = RC), radioactive decay and drug clearance all follow this form.',
+          'The model holds only while the growth rate stays proportional to the amount. A population cannot grow forever without bound; the logistic equation P′ = r(1 − P/K)P adds a carrying capacity K, the maximum population an area can sustain.',
+          'Radioactive decay is a statistical process: when any given nucleus decays is unpredictable, yet many random decays give exponential decay. Integrating the decay law gives ln N = −λt + C, so a plot of ln N against time is a straight line of slope −λ.',
         ],
       },
     },
     analogy: {
       text: 'Folding a sheet of paper doubles its thickness with every fold.',
-      limits: 'Folding is in discrete steps and quickly becomes physically impossible; the exponential function is continuous and has no such limit in itself.',
+      limits: 'Folding happens in whole steps; the exponential function changes smoothly and continuously.',
     },
     equations: [
       {
@@ -307,7 +307,7 @@ export const CONCEPTS: Concept[] = [
     ],
     misconceptions: [
       { claim: 'After two half-lives everything has gone.', correction: 'After each half-life half of what remains is left: one quarter remains after two, one eighth after three.' },
-      { claim: 'Exponential growth can continue forever.', correction: 'Real systems hit limits (resources, space, supply), so growth slows; the logistic model describes this.' },
+      { claim: 'Exponential growth can continue forever.', correction: 'A real population cannot grow forever at the same rate; the logistic model levels off at a carrying capacity, the largest population an area can sustain.' },
     ],
     prerequisites: ['differential-equations'],
     related: ['rc-time-constant', 'probability-basics', 'radioactive-decay-and-half-life'],
@@ -317,7 +317,7 @@ export const CONCEPTS: Concept[] = [
       { label: 'Spacecraft power: RTG decline', route: '#/engineering/space?tab=power' },
     ],
     terms: ['doubling-time', 'half-life-math', 'natural-logarithm'],
-    sources: [],
+    sources: ['lamar-exp-log-applications', 'lamar-de-modeling', 'lamar-equilibrium-solutions', 'hyperphysics-half-life'],
     keywords: ['compound', 'exponential', 'logarithm', 'growth rate', 'decay constant'],
   },
   {
@@ -330,19 +330,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Some quantities need a direction as well as a size. “10 km/h” is a speed; “10 km/h towards the north” is a velocity, a vector. Quantities with only a size, like temperature or mass, are called scalars.',
-          'A vector is drawn as an arrow: its length shows the size and it points in the direction. Two pushes on a box combine like arrows placed tip to tail.',
+          'Some quantities need a direction as well as a size: to describe them you must give both a magnitude and a direction. These are vectors. Quantities that can be given by just a number are called scalars.',
+          'A vector is drawn as an arrow: its length shows the size and it points in the direction. To add two vectors graphically, start the second arrow at the end of the first; the sum runs from the start of the first to the end of the second.',
         ],
       },
       intermediate: {
         body: [
-          'In a plane, a vector can be written by its components ⟨x, y⟩ — how far it goes along each axis. Its magnitude (length) is √(x² + y²) by Pythagoras.',
-          'To add vectors, place the second one’s tail at the first one’s tip (triangle method), or start both at the same point and complete the parallelogram; the diagonal is the sum. In components, just add x to x and y to y. Multiplying by a scalar k stretches the vector by |k| and reverses it if k < 0. A unit vector has magnitude 1.',
+          'In a plane, a vector can be written by its components ⟨x, y⟩ — how far it goes along each axis. Its magnitude (length) is √(x² + y²).',
+          'To add vectors in components, add x to x and y to y; geometrically this is the triangle (or parallelogram) law. Multiplying by a number multiplies every component: it stretches or shrinks the arrow, and a negative number also makes it point the opposite way. A unit vector has magnitude 1.',
         ],
       },
       advanced: {
         body: [
-          'In three dimensions v = ⟨x, y, z⟩ with ‖v‖ = √(x² + y² + z²). The dot product u·v = ‖u‖‖v‖cos θ measures alignment (work = F·d); the cross product u×v is perpendicular to both (torque, magnetic force). Components depend on the chosen axes; the vector itself does not.',
+          'In three dimensions v = ⟨x, y, z⟩ with ‖v‖ = √(x² + y² + z²). The dot product u·v = u₁v₁ + u₂v₂ + u₃v₃ = ‖u‖‖v‖cos θ is zero for perpendicular vectors; one important use is calculating work.',
+          'The cross product u×v is perpendicular to both u and v, with magnitude ‖u‖‖v‖sin θ and direction given by the right-hand rule; it appears in torque and in the magnetic force on a moving charge. A vector carries only magnitude and direction, not the place where the quantity acts.',
         ],
       },
     },
@@ -373,7 +374,7 @@ export const CONCEPTS: Concept[] = [
       { label: 'N-body gravity sandbox', route: '#/cosmic/sandbox' },
     ],
     terms: ['vector-term', 'scalar-term', 'unit-vector'],
-    sources: [],
+    sources: ['hyperphysics-vectors', 'lamar-vectors-basics', 'lamar-vector-arithmetic', 'lamar-dot-product', 'lamar-cross-product', 'hyperphysics-scalar-product', 'hyperphysics-vector-product'],
     keywords: ['magnitude', 'direction', 'components', 'arrow', 'dot product', 'cross product'],
   },
   {
@@ -386,20 +387,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Probability measures how likely something is, on a scale from 0 (impossible) to 1 (certain). A fair coin landing heads has probability 1/2.',
-          'You cannot predict one coin toss, but over thousands of tosses the fraction of heads gets close to one half. That predictability of large numbers is what makes probability useful.',
+          'Probability measures how likely something is, as a number between 0 and 1; the probabilities of all the possible outcomes add up to 1. A fair coin lands heads with probability 0.5.',
+          'You cannot predict one coin toss, but the more times you toss a fair coin, the more likely it is that the fraction of heads is close to one half.',
         ],
       },
       intermediate: {
         body: [
-          'An experiment is a planned operation; each result is an outcome; the set of all outcomes is the sample space S; an event is any combination of outcomes. When outcomes are equally likely, P(A) = (outcomes in A)/(outcomes in S).',
-          'For mutually exclusive events, P(A or B) = P(A) + P(B). For independent events, P(A and B) = P(A)·P(B). The law of large numbers: as an experiment is repeated, the relative frequency of an event tends to approach its theoretical probability.',
+          'An experiment is a repeatable procedure; the set of all its possible outcomes is the sample space S; an event is a subset of the sample space. The probability of an event is the sum of the probabilities of its outcomes, so when all n(S) outcomes are equally likely, P(A) = n(A)/n(S).',
+          'For disjoint events (no outcomes in common), P(A or B) = P(A) + P(B), and P(not A) = 1 − P(A). Events are independent when knowing that one happened does not change the probability of the other; then P(A and B) = P(A)·P(B).',
         ],
       },
       advanced: {
         body: [
-          'Continuous quantities use a probability density p(x), with P(a ≤ X ≤ b) = ∫ₐᵇ p(x) dx and total integral 1. The law of large numbers does not say short runs “even out”: past independent outcomes do not change future probabilities (the gambler’s fallacy).',
-          'Probability is estimated from data by relative frequency, with uncertainty that shrinks roughly as 1/√n with sample size n.',
+          'The law of large numbers: for independent repeats with mean μ, the probability that the average of n results is within any small distance of μ goes to 1 as n grows. It is a statement about probability, not a guarantee: 1000 heads in 1000 fair tosses is possible, just very unlikely.',
+          'A continuous random variable has a probability density f(x) ≥ 0 with total integral 1, and P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx. In polling, the rule of thumb is that a sample of n people gives a margin of error of about ±1/√n.',
         ],
       },
     },
@@ -422,14 +423,14 @@ export const CONCEPTS: Concept[] = [
       },
     ],
     misconceptions: [
-      { claim: 'After five heads in a row, tails is “due”.', correction: 'For a fair coin each toss is independent; the probability of tails is still 1/2.' },
+      { claim: 'After five heads in a row, tails is “due”.', correction: 'Independent tosses do not affect each other: knowing the earlier results does not change the probability of the next one, so for a fair coin tails is still 1/2.' },
     ],
     prerequisites: [],
     related: ['mean-and-standard-deviation', 'central-limit-theorem', 'exponential-growth-decay'],
     simulations: ['radioactive-decay', 'natural-selection'],
     views: [],
     terms: ['sample-space', 'event-probability', 'law-of-large-numbers'],
-    sources: [],
+    sources: ['mit-1805-s22-probability-basics', 'mit-1805-s22-independence', 'mit-1805-s22-clt-lln', 'lamar-probability'],
     keywords: ['odds', 'random', 'chance', 'statistics'],
   },
   {
@@ -442,19 +443,19 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'The mean (average) is the total divided by the number of values. The standard deviation tells you how spread out the values are: small means they cluster close to the average, large means they are scattered.',
+          'The mean (average) is the sum of the values divided by the number of values. The standard deviation tells you how spread out the values are around the mean: small means they cluster close to it, large means they are scattered.',
           'Two classes can both average 70 % on a test; one where everyone scored 68–72 has a small standard deviation, one where scores ran from 40 to 100 has a large one.',
         ],
       },
       intermediate: {
         body: [
-          'The sample mean is x̄ = Σx / n. The sample variance is the sum of squared deviations from the mean divided by n − 1, and the standard deviation s is its square root. s is in the same units as the data.',
-          'Every scientific measurement repeated several times gives a spread of values; reporting the mean together with the standard deviation (or the standard error) shows how reliable the result is.',
+          'The sample mean is x̄ = Σx / n. The variance is the sum of squared distances from the mean divided by n − 1, roughly the average squared distance from the mean. The standard deviation s is its square root, which puts the spread back into the same units as the data.',
+          'The average of many measurements of the same quantity tends to be a better estimate than a single measurement, because the random errors of the individual measurements partly cancel.',
         ],
       },
       advanced: {
         body: [
-          'Dividing by n − 1 rather than n makes the sample variance an unbiased estimate of the population variance, because the deviations are measured from the sample’s own mean. The mean and standard deviation are sensitive to outliers; the median and interquartile range are robust alternatives.',
+          'The mean and standard deviation are not robust: extreme values in the tails of the data can distort both. The median (the middle value) and the interquartile range (75th percentile minus 25th percentile) are not thrown off in this way, so for data with extreme values the median is a better measure of the centre.',
         ],
       },
     },
@@ -477,7 +478,7 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'x̄', meaning: 'sample mean' },
           { symbol: 'n', meaning: 'sample size' },
         ],
-        validity: 'Describes spread for any data; interpreting it via the normal curve assumes roughly bell-shaped data.',
+        validity: 'Describes spread for any data, but extreme values in the tails can distort it.',
       },
     ],
     misconceptions: [
@@ -488,7 +489,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [],
     terms: ['standard-deviation', 'sample-mean', 'variance'],
-    sources: [],
+    sources: ['nist-ehandbook-location', 'nist-ehandbook-scale', 'mit-1805-s22-clt-lln'],
     keywords: ['statistics', 'average', 'spread', 'error', 'data'],
   },
   {
@@ -501,19 +502,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'If you take many samples and work out the average of each, those averages pile up in a bell shape around the true average — even if the original data were not bell-shaped.',
+          'If you take many samples and work out the average of each, those averages pile up in a bell shape (a normal distribution) around the true average — even if the original data were not bell-shaped.',
           'Bigger samples give averages that cluster more tightly. This is why averaging repeated measurements makes a result more precise.',
         ],
       },
       intermediate: {
         body: [
-          'The distribution of sample means is called the sampling distribution. As the sample size n increases, it approaches a normal distribution with the same mean as the population and a standard deviation σ/√n, called the standard error.',
-          'Quadrupling the sample size halves the standard error.',
+          'The distribution of sample means is called the sampling distribution. As the sample size n increases, it approaches a normal distribution centred on the population mean μ, and its standard deviation approaches σ/√n, called the standard error.',
+          'Because the standard error goes as 1/√n, quadrupling the sample size halves it. For a normal distribution about 68 %, 95 % and 99.7 % of values lie within 1, 2 and 3 standard deviations of the mean.',
         ],
       },
       advanced: {
         body: [
-          'The theorem needs independent samples from a population with finite variance; for strongly skewed populations a larger n is needed before the normal approximation is good. It does not remove systematic error (bias): averaging many readings from a miscalibrated instrument converges on the wrong value.',
+          'The theorem is about independent samples from the same distribution, and it applies whenever that distribution has a mean and a variance. Often n need not be very large, but lopsided (asymmetric) distributions need more terms before the average looks normal than symmetric ones do.',
+          'It does not remove systematic error: if the measuring device is defective or poorly calibrated, the average of many measurements is a highly accurate estimate of the wrong thing. That difference between the average and the true value is called bias, and it is reduced by calibration, not by more averaging.',
         ],
       },
     },
@@ -526,19 +528,19 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'σ', meaning: 'population standard deviation' },
           { symbol: 'n', meaning: 'sample size' },
         ],
-        validity: 'Independent samples; finite population variance.',
+        validity: 'Independent samples from one distribution that has a mean and a variance; σ/√n is approached as n becomes large.',
       },
     ],
     misconceptions: [
-      { claim: 'The CLT says the data themselves become normal with more samples.', correction: 'It is the distribution of the sample means that becomes normal; the data keep their own shape.' },
-      { claim: 'Averaging more readings fixes any measurement error.', correction: 'Averaging reduces random error only; systematic error stays.' },
+      { claim: 'The CLT says the data themselves become normal with more samples.', correction: 'It is the distribution of the sample means that becomes approximately normal, regardless of the distribution of the original data.' },
+      { claim: 'Averaging more readings fixes any measurement error.', correction: 'Averaging controls random error only; systematic error from a defective or poorly calibrated instrument stays.' },
     ],
     prerequisites: ['mean-and-standard-deviation', 'probability-basics'],
     related: [],
     simulations: [],
     views: [],
     terms: ['standard-error'],
-    sources: [],
+    sources: ['nist-ehandbook-normal', 'mit-1805-s22-clt-lln', 'nist-ehandbook-gauge-remedies', 'nist-ehandbook-bias'],
     keywords: ['normal distribution', 'bell curve', 'sampling', 'statistics'],
   },
   {

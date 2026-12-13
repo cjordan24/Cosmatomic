@@ -37,7 +37,7 @@ export function simulationDoc(s: SimulationSpec): LibDoc {
     id: `simulation:${s.slug}`, type: 'simulation', title: s.title, aliases: [], category: s.discipline,
     text: `${s.summary} Fidelity: ${s.fidelity}.`,
     keywords: [...(s.keywords ?? []), ...s.concepts.map((c) => c.replace(/-/g, ' ')), ...(s.equations?.length ? ['equation'] : []), 'simulation'],
-    route: simulationRoute(s), related: [...s.concepts],
+    route: simulationRoute(s), related: [...s.concepts], fidelity: s.fidelity,
   };
 }
 

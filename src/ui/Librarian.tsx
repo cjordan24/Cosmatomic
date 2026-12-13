@@ -115,11 +115,10 @@ export function isOpenShortcut(e: Pick<KeyboardEvent, 'key' | 'ctrlKey' | 'metaK
   return (e.ctrlKey || e.metaKey) && !e.altKey && !e.shiftKey && e.key.toLowerCase() === 'k';
 }
 
-/** Level / fidelity chips for a hit. Fidelity is read only if a future corpus puts it on the doc. */
+/** Level / fidelity chips for a hit. Simulation docs carry `fidelity` (LibDoc contract, W4). */
 export function chipsFor(hit: LibHit, level?: LibResult['level']): string[] {
   const chips: string[] = [];
-  const f = (hit.doc as LibDoc & { fidelity?: unknown }).fidelity;
-  if (typeof f === 'string' && f) chips.push(f);
+  if (hit.doc.fidelity) chips.push(hit.doc.fidelity);
   const lv = hit.doc.levels ?? [];
   if (level && lv.includes(level)) chips.push(level);
   else for (const l of lv) chips.push(l);

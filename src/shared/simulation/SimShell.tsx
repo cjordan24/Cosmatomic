@@ -78,7 +78,7 @@ function Control({ c }: { c: ControlDef }) {
   );
 }
 
-export function SimShell({ spec, clock, onReset, controls = [], readouts = [], presets = [], stages, labels, annotations = [], children }: SimShellProps) {
+export function SimShell({ spec, clock, timeUnit = 's', onReset, controls = [], readouts = [], presets = [], stages, labels, annotations = [], children }: SimShellProps) {
   const reset = () => { clock?.reset(); onReset?.(); };
   const stage = stages ? stages.list[stages.current] : undefined;
   const nStages = stages?.list.length ?? 0;
@@ -164,7 +164,7 @@ export function SimShell({ spec, clock, onReset, controls = [], readouts = [], p
               <select value={clock.speed} onChange={(e) => clock.setSpeed(Number(e.target.value))} aria-label="Playback speed">
                 {SIM_SPEEDS.map((s) => <option key={s} value={s}>{s}×</option>)}
               </select>
-              <span className="sim-time">t = {fmtTime(clock.t)} s</span>
+              <span className="sim-time">t = {fmtTime(clock.t)} {timeUnit}</span>
             </label>
           </div>
         )}
