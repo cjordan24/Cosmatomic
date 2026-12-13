@@ -68,7 +68,7 @@ test.describe('phone', () => {
     for (const t of ['light', 'wireless', 'internet', 'storage', 'compute']) {
       await page.goto(`/#/engineering/production?tab=${t}`);
       await page.locator('.stage-head h1').first().waitFor({ state: 'visible' });
-      const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      const over = Number(await page.evaluate('document.documentElement.scrollWidth - window.innerWidth'));
       expect(over, t).toBeLessThanOrEqual(1);
     }
   });
