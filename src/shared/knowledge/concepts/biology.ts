@@ -107,16 +107,16 @@ export const CONCEPTS: Concept[] = [
         'Ribosomes, about 20 nm across, can be resolved only with an electron microscope. They are classed by how fast they sediment in an ultracentrifuge, by their S value (sedimentation coefficient): 80S in the eukaryotic cytosol (60S + 40S subunits), 70S in bacteria and 55S in mitochondria. S values are not additive, which is why the subunits do not sum to the whole. Electron micrographs also show chromatin as nucleosome “beads on a string”, and chromosome-specific fluorescent stains show each chromosome occupying its own territory in the nucleus.',
       ] },
     },
-    analogy: { text: 'Organelles are departments of a factory: archive (nucleus), assembly lines (ribosomes, ER), shipping (Golgi), power plant (mitochondria), recycling (lysosomes).', limits: 'Organelles constantly exchange membrane and material, change number and shape, and are not fixed rooms; there is no central manager.' },
+    analogy: { text: 'Organelles are departments of a factory: archive (nucleus), assembly lines (ribosomes, ER), shipping (Golgi), power plant (mitochondria), recycling (lysosomes).', limits: 'Organelles are not sealed rooms: the Golgi receives new proteins and lipids from the ER and ships them on to their destinations.' },
     misconceptions: [
-      { claim: 'Plant cells do not have mitochondria because they have chloroplasts.', correction: 'Plant cells have both: chloroplasts make sugar, mitochondria break it down to make ATP.' },
+      { claim: 'Plant cells do not have mitochondria because they have chloroplasts.', correction: 'Plant cells have both: all contain mitochondria for aerobic respiration, and cells in green parts also have chloroplasts for photosynthesis.' },
     ],
     prerequisites: ['cell-types-prokaryote-eukaryote'],
     related: ['endosymbiotic-theory', 'cellular-respiration', 'photosynthesis', 'gene-expression-central-dogma'],
     simulations: [],
     views: [V.cells],
     terms: ['organelle', 'cell-nucleus', 'mitochondrion', 'chloroplast', 'ribosome'],
-    sources: ['seer-cell-structure', 'nigms-biobeat-organelles-2021', 'nhgri-glossary', 'nigms-glossary', 'kimball-bio-nucleus', 'kimball-bio-ribosomes', 'kimball-bio-endoplasmic-reticulum'],
+    sources: ['seer-cell-structure', 'nigms-biobeat-organelles-2021', 'nhgri-glossary', 'nigms-glossary', 'kimball-bio-nucleus', 'kimball-bio-ribosomes', 'kimball-bio-endoplasmic-reticulum', 'saps-misconceptions-biology'],
     keywords: ['golgi', 'endoplasmic reticulum', 'lysosome', 'vacuole', 'peroxisome', 'cell wall'],
   },
   {
@@ -140,7 +140,7 @@ export const CONCEPTS: Concept[] = [
       ] },
     },
     equations: [
-      { expr: 'A = 4πr²,  V = 4πr³/3,  A/V = 3/r', name: 'Sphere surface area, volume and ratio',
+      { expr: 'A ∝ r²,  V ∝ r³,  so A/V ∝ 1/r', name: 'Sphere: how surface area and volume scale with radius',
         variables: [{ symbol: 'A', meaning: 'surface area', unit: 'm²' }, { symbol: 'V', meaning: 'volume', unit: 'm³' }, { symbol: 'r', meaning: 'radius', unit: 'm' }],
         validity: 'Holds only for roughly spherical cells; elongated or donut-shaped cells have a higher surface area-to-volume ratio.' },
     ],
@@ -179,7 +179,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [V.cells],
     terms: ['endosymbiosis', 'mitochondrion', 'chloroplast'],
-    sources: ['kimball-bio-endosymbiosis', 'kimball-bio-respiration'],
+    sources: ['kimball-bio-endosymbiosis', 'kimball-bio-respiration', 'poole-gribaldo-2014-eukaryote-origins'],
   },
 
   // ═══════════════════════════ MEMBRANES AND TRANSPORT ═══════════════════════════
@@ -236,7 +236,8 @@ export const CONCEPTS: Concept[] = [
     },
     equations: [
       { expr: 'J = −D · dc/dx', name: 'Fick’s first law',
-        variables: [{ symbol: 'J', meaning: 'diffusive flux', unit: 'mol m⁻² s⁻¹' }, { symbol: 'D', meaning: 'diffusion coefficient', unit: 'm² s⁻¹' }, { symbol: 'c', meaning: 'concentration', unit: 'mol m⁻³' }, { symbol: 'x', meaning: 'position', unit: 'm' }] },
+        variables: [{ symbol: 'J', meaning: 'diffusive flux', unit: 'mol m⁻² s⁻¹' }, { symbol: 'D', meaning: 'diffusion coefficient', unit: 'm² s⁻¹' }, { symbol: 'c', meaning: 'concentration', unit: 'mol m⁻³' }, { symbol: 'x', meaning: 'position', unit: 'm' }],
+        validity: 'For a membrane of thickness x, Fick\'s law becomes flux = permeability × concentration difference, with permeability P = D/x.' },
       { expr: 'Π = c·R·T', name: 'van ’t Hoff osmotic pressure',
         variables: [{ symbol: 'Π', meaning: 'osmotic pressure', unit: 'Pa' }, { symbol: 'c', meaning: 'molar concentration of solute particles', unit: 'mol m⁻³' }, { symbol: 'R', meaning: 'molar gas constant', unit: 'J mol⁻¹ K⁻¹' }, { symbol: 'T', meaning: 'absolute temperature', unit: 'K' }],
         validity: 'Ideal dilute solutions with a membrane fully impermeable to the solute.' },
@@ -253,7 +254,7 @@ export const CONCEPTS: Concept[] = [
     terms: ['selective-permeability', 'facilitated-diffusion', 'tonicity'],
     sources: ['seer-cell-structure', 'fick-1855', 'van-t-hoff-1887', 'kimball-bio-membrane-transport',
       'mathbench-umd-diffusion-watching', 'mathbench-umd-fick-first-law', 'mathbench-umd-diffusion-summary',
-      'uw-chem452-osmotic-pressure'],
+      'uw-chem452-osmotic-pressure', 'jakubowski-simple-diffusion'],
     keywords: ['aquaporin', 'channel', 'carrier', 'hypotonic', 'hypertonic', 'isotonic', 'turgor', 'plasmolysis', 'lysis'],
   },
   {
@@ -299,7 +300,7 @@ export const CONCEPTS: Concept[] = [
     summary: 'Enzymes are (mostly protein) catalysts that lower activation energy at an active site; temperature, pH and inhibitors control their rate.',
     levels: {
       foundational: { body: [
-        'An enzyme is a protein that speeds up a chemical reaction without being used up. The molecule it acts on (its substrate) fits into a pocket called the active site.',
+        'An enzyme is a protein that speeds up a chemical reaction without being used up. The molecule it acts on (its substrate) fits into a pocket called the active site. Biological washing powder uses enzymes to break down food stains at low temperatures.',
         'Too much heat or the wrong acidity can disrupt the enzyme’s shape, so it works less well.',
       ] },
       intermediate: { body: [
@@ -325,7 +326,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [V.enzymes, V.proteins],
     terms: ['active-site', 'activation-energy-enzyme'],
-    sources: ['michaelis-menten-1913', 'kimball-bio-enzymes', 'uw-chem452-enzyme-kinetics'],
+    sources: ['michaelis-menten-1913', 'kimball-bio-enzymes', 'uw-chem452-enzyme-kinetics', 'sis-laundry-enzymes-2019'],
     keywords: ['catalyst', 'substrate', 'induced fit', 'denature', 'allosteric', 'cofactor', 'coenzyme'],
   },
   {
@@ -347,7 +348,7 @@ export const CONCEPTS: Concept[] = [
         'Oxidative phosphorylation (inner mitochondrial membrane): the electron transport chain uses those electrons to pump protons, and ATP synthase makes most of the ATP. Oxygen is the final electron acceptor, forming water.',
       ] },
       advanced: { body: [
-        'Most of the ATP comes from chemiosmosis, and only about 40% of glucose’s energy is trapped in ATP. The total ATP per glucose is not fixed: the proton gradient also powers transport into mitochondria and NADH is used in other reactions, so the yield varies and probably seldom exceeds 30.',
+        'Most of the ATP comes from chemiosmosis, and only about 40% of glucose’s energy is trapped in ATP. The total ATP per glucose is not fixed: the proton gradient also powers transport into mitochondria and NADH is used in other reactions, so the yield varies and probably seldom exceeds 30. Energy use can be measured as oxygen consumption and CO₂ production; their ratio, the respiratory quotient, varies with the fuel being used.',
       ] },
     },
     equations: [
@@ -367,7 +368,7 @@ export const CONCEPTS: Concept[] = [
     views: [V.photosynthesis, V.cells],
     terms: ['nadh', 'mitochondrion', 'atp-synthase'],
     sources: ['berg-biochemistry-2019', 'nasa-carbon-cycle-2011', 'kimball-bio-respiration', 'kimball-bio-glycolysis',
-      'kimball-bio-human-respiratory-system'],
+      'kimball-bio-human-respiratory-system', 'utmb-nutrition-respiratory-quotient'],
     keywords: ['ATP', 'mitochondria', 'aerobic', 'energy'],
   },
   {
@@ -480,24 +481,24 @@ export const CONCEPTS: Concept[] = [
     },
     equations: [
       { expr: 'C₆H₁₂O₆ + 2 NAD⁺ → 2 C₃H₄O₃ + 2 NADH + 2 H⁺', name: 'Glycolysis (carbon and electron balance)',
-        variables: [{ symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'NAD⁺', meaning: 'oxidised nicotinamide adenine dinucleotide (electron carrier)' }, { symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'reduced nicotinamide adenine dinucleotide' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }],
+        variables: [{ symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'NAD⁺', meaning: 'the form regenerated when NADH reduces pyruvic acid' }, { symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'the molecule that reduces pyruvic acid' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }],
         validity: 'Net reaction; the 2 ATP captured per glucose are not written in.' },
       { expr: 'C₃H₄O₃ + NADH + H⁺ → C₃H₆O₃ + NAD⁺', name: 'Lactic acid fermentation',
-        variables: [{ symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'reduced nicotinamide adenine dinucleotide' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }, { symbol: 'C₃H₆O₃', meaning: 'lactic acid' }, { symbol: 'NAD⁺', meaning: 'oxidised nicotinamide adenine dinucleotide' }],
+        variables: [{ symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'the molecule that reduces pyruvic acid' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }, { symbol: 'C₃H₆O₃', meaning: 'lactic acid' }, { symbol: 'NAD⁺', meaning: 'the form regenerated when NADH reduces pyruvic acid' }],
         validity: 'Per pyruvic acid; regenerates the NAD⁺ used in glycolysis.' },
       { expr: 'C₃H₄O₃ + NADH + H⁺ → CO₂ + C₂H₅OH + NAD⁺', name: 'Alcoholic fermentation',
-        variables: [{ symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'reduced nicotinamide adenine dinucleotide' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }, { symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'C₂H₅OH', meaning: 'ethanol' }, { symbol: 'NAD⁺', meaning: 'oxidised nicotinamide adenine dinucleotide' }],
+        variables: [{ symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'the molecule that reduces pyruvic acid' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }, { symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'C₂H₅OH', meaning: 'ethanol' }, { symbol: 'NAD⁺', meaning: 'the form regenerated when NADH reduces pyruvic acid' }],
         validity: 'Per pyruvic acid; net of the decarboxylation and reduction steps.' },
     ],
     misconceptions: [
-      { claim: 'Fermentation and anaerobic respiration are the same thing.', correction: 'Fermentation has no electron transport chain; anaerobic respiration does, with a non-oxygen final acceptor.' },
+      { claim: 'Fermentation and anaerobic respiration are the same thing.', correction: 'Fermentation makes ATP by substrate-level phosphorylation when no acceptor for respiration is available; anaerobic respiration uses acceptors such as nitrate instead of oxygen.' },
     ],
     prerequisites: ['glycolysis'],
     related: ['cellular-respiration'],
     simulations: [],
     views: [V.microbes],
     terms: ['nadh'],
-    sources: ['berg-biochemistry-2019', 'kimball-bio-glycolysis'],
+    sources: ['berg-biochemistry-2019', 'kimball-bio-glycolysis', 'ucla-microbescholar-fermentation'],
     keywords: ['yeast', 'lactate', 'ethanol', 'methanogen'],
   },
   {
@@ -525,7 +526,7 @@ export const CONCEPTS: Concept[] = [
     },
     equations: [
       { expr: '6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂', name: 'Net equation of oxygenic photosynthesis',
-        variables: [{ symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'H₂O', meaning: 'water' }, { symbol: 'C₆H₁₂O₆', meaning: 'a hexose sugar' }, { symbol: 'O₂', meaning: 'oxygen' }],
+        variables: [{ symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'H₂O', meaning: 'water' }, { symbol: 'C₆H₁₂O₆', meaning: 'glucose, a sugar' }, { symbol: 'O₂', meaning: 'oxygen' }],
         validity: 'Net stoichiometry; O₂ is released when water molecules are split in the light reactions.' },
       { expr: '6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 H₂O + 6 O₂', name: 'Overall equation with water on both sides',
         variables: [{ symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'H₂O', meaning: 'water' }, { symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'O₂', meaning: 'oxygen' }],
@@ -564,7 +565,7 @@ export const CONCEPTS: Concept[] = [
         'Some cells never leave G1 and enter a permanent, non-dividing stage called G0.',
       ] },
       advanced: { body: [
-        'Progress is gated by checkpoints driven by cyclin–Cdk complexes (see cell-cycle control).',
+        'Progress is gated by checkpoints driven by cyclin–Cdk complexes (see cell-cycle control). Phase durations vary considerably between kinds of cells, and even among genetically identical cells.',
           'Each Cdk is switched on only when it binds the right cyclin, a protein whose level rises and falls through the cycle. The active complex adds phosphate groups to proteins that control the cycle.',
           'Checkpoints stop the cycle when something is wrong. Damaged DNA halts the cell before S phase until it is repaired, and if the damage is too severe to repair, the cell destroys itself by apoptosis.',
       ] },
@@ -577,7 +578,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['cell-cycle', 'mitosis'],
     views: [V.cells],
     terms: ['interphase', 'chromosome', 'sister-chromatids'],
-    sources: ['nhgri-gg-cell-cycle', 'kimball-bio-cell-cycle', 'nickle-barrette-ng-dna-content', 'nih-stem-cell-basics'],
+    sources: ['nhgri-gg-cell-cycle', 'kimball-bio-cell-cycle', 'nickle-barrette-ng-dna-content', 'nih-stem-cell-basics', 'weber-2014-cell-cycle-phases'],
     keywords: ['G0', 'G1', 'S phase', 'G2', 'M phase'],
   },
   {
@@ -602,7 +603,7 @@ export const CONCEPTS: Concept[] = [
         'Cytokinesis: a belt of actin filaments tightens and pinches the cell in two (animal cells), or vesicles fuse into a cell plate where a new wall forms (plant cells).',
       ] },
       advanced: { body: [
-        'Correct segregation depends on bi-orientation: the spindle (M) checkpoint holds anaphase until each sister pair is attached to opposite poles. Prokaryotes do not use mitosis; they divide by binary fission.',
+        'Correct segregation depends on bi-orientation: the spindle (M) checkpoint holds anaphase until each sister pair is attached to opposite poles. Errors give aneuploid daughter cells. Prokaryotes do not use mitosis; they divide by binary fission.',
       ] },
     },
     analogy: { text: 'Like photocopying a recipe book and then dealing one full copy into each of two new kitchens.', limits: 'Copying happens in S phase before mitosis begins, and mitosis is a physical sorting of chromosomes by spindle fibres made of microtubules, not a reading process.' },
@@ -616,7 +617,7 @@ export const CONCEPTS: Concept[] = [
     views: [V.cells],
     terms: ['sister-chromatids', 'mitotic-spindle', 'cytokinesis', 'chromosome'],
     sources: ['nhgri-gg-mitosis', 'nhgri-gg-cell-cycle', 'kimball-bp-mitosis', 'umd-bsci223-prokaryotic-vs-eukaryotic',
-      'nickle-barrette-ng-dna-content', 'nih-stem-cell-basics'],
+      'nickle-barrette-ng-dna-content', 'nih-stem-cell-basics', 'kimball-bp-cell-cycle'],
     keywords: ['prophase', 'prometaphase', 'metaphase', 'anaphase', 'telophase', 'kinetochore', 'centromere', 'cleavage furrow', 'cell plate'],
   },
   {
@@ -639,7 +640,7 @@ export const CONCEPTS: Concept[] = [
         'Tumour suppressor genes such as RB and p53 behave as recessives: a cell loses the brake only when both copies fail. More than half of all human cancers carry p53 mutations and have no working p53 protein.',
       ] },
     },
-    openQuestions: ['How the many mutations in a given tumour interact to escape checkpoint control differs between cancers and is an active research area.'],
+    openQuestions: [],
     prerequisites: ['cell-cycle'],
     related: ['mitosis', 'dna-replication', 'cell-differentiation-stem-cells'],
     simulations: ['cell-cycle'],
@@ -775,7 +776,7 @@ export const CONCEPTS: Concept[] = [
         'DNA ligase stitches the Okazaki fragments together into a continuous lagging strand.',
       ] },
       advanced: { body: [
-        'A bacterial chromosome such as that of E. coli (4.7 million base pairs) is copied from a single origin at about 1000 nucleotides per second, in no more than 40 minutes. Eukaryotic chromosomes use thousands of origins at once; from a single origin, copying an average human chromosome would take about a month.',
+        'A bacterial chromosome such as that of E. coli (4.7 million base pairs) is copied from a single origin at about 1000 nucleotides per second, in no more than 40 minutes. Eukaryotic chromosomes use thousands of origins at once; from a single origin, copying an average human chromosome would take about a month. Fork speeds are measured by labelling newly made DNA for a set time and measuring the labelled stretches.',
       ] },
     },
     analogy: { text: 'Unzipping a zip and giving each half a new matching half.', limits: 'The two new strands are built in opposite directions and one in pieces; a zip has no such asymmetry.' },
@@ -788,7 +789,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['dna-replication'],
     views: [V.nucleic],
     terms: ['semiconservative-replication', 'dna-polymerase', 'okazaki-fragment', 'replication-fork'],
-    sources: ['nhgri-gg-dna-replication', 'nhgri-gg-double-helix', 'kimball-bp-dna-replication', 'mun-carr-meselson-stahl'],
+    sources: ['nhgri-gg-dna-replication', 'nhgri-gg-double-helix', 'kimball-bp-dna-replication', 'mun-carr-meselson-stahl', 'schwab-2011-dna-fiber'],
     keywords: ['helicase', 'primase', 'ligase', 'topoisomerase', 'leading strand', 'lagging strand', 'semiconservative'],
   },
   {
@@ -882,7 +883,7 @@ export const CONCEPTS: Concept[] = [
       ] },
     },
     equations: [
-      { expr: 'RF = (recombinant offspring ÷ total offspring) × 100%;   d ≈ RF (1% ≈ 1 cM)', name: 'Recombination frequency and map distance',
+      { expr: 'RF = (recombinant offspring ÷ total offspring) × 100%;   d read from RF in cM (C–Sh: 3.0% recombinants, 3.0 cM)', name: 'Recombination frequency and map distance',
         variables: [{ symbol: 'RF', meaning: 'recombination frequency between two loci', unit: '%' }, { symbol: 'recombinant offspring', meaning: 'test-cross offspring showing a non-parental allele combination' }, { symbol: 'total offspring', meaning: 'all test-cross offspring scored' }, { symbol: 'd', meaning: 'map distance between the loci', unit: 'cM' }],
         validity: 'Close loci only: undetected double crossovers make RF underestimate longer distances, and RF cannot exceed 50%.' },
     ],
@@ -948,6 +949,7 @@ export const CONCEPTS: Concept[] = [
       ] },
       advanced: { body: [
         'Drift occurs in all finite populations and is most noticeable in the smallest; ultimately an allele may come to make up 100 % of the gene pool or, just as likely, disappear from it.',
+        'In an idealised population of N diploid individuals, the next generation\'s 2N gene copies are a random binomial sample of the last. Heterozygotes are lost over time, and an allele eventually becomes fixed with probability equal to its current frequency. Real populations are summarised by an effective size Nₑ, the size of an ideal population with the same drift; an uneven sex ratio makes it smaller than the actual size.',
       ] },
     },
     misconceptions: [
@@ -958,7 +960,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['natural-selection'],
     views: [],
     terms: ['bottleneck-effect', 'founder-effect', 'allele-frequency'],
-    sources: ['nhgri-gg-genetic-drift', 'kimball-hardy-weinberg', 'mun-carr-bottleneck'],
+    sources: ['nhgri-gg-genetic-drift', 'kimball-hardy-weinberg', 'mun-carr-bottleneck', 'uconn-eeb348-genetic-drift'],
     keywords: ['effective population size', 'fixation', 'Wright–Fisher'],
   },
   {
@@ -1009,7 +1011,7 @@ export const CONCEPTS: Concept[] = [
         'Populations evolve, not individuals. Selection acts on phenotypes but changes allele frequencies, and it can only work on variation already present.',
       ] },
       advanced: { body: [
-        'Selection against a recessive phenotype with fitness w = 1 − s changes the dominant allele’s frequency in one generation by Δp = s·p₀q₀² / (1 − s·q₀²). Selection is measured by comparing individuals that survived with those that died, and by tracking traits across generations.',
+        'Selection against a recessive phenotype with fitness w = 1 − s changes the dominant allele’s frequency in one generation by Δp = s·p₀q₀² / (1 − s·q₀²). A rare recessive advantageous allele spreads slowly at first because it is mostly hidden in heterozygotes. Selection is measured by comparing individuals that survived with those that died, and by tracking traits across generations.',
       ] },
     },
     equations: [
@@ -1021,13 +1023,14 @@ export const CONCEPTS: Concept[] = [
     misconceptions: [
       { claim: 'Individuals evolve during their lifetimes.', correction: 'Evolution is a change in the genotypes of a population across generations, not a change within one individual.' },
       { claim: 'Organisms evolve on purpose, to meet a need.', correction: 'Selection can only sort variation that already exists; new alleles arise only by mutation.' },
+      { claim: 'Evolution is “just a theory”.', correction: 'In science a theory is a powerful explanation for a broad set of observations, strongly supported by many different lines of evidence.' },
     ],
     prerequisites: ['hardy-weinberg'],
     related: ['genetic-drift', 'sources-of-genetic-variation', 'evidence-for-evolution', 'speciation', 'species-interactions'],
     simulations: ['natural-selection'],
     views: [],
     terms: ['relative-fitness', 'allele-frequency'],
-    sources: ['nhgri-gg-evolution', 'kimball-evolution-adaptation', 'kimball-hardy-weinberg', 'kimball-bp-antibiotics'],
+    sources: ['nhgri-gg-evolution', 'kimball-evolution-adaptation', 'kimball-hardy-weinberg', 'kimball-bp-antibiotics', 'teshima-przeworski-2006-dominance', 'undsci-science-multiple-levels'],
     keywords: ['Darwin', 'Wallace', 'fitness', 'antibiotic resistance', 'adaptation'],
   },
   {
@@ -1038,7 +1041,7 @@ export const CONCEPTS: Concept[] = [
     summary: 'Fossils, shared embryonic stages, the geography of species and shared genes all point to common descent.',
     levels: {
       foundational: { body: [
-        'Many independent kinds of evidence show that living things share ancestors. Fossils record how life has changed through time. Islands have species found nowhere else. And different species share many of the same genes.',
+        'Many independent kinds of evidence show that living things share ancestors. Fossils record how life has changed through time. A human arm and a whale flipper are built from the same kinds of bones. Islands have species found nowhere else. And different species share many of the same genes.',
       ] },
       intermediate: { body: [
         'Fossils show how organisms have changed through time. Related groups share early embryonic features: vertebrate embryos all pass through a stage with a notochord, a tail and paired gill grooves, and closer relatives share such stages longer. Biogeography matches descent and dispersal: a single finch species reaching the Galápagos gave rise to the many species found only there. Molecular evidence: many genes are shared or related among species.',
@@ -1056,7 +1059,7 @@ export const CONCEPTS: Concept[] = [
     terms: ['homologous-structure'],
     sources: ['nhgri-gg-evolution', 'ncbi-genetic-codes', 'nps-radiometric-age-dating', 'nps-old-dog-in-the-sand-2022',
       'kimball-evolution-adaptation', 'usgs-gip-fossil-succession', 'kimball-speciation', 'kimball-bp-recapitulation',
-      'nhgri-comparative-genomics'],
+      'nhgri-comparative-genomics', 'tepapa-whale-movement'],
     keywords: ['fossils', 'biogeography', 'embryology', 'vestigial'],
   },
   {

@@ -79,7 +79,7 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Energy is the capacity for doing work: you must have energy to accomplish work. It comes in forms: kinetic energy (energy of motion), potential energy (stored energy, such as a raised weight) and thermal energy (heat).',
-          'Energy is never made or destroyed; it only changes form. Left alone, a swing slowly stops: its mechanical energy is not destroyed but dissipated as heat.',
+          'Energy is never made or destroyed; it only changes form. In a swinging pendulum, energy of height turns into energy of speed at the bottom and back again, while the total stays the same. Left alone, a swing slowly stops: its mechanical energy is not destroyed but dissipated as heat.',
         ],
       },
       intermediate: {
@@ -91,7 +91,7 @@ export const CONCEPTS: Concept[] = [
       advanced: {
         body: [
           'The total energy of an isolated system is constant. In thermodynamics this is the first law, ΔU = Q − W. In special relativity a body at rest has energy because it has mass (E = mc²), so mass is a form of energy.',
-          'Validity: the law is exact for an isolated system.',
+          'Validity: the law is exact for an isolated system. In general relativity energy conservation holds cleanly only in special cases; for an expanding universe, it depends on what you mean by energy. Measurement: heat is measured by calorimetry, from the temperature rise of water in a container.',
         ],
       },
     },
@@ -116,7 +116,7 @@ export const CONCEPTS: Concept[] = [
     terms: ['kinetic-energy', 'potential-energy', 'work-physics'],
     sources: ['hyperphysics-conservation', 'hyperphysics-work-energy-power', 'hyperphysics-kinetic-energy',
       'physinfo-energy-summary', 'physinfo-kinetic-energy-summary', 'physinfo-potential-energy-summary',
-      'physinfo-energy-conservation-summary', 'hyperphysics-first-law', 'physinfo-mass-energy', 'physinfo-entropy'],
+      'physinfo-energy-conservation-summary', 'hyperphysics-first-law', 'physinfo-mass-energy', 'physinfo-entropy', 'mtroyal-pendulum-energy-lesson', 'baez-weiss-energy-gr', 'hyperphysics-calorimetry'],
     keywords: ['kinetic', 'potential', 'work', 'power', 'joule'],
   },
   {
@@ -188,7 +188,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'G = 6.674 30 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2018), with an uncertainty of ± 0.000 15 × 10⁻¹¹. Planetary ephemerides list the product GM for each planet rather than its mass (e.g. GM⊕ = 3.986 004 × 10¹⁴ m³/s², JPL DE440).',
+          'G = 6.674 30 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2018), with an uncertainty of ± 0.000 15 × 10⁻¹¹. Planetary ephemerides list the product GM for each planet rather than its mass (e.g. GM⊕ = 3.986 004 × 10¹⁴ m³/s², JPL DE440). Validity: Newton\'s law is the limit of general relativity when fields are weak and speeds are small.',
           'General relativity replaces Newton’s theory as the most complete theory of gravitation; it predicted the bending of light, confirmed in 1919.',
           'Measurement: G was first measured by Cavendish with a torsion balance, from the slight twist of a suspended dumbbell.',
         ],
@@ -213,7 +213,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'N-body gravity sandbox', route: '#/cosmic/sandbox' }, { label: 'Dark matter or modified gravity', route: '#/cosmic/models' }],
     terms: ['gravitational-constant'],
     sources: ['moulton-1914', 'physinfo-gravitation-summary', 'hyperphysics-mass-weight', 'nasa-stargaze-gravity',
-      'nasa-stargaze-mass', 'jpl-astrodynamic-parameters', 'physinfo-general-relativity', 'hyperphysics-gravity'],
+      'nasa-stargaze-mass', 'jpl-astrodynamic-parameters', 'physinfo-general-relativity', 'hyperphysics-gravity', 'aarhus-fedorov-newtonian-limit'],
     keywords: ['weight', 'mass', 'inverse square', 'G'],
   },
 
@@ -282,7 +282,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Heat (energy moving because of a temperature difference) flows by itself only from hot things to cold things.',
+          'Heat (energy moving because of a temperature difference) flows by itself only from hot things to cold things. A hot object touching a cold one cools while the cold one warms; the reverse never happens on its own.',
           'A fridge can move heat from cold to hot, but only if work is done to drive that flow. Entropy is linked to how disordered a system is, and an isolated system moves toward higher entropy.',
         ],
       },
@@ -309,16 +309,17 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'Ω', meaning: 'number of microstates', unit: '1' }] },
     ],
     misconceptions: [
+      { claim: 'Living things break the second law by creating order.', correction: 'They are not isolated; their entropy can fall as long as the entropy of the rest of the universe rises by more.' },
       { claim: 'Entropy simply means disorder.', correction: '“Disorder” is only one of several descriptions of entropy. Entropy counts the microscopic states that correspond to a system’s macroscopic state.' },
     ],
-    openQuestions: [],
+    openQuestions: ['Explaining why the early universe had such low entropy, the source of the arrow of time, is often called a central problem in physics, though some doubt it needs explaining.'],
     prerequisites: ['conservation-of-energy'],
     related: ['ideal-gas-law', 'blackbody-radiation', 'heat-engine-efficiency'],
     simulations: [],
     views: [{ label: 'Heat engines (Carnot, Otto)', route: '#/engineering/machines?tab=engines' }],
     terms: ['entropy', 'heat'],
     sources: ['hyperphysics-second-law', 'carnot-1824', 'physinfo-entropy', 'hyperphysics-carnot-cycle', 'physinfo-engines',
-      'nist-codata-boltzmann'],
+      'nist-codata-boltzmann', 'nexus-physics-second-law', 'nexus-physics-bio-second-law', 'sep-time-thermo'],
     keywords: ['heat engine', 'refrigerator', 'Carnot', 'Clausius', 'Kelvin'],
   },
   {
@@ -564,7 +565,7 @@ export const CONCEPTS: Concept[] = [
     terms: ['electric-charge', 'elementary-charge', 'conductor-insulator'],
     sources: ['ellingson-2018-vol1', 'codata-2018', 'utexas-fitzpatrick-charge-history', 'utexas-fitzpatrick-coulomb',
       'utexas-fitzpatrick-dielectrics', 'hyperphysics-coulomb', 'nist-codata-epsilon0', 'kuphaldt-dc-ch1',
-      'hyperphysics-charge-carriers'],
+      'hyperphysics-charge-carriers', 'utexas-fitzpatrick-em-coulomb'],
     keywords: ['static', 'electron', 'proton', 'repel', 'attract', 'permittivity'],
   },
   {
@@ -645,9 +646,9 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'V', meaning: 'potential difference across the component', unit: 'V' },
         { symbol: 'I', meaning: 'current', unit: 'A' },
         { symbol: 'R', meaning: 'resistance', unit: 'Ω' }], validity: 'Ohmic materials, where the ratio of voltage to current is constant over a wide range of voltages.' },
-      { expr: 'P = V · I = I²R', name: 'Electrical power', variables: [
+      { expr: 'P = V · I', name: 'Electrical power', variables: [
         { symbol: 'P', meaning: 'power', unit: 'W' }, { symbol: 'V', meaning: 'potential difference across the component', unit: 'V' },
-        { symbol: 'I', meaning: 'current', unit: 'A' }, { symbol: 'R', meaning: 'resistance (I²R form: resistors only)', unit: 'Ω' }] },
+        { symbol: 'I', meaning: 'current', unit: 'A' }], validity: 'A resistor in a DC circuit; also for AC if V and I are rms values.' },
       { expr: 'R = ρ · L / A', name: 'Resistance of a uniform conductor', variables: [
         { symbol: 'ρ', meaning: 'resistivity', unit: 'Ω·m' }, { symbol: 'L', meaning: 'length', unit: 'm' }, { symbol: 'A', meaning: 'cross-sectional area', unit: 'm²' }] },
     ],
@@ -690,7 +691,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'In a series circuit components are connected one after another, so the same current passes through each. In a parallel circuit each component has its own branch, so each gets the full battery voltage.',
+          'In a series circuit components are connected one after another, so the same current passes through each. In a parallel circuit each component has its own branch, so each gets the full battery voltage. In a series circuit, if one part fails open, the total current drops to zero, so no other part gets current.',
           'Home sockets are wired in parallel, so each appliance gets the same voltage and can be used independently.',
         ],
       },
@@ -703,7 +704,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Kirchhoff’s current law is charge conservation; the voltage law follows from the electrostatic field being conservative.',
+          'Kirchhoff’s current law is charge conservation; the voltage law follows from the electrostatic field being conservative. Nodal analysis picks a reference node, writes the current law at every other node in terms of the unknown node voltages, and solves the resulting simultaneous equations.',
           'Validity: the rules as given are for steady (DC) circuits, where no charge builds up anywhere.',
         ],
       },
@@ -726,13 +727,13 @@ export const CONCEPTS: Concept[] = [
     sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-6002-l3-thevenin', 'mit-802-ch7-dc-circuits', 'hyperphysics-ohm',
       'hyperphysics-dc-series-parallel', 'hyperphysics-household-wiring', 'hyperphysics-batteries-bulbs',
       'utexas-fitzpatrick-kirchhoff', 'utexas-fitzpatrick-series-parallel', 'utexas-fitzpatrick-induction',
-      'kuphaldt-dc-ch10-network-analysis'],
+      'kuphaldt-dc-ch10-network-analysis', 'kuphaldt-lec-dc-ch5-series-parallel', 'uottawa-passive-sign-convention'],
     crossField: [
       {
         discipline: 'engineering',
         concept: 'kirchhoff-circuit-laws',
         text: [
-          'In engineering the same two rules are the current law and the voltage law, and they are main tools of circuit analysis.',
+          'In engineering the same two rules are the current law and the voltage law, and they are main tools of circuit analysis. Instead of a current in every branch, the node voltage method picks a reference node, takes the other node voltages as unknowns, writes KCL at each of them and solves the equations. Under the passive sign convention, current enters an element\'s + terminal, and its power is then p = +v·i.',
           'The engineering page focuses on this method; series and parallel combinations and the voltage divider have their own engineering pages.',
         ],
       },
@@ -762,7 +763,7 @@ export const CONCEPTS: Concept[] = [
       advanced: {
         body: [
           'Kirchhoff’s loop rule gives 0 = IR + q/C for discharge, so q(t) = Q₀e^(−t/RC). Charging an initially uncharged capacitor from a source V_s: V(t) = V_s(1 − e^(−t/RC)). Stored energy is ½CV².',
-          'Validity: a real capacitor can pass a small leakage current through its dielectric, which must be a good insulator to keep it small.',
+          'Validity: a real capacitor can pass a small leakage current through its dielectric, which must be a good insulator to keep it small. During discharge a plot of ln V against t is a straight line of slope −1/RC, so τ can be read from that slope.',
         ],
       },
     },
@@ -787,13 +788,13 @@ export const CONCEPTS: Concept[] = [
       'hyperphysics-capacitance', 'hyperphysics-parallel-plate', 'hyperphysics-dielectric', 'hyperphysics-capacitor-charging',
       'hyperphysics-capacitor-energy', 'utexas-fitzpatrick-rc-circuit', 'physics-info-rc-circuits',
       'kuphaldt-dc-ch13-capacitors', 'kuphaldt-dc-ch16-rc-lr-time-constants', 'fitzpatrick-316-capacitance',
-      'fitzpatrick-316-energy-stored-capacitors'],
+      'fitzpatrick-316-energy-stored-capacitors', 'rose-hulman-rc-lab'],
     crossField: [
       {
         discipline: 'engineering',
         concept: 'rc-time-constant',
         text: [
-          'In engineering the RC time constant is a timing quantity.',
+          'In engineering the RC time constant is a timing quantity. For a more complex circuit, the rest of the circuit can be replaced by its Thévenin equivalent — one voltage source behind one series resistance — and then treated as a simple RC circuit.',
           'The engineering page works from this form.',
         ],
       },
@@ -811,7 +812,7 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Direct current (DC) flows in one direction only, like the current from a battery. Alternating current (AC) keeps reversing direction, many times every second.',
-          'Power systems use AC because generators naturally produce it and transformers can easily step its voltage up or down.',
+          'Power systems use AC because generators naturally produce it and transformers can easily step its voltage up or down. Phones and tablets run on DC, so their chargers convert it to DC.',
         ],
       },
       intermediate: {
@@ -843,7 +844,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }],
     terms: ['rms-value', 'alternating-current', 'direct-current'],
     sources: ['hyperphysics-ac-power', 'utexas-fitzpatrick-circuits', 'hyperphysics-ac-resistor', 'kuphaldt-ac-ch1',
-      'hyperphysics-household-wiring', 'hyperphysics-ac-phase', 'physics-info-alternating-current'],
+      'hyperphysics-household-wiring', 'hyperphysics-ac-phase', 'physics-info-alternating-current', 'usafa-ece315-ac-to-dc'],
     keywords: ['mains', 'transformer', 'sine wave', 'power factor', 'rectifier'],
   },
   {
@@ -957,7 +958,7 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Move a magnet in and out of a coil of wire and a voltage (emf) is induced in the coil. This is electromagnetic induction.',
-          'Generators use it: turning a magnet past stationary coils produces AC voltage across the coils.',
+          'Generators use it: turning a magnet past stationary coils produces AC voltage across the coils. A bicycle can spin a small generator to light bulbs in the same way.',
         ],
       },
       intermediate: {
@@ -990,7 +991,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }],
     terms: ['magnetic-flux', 'emf'],
     sources: ['hyperphysics-faraday', 'faraday-1832', 'faraday-1852', 'utexas-fitzpatrick-faraday',
-      'utexas-fitzpatrick-induction', 'alkhalili-2015-faraday-induction', 'kuphaldt-ac-ch1', 'hyperphysics-transformer'],
+      'utexas-fitzpatrick-induction', 'alkhalili-2015-faraday-induction', 'kuphaldt-ac-ch1', 'hyperphysics-transformer', 'vuw-bicycle-generator'],
     keywords: ['generator', 'dynamo', 'transformer', 'flux', 'Lenz'],
   },
 
@@ -1065,7 +1066,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Δx·Δp ≥ ħ/2, where Δ denotes the standard deviation of repeated measurements on identically prepared systems. It follows from the non-commutation [x, p] = iħ.',
+          'Δx·Δp ≥ ħ/2, where Δ denotes the standard deviation of repeated measurements on identically prepared systems. It follows from the non-commutation [x, p] = iħ. Validity: exact within quantum mechanics.',
           'The energy–time relation is of a different character, because time is not an operator; it is usually stated for lifetimes and line widths.',
         ],
       },
@@ -1079,14 +1080,14 @@ export const CONCEPTS: Concept[] = [
     misconceptions: [
       { claim: 'The uncertainty comes from the measurement disturbing the particle.', correction: 'The principle is more basic than disturbance: position and momentum cannot both be fixed at the same time.' },
     ],
-    openQuestions: [],
+    openQuestions: ['What quantum theory\'s success tells us about the physical world (its interpretation) is still debated; the theory itself works very well.'],
     prerequisites: ['photoelectric-effect'],
     related: ['particle-in-a-box', 'quantum-tunnelling'],
     simulations: ['quantum-wells'],
     views: [{ label: 'Quantum laboratory', route: '#/atomic/quantum' }],
     terms: ['wavefunction'],
     sources: ['hyperphysics-uncertainty', 'lancaster-phys223-waves-particles', 'lancaster-phys223-uncertainty',
-      'lancaster-phys223-measurement', 'hyperphysics-momentum'],
+      'lancaster-phys223-measurement', 'hyperphysics-momentum', 'sep-qt-uncertainty', 'sep-qt-issues'],
     keywords: ['Heisenberg', 'quantum', 'momentum', 'position', 'wave packet'],
   },
   {

@@ -1,0 +1,753 @@
+{
+ "group": "W10-A",
+ "pages": [
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+   "status": "read",
+   "note": "no charger/rectifier text"
+  },
+  {
+   "url": "https://physics.info/energy-conservation/",
+   "status": "read",
+   "note": "no swing/pendulum example"
+  },
+  {
+   "url": "https://physics.info/energy-conservation/summary.shtml",
+   "status": "read",
+   "note": "no swing/pendulum example"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/pend.html",
+   "status": "read",
+   "note": "pendulum period only; no energy exchange"
+  },
+  {
+   "url": "https://www.astro.ucla.edu/~wright/cosmology_faq.html",
+   "status": "read",
+   "note": "nothing on energy conservation"
+  },
+  {
+   "url": "https://www.astro.ucla.edu/~wright/cosmo_02.htm",
+   "status": "read",
+   "note": "nothing on energy conservation"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb2.html",
+   "status": "read",
+   "note": "no series open-circuit statement"
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html",
+   "status": "read",
+   "note": "node voltage method rules: used"
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_16.html",
+   "status": "read",
+   "note": "Thevenin reduction for RC: used; general formula only as image"
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+   "status": "read",
+   "note": "series open failure: used"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/kepler.html",
+   "status": "read",
+   "note": "no vis-viva"
+  },
+  {
+   "url": "https://physics.info/thermo-second/",
+   "status": "read",
+   "note": "universe began ordered; no open-question statement"
+  },
+  {
+   "url": "https://physics.info/general-relativity/",
+   "status": "read",
+   "note": "no weak-field validity statement"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw.html",
+   "status": "read",
+   "note": "poses biological-order question only"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/entrop.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Therm/entrop.html",
+   "status": "read",
+   "note": "nothing for these sentences"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/bioentropy.html",
+   "status": "read",
+   "note": "order produced with energy from sun; no open-system/surroundings statement"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Biology/tree.html",
+   "status": "read",
+   "note": "same as bioentropy"
+  },
+  {
+   "url": "https://vrchemistry.chem.ox.ac.uk/entropy/page45.htm",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.compadre.org/nexusph/course/Biological_consequences_of_the_2nd_law_of_thermodynamics",
+   "status": "read",
+   "note": "biological systems not isolated: used"
+  },
+  {
+   "url": "https://www.compadre.org/nexusph/course/The_2nd_Law_of_Thermodynamics",
+   "status": "read",
+   "note": "hot object cools, cold warms: used"
+  },
+  {
+   "url": "https://math.ucr.edu/home/baez/physics/Relativity/GR/energy_gr.html",
+   "status": "read",
+   "note": "GR energy conservation only in special cases: used"
+  },
+  {
+   "url": "https://plato.stanford.edu/entries/time-thermo/",
+   "status": "read",
+   "note": "Past Hypothesis explanation debated: used"
+  },
+  {
+   "url": "https://plato.stanford.edu/entries/qt-issues/",
+   "status": "read",
+   "note": "no consensus on interpretation: used"
+  },
+  {
+   "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+   "status": "read",
+   "note": "uncertainty relations are theorems of QM formalism: used"
+  },
+  {
+   "url": "https://inst.eecs.berkeley.edu/~ee16a/fa19/lecture/mod2/nva.html",
+   "status": "failed",
+   "note": "login wall (CalNet)"
+  },
+  {
+   "url": "https://www.eg.bucknell.edu/~kozick/elec22502/nodevoltage.html",
+   "status": "read",
+   "note": "node-voltage steps; not needed (Kuphaldt used)"
+  },
+  {
+   "url": "https://modularphysics.mtroyal.ca/map/Classes/info/shm/pendulumEnergy/lesson.html",
+   "status": "read",
+   "note": "pendulum PE<->KE conversion: used"
+  },
+  {
+   "url": "https://www.physics.uci.edu/~demos/entries/5K40.83.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.physics.uci.edu/~demos/",
+   "status": "read",
+   "note": "index only"
+  },
+  {
+   "url": "https://demoweb.physics.ucla.edu/node/214",
+   "status": "failed",
+   "note": "503"
+  },
+  {
+   "url": "https://ecs.wgtn.ac.nz/technical/TeReoPhysics/CircuitsAndElectromagnetism/FaradaysLaw/",
+   "status": "read",
+   "note": "coil-magnet demo; no bicycle dynamo"
+  },
+  {
+   "url": "https://ecs.wgtn.ac.nz/technical/TeReoPhysics/CircuitsAndElectromagnetism/BicycleGenerator/",
+   "status": "read",
+   "note": "bicycle spins a generator: used"
+  },
+  {
+   "url": "https://ecs.wgtn.ac.nz/technical/TeReoPhysics/Energy/BicycleGenerator/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/gas-laws/",
+   "status": "read",
+   "note": "bicycle pump heating only; no hot-day tyre"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/idegas.html",
+   "status": "read",
+   "note": "flat tire gauge pressure only"
+  },
+  {
+   "url": "https://usafa-ece.github.io/ece315-book/block1/L10/ECE315_B1_L10_AC2DC_Reading_23Su.html",
+   "status": "read",
+   "note": "phone chargers convert AC to DC: used"
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+   "status": "read",
+   "note": "diodes; no charger statement"
+  },
+  {
+   "url": "https://www.physics.unlv.edu/~jeffery/astro/orbit/orbit_velocity_circular_escape.html",
+   "status": "read",
+   "note": "no vis-viva"
+  },
+  {
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Sorbit.htm",
+   "status": "read",
+   "note": "no vis-viva"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/orbv.html",
+   "status": "read",
+   "note": "formulas only as images"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Mechanics/orbitv.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://web.njit.edu/~gary/320/Lecture6.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://phys.libretexts.org/Courses/Prince_Georges_Community_College/General_Physics_I%3A_Classical_Mechanics/57%3A__Celestial_Mechanics/57.10%3A_The_Vis_Viva_Equation",
+   "status": "read",
+   "note": "vis viva derivation and a definition: used"
+  },
+  {
+   "url": "https://www.rose-hulman.edu/Class/phao/PH/JOW/Ph113%20Labs/Physics_lab_manual/chapter_4/rccirc/rccirc.html",
+   "status": "read",
+   "note": "ln V vs t straight line slope -1/RC: used"
+  },
+  {
+   "url": "https://site.uottawa.ca/mathasatool/01unit/06topic/keys.htm",
+   "status": "read",
+   "note": "passive sign convention p = +vi: used"
+  },
+  {
+   "url": "https://physics.info/circuits-rc/",
+   "status": "read",
+   "note": "charging/discharging from zero or Q0 only; no general V0 form or ideal-component statement"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node105.html",
+   "status": "read",
+   "note": "no general V0 form"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capdis.html",
+   "status": "read",
+   "note": "formulas as images"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capchg.html",
+   "status": "read",
+   "note": "no ideal-component statement"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/calor.html",
+   "status": "read",
+   "note": "calorimetry measures heat: used"
+  },
+  {
+   "url": "https://phys.au.dk/~fedorov/backup/GTR/07/note8.htm",
+   "status": "read",
+   "note": "Newtonian limit: weak fields, small velocities: used"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "usafa-ece315-ac-to-dc",
+   "title": "Lesson 10 – AC-to-DC Conversion — ECE 315",
+   "url": "https://usafa-ece.github.io/ece315-book/block1/L10/ECE315_B1_L10_AC2DC_Reading_23Su.html",
+   "kind": "book",
+   "authors": "US Air Force Academy, Department of Electrical and Computer Engineering",
+   "year": "n.d.",
+   "institution": "United States Air Force Academy",
+   "usedFor": [
+    "many devices need DC; battery devices such as cell phones and tablets use DC, and their chargers convert the outlet's 120 V rms AC into DC; half-wave rectifier and capacitor smoothing"
+   ]
+  },
+  {
+   "id": "mtroyal-pendulum-energy-lesson",
+   "title": "Lesson - Energy Conservation in Simple Harmonic Motion (Pendulum)",
+   "url": "https://modularphysics.mtroyal.ca/map/Classes/info/shm/pendulumEnergy/lesson.html",
+   "kind": "book",
+   "authors": "Mount Royal University, Modular Physics",
+   "year": "n.d.",
+   "institution": "Mount Royal University",
+   "usedFor": [
+    "an undamped simple pendulum keeps constant mechanical energy E = KE + PE; potential energy converts to kinetic and back; kinetic energy is maximum at the equilibrium position at the bottom of the swing"
+   ]
+  },
+  {
+   "id": "baez-weiss-energy-gr",
+   "title": "Is Energy Conserved in General Relativity?",
+   "url": "https://math.ucr.edu/home/baez/physics/Relativity/GR/energy_gr.html",
+   "kind": "book",
+   "authors": "Michael Weiss and John Baez",
+   "year": "2017",
+   "institution": "Physics FAQ, University of California, Riverside (math.ucr.edu)",
+   "usedFor": [
+    "energy conservation in GR holds in special cases (static, asymptotically flat spacetimes); in general it depends on what is meant by energy and conserved; expanding FRW cosmologies are neither, so redshifted radiation energy has no agreed accounting"
+   ]
+  },
+  {
+   "id": "hyperphysics-calorimetry",
+   "title": "Calorimetry",
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/calor.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "calorimetry measures the quantity of heat exchanged, using the temperature change of water in a container; used for food energy and specific heat"
+   ]
+  },
+  {
+   "id": "vuw-bicycle-generator",
+   "title": "Bicycle Generator | Pūngao Paihikar",
+   "url": "https://ecs.wgtn.ac.nz/technical/TeReoPhysics/CircuitsAndElectromagnetism/BicycleGenerator/",
+   "kind": "book",
+   "authors": "Te Reo Māori Physics Project",
+   "year": "n.d.",
+   "institution": "Victoria University of Wellington",
+   "usedFor": [
+    "a bicycle spins a generator that powers light bulbs; almost all commercial electricity production is based on spinning magnets in coils; drawing more current makes the generator harder to spin"
+   ]
+  },
+  {
+   "id": "sep-qt-uncertainty",
+   "title": "The Uncertainty Principle (Stanford Encyclopedia of Philosophy)",
+   "url": "https://plato.stanford.edu/entries/qt-uncertainty/",
+   "kind": "book",
+   "authors": "Jan Hilgevoord and Jos Uffink",
+   "year": "2016",
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "usedFor": [
+    "Kennard (1927) gave the first mathematically exact formulation, ΔP ΔQ ≥ ħ/2; Robertson generalised it; these inequalities are theorems of the quantum formalism, not statements of empirical fact"
+   ]
+  },
+  {
+   "id": "sep-qt-issues",
+   "title": "Philosophical Issues in Quantum Theory (Stanford Encyclopedia of Philosophy)",
+   "url": "https://plato.stanford.edu/entries/qt-issues/",
+   "kind": "book",
+   "authors": "Wayne Myrvold",
+   "year": "2022",
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "usedFor": [
+    "despite quantum theory's empirical success there is no consensus among physicists or philosophers on what it tells us about the physical world: the interpretation of quantum mechanics"
+   ]
+  },
+  {
+   "id": "sep-time-thermo",
+   "title": "Thermodynamic Asymmetry in Time (Stanford Encyclopedia of Philosophy)",
+   "url": "https://plato.stanford.edu/entries/time-thermo/",
+   "kind": "book",
+   "authors": "Craig Callender",
+   "year": "2026",
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "usedFor": [
+    "the Past Hypothesis posits a low-entropy early universe to explain the thermodynamic arrow of time; physicists often call explaining it a central problem, while some doubt it needs explanation"
+   ]
+  },
+  {
+   "id": "nexus-physics-bio-second-law",
+   "title": "Biological consequences of the 2nd law of thermodynamics - Nexus Wiki",
+   "url": "https://www.compadre.org/nexusph/course/Biological_consequences_of_the_2nd_law_of_thermodynamics",
+   "kind": "book",
+   "authors": "Joe Redish and Todd Cooke",
+   "year": "2016",
+   "institution": "NEXUS/Physics, University of Maryland (ComPADRE, AAPT)",
+   "usedFor": [
+    "the second law says an isolated system's entropy increases; biological systems are not isolated, so their entropy can decrease as long as the rest of the universe's entropy increases by more"
+   ]
+  },
+  {
+   "id": "nexus-physics-second-law",
+   "title": "The 2nd Law of Thermodynamics - Nexus Wiki",
+   "url": "https://www.compadre.org/nexusph/course/The_2nd_Law_of_Thermodynamics",
+   "kind": "book",
+   "authors": "Joe Redish",
+   "year": "n.d.",
+   "institution": "NEXUS/Physics, University of Maryland (ComPADRE, AAPT)",
+   "usedFor": [
+    "a hot object in contact with a cold one cools while the cold one warms; the reverse is never observed spontaneously (a refrigerator needs energy input)"
+   ]
+  },
+  {
+   "id": "pgcc-libretexts-vis-viva",
+   "title": "57.10: The Vis Viva Equation - Physics LibreTexts",
+   "url": "https://phys.libretexts.org/Courses/Prince_Georges_Community_College/General_Physics_I%3A_Classical_Mechanics/57%3A__Celestial_Mechanics/57.10%3A_The_Vis_Viva_Equation",
+   "kind": "book",
+   "authors": "Prince George's Community College / LibreTexts",
+   "year": "2024",
+   "institution": "Prince George's Community College (LibreTexts)",
+   "usedFor": [
+    "from E = −GMm/2a and energy conservation, v = √(GM(2/r − 1/a)), the vis viva equation; a is the radius (circle), the semi-major axis (ellipse), minus the semi-major axis (hyperbola), infinite (parabola)"
+   ]
+  },
+  {
+   "id": "uottawa-passive-sign-convention",
+   "title": "Key Terms: Power & Energy (Math as a Tool)",
+   "url": "https://site.uottawa.ca/mathasatool/01unit/06topic/keys.htm",
+   "kind": "book",
+   "authors": "University of Ottawa, Faculty of Engineering and Faculty of Education",
+   "year": "2004",
+   "institution": "University of Ottawa",
+   "usedFor": [
+    "passive sign convention: current enters the element's positive terminal and p = +vi; if it enters the negative terminal, p = −vi; power is the rate of expending or absorbing energy"
+   ]
+  },
+  {
+   "id": "rose-hulman-rc-lab",
+   "title": "RC Circuits (Ph113 Physics lab manual, chapter 4)",
+   "url": "https://www.rose-hulman.edu/Class/phao/PH/JOW/Ph113%20Labs/Physics_lab_manual/chapter_4/rccirc/rccirc.html",
+   "kind": "book",
+   "authors": "Rose-Hulman Institute of Technology, Physics and Optical Engineering",
+   "year": "n.d.",
+   "institution": "Rose-Hulman Institute of Technology",
+   "usedFor": [
+    "in charging or discharging the current goes as exp(−t/RC), so ln of the voltage against time is a straight line of slope −1/RC; RC found from the fitted slope"
+   ]
+  },
+  {
+   "id": "aarhus-fedorov-newtonian-limit",
+   "title": "Newtonian limit: slow motion in weak fields",
+   "url": "https://phys.au.dk/~fedorov/backup/GTR/07/note8.htm",
+   "kind": "book",
+   "authors": "Dmitri Fedorov",
+   "year": "n.d.",
+   "institution": "Aarhus University, Department of Physics and Astronomy",
+   "usedFor": [
+    "in the limit where all fields are weak and all velocities small, Einstein's equation becomes the Poisson equation, equivalent to Newtonian gravitation with κ = 8πG/c⁴"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "alternating-and-direct-current",
+   "add_sources": [
+    "usafa-ece315-ac-to-dc"
+   ],
+   "remove_sources": [],
+   "note": "USAFA ECE course reading states phone/tablet chargers convert outlet AC to DC; laptops replaced by tablets."
+  },
+  {
+   "slug": "conservation-of-energy",
+   "add_sources": [
+    "mtroyal-pendulum-energy-lesson",
+    "baez-weiss-energy-gr",
+    "hyperphysics-calorimetry"
+   ],
+   "remove_sources": [],
+   "note": "Pendulum lesson replaces swing; Physics FAQ backs GR energy subtlety; calorimetry page backs heat measurement only."
+  },
+  {
+   "slug": "faradays-law-of-induction",
+   "add_sources": [
+    "vuw-bicycle-generator"
+   ],
+   "remove_sources": [],
+   "note": "Victoria Univ. Wellington demo: bicycle spins a generator; 'dynamo' wording softened."
+  },
+  {
+   "slug": "heisenberg-uncertainty-principle",
+   "add_sources": [
+    "sep-qt-uncertainty",
+    "sep-qt-issues"
+   ],
+   "remove_sources": [],
+   "note": "SEP entries: uncertainty relations are theorems of the QM formalism; no consensus on interpretation."
+  },
+  {
+   "slug": "ideal-gas-law",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "No readable reputable non-Q&A page with hot-day tyre example; stays dropped."
+  },
+  {
+   "slug": "kirchhoffs-circuit-rules",
+   "add_sources": [
+    "kuphaldt-lec-dc-ch5-series-parallel",
+    "uottawa-passive-sign-convention"
+   ],
+   "remove_sources": [],
+   "note": "Kuphaldt DC_5/DC_10 back series open and node method (no G·e=S); uOttawa backs sign convention; MIT lumped-matter lines stay dropped."
+  },
+  {
+   "slug": "newtons-laws-of-motion",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "No readable page for measurement methods; stays dropped."
+  },
+  {
+   "slug": "orbital-and-escape-velocity",
+   "add_sources": [
+    "pgcc-libretexts-vis-viva"
+   ],
+   "remove_sources": [],
+   "note": "PGCC LibreTexts page states vis viva equation and defines a; replaces unreadable Moulton scan."
+  },
+  {
+   "slug": "photoelectric-effect",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "Multiphoton sources only PDFs/arXiv; stays dropped."
+  },
+  {
+   "slug": "quantum-tunnelling",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "No page for analogy limit; stays dropped."
+  },
+  {
+   "slug": "rc-circuit-time-constant",
+   "add_sources": [
+    "rose-hulman-rc-lab"
+   ],
+   "remove_sources": [],
+   "note": "Rose-Hulman lab backs ln V plot; Kuphaldt DC_16 backs Thevenin reduction; MIT-only items stay dropped."
+  },
+  {
+   "slug": "second-law-of-thermodynamics",
+   "add_sources": [
+    "nexus-physics-second-law",
+    "nexus-physics-bio-second-law",
+    "sep-time-thermo"
+   ],
+   "remove_sources": [],
+   "note": "NEXUS/Physics backs hot-cold and biological entropy; SEP backs Past Hypothesis debate (reworded)."
+  },
+  {
+   "slug": "universal-gravitation",
+   "add_sources": [
+    "aarhus-fedorov-newtonian-limit"
+   ],
+   "remove_sources": [],
+   "note": "Aarhus GR notes: Newtonian theory is the weak-field, slow-motion limit."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "alternating-and-direct-current#5",
+   "v": "FIX",
+   "new": "Phones and tablets run on DC, so their chargers convert it to DC.",
+   "src": "usafa-ece315-ac-to-dc",
+   "quote": "anything that runs off of battery power, such as cell phones or tablets, uses DC power. When we charge these devices, the charger converts an outlet’s",
+   "why": "Page names phones and tablets, not laptops."
+  },
+  {
+   "sid": "conservation-of-energy#6",
+   "v": "FIX",
+   "new": "In a swinging pendulum, energy of height turns into energy of speed at the bottom and back again, while the total stays the same.",
+   "src": "mtroyal-pendulum-energy-lesson",
+   "quote": "observe how there is an ongoing conversion of potential into kinetic energy or vice versa during the motion such that the sum of the two energies remains constant.",
+   "why": "Page uses a pendulum, not a playground swing."
+  },
+  {
+   "sid": "conservation-of-energy#16",
+   "v": "FIX",
+   "new": "In general relativity energy conservation holds cleanly only in special cases; for an expanding universe, it depends on what you mean by energy.",
+   "src": "baez-weiss-energy-gr",
+   "quote": "In special cases, yes. In general, it depends on what you mean by \"energy\", and what you mean by \"conserved\".",
+   "why": "Page frames it as depending on definitions, not a missing unique total."
+  },
+  {
+   "sid": "conservation-of-energy#17",
+   "v": "FIX",
+   "new": "Measurement: heat is measured by calorimetry, from the temperature rise of water in a container.",
+   "src": "hyperphysics-calorimetry",
+   "quote": "Calorimetry is the measurement of the quantity of heat exchanged.",
+   "why": "Dynamometers and electrical metering not on a readable page."
+  },
+  {
+   "sid": "faradays-law-of-induction#5",
+   "v": "FIX",
+   "new": "A bicycle can spin a small generator to light bulbs in the same way.",
+   "src": "vuw-bicycle-generator",
+   "quote": "A bicycle is used to spin a generator and power light bulbs.",
+   "why": "Page shows a bicycle-driven generator, not a bike dynamo."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#11",
+   "v": "SUPPORTED",
+   "src": "sep-qt-uncertainty",
+   "quote": "The inequalities discussed here are not statements of empirical fact, but theorems of the quantum mechanical formalism."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#19",
+   "v": "FIX",
+   "new": "What quantum theory's success tells us about the physical world (its interpretation) is still debated; the theory itself works very well.",
+   "src": "sep-qt-issues",
+   "quote": "there is no consensus among physicists or philosophers of physics on the question of what, if anything, the empirical success of quantum theory is telling us about the physical world",
+   "why": "Page speaks of interpretation generally, not measurement specifically."
+  },
+  {
+   "sid": "ideal-gas-law#6",
+   "v": "DROP",
+   "why": "Hot-day tyre example only on Q&A sites, blogs or vendors; physics.info and HyperPhysics mention tyres only for pumps and gauge pressure."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#4",
+   "v": "FIX",
+   "new": "In a series circuit, if one part fails open, the total current drops to zero, so no other part gets current.",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "With R2 at infinite resistance and total resistance being the sum of all individual resistances in a series circuit, the total current decreases to zero.",
+   "why": "Page uses a failed-open resistor, not a bulb string."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#14",
+   "v": "FIX",
+   "new": "Nodal analysis picks a reference node, writes the current law at every other node in terms of the unknown node voltages, and solves the resulting simultaneous equations.",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "Select a reference node(E0) Assign unknown voltages (E1)(E2) ... (EN)to remaining nodes. Write a KCL equation for each node 1,2, ... N.",
+   "why": "G·e = S matrix form only in unreadable MIT PDF."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#16",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 PDF); lumped matter discipline found only in PDFs, Wikipedia and personal notes."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#17",
+   "v": "DROP",
+   "why": "Depends on #16; Maxwell-to-KVL/KCL reduction only in unreadable MIT PDFs."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#30",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 PDF); no readable MIT or other reputable page states it."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#31",
+   "v": "FIX",
+   "new": "Instead of a current in every branch, the node voltage method picks a reference node, takes the other node voltages as unknowns, writes KCL at each of them and solves the equations.",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "Select a reference node(E0) Assign unknown voltages (E1)(E2) ... (EN)to remaining nodes. Write a KCL equation for each node 1,2, ... N.",
+   "why": "Matrix form G·e = S and 'engineers usually' not on page."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#32",
+   "v": "FIX",
+   "new": "Under the passive sign convention, current enters an element's + terminal, and its power is then p = +v·i.",
+   "src": "uottawa-passive-sign-convention",
+   "quote": "Passive sign convention is satisfied when the current enters through the positive terminal of an element and p = +vi",
+   "why": "Page gives p = +vi but does not say 'consumed'."
+  },
+  {
+   "sid": "newtons-laws-of-motion#22",
+   "v": "DROP",
+   "why": "No readable reputable page found naming load cells, accelerometers, timing gates or video tracking for force/acceleration measurement."
+  },
+  {
+   "sid": "orbital-and-escape-velocity#12",
+   "v": "SUPPORTED",
+   "src": "pgcc-libretexts-vis-viva",
+   "quote": "we find \\[v=\\sqrt{G M\\left(\\frac{2}{r}-\\frac{1}{a}\\right)}\\] This result is known as the vis viva equation"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#22",
+   "v": "SUPPORTED",
+   "src": "pgcc-libretexts-vis-viva",
+   "quote": "we find \\[v=\\sqrt{G M\\left(\\frac{2}{r}-\\frac{1}{a}\\right)}\\] This result is known as the vis viva equation"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#23",
+   "v": "SUPPORTED",
+   "src": "pgcc-libretexts-vis-viva",
+   "quote": "the semi-major axis for an elliptical orbit"
+  },
+  {
+   "sid": "photoelectric-effect#14",
+   "v": "DROP",
+   "why": "Multiphoton photoemission found only in PDFs and arXiv papers; no readable reputable page."
+  },
+  {
+   "sid": "quantum-tunnelling#11",
+   "v": "DROP",
+   "why": "No readable page states the particle is never caught inside the barrier with negative kinetic energy."
+  },
+  {
+   "sid": "rc-circuit-time-constant#4",
+   "v": "DROP",
+   "why": "Gate-capacitance delay only in lecture PDFs (MIT 6.002, Penn, Georgia Tech); no readable page."
+  },
+  {
+   "sid": "rc-circuit-time-constant#14",
+   "v": "FIX",
+   "new": "During discharge a plot of ln V against t is a straight line of slope −1/RC, so τ can be read from that slope.",
+   "src": "rose-hulman-rc-lab",
+   "quote": "So if you examine the natural log of the voltage vs time, it should be a straight line of slope -1/RC.",
+   "why": "V₀/e reading method not on this page."
+  },
+  {
+   "sid": "rc-circuit-time-constant#20",
+   "v": "DROP",
+   "why": "No readable page states an ideal-components / constant R and C condition for the equation."
+  },
+  {
+   "sid": "rc-circuit-time-constant#27",
+   "v": "DROP",
+   "why": "General form from V₀ only in unreadable MIT PDF; Kuphaldt's universal formula is an image."
+  },
+  {
+   "sid": "rc-circuit-time-constant#32",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 PDF); gate-delay pages found are PDFs."
+  },
+  {
+   "sid": "rc-circuit-time-constant#33",
+   "v": "FIX",
+   "new": "For a more complex circuit, the rest of the circuit can be replaced by its Thévenin equivalent — one voltage source behind one series resistance — and then treated as a simple RC circuit.",
+   "src": "kuphaldt-dc-ch16-rc-lr-time-constants",
+   "quote": "Thevenin's Theorem tells us that we can reduce any linear circuit to an equivalent of one voltage source, one series resistance, and a load component",
+   "why": "i = C·dv/dt and the engineers' framing are not on this page."
+  },
+  {
+   "sid": "rc-circuit-time-constant#34",
+   "v": "DROP",
+   "why": "General step response and RC·dv/dt + v = v_I only in unreadable MIT PDF."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#3",
+   "v": "FIX",
+   "new": "A hot object touching a cold one cools while the cold one warms; the reverse never happens on its own.",
+   "src": "nexus-physics-second-law",
+   "quote": "Suppose I place a hot object in contact with a cold object. What happens? As you would imagine, the hot object gets cooler and the cold object gets warmer.",
+   "why": "Page uses hot and cold objects, not a drink and room."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#24",
+   "v": "FIX",
+   "new": "They are not isolated; their entropy can fall as long as the entropy of the rest of the universe rises by more.",
+   "src": "nexus-physics-bio-second-law",
+   "quote": "The entropy of a biological system can decrease as long as the entropy of the rest of the universe increases by more.",
+   "why": "'Releasing heat' example not on page."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#28",
+   "v": "FIX",
+   "new": "Explaining why the early universe had such low entropy, the source of the arrow of time, is often called a central problem in physics, though some doubt it needs explaining.",
+   "src": "sep-time-thermo",
+   "quote": "In physics it is often claimed that explaining the Past Hypothesis is a central problem.",
+   "why": "Page reports it as debated, not settled open question in cosmology."
+  },
+  {
+   "sid": "universal-gravitation#13",
+   "v": "FIX",
+   "new": "Validity: Newton's law is the limit of general relativity when fields are weak and speeds are small.",
+   "src": "aarhus-fedorov-newtonian-limit",
+   "quote": "In this limit all fields are weak and all velocities are small.",
+   "why": "Page gives the limit, not 'excellent' accuracy."
+  }
+ ]
+}

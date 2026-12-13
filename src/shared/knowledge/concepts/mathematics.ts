@@ -33,7 +33,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'The derivative is defined as a limit (below). It exists only where the limit exists: at a corner, such as |x| at 0, the function is not differentiable. Differentiability implies continuity, but not the reverse.',
+          'The derivative is defined as a limit (below). It exists only where the limit exists: at a corner, such as |x| at 0, the function is not differentiable. Differentiability implies continuity, but not the reverse. In practice a derivative of sampled data is estimated by finite differences: smaller steps reduce truncation error but increase round-off error, so the best step balances the two.',
           'Gradient descent, used to train neural networks, moves parameters against the derivative (gradient) of an error function.',
         ],
       },
@@ -70,7 +70,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Train a network (gradient descent)', route: '#/engineering/ai?tab=learning' }],
     terms: ['derivative-term', 'limit-math', 'tangent-line'],
     sources: ['cauchy-1847', 'lamar-tangents-rates', 'lamar-derivative-definition', 'lamar-derivative-interpretation',
-      'lamar-higher-order-derivatives', 'd2l-gradient-descent', 'hyperphysics-capacitor-discharge'],
+      'lamar-higher-order-derivatives', 'd2l-gradient-descent', 'hyperphysics-capacitor-discharge', 'mcmaster-pelinovsky-difference-errors'],
     keywords: ['calculus', 'slope', 'tangent', 'differentiate', 'gradient'],
   },
   {
@@ -113,7 +113,7 @@ export const CONCEPTS: Concept[] = [
         name: 'Definite integral as a limit of Riemann sums',
         expr: '∫ₐᵇ f(x) dx = lim(n→∞) Σᵢ₌₁ⁿ f(xᵢ*) Δx',
         variables: [
-          { symbol: 'f(x)', meaning: 'the function (rate) being accumulated' },
+          { symbol: 'f(x)', meaning: 'the function whose area is being found' },
           { symbol: 'a, b', meaning: 'lower and upper limits of the interval' },
           { symbol: 'n', meaning: 'number of strips' },
           { symbol: 'Δx', meaning: 'strip width, (b − a)/n' },
@@ -294,16 +294,16 @@ export const CONCEPTS: Concept[] = [
         variables: [
           { symbol: 'y(t)', meaning: 'amount at time t' },
           { symbol: 'y₀', meaning: 'initial amount' },
-          { symbol: 'k', meaning: 'growth (k > 0) or decay (k < 0) constant, per unit time' },
+          { symbol: 'k', meaning: 'a non-zero constant: growth for k > 0, decay for k < 0' },
           { symbol: 't', meaning: 'time' },
         ],
         validity: 'Rate of change exactly proportional to the amount present.',
       },
       {
-        name: 'Doubling time / half-life',
-        expr: 'T = ln 2 / |k|',
+        name: 'Half-life of decay',
+        expr: 'T = ln(1/2) / k = ln 2 / |k|  (k < 0)',
         variables: [
-          { symbol: 'T', meaning: 'doubling time (growth) or half-life (decay)' },
+          { symbol: 'T', meaning: 'half-life (decay)' },
           { symbol: 'k', meaning: 'rate constant' },
         ],
       },
@@ -361,7 +361,7 @@ export const CONCEPTS: Concept[] = [
         variables: [
           { symbol: 'v', meaning: 'the vector ⟨x, y⟩' },
           { symbol: 'x, y', meaning: 'components along the two perpendicular axes' },
-          { symbol: '‖v‖', meaning: 'magnitude (length), same unit as the components' },
+          { symbol: '‖v‖', meaning: 'magnitude (length) of the vector' },
         ],
         validity: 'Perpendicular (Cartesian) axes.',
       },

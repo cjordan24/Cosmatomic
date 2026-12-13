@@ -1,0 +1,147 @@
+{
+ "checked": "2026-12-13",
+ "cache": "/private/tmp/claude-501/s/709040115073/scratchpad/cache10-verify",
+ "summary": {
+  "W10-A": {
+   "sentences": 32,
+   "verdicts": {
+    "FIX": 16,
+    "SUPPORTED": 4,
+    "DROP": 12
+   },
+   "new_sources": 14,
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "issues": 1,
+   "quote_failures": 0
+  },
+  "W10-B": {
+   "sentences": 27,
+   "verdicts": {
+    "FIX": 14,
+    "DROP": 7,
+    "SUPPORTED": 6
+   },
+   "new_sources": 12,
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "issues": 3,
+   "quote_failures": 0
+  },
+  "W10-C": {
+   "sentences": 43,
+   "verdicts": {
+    "DROP": 17,
+    "FIX": 16,
+    "SUPPORTED": 10
+   },
+   "new_sources": 20,
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "issues": 0,
+   "quote_failures": 0
+  }
+ },
+ "problems": [
+  {
+   "group": "W10-A",
+   "issues": [
+    [
+     "pgcc-libretexts-vis-viva",
+     "off-limits domain"
+    ]
+   ],
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "W10-B",
+   "issues": [
+    [
+     "libretexts-activities-equilibria",
+     "off-limits domain"
+    ],
+    [
+     "libretexts-ph-scale",
+     "off-limits domain"
+    ],
+    [
+     "libretexts-henderson-hasselbalch",
+     "off-limits domain"
+    ]
+   ],
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "W10-C",
+   "issues": [],
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  }
+ ],
+ "pages": {
+  "https://usafa-ece.github.io/ece315-book/block1/L10/ECE315_B1_L10_AC2DC_Reading_23Su.html": "read",
+  "https://modularphysics.mtroyal.ca/map/Classes/info/shm/pendulumEnergy/lesson.html": "read",
+  "https://math.ucr.edu/home/baez/physics/Relativity/GR/energy_gr.html": "read",
+  "https://hyperphysics.gsu.edu/hbase/thermo/calor.html": "read",
+  "https://ecs.wgtn.ac.nz/technical/TeReoPhysics/CircuitsAndElectromagnetism/BicycleGenerator/": "read",
+  "https://plato.stanford.edu/entries/qt-uncertainty/": "read",
+  "https://plato.stanford.edu/entries/qt-issues/": "read",
+  "https://plato.stanford.edu/entries/time-thermo/": "read",
+  "https://www.compadre.org/nexusph/course/Biological_consequences_of_the_2nd_law_of_thermodynamics": "read",
+  "https://www.compadre.org/nexusph/course/The_2nd_Law_of_Thermodynamics": "read",
+  "https://phys.libretexts.org/Courses/Prince_Georges_Community_College/General_Physics_I%3A_Classical_Mechanics/57%3A__Celestial_Mechanics/57.10%3A_The_Vis_Viva_Equation": "read",
+  "https://site.uottawa.ca/mathasatool/01unit/06topic/keys.htm": "read",
+  "https://www.rose-hulman.edu/Class/phao/PH/JOW/Ph113%20Labs/Physics_lab_manual/chapter_4/rccirc/rccirc.html": "read",
+  "https://phys.au.dk/~fedorov/backup/GTR/07/note8.htm": "read",
+  "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html": "read",
+  "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html": "read",
+  "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_16.html": "read",
+  "https://farside.ph.utexas.edu/teaching/336L/Fluid/node29.html": "read",
+  "https://www.schoolphysics.co.uk/age11-14/Matter/text/Floating_and_sinking/index.html": "read",
+  "https://www.schoolphysics.co.uk/age16-19/Mechanics/Statics/text/Archimedes_principle/index.html": "read",
+  "https://www.chemguide.co.uk/physical/basicrates/arrhenius.html": "read",
+  "https://dmpeli.math.mcmaster.ca/Matlab/Math4Q3/Lecture3-1/Example3-1.html": "read",
+  "https://www.schoolphysics.co.uk/age14-16/Electricity%20and%20magnetism/Current%20electricity/text/Electrical_power/index.html": "read",
+  "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Nonideal_Solutions/Activities_and_their_Effects_on_Equilibria": "read",
+  "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Acids_and_Bases/Acids_and_Bases_in_Aqueous_Solutions/The_pH_Scale": "read",
+  "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Acids_and_Bases/Buffers/Henderson-Hasselbalch_Approximation": "read",
+  "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/equations.php": "read",
+  "https://www.eg.bucknell.edu/~kozick/elec10101/lab8": "read",
+  "https://www.nist.gov/pml/nanoscale-device-characterization-division/popular-links/hall-effect/hall-effect": "read",
+  "https://computationstructures.org/notes/cmos/notes.html": "read",
+  "https://courses.ems.psu.edu/meteo469/node/137": "read",
+  "https://darwin.eeb.uconn.edu/eeb348-notes/drift.html": "read",
+  "https://www.utmb.edu/pedi_ed/NUTRITION/05-02_learn_more.asp": "read",
+  "https://www.tepapa.govt.nz/about/touring-exhibitions/whales-tohora/whale-lab/movement": "read",
+  "https://www.usgs.gov/faqs/can-ground-open-during-earthquake": "read",
+  "https://volcano.uri.edu/lava/MagmaProperties/viscosity.html": "read",
+  "https://www.earthobservatory.sg/faq-on-earth-sciences/earth%E2%80%99s-mantle-made-liquid-magma": "read",
+  "https://science.nasa.gov/earth/climate-change/a-force-of-nature-hurricanes-in-a-changing-climate/": "read",
+  "https://nsidc.org/learn/ask-scientist/declining-sea-ice-changing-atmosphere": "read",
+  "https://personal.ems.psu.edu/~fraser/Bad/BadGreenhouse.html": "read",
+  "https://undsci.berkeley.edu/understanding-science-101/how-science-works/science-at-multiple-levels/": "read",
+  "https://www.biology-pages.info/C/CellCycle.html": "read",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4292153/": "read",
+  "https://microbescholar.mimg.ucla.edu/the-microbe/fermentation": "read",
+  "https://scienceinschool.web.cern.ch/article/2019/which-laundry-enzymes-work-best": "read",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4109856/": "read",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227199/": "read",
+  "https://www.saps.org.uk/growth-hub/misconceptions-in-biology/": "read",
+  "https://employees.csbsju.edu/hjakubowski/classes/ch331/transkinetics/oldiffusioneq.html": "read",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1456198/": "read",
+  "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles": "read",
+  "https://courses.ems.psu.edu/meteo300/book/export/html/6": "read",
+  "https://courses.ems.psu.edu/meteo300/book/export/html/696": "read"
+ }
+}

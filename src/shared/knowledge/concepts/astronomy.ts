@@ -72,7 +72,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Circular: v_c = √(GM/r). Escape: v_e = √(2GM/r).',
+          'Circular: v_c = √(GM/r). Escape: v_e = √(2GM/r). General (vis-viva): v² = GM(2/r − 1/a).',
           'Validity: point-mass or spherical central body, no drag and no other bodies. Real launches need somewhat higher speeds than these formulas give, because of air drag and other effects.',
         ],
       },
@@ -82,6 +82,7 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'v_c', meaning: 'circular orbit speed', unit: 'm/s' }, { symbol: 'GM', meaning: 'gravitational parameter of the central body (Earth: 3.986 004 × 10¹⁴ m³/s², JPL DE440)', unit: 'm³/s²' },
         { symbol: 'r', meaning: 'distance from the body’s centre', unit: 'm' }] },
       { expr: 'v_e = √(2 G M / r)', name: 'Escape speed', variables: [{ symbol: 'v_e', meaning: 'escape speed', unit: 'm/s' }], validity: 'No drag; starting at distance r.' },
+      { expr: 'v² = G M (2/r − 1/a)', name: 'Vis-viva equation', variables: [{ symbol: 'a', meaning: 'semi-major axis of the orbit', unit: 'm' }] },
     ],
     misconceptions: [
       { claim: 'Astronauts float because they are beyond gravity.', correction: 'They are in free fall together with their spacecraft.' },
@@ -93,7 +94,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Orbits and transfers', route: '#/engineering/space' }, { label: 'N-body gravity sandbox', route: '#/cosmic/sandbox' }],
     terms: ['escape-velocity'],
     sources: ['nasa-grc-orbit', 'moulton-1914', 'physinfo-gravitation-energy', 'unlv-jeffery-orbit-escape',
-      'hyperphysics-escape-velocity', 'nasa-stargaze-orbits', 'hyperphysics-mass-weight', 'jpl-astrodynamic-parameters'],
+      'hyperphysics-escape-velocity', 'nasa-stargaze-orbits', 'hyperphysics-mass-weight', 'jpl-astrodynamic-parameters', 'pgcc-libretexts-vis-viva'],
     keywords: ['orbit', 'satellite', 'rocket', 'free fall', 'Newton’s cannon'],
   },
   {

@@ -432,7 +432,7 @@ export const CONCEPTS: Concept[] = [
     analogy: { text: 'Snapping your fingers: force builds while friction holds, then a sudden slip.', limits: 'A finger snap is a single event; a fault\'s main earthquake is always followed by smaller aftershocks.' },
     misconceptions: [
       { claim: 'Magnitude and shaking strength are the same thing.', correction: 'An earthquake has one magnitude, but the shaking intensity depends on where you are.' },
-      { claim: 'The ground opens up and swallows things.', correction: 'Surface cracks and landslides can occur, but the fault itself is held closed by pressure.' },
+      { claim: 'The ground opens up and swallows things.', correction: 'Shallow cracks can form in landslides and other ground failures, but faults do not open up during an earthquake.' },
     ],
     openQuestions: ['Scientists cannot predict when a particular fault will slip: they know there will be another earthquake on it sometime, but have no way of telling when.'],
     prerequisites: ['plate-tectonics'],
@@ -440,7 +440,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [],
     terms: ['fault', 'hypocenter', 'epicenter', 'seismograph'],
-    sources: ['usgs-science-of-earthquakes'],
+    sources: ['usgs-science-of-earthquakes', 'usgs-faq-ground-open'],
   },
   {
     slug: 'seismic-waves',
@@ -564,16 +564,16 @@ export const CONCEPTS: Concept[] = [
         ],
       },
     },
-    analogy: { text: 'Opening a shaken fizzy drink: dissolved gas expands as pressure drops and drives the liquid out.', limits: 'Magma is far hotter and can be thousands of times more viscous than a drink, and melting deep underground has no counterpart in the bottle.' },
+    analogy: { text: 'Opening a shaken fizzy drink: dissolved gas expands as pressure drops and drives the liquid out.', limits: 'Magma is far more viscous than a drink (basalt magma 10³–10⁵ poise against water\'s 10⁻²), and melting deep underground has no counterpart in the bottle.' },
     misconceptions: [
-      { claim: 'Volcanoes are fed by a molten layer under the whole crust.', correction: 'Magma forms locally where rock partially melts; the mantle is mostly solid.' },
+      { claim: 'Volcanoes are fed by a molten layer under the whole crust.', correction: 'The mantle is not liquid magma: it is mostly solid rock, though it can slowly creep.' },
     ],
     prerequisites: ['plate-tectonics'],
     related: ['volcanic-hot-spots', 'igneous-rock', 'plate-boundaries'],
     simulations: ['plate-tectonics'],
     views: [DEEPTIME],
     terms: ['magma', 'lava', 'tephra'],
-    sources: ['usgs-about-volcanoes', 'psu-geosc10-hot-spot-volcanoes', 'psu-geosc10-predicting-eruptions', 'nps-igneous-rocks'],
+    sources: ['usgs-about-volcanoes', 'psu-geosc10-hot-spot-volcanoes', 'psu-geosc10-predicting-eruptions', 'nps-igneous-rocks', 'uri-volcano-magma-viscosity', 'eos-faq-mantle-not-liquid'],
   },
   {
     slug: 'volcanic-hot-spots',

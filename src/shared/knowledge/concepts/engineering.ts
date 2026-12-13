@@ -108,7 +108,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'The loop law fails when changing magnetic flux threads a loop: then the loop integral of E equals minus the rate of change of flux, not zero.',
+          'Nodal analysis writes the current law at each node in terms of unknown node voltages, using conductances, and solves the resulting system of equations. The loop law fails when changing magnetic flux threads a loop: then the loop integral of E equals minus the rate of change of flux, not zero.',
         ],
       },
     },
@@ -143,7 +143,7 @@ export const CONCEPTS: Concept[] = [
         discipline: 'physics',
         concept: 'kirchhoffs-circuit-rules',
         text: [
-          'The physics page derives the two rules from conservation. The junction rule holds because otherwise charge would build up at the junction; the loop rule holds because the electrostatic force is conservative, so no net work is done carrying a charge round a closed loop. It then uses them to explain series and parallel circuits.',
+          'The physics page derives the two rules from conservation. The junction rule holds because otherwise charge would build up at the junction; the loop rule holds because the electrostatic force is conservative, so no net work is done carrying a charge round a closed loop. It then uses them to explain series and parallel circuits. Engineers can organise the work with the node voltage method: select a reference node, write a KCL equation for each other node in terms of the unknown node voltages, and solve the system.',
         ],
       },
     ],
@@ -261,7 +261,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Power is how fast energy is transferred, measured in watts. For an electrical device it equals voltage × current.',
+          'Power is how fast energy is transferred, measured in watts. For an electrical device it equals voltage × current. A 3.6 kW immersion heater running at 200 V draws a current of 18 A.',
           'Every resistor turns some electrical energy into heat as current overcomes its resistance. In power lines that heating is a loss: about 5% of U.S. electricity is lost in transmission and distribution.',
         ],
       },
@@ -306,7 +306,7 @@ export const CONCEPTS: Concept[] = [
     ],
     terms: ['power-rating'],
     sources: ['eia-td-losses', 'hyperphysics-electric-power', 'hyperphysics-ac-power', 'hyperphysics-bulbs-series-parallel',
-      'physics-info-electric-power', 'kuphaldt-lec-dc-ch2-ohms-law'],
+      'physics-info-electric-power', 'kuphaldt-lec-dc-ch2-ohms-law', 'schoolphysics-electrical-power'],
     keywords: ['watt', 'heat', 'transmission loss', 'power'],
   },
   {
@@ -331,7 +331,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'A capacitor holds charge q = C·v, and the current is the rate at which that charge changes, i = dq/dt. It stores energy in its electric field, and a charged capacitor tends to stay charged, so its voltage carries a memory of what happened before. Kirchhoff’s loop rule for a source V driving R and C in series gives V = R·dq/dt + q/C.',
+          'A capacitor holds charge q = C·v, and the current is the rate at which that charge changes, i = dq/dt. It stores energy in its electric field, and a charged capacitor tends to stay charged, so its voltage carries a memory of what happened before. Kirchhoff’s loop rule for a source V driving R and C in series gives V = R·dq/dt + q/C. For any starting and final value, the change equals (Final − Start) multiplied by 1 − e^(−t/RC), a universal formula that works for both charging and discharging. This is why digital circuits have delays: the gate of a MOSFET behaves as a capacitor, so a logic signal driven through a resistance rises and falls along these exponentials instead of switching instantly.',
         ],
       },
     },
@@ -364,14 +364,14 @@ export const CONCEPTS: Concept[] = [
     views: [CIRCUITS_VIEW],
     terms: ['time-constant', 'capacitance-term'],
     sources: ['mit-802-ch7-dc-circuits', 'mit-6002-l12-rc', 'utexas-fitzpatrick-rc-circuit', 'hyperphysics-capacitor-charging',
-      'hyperphysics-capacitor-discharge', 'physics-info-rc-circuits', 'kuphaldt-dc-ch13-capacitors', 'fitzpatrick-316-capacitance'],
+      'hyperphysics-capacitor-discharge', 'physics-info-rc-circuits', 'kuphaldt-dc-ch13-capacitors', 'fitzpatrick-316-capacitance', 'kuphaldt-dc-ch16-rc-lr-time-constants', 'mit-6004-cmos'],
     crossField: [
       {
         discipline: 'physics',
         concept: 'rc-circuit-time-constant',
         text: [
           'The physics page starts from what a capacitor is — charge stored on two plates, so much charge per volt — and derives the exponential charging and discharging from Kirchhoff’s loop rule. τ = RC sets the time scale: after one τ the charging current has fallen to 37 % of its starting value.',
-          'This page uses the same first-order differential equation as a working tool.',
+          'This page uses the same first-order differential equation as a working tool. Engineers read τ as the delay a circuit introduces: a logic gate’s output rises exponentially, with time constant RC, as it charges the capacitance of the inputs it drives.',
         ],
       },
     ],
@@ -452,7 +452,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Water pushes up on anything placed in it. That upward push, called buoyancy, equals the weight of the water the object moves out of the way.',
+          'Water pushes up on anything placed in it. That upward push, called buoyancy, equals the weight of the water the object moves out of the way. A steel ship floats because its average density (steel plus the air inside) is less than water’s. A solid lump of iron, by contrast, sinks.',
         ],
       },
       intermediate: {
@@ -463,7 +463,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Density of an irregular object can be measured by weighing it in air and submerged: the apparent loss of weight equals the buoyant force.',
+          'Stability matters too: when a floating body tilts, its centre of buoyancy shifts, and if the metacentre lies above the centre of gravity the resulting righting torque reduces the tilt. The same principle works in air: the upthrust is small but enough to support a helium-filled balloon or a hot-air balloon. Density of an irregular object can be measured by weighing it in air and submerged: the apparent loss of weight equals the buoyant force.',
         ],
       },
     },
@@ -498,7 +498,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['bernoulli'],
     views: [],
     terms: ['buoyant-force', 'average-density'],
-    sources: ['archimedes-heath', 'physinfo-buoyancy-summary', 'hyperphysics-buoyancy', 'schoolphysics-icebergs'],
+    sources: ['archimedes-heath', 'physinfo-buoyancy-summary', 'hyperphysics-buoyancy', 'schoolphysics-icebergs', 'schoolphysics-floating-sinking', 'schoolphysics-archimedes-principle', 'utexas-fitzpatrick-336l-floating-stability'],
     keywords: ['float', 'sink', 'ship', 'density', 'upthrust', 'Archimedes'],
   },
   {
@@ -575,7 +575,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A logic gate is a tiny electronic circuit that takes on/off signals (1 or 0) and produces an on/off answer. An AND gate outputs 1 only if both inputs are 1; an OR gate outputs 1 if either is; a NOT gate flips its input.',
+          'A logic gate is a tiny electronic circuit that takes on/off signals (1 or 0) and produces an on/off answer. An AND gate outputs 1 only if both inputs are 1; an OR gate outputs 1 if either is; a NOT gate flips its input. Example: a car alarm that sounds if the driver’s seatbelt is not fastened when the motor is running combines AND with NOT.',
         ],
       },
       intermediate: {
@@ -620,7 +620,7 @@ export const CONCEPTS: Concept[] = [
     terms: ['truth-table', 'half-adder', 'propagation-delay'],
     sources: ['shannon-1938', 'boole-1854', 'mit-6004-combinational-logic', 'mit-6004-digital-abstraction',
       'kuphaldt-lec-digital-ch7-boolean-algebra', 'kuphaldt-lec-digital-ch9-combinational-functions',
-      'hyperphysics-transistor-gates', 'hyperphysics-xor-gate'],
+      'hyperphysics-transistor-gates', 'hyperphysics-xor-gate', 'bucknell-elec101-logic-lab'],
     keywords: ['AND', 'OR', 'NOT', 'NAND', 'XOR', 'binary', 'adder', 'digital'],
   },
   {
@@ -645,7 +645,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Donor levels lie near the top of the band gap, so their electrons are easily excited into the conduction band; acceptor levels let valence electrons be excited, leaving mobile holes. The current carried by pure silicon is small compared with that in doped silicon at the same temperature.',
+          'Donor levels lie near the top of the band gap, so their electrons are easily excited into the conduction band; acceptor levels let valence electrons be excited, leaving mobile holes. The current carried by pure silicon is small compared with that in doped silicon at the same temperature. Carrier density is measured with a combination of Hall-effect and resistivity measurements.',
         ],
       },
     },
@@ -659,7 +659,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Semiconductors and the p-n junction', route: '#/engineering/semiconductors' }],
     terms: ['doping', 'electron-hole', 'donor-acceptor', 'band-gap-term'],
     sources: ['shockley-1949', 'hyperphysics-doped-semiconductors', 'hyperphysics-band-theory', 'hyperphysics-silicon-germanium',
-      'hyperphysics-pn-junction', 'pveducation-doping', 'pveducation-band-gap', 'physics-info-semiconductors'],
+      'hyperphysics-pn-junction', 'pveducation-doping', 'pveducation-band-gap', 'physics-info-semiconductors', 'nist-hall-effect'],
     keywords: ['silicon', 'dopant', 'band gap', 'carrier', 'chip'],
   },
   {

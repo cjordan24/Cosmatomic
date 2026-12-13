@@ -160,7 +160,7 @@ export const CONCEPTS: Concept[] = [
           'Molar mass (g/mol) converts mass to amount: n = m/M. Counting particles in moles lets chemists work out exactly how much of each substance a reaction needs (stoichiometry).',
           'For gases, equal amounts occupy equal volumes at the same temperature and pressure, as the ideal gas law shows.',
         ],
-        steps: [ 'Convert given masses to moles.', 'Convert back to the mass asked for.'],
+        steps: ['Balance the equation.', 'Convert given masses to moles.', 'Use the mole ratio from the equation.', 'Convert back to the mass asked for.'],
       },
       advanced: {
         body: [
@@ -184,7 +184,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Reactions', route: '#/atomic/reactions' }],
     terms: ['mole', 'molar-mass'],
     sources: ['nist-codata-avogadro', 'nist-codata-molar-gas-constant', 'nist-si-base-units', 'nist-redefining-mole',
-      'purdue-stoichiometry-mole', 'purdue-gas-laws-avogadro', 'ciaaw-standard-atomic-weights', 'hyperphysics-ideal-gas'],
+      'purdue-stoichiometry-mole', 'purdue-gas-laws-avogadro', 'ciaaw-standard-atomic-weights', 'hyperphysics-ideal-gas', 'purdue-chemical-reactions-stoichiometry'],
     keywords: ['Avogadro', 'stoichiometry', 'molar', 'amount', 'balancing equations'],
   },
   {
@@ -216,9 +216,9 @@ export const CONCEPTS: Concept[] = [
       },
     },
     equations: [
-      { expr: 'rate = k · [A]^m · [B]^n', name: 'General rate law', variables: [
+      { expr: 'rate = k[X]  (first order);  rate = k[X]²  (second order);  rate = k[X][Y]  (first order in each of two reactants)', name: 'Rate laws', variables: [
         { symbol: 'rate', meaning: 'rate of reaction', unit: 'mol L⁻¹ s⁻¹' }, { symbol: 'k', meaning: 'rate constant', unit: 'depends on order' },
-        { symbol: '[A], [B]', meaning: 'molar concentrations', unit: 'mol/L' }, { symbol: 'm, n', meaning: 'reaction orders (found by experiment)', unit: '1' }] },
+        { symbol: '[X], [Y]', meaning: 'molar concentrations', unit: 'mol/L' }] },
       { expr: 'ln[A] = ln[A]₀ − k·t;  t½ = ln 2 / k', name: 'First-order integrated rate law', variables: [
         { symbol: '[A]₀', meaning: 'initial concentration', unit: 'mol/L' }, { symbol: 't', meaning: 'time', unit: 's' }, { symbol: 't½', meaning: 'half-life', unit: 's' }] },
     ],
@@ -266,7 +266,7 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'Z', meaning: 'pre-exponential (frequency) factor, specific to each reaction', unit: 'same as k' },
         { symbol: 'Ea', meaning: 'activation energy', unit: 'J/mol' },
         { symbol: 'R', meaning: 'molar gas constant', unit: 'J mol⁻¹ K⁻¹' },
-        { symbol: 'T', meaning: 'absolute temperature', unit: 'K' }], validity: 'Moderate temperature ranges; single rate-determining step.' },
+        { symbol: 'T', meaning: 'absolute temperature', unit: 'K' }], validity: 'Small temperature ranges, over which the pre-exponential factor A can be taken as constant.' },
       { expr: 'ln k = ln Z − (Ea/R)·(1/T)', name: 'Arrhenius plot', variables: [{ symbol: '1/T', meaning: 'reciprocal temperature', unit: 'K⁻¹' }] },
     ],
     analogy: { text: 'Pushing a boulder over a ridge into the next valley: even if the far valley is lower, you must first get it over the ridge; a catalyst is a lower pass through the hills.', limits: 'Not all molecules carry the same kinetic energy, and only collisions with enough energy and the right orientation lead to reaction.' },
@@ -279,7 +279,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['reaction-kinetics'],
     views: [{ label: 'Reactions', route: '#/atomic/reactions' }, { label: 'Diffusion, osmosis, enzymes', route: '#/biologic/transport' }],
     terms: ['activation-energy', 'catalyst'],
-    sources: ['purdue-activation-energy'],
+    sources: ['purdue-activation-energy', 'chemguide-arrhenius'],
     keywords: ['Arrhenius', 'temperature', 'enzyme', 'transition state', 'energy barrier'],
   },
   {
@@ -314,7 +314,8 @@ export const CONCEPTS: Concept[] = [
       { expr: 'K = [C]^c [D]^d / ([A]^a [B]^b)', name: 'Equilibrium constant', variables: [
         { symbol: 'K', meaning: 'equilibrium constant (temperature-dependent)', unit: '1 (activities)' },
         { symbol: '[X]', meaning: 'equilibrium concentration of species X', unit: 'mol/L' },
-        { symbol: 'a, b, c, d', meaning: 'stoichiometric coefficients', unit: '1' }] },
+        { symbol: 'a, b, c, d', meaning: 'stoichiometric coefficients', unit: '1' }],
+        validity: 'Treats the system as ideal; to be thermodynamically correct, use activities instead of concentrations.' },
       { expr: 'ΔG° = −R·T·ln K', name: 'Link to thermodynamics', variables: [
         { symbol: 'ΔG°', meaning: 'standard Gibbs energy change of reaction', unit: 'J/mol' }, { symbol: 'R', meaning: 'molar gas constant', unit: 'J mol⁻¹ K⁻¹' }, { symbol: 'T', meaning: 'temperature', unit: 'K' }] },
     ],
@@ -329,7 +330,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Reactions', route: '#/atomic/reactions' }],
     terms: ['equilibrium-constant', 'dynamic-equilibrium', 'exothermic-endothermic'],
     sources: ['purdue-le-chatelier', 'purdue-activation-energy', 'greenwood-earnshaw-1997', 'chemguide-le-chatelier',
-      'chemguide-equilibrium-intro', 'chemguide-kc', 'purdue-free-energy-equilibrium'],
+      'chemguide-equilibrium-intro', 'chemguide-kc', 'purdue-free-energy-equilibrium', 'libretexts-activities-equilibria'],
     keywords: ['reversible', 'Haber', 'ammonia', 'pressure', 'temperature', 'equilibrium shift'],
   },
   {
@@ -355,14 +356,17 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Water self-ionises: K_w = [H⁺][OH⁻] ≈ 1.0 × 10⁻¹⁴ at 25 °C, and K_w rises with temperature, so neutral pH is temperature-dependent. For a weak acid, K_a = [H⁺][A⁻]/[HA]; a buffer made from a weak acid and its salt resists pH change.',
+          'Water self-ionises: K_w = [H⁺][OH⁻] ≈ 1.0 × 10⁻¹⁴ at 25 °C, and K_w rises with temperature, so neutral pH is temperature-dependent. For a weak acid, K_a = [H⁺][A⁻]/[HA]; a buffer made from a weak acid and its salt resists pH change. Validity: strictly, pH is defined by hydrogen-ion activity, not concentration; the two differ in concentrated solutions.',
           'Measurement: indicator dyes such as litmus, whose colour changes with acidity.',
         ],
       },
     },
     equations: [
-      { expr: 'pH = −log₁₀ [H⁺]', name: 'pH', variables: [{ symbol: '[H⁺]', meaning: 'hydrogen-ion concentration', unit: 'mol/L' }] },
+      { expr: 'pH = −log₁₀ [H⁺]', name: 'pH', variables: [{ symbol: '[H⁺]', meaning: 'hydrogen-ion concentration', unit: 'mol/L' }], validity: 'Dilute aqueous solutions.' },
       { expr: 'K_w = [H⁺][OH⁻]', name: 'Ionic product of water', variables: [{ symbol: 'K_w', meaning: 'ion product of water (temperature-dependent)', unit: 'mol² L⁻²' }] },
+      { expr: 'pH = pK_a + log₁₀([A⁻]/[HA])', name: 'Henderson–Hasselbalch', variables: [
+        { symbol: 'pK_a', meaning: '−log₁₀ of the acid dissociation constant', unit: '1' }, { symbol: '[A⁻], [HA]', meaning: 'concentrations of conjugate base and acid', unit: 'mol/L' }],
+        validity: 'Buffers made from a weak acid and one of its salts.' },
     ],
     misconceptions: [
       { claim: 'pH 7 is always neutral.', correction: 'Neutral means [H⁺] = [OH⁻]; since K_w changes with temperature, neutral pH does too.' },
@@ -374,7 +378,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Reactions', route: '#/atomic/reactions' }, { label: 'Oceans, ice and biomes', route: '#/meteorology/oceans' }],
     terms: ['ph', 'buffer'],
     sources: ['noaa-pmel-ph', 'bandura-lvov-2006', 'purdue-acid-base-definitions', 'purdue-ph-ka',
-      'chemguide-acid-base-theories', 'chemguide-strong-weak-acids', 'chemguide-kw', 'chemguide-buffers', 'chemguide-indicators'],
+      'chemguide-acid-base-theories', 'chemguide-strong-weak-acids', 'chemguide-kw', 'chemguide-buffers', 'chemguide-indicators', 'libretexts-ph-scale', 'libretexts-henderson-hasselbalch'],
     keywords: ['acidity', 'alkaline', 'neutralisation', 'buffer', 'ocean acidification', 'indicator'],
   },
 ];
