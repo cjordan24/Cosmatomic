@@ -77,9 +77,17 @@ Committed locally as `38dc3c6`: life zoom for 8 animals (178 structures, 293 fac
 - User decision: build view with gaps (items without a size say "no sourced size").
 
 ## Stages 3–4 done — VERIFIED by running
-View `#/atomic/scale` built, tests added (science 6, Playwright 155–157), docs updated (ROADMAP row 30, KNOWN_LIMITATIONS, STATUS_REPORT, BUILD_LOG). Gate: tsc clean, vitest 1,258 pass, data:validate ok, build ok, Playwright phase10/12/27/28/29/30 = 27 pass. Screenshot churn in other phases restored. **Not committed; ask the user.** UNKNOWN/not done: encyclopedia + registry blocks; phone layout of the new view not checked; gallery-style review page not built; molecules show no object rung.
+View `#/atomic/scale` built, tests added (science 6, Playwright 155–157), docs updated (ROADMAP row 30, KNOWN_LIMITATIONS, STATUS_REPORT, BUILD_LOG). Gate: tsc clean, vitest 1,258 pass, data:validate ok, build ok, Playwright phase10/12/27/28/29/30 = 27 pass. Screenshot churn in other phases restored. Committed as `1e79658` and pushed to origin/main (with Phase 29 `38dc3c6`); not deployed. UNKNOWN/not done: encyclopedia + registry blocks; phone layout of the new view not checked; gallery-style review page not built; molecules show no object rung.
 
 ## Drawings + rung row (user asked "where are these blank circles", then "Yes") — VERIFIED by screenshots
 - `src/modes/atomic/scale/scaleGlyphs.tsx`: nucleus = Z protons + (A−Z) neutrons of the quoted isotope, schematic packing; atom = soft electron cloud; molecule = two nuclei a bond length apart; 18 object pictograms (wire, rebar, fibre, can, cell, balloon, thruster, blade, board, film layers, rod, block, particle). Only the outer size is to scale; each says what is schematic ("What is drawn" in the panel). Second dimensions only where quoted, except the can width = 2 × quoted radius (derived, labelled; the agent's note said not to double — flagged).
 - Row under the main view frames each rung on its own with the derived ratio to the next (e.g. Cu: × 3.6 × 10⁴ → × 7.3 × 10⁶).
 - Fixed: leftover "basis=record-sample" text in bond notes. Gate rerun: tsc clean, vitest 1,258, data:validate 0 failures, build ok, Playwright 27 passed. Still not committed.
+
+## State at end of session — VERIFIED
+`1e79658` (Phase 30) pushed to `origin/main` together with `38dc3c6` (Phase 29). Not deployed. This note is uncommitted.
+
+## Merge with expansion + pre-deploy check — VERIFIED (2026-12-13)
+- `66e1f00` (merge of `expansion/knowledge-index-librarian`, waves through W10) was already on origin/main. Its Librarian and Index buttons pushed the biologic top bar ~59 px past the bar at 1440 px (phase 11 test 94, phase 12 test 101 failed). Fixed in `src/ui/theme.css` (`.topbar.many-chips .search` narrows to a 60 px minimum below 1500 px).
+- On merged main + fix: tsc clean; vitest 110 files / 1,509 tests; data:validate 0 failures; build ok; **full Playwright suite 151 passed (13.3 min)**.
+- Not deployed. Deploy = `vercel deploy --prod` (as in Phase 28), on the user's word; afterwards re-check the live bundle.
