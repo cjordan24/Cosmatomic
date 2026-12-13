@@ -19,6 +19,7 @@ import { SOURCES as w5BioGen } from './w5-bio-gen';
 import { SOURCES as w5Earth } from './w5-earth';
 import { SOURCES as w5Atmos } from './w5-atmos';
 import { SOURCES as w5Physics } from './w5-physics';
+import { SOURCES as w7Repair } from './w7-repair';
 
 export { USED_FOR_EXTENSIONS };
 
@@ -28,4 +29,5 @@ export const KNOWLEDGE_SOURCES: KnowledgeSource[] = [
   ...physical, ...biology, ...earth, ...applied,
   ...w4Orch, ...w4BioCell, ...w4BioEvo, ...w4EarthChem, ...w4Math, ...w4Eng,
   ...w5BioCell, ...w5BioGen, ...w5Earth, ...w5Atmos, ...w5Physics,
+  ...w7Repair,
 ];

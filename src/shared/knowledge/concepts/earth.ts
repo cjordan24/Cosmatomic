@@ -21,32 +21,33 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Earth is built in layers, a bit like a boiled egg: a thin shell, a thick middle and a centre. The thin outer shell is the crust (the rock we stand on). Under it is the mantle, hot rock that is solid but can creep very slowly over millions of years. At the centre is the core, mostly iron.',
-          'The top of the mantle and the crust together form the lithosphere (“rock sphere”), a rigid outer layer that is broken into plates.',
+          'The top of the mantle and the crust together form the lithosphere (from the Greek for “stone”), a rigid outer layer that is broken into plates.',
         ],
       },
       intermediate: {
         body: [
           'Layers can be named two ways. By composition: crust, mantle, core. By how the material behaves: a rigid lithosphere (crust plus uppermost mantle), a weaker, slowly flowing asthenosphere beneath it, the rest of the mantle, a liquid outer core and a solid inner core.',
-          'The behavioural division matters for plate tectonics: lithospheric plates move over the asthenosphere. Oceanic crust is thinner and denser than continental crust, which is why it is the crust that sinks at subduction zones.',
+          'The behavioural division matters for plate tectonics: lithospheric plates move over the asthenosphere. Oceanic crust is much thinner than continental crust, and continental rocks are relatively light, which is why it is oceanic plates that sink at subduction zones.',
         ],
       },
       advanced: {
         body: [
-          'Nobody has drilled through the crust; the layering is inferred mainly from seismology. Seismic wave speeds change with depth, and waves bend (refract) and bounce (reflect) at boundaries. Shear (S) waves cannot travel through liquid, and their absence on the far side of the planet from an earthquake is the classic evidence for a liquid outer core.',
-          'Simplification: real boundaries are not perfectly spherical shells; seismic tomography shows lateral differences in the mantle.',
+          'Nobody has drilled through the crust; the layering is inferred mainly from seismology. Seismic wave speeds change with depth, so wave paths curve; waves can also bounce (reflect), for example off the surface. Shear (S) waves do not pass through the outer core, which is the main reason it is thought to be liquid.',
+          'Simplification: real layers vary from place to place; the lithosphere, for example, is thinnest under the oceans.',
         ],
       },
     },
     analogy: { text: 'A boiled egg: shell (crust), white (mantle), yolk (core).', limits: 'The egg shell is not broken into moving plates, and the egg has no liquid layer around a solid centre the way Earth’s outer and inner core do. Proportions are also different.' },
     misconceptions: [
-      { claim: 'The mantle is an ocean of molten lava.', correction: 'The mantle is almost entirely solid rock. It flows only over geological time, like very stiff putty. Magma forms only where local conditions allow partial melting.' },
+      { claim: 'The mantle is an ocean of molten lava.', correction: 'The mantle is a dense, hot layer of semi-solid rock. It can flow, but only slowly, over long periods of geological time. Magma forms where rock partly melts, for example in a plate sinking beneath another.' },
     ],
     prerequisites: [],
     related: ['plate-tectonics', 'seismic-waves', 'volcanoes'],
     simulations: ['plate-tectonics'],
     views: [],
     terms: ['lithosphere', 'asthenosphere', 'mantle'],
-    sources: ['nps-plate-tectonics'],
+    sources: ['nps-plate-tectonics', 'usgs-dynamic-inside', 'usgs-interior-earth', 'usgs-dynamic-understanding',
+      'usgs-dynamic-unanswered'],
     keywords: ['crust', 'mantle', 'outer core', 'inner core', 'interior'],
   },
   {
@@ -243,30 +244,30 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'The outer shell of the Earth, the lithosphere (the crust plus the top of the mantle), is cracked into a few large pieces called plates, like the cracked shell of a boiled egg. The plates move very slowly, far too slowly to notice, pulling apart, pushing together or sliding past each other.',
+          'The outer shell of the Earth, the lithosphere (the crust plus the top of the mantle), is broken into a dozen or more large and small plates, like the cracked shell of a boiled egg. The plates move very slowly, far too slowly to notice, pulling apart, pushing together or sliding past each other.',
           'Where they meet, the rock is stressed. That is where most earthquakes and volcanoes happen and where mountain ranges rise.',
         ],
       },
       intermediate: {
         body: [
-          'Plate tectonics unifies two older ideas: continental drift (continents move) and seafloor spreading (new ocean floor forms at mid-ocean ridges and old floor sinks at trenches). Plate boundaries come in three kinds: divergent (apart), convergent (together, often with subduction) and transform (sideways). Volcanic hot spots such as Hawaii and Yellowstone are an extra, mostly within-plate, feature.',
+          'Plate tectonics unifies two older ideas: continental drift (continents move) and seafloor spreading (new ocean floor forms at mid-ocean ridges and old floor sinks at trenches). The main kinds of plate boundary are divergent (apart), convergent (together, often with subduction) and transform (sideways); some are broad, poorly defined zones. Volcanic hot spots such as Hawaii and Yellowstone are an extra, mostly within-plate, feature.',
           'The theory explains why landscapes near active boundaries are young and rugged, and why old mountain belts such as the Appalachians sit far from any present boundary: they formed at a boundary that has since moved away.',
         ],
       },
       advanced: {
         body: [
-          'Driving forces are discussed in terms of slab pull (the weight of dense subducting lithosphere), ridge push (gravity sliding of elevated young lithosphere) and coupling to mantle convection. Plate motion is measured today directly with satellite geodesy (GPS stations on different plates) and over millions of years from the magnetic stripes of ocean floor and the ages of hot-spot island chains.',
+          'Driving forces are discussed in terms of slab pull (the sinking of a cold, dense subducting slab), ridge push (from magma pushed into spreading ridges) and coupling to mantle convection. Plate motion is measured today directly with satellite geodesy (GPS stations on different plates) and over millions of years from the magnetic stripes of ocean floor and the ages of hot-spot island chains.',
           'Simplification: plates are treated as rigid; in reality boundary zones can be broad and deforming.',
         ],
       },
     },
-    analogy: { text: 'A cracked eggshell whose pieces slide slowly over the egg white.', limits: 'An eggshell does not create new shell at some cracks and swallow it at others; plates do both. And the mantle under them is solid rock, not a liquid.' },
+    analogy: { text: 'A cracked eggshell whose pieces slide slowly over the egg white.', limits: 'An eggshell does not create new shell at some cracks and swallow it at others; plates do both. And the mantle under them is hot, semi-solid rock, not a liquid.' },
     misconceptions: [
-      { claim: 'Plates float on a layer of liquid magma.', correction: 'The asthenosphere beneath the plates is mostly solid; it deforms slowly because it is hot and weak, not because it is molten.' },
-      { claim: 'Continents and oceans are the plates.', correction: 'Many plates carry both continental and oceanic crust; plate edges often do not match coastlines.' },
+      { claim: 'Plates float on a layer of liquid magma.', correction: 'The asthenosphere beneath the plates is hot, semi-solid material that can soften and flow slowly over geologic time.' },
+      { claim: 'Continents and oceans are the plates.', correction: 'Many plates carry both continents and ocean basins, so plates are not the same as continents and oceans.' },
     ],
     openQuestions: [
-      'The relative importance of slab pull, ridge push and mantle drag, and when plate tectonics began on Earth, are still debated.',
+      'The relative importance of slab pull, ridge push and mantle convection is still debated.',
     ],
     history: [
       { text: 'The supercontinent Pangaea began to break up about 225–200 million years ago.', source: 'usgs-dynamic-earth' },
@@ -276,7 +277,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['plate-tectonics'],
     views: [DEEPTIME],
     terms: ['lithosphere', 'asthenosphere', 'subduction', 'mid-ocean-ridge'],
-    sources: ['nps-plate-tectonics', 'usgs-dynamic-earth'],
+    sources: ['nps-plate-tectonics', 'usgs-dynamic-earth', 'usgs-dynamic-understanding', 'usgs-dynamic-developing',
+      'usgs-dynamic-unanswered', 'usgs-dynamic-hotspots', 'usgs-dynamic-inside', 'usgs-interior-earth'],
     keywords: ['tectonics', 'plates', 'seafloor spreading', 'slab pull', 'ridge push'],
   },
   {
@@ -444,21 +446,21 @@ export const CONCEPTS: Concept[] = [
     aliases: ['P waves', 'S waves', 'surface waves', 'primary wave', 'secondary wave'],
     discipline: 'earth',
     taxonomy: [...TECTONIC, 'earthquakes-volcanoes'],
-    summary: 'Earthquake energy travels as body waves (fast compressional P and slower shear S waves) and slower surface waves that cause most damage.',
+    summary: 'Earthquake energy travels as body waves (fast compressional P and slower shear S waves) and slower surface waves, which cause most of the shaking people feel.',
     levels: {
       foundational: {
         body: [
-          'When a fault slips, energy spreads through the Earth as waves, like ripples from a stone dropped in a pond. The fastest waves (P waves) push and pull the rock in the direction they travel, like a pulse along a stretched spring. Slower S waves shake the rock side to side. Waves along the surface arrive last and usually shake buildings hardest.',
+          'When a fault slips, energy spreads through the Earth as waves, like ripples from a stone dropped in a pond. The fastest waves (P waves) push and pull the rock in the direction they travel, the way sound waves squeeze and stretch air. Slower S waves shake the rock side to side. Waves along the surface arrive last, and one kind, the Rayleigh wave, causes most of the shaking people feel.',
         ],
       },
       intermediate: {
         body: [
-          'P (primary) waves are compressional and travel through solids, liquids and gases. S (secondary) waves are shear waves and cannot travel through liquids. Because P waves arrive first, the delay between P and S arrivals at a station grows with distance, which lets seismologists estimate how far away an earthquake was; three or more stations locate it.',
+          'P (primary) waves are compressional and travel through solid rock and through liquids. S (secondary) waves are shear waves and cannot travel through liquids. Because P waves arrive first, the delay between P and S arrivals at a station grows with distance, which lets seismologists estimate how far away an earthquake was; three stations locate it.',
         ],
       },
       advanced: {
         body: [
-          'Body-wave speeds depend on the elastic properties and density of the rock, so travel times sample Earth’s interior. The S-wave shadow beyond a certain distance from an earthquake indicates a liquid outer core; refraction of P waves produces a P-wave shadow zone too. Simplification: a uniform-speed model is often used for teaching the S–P distance method, but real speeds increase with depth, curving ray paths.',
+          'Body-wave speeds depend on the kind of rock they pass through, so travel times sample Earth’s interior. The S-wave shadow beyond a certain distance from an earthquake indicates a liquid outer core; refraction of P waves produces a P-wave shadow zone too. Simplification: a uniform-speed model is often used for teaching the S–P distance method, but real speeds change with depth, curving ray paths.',
         ],
       },
     },
@@ -470,7 +472,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['wave-lab'],
     views: [{ label: 'Wave laboratory', route: '#/spectral/lab' }],
     terms: ['p-wave', 's-wave', 'seismograph'],
-    sources: ['usgs-science-of-earthquakes'],
+    sources: ['usgs-science-of-earthquakes', 'mtu-upseis-body-waves', 'mtu-upseis-surface-waves', 'iris-shadow-zone',
+      'usgs-interior-earth'],
   },
   {
     slug: 'earthquake-magnitude',
@@ -478,11 +481,11 @@ export const CONCEPTS: Concept[] = [
     aliases: ['Richter scale', 'moment magnitude', 'Mw', 'seismic moment', 'magnitude scale'],
     discipline: 'earth',
     taxonomy: [...TECTONIC, 'earthquakes-volcanoes'],
-    summary: 'Magnitude is a logarithmic measure of an earthquake’s size; today the moment magnitude Mw, based on seismic moment, is the standard for large quakes.',
+    summary: 'Magnitude is a logarithmic measure of an earthquake’s size; the moment magnitude Mw, based on seismic moment, works for all sizes, including the largest quakes.',
     levels: {
       foundational: {
         body: [
-          'Magnitude is a single number for how big an earthquake was. The scale is logarithmic: each step up means a much bigger earthquake, not just a little bigger, like going from a pebble to a boulder rather than from one pebble to two. The original scale was defined by Richter and Gutenberg in 1935; most agencies now use the moment magnitude.',
+          'Magnitude is a single number for how big an earthquake was. The scale is logarithmic: each whole step up means ten times the wave amplitude on a seismogram, not just a little more. The original scale was defined by Richter and Gutenberg in 1935; today it is used mainly for small local quakes, and moment magnitude for the rest.',
         ],
       },
       intermediate: {
@@ -492,7 +495,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'The seismic moment M₀ = μ·A·D (rigidity × rupture area × average slip) is obtained from long-period waveforms. USGS gives the moment-magnitude relation below with M₀ in dyne-centimetres. Because of the 2/3 factor, one unit of Mw corresponds to a factor 10^1.5 (about 32) in seismic moment.',
+          'The seismic moment M₀ = μ·A·D (rigidity × rupture area × average slip) is obtained from long-period waveforms. USGS gives the moment-magnitude relation below with M₀ in dyne-centimetres. Each whole unit of magnitude corresponds to about 32 times more energy released.',
         ],
       },
     },
@@ -503,7 +506,7 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'Mw', meaning: 'moment magnitude (dimensionless)' },
           { symbol: 'M₀', meaning: 'scalar seismic moment', unit: 'dyne·cm' },
         ],
-        validity: 'As stated by USGS, the constant 16.1 is for M₀ in dyne-cm (1 dyne·cm = 10⁻⁷ N·m).',
+        validity: 'As stated by USGS, the constant 16.1 is for M₀ in dyne-cm; with M₀ in N·m the constant is 9.1.',
       },
       {
         expr: 'M₀ = μ·A·D', name: 'Seismic moment',
@@ -512,19 +515,20 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'A', meaning: 'rupture area of the fault', unit: 'm²' },
           { symbol: 'D', meaning: 'average slip on the fault', unit: 'm' },
         ],
-        validity: 'Point-source (far-field) description of a shear rupture; gives N·m in SI units.',
+        validity: 'In metric units the seismic moment is in N·m.',
       },
     ],
     misconceptions: [
-      { claim: 'A magnitude 6 is twice as strong as a magnitude 3.', correction: 'The scale is logarithmic: each whole step is about 32 times more seismic moment, so the difference is enormous.' },
-      { claim: 'Everyone still uses the Richter scale.', correction: 'Richter’s 1935 local magnitude is historical; agencies now usually report moment magnitude.' },
+      { claim: 'A magnitude 6 is twice as strong as a magnitude 3.', correction: 'The scale is logarithmic: each whole step is about 32 times more energy released, so the difference is enormous.' },
+      { claim: 'Everyone still uses the Richter scale.', correction: 'Richter’s 1935 local magnitude is now used mainly for small local quakes; for others, moment magnitude is the more accurate measure.' },
     ],
     prerequisites: ['earthquakes'],
     related: ['seismic-waves'],
     simulations: [],
     views: [],
     terms: ['seismic-moment', 'seismograph'],
-    sources: ['usgs-magnitude-types', 'usgs-science-of-earthquakes'],
+    sources: ['usgs-magnitude-types', 'usgs-science-of-earthquakes', 'usgs-magnitude-energy-intensity',
+      'usgs-glossary-earthquake', 'usgs-seismogenic-zone-moment'],
   },
   {
     slug: 'volcanoes',
@@ -737,17 +741,17 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Earth is about 4.54 billion years old. To make sense of such a long span, geologists divide it into named chunks (eons, eras, periods, epochs), much as a book is divided into parts, chapters and pages. The boundaries usually mark big changes recorded in rocks, such as mass extinctions.',
+          'Earth is about 4.54 billion years old. To make sense of such a long span, geologists divide it into named chunks (eons, eras, periods, epochs), much as we divide a calendar year into months, weeks and days. The boundaries usually mark big changes recorded in rocks, such as mass extinctions.',
         ],
       },
       intermediate: {
         body: [
-          'The order of the time scale comes from relative dating of rock layers and fossils. Numbers in years come from radiometric dating: some atoms in minerals decay at a steady, known rate, so the ratio of remaining parent atoms to accumulated daughter atoms works as a clock. The internationally agreed boundary ages are kept by the International Commission on Stratigraphy and revised as measurements improve.',
+          'The order of the time scale comes from relative dating of rock layers and fossils. Numbers in years come from radiometric dating: some atoms in minerals decay at a steady, known rate, so the ratio of remaining parent atoms to accumulated daughter atoms works as a clock. The formal divisions are set by international committees, including the International Commission on Stratigraphy, and are refined as dating improves.',
         ],
       },
       advanced: {
         body: [
-          'For a closed mineral that started with no daughter atoms, the age follows from exponential decay (below). Validity: the mineral must not have gained or lost parent or daughter atoms since it formed, and the decay constant must be known; different isotope systems are used for different age ranges, and cross-checking them tests these assumptions.',
+          'For a closed mineral that started with no daughter atoms, the age follows from exponential decay (below). Validity: an age dates the last time the rock was melted or strongly disturbed; where feasible, two or more methods are used on the same rock to confirm the result.',
         ],
       },
     },
@@ -755,16 +759,16 @@ export const CONCEPTS: Concept[] = [
       {
         expr: 't = (1/λ)·ln(1 + D/P)', name: 'Radiometric age',
         variables: [
-          { symbol: 't', meaning: 'time since the mineral closed', unit: 's (usually quoted in years)' },
+          { symbol: 't', meaning: 'age of the rock or mineral specimen', unit: 'usually quoted in years' },
           { symbol: 'λ', meaning: 'decay constant of the parent isotope (ln 2 / half-life)', unit: 's⁻¹' },
           { symbol: 'D', meaning: 'number of radiogenic daughter atoms now present' },
           { symbol: 'P', meaning: 'number of parent atoms now present' },
         ],
-        validity: 'Closed system, no initial daughter (or a correction for it), known λ.',
+        validity: 'Assumes the parent atoms at the start equal P + D (no initial daughter), and a known λ.',
       },
     ],
     misconceptions: [
-      { claim: 'Radiometric dates are guesses that could be off by any amount.', correction: 'Decay rates are measured in the laboratory, and independent isotope systems applied to the same rocks agree; stated uncertainties are typically small fractions of the age.' },
+      { claim: 'Radiometric dates are guesses that could be off by any amount.', correction: 'Ancient rocks dated by several independent methods give consistent results, so their ages are considered correct to within a few percent.' },
     ],
     history: [
       { text: 'Earth’s age is about 4.54 billion years.', source: 'usgs-age-earth' },
@@ -774,6 +778,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['radioactive-decay'],
     views: [DEEPTIME, { label: 'Ice ages and the orbit', route: '#/meteorology/iceages' }],
     terms: ['law-of-superposition'],
-    sources: ['usgs-age-earth', 'ics-chart-2024', 'nps-mass-extinctions'],
+    sources: ['usgs-age-earth', 'ics-chart-2024', 'nps-mass-extinctions', 'nps-geologic-time-scale',
+      'usgs-geologic-age-radioactive-decay', 'usgs-geotime-radiometric', 'ucl-vermeesch-geochronology-ch2',
+      'nps-radiometric-age-dating'],
   },
 ];

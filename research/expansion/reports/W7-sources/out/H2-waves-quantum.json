@@ -1,0 +1,3142 @@
+{
+ "group": "H2-waves-quantum",
+ "pages": [
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/mod6.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/wien.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/stefan.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/absrad.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/bbrc.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/bkg3k.html",
+   "status": "read",
+   "note": "not cited; glossary covers CMB"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/radfrm.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://lambda.gsfc.nasa.gov/product/cobe/",
+   "status": "read",
+   "note": "not cited; glossary covers CMB"
+  },
+  {
+   "url": "https://science.nasa.gov/mission/cobe/",
+   "status": "read",
+   "note": "navigation only, not cited"
+  },
+  {
+   "url": "https://science.nasa.gov/universe/glossary/",
+   "status": "read",
+   "note": "existing source nasa-glossary"
+  },
+  {
+   "url": "https://science.nasa.gov/ems/07_infraredwaves",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/wavsol.html",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/string.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/tralon.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/waveq.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/souspe.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/interf.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/wavplt.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/watwav2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/intens.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/wpack.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/beat.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/sound.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/powstr.html",
+   "status": "read",
+   "note": "not cited; formulas are images"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/wavrel.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/standw.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/emwv.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/wavrel.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/wave.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/disp.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/group.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/superp.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/grpvel.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/wavpack.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/wavcon.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/wavecon.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/wvel.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/powerstr.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/disper.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/disper.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://science.nasa.gov/ems/02_anatomy",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/refr.html",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/refr2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/phyopt/totint.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/dispersion.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/phyopt/fermat.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/optmod/fibopt.html",
+   "status": "read",
+   "note": "not cited; totint covers fibres"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/phyopt/huygen.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/raydia.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/totint.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/fermat.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/phyopt/fibopt.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/refrac.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/indrf.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/refraction/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://science.nasa.gov/ems/03_behaviors",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://science.nasa.gov/ems/",
+   "status": "read",
+   "note": "existing nasa-tour-ems; index page with one-line summaries per band"
+  },
+  {
+   "url": "https://science.nasa.gov/ems/01_intro",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://science.nasa.gov/ems/11_xrays",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://science.nasa.gov/ems/05_radiowaves",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://science.nasa.gov/ems/06_microwaves",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://science.nasa.gov/ems/10_ultravioletwaves",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://science.nasa.gov/ems/09_visiblelight",
+   "status": "read",
+   "note": "not cited here"
+  },
+  {
+   "url": "https://science.nasa.gov/ems/13_blackbody",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?h",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?e",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/wavrel.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/mod2.html",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/mod1.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/mod3.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://physics.info/photoelectric/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/uncer.html",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/uncer2.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/uncer.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/mom.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S1.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S7.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S10.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.maths.dur.ac.uk/users/kasper.peeters/mathphys/uncertainty.html",
+   "status": "read",
+   "note": "only table of contents in extracted text; not cited"
+  },
+  {
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S3.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S4.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/pbox.html",
+   "status": "read",
+   "note": "formulas are images; text used"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/debrog.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physicslabs.colorado.edu/demos/modern-physics/atomic-physics/resonance-radiation/quantum-dots/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/pbox2.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/debrog.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/qdot.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/qdot.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/zeropt.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S5.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/barr.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/alptun.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/alpdec.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://www.nature.com/articles/122439a0",
+   "status": "read",
+   "note": "article page with abstract and Nature commentary text"
+  },
+  {
+   "url": "https://pages.uoregon.edu/jschombe/glossary/quantum_tunneling.html",
+   "status": "read",
+   "note": "no usable text extracted; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/barr2.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/tunnel.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/stm.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/solids/stm.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/stm.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/halfli2.html",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/halfli.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radact.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radrisk.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/geiger.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/beta.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Math/poifcn.html",
+   "status": "read",
+   "note": "general Poisson page, not about decay; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radact2.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radexp.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/actcon.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radtyp.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/scint.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radioact.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radcon.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radiation.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/radioisotope-power-systems-faq/",
+   "status": "read",
+   "note": "existing nasa-rps-faq; gives 88 years"
+  },
+  {
+   "url": "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/about-plutonium-238/",
+   "status": "read",
+   "note": "also 88 years; not cited"
+  },
+  {
+   "url": "https://www.nrc.gov/reading-rm/basic-ref/glossary/becquerel-bq.html",
+   "status": "failed",
+   "note": "robots 403"
+  },
+  {
+   "url": "https://www.cdc.gov/radiation-health/about/how-to-measure-radiation.html",
+   "status": "failed",
+   "note": "robots 403"
+  },
+  {
+   "url": "https://www.epa.gov/radiation/radiation-terms-and-units",
+   "status": "read",
+   "note": "not cited; HyperPhysics used"
+  },
+  {
+   "url": "https://physics.nist.gov/cuu/Units/units.html",
+   "status": "read",
+   "note": "no becquerel in text; not cited"
+  },
+  {
+   "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+   "status": "read",
+   "note": "no becquerel in text; not cited"
+  },
+  {
+   "url": "https://physics.nist.gov/cuu/Units/SIderived.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.fourmilab.ch/etexts/einstein/specrel/www/",
+   "status": "read",
+   "note": "existing einstein-1905; text with LaTeX image alts"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/tdil.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/muon.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/releng.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/relmom.html",
+   "status": "read",
+   "note": "formulas are images; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/ltrans.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/einvel.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/conrel.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/postul.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/rellen.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/gpsrel.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/space-time/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.info/mass-energy/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.info/general-relativity/",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://physics.info/time-dilation/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/relativity-energy/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/einstein/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/relativity-space/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/relativity-time/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/relativity-mass/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/special-relativity/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/relativity/",
+   "status": "failed",
+   "note": "404"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "hyperphysics-blackbody",
+   "title": "Blackbody Radiation",
+   "url": "https://hyperphysics.gsu.edu/hbase/mod6.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "A blackbody absorbs all radiation incident on it",
+    "Planck derived his radiation formula by assuming cavity modes are quantized with quantum energy equal to Planck’s constant times the frequency"
+   ]
+  },
+  {
+   "id": "hyperphysics-wien",
+   "title": "Wien's Displacement Law",
+   "url": "https://hyperphysics.gsu.edu/hbase/wien.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "As a blackbody gets hotter its total radiated energy rises and its peak moves to shorter wavelengths; peak wavelength times temperature is a constant",
+    "Wien’s law is used to find the temperatures of stars; stars approximate blackbody radiators"
+   ]
+  },
+  {
+   "id": "hyperphysics-stefan",
+   "title": "Stefan-Boltzmann Law",
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/stefan.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Energy radiated per second per unit area by a blackbody is proportional to the fourth power of absolute temperature",
+    "Real objects use an emissivity e between 0 and 1 (1 for an ideal radiator)",
+    "Thermal radiation is energy carried away by electromagnetic waves"
+   ]
+  },
+  {
+   "id": "hyperphysics-good-absorber",
+   "title": "A Good Absorber is a Good Emitter",
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/absrad.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "The same emissivity applies to emission and absorption, so a good absorber of radiation is also a good emitter (thermal-equilibrium argument and Einstein coefficients)"
+   ]
+  },
+  {
+   "id": "hyperphysics-radiation-curves",
+   "title": "Blackbody Radiation: Radiation Curves",
+   "url": "https://hyperphysics.gsu.edu/hbase/bbrc.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Between about 900 K and 1000 K a blackbody glows dull red; radiation from the human body and ordinary surroundings is essentially all infrared"
+   ]
+  },
+  {
+   "id": "nasa-ems-infrared",
+   "title": "Infrared Waves",
+   "url": "https://science.nasa.gov/ems/07_infraredwaves",
+   "kind": "book",
+   "authors": "NASA Science Mission Directorate",
+   "year": "2010",
+   "institution": "NASA",
+   "usedFor": [
+    "Very hot objects such as fire also emit visible light; cooler objects such as humans emit only infrared, which our eyes cannot see",
+    "Infrared has longer wavelengths than visible light"
+   ]
+  },
+  {
+   "id": "nasa-ems-anatomy",
+   "title": "Anatomy of an Electromagnetic Wave",
+   "url": "https://science.nasa.gov/ems/02_anatomy",
+   "kind": "book",
+   "authors": "NASA Science Mission Directorate",
+   "year": "2010",
+   "institution": "NASA",
+   "usedFor": [
+    "Classical waves transfer energy without transporting matter; mechanical waves need a medium, electromagnetic waves travel through vacuum",
+    "Frequency is crests passing per second (Hz); wavelength is the distance between crests; energy rises as wavelength shortens",
+    "Light, electromagnetic waves and radiation are the same phenomenon; photons travel at the speed of light"
+   ]
+  },
+  {
+   "id": "hyperphysics-wave-motion",
+   "title": "Wave Motion",
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/wavplt.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "A pebble in a pond makes ripples spreading outward while a floating fishing float bobs up and down; pond ripples are transverse, sound in air longitudinal"
+   ]
+  },
+  {
+   "id": "hyperphysics-transverse-longitudinal",
+   "title": "Transverse and Longitudinal Waves",
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/tralon.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Transverse waves displace the medium perpendicular to travel (pond ripple, string wave); longitudinal waves displace it parallel (sound in air)"
+   ]
+  },
+  {
+   "id": "hyperphysics-wave-equation",
+   "title": "Wave Equation",
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/waveq.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "In the wave equation v is the phase velocity; for a string it comes from Newton’s second law on a segment; ideal string assumptions include small displacements and slopes and no bending stiffness"
+   ]
+  },
+  {
+   "id": "hyperphysics-string-waves",
+   "title": "Standing Waves on a String",
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/string.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Wave velocity on a stretched string is the square root of tension over mass per unit length"
+   ]
+  },
+  {
+   "id": "hyperphysics-sound-speed",
+   "title": "Speed of Sound",
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/souspe.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Sound speed in air is set by the air and does not depend on amplitude, frequency or wavelength"
+   ]
+  },
+  {
+   "id": "hyperphysics-sound-interference",
+   "title": "Interference of Sound",
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/interf.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Overlapping waves interfere constructively or destructively; interference produces standing waves and beats"
+   ]
+  },
+  {
+   "id": "hyperphysics-sound-intensity",
+   "title": "Sound Intensity",
+   "url": "https://hyperphysics.gsu.edu/hbase/Sound/intens.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "The power carried by a travelling wave is proportional to the square of its amplitude"
+   ]
+  },
+  {
+   "id": "hyperphysics-ocean-waves",
+   "title": "Ocean Waves",
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/watwav2.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Ocean wave speed depends on wavelength (normal dispersion for gravity waves, anomalous for capillary waves); water particles move in near-circles without much net advance"
+   ]
+  },
+  {
+   "id": "hyperphysics-refraction-water",
+   "title": "Refraction of Light by Water",
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/refr2.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Water has index 4/3, so light travels 3/4 as fast as in vacuum; refraction at the surface gives the broken-pencil effect and makes submerged objects look shallower"
+   ]
+  },
+  {
+   "id": "hyperphysics-total-internal-reflection",
+   "title": "Total Internal Reflection",
+   "url": "https://hyperphysics.gsu.edu/hbase/phyopt/totint.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Going into a lower-index medium light bends away from the normal; beyond the critical angle there is total internal reflection, important in fibre optics; the critical angle can be measured to find an index"
+   ]
+  },
+  {
+   "id": "hyperphysics-dispersion",
+   "title": "Dispersion",
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/dispersion.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Chromatic dispersion is the change of index with wavelength; blue travels more slowly than red; dispersion separates colours in a prism"
+   ]
+  },
+  {
+   "id": "hyperphysics-fermat",
+   "title": "Reflection and Fermat's Principle",
+   "url": "https://hyperphysics.gsu.edu/hbase/phyopt/fermat.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Fermat’s principle: light follows the path of least time; Snell’s law can be derived from it using n = c/v"
+   ]
+  },
+  {
+   "id": "physics-info-refraction",
+   "title": "Refraction – The Physics Hypertextbook",
+   "url": "https://physics.info/refraction/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook",
+   "usedFor": [
+    "Snell’s law written n1 sin θ1 = n2 sin θ2; the critical angle from n1 sin θc = n2 sin 90° for light going from a slow to a fast medium; history of Snel and Descartes"
+   ]
+  },
+  {
+   "id": "nasa-ems-behaviors",
+   "title": "Wave Behaviors",
+   "url": "https://science.nasa.gov/ems/03_behaviors",
+   "kind": "book",
+   "authors": "NASA Science Mission Directorate",
+   "year": "2010",
+   "institution": "NASA",
+   "usedFor": [
+    "Refraction: light changes direction between media because its speed changes; light is slower in water; a prism separates wavelengths",
+    "Diffraction is most pronounced for objects comparable in size to the wavelength"
+   ]
+  },
+  {
+   "id": "nasa-ems-intro",
+   "title": "Introduction to the Electromagnetic Spectrum",
+   "url": "https://science.nasa.gov/ems/01_intro",
+   "kind": "book",
+   "authors": "NASA Science Mission Directorate",
+   "year": "2010",
+   "institution": "NASA",
+   "usedFor": [
+    "EM energy spans radio to gamma rays; radios, x-ray machines and microwave ovens use different portions",
+    "Gamma rays, x-rays and some ultraviolet are ionizing and can knock electrons out of atoms; the atmosphere blocks high-energy radiation"
+   ]
+  },
+  {
+   "id": "nasa-ems-xrays",
+   "title": "X-Rays",
+   "url": "https://science.nasa.gov/ems/11_xrays",
+   "kind": "book",
+   "authors": "NASA Science Mission Directorate",
+   "year": "2010",
+   "institution": "NASA",
+   "usedFor": [
+    "X-rays have higher energy and shorter wavelengths than ultraviolet; skin is nearly transparent to them while bone absorbs more; the atmosphere blocks x-rays so telescopes go above it"
+   ]
+  },
+  {
+   "id": "nist-codata-c",
+   "title": "CODATA Value: speed of light in vacuum",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+   "kind": "database",
+   "authors": "NIST",
+   "year": "n.d.",
+   "institution": "NIST Physical Measurement Laboratory",
+   "usedFor": [
+    "Speed of light in vacuum c = 299 792 458 m/s, exact"
+   ]
+  },
+  {
+   "id": "nist-codata-h",
+   "title": "CODATA Value: Planck constant",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?h",
+   "kind": "database",
+   "authors": "NIST",
+   "year": "n.d.",
+   "institution": "NIST Physical Measurement Laboratory",
+   "usedFor": [
+    "Planck constant h = 6.626 070 15 × 10⁻³⁴ J/Hz, exact"
+   ]
+  },
+  {
+   "id": "nist-codata-e",
+   "title": "CODATA Value: elementary charge",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?e",
+   "kind": "database",
+   "authors": "NIST",
+   "year": "n.d.",
+   "institution": "NIST Physical Measurement Laboratory",
+   "usedFor": [
+    "Elementary charge e = 1.602 176 634 × 10⁻¹⁹ C, exact"
+   ]
+  },
+  {
+   "id": "hyperphysics-traveling-wave",
+   "title": "Wave Relationship",
+   "url": "https://hyperphysics.gsu.edu/hbase/wavrel.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Wavelength = speed × period, and with f = 1/T the wave relationship; it applies to sound, light and other electromagnetic waves"
+   ]
+  },
+  {
+   "id": "hyperphysics-photoelectric-observations",
+   "title": "Wave-Particle Duality / The Photoelectric Effect",
+   "url": "https://hyperphysics.gsu.edu/hbase/mod1.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Photoelectric observations: no time lag; brighter light gives more electrons but not more maximum energy; red light ejects none at any intensity; weak violet light ejects few but more energetic electrons",
+    "Ejected-electron energy is proportional to frequency; the photon gives all its energy to the electron"
+   ]
+  },
+  {
+   "id": "physics-info-photoelectric",
+   "title": "Photoelectric Effect – The Physics Hypertextbook",
+   "url": "https://physics.info/photoelectric/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook",
+   "usedFor": [
+    "Kmax = E − φ with E = hf and φ = hf0; Kmax = eV0 from the stopping potential",
+    "Below the threshold frequency no photoelectrons however bright the light; energy-versus-frequency lines have slope equal to Planck’s constant",
+    "History: Hertz 1887, Lenard, Millikan 1914, Einstein 1905"
+   ]
+  },
+  {
+   "id": "lancaster-phys223-waves-particles",
+   "title": "I Waves are particles, particles are waves",
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S1.html",
+   "kind": "book",
+   "authors": "Henning Schomerus",
+   "year": "n.d.",
+   "institution": "Lancaster University, PHYS223 Quantum Mechanics lecture notes",
+   "usedFor": [
+    "Photons carry energy E = ħω and momentum p = ħk; ħ is the reduced Planck constant with h = 2πħ",
+    "Matter waves: ω = E/ħ, k = p/ħ; the probability density of a particle is |Ψ|²"
+   ]
+  },
+  {
+   "id": "lancaster-phys223-uncertainty",
+   "title": "VII Momentum probabilities and the uncertainty principle",
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S7.html",
+   "kind": "book",
+   "authors": "Henning Schomerus",
+   "year": "n.d.",
+   "institution": "Lancaster University, PHYS223 Quantum Mechanics lecture notes",
+   "usedFor": [
+    "Uncertainty is the standard deviation; Δx Δp ≥ ħ/2; a narrow position wave function means a broad momentum wave function",
+    "A particle can never rest at a potential minimum (zero-point energy)",
+    "Energy-time relation: time is a parameter, not an operator; a decaying excitation has a frequency spread ~1/Δt"
+   ]
+  },
+  {
+   "id": "lancaster-phys223-measurement",
+   "title": "X Consequences of the measurement postulate",
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S10.html",
+   "kind": "book",
+   "authors": "Henning Schomerus",
+   "year": "n.d.",
+   "institution": "Lancaster University, PHYS223 Quantum Mechanics lecture notes",
+   "usedFor": [
+    "Uncertainty is the root-mean-square standard deviation; expectation values average many experiments on identically prepared systems",
+    "[x, p] = iħ gives Δx Δp ≥ ħ/2; non-commuting observables cannot both be fixed at once"
+   ]
+  },
+  {
+   "id": "hyperphysics-momentum",
+   "title": "Momentum",
+   "url": "https://hyperphysics.gsu.edu/hbase/mom.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Momentum is mass times velocity, a vector, SI unit kg m/s"
+   ]
+  },
+  {
+   "id": "lancaster-phys223-schrodinger",
+   "title": "II The Schrödinger equation",
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S2.html",
+   "kind": "book",
+   "authors": "Henning Schomerus",
+   "year": "n.d.",
+   "institution": "Lancaster University, PHYS223 Quantum Mechanics lecture notes",
+   "usedFor": [
+    "Stationary Schrödinger equation for a particle of mass m in a one-dimensional potential; separation of the time factor exp(−iEt/ħ)"
+   ]
+  },
+  {
+   "id": "lancaster-phys223-square-well",
+   "title": "IV A first example: particle in the square well",
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S4.html",
+   "kind": "book",
+   "authors": "Henning Schomerus",
+   "year": "n.d.",
+   "institution": "Lancaster University, PHYS223 Quantum Mechanics lecture notes",
+   "usedFor": [
+    "Infinite square well of width L: ψ = 0 at the walls selects kn = nπ/L, quantising energy En = π²ħ²n²/(2mL²); like a guitar string clamped between walls",
+    "Ground-state energy above the potential minimum (zero-point energy); |ψ|² is the position probability density; the particle is delocalised"
+   ]
+  },
+  {
+   "id": "hyperphysics-particle-in-box",
+   "title": "Particle in a Box",
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/pbox.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Box of length L with infinite walls: the wavefunction must vanish at the walls",
+    "In a finite well the wavefunction penetrates the walls, so levels lie lower than for the infinite well; smaller confinement needs larger energy"
+   ]
+  },
+  {
+   "id": "hyperphysics-debroglie",
+   "title": "Wave Nature of Electron",
+   "url": "https://hyperphysics.gsu.edu/hbase/debrog.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "De Broglie wavelength = h/(mass × velocity); electron wave nature explains discrete atomic energy levels and is used in the particle-in-a-box model"
+   ]
+  },
+  {
+   "id": "cu-boulder-quantum-dots",
+   "title": "Quantum Dots | Physics Undergraduate Labs",
+   "url": "https://physicslabs.colorado.edu/demos/modern-physics/atomic-physics/resonance-radiation/quantum-dots/",
+   "kind": "book",
+   "authors": "Physics Undergraduate Labs",
+   "year": "n.d.",
+   "institution": "University of Colorado Boulder",
+   "usedFor": [
+    "Quantum dots of different sizes fluoresce in different colours; in the particle-in-a-box picture smaller dots have larger energy gaps and emit shorter wavelengths"
+   ]
+  },
+  {
+   "id": "lancaster-phys223-tunnelling",
+   "title": "V Further examples: bound states, extended states, and tunneling",
+   "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S5.html",
+   "kind": "book",
+   "authors": "Henning Schomerus",
+   "year": "n.d.",
+   "institution": "Lancaster University, PHYS223 Quantum Mechanics lecture notes",
+   "usedFor": [
+    "Rectangular barrier of height V0 and length L: inside, ψ decays with κ = √(2m(V0 − E))/ħ; T = 16E(V0 − E)/V0² · e^(−2κL) for κL ≫ 1",
+    "A classical particle with E < V0 is reflected; tunnel probability is very small for long or high barriers"
+   ]
+  },
+  {
+   "id": "hyperphysics-barrier-penetration",
+   "title": "Tunneling, Barrier Penetration",
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/barr.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Classically a particle with E below the barrier height cannot penetrate; the wavefunction decays exponentially inside and continues beyond, so there is a finite tunnelling probability"
+   ]
+  },
+  {
+   "id": "hyperphysics-alpha-tunneling",
+   "title": "Alpha Particle Tunneling",
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/alptun.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Alpha half-lives span 20 orders of magnitude for a factor-two energy range, modelled by tunnelling through the Coulomb barrier; tunnelling does not change the particle’s energy"
+   ]
+  },
+  {
+   "id": "nature-gurney-condon-1928-page",
+   "title": "Wave Mechanics and Radioactive Disintegration",
+   "url": "https://www.nature.com/articles/122439a0",
+   "kind": "journal-article",
+   "authors": "Ronald W. Gurney, Edward U. Condon",
+   "year": "1928",
+   "institution": "Nature 122, 439",
+   "usedFor": [
+    "Article page: disintegration follows from quantum mechanics without special hypothesis; Nature’s note says Gurney and Condon (and independently Gamow) explained alpha decay by tunnelling in 1928; the alpha particle “slips away almost unnoticed”"
+   ]
+  },
+  {
+   "id": "hyperphysics-half-life-basics",
+   "title": "Radioactive Half-Life",
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/halfli.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Half-life is the time for half the nuclei in a sample to decay; after two half-lives one fourth remains, after three one eighth"
+   ]
+  },
+  {
+   "id": "hyperphysics-radioactivity",
+   "title": "Radioactivity",
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radact.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Many nuclear isotopes are unstable and emit radiation, most commonly alpha, beta and gamma; decay transmutes nuclei into other elements; the alpha particle is a helium nucleus; gamma rays are electromagnetic"
+   ]
+  },
+  {
+   "id": "hyperphysics-radiation-risk",
+   "title": "Radiation Risk",
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/radrisk.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "One becquerel is the activity producing one nuclear decay per second; 1 curie = 3.7 × 10¹⁰ becquerels"
+   ]
+  },
+  {
+   "id": "hyperphysics-geiger",
+   "title": "Geiger Counter",
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/geiger.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Geiger counters are ionization detectors giving an avalanche pulse for each single event, often heard as clicks"
+   ]
+  },
+  {
+   "id": "physics-info-space-time",
+   "title": "Space-Time – The Physics Hypertextbook",
+   "url": "https://physics.info/space-time/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook",
+   "usedFor": [
+    "Postulates: laws of physics the same in all inertial frames; speed of light in vacuum the same in all inertial frames whatever the motion of observer or source",
+    "Since 1983 c = 299,792,458 m/s exactly, defining the metre; time dilation t = γt0 with γ = 1/√(1 − v²/c²); length contraction"
+   ]
+  },
+  {
+   "id": "physics-info-mass-energy",
+   "title": "Mass-Energy – The Physics Hypertextbook",
+   "url": "https://physics.info/mass-energy/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook",
+   "usedFor": [
+    "Lorentz factor γ; relativistic momentum p = γmv and energy E = γmc², reducing to E = mc² at rest; nothing with mass can travel at the speed of light"
+   ]
+  },
+  {
+   "id": "hyperphysics-time-dilation",
+   "title": "Time dilation/length contraction",
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/tdil.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "A moving clock is seen to run slow; time measured in the clock’s rest frame is the proper time; lengths contract along the motion; the real mass is the rest mass"
+   ]
+  },
+  {
+   "id": "hyperphysics-hafele-keating",
+   "title": "Hafele-Keating Experiment",
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "In 1971 four cesium atomic clocks flown around the world on airliners tested time dilation; predicted and measured gains and losses agreed"
+   ]
+  },
+  {
+   "id": "hyperphysics-muon-experiment",
+   "title": "Muon Experiment in Relativity",
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/muon.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Far more muons reach the ground than their 1.56 µs half-life allows without relativity; time dilation explains the longer range of fast particles"
+   ]
+  },
+  {
+   "id": "hyperphysics-relativistic-energy",
+   "title": "Relativistic Energy",
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/releng.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Einstein’s energy relation includes kinetic and rest-mass energy; at rest the energy is the rest mass energy"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "blackbody-radiation",
+   "add_sources": [
+    "hyperphysics-blackbody",
+    "hyperphysics-wien",
+    "hyperphysics-stefan",
+    "hyperphysics-good-absorber",
+    "hyperphysics-radiation-curves",
+    "nasa-ems-infrared"
+   ],
+   "remove_sources": [],
+   "note": "Cited Planck scan and DOI were unreadable; HyperPhysics blackbody pages, the NASA glossary entries and NASA infrared page now carry the text."
+  },
+  {
+   "slug": "wave-speed-frequency-wavelength",
+   "add_sources": [
+    "nasa-ems-anatomy",
+    "hyperphysics-wave-motion",
+    "hyperphysics-transverse-longitudinal",
+    "hyperphysics-wave-equation",
+    "hyperphysics-string-waves",
+    "hyperphysics-sound-speed",
+    "hyperphysics-sound-interference",
+    "hyperphysics-sound-intensity",
+    "hyperphysics-ocean-waves",
+    "hyperphysics-refraction"
+   ],
+   "remove_sources": [],
+   "note": "String formula and definitions were only in the Rayleigh scan or formula images; HyperPhysics wave pages and NASA’s EM-wave anatomy page carry them in text."
+  },
+  {
+   "slug": "refraction-and-snells-law",
+   "add_sources": [
+    "hyperphysics-refraction-water",
+    "hyperphysics-total-internal-reflection",
+    "hyperphysics-dispersion",
+    "hyperphysics-fermat",
+    "physics-info-refraction",
+    "nasa-ems-behaviors",
+    "nasa-glossary"
+   ],
+   "remove_sources": [],
+   "note": "Snell formula was an image and prism method only in a scan; physics.info gives Snell in text, HyperPhysics covers TIR, dispersion, Fermat and water."
+  },
+  {
+   "slug": "electromagnetic-spectrum",
+   "add_sources": [
+    "nasa-ems-intro",
+    "nasa-ems-anatomy",
+    "nasa-ems-xrays",
+    "nasa-glossary",
+    "nist-codata-c",
+    "nist-codata-h",
+    "hyperphysics-traveling-wave",
+    "physics-info-space-time"
+   ],
+   "remove_sources": [
+    {
+     "id": "codata-2018",
+     "why": "landing page holds no constant values; replaced by the NIST value pages for c and h"
+    }
+   ],
+   "note": "NIST landing page had no values and NASA index only summaries; NASA EMS chapter pages, NASA glossary and NIST value pages now carry the text."
+  },
+  {
+   "slug": "photoelectric-effect",
+   "add_sources": [
+    "hyperphysics-photoelectric-observations",
+    "physics-info-photoelectric",
+    "nasa-ems-anatomy",
+    "nist-codata-e"
+   ],
+   "remove_sources": [
+    {
+     "id": "codata-2018",
+     "why": "landing page holds no constant values; NIST value page for e cited instead"
+    }
+   ],
+   "note": "Equations and intensity results were not on the cited page; physics.info gives Einstein’s equation in text and HyperPhysics lists the experimental findings."
+  },
+  {
+   "slug": "heisenberg-uncertainty-principle",
+   "add_sources": [
+    "lancaster-phys223-waves-particles",
+    "lancaster-phys223-uncertainty",
+    "lancaster-phys223-measurement",
+    "hyperphysics-momentum"
+   ],
+   "remove_sources": [],
+   "note": "HyperPhysics page had the formula only as an image; Lancaster PHYS223 lecture notes give Δx Δp ≥ ħ/2, standard deviation, commutator and energy-time relation in text."
+  },
+  {
+   "slug": "particle-in-a-box",
+   "add_sources": [
+    "lancaster-phys223-square-well",
+    "lancaster-phys223-schrodinger",
+    "lancaster-phys223-waves-particles",
+    "lancaster-phys223-uncertainty",
+    "hyperphysics-particle-in-box",
+    "hyperphysics-debroglie",
+    "hyperphysics-momentum",
+    "cu-boulder-quantum-dots"
+   ],
+   "remove_sources": [],
+   "note": "All three cited books were archive.org catalogue records; Lancaster PHYS223 square-well notes and HyperPhysics pages now carry the derivation and levels."
+  },
+  {
+   "slug": "quantum-tunnelling",
+   "add_sources": [
+    "lancaster-phys223-tunnelling",
+    "hyperphysics-barrier-penetration",
+    "hyperphysics-alpha-tunneling",
+    "nature-gurney-condon-1928-page",
+    "lancaster-phys223-schrodinger",
+    "lancaster-phys223-waves-particles"
+   ],
+   "remove_sources": [],
+   "note": "Both sources were archive.org catalogue records; Lancaster notes give the barrier formula in text, HyperPhysics the mechanism and alpha decay, Nature’s page the 1928 history."
+  },
+  {
+   "slug": "radioactive-decay-and-half-life",
+   "add_sources": [
+    "hyperphysics-half-life-basics",
+    "hyperphysics-radioactivity",
+    "hyperphysics-radiation-risk",
+    "hyperphysics-geiger",
+    "nasa-rps-faq",
+    "nature-gurney-condon-1928-page"
+   ],
+   "remove_sources": [],
+   "note": "Formulas were images and Pu-238 only in a DOE PDF; HyperPhysics half-life, radioactivity and activity pages plus NASA RPS FAQ (88 years) now carry the text."
+  },
+  {
+   "slug": "special-relativity-time-dilation",
+   "add_sources": [
+    "physics-info-space-time",
+    "physics-info-mass-energy",
+    "hyperphysics-time-dilation",
+    "hyperphysics-hafele-keating",
+    "hyperphysics-muon-experiment",
+    "hyperphysics-relativistic-energy",
+    "nasa-glossary"
+   ],
+   "remove_sources": [
+    {
+     "id": "codata-2018",
+     "why": "landing page holds no constant values and nothing used for this concept"
+    }
+   ],
+   "note": "Einstein’s paper lacks γ, E = γmc² and tests; physics.info gives postulates, γ and energy in text, HyperPhysics the clock and muon tests."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "blackbody-radiation#1",
+   "v": "FIX",
+   "new": "A black body’s glow depends on its temperature: hotter means more energy radiated and a peak at shorter, bluer wavelengths.",
+   "src": "hyperphysics-wien",
+   "quote": "When the temperature of a blackbody radiator increases, the overall radiated energy increases and the peak of the radiation curve moves to shorter wavelengths.",
+   "why": "page is about blackbodies, not every object"
+  },
+  {
+   "sid": "blackbody-radiation#2",
+   "v": "FIX",
+   "new": "Warm objects give off thermal radiation: electromagnetic waves that carry energy away.",
+   "src": "hyperphysics-stefan",
+   "quote": "Thermal radiation is energy transfer by the emission of electromagnetic waves which carry energy away from the emitting object.",
+   "why": "page does not say everything above absolute zero"
+  },
+  {
+   "sid": "blackbody-radiation#3",
+   "v": "SUPPORTED",
+   "src": "nasa-ems-infrared",
+   "quote": "Other objects, such as humans, are not as hot and only emit only infrared waves. Our eyes cannot see these infrared waves"
+  },
+  {
+   "sid": "blackbody-radiation#4",
+   "v": "FIX",
+   "new": "Heated to about 900–1000 K, an object starts to glow a dull red.",
+   "src": "hyperphysics-radiation-curves",
+   "quote": "Somewhere in the range 900K to 1000K, the blackbody spectrum encroaches enough in the the visible to be seen as a dull red glow.",
+   "why": "page gives dull red at 900–1000 K, not a stove ring turning orange"
+  },
+  {
+   "sid": "blackbody-radiation#5",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-blackbody",
+   "quote": "refers to an object or system which absorbs all radiation incident upon it"
+  },
+  {
+   "sid": "blackbody-radiation#6",
+   "v": "FIX",
+   "new": "It is also a perfect emitter.",
+   "src": "nasa-glossary",
+   "quote": "An idealized opaque, non-reflective object that both emits and absorbs all forms of light perfectly.",
+   "why": "\"at each temperature\" not on page"
+  },
+  {
+   "sid": "blackbody-radiation#7",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The blackbody radiation curve for different temperatures will peak at different wavelengths that are inversely proportional to the temperature."
+  },
+  {
+   "sid": "blackbody-radiation#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-stefan",
+   "quote": "The thermal energy radiated by a blackbody radiator per second per unit area is proportional to the fourth power of the absolute temperature"
+  },
+  {
+   "sid": "blackbody-radiation#9",
+   "v": "FIX",
+   "new": "A good absorber of radiation is also a good emitter; the same emissivity describes both.",
+   "src": "hyperphysics-good-absorber",
+   "quote": "a good emitter is a good absorber and vice versa; the same coefficient can be used to characterize both processes.",
+   "why": "page states it overall, not per wavelength, and does not name Kirchhoff"
+  },
+  {
+   "sid": "blackbody-radiation#10",
+   "v": "FIX",
+   "new": "Planck’s law gives the spectrum of a black body; Planck derived it by assuming the radiation’s energy comes in quanta hν.",
+   "src": "hyperphysics-blackbody",
+   "quote": "From the assumption that the electromagnetic modes in a cavity were quantized in energy with the quantum energy equal to Planck's constant times the frequency, Planck derived a radiation formula.",
+   "why": "\"start of quantum physics\" not on page"
+  },
+  {
+   "sid": "blackbody-radiation#11",
+   "v": "FIX",
+   "new": "Validity: real surfaces emit a fraction ε (emissivity, between 0 and 1) of the black-body value.",
+   "src": "hyperphysics-stefan",
+   "quote": "A value for emissivity between 0 and 1 must be entered, with 1 representing a perfect radiator.",
+   "why": "wavelength dependence of emissivity not on page"
+  },
+  {
+   "sid": "blackbody-radiation#12",
+   "v": "FIX",
+   "new": "The cosmic microwave background has a perfect black-body spectrum, at about 2.725 K.",
+   "src": "nasa-glossary",
+   "quote": "The CMB exhibits a perfect blackbody spectrum with an average temperature of about -454.765 F (-270.425 C or 2.725 K)",
+   "why": "page says perfect, not the most perfect measured"
+  },
+  {
+   "sid": "blackbody-radiation#13",
+   "v": "FIX",
+   "new": "Measurement: the wavelength where an object’s spectrum peaks gives its temperature through Wien’s law; this is how star temperatures are found.",
+   "src": "hyperphysics-wien",
+   "quote": "This relationship is called Wien's displacement law and is useful for determining the temperatures of hot radiant objects such as stars",
+   "why": "page names Wien’s law method, not radiometers or planets"
+  },
+  {
+   "sid": "blackbody-radiation#14",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wien",
+   "quote": "the product of the peak wavelength and the temperature is found to be a constant."
+  },
+  {
+   "sid": "blackbody-radiation#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wien",
+   "quote": "For a blackbody radiator, the temperature can be found from the wavelength at which the radiation curve peaks."
+  },
+  {
+   "sid": "blackbody-radiation#16",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "proportional to the radiating surface area and the fourth power of its absolute temperature"
+  },
+  {
+   "sid": "blackbody-radiation#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wien",
+   "quote": "the product of the peak wavelength and the temperature is found to be a constant. Calculation This relationship is called Wien's displacement law"
+  },
+  {
+   "sid": "blackbody-radiation#18",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The total radiation emitted by a blackbody is proportional to the radiating surface area and the fourth power of its absolute temperature. The proportionality constant, σ,"
+  },
+  {
+   "sid": "blackbody-radiation#19",
+   "v": "FIX",
+   "new": "Ideal black body; real surfaces need the emissivity ε (ε = 1 for an ideal radiator).",
+   "src": "hyperphysics-stefan",
+   "quote": "For hot objects other than ideal radiators, the law is expressed in the form: where e is the emissivity of the object (e = 1 for ideal radiator).",
+   "why": "\"multiply by\" is only in the formula image"
+  },
+  {
+   "sid": "blackbody-radiation#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-stefan",
+   "quote": "The thermal energy radiated by a blackbody radiator per second per unit area"
+  },
+  {
+   "sid": "blackbody-radiation#21",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The proportionality constant, σ, equals 5.670374419 x 10-8 watts per square meter x K-4."
+  },
+  {
+   "sid": "blackbody-radiation#22",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "blackbody-radiation#23",
+   "v": "FIX",
+   "new": "Only when cool: from about 900–1000 K it glows a visible dull red.",
+   "src": "hyperphysics-radiation-curves",
+   "quote": "Somewhere in the range 900K to 1000K, the blackbody spectrum encroaches enough in the the visible to be seen as a dull red glow.",
+   "why": "adds the temperature the page gives for visible glow"
+  },
+  {
+   "sid": "blackbody-radiation#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wien",
+   "quote": "Stars approximate blackbody radiators and their visible color depends upon the temperature of the radiator."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#1",
+   "v": "SUPPORTED",
+   "src": "nasa-ems-anatomy",
+   "quote": "Classical waves transfer energy without transporting matter through the medium."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#2",
+   "v": "SUPPORTED",
+   "src": "nasa-ems-anatomy",
+   "quote": "Classical waves transfer energy without transporting matter through the medium."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-motion",
+   "quote": "ripples which move outward from the point of impact. If a fishing float is in the water, the float will bob up and down as the wave moves by."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#4",
+   "v": "SUPPORTED",
+   "src": "nasa-ems-anatomy",
+   "quote": "The distance between crests is the wavelength."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#5",
+   "v": "SUPPORTED",
+   "src": "nasa-ems-anatomy",
+   "quote": "The number of crests that pass a given point within one second is described as the frequency of the wave."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wave velocity = frequency x wavelength"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#7",
+   "v": "FIX",
+   "new": "Transverse waves (ripples, waves on a string) vibrate across the direction of travel; longitudinal waves (sound in air) vibrate along it.",
+   "src": "hyperphysics-transverse-longitudinal",
+   "quote": "For transverse waves the displacement of the medium is perpendicular to the direction of propagation of the wave. A ripple on a pond and a wave on a string",
+   "why": "page gives ripples, not light, as transverse example"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "The wave velocity is determined by the properties of the medium"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#9",
+   "v": "FIX",
+   "new": "When light enters a new medium its frequency stays the same and its wavelength changes.",
+   "src": "hyperphysics-refraction",
+   "quote": "As the speed of light is reduced in the slower medium, the wavelength is shortened proportionately. The frequency is unchanged",
+   "why": "page states it for light"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-sound-intensity",
+   "quote": "The power carried by a traveling wave is proportional to the square of the amplitude."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#11",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-sound-interference",
+   "quote": "Interference of incident and reflected waves is essential to the production of resonant standing waves. Interference has far reaching consequences in sound because of the production of \"beats\""
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#12",
+   "v": "FIX",
+   "new": "A sinusoidal travelling wave has wave number k = 2π/λ and angular frequency ω = 2πf, and v = fλ.",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wave number k = 2π/λ *Angular frequency ω = 2πf *Wave relationship v = fλ",
+   "why": "sine form and v = ω/k are only in formula images"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#13",
+   "v": "FIX",
+   "new": "It solves the wave equation, in which v is the phase velocity.",
+   "src": "hyperphysics-wave-equation",
+   "quote": "where v is the phase velocity of the wave and y represents the variable which is changing as the wave passes.",
+   "why": "the equation itself is an image"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#14",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-string-waves",
+   "quote": "velocity = sqrt ( tension / mass per unit length )"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#15",
+   "v": "FIX",
+   "new": "In dispersive media the speed depends on wavelength: long ocean waves, for example, travel faster than shorter ones.",
+   "src": "hyperphysics-ocean-waves",
+   "quote": "Their wave speeds increase with wavelength, a behavior that is called \"normal dispersion\".",
+   "why": "group velocity not on any readable page found"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#16",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#17",
+   "v": "FIX",
+   "new": "People react to neighbours by choice; a wave on a string follows from Newton’s second law applied to each bit of string.",
+   "src": "hyperphysics-wave-equation",
+   "quote": "The wave equation for a wave in an ideal string can be obtained by applying Newton's 2nd Law to an infinitesmal segment of a string.",
+   "why": "page derives string waves from forces; superposition claim dropped"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wave relationship v = fλ"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-equation",
+   "quote": "where v is the phase velocity of the wave"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#20",
+   "v": "SUPPORTED",
+   "src": "nasa-ems-anatomy",
+   "quote": "One wave—or cycle—per second is called a Hertz (Hz)"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wavelength λ *Wave number k = 2π/λ"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Period T = 1/f *Frequency f = 1/T *Propagation speed v *Wavelength λ *Wave number k = 2π/λ *Angular frequency ω = 2πf"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Period T = 1/f"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wave number k = 2π/λ"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#25",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Angular frequency ω = 2πf"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-string-waves",
+   "quote": "velocity = sqrt ( tension / mass per unit length )"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#27",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-equation",
+   "quote": "Small segments of the string are presumed to move transversely in a plane perpendicular to the string, and that the displacements and slopes of segments of the string are small."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#28",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-string-waves",
+   "quote": "The velocity of a traveling wave in a stretched string is determined by the tension and the mass per unit length of the string."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#29",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-string-waves",
+   "quote": "The velocity of a traveling wave in a stretched string is determined by the tension and the mass per unit length of the string."
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#30",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#31",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-sound-speed",
+   "quote": "It is important to note that the sound speed in air is determined by the air itself. It is not dependent upon the sound amplitude, frequency or wavelength."
+  },
+  {
+   "sid": "refraction-and-snells-law#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "Refraction is the bending of a wave when it enters a medium where its speed is different."
+  },
+  {
+   "sid": "refraction-and-snells-law#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "Refraction is the bending of a wave when it enters a medium where its speed is different."
+  },
+  {
+   "sid": "refraction-and-snells-law#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction-water",
+   "quote": "Refraction at the water surface gives the \"broken pencil\" effect"
+  },
+  {
+   "sid": "refraction-and-snells-law#4",
+   "v": "SUPPORTED",
+   "src": "nasa-ems-behaviors",
+   "quote": "Light travels slower in air than in a vacuum, and even slower in water."
+  },
+  {
+   "sid": "refraction-and-snells-law#5",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "The refraction of light when it passes from a fast medium to a slow medium bends the light ray toward the normal to the boundary between the two media."
+  },
+  {
+   "sid": "refraction-and-snells-law#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "The index of refraction is defined as the speed of light in vacuum divided by the speed of light in the medium."
+  },
+  {
+   "sid": "refraction-and-snells-law#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "Vacuum 1.000 Ethyl alcohol 1.362 Air 1.000277 Glycerine 1.473 Water 4/3"
+  },
+  {
+   "sid": "refraction-and-snells-law#8",
+   "v": "FIX",
+   "new": "Entering a slower (higher-index) material, light bends toward the normal.",
+   "src": "hyperphysics-refraction",
+   "quote": "The refraction of light when it passes from a fast medium to a slow medium bends the light ray toward the normal to the boundary between the two media.",
+   "why": "page states bending toward the normal, not angle comparison"
+  },
+  {
+   "sid": "refraction-and-snells-law#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-total-internal-reflection",
+   "quote": "for incident angles greater than the critical angle there will be total internal reflection."
+  },
+  {
+   "sid": "refraction-and-snells-law#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-dispersion",
+   "quote": "Chromatic dispersion is the change of index of refraction with wavelength."
+  },
+  {
+   "sid": "refraction-and-snells-law#11",
+   "v": "FIX",
+   "new": "Snell’s law n₁ sin θ₁ = n₂ sin θ₂ can be derived from Fermat’s principle of least time or from the Fresnel equations.",
+   "src": "hyperphysics-refraction",
+   "quote": "Snell's law can be derived from Fermat's Principle or from the Fresnel Equations.",
+   "why": "page names Fresnel equations, not field boundary conditions"
+  },
+  {
+   "sid": "refraction-and-snells-law#12",
+   "v": "SUPPORTED",
+   "src": "physics-info-refraction",
+   "quote": "n1 sin θc = n2 sin 90°"
+  },
+  {
+   "sid": "refraction-and-snells-law#13",
+   "v": "FIX",
+   "new": "Validity: diffraction must be included when features are comparable in size to the wavelength.",
+   "src": "nasa-ems-behaviors",
+   "quote": "It is most pronounced when a light wave strikes an object with a size comparable to its own wavelength.",
+   "why": "page gives the diffraction condition only"
+  },
+  {
+   "sid": "refraction-and-snells-law#14",
+   "v": "FIX",
+   "new": "An index can be measured from the critical angle for total internal reflection.",
+   "src": "hyperphysics-total-internal-reflection",
+   "quote": "the angle for total internal reflection can be measured and used to determine the index of refraction of a medium.",
+   "why": "refractometers and minimum-deviation prisms only in an unreadable scan"
+  },
+  {
+   "sid": "refraction-and-snells-law#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-fermat",
+   "quote": "We make use of the index of refraction, defined as n=c/v."
+  },
+  {
+   "sid": "refraction-and-snells-law#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "The index of refraction is defined as the speed of light in vacuum divided by the speed of light in the medium."
+  },
+  {
+   "sid": "refraction-and-snells-law#17",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The speed at which light in all its forms moves through a vacuum, defined as 299,792,458 meters per second"
+  },
+  {
+   "sid": "refraction-and-snells-law#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "divided by the speed of light in the medium."
+  },
+  {
+   "sid": "refraction-and-snells-law#19",
+   "v": "SUPPORTED",
+   "src": "physics-info-refraction",
+   "quote": "n1 sin θ1 = n2 sin θ2"
+  },
+  {
+   "sid": "refraction-and-snells-law#20",
+   "v": "FIX",
+   "new": "Isotropic materials; in birefringent crystals one of the two refracted rays does not obey Snell’s law.",
+   "src": "physics-info-refraction",
+   "quote": "The e ray gets its name because it does not obey this rule.",
+   "why": "page gives isotropy limit; smooth-surface and scale conditions not on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "Snell's Law relates the indices of refraction n of the two media to the directions of propagation in terms of the angles to the normal."
+  },
+  {
+   "sid": "refraction-and-snells-law#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "Snell's Law relates the indices of refraction n of the two media to the directions of propagation in terms of the angles to the normal."
+  },
+  {
+   "sid": "refraction-and-snells-law#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "refraction-and-snells-law#24",
+   "v": "FIX",
+   "new": "Bending follows from the change of speed as light enters the new medium.",
+   "src": "nasa-ems-behaviors",
+   "quote": "As light travels into a different medium, the change in speed bends the light.",
+   "why": "normal-incidence case not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#1",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "Light (electromagnetic radiation) in all of its forms, including radio, microwaves, infrared, visible light, ultraviolet, X-rays, and gamma rays."
+  },
+  {
+   "sid": "electromagnetic-spectrum#2",
+   "v": "FIX",
+   "new": "Visible light is one member of a family of electromagnetic waves — waves of electric and magnetic fields that can travel through the vacuum of space.",
+   "src": "nasa-ems-anatomy",
+   "quote": "This means that electromagnetic waves can travel not only through air and solid materials, but also through the vacuum of space.",
+   "why": "NASA calls all EM radiation light; specify visible light"
+  },
+  {
+   "sid": "electromagnetic-spectrum#3",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "Light (electromagnetic radiation) in all of its forms, including radio, microwaves, infrared, visible light, ultraviolet, X-rays, and gamma rays."
+  },
+  {
+   "sid": "electromagnetic-spectrum#4",
+   "v": "FIX",
+   "new": "They are one phenomenon, described by wavelength, frequency or energy.",
+   "src": "nasa-ems-anatomy",
+   "quote": "all refer to the same physical phenomenon: electromagnetic energy. This energy can be described by frequency, wavelength, or energy.",
+   "why": "\"differ only in wavelength\" not worded on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#5",
+   "v": "FIX",
+   "new": "A radio, a microwave oven and an X-ray machine each use a different portion of the same electromagnetic spectrum.",
+   "src": "nasa-ems-intro",
+   "quote": "A radio detects a different portion of the spectrum, and an x-ray machine uses yet another portion.",
+   "why": "phone, hospital and equal-speed claims not on this page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#6",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "the peak of the radiant energy shifts toward shorter wavelengths (higher frequency and energy)."
+  },
+  {
+   "sid": "electromagnetic-spectrum#7",
+   "v": "FIX",
+   "new": "That is why gamma rays, X-rays and some ultraviolet are “ionizing”: they can knock electrons out of atoms and damage cells.",
+   "src": "nasa-ems-intro",
+   "quote": "Gamma rays, x-rays, and some ultraviolet waves are \"ionizing,\" meaning these waves have such a high energy that they can knock electrons out of atoms.",
+   "why": "soft-tissue and chemical-bond claims not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#8",
+   "v": "SUPPORTED",
+   "src": "nasa-ems-xrays",
+   "quote": "Since Earth's atmosphere blocks x-ray radiation, telescopes with x-ray detectors must be positioned above Earth's absorbing atmosphere."
+  },
+  {
+   "sid": "electromagnetic-spectrum#9",
+   "v": "SUPPORTED",
+   "src": "physics-info-space-time",
+   "quote": "the speed of light in a vacuum has been assigned the exact value of299,792,458 m/s. The effect has been to define the meter"
+  },
+  {
+   "sid": "electromagnetic-spectrum#10",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "It relates the energy (E) of a photon, the quantum of electromagnetic radiation, to its frequency (ν) through the equation E = hν"
+  },
+  {
+   "sid": "electromagnetic-spectrum#11",
+   "v": "FIX",
+   "new": "Band boundaries are conventions: gamma rays, for example, are usually taken as light above about 500 keV.",
+   "src": "nasa-glossary",
+   "quote": "usually thought of as any light having energies greater than about 500 keV",
+   "why": "standards bodies not on page; page gives a usual cutoff"
+  },
+  {
+   "sid": "electromagnetic-spectrum#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-traveling-wave",
+   "quote": "This is a general wave relationship which applies to sound and light waves, other electromagnetic waves, and waves in mechanical media."
+  },
+  {
+   "sid": "electromagnetic-spectrum#13",
+   "v": "SUPPORTED",
+   "src": "nist-codata-c",
+   "quote": "speed of light in vacuum"
+  },
+  {
+   "sid": "electromagnetic-spectrum#14",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "Frequency is often measured in hertz (Hz), where a wave with a frequency of 1 hertz completes 1 cycle each second."
+  },
+  {
+   "sid": "electromagnetic-spectrum#15",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The distance between two successive peaks or crests on a wave."
+  },
+  {
+   "sid": "electromagnetic-spectrum#16",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "through the equation E = hν (the Planck equation)"
+  },
+  {
+   "sid": "electromagnetic-spectrum#17",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "It relates the energy (E) of a photon, the quantum of electromagnetic radiation"
+  },
+  {
+   "sid": "electromagnetic-spectrum#18",
+   "v": "SUPPORTED",
+   "src": "nist-codata-h",
+   "quote": "6.626 070 15 x 10-34 J Hz-1 Standard uncertainty (exact)"
+  },
+  {
+   "sid": "electromagnetic-spectrum#19",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "electromagnetic-spectrum#20",
+   "v": "SUPPORTED",
+   "src": "nasa-ems-anatomy",
+   "quote": "This proved that radio waves were a form of light!"
+  },
+  {
+   "sid": "electromagnetic-spectrum#21",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "electromagnetic-spectrum#22",
+   "v": "FIX",
+   "new": "Radiation just means energy moving through space as electromagnetic waves or moving particles.",
+   "src": "nasa-glossary",
+   "quote": "Energy moving through space in the form of electromagnetic waves (light) or as moving subatomic particles (such as electrons or protons).",
+   "why": "page defines radiation as waves or particles moving through space"
+  },
+  {
+   "sid": "electromagnetic-spectrum#23",
+   "v": "FIX",
+   "new": "Only high-energy radiation (gamma rays, X-rays, some ultraviolet) is ionizing and can knock electrons out of atoms.",
+   "src": "nasa-ems-intro",
+   "quote": "Gamma rays, x-rays, and some ultraviolet waves are \"ionizing,\" meaning these waves have such a high energy that they can knock electrons out of atoms.",
+   "why": "page names the bands rather than \"short-wavelength\""
+  },
+  {
+   "sid": "photoelectric-effect#1",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "light with frequencies below a certain cutoff value, called the threshold frequency, would not eject photoelectrons from the metal surface no matter how bright the source was."
+  },
+  {
+   "sid": "photoelectric-effect#2",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "Under the right circumstances light can be used to push electrons, freeing them from the surface of a solid."
+  },
+  {
+   "sid": "photoelectric-effect#3",
+   "v": "FIX",
+   "new": "Surprisingly, dim violet light can do it while bright red light cannot.",
+   "src": "hyperphysics-photoelectric-observations",
+   "quote": "Red light will not cause the ejection of electrons, no matter what the intensity! 4. A weak violet light will eject only a few electrons",
+   "why": "page says violet, not blue or ultraviolet"
+  },
+  {
+   "sid": "photoelectric-effect#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-photoelectric",
+   "quote": "all electromagnetic radiation is quantized and occurs in finite \"bundles\" of energy which we call photons."
+  },
+  {
+   "sid": "photoelectric-effect#5",
+   "v": "FIX",
+   "new": "Each photon gives all of its energy to an electron, and a red photon does not carry enough.",
+   "src": "hyperphysics-photoelectric-observations",
+   "quote": "the interaction must be like that of a particle which gave all of its energy to the electron!",
+   "why": "page says the photon gives all its energy to the electron"
+  },
+  {
+   "sid": "photoelectric-effect#6",
+   "v": "FIX",
+   "new": "Digital camera detectors rely on individual photons freeing electrons.",
+   "src": "nasa-ems-anatomy",
+   "quote": "The particle-like nature of light is observed by detectors used in digital cameras—individual photons liberate electrons",
+   "why": "solar panels not on page"
+  },
+  {
+   "sid": "photoelectric-effect#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-photoelectric",
+   "quote": "The quantum of energy for a photon is not Planck's constant h itself, but the product of h and the frequency."
+  },
+  {
+   "sid": "photoelectric-effect#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-photoelectric-observations",
+   "quote": "Increasing the intensity of the light increased the number of photoelectrons, but not their maximum kinetic energy!"
+  },
+  {
+   "sid": "photoelectric-effect#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-photoelectric",
+   "quote": "The minimum energy required to eject an electron from the surface is called the photoelectric work function."
+  },
+  {
+   "sid": "photoelectric-effect#10",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "would not eject photoelectrons from the metal surface no matter how bright the source was."
+  },
+  {
+   "sid": "photoelectric-effect#11",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "the energy of the absorbed photons (E) and the work function (φ) of the surface Kmax = E − φ"
+  },
+  {
+   "sid": "photoelectric-effect#12",
+   "v": "FIX",
+   "new": "K_max is measured with the stopping voltage V_s, where eV_s = K_max; plotting K_max against f gives a straight line of slope h.",
+   "src": "physics-info-photoelectric",
+   "quote": "All three curves have the same slope (equal to Planck's constant) which shows that the energy-frequency relation is constant for all materials.",
+   "why": "page plots energy against frequency, slope h"
+  },
+  {
+   "sid": "photoelectric-effect#13",
+   "v": "FIX",
+   "new": "Light shows both wave-like and particle-like properties; which one is seen depends on how the instrument senses it.",
+   "src": "nasa-ems-anatomy",
+   "quote": "All light has both particle-like and wave-like properties. How an instrument is designed to sense the light influences which of these properties are observed.",
+   "why": "\"one theory\" not on page"
+  },
+  {
+   "sid": "photoelectric-effect#14",
+   "v": "DROP",
+   "why": "no readable page found on multi-photon absorption"
+  },
+  {
+   "sid": "photoelectric-effect#15",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "the energy of the absorbed photons (E) and the work function (φ) of the surface Kmax = E − φ"
+  },
+  {
+   "sid": "photoelectric-effect#16",
+   "v": "FIX",
+   "new": "Each photon gives all its energy to one electron.",
+   "src": "hyperphysics-photoelectric-observations",
+   "quote": "the interaction must be like that of a particle which gave all of its energy to the electron!",
+   "why": "intensity condition not on page"
+  },
+  {
+   "sid": "photoelectric-effect#17",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "relates the maximum kinetic energy (Kmax) of the photoelectrons"
+  },
+  {
+   "sid": "photoelectric-effect#18",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "All three curves have the same slope (equal to Planck's constant)"
+  },
+  {
+   "sid": "photoelectric-effect#19",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "the frequency of the absorbed photons (f)"
+  },
+  {
+   "sid": "photoelectric-effect#20",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "the work function (φ) of the surface"
+  },
+  {
+   "sid": "photoelectric-effect#21",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "Kmax = eV0"
+  },
+  {
+   "sid": "photoelectric-effect#22",
+   "v": "SUPPORTED",
+   "src": "nist-codata-e",
+   "quote": "elementary charge"
+  },
+  {
+   "sid": "photoelectric-effect#23",
+   "v": "SUPPORTED",
+   "src": "physics-info-photoelectric",
+   "quote": "can be determined from the stopping potential (V0)."
+  },
+  {
+   "sid": "photoelectric-effect#24",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "photoelectric-effect#25",
+   "v": "FIX",
+   "new": "Brightness changes the number of electrons; frequency and the surface material set their maximum energy.",
+   "src": "physics-info-photoelectric",
+   "quote": "The two factors affecting maximum kinetic energy of photoelectrons are the frequency of the incident radiation and the material on the surface.",
+   "why": "page adds the surface material as a factor"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-uncertainty",
+   "quote": "This is not a statement about the inaccuracy of measurement instruments, nor a reflection on the quality of experimental methods"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-uncertainty",
+   "quote": "The position and momentum of a particle cannot be simultaneously measured with arbitrarily high precision."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#3",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-uncertainty",
+   "quote": "the better the position of a particle is determined, the less precisely determined is its momentum, and vice versa."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-uncertainty",
+   "quote": "This is not a statement about the inaccuracy of measurement instruments"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#5",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-uncertainty",
+   "quote": "a strongly peaked position wave function ψ⁢(x) corresponds to a very broad momentum wave function ψ~⁢(p), and vice versa."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-momentum",
+   "quote": "The momentum of a particle is defined as the product of its mass times its velocity."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#7",
+   "v": "FIX",
+   "new": "A confined particle, such as an electron in an atom, can never rest at the bottom of its potential, since then both its position and momentum would be fixed.",
+   "src": "lancaster-phys223-uncertainty",
+   "quote": "A quantum-mechanical particle never can be at rest at a potential minimum, since then both its position (at the minimum) and its momentum (which vanishes at rest) would be fixed.",
+   "why": "page gives the at-rest argument, not atom size"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#8",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-uncertainty",
+   "quote": "If one looks at the outgoing radiation, the frequency is not sharp but spread over a range"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#9",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-measurement",
+   "quote": "The uncertainty of an observable is defined as the root-mean square standard deviation"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#10",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-measurement",
+   "quote": "For momentum and position, [x^,p^]=i⁢ℏ, which is just a constant."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#11",
+   "v": "DROP",
+   "why": "no readable page states that the relation is exact within quantum mechanics"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#12",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-uncertainty",
+   "quote": "In the Schrödinger equation, time is not an observable but a parameter. Hence, no operator is associated with time."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#13",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-uncertainty",
+   "quote": "Δ⁢x⁢Δ⁢p≥ℏ/2. (109) This is the celebrated Heisenberg uncertainty relation."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#14",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-uncertainty",
+   "quote": "In quantum mechanics, the standard deviation is known as the uncertainty of the observable A."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#15",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-uncertainty",
+   "quote": "In quantum mechanics, the standard deviation is known as the uncertainty of the observable A."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#16",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-waves-particles",
+   "quote": "is the reduced Planck’s constant (Planck’s constant itself is defined as h=2⁢π⁢ℏ)."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#17",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#18",
+   "v": "FIX",
+   "new": "The principle is more basic than disturbance: position and momentum cannot both be fixed at the same time.",
+   "src": "lancaster-phys223-measurement",
+   "quote": "which do not commute are called incompatible, as they cannot be both fixed at the same time.",
+   "why": "\"disturbance happens\" not stated on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#19",
+   "v": "DROP",
+   "why": "interpretation debate not on any readable page found"
+  },
+  {
+   "sid": "particle-in-a-box#1",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-square-well",
+   "quote": "However, not all values of k are allowed, since the wave function must match continuously (smoothly) with the solution ψ=0 in the walls"
+  },
+  {
+   "sid": "particle-in-a-box#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-debroglie",
+   "quote": "The wave nature of the electron must be invoked to explain the behavior of electrons when they are confined to dimensions on the order of the size of an atom."
+  },
+  {
+   "sid": "particle-in-a-box#3",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-square-well",
+   "quote": "this is just the wave equation for a vibrating string clamped between the walls (think of a guitar string"
+  },
+  {
+   "sid": "particle-in-a-box#4",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-square-well",
+   "quote": "this translates directly into a quantisation of the energy"
+  },
+  {
+   "sid": "particle-in-a-box#5",
+   "v": "FIX",
+   "new": "The wave nature of electrons is also why atoms have discrete energy levels.",
+   "src": "hyperphysics-debroglie",
+   "quote": "Two specific examples supporting the wave nature of electrons as suggested in the DeBroglie hypothesis are the discrete atomic energy levels and the diffraction of electrons",
+   "why": "page gives discrete atomic levels, not light colours"
+  },
+  {
+   "sid": "particle-in-a-box#6",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-square-well",
+   "quote": "This selects kn=n⁢π/L, where n is an integer."
+  },
+  {
+   "sid": "particle-in-a-box#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-debroglie",
+   "quote": "wavelength = h/(mass x velocity)"
+  },
+  {
+   "sid": "particle-in-a-box#8",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-square-well",
+   "quote": "In difference to classical mechanics, the ground-state energy is not equal to the minimal potential energy Vmin, corresponding to the classical particle at rest."
+  },
+  {
+   "sid": "particle-in-a-box#9",
+   "v": "FIX",
+   "new": "Smaller boxes give bigger gaps between levels — which is why smaller quantum dots glow at shorter wavelengths.",
+   "src": "cu-boulder-quantum-dots",
+   "quote": "Students connect the size-dependent emission to the particle-in-a-box model: smaller dots have larger energy gaps and emit shorter-wavelength light.",
+   "why": "displays not on page"
+  },
+  {
+   "sid": "particle-in-a-box#10",
+   "v": "FIX",
+   "new": "Solving the time-independent Schrödinger equation with ψ = 0 at the walls allows only kₙ = nπ/L (n a positive integer), giving Eₙ = n²h²/(8mL²).",
+   "src": "lancaster-phys223-square-well",
+   "quote": "At the infinitely high walls, the wave function has to vanish (ψ(x=wall)=0). This selects kn=n⁢π/L, where n is an integer.",
+   "why": "page centres the box, so its ψₙ form differs; drop ψₙ"
+  },
+  {
+   "sid": "particle-in-a-box#11",
+   "v": "FIX",
+   "new": "Validity: idealised infinitely high walls; in real (finite) wells the wave leaks into the walls and the levels are lower (see tunnelling).",
+   "src": "hyperphysics-particle-in-box",
+   "quote": "Since the wavefunction penetration effectively \"enlarges the box\", the finite well energy levels are lower than those for the infinite well.",
+   "why": "finite number of bound states not on page"
+  },
+  {
+   "sid": "particle-in-a-box#12",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "particle-in-a-box#13",
+   "v": "FIX",
+   "new": "The string’s wave is a physical displacement; for the quantum wave function, |ψ|² gives the probability density of finding the particle.",
+   "src": "lancaster-phys223-square-well",
+   "quote": "interpret P⁢(x)=|ψ⁢(x)|2 (46) as the probability density in a position measurement.",
+   "why": "\"probability amplitude\" term not on page"
+  },
+  {
+   "sid": "particle-in-a-box#14",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-square-well",
+   "quote": "The associated energies are En=π2⁢ℏ22⁢m⁢L2⁢n2."
+  },
+  {
+   "sid": "particle-in-a-box#15",
+   "v": "FIX",
+   "new": "Infinitely high walls, one dimension.",
+   "src": "hyperphysics-particle-in-box",
+   "quote": "Assume the potential U(x) in the time-independent Schrodinger equation to be zero inside a one-dimensional box of length L and infinite outside the box.",
+   "why": "non-relativistic not stated on page"
+  },
+  {
+   "sid": "particle-in-a-box#16",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-square-well",
+   "quote": "The quantised energy values are also called energy levels."
+  },
+  {
+   "sid": "particle-in-a-box#17",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-square-well",
+   "quote": "We restrict n to be positive, since negative values do not deliver independent solutions."
+  },
+  {
+   "sid": "particle-in-a-box#18",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-waves-particles",
+   "quote": "Planck’s constant itself is defined as h=2⁢π⁢ℏ"
+  },
+  {
+   "sid": "particle-in-a-box#19",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-schrodinger",
+   "quote": "For a particle of mass m moving in a one-dimensional potential"
+  },
+  {
+   "sid": "particle-in-a-box#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-particle-in-box",
+   "quote": "zero inside a one-dimensional box of length L and infinite outside the box."
+  },
+  {
+   "sid": "particle-in-a-box#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-debroglie",
+   "quote": "wavelength = h/(mass x velocity)"
+  },
+  {
+   "sid": "particle-in-a-box#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-momentum",
+   "quote": "The most common symbol for momentum is p. The SI unit for momentum is kg m/s."
+  },
+  {
+   "sid": "particle-in-a-box#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "particle-in-a-box#24",
+   "v": "FIX",
+   "new": "The particle has no definite position: measurements find it at random places, with probability density |ψ|².",
+   "src": "lancaster-phys223-square-well",
+   "quote": "If we do a position measurement, we would find the particle randomly located at various places",
+   "why": "\"probability does not move\" not stated on page"
+  },
+  {
+   "sid": "quantum-tunnelling#1",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-tunnelling",
+   "quote": "A quantum particle can penetrate walls, especially if they are short and energetically not too high."
+  },
+  {
+   "sid": "quantum-tunnelling#2",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-tunnelling",
+   "quote": "For E<V0, a classical particle arriving from the left (region I) would be reflected at the soft wall"
+  },
+  {
+   "sid": "quantum-tunnelling#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-barrier-penetration",
+   "quote": "so there is a finite probability that the particle will tunnel through the barrier."
+  },
+  {
+   "sid": "quantum-tunnelling#4",
+   "v": "FIX",
+   "new": "This is not common sense, but it is real: it explains how some radioactive nuclei emit alpha particles.",
+   "src": "hyperphysics-alpha-tunneling",
+   "quote": "This extraordinary dependence upon kinetic energy suggests an exponential process, and is modeled by quantum mechanical tunneling through the Coulomb barrier.",
+   "why": "scanning tunnelling microscope not on any readable page found"
+  },
+  {
+   "sid": "quantum-tunnelling#5",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-barrier-penetration",
+   "quote": "the wavefunction associated with a free particle must be continuous at the barrier and will show an exponential decay inside the barrier."
+  },
+  {
+   "sid": "quantum-tunnelling#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-barrier-penetration",
+   "quote": "The wavefunction must also be continuous on the far side of the barrier, so there is a finite probability that the particle will tunnel through the barrier."
+  },
+  {
+   "sid": "quantum-tunnelling#7",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-tunnelling",
+   "quote": "For along barrier with κ⁢L≫1, we can use that sinh⁡x∼ex/2≫1 for x→∞, and simplify T=16⁢E⁢(V0-E)V02⁢e-2⁢κ⁢L."
+  },
+  {
+   "sid": "quantum-tunnelling#8",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-tunnelling",
+   "quote": "For along barrier with κ⁢L≫1, we can use that sinh⁡x∼ex/2≫1 for x→∞, and simplify T=16⁢E⁢(V0-E)V02⁢e-2⁢κ⁢L."
+  },
+  {
+   "sid": "quantum-tunnelling#9",
+   "v": "SUPPORTED",
+   "src": "nature-gurney-condon-1928-page",
+   "quote": "This extreme sensitivity of the escape probability to the particle's energy was explained in 1928 by Gurney and Condon"
+  },
+  {
+   "sid": "quantum-tunnelling#10",
+   "v": "FIX",
+   "new": "Gurney and Condon said the tunnelling alpha particle “slips away almost unnoticed”.",
+   "src": "nature-gurney-condon-1928-page",
+   "quote": "Gurney and Condon suggested that the tunnelling α-particle \"slips away almost unnoticed\".",
+   "why": "ball-and-mountain wording only in unreadable scan"
+  },
+  {
+   "sid": "quantum-tunnelling#11",
+   "v": "DROP",
+   "why": "no readable page found for this analogy limit"
+  },
+  {
+   "sid": "quantum-tunnelling#12",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-tunnelling",
+   "quote": "For along barrier with κ⁢L≫1, we can use that sinh⁡x∼ex/2≫1 for x→∞, and simplify T=16⁢E⁢(V0-E)V02⁢e-2⁢κ⁢L."
+  },
+  {
+   "sid": "quantum-tunnelling#13",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-tunnelling",
+   "quote": "For along barrier with κ⁢L≫1,"
+  },
+  {
+   "sid": "quantum-tunnelling#14",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-tunnelling",
+   "quote": "The probabilities R of reflection and T of transmission are given by"
+  },
+  {
+   "sid": "quantum-tunnelling#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-barrier-penetration",
+   "quote": "a particle of energy E less than the height U0 of a barrier could not penetrate"
+  },
+  {
+   "sid": "quantum-tunnelling#16",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-tunnelling",
+   "quote": "which represents a potential barrier of height V and length L. For E<V0"
+  },
+  {
+   "sid": "quantum-tunnelling#17",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-tunnelling",
+   "quote": "which represents a potential barrier of height V and length L."
+  },
+  {
+   "sid": "quantum-tunnelling#18",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-schrodinger",
+   "quote": "For a particle of mass m moving in a one-dimensional potential"
+  },
+  {
+   "sid": "quantum-tunnelling#19",
+   "v": "SUPPORTED",
+   "src": "lancaster-phys223-waves-particles",
+   "quote": "is the reduced Planck’s constant"
+  },
+  {
+   "sid": "quantum-tunnelling#20",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "quantum-tunnelling#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-alpha-tunneling",
+   "quote": "if it is detected, its energy is the same - the tunneling does not represent a loss in particle energy."
+  },
+  {
+   "sid": "quantum-tunnelling#22",
+   "v": "SUPPORTED",
+   "src": "nature-gurney-condon-1928-page",
+   "quote": "was explained in 1928 by Gurney and Condon (and, independently, by George Gamow"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "The decay process and the observed half-life dependence of radioactivity can be predicted by assuming that individual nuclear decays are purely random events."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-radioactivity",
+   "quote": "there are many nuclear isotopes which are unstable and emit some kind of radiation."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-radioactivity",
+   "quote": "The different types of radioactivity lead to different decay paths which transmute the nuclei into other chemical elements."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "but which for any given nucleus in a sample is completely unpredictable."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#5",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "If there are N radioactive nuclei at some time t, then the number ΔN which would decay in any given time interval Δt would be proportional to N"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life-basics",
+   "quote": "the time for half the radioactive nuclei in any sample to undergo radioactive decay."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#7",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#8",
+   "v": "SUPPORTED",
+   "src": "nature-gurney-condon-1928-page",
+   "quote": "the time of disintegration of an atom was independent of the previous history of the atom and depended solely on chance."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life-basics",
+   "quote": "After two half-lives, there will be one fourth the original sample, after three half-lives one eight the original sample"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#10",
+   "v": "FIX",
+   "new": "Main decay types: alpha (a helium nucleus), beta (an electron) and gamma (an electromagnetic ray).",
+   "src": "hyperphysics-radioactivity",
+   "quote": "The most common types of radiation are called alpha, beta, and gamma radiation, but there are several other varieties of radioactive decay.",
+   "why": "gamma following alpha or beta, and positrons, not on this page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#11",
+   "v": "FIX",
+   "new": "For example, plutonium-238, used to power space missions, has a half-life of about 88 years.",
+   "src": "nasa-rps-faq",
+   "quote": "The relatively short half-life of Pu-238 (88 years) means it degrades naturally in a manageable manner over the length of a typical space mission",
+   "why": "readable NASA page gives 88 years; 87.7 only in a PDF"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "Note that the radioactive half-life is not the same as the average lifetime, the half-life being 0.693 times the average lifetime."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#13",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "If there are N radioactive nuclei at some time t, then the number ΔN which would decay in any given time interval Δt would be proportional to N"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#14",
+   "v": "FIX",
+   "new": "Decay is made of discrete random events; only because their number is so large can it be treated as a smooth exponential.",
+   "src": "hyperphysics-half-life",
+   "quote": "Although radioactive decay involves discrete events of nuclear disintegration, the number of events is so large that it can be treated like a continuum",
+   "why": "binomial/Poisson and √N fluctuations not on a decay page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#15",
+   "v": "FIX",
+   "new": "Validity: half-lives are independent of temperature, pressure and chemistry; only direct nuclear interactions with outside particles change them.",
+   "src": "hyperphysics-half-life",
+   "quote": "The half-life is independent of the physical state (solid, liquid, gas), temperature, pressure, the chemical compound in which the nucleus finds itself",
+   "why": "electron-capture exceptions not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#16",
+   "v": "FIX",
+   "new": "Measured by counting decays, for example with Geiger counters, which give a pulse for each ionizing event.",
+   "src": "hyperphysics-geiger",
+   "quote": "Geiger counters are ionization detectors which operate at a high voltage, in the region where an avalanche pulse is produced by a single event.",
+   "why": "scintillation and long-half-life methods not on readable pages"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#17",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#18",
+   "v": "FIX",
+   "new": "Popcorn pops more as it heats; a nucleus is almost totally unaffected by its surroundings.",
+   "src": "hyperphysics-half-life",
+   "quote": "The tiny nuclear size compared to the atom and the enormity of the forces which act within it make it almost totally impervious to the outside world.",
+   "why": "page states imperviousness to surroundings, not age"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "This can be integrated directly to give ln N = -λt + C where C is a constant of integration."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#20",
+   "v": "FIX",
+   "new": "Large N (many decays, treated as a continuum).",
+   "src": "hyperphysics-half-life",
+   "quote": "the number of events is so large that it can be treated like a continuum",
+   "why": "single-isotope/no in-growth condition not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "If there are N radioactive nuclei at some time t"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "you would not have access to the value N0 of the parent isotope"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#23",
+   "v": "FIX",
+   "new": "λ = decay constant [s⁻¹]",
+   "src": "hyperphysics-half-life",
+   "quote": "where λ is a constant of proportionality (decay constant).",
+   "why": "\"probability per unit time\" not stated"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "If there are N radioactive nuclei at some time t"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#25",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "the half-life being 0.693 times the average lifetime."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life-basics",
+   "quote": "The radioactive half-life for a given radioisotope is the time for half the radioactive nuclei in any sample to undergo radioactive decay."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#27",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "The average lifetime is the reciprocal of the decay constant as defined here."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#28",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "If there are N radioactive nuclei at some time t, then the number ΔN which would decay in any given time interval Δt would be proportional to N"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#29",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-radiation-risk",
+   "quote": "1 becquerel = amount of material which will produce 1 nuclear decay per second."
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#30",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#31",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life-basics",
+   "quote": "After two half-lives, there will be one fourth the original sample"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#32",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#33",
+   "v": "SUPPORTED",
+   "src": "nature-gurney-condon-1928-page",
+   "quote": "the time of disintegration of an atom was independent of the previous history of the atom and depended solely on chance."
+  },
+  {
+   "sid": "special-relativity-time-dilation#1",
+   "v": "SUPPORTED",
+   "src": "physics-info-space-time",
+   "quote": "The speed of light in a vacuum has the same value in all inertial reference frames regardless of the velocity of the observer or the velocity of the source."
+  },
+  {
+   "sid": "special-relativity-time-dilation#2",
+   "v": "SUPPORTED",
+   "src": "physics-info-space-time",
+   "quote": "The speed of light in a vacuum has the same value in all inertial reference frames regardless of the velocity of the observer or the velocity of the source."
+  },
+  {
+   "sid": "special-relativity-time-dilation#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-time-dilation",
+   "quote": "A clock in a moving frame will be seen to be running slow"
+  },
+  {
+   "sid": "special-relativity-time-dilation#4",
+   "v": "FIX",
+   "new": "At everyday speeds the effect is tiny, but atomic clocks flown around the world on airliners detect it.",
+   "src": "hyperphysics-hafele-keating",
+   "quote": "undertook an experiment to test time dilation . They made airline flights around the world in both directions",
+   "why": "satellites not on this page"
+  },
+  {
+   "sid": "special-relativity-time-dilation#5",
+   "v": "SUPPORTED",
+   "src": "physics-info-space-time",
+   "quote": "The laws of physics must be the same in all inertial reference frames. This statement is known as the principle of relativity."
+  },
+  {
+   "sid": "special-relativity-time-dilation#6",
+   "v": "SUPPORTED",
+   "src": "physics-info-space-time",
+   "quote": "The important consequence of this has been the demolition of the concept of absolute time and absolute distance"
+  },
+  {
+   "sid": "special-relativity-time-dilation#7",
+   "v": "FIX",
+   "new": "Consequences include time dilation, the relativity of simultaneity and length contraction along the motion, which grows with speed.",
+   "src": "einstein-1905",
+   "quote": "the greater the value of v, the greater the shortening.",
+   "why": "growth with speed stated for contraction only"
+  },
+  {
+   "sid": "special-relativity-time-dilation#8",
+   "v": "SUPPORTED",
+   "src": "physics-info-mass-energy",
+   "quote": "If the equations of relativity are to be believed, then nothing with mass can travel at the speed of light."
+  },
+  {
+   "sid": "special-relativity-time-dilation#9",
+   "v": "SUPPORTED",
+   "src": "physics-info-space-time",
+   "quote": "γ = 1 √(1 − v2/c2) therefore t = γt0"
+  },
+  {
+   "sid": "special-relativity-time-dilation#10",
+   "v": "SUPPORTED",
+   "src": "physics-info-mass-energy",
+   "quote": "p = γmv E = γmc2"
+  },
+  {
+   "sid": "special-relativity-time-dilation#11",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "a clock in a frame of reference that is moving relative to the observer's (special relativity) and/or at a different height in a gravitational field than the observer's (general relativity)."
+  },
+  {
+   "sid": "special-relativity-time-dilation#12",
+   "v": "FIX",
+   "new": "Tested with fast muons, which survive long enough to reach the ground, and with atomic clocks flown on aircraft.",
+   "src": "hyperphysics-muon-experiment",
+   "quote": "This is a good example of the application of relativistic time dilation to explain the increased particle range for high-speed particles.",
+   "why": "accelerators and satellites not on readable pages"
+  },
+  {
+   "sid": "special-relativity-time-dilation#13",
+   "v": "SUPPORTED",
+   "src": "einstein-1905",
+   "quote": "[img: \\begin{displaymath}\\tau=t\\sqrt{1-v^2/c^2}=t-(1-\\sqrt{1-v^2/c^2})t \\end{displaymath}]"
+  },
+  {
+   "sid": "special-relativity-time-dilation#14",
+   "v": "FIX",
+   "new": "Inertial frames; gravity adds its own time dilation.",
+   "src": "nasa-glossary",
+   "quote": "and/or at a different height in a gravitational field than the observer's (general relativity).",
+   "why": "\"flat spacetime\" not worded on page"
+  },
+  {
+   "sid": "special-relativity-time-dilation#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-time-dilation",
+   "quote": "The time measured in the frame in which the clock is at rest is called the \"proper time\"."
+  },
+  {
+   "sid": "special-relativity-time-dilation#16",
+   "v": "SUPPORTED",
+   "src": "einstein-1905",
+   "quote": "the time marked by the clock (viewed in the stationary system)"
+  },
+  {
+   "sid": "special-relativity-time-dilation#17",
+   "v": "SUPPORTED",
+   "src": "einstein-1905",
+   "quote": "moving relatively to the system K with velocity v"
+  },
+  {
+   "sid": "special-relativity-time-dilation#18",
+   "v": "SUPPORTED",
+   "src": "physics-info-space-time",
+   "quote": "The speed of light in a vacuum has the same value in all inertial reference frames"
+  },
+  {
+   "sid": "special-relativity-time-dilation#19",
+   "v": "SUPPORTED",
+   "src": "physics-info-mass-energy",
+   "quote": "the Lorentz factor, a.k.a. the relativistic gamma… γ = 1 √(1 − v2/c2)"
+  },
+  {
+   "sid": "special-relativity-time-dilation#20",
+   "v": "SUPPORTED",
+   "src": "physics-info-mass-energy",
+   "quote": "p = γmv E = γmc2"
+  },
+  {
+   "sid": "special-relativity-time-dilation#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-time-dilation",
+   "quote": "the real mass is the rest mass m0."
+  },
+  {
+   "sid": "special-relativity-time-dilation#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-relativistic-energy",
+   "quote": "includes both the kinetic energy and rest mass energy for a particle."
+  },
+  {
+   "sid": "special-relativity-time-dilation#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "special-relativity-time-dilation#24",
+   "v": "FIX",
+   "new": "Moving clocks really do record less elapsed time: a clock carried from A to B lags behind one that stayed at B.",
+   "src": "einstein-1905",
+   "quote": "the clock moved from A to B lags behind the other which has remained at B",
+   "why": "page shows the lag by direct comparison, not by correcting signal delay"
+  }
+ ]
+}

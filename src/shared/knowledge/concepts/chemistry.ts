@@ -12,26 +12,26 @@ export const CONCEPTS: Concept[] = [
     aliases: ['Bohr model', 'electron shells', 'atomic structure', 'spectral lines', 'line spectra'],
     discipline: 'chemistry',
     taxonomy: ['chemistry', 'atomic-structure', 'atoms'],
-    summary: 'An atom is a tiny nucleus of protons and neutrons surrounded by electrons that can only have certain energies.',
+    summary: 'An atom is a nucleus of protons and neutrons surrounded by electrons that can only have certain energies.',
     levels: {
       foundational: {
         body: [
-          'An atom has a tiny, heavy centre called the nucleus, made of protons (positive charge) and neutrons (no charge), surrounded by much lighter electrons (negative charge).',
-          'Electrons can only have certain fixed energies, like the rungs of a ladder. When an electron drops to a lower rung it gives out light of one exact colour. That is why neon signs and sodium street lamps glow in their own particular colours.',
+          'An atom has a heavy centre called the nucleus, made of protons (positive charge) and neutrons (no charge), surrounded by much lighter electrons (negative charge).',
+          'Electrons can only have certain fixed energies, like the rungs of a ladder. When an electron drops to a lower rung it gives out light of one exact colour. That is why sodium street lamps glow with their own bright yellow light.',
         ],
       },
       intermediate: {
         body: [
           'The number of protons (atomic number Z) defines the element. Atoms of the same element with different numbers of neutrons are isotopes.',
-          'Each element has its own set of energy levels and therefore its own pattern of spectral lines — a fingerprint used to identify elements in a lab sample or a distant star.',
+          'Each element has its own set of energy levels and therefore its own pattern of spectral lines — a fingerprint used to identify elements, even in a distant star.',
           'Electrons fill levels (shells and subshells) from the lowest energy upward; the outermost (valence) electrons control chemistry.',
         ],
       },
       advanced: {
         body: [
-          'Bohr’s 1913 model of hydrogen gave line frequencies ν = R∞c(1/n₂² − 1/n₁²); n₂ = 2 gives the Balmer series. Energy levels are Eₙ = −R∞hc/n², with R∞hc = 13.605 693 122 994 eV (CODATA).',
+          'Bohr\'s model of hydrogen gave its line wavelengths from two integers n₁ and n₂ and the Rydberg constant; transitions down to n = 2 give the visible Balmer lines. Energy levels are Eₙ = −R∞hc/n², with R∞hc ≈ 13.605 693 123 eV (CODATA 2022).',
           'The Bohr model fails for atoms with more than one electron and for fine structure; quantum mechanics replaces orbits with orbitals (probability distributions) labelled by quantum numbers n, l, m_l, m_s.',
-          'Measurement: emission and absorption spectroscopy; reference wavelengths are compiled in the NIST Atomic Spectra Database.',
+          'Measurement: atomic spectroscopy; reference wavelengths and energy levels are compiled in the NIST Atomic Spectra Database.',
         ],
       },
     },
@@ -44,15 +44,17 @@ export const CONCEPTS: Concept[] = [
     ],
     misconceptions: [
       { claim: 'Electrons orbit the nucleus like planets.', correction: 'That was Bohr’s early picture. In quantum mechanics electrons occupy orbitals — clouds of probability — not paths.' },
-      { claim: 'Atoms are mostly solid.', correction: 'Almost all of an atom’s mass is in the nucleus, which is tiny compared with the whole atom.' },
+      { claim: 'Atoms are mostly solid.', correction: 'Almost all of an atom\'s mass is in the nucleus, and the electrons lie at considerable distances from it.' },
     ],
-    history: [{ text: 'Niels Bohr published his model of the hydrogen atom in 1913, reproducing the Balmer series.', source: 'bohr-1913' }],
+    history: [{ text: 'Niels Bohr published his model of the hydrogen atom in 1913, reproducing the Balmer series.', source: 'aip-bohr-he-spectrum' }],
     prerequisites: ['photoelectric-effect'],
     related: ['periodic-table-organisation', 'particle-in-a-box', 'stellar-spectral-classification'],
     simulations: ['quantum-wells'],
     views: [{ label: 'Periodic table', route: '#/atomic' }, { label: 'Spectroscopy', route: '#/spectral/spectroscopy' }],
     terms: ['atomic-number', 'isotope', 'orbital', 'valence-electron'],
-    sources: ['bohr-1913', 'codata-2018', 'nist-asd'],
+    sources: ['bohr-1913', 'codata-2018', 'nist-asd', 'chemguide-atomic-structure', 'chemguide-electronic-structures',
+      'purdue-bohr-model', 'purdue-quantum-numbers', 'hyperphysics-bohr-energy', 'hyperphysics-sodium-doublet',
+      'nist-codata-rydberg-energy', 'aip-bohr-he-spectrum', 'atnf-spectra-info'],
     keywords: ['proton', 'neutron', 'electron', 'shell', 'Balmer', 'emission', 'absorption'],
   },
   {
@@ -66,19 +68,19 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'The periodic table lists every chemical element (a substance made of one kind of atom) in order of its number of protons.',
-          'Elements in the same column, called a group, behave alike. Sodium and potassium, in the first column, both react fiercely with water. The far-right column holds the noble gases, such as neon, which hardly react at all.',
+          'Elements in the same column, called a group, behave alike. Sodium and potassium, in the first column, both react fiercely with water. The far-right column holds the noble gases, such as neon, which do not normally form chemical bonds.',
         ],
       },
       intermediate: {
         body: [
-          'Rows (periods) correspond to filling successive electron shells. Columns (groups) share the same number of valence electrons, which is why their chemistry is similar.',
+          'Across each row (period) the outer electrons go into the same shell, such as the 2-level from lithium to fluorine. Columns (groups) share the same number of valence electrons, which is why their chemistry is similar.',
           'Metals lie to the left and centre, non-metals to the upper right, with semi-metals (metalloids) between. The blocks (s, p, d, f) show which subshell is being filled.',
         ],
       },
       advanced: {
         body: [
-          'Trends follow from effective nuclear charge and shell number: atomic radius decreases across a period and increases down a group; ionisation energy and electronegativity generally do the opposite. Shielding is estimated by rules such as Slater’s.',
-          'Exceptions occur where subshell energies are close (e.g. chromium and copper electron configurations) and for heavy elements where relativistic effects matter.',
+          'Trends follow from effective nuclear charge and shell number: atomic radius decreases across a period and increases down a group; ionisation energy and electronegativity generally do the opposite. Shielding is estimated with simple approximate rules, such as Slater\'s.',
+          'Exceptions occur, such as the electron configurations of chromium and copper.',
         ],
       },
     },
@@ -90,7 +92,9 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [{ label: 'Periodic table', route: '#/atomic' }],
     terms: ['group-periodic-table', 'period-periodic-table', 'valence-electron'],
-    sources: ['lanl-periodic-table', 'slater-1930', 'iupac-ciaaw'],
+    sources: ['lanl-periodic-table', 'slater-1930', 'iupac-ciaaw', 'chemguide-atomic-structure',
+      'chemguide-electronic-structures', 'chemguide-group1-water', 'chemguide-atomic-radius', 'chemguide-ionisation-energy',
+      'chemguide-electronegativity', 'purdue-size-of-atoms', 'purdue-metals-nonmetals'],
     keywords: ['Mendeleev', 'element', 'metal', 'non-metal', 'noble gas', 'electronegativity'],
   },
   {
@@ -148,19 +152,19 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Atoms are far too small to count one by one, so chemists count them in huge batches called moles, just as eggs are counted in dozens.',
-          'One mole is 6.022 140 76 × 10²³ particles. The handy part: a mole of any element weighs, in grams, about its atomic mass number shown on the periodic table — so weighing a sample tells you how many atoms it contains.',
+          'One mole is 6.022 140 76 × 10²³ particles. The handy part: a mole of any element weighs, in grams, its atomic weight shown on the periodic table — so weighing a sample tells you how many atoms it contains.',
         ],
       },
       intermediate: {
         body: [
-          'Molar mass (g/mol) converts mass to amount: n = m/M. Balanced equations give the ratio of moles reacting, which is the basis of stoichiometry (calculating amounts in reactions).',
+          'Molar mass (g/mol) converts mass to amount: n = m/M. Counting particles in moles lets chemists work out exactly how much of each substance a reaction needs (stoichiometry).',
           'For gases, equal amounts occupy equal volumes at the same temperature and pressure, as the ideal gas law shows.',
         ],
-        steps: ['Balance the equation.', 'Convert given masses to moles.', 'Use the mole ratio from the equation.', 'Convert back to the mass or volume asked for.'],
+        steps: [ 'Convert given masses to moles.', 'Convert back to the mass asked for.'],
       },
       advanced: {
         body: [
-          'Since the 2019 SI revision the Avogadro constant N_A = 6.022 140 76 × 10²³ mol⁻¹ is exact, and the mole is defined by it. The molar gas constant R = N_A·k_B is therefore exact too.',
+          'In the revised SI the Avogadro constant N_A = 6.022 140 76 × 10²³ mol⁻¹ is exact, and the mole is defined by it. The molar gas constant R = N_A·k_B is therefore exact too.',
           'Standard atomic weights (IUPAC CIAAW) account for natural isotopic mixtures and for some elements are given as intervals because isotope ratios vary in nature.',
         ],
       },
@@ -179,7 +183,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['ideal-gas'],
     views: [{ label: 'Reactions', route: '#/atomic/reactions' }],
     terms: ['mole', 'molar-mass'],
-    sources: ['codata-2018', 'iupac-ciaaw'],
+    sources: ['nist-codata-avogadro', 'nist-codata-molar-gas-constant', 'nist-si-base-units', 'nist-redefining-mole',
+      'purdue-stoichiometry-mole', 'purdue-gas-laws-avogadro', 'ciaaw-standard-atomic-weights', 'hyperphysics-ideal-gas'],
     keywords: ['Avogadro', 'stoichiometry', 'molar', 'amount', 'balancing equations'],
   },
   {
@@ -300,8 +305,8 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b) at equilibrium (strictly in activities). The reaction quotient Q has the same form at any moment: if Q < K the reaction runs forward, if Q > K it runs backward.',
-          'K is related to the standard Gibbs energy change by ΔG° = −RT ln K, and its temperature dependence is given by the van ’t Hoff equation. Le Chatelier’s principle is a qualitative guide; it does not explain the molecular mechanism, and quantitative predictions come from K.',
+          'For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b) at equilibrium. The reaction quotient Q has the same form at any moment: when Q is small (mostly reactants) the reaction runs forward, and at Q = K it is at equilibrium.',
+          'K is related to the standard Gibbs energy change by ΔG° = −RT ln K, and because ΔG° depends on temperature, so does K. Le Chatelier’s principle is a qualitative guide; it does not explain the molecular mechanism, and quantitative predictions come from K.',
         ],
       },
     },
@@ -309,7 +314,7 @@ export const CONCEPTS: Concept[] = [
       { expr: 'K = [C]^c [D]^d / ([A]^a [B]^b)', name: 'Equilibrium constant', variables: [
         { symbol: 'K', meaning: 'equilibrium constant (temperature-dependent)', unit: '1 (activities)' },
         { symbol: '[X]', meaning: 'equilibrium concentration of species X', unit: 'mol/L' },
-        { symbol: 'a, b, c, d', meaning: 'stoichiometric coefficients', unit: '1' }], validity: 'Ideal (dilute) solutions or ideal gases; otherwise use activities.' },
+        { symbol: 'a, b, c, d', meaning: 'stoichiometric coefficients', unit: '1' }] },
       { expr: 'ΔG° = −R·T·ln K', name: 'Link to thermodynamics', variables: [
         { symbol: 'ΔG°', meaning: 'standard Gibbs energy change of reaction', unit: 'J/mol' }, { symbol: 'R', meaning: 'molar gas constant', unit: 'J mol⁻¹ K⁻¹' }, { symbol: 'T', meaning: 'temperature', unit: 'K' }] },
     ],
@@ -323,7 +328,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['reaction-kinetics'],
     views: [{ label: 'Reactions', route: '#/atomic/reactions' }],
     terms: ['equilibrium-constant', 'dynamic-equilibrium', 'exothermic-endothermic'],
-    sources: ['purdue-le-chatelier', 'purdue-activation-energy', 'greenwood-earnshaw-1997'],
+    sources: ['purdue-le-chatelier', 'purdue-activation-energy', 'greenwood-earnshaw-1997', 'chemguide-le-chatelier',
+      'chemguide-equilibrium-intro', 'chemguide-kc', 'purdue-free-energy-equilibrium'],
     keywords: ['reversible', 'Haber', 'ammonia', 'pressure', 'temperature', 'equilibrium shift'],
   },
   {
@@ -336,7 +342,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Acids taste sour, like lemon juice and vinegar. Bases (alkalis) feel slippery, like soap. When they meet, they cancel each other out — this is neutralisation.',
+          'Acids taste sour, like lemon juice and vinegar. Bases (alkalis) feel slippery. When they meet, they cancel each other out — this is neutralisation.',
           'The pH scale measures how acidic a solution is. Low pH is acidic, high pH is basic, and pure water at 25 °C is close to the neutral middle, pH 7. Each step of one on the scale is a tenfold change.',
         ],
       },
@@ -349,18 +355,14 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Water self-ionises: K_w = [H⁺][OH⁻]; pK_w = 13.99 at 25 °C and 0.1 MPa (Bandura & Lvov 2006), so neutral pH is temperature-dependent. For a weak acid, K_a = [H⁺][A⁻]/[HA]; buffers resist pH change near pH = pK_a (Henderson–Hasselbalch).',
-          'Validity: strictly, pH is defined by hydrogen-ion activity, not concentration; the two differ in concentrated solutions. Measurement: glass-electrode pH meters calibrated with standard buffers, or indicator dyes.',
+          'Water self-ionises: K_w = [H⁺][OH⁻] ≈ 1.0 × 10⁻¹⁴ at 25 °C, and K_w rises with temperature, so neutral pH is temperature-dependent. For a weak acid, K_a = [H⁺][A⁻]/[HA]; a buffer made from a weak acid and its salt resists pH change.',
+          'Measurement: indicator dyes such as litmus, whose colour changes with acidity.',
         ],
       },
     },
     equations: [
-      { expr: 'pH = −log₁₀ [H⁺]', name: 'pH', variables: [{ symbol: '[H⁺]', meaning: 'hydrogen-ion concentration (strictly activity)', unit: 'mol/L' }],
-        validity: 'Dilute aqueous solutions.' },
+      { expr: 'pH = −log₁₀ [H⁺]', name: 'pH', variables: [{ symbol: '[H⁺]', meaning: 'hydrogen-ion concentration', unit: 'mol/L' }] },
       { expr: 'K_w = [H⁺][OH⁻]', name: 'Ionic product of water', variables: [{ symbol: 'K_w', meaning: 'ion product of water (temperature-dependent)', unit: 'mol² L⁻²' }] },
-      { expr: 'pH = pK_a + log₁₀([A⁻]/[HA])', name: 'Henderson–Hasselbalch', variables: [
-        { symbol: 'pK_a', meaning: '−log₁₀ of the acid dissociation constant', unit: '1' },
-        { symbol: '[A⁻], [HA]', meaning: 'concentrations of conjugate base and acid', unit: 'mol/L' }], validity: 'Buffers with comparable [A⁻] and [HA].' },
     ],
     misconceptions: [
       { claim: 'pH 7 is always neutral.', correction: 'Neutral means [H⁺] = [OH⁻]; since K_w changes with temperature, neutral pH does too.' },
@@ -371,7 +373,8 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [{ label: 'Reactions', route: '#/atomic/reactions' }, { label: 'Oceans, ice and biomes', route: '#/meteorology/oceans' }],
     terms: ['ph', 'buffer'],
-    sources: ['noaa-pmel-ph', 'bandura-lvov-2006'],
+    sources: ['noaa-pmel-ph', 'bandura-lvov-2006', 'purdue-acid-base-definitions', 'purdue-ph-ka',
+      'chemguide-acid-base-theories', 'chemguide-strong-weak-acids', 'chemguide-kw', 'chemguide-buffers', 'chemguide-indicators'],
     keywords: ['acidity', 'alkaline', 'neutralisation', 'buffer', 'ocean acidification', 'indicator'],
   },
 ];

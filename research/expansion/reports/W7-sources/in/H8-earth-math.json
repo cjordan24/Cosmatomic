@@ -1,0 +1,2237 @@
+[
+ {
+  "slug": "earth-layers",
+  "title": "Layers of the Earth",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "nps-plate-tectonics",
+    "title": "Plate Tectonics & Our National Parks",
+    "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+    "usedFor": [
+     "lithosphere broken into plates that move relative to one another; divergent, convergent, transform boundaries and hot spots; boundaries cause earthquakes, volcanoes and mountains"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "earth-layers#1",
+    "field": "summary",
+    "text": "Earth is layered: a thin rocky crust, a thick hot mantle and a metal core, with a rigid lithosphere riding on a softer asthenosphere.",
+    "w6": {
+     "v": "FIX",
+     "why": "only layers and plates supported; crust/mantle/core/asthenosphere details absent"
+    }
+   },
+   {
+    "sid": "earth-layers#2",
+    "field": "foundational.body",
+    "text": "Earth is built in layers, a bit like a boiled egg: a thin shell, a thick middle and a centre.",
+    "w6": {
+     "v": "FIX",
+     "why": "egg shape and thick middle/centre not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#3",
+    "field": "foundational.body",
+    "text": "The thin outer shell is the crust (the rock we stand on).",
+    "w6": {
+     "v": "DROP",
+     "why": "page calls the outer layer 'thin' but never names it the crust"
+    }
+   },
+   {
+    "sid": "earth-layers#4",
+    "field": "foundational.body",
+    "text": "Under it is the mantle, hot rock that is solid but can creep very slowly over millions of years.",
+    "w6": {
+     "v": "DROP",
+     "why": "mantle and its creep are not on the page"
+    }
+   },
+   {
+    "sid": "earth-layers#5",
+    "field": "foundational.body",
+    "text": "At the centre is the core, mostly iron.",
+    "w6": {
+     "v": "DROP",
+     "why": "core and iron are not on the page"
+    }
+   },
+   {
+    "sid": "earth-layers#6",
+    "field": "foundational.body",
+    "text": "The top of the mantle and the crust together form the lithosphere (“rock sphere”), a rigid outer layer that is broken into plates.",
+    "w6": {
+     "v": "FIX",
+     "why": "mantle-top composition and 'rock sphere' not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#7",
+    "field": "intermediate.body",
+    "text": "Layers can be named two ways.",
+    "w6": {
+     "v": "DROP",
+     "why": "two ways of naming layers not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#8",
+    "field": "intermediate.body",
+    "text": "By composition: crust, mantle, core.",
+    "w6": {
+     "v": "DROP",
+     "why": "crust/mantle/core composition split not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#9",
+    "field": "intermediate.body",
+    "text": "By how the material behaves: a rigid lithosphere (crust plus uppermost mantle), a weaker, slowly flowing asthenosphere beneath it, the rest of the mantle, a liquid outer core and a solid inner core.",
+    "w6": {
+     "v": "DROP",
+     "why": "asthenosphere, outer/inner core not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#10",
+    "field": "intermediate.body",
+    "text": "The behavioural division matters for plate tectonics: lithospheric plates move over the asthenosphere.",
+    "w6": {
+     "v": "DROP",
+     "why": "plates moving over asthenosphere not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#11",
+    "field": "intermediate.body",
+    "text": "Oceanic crust is thinner and denser than continental crust, which is why it is the crust that sinks at subduction zones.",
+    "w6": {
+     "v": "DROP",
+     "why": "oceanic vs continental crust density not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#12",
+    "field": "advanced.body",
+    "text": "Nobody has drilled through the crust; the layering is inferred mainly from seismology.",
+    "w6": {
+     "v": "DROP",
+     "why": "drilling and seismology not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#13",
+    "field": "advanced.body",
+    "text": "Seismic wave speeds change with depth, and waves bend (refract) and bounce (reflect) at boundaries.",
+    "w6": {
+     "v": "DROP",
+     "why": "seismic wave behaviour not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#14",
+    "field": "advanced.body",
+    "text": "Shear (S) waves cannot travel through liquid, and their absence on the far side of the planet from an earthquake is the classic evidence for a liquid outer core.",
+    "w6": {
+     "v": "DROP",
+     "why": "S-wave evidence for liquid outer core not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#15",
+    "field": "advanced.body",
+    "text": "Simplification: real boundaries are not perfectly spherical shells; seismic tomography shows lateral differences in the mantle.",
+    "w6": {
+     "v": "DROP",
+     "why": "tomography not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#16",
+    "field": "analogy.text",
+    "text": "A boiled egg: shell (crust), white (mantle), yolk (core).",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "earth-layers#17",
+    "field": "analogy.limits",
+    "text": "The egg shell is not broken into moving plates, and the egg has no liquid layer around a solid centre the way Earth’s outer and inner core do.",
+    "w6": {
+     "v": "FIX",
+     "why": "liquid core part not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#18",
+    "field": "analogy.limits",
+    "text": "Proportions are also different.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "limit of analogy, not a claim about Earth's data"
+    }
+   },
+   {
+    "sid": "earth-layers#19",
+    "field": "misconceptions.claim",
+    "text": "The mantle is an ocean of molten lava.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "earth-layers#20",
+    "field": "misconceptions.correction",
+    "text": "The mantle is almost entirely solid rock.",
+    "w6": {
+     "v": "DROP",
+     "why": "mantle state not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#21",
+    "field": "misconceptions.correction",
+    "text": "It flows only over geological time, like very stiff putty.",
+    "w6": {
+     "v": "DROP",
+     "why": "mantle flow not on page"
+    }
+   },
+   {
+    "sid": "earth-layers#22",
+    "field": "misconceptions.correction",
+    "text": "Magma forms only where local conditions allow partial melting.",
+    "w6": {
+     "v": "DROP",
+     "why": "partial melting not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "plate-tectonics",
+  "title": "Plate tectonics",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "nps-plate-tectonics",
+    "title": "Plate Tectonics & Our National Parks",
+    "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+    "usedFor": [
+     "lithosphere broken into plates that move relative to one another; divergent, convergent, transform boundaries and hot spots; boundaries cause earthquakes, volcanoes and mountains"
+    ]
+   },
+   {
+    "id": "usgs-dynamic-earth",
+    "title": "This Dynamic Earth: Historical perspective",
+    "url": "https://pubs.usgs.gov/gip/dynamic/historical.html",
+    "usedFor": [
+     "Pangaea began to break up about 225–200 million years ago",
+     "Historical perspective (historical.html): continental drift seriously considered from 1912 (Wegener); matching fossils on the coasts of South America and Africa; Glossopteris in now-polar regions and glacial deposits in now-warm regions; Harold Jeffreys argued correctly that it was physically impossible for a large mass of solid rock to plow through the ocean floor without breaking up"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "plate-tectonics#1",
+    "field": "summary",
+    "text": "Earth’s rigid outer layer is broken into plates that move relative to one another; their interactions cause earthquakes, volcanoes and mountains.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "plate-tectonics#2",
+    "field": "foundational.body",
+    "text": "The outer shell of the Earth, the lithosphere (the crust plus the top of the mantle), is cracked into a few large pieces called plates, like the cracked shell of a boiled egg.",
+    "w6": {
+     "v": "FIX",
+     "why": "crust-plus-top-of-mantle definition and 'few large' / boiled-egg not on page"
+    }
+   },
+   {
+    "sid": "plate-tectonics#3",
+    "field": "foundational.body",
+    "text": "The plates move very slowly, far too slowly to notice, pulling apart, pushing together or sliding past each other.",
+    "w6": {
+     "v": "FIX",
+     "why": "'very slowly' and the three motions not stated here"
+    }
+   },
+   {
+    "sid": "plate-tectonics#4",
+    "field": "foundational.body",
+    "text": "Where they meet, the rock is stressed.",
+    "w6": {
+     "v": "DROP",
+     "why": "'rock is stressed where plates meet' is not on either page"
+    }
+   },
+   {
+    "sid": "plate-tectonics#5",
+    "field": "foundational.body",
+    "text": "That is where most earthquakes and volcanoes happen and where mountain ranges rise.",
+    "w6": {
+     "v": "FIX",
+     "why": "'most' earthquakes/volcanoes not stated on this page"
+    }
+   },
+   {
+    "sid": "plate-tectonics#6",
+    "field": "intermediate.body",
+    "text": "Plate tectonics unifies two older ideas: continental drift (continents move) and seafloor spreading (new ocean floor forms at mid-ocean ridges and old floor sinks at trenches).",
+    "w6": {
+     "v": "FIX",
+     "why": "this concept's pages do not state the seafloor-spreading link; nps/usgs historical give drift as forerunner"
+    }
+   },
+   {
+    "sid": "plate-tectonics#7",
+    "field": "intermediate.body",
+    "text": "Plate boundaries come in three kinds: divergent (apart), convergent (together, often with subduction) and transform (sideways).",
+    "w6": {
+     "v": "FIX",
+     "why": "meanings (apart, together, sideways) and 'three kinds' are not defined on cited pages"
+    }
+   },
+   {
+    "sid": "plate-tectonics#8",
+    "field": "intermediate.body",
+    "text": "Volcanic hot spots such as Hawaii and Yellowstone are an extra, mostly within-plate, feature.",
+    "w6": {
+     "v": "FIX",
+     "why": "'mostly within-plate' not on cited pages"
+    }
+   },
+   {
+    "sid": "plate-tectonics#9",
+    "field": "intermediate.body",
+    "text": "The theory explains why landscapes near active boundaries are young and rugged, and why old mountain belts such as the Appalachians sit far from any present boundary: they formed at a boundary that has since moved away.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "plate-tectonics#10",
+    "field": "advanced.body",
+    "text": "Driving forces are discussed in terms of slab pull (the weight of dense subducting lithosphere), ridge push (gravity sliding of elevated young lithosphere) and coupling to mantle convection.",
+    "w6": {
+     "v": "FIX",
+     "why": "slab pull, ridge push, coupling not on cited pages"
+    }
+   },
+   {
+    "sid": "plate-tectonics#11",
+    "field": "advanced.body",
+    "text": "Plate motion is measured today directly with satellite geodesy (GPS stations on different plates) and over millions of years from the magnetic stripes of ocean floor and the ages of hot-spot island chains.",
+    "w6": {
+     "v": "DROP",
+     "why": "GPS, magnetic stripes and hot-spot chains are on usgs-dynamic-understanding/hotspots, not cited by this concept"
+    }
+   },
+   {
+    "sid": "plate-tectonics#12",
+    "field": "advanced.body",
+    "text": "Simplification: plates are treated as rigid; in reality boundary zones can be broad and deforming.",
+    "w6": {
+     "v": "FIX",
+     "why": "'boundary zones broad and deforming' not on cited pages"
+    }
+   },
+   {
+    "sid": "plate-tectonics#13",
+    "field": "analogy.text",
+    "text": "A cracked eggshell whose pieces slide slowly over the egg white.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "plate-tectonics#14",
+    "field": "analogy.limits",
+    "text": "An eggshell does not create new shell at some cracks and swallow it at others; plates do both.",
+    "w6": {
+     "v": "DROP",
+     "why": "plates creating and consuming crust is not on either cited page"
+    }
+   },
+   {
+    "sid": "plate-tectonics#15",
+    "field": "analogy.limits",
+    "text": "And the mantle under them is solid rock, not a liquid.",
+    "w6": {
+     "v": "DROP",
+     "why": "state of the mantle not on cited pages"
+    }
+   },
+   {
+    "sid": "plate-tectonics#16",
+    "field": "misconceptions.claim",
+    "text": "Plates float on a layer of liquid magma.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "plate-tectonics#17",
+    "field": "misconceptions.correction",
+    "text": "The asthenosphere beneath the plates is mostly solid; it deforms slowly because it is hot and weak, not because it is molten.",
+    "w6": {
+     "v": "DROP",
+     "why": "asthenosphere being mostly solid is not on cited pages"
+    }
+   },
+   {
+    "sid": "plate-tectonics#18",
+    "field": "misconceptions.claim",
+    "text": "Continents and oceans are the plates.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "plate-tectonics#19",
+    "field": "misconceptions.correction",
+    "text": "Many plates carry both continental and oceanic crust; plate edges often do not match coastlines.",
+    "w6": {
+     "v": "DROP",
+     "why": "plates carrying both crust types not on cited pages"
+    }
+   },
+   {
+    "sid": "plate-tectonics#20",
+    "field": "history (cites usgs-dynamic-earth)",
+    "text": "The supercontinent Pangaea began to break up about 225–200 million years ago.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "plate-tectonics#21",
+    "field": "openQuestions",
+    "text": "The relative importance of slab pull, ridge push and mantle drag, and when plate tectonics began on Earth, are still debated.",
+    "w6": {
+     "v": "FIX",
+     "why": "slab pull/ridge push/mantle drag not on cited pages"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "seismic-waves",
+  "title": "Seismic waves",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-science-of-earthquakes",
+    "title": "The Science of Earthquakes",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+    "usedFor": [
+     "earthquake as sudden slip of two blocks on a fault; hypocenter and epicenter; seismic waves; magnitude vs intensity; seismographs"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "seismic-waves#1",
+    "field": "summary",
+    "text": "Earthquake energy travels as body waves (fast compressional P and slower shear S waves) and slower surface waves that cause most damage.",
+    "w6": {
+     "v": "FIX",
+     "why": "surface waves and 'cause most damage' not on page"
+    }
+   },
+   {
+    "sid": "seismic-waves#2",
+    "field": "foundational.body",
+    "text": "When a fault slips, energy spreads through the Earth as waves, like ripples from a stone dropped in a pond.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "seismic-waves#3",
+    "field": "foundational.body",
+    "text": "The fastest waves (P waves) push and pull the rock in the direction they travel, like a pulse along a stretched spring.",
+    "w6": {
+     "v": "FIX",
+     "why": "stretched-spring comparison not on page"
+    }
+   },
+   {
+    "sid": "seismic-waves#4",
+    "field": "foundational.body",
+    "text": "Slower S waves shake the rock side to side.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "seismic-waves#5",
+    "field": "foundational.body",
+    "text": "Waves along the surface arrive last and usually shake buildings hardest.",
+    "w6": {
+     "v": "DROP",
+     "why": "surface waves are not on the page"
+    }
+   },
+   {
+    "sid": "seismic-waves#6",
+    "field": "intermediate.body",
+    "text": "P (primary) waves are compressional and travel through solids, liquids and gases.",
+    "w6": {
+     "v": "FIX",
+     "why": "'primary' and travel through solids, liquids and gases not on page"
+    }
+   },
+   {
+    "sid": "seismic-waves#7",
+    "field": "intermediate.body",
+    "text": "S (secondary) waves are shear waves and cannot travel through liquids.",
+    "w6": {
+     "v": "DROP",
+     "why": "S waves not travelling through liquids is not on the page"
+    }
+   },
+   {
+    "sid": "seismic-waves#8",
+    "field": "intermediate.body",
+    "text": "Because P waves arrive first, the delay between P and S arrivals at a station grows with distance, which lets seismologists estimate how far away an earthquake was; three or more stations locate it.",
+    "w6": {
+     "v": "FIX",
+     "why": "'three or more' changed to the page's three"
+    }
+   },
+   {
+    "sid": "seismic-waves#9",
+    "field": "advanced.body",
+    "text": "Body-wave speeds depend on the elastic properties and density of the rock, so travel times sample Earth’s interior.",
+    "w6": {
+     "v": "DROP",
+     "why": "elastic properties and density of rock not on the page"
+    }
+   },
+   {
+    "sid": "seismic-waves#10",
+    "field": "advanced.body",
+    "text": "The S-wave shadow beyond a certain distance from an earthquake indicates a liquid outer core; refraction of P waves produces a P-wave shadow zone too.",
+    "w6": {
+     "v": "DROP",
+     "why": "S-wave and P-wave shadows not on the page"
+    }
+   },
+   {
+    "sid": "seismic-waves#11",
+    "field": "advanced.body",
+    "text": "Simplification: a uniform-speed model is often used for teaching the S–P distance method, but real speeds increase with depth, curving ray paths.",
+    "w6": {
+     "v": "DROP",
+     "why": "uniform-speed model and speeds increasing with depth not on the page"
+    }
+   },
+   {
+    "sid": "seismic-waves#12",
+    "field": "misconceptions.claim",
+    "text": "All earthquake waves travel at the same speed.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "seismic-waves#13",
+    "field": "misconceptions.correction",
+    "text": "P waves are fastest, S waves slower and surface waves slower again; the separation between them grows with distance.",
+    "w6": {
+     "v": "FIX",
+     "why": "surface waves not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "earthquake-magnitude",
+  "title": "Earthquake magnitude",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-magnitude-types",
+    "title": "Magnitude Types",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/magnitude-types",
+    "usedFor": [
+     "Mw = 2/3 (log10 M0 − 16.1), M0 in dyne-cm; ML defined by Richter and Gutenberg in 1935 from Wood-Anderson amplitudes"
+    ]
+   },
+   {
+    "id": "usgs-science-of-earthquakes",
+    "title": "The Science of Earthquakes",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+    "usedFor": [
+     "earthquake as sudden slip of two blocks on a fault; hypocenter and epicenter; seismic waves; magnitude vs intensity; seismographs"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "earthquake-magnitude#1",
+    "field": "summary",
+    "text": "Magnitude is a logarithmic measure of an earthquake’s size; today the moment magnitude Mw, based on seismic moment, is the standard for large quakes.",
+    "w6": {
+     "v": "FIX",
+     "why": "'standard for large quakes' and 'logarithmic measure' wording not stated"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#2",
+    "field": "foundational.body",
+    "text": "Magnitude is a single number for how big an earthquake was.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#3",
+    "field": "foundational.body",
+    "text": "The scale is logarithmic: each step up means a much bigger earthquake, not just a little bigger, like going from a pebble to a boulder rather than from one pebble to two.",
+    "w6": {
+     "v": "FIX",
+     "why": "pebble/boulder comparison and 'each step much bigger' not stated"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#4",
+    "field": "foundational.body",
+    "text": "The original scale was defined by Richter and Gutenberg in 1935; most agencies now use the moment magnitude.",
+    "w6": {
+     "v": "FIX",
+     "why": "'most agencies' not stated"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#5",
+    "field": "intermediate.body",
+    "text": "Early magnitudes (such as Richter’s local magnitude ML) were based on the largest wiggle on a particular seismograph.",
+    "w6": {
+     "v": "FIX",
+     "why": "'largest wiggle on a particular seismograph' reworded to page"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#6",
+    "field": "intermediate.body",
+    "text": "These saturate for very large earthquakes.",
+    "w6": {
+     "v": "FIX",
+     "why": "'saturate for very large earthquakes' made specific"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#7",
+    "field": "intermediate.body",
+    "text": "Moment magnitude Mw is based on the seismic moment, which measures the physical size of the fault slip, so it keeps working for the largest events.",
+    "w6": {
+     "v": "FIX",
+     "why": "'physical size of fault slip' and 'keeps working for largest events' not stated"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#8",
+    "field": "advanced.body",
+    "text": "The seismic moment M₀ = μ·A·D (rigidity × rupture area × average slip) is obtained from long-period waveforms.",
+    "w6": {
+     "v": "FIX",
+     "why": "M0 = mu A D and 'rigidity' not on cited pages"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#9",
+    "field": "advanced.body",
+    "text": "USGS gives the moment-magnitude relation below with M₀ in dyne-centimetres.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#10",
+    "field": "advanced.body",
+    "text": "Because of the 2/3 factor, one unit of Mw corresponds to a factor 10^1.5 (about 32) in seismic moment.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#11",
+    "field": "equations.expr",
+    "text": "Moment magnitude (USGS): Mw = (2/3)·(log₁₀ M₀ − 16.1)",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#12",
+    "field": "equations.validity",
+    "text": "As stated by USGS, the constant 16.1 is for M₀ in dyne-cm (1 dyne·cm = 10⁻⁷ N·m).",
+    "w6": {
+     "v": "FIX",
+     "why": "the 10^-7 conversion is not stated"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#13",
+    "field": "equations.variable",
+    "text": "Mw = moment magnitude (dimensionless)",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#14",
+    "field": "equations.variable",
+    "text": "M₀ = scalar seismic moment [dyne·cm]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#15",
+    "field": "equations.expr",
+    "text": "Seismic moment: M₀ = μ·A·D",
+    "w6": {
+     "v": "DROP",
+     "why": "M0 = mu*A*D is not on any cited page"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#16",
+    "field": "equations.validity",
+    "text": "Point-source (far-field) description of a shear rupture; gives N·m in SI units.",
+    "w6": {
+     "v": "DROP",
+     "why": "point-source far-field validity not on any cited page"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#17",
+    "field": "equations.variable",
+    "text": "μ = shear modulus (rigidity) of the rock [Pa]",
+    "w6": {
+     "v": "DROP",
+     "why": "shear modulus definition not on any cited page"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#18",
+    "field": "equations.variable",
+    "text": "A = rupture area of the fault [m²]",
+    "w6": {
+     "v": "DROP",
+     "why": "rupture-area definition and units not on any cited page"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#19",
+    "field": "equations.variable",
+    "text": "D = average slip on the fault [m]",
+    "w6": {
+     "v": "DROP",
+     "why": "average-slip definition and units not on any cited page"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#20",
+    "field": "misconceptions.claim",
+    "text": "A magnitude 6 is twice as strong as a magnitude 3.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#21",
+    "field": "misconceptions.correction",
+    "text": "The scale is logarithmic: each whole step is about 32 times more seismic moment, so the difference is enormous.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#22",
+    "field": "misconceptions.claim",
+    "text": "Everyone still uses the Richter scale.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "earthquake-magnitude#23",
+    "field": "misconceptions.correction",
+    "text": "Richter’s 1935 local magnitude is historical; agencies now usually report moment magnitude.",
+    "w6": {
+     "v": "FIX",
+     "why": "'agencies usually report moment magnitude' not stated"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "geologic-time-scale",
+  "title": "Geologic time and the age of the Earth",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-age-earth",
+    "title": "Geologic Time: Age of the Earth",
+    "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+    "usedFor": [
+     "Earth’s age 4.54 billion years"
+    ]
+   },
+   {
+    "id": "ics-chart-2024",
+    "title": "The ICS International Chronostratigraphic Chart (v2024/12)",
+    "url": "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf",
+    "usedFor": [
+     "current boundary ages (differences from USGS 2018 shown)"
+    ]
+   },
+   {
+    "id": "nps-mass-extinctions",
+    "title": "Mass Extinctions Through Geologic Time",
+    "url": "https://www.nps.gov/subjects/fossils/mass-extinctions-through-geologic-time.htm",
+    "usedFor": [
+     "dates, losses and causes of the five mass extinctions"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "geologic-time-scale#1",
+    "field": "summary",
+    "text": "Earth is about 4.54 billion years old; geologists divide that history into eons, eras, periods and epochs, dated by radioactive decay.",
+    "w6": {
+     "v": "FIX",
+     "why": "eon/era/period/epoch divisions come only from the unreadable ICS chart"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#2",
+    "field": "foundational.body",
+    "text": "Earth is about 4.54 billion years old.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#3",
+    "field": "foundational.body",
+    "text": "To make sense of such a long span, geologists divide it into named chunks (eons, eras, periods, epochs), much as a book is divided into parts, chapters and pages.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "named divisions (eons, eras, periods, epochs) are only on the ICS chart PDF, which cannot be read"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#4",
+    "field": "foundational.body",
+    "text": "The boundaries usually mark big changes recorded in rocks, such as mass extinctions.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "boundaries marking big changes is only possible on the ICS chart PDF, which cannot be read"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#5",
+    "field": "intermediate.body",
+    "text": "The order of the time scale comes from relative dating of rock layers and fossils.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "how the scale's order was built is not on the readable pages; ICS chart PDF unreadable"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#6",
+    "field": "intermediate.body",
+    "text": "Numbers in years come from radiometric dating: some atoms in minerals decay at a steady, known rate, so the ratio of remaining parent atoms to accumulated daughter atoms works as a clock.",
+    "w6": {
+     "v": "FIX",
+     "why": "parent/daughter ratio 'clock' wording not on page"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#7",
+    "field": "intermediate.body",
+    "text": "The internationally agreed boundary ages are kept by the International Commission on Stratigraphy and revised as measurements improve.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "ICS maintenance of boundary ages is only on the ICS chart PDF, which cannot be read"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#8",
+    "field": "advanced.body",
+    "text": "For a closed mineral that started with no daughter atoms, the age follows from exponential decay (below).",
+    "w6": {
+     "v": "DROP",
+     "why": "exponential-decay age formula is not on any readable cited page"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#9",
+    "field": "advanced.body",
+    "text": "Validity: the mineral must not have gained or lost parent or daughter atoms since it formed, and the decay constant must be known; different isotope systems are used for different age ranges, and cross-checking them tests these assumptions.",
+    "w6": {
+     "v": "FIX",
+     "why": "closed-system, decay-constant and cross-check conditions not stated as such"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#10",
+    "field": "equations.expr",
+    "text": "Radiometric age: t = (1/λ)·ln(1 + D/P)",
+    "w6": {
+     "v": "DROP",
+     "why": "age equation t = (1/lambda) ln(1+D/P) is not on any readable cited page"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#11",
+    "field": "equations.validity",
+    "text": "Closed system, no initial daughter (or a correction for it), known λ.",
+    "w6": {
+     "v": "DROP",
+     "why": "validity conditions for the age equation are not on any readable cited page"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#12",
+    "field": "equations.variable",
+    "text": "t = time since the mineral closed [s (usually quoted in years)]",
+    "w6": {
+     "v": "DROP",
+     "why": "variable definition for t is not on any readable cited page"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#13",
+    "field": "equations.variable",
+    "text": "λ = decay constant of the parent isotope (ln 2 / half-life) [s⁻¹]",
+    "w6": {
+     "v": "DROP",
+     "why": "variable definition for lambda is not on any readable cited page"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#14",
+    "field": "equations.variable",
+    "text": "D = number of radiogenic daughter atoms now present",
+    "w6": {
+     "v": "DROP",
+     "why": "variable definition for D is not on any readable cited page"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#15",
+    "field": "equations.variable",
+    "text": "P = number of parent atoms now present",
+    "w6": {
+     "v": "DROP",
+     "why": "variable definition for P is not on any readable cited page"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#16",
+    "field": "misconceptions.claim",
+    "text": "Radiometric dates are guesses that could be off by any amount.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#17",
+    "field": "misconceptions.correction",
+    "text": "Decay rates are measured in the laboratory, and independent isotope systems applied to the same rocks agree; stated uncertainties are typically small fractions of the age.",
+    "w6": {
+     "v": "FIX",
+     "why": "'decay rates measured in the laboratory' not stated"
+    }
+   },
+   {
+    "sid": "geologic-time-scale#18",
+    "field": "history (cites usgs-age-earth)",
+    "text": "Earth’s age is about 4.54 billion years.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "derivative",
+  "title": "The derivative (rate of change)",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "cauchy-1847",
+    "title": "Méthode générale pour la résolution des systèmes d’équations simultanées",
+    "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0025",
+    "usedFor": [
+     "the method of steepest descent: α = −θX, …; eq. (3), p. 537"
+    ]
+   },
+   {
+    "id": "d2l",
+    "title": "Dive into Deep Learning",
+    "url": "https://d2l.ai/",
+    "usedFor": [
+     "gradient descent x ← x − η∇f(x); backpropagation as reverse-mode differentiation"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "derivative#1",
+    "field": "summary",
+    "text": "How fast one quantity changes as another changes, at a single instant: the slope of a curve at a point.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#2",
+    "field": "foundational.body",
+    "text": "A derivative tells you how quickly something is changing right now.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#3",
+    "field": "foundational.body",
+    "text": "A car’s speedometer is an everyday example: it shows how fast the distance you have travelled is changing at this moment, not your average over the whole trip.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "speedometer analogy (pedagogical)"
+    }
+   },
+   {
+    "sid": "derivative#4",
+    "field": "foundational.body",
+    "text": "On a graph, the derivative is the steepness (slope) of the curve at one point.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#5",
+    "field": "foundational.body",
+    "text": "A steep upward curve has a large positive derivative; a flat curve has a derivative of zero.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#6",
+    "field": "intermediate.body",
+    "text": "Average rate of change between two points is the change in output divided by the change in input — the slope of the straight line (a secant) joining them.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#7",
+    "field": "intermediate.body",
+    "text": "Shrink the gap between the two points and the secant approaches the tangent line; the limiting slope is the derivative.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#8",
+    "field": "intermediate.body",
+    "text": "Key terms: the difference quotient [f(a + h) − f(a)]/h; the limit as h → 0; a function is differentiable at a point when that limit exists.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#9",
+    "field": "intermediate.body",
+    "text": "Velocity is the derivative of position with respect to time, and acceleration is the derivative of velocity.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#10",
+    "field": "intermediate.steps",
+    "text": "Pick the point a and a small step h.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#11",
+    "field": "intermediate.steps",
+    "text": "Compute the average rate [f(a + h) − f(a)]/h.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#12",
+    "field": "intermediate.steps",
+    "text": "Let h shrink toward zero; if the values settle on one number, that number is f′(a).",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#13",
+    "field": "advanced.body",
+    "text": "The derivative is defined as a limit (below).",
+    "w6": {
+     "v": "FRAMING",
+     "why": "transition sentence"
+    }
+   },
+   {
+    "sid": "derivative#14",
+    "field": "advanced.body",
+    "text": "It exists only where the limit exists: at a corner (|x| at 0), a jump, or a vertical tangent, the function is not differentiable.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#15",
+    "field": "advanced.body",
+    "text": "Differentiability implies continuity, but not the reverse.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#16",
+    "field": "advanced.body",
+    "text": "In practice a derivative of measured data is estimated by finite differences, which amplify noise; smaller steps reduce truncation error but increase the effect of measurement noise.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#17",
+    "field": "advanced.body",
+    "text": "Gradient descent, used to train neural networks, moves parameters against the derivative (gradient) of an error function.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "d2l.ai front page is only a table of contents (chapter titles incl. Gradient Descent); the claim is in a deeper chapter not listed"
+    }
+   },
+   {
+    "sid": "derivative#18",
+    "field": "analogy.text",
+    "text": "A speedometer reading is the derivative of the odometer reading with respect to time.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "speedometer analogy (pedagogical)"
+    }
+   },
+   {
+    "sid": "derivative#19",
+    "field": "analogy.limits",
+    "text": "A real speedometer averages over a short interval and has a response delay; the mathematical derivative is an exact instantaneous limit.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#20",
+    "field": "examples",
+    "text": "Velocity is the derivative of position; acceleration is the derivative of velocity.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#21",
+    "field": "examples",
+    "text": "The current into a capacitor is proportional to the derivative of its voltage.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#22",
+    "field": "examples",
+    "text": "Training a neural network follows the derivative of its loss downhill.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "d2l.ai front page is only a table of contents (chapter titles incl. Gradient Descent); the claim is in a deeper chapter not listed"
+    }
+   },
+   {
+    "sid": "derivative#23",
+    "field": "equations.expr",
+    "text": "Definition of the derivative: f′(a) = lim(h→0) [f(a + h) − f(a)] / h",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#24",
+    "field": "equations.validity",
+    "text": "Defined only where the limit exists (from both sides and with the same value).",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#25",
+    "field": "equations.variable",
+    "text": "f = the function being differentiated",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#26",
+    "field": "equations.variable",
+    "text": "a = the input value at which the rate is taken",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#27",
+    "field": "equations.variable",
+    "text": "h = a small change in the input",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#28",
+    "field": "equations.variable",
+    "text": "f′(a) = the derivative of f at a (units of f per unit of input)",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#29",
+    "field": "misconceptions.claim",
+    "text": "The derivative is the average rate of change.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "derivative#30",
+    "field": "misconceptions.correction",
+    "text": "The average rate is over an interval; the derivative is the limit of that average as the interval shrinks to zero.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   },
+   {
+    "sid": "derivative#31",
+    "field": "misconceptions.claim",
+    "text": "Every continuous curve has a derivative everywhere.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "derivative#32",
+    "field": "misconceptions.correction",
+    "text": "A curve can be continuous but have a corner, such as |x| at x = 0, where no single slope exists.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "fundamental-theorem-of-calculus",
+  "title": "The Fundamental Theorem of Calculus",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "nist-dlmf",
+    "title": "NIST Digital Library of Mathematical Functions",
+    "url": "https://dlmf.nist.gov/",
+    "usedFor": [
+     "Bessel functions: power series 10.2.2, J₋ₙ = (−1)ⁿJₙ 10.4.1, generating function (Jacobi–Anger) 10.12.1, J₀² + 2ΣJₖ² = 1 10.23.3",
+     "complementary error function 7.2.2 (Q(x) = ½ erfc(x/√2))"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "fundamental-theorem-of-calculus#1",
+    "field": "summary",
+    "text": "Differentiation and integration undo each other, so an area can be found from any antiderivative.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#2",
+    "field": "foundational.body",
+    "text": "The theorem links the two halves of calculus.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#3",
+    "field": "foundational.body",
+    "text": "Finding a rate (a derivative) and adding up a total (an integral) are opposite operations, like walking forward and walking back.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "walking forward/back analogy (pedagogical)"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#4",
+    "field": "foundational.body",
+    "text": "Example: if you know your position at every moment, you can find your speed; if you know your speed at every moment and where you started, you can find your position.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#5",
+    "field": "intermediate.body",
+    "text": "Part 1: if you define a running total F(x) = ∫ₐˣ f(t) dt, then the rate at which that total grows is f itself: F′(x) = f(x).",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#6",
+    "field": "intermediate.body",
+    "text": "Part 2: to evaluate ∫ₐᵇ f(x) dx you do not need a Riemann sum.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#7",
+    "field": "intermediate.body",
+    "text": "Find any antiderivative F (a function whose derivative is f) and subtract: F(b) − F(a).",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#8",
+    "field": "advanced.body",
+    "text": "Both parts require f to be continuous on [a, b].",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#9",
+    "field": "advanced.body",
+    "text": "Part 2 turns the limit of a sum into a subtraction, which is why closed-form integration is possible; where no elementary antiderivative exists (for example e^(−x²)), integrals are evaluated numerically or through special functions such as the error function.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#10",
+    "field": "equations.expr",
+    "text": "FTC Part 1: d/dx ∫ₐˣ f(t) dt = f(x)",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#11",
+    "field": "equations.validity",
+    "text": "f continuous on [a, b].",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#12",
+    "field": "equations.variable",
+    "text": "f = a continuous function on [a, b]",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#13",
+    "field": "equations.variable",
+    "text": "t = dummy integration variable",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#14",
+    "field": "equations.variable",
+    "text": "x = variable upper limit, a < x < b",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#15",
+    "field": "equations.expr",
+    "text": "FTC Part 2: ∫ₐᵇ f(x) dx = F(b) − F(a)",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#16",
+    "field": "equations.validity",
+    "text": "f continuous on [a, b].",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#17",
+    "field": "equations.variable",
+    "text": "F = any antiderivative of f, i.e.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#18",
+    "field": "equations.variable",
+    "text": "F′ = f",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#19",
+    "field": "equations.variable",
+    "text": "a, b = limits of integration",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#20",
+    "field": "misconceptions.claim",
+    "text": "You must choose a particular antiderivative to use Part 2.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#21",
+    "field": "misconceptions.correction",
+    "text": "Any antiderivative works: the constant of integration cancels in F(b) − F(a).",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "differential-equations",
+  "title": "Differential equations",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "maxwell-1868",
+    "title": "On Governors",
+    "url": "https://archive.org/details/philtrans07756741",
+    "usedFor": [
+     "what a governor is; four kinds of disturbance; stability when all roots are negative"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "differential-equations#1",
+    "field": "summary",
+    "text": "Equations that state how a quantity changes; solving one predicts how the quantity evolves from a starting value.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#2",
+    "field": "foundational.body",
+    "text": "A differential equation is a rule about change.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#3",
+    "field": "foundational.body",
+    "text": "Instead of saying what a quantity is, it says how fast it changes — for example, “a hot drink cools faster the hotter it is compared with the room.”",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#4",
+    "field": "foundational.body",
+    "text": "Given the rule and a starting value, you can work out the whole future of the quantity.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#5",
+    "field": "foundational.body",
+    "text": "Most of physics, engineering and population biology is written this way.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#6",
+    "field": "intermediate.body",
+    "text": "A differential equation involves an unknown function and one or more of its derivatives.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#7",
+    "field": "intermediate.body",
+    "text": "Its order is the highest derivative that appears.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#8",
+    "field": "intermediate.body",
+    "text": "A solution is a function that makes the equation true when substituted in.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#9",
+    "field": "intermediate.body",
+    "text": "A differential equation plus starting values is an initial-value problem.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#10",
+    "field": "intermediate.body",
+    "text": "A first-order equation needs one initial value; a second-order equation (like Newton’s second law for position) needs two, such as initial position and velocity.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#11",
+    "field": "advanced.body",
+    "text": "Linear equations with constant coefficients have closed-form solutions (exponentials and sinusoids); most nonlinear equations, such as the gravitational N-body problem, are solved numerically by stepping forward in small time steps (Euler, Runge–Kutta, symplectic integrators).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#12",
+    "field": "advanced.body",
+    "text": "Numerical error depends on step size and method; long integrations of chaotic systems lose accuracy regardless.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#13",
+    "field": "advanced.steps",
+    "text": "Write the rate law, e.g. dy/dt = k·y.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#14",
+    "field": "advanced.steps",
+    "text": "Supply initial conditions (one per order).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#15",
+    "field": "advanced.steps",
+    "text": "Solve analytically if possible; otherwise integrate numerically and check convergence by halving the step.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#16",
+    "field": "examples",
+    "text": "dy/dt = k·y: exponential growth or decay.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#17",
+    "field": "examples",
+    "text": "dq/dt = (V − q/C)/R: a capacitor charging through a resistor.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#18",
+    "field": "examples",
+    "text": "Newton’s second law: m·d²x/dt² = F.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#19",
+    "field": "equations.expr",
+    "text": "First-order linear rate law: dy/dt = k·y,  y(0) = y₀",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#20",
+    "field": "equations.validity",
+    "text": "Only when the rate is exactly proportional to the amount present.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#21",
+    "field": "equations.variable",
+    "text": "y = the quantity that changes",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#22",
+    "field": "equations.variable",
+    "text": "t = time",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#23",
+    "field": "equations.variable",
+    "text": "k = rate constant (per unit time); positive for growth, negative for decay",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#24",
+    "field": "equations.variable",
+    "text": "y₀ = initial value",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   },
+   {
+    "sid": "differential-equations#25",
+    "field": "misconceptions.claim",
+    "text": "A differential equation has one solution.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "differential-equations#26",
+    "field": "misconceptions.correction",
+    "text": "It has a family of solutions; the initial values pick out one.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "probability-basics",
+  "title": "Probability",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "mit-1805-s22-probability-basics",
+    "title": "Probability: Terminology and Examples (18.05 Class 2 slides)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_lec02.pdf",
+    "usedFor": [
+     "experiment: a repeatable procedure; sample space: set of all possible outcomes S; event: a subset of the sample space",
+     "probability of each outcome between 0 and 1; total probability of all outcomes is 1; P(A) = Σ P(ω) over ω in A",
+     "fair coin: S = {H, T}, P(H) = P(T) = 0.5",
+     "complements P(Aᶜ) = 1 − P(A); disjoint events P(L ∪ R) = P(L) + P(R); inclusion–exclusion"
+    ]
+   },
+   {
+    "id": "mit-1805-s22-independence",
+    "title": "Conditional Probability, Independence, Bayes’ Theorem (18.05 Class 3 slides)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_lec03.pdf",
+    "usedFor": [
+     "A and B independent if the probability that one occurred is not affected by knowledge that the other occurred",
+     "independence ⇔ P(A|B) = P(A) ⇔ P(A ∩ B) = P(A)P(B); multiplication rule P(A ∩ B) = P(A|B)P(B)"
+    ]
+   },
+   {
+    "id": "mit-1805-s22-clt-lln",
+    "title": "Central Limit Theorem and the Law of Large Numbers (18.05 Class 6)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class06-prep-b.pdf",
+    "usedFor": [
+     "average of many measurements tends to give a better estimate than one, because random errors cancel",
+     "a defective or poorly calibrated device makes the average a highly accurate estimate of the wrong thing: systematic error, not controlled by the LoLN",
+     "LoLN for i.i.d. samples: as n grows the probability that the average is close to μ goes to 1; fair-coin example (1000 heads in 1000 flips possible but very unlikely)",
+     "CLT: for large n the average X̄ₙ ≈ N(μ, σ²/n), σ_X̄ = σ/√n; applies whenever Xᵢ has a mean and a variance",
+     "often n need not be large; asymmetric (exponential) densities take more terms to converge than uniform ones",
+     "normal: within 1, 2, 3 standard deviations ≈ 0.68, 0.95, 0.997; polling margin of error ±1/√n"
+    ]
+   },
+   {
+    "id": "lamar-probability",
+    "title": "Calculus II - Probability",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/Probability.aspx",
+    "usedFor": [
+     "every continuous random variable has a probability density function f(x) ≥ 0 with ∫ f(x) dx over all x = 1",
+     "P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "probability-basics#1",
+    "field": "summary",
+    "text": "A number from 0 to 1 describing how likely an outcome is; over many repeats, observed frequencies approach it.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#2",
+    "field": "foundational.body",
+    "text": "Probability measures how likely something is, as a number between 0 and 1; the probabilities of all the possible outcomes add up to 1.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#3",
+    "field": "foundational.body",
+    "text": "A fair coin lands heads with probability 0.5.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#4",
+    "field": "foundational.body",
+    "text": "You cannot predict one coin toss, but the more times you toss a fair coin, the more likely it is that the fraction of heads is close to one half.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#5",
+    "field": "intermediate.body",
+    "text": "An experiment is a repeatable procedure; the set of all its possible outcomes is the sample space S; an event is a subset of the sample space.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#6",
+    "field": "intermediate.body",
+    "text": "The probability of an event is the sum of the probabilities of its outcomes, so when all n(S) outcomes are equally likely, P(A) = n(A)/n(S).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#7",
+    "field": "intermediate.body",
+    "text": "For disjoint events (no outcomes in common), P(A or B) = P(A) + P(B), and P(not A) = 1 − P(A).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#8",
+    "field": "intermediate.body",
+    "text": "Events are independent when knowing that one happened does not change the probability of the other; then P(A and B) = P(A)·P(B).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#9",
+    "field": "advanced.body",
+    "text": "The law of large numbers: for independent repeats with mean μ, the probability that the average of n results is within any small distance of μ goes to 1 as n grows.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#10",
+    "field": "advanced.body",
+    "text": "It is a statement about probability, not a guarantee: 1000 heads in 1000 fair tosses is possible, just very unlikely.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#11",
+    "field": "advanced.body",
+    "text": "A continuous random variable has a probability density f(x) ≥ 0 with total integral 1, and P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "probability-basics#12",
+    "field": "advanced.body",
+    "text": "In polling, the rule of thumb is that a sample of n people gives a margin of error of about ±1/√n.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#13",
+    "field": "equations.expr",
+    "text": "Equally likely outcomes: P(A) = n(A) / n(S)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#14",
+    "field": "equations.validity",
+    "text": "Only when every outcome is equally likely.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#15",
+    "field": "equations.variable",
+    "text": "P(A) = probability of event A (dimensionless, 0–1)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#16",
+    "field": "equations.variable",
+    "text": "n(A) = number of outcomes in A",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#17",
+    "field": "equations.variable",
+    "text": "n(S) = number of outcomes in the sample space",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#18",
+    "field": "equations.expr",
+    "text": "Independent events: P(A and B) = P(A)·P(B)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#19",
+    "field": "equations.validity",
+    "text": "Only for independent events.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#20",
+    "field": "equations.variable",
+    "text": "A, B = independent events",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   },
+   {
+    "sid": "probability-basics#21",
+    "field": "misconceptions.claim",
+    "text": "After five heads in a row, tails is “due”.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "probability-basics#22",
+    "field": "misconceptions.correction",
+    "text": "Independent tosses do not affect each other: knowing the earlier results does not change the probability of the next one, so for a fair coin tails is still 1/2.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "central-limit-theorem",
+  "title": "The central limit theorem",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "nist-ehandbook-normal",
+    "title": "1.3.6.6.1. Normal Distribution",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm",
+    "usedFor": [
+     "CLT: as N becomes large the sampling distribution of the mean becomes approximately normal regardless of the original distribution, is centred at μ, and its standard deviation approaches σ/√N"
+    ]
+   },
+   {
+    "id": "mit-1805-s22-clt-lln",
+    "title": "Central Limit Theorem and the Law of Large Numbers (18.05 Class 6)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class06-prep-b.pdf",
+    "usedFor": [
+     "average of many measurements tends to give a better estimate than one, because random errors cancel",
+     "a defective or poorly calibrated device makes the average a highly accurate estimate of the wrong thing: systematic error, not controlled by the LoLN",
+     "LoLN for i.i.d. samples: as n grows the probability that the average is close to μ goes to 1; fair-coin example (1000 heads in 1000 flips possible but very unlikely)",
+     "CLT: for large n the average X̄ₙ ≈ N(μ, σ²/n), σ_X̄ = σ/√n; applies whenever Xᵢ has a mean and a variance",
+     "often n need not be large; asymmetric (exponential) densities take more terms to converge than uniform ones",
+     "normal: within 1, 2, 3 standard deviations ≈ 0.68, 0.95, 0.997; polling margin of error ±1/√n"
+    ]
+   },
+   {
+    "id": "nist-ehandbook-gauge-remedies",
+    "title": "2.4.5.6. Remedial actions and strategies",
+    "url": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc456.htm",
+    "usedFor": [
+     "the standard deviation of the average is reduced by a factor of 1/√n when n measurements are averaged"
+    ]
+   },
+   {
+    "id": "nist-ehandbook-bias",
+    "title": "2.1.1.3. Bias and Accuracy",
+    "url": "https://www.itl.nist.gov/div898/handbook/mpc/section1/mpc113.htm",
+    "usedFor": [
+     "bias: difference between the average of measurements made on the same object and its true value",
+     "bias can be eliminated or reduced by calibration of standards and/or instruments"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "central-limit-theorem#1",
+    "field": "summary",
+    "text": "Averages of large samples follow a bell-shaped (normal) distribution whose width shrinks as 1/√n.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#2",
+    "field": "foundational.body",
+    "text": "If you take many samples and work out the average of each, those averages pile up in a bell shape (a normal distribution) around the true average — even if the original data were not bell-shaped.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#3",
+    "field": "foundational.body",
+    "text": "Bigger samples give averages that cluster more tightly.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#4",
+    "field": "foundational.body",
+    "text": "This is why averaging repeated measurements makes a result more precise.",
+    "w6": {
+     "v": "FIX",
+     "why": "page does not tie this to the CLT"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#5",
+    "field": "intermediate.body",
+    "text": "The distribution of sample means is called the sampling distribution.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#6",
+    "field": "intermediate.body",
+    "text": "As the sample size n increases, it approaches a normal distribution centred on the population mean μ, and its standard deviation approaches σ/√n, called the standard error.",
+    "w6": {
+     "v": "FIX",
+     "why": "page does not call σ/√n the \"standard error\""
+    }
+   },
+   {
+    "sid": "central-limit-theorem#7",
+    "field": "intermediate.body",
+    "text": "Because the standard error goes as 1/√n, quadrupling the sample size halves it.",
+    "w6": {
+     "v": "FIX",
+     "why": "\"quadrupling halves it\" is arithmetic not stated on any page"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#8",
+    "field": "intermediate.body",
+    "text": "For a normal distribution about 68 %, 95 % and 99.7 % of values lie within 1, 2 and 3 standard deviations of the mean.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "68/95/99.7 rule is only in the MIT 18.05 PDF, which could not be read here"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#9",
+    "field": "advanced.body",
+    "text": "The theorem is about independent samples from the same distribution, and it applies whenever that distribution has a mean and a variance.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "conditions (independent, same distribution, mean and variance) only in the MIT PDF, not readable here"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#10",
+    "field": "advanced.body",
+    "text": "Often n need not be very large, but lopsided (asymmetric) distributions need more terms before the average looks normal than symmetric ones do.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "symmetric vs lopsided convergence only in the MIT PDF, not readable here"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#11",
+    "field": "advanced.body",
+    "text": "It does not remove systematic error: if the measuring device is defective or poorly calibrated, the average of many measurements is a highly accurate estimate of the wrong thing.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "systematic-error/defective-device claim only in the MIT PDF, not readable here"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#12",
+    "field": "advanced.body",
+    "text": "That difference between the average and the true value is called bias, and it is reduced by calibration, not by more averaging.",
+    "w6": {
+     "v": "FIX",
+     "why": "\"not by more averaging\" is not on the page"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#13",
+    "field": "equations.expr",
+    "text": "Standard error of the mean: σ_x̄ = σ / √n",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#14",
+    "field": "equations.validity",
+    "text": "Independent samples from one distribution that has a mean and a variance; σ/√n is approached as n becomes large.",
+    "w6": {
+     "v": "FIX",
+     "why": "independence / mean-and-variance conditions are only in the unreadable MIT PDF"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#15",
+    "field": "equations.variable",
+    "text": "σ_x̄ = standard deviation of the sample mean (standard error)",
+    "w6": {
+     "v": "FIX",
+     "why": "\"standard error\" label is not on the cited pages"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#16",
+    "field": "equations.variable",
+    "text": "σ = population standard deviation",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "sigma as the standard deviation of the individual samples is defined in the MIT PDF, not readable here; NIST page does not define it in the CLT context"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#17",
+    "field": "equations.variable",
+    "text": "n = sample size",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#18",
+    "field": "misconceptions.claim",
+    "text": "The CLT says the data themselves become normal with more samples.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#19",
+    "field": "misconceptions.correction",
+    "text": "It is the distribution of the sample means that becomes approximately normal, regardless of the distribution of the original data.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#20",
+    "field": "misconceptions.claim",
+    "text": "Averaging more readings fixes any measurement error.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "central-limit-theorem#21",
+    "field": "misconceptions.correction",
+    "text": "Averaging controls random error only; systematic error from a defective or poorly calibrated instrument stays.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "systematic error not controlled by averaging is only in the MIT PDF, not readable here"
+    }
+   }
+  ]
+ }
+]

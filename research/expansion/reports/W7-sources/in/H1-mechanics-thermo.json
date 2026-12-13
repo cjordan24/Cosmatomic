@@ -1,0 +1,2821 @@
+[
+ {
+  "slug": "newtons-laws-of-motion",
+  "title": "Newton’s laws of motion",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-newton",
+    "title": "Newton’s Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/Newt.html",
+    "usedFor": [
+     "first law (rest or uniform straight-line motion unless acted on by an external force); second law uses the net external force, N = kg·m/s²; third law (forces occur in equal and opposite pairs)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "newtons-laws-of-motion#1",
+    "field": "summary",
+    "text": "Three rules linking force and motion: objects keep their motion unless pushed, F = ma, and forces come in equal and opposite pairs.",
+    "w6": {
+     "v": "FIX",
+     "why": "F = ma not in page text; page gives net external force and equal/opposite pairs"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#2",
+    "field": "foundational.body",
+    "text": "A force is a push or a pull.",
+    "w6": {
+     "v": "DROP",
+     "why": "page never defines force as push or pull"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#3",
+    "field": "foundational.body",
+    "text": "Newton’s first law says an object stays still, or keeps moving in a straight line at steady speed, unless an outside force acts on it.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#4",
+    "field": "foundational.body",
+    "text": "That is why a passenger lurches forward when a bus brakes: their body keeps going.",
+    "w6": {
+     "v": "DROP",
+     "why": "bus example not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#5",
+    "field": "foundational.body",
+    "text": "The second law says a bigger net (total) force gives a bigger change in motion, and a heavier object needs more force for the same change.",
+    "w6": {
+     "v": "FIX",
+     "why": "page does not say bigger force gives bigger change or heavier needs more force"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#6",
+    "field": "foundational.body",
+    "text": "The third law says forces come in pairs: when you push on a wall, the wall pushes back on you just as hard.",
+    "w6": {
+     "v": "FIX",
+     "why": "wall example absent; pair wording from page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#7",
+    "field": "intermediate.body",
+    "text": "The first law defines an inertial frame: one in which a body with no net force on it moves at constant velocity.",
+    "w6": {
+     "v": "FIX",
+     "why": "page says laws presume the frame; does not say first law defines it"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#8",
+    "field": "intermediate.body",
+    "text": "Inertia is the tendency of mass to resist changes in velocity.",
+    "w6": {
+     "v": "FIX",
+     "why": "page links inertia to staying in state of motion, no mass/velocity wording"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#9",
+    "field": "intermediate.body",
+    "text": "The second law applies to the net external force — the vector sum of all forces on the body.",
+    "w6": {
+     "v": "FIX",
+     "why": "vector sum not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#10",
+    "field": "intermediate.body",
+    "text": "Acceleration is in the direction of the net force, not necessarily the direction of motion.",
+    "w6": {
+     "v": "DROP",
+     "why": "acceleration direction not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#11",
+    "field": "intermediate.body",
+    "text": "The unit of force, the newton, is 1 kg·m/s².",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#12",
+    "field": "intermediate.body",
+    "text": "Third-law pairs act on different bodies, so they never cancel each other.",
+    "w6": {
+     "v": "FIX",
+     "why": "page says internal reaction forces net to zero on a system; 'never cancel' overreaches"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#13",
+    "field": "intermediate.body",
+    "text": "The Earth pulls you down with your weight; you pull the Earth up with an equal force.",
+    "w6": {
+     "v": "DROP",
+     "why": "Earth weight example not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#14",
+    "field": "intermediate.steps",
+    "text": "Draw the body on its own.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "instruction step, no factual claim"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#15",
+    "field": "intermediate.steps",
+    "text": "Add every force acting on it (gravity, contact, tension, friction).",
+    "w6": {
+     "v": "FIX",
+     "why": "list of force types and vector addition not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#16",
+    "field": "intermediate.steps",
+    "text": "Add them as vectors to get the net force.",
+    "w6": {
+     "v": "DROP",
+     "why": "vector addition not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#17",
+    "field": "intermediate.steps",
+    "text": "Divide by mass to get the acceleration.",
+    "w6": {
+     "v": "FIX",
+     "why": "page says any two of the three quantities fix the third"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#18",
+    "field": "advanced.body",
+    "text": "In its general form the second law is F = dp/dt, which reduces to F = ma when mass is constant.",
+    "w6": {
+     "v": "FIX",
+     "why": "F = dp/dt not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#19",
+    "field": "advanced.body",
+    "text": "Combined with the third law it implies conservation of momentum for an isolated system.",
+    "w6": {
+     "v": "FIX",
+     "why": "momentum conservation not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#20",
+    "field": "advanced.body",
+    "text": "Validity: Newtonian mechanics holds in inertial frames, at speeds far below the speed of light and on scales where quantum effects are negligible.",
+    "w6": {
+     "v": "FIX",
+     "why": "adjusted to page conditions"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#21",
+    "field": "advanced.body",
+    "text": "In rotating frames fictitious forces (centrifugal, Coriolis) must be added; near light speed special relativity replaces it; for atoms and electrons quantum mechanics does.",
+    "w6": {
+     "v": "FIX",
+     "why": "fictitious forces named not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#22",
+    "field": "advanced.body",
+    "text": "Measurement: forces are measured with calibrated spring or load-cell balances; accelerations with accelerometers, timing gates or video tracking.",
+    "w6": {
+     "v": "DROP",
+     "why": "measurement methods not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#23",
+    "field": "analogy.text",
+    "text": "A shopping trolley: a full one is harder to start and stop than an empty one (more mass, more inertia).",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#24",
+    "field": "analogy.limits",
+    "text": "Wheel friction hides the first law in daily life; real trolleys slow down because of friction, not because motion “runs out”.",
+    "w6": {
+     "v": "DROP",
+     "why": "friction claim not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#25",
+    "field": "equations.expr",
+    "text": "Second law (constant mass): F_net = m·a",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "F = ma formula is an image; page text lacks it"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#26",
+    "field": "equations.validity",
+    "text": "Inertial frame, speeds ≪ c, constant mass.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#27",
+    "field": "equations.variable",
+    "text": "F_net = net external force (vector sum) [N]",
+    "w6": {
+     "v": "FIX",
+     "why": "vector sum wording not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#28",
+    "field": "equations.variable",
+    "text": "m = mass [kg]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#29",
+    "field": "equations.variable",
+    "text": "a = acceleration [m/s²]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#30",
+    "field": "equations.expr",
+    "text": "Second law (general): F_net = dp/dt",
+    "w6": {
+     "v": "DROP",
+     "why": "dp/dt form not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#31",
+    "field": "equations.variable",
+    "text": "p = momentum m·v [kg·m/s]",
+    "w6": {
+     "v": "DROP",
+     "why": "p not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#32",
+    "field": "equations.variable",
+    "text": "t = time [s]",
+    "w6": {
+     "v": "DROP",
+     "why": "t not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#33",
+    "field": "misconceptions.claim",
+    "text": "A moving object needs a force to keep moving.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#34",
+    "field": "misconceptions.correction",
+    "text": "It needs a force only to change its velocity.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#35",
+    "field": "misconceptions.correction",
+    "text": "Things slow down in daily life because friction and drag are forces.",
+    "w6": {
+     "v": "DROP",
+     "why": "friction and drag not on page"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#36",
+    "field": "misconceptions.claim",
+    "text": "Action and reaction cancel, so nothing can move.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "newtons-laws-of-motion#37",
+    "field": "misconceptions.correction",
+    "text": "The two forces act on different objects, so they do not cancel on either one.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "conservation-of-energy",
+  "title": "Conservation of energy",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-conservation",
+    "title": "Conservation Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/conser.html",
+    "usedFor": [
+     "energy can neither be created nor destroyed; total energy of an isolated system is constant; momentum of an isolated system is constant"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "conservation-of-energy#1",
+    "field": "summary",
+    "text": "Energy is never created or destroyed; it only changes form or moves between objects.",
+    "w6": {
+     "v": "FIX",
+     "why": "'moves between objects' not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#2",
+    "field": "summary",
+    "text": "The total in an isolated system stays the same.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#3",
+    "field": "foundational.body",
+    "text": "Energy is the ability to make things happen — to move, heat or light something.",
+    "w6": {
+     "v": "FIX",
+     "why": "'move, heat or light' not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#4",
+    "field": "foundational.body",
+    "text": "It comes in forms: kinetic energy (energy of motion), potential energy (stored energy, such as a raised weight) and thermal energy (heat).",
+    "w6": {
+     "v": "FIX",
+     "why": "named forms (kinetic, potential, thermal) not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#5",
+    "field": "foundational.body",
+    "text": "Energy is never made or destroyed; it only changes form.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#6",
+    "field": "foundational.body",
+    "text": "On a playground swing, energy of height turns into energy of speed at the bottom and back again.",
+    "w6": {
+     "v": "DROP",
+     "why": "swing example not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#7",
+    "field": "foundational.body",
+    "text": "The swing slowly stops because some energy becomes heat in the air and the chains — it is not lost, just spread out.",
+    "w6": {
+     "v": "DROP",
+     "why": "swing and heat not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#8",
+    "field": "intermediate.body",
+    "text": "Work is energy transferred by a force acting through a distance.",
+    "w6": {
+     "v": "DROP",
+     "why": "work definition not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#9",
+    "field": "intermediate.body",
+    "text": "Power is the rate of transfer (watts = joules per second).",
+    "w6": {
+     "v": "DROP",
+     "why": "power not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#10",
+    "field": "intermediate.body",
+    "text": "For a closed mechanical system with only conservative forces (gravity, ideal springs) the sum of kinetic and potential energy is constant.",
+    "w6": {
+     "v": "DROP",
+     "why": "conservative forces not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#11",
+    "field": "intermediate.body",
+    "text": "Friction and drag are non-conservative: they convert mechanical energy into thermal energy, but the total energy is still conserved.",
+    "w6": {
+     "v": "DROP",
+     "why": "friction not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#12",
+    "field": "advanced.body",
+    "text": "The total energy of an isolated system is constant.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#13",
+    "field": "advanced.body",
+    "text": "In thermodynamics this is the first law, ΔU = Q − W.",
+    "w6": {
+     "v": "FIX",
+     "why": "delta U = Q - W not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#14",
+    "field": "advanced.body",
+    "text": "In special relativity mass is itself a form of energy (E = mc² for a body at rest), so conservation applies to mass–energy.",
+    "w6": {
+     "v": "DROP",
+     "why": "E = mc2 not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#15",
+    "field": "advanced.body",
+    "text": "Validity: exact for isolated systems in every tested regime.",
+    "w6": {
+     "v": "FIX",
+     "why": "'every tested regime' not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#16",
+    "field": "advanced.body",
+    "text": "In an expanding universe globally defined energy is subtle, because general relativity does not provide a unique conserved total energy in general.",
+    "w6": {
+     "v": "DROP",
+     "why": "general relativity not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#17",
+    "field": "advanced.body",
+    "text": "Measurement: calorimetry (heat), dynamometers (mechanical work), electrical metering (V·I·t).",
+    "w6": {
+     "v": "DROP",
+     "why": "measurement methods not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#18",
+    "field": "equations.expr",
+    "text": "Kinetic energy: KE = ½·m·v²",
+    "w6": {
+     "v": "DROP",
+     "why": "KE formula not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#19",
+    "field": "equations.validity",
+    "text": "Speeds ≪ c.",
+    "w6": {
+     "v": "DROP",
+     "why": "KE validity not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#20",
+    "field": "equations.variable",
+    "text": "m = mass [kg]",
+    "w6": {
+     "v": "DROP",
+     "why": "m not defined on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#21",
+    "field": "equations.variable",
+    "text": "v = speed [m/s]",
+    "w6": {
+     "v": "DROP",
+     "why": "v not defined on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#22",
+    "field": "equations.expr",
+    "text": "Gravitational potential energy near a surface: PE = m·g·h",
+    "w6": {
+     "v": "DROP",
+     "why": "PE formula not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#23",
+    "field": "equations.validity",
+    "text": "Heights small compared with the planet’s radius, so g is constant.",
+    "w6": {
+     "v": "DROP",
+     "why": "PE validity not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#24",
+    "field": "equations.variable",
+    "text": "g = gravitational field strength [N/kg]",
+    "w6": {
+     "v": "DROP",
+     "why": "g not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#25",
+    "field": "equations.variable",
+    "text": "h = height above a reference level [m]",
+    "w6": {
+     "v": "DROP",
+     "why": "h not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#26",
+    "field": "equations.expr",
+    "text": "First law of thermodynamics: ΔU = Q − W",
+    "w6": {
+     "v": "DROP",
+     "why": "first-law equation not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#27",
+    "field": "equations.variable",
+    "text": "ΔU = change in internal energy [J]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#28",
+    "field": "equations.variable",
+    "text": "Q = heat added to the system [J]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#29",
+    "field": "equations.variable",
+    "text": "W = work done by the system [J]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#30",
+    "field": "misconceptions.claim",
+    "text": "Energy gets used up.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#31",
+    "field": "misconceptions.correction",
+    "text": "It is converted, usually into thermal energy spread so thinly that it is hard to use again.",
+    "w6": {
+     "v": "FIX",
+     "why": "thermal spreading not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#32",
+    "field": "misconceptions.correction",
+    "text": "The amount is unchanged.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "conservation-of-momentum",
+  "title": "Conservation of momentum",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-conservation",
+    "title": "Conservation Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/conser.html",
+    "usedFor": [
+     "energy can neither be created nor destroyed; total energy of an isolated system is constant; momentum of an isolated system is constant"
+    ]
+   },
+   {
+    "id": "hyperphysics-newton",
+    "title": "Newton’s Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/Newt.html",
+    "usedFor": [
+     "first law (rest or uniform straight-line motion unless acted on by an external force); second law uses the net external force, N = kg·m/s²; third law (forces occur in equal and opposite pairs)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "conservation-of-momentum#1",
+    "field": "summary",
+    "text": "Momentum (mass × velocity) of an isolated system stays constant, which explains recoil, collisions and rockets.",
+    "w6": {
+     "v": "FIX",
+     "why": "recoil, collisions, rockets not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#2",
+    "field": "foundational.body",
+    "text": "Momentum is “mass in motion”: mass times velocity (speed in a given direction).",
+    "w6": {
+     "v": "FIX",
+     "why": "'mass in motion' and 'speed in a given direction' not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#3",
+    "field": "foundational.body",
+    "text": "When objects only push on each other, their total momentum does not change.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#4",
+    "field": "foundational.body",
+    "text": "Stand on a skateboard and throw a heavy ball forward: you roll backward.",
+    "w6": {
+     "v": "DROP",
+     "why": "skateboard example not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#5",
+    "field": "foundational.body",
+    "text": "The ball’s forward momentum is balanced by your backward momentum, so the total stays zero.",
+    "w6": {
+     "v": "FIX",
+     "why": "ball and skateboard not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#6",
+    "field": "intermediate.body",
+    "text": "Momentum is a vector.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#7",
+    "field": "intermediate.body",
+    "text": "Internal forces between parts of a system come in third-law pairs, so they change the momenta of the parts by equal and opposite amounts and leave the total unchanged.",
+    "w6": {
+     "v": "FIX",
+     "why": "'equal and opposite amounts' per part not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#8",
+    "field": "intermediate.body",
+    "text": "In every collision momentum is conserved.",
+    "w6": {
+     "v": "DROP",
+     "why": "collisions not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#9",
+    "field": "intermediate.body",
+    "text": "Kinetic energy is conserved only in elastic collisions; in inelastic ones some becomes heat, sound or deformation.",
+    "w6": {
+     "v": "DROP",
+     "why": "elastic/inelastic collisions not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#10",
+    "field": "advanced.body",
+    "text": "From F_net = dp/dt, if the net external force is zero, dp_total/dt = 0.",
+    "w6": {
+     "v": "DROP",
+     "why": "dp/dt derivation not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#11",
+    "field": "advanced.body",
+    "text": "More deeply, momentum conservation follows from the uniformity of space (translation symmetry).",
+    "w6": {
+     "v": "FIX",
+     "why": "uniformity of space / translation symmetry not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#12",
+    "field": "advanced.body",
+    "text": "Validity: holds in every tested regime; in relativity p = γmv, and in electromagnetism the field itself carries momentum.",
+    "w6": {
+     "v": "FIX",
+     "why": "relativistic p and field momentum not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#13",
+    "field": "equations.expr",
+    "text": "Momentum: p = m·v",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#14",
+    "field": "equations.validity",
+    "text": "Speeds ≪ c (otherwise p = γmv).",
+    "w6": {
+     "v": "DROP",
+     "why": "speed limit and gamma not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#15",
+    "field": "equations.variable",
+    "text": "p = momentum [kg·m/s]",
+    "w6": {
+     "v": "DROP",
+     "why": "p units not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#16",
+    "field": "equations.variable",
+    "text": "m = mass [kg]",
+    "w6": {
+     "v": "DROP",
+     "why": "m not defined on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#17",
+    "field": "equations.variable",
+    "text": "v = velocity [m/s]",
+    "w6": {
+     "v": "DROP",
+     "why": "v not defined on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#18",
+    "field": "equations.expr",
+    "text": "Conservation: Σ p_before = Σ p_after",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#19",
+    "field": "equations.validity",
+    "text": "No net external force on the system.",
+    "w6": {
+     "v": "FIX",
+     "why": "page says isolated, not 'no net external force'"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#20",
+    "field": "equations.variable",
+    "text": "Σ p = vector sum of momenta of all parts [kg·m/s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#21",
+    "field": "misconceptions.claim",
+    "text": "A rocket needs air to push against.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#22",
+    "field": "misconceptions.correction",
+    "text": "It pushes exhaust backward; the exhaust pushes the rocket forward.",
+    "w6": {
+     "v": "DROP",
+     "why": "rockets not on page"
+    }
+   },
+   {
+    "sid": "conservation-of-momentum#23",
+    "field": "misconceptions.correction",
+    "text": "Momentum conservation works in vacuum.",
+    "w6": {
+     "v": "DROP",
+     "why": "vacuum not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "universal-gravitation",
+  "title": "Newton’s law of universal gravitation",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   },
+   {
+    "id": "iau-2015-b3",
+    "title": "IAU 2015 Resolution B3",
+    "url": "https://www.iau.org/Iau/Publications/List-of-Resolutions",
+    "usedFor": [
+     "nominal solar radius, luminosity, GM☉, effective temperature 5772 K; GM⊕",
+     "nominal jovian GM and equatorial radii of Jupiter and Earth (exoplanet unit conversions)",
+     "parsec definition (B2)"
+    ]
+   },
+   {
+    "id": "moulton-1914",
+    "title": "An Introduction to Celestial Mechanics",
+    "url": "https://archive.org/details/cu31924072676756",
+    "usedFor": [
+     "escape speed V² = 2gR (11,180 m/s); vis-viva; V_p : V_c = √2 : 1; Kepler’s third law"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "universal-gravitation#1",
+    "field": "summary",
+    "text": "Every two masses attract with a force proportional to both masses and to one over the square of their distance.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "inverse-square law only in Moulton book scan, not readable here"
+    }
+   },
+   {
+    "sid": "universal-gravitation#2",
+    "field": "foundational.body",
+    "text": "Gravity is the attraction between any two objects that have mass (amount of matter).",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text on gravity"
+    }
+   },
+   {
+    "sid": "universal-gravitation#3",
+    "field": "foundational.body",
+    "text": "It is weak between everyday objects but huge for planets and stars.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#4",
+    "field": "foundational.body",
+    "text": "The same pull that makes an apple fall keeps the Moon circling the Earth.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#5",
+    "field": "foundational.body",
+    "text": "Twice the distance gives one quarter of the pull.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#6",
+    "field": "intermediate.body",
+    "text": "The force is always attractive and acts along the line joining the two centres.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#7",
+    "field": "intermediate.body",
+    "text": "Outside a spherical body, it acts as if all the mass were at the centre.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#8",
+    "field": "intermediate.body",
+    "text": "Weight is the gravitational force on you; mass is how much matter you have.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#9",
+    "field": "intermediate.body",
+    "text": "Your mass is the same on the Moon; your weight is less.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#10",
+    "field": "advanced.body",
+    "text": "G = 6.674 30 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2018) is one of the least precisely known constants.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "G value sits behind NIST landing page; page lists 2022 values, not 2018 G"
+    }
+   },
+   {
+    "sid": "universal-gravitation#11",
+    "field": "advanced.body",
+    "text": "Astronomers usually use the product GM, which orbits measure far more precisely (e.g.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on any readable page"
+    }
+   },
+   {
+    "sid": "universal-gravitation#12",
+    "field": "advanced.body",
+    "text": "GM⊕ = 3.986 004 × 10¹⁴ m³/s², IAU nominal).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "IAU resolutions page is only a PDF list; GM nominal value not in text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#13",
+    "field": "advanced.body",
+    "text": "Validity: excellent for weak fields and slow speeds.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#14",
+    "field": "advanced.body",
+    "text": "General relativity is needed for strong fields, precise orbits near the Sun (Mercury’s perihelion advance) and light bending.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#15",
+    "field": "advanced.body",
+    "text": "Measurement: G with torsion balances (Cavendish type); GM from orbital periods and radii via Kepler’s third law.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#16",
+    "field": "equations.expr",
+    "text": "Newton’s law of gravitation: F = G·m₁·m₂ / r²",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "formula only in book scan, not readable here"
+    }
+   },
+   {
+    "sid": "universal-gravitation#17",
+    "field": "equations.validity",
+    "text": "Weak fields, speeds ≪ c; point masses or spherically symmetric bodies.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable page text"
+    }
+   },
+   {
+    "sid": "universal-gravitation#18",
+    "field": "equations.variable",
+    "text": "F = magnitude of the attractive force [N]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "formula variables only in book scan"
+    }
+   },
+   {
+    "sid": "universal-gravitation#19",
+    "field": "equations.variable",
+    "text": "G = Newtonian constant of gravitation [m³ kg⁻¹ s⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "G definition on NIST constants table, not on landing page"
+    }
+   },
+   {
+    "sid": "universal-gravitation#20",
+    "field": "equations.variable",
+    "text": "m₁, m₂ = the two masses [kg]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "book scan not readable"
+    }
+   },
+   {
+    "sid": "universal-gravitation#21",
+    "field": "equations.variable",
+    "text": "r = distance between centres [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "book scan not readable"
+    }
+   },
+   {
+    "sid": "universal-gravitation#22",
+    "field": "misconceptions.claim",
+    "text": "There is no gravity on the International Space Station.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "universal-gravitation#23",
+    "field": "misconceptions.correction",
+    "text": "Gravity there is only slightly weaker than at the ground; astronauts float because they and the station are falling around the Earth together.",
+    "w6": {
+     "v": "DROP",
+     "why": "ISS explanation not on any readable page"
+    }
+   },
+   {
+    "sid": "universal-gravitation#24",
+    "field": "misconceptions.claim",
+    "text": "Heavier objects fall faster.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "universal-gravitation#25",
+    "field": "misconceptions.correction",
+    "text": "Without air resistance all objects fall with the same acceleration; the larger force on a heavier object is matched by its larger inertia.",
+    "w6": {
+     "v": "DROP",
+     "why": "free fall claim not on any readable page"
+    }
+   },
+   {
+    "sid": "universal-gravitation#26",
+    "field": "openQuestions",
+    "text": "Whether gravity on galaxy scales is fully described by general relativity plus dark matter, or needs modification, is still debated (see the Dark matter or modified gravity view).",
+    "w6": {
+     "v": "DROP",
+     "why": "dark matter debate not on any cited page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "ideal-gas-law",
+  "title": "Ideal gas law",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-ideal-gas",
+    "title": "Ideal Gas Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/idegas.html",
+    "usedFor": [
+     "PV = nRT and PV = NkT with absolute pressure and temperature; R = 8.3145 J/(mol·K); k = R/N_A; Boyle’s and Charles’ laws as special cases"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "ideal-gas-law#1",
+    "field": "summary",
+    "text": "For many gases, pressure × volume is proportional to the amount of gas × absolute temperature: PV = nRT.",
+    "w6": {
+     "v": "FIX",
+     "why": "formula PV = nRT is an image; proportionality wording not in text"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#2",
+    "field": "foundational.body",
+    "text": "A gas is made of tiny particles flying about and hitting the walls of their container.",
+    "w6": {
+     "v": "FIX",
+     "why": "'tiny particles flying about' not on page"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#3",
+    "field": "foundational.body",
+    "text": "Pressure is the push of those hits on each square metre of wall.",
+    "w6": {
+     "v": "DROP",
+     "why": "pressure per square metre not on page"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#4",
+    "field": "foundational.body",
+    "text": "Squeeze a gas into less space and the particles hit the walls more often, so pressure rises.",
+    "w6": {
+     "v": "DROP",
+     "why": "squeezing example not on page"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#5",
+    "field": "foundational.body",
+    "text": "Heat it and they move faster and hit harder.",
+    "w6": {
+     "v": "DROP",
+     "why": "heating claim not on page"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#6",
+    "field": "foundational.body",
+    "text": "That is why a bicycle tyre feels firmer on a hot day.",
+    "w6": {
+     "v": "DROP",
+     "why": "bicycle tyre not on page"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#7",
+    "field": "intermediate.body",
+    "text": "Boyle’s law (fixed temperature): pressure is inversely proportional to volume.",
+    "w6": {
+     "v": "FIX",
+     "why": "inverse proportion is in a formula image"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#8",
+    "field": "intermediate.body",
+    "text": "Charles’s law (fixed pressure): volume is proportional to absolute temperature.",
+    "w6": {
+     "v": "FIX",
+     "why": "proportional-to-temperature wording is in a formula image"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#9",
+    "field": "intermediate.body",
+    "text": "Both are special cases of PV = nRT.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#10",
+    "field": "intermediate.body",
+    "text": "Temperatures must be absolute (kelvin) and pressures absolute (not gauge).",
+    "w6": {
+     "v": "FIX",
+     "why": "kelvin rule: page gives 273.15 K elsewhere"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#11",
+    "field": "intermediate.body",
+    "text": "The amount of gas can be counted in moles (n) or molecules (N).",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#12",
+    "field": "intermediate.steps",
+    "text": "Convert temperature to kelvin.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "instruction step"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#13",
+    "field": "intermediate.steps",
+    "text": "Use absolute pressure.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "instruction step"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#14",
+    "field": "intermediate.steps",
+    "text": "Hold the quantities that are fixed; the rest must change together so PV/(nT) stays equal to R.",
+    "w6": {
+     "v": "FIX",
+     "why": "PV/(nT) = R claim not in text"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#15",
+    "field": "advanced.body",
+    "text": "Kinetic theory derives PV = NkT by treating molecules as point particles that interact only in elastic collisions; the mean translational kinetic energy per molecule is (3/2)kT.",
+    "w6": {
+     "v": "FIX",
+     "why": "point particles, PV = NkT and (3/2)kT not in text"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#16",
+    "field": "advanced.body",
+    "text": "Validity: real gases deviate at high pressure (molecular volume matters) and at low temperature near condensation (attractions matter).",
+    "w6": {
+     "v": "FIX",
+     "why": "high-pressure and low-temperature conditions not on page"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#17",
+    "field": "advanced.body",
+    "text": "Equations such as van der Waals or reference equations of state are used there.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#18",
+    "field": "advanced.body",
+    "text": "Measurement: pressure with manometers or gauges, temperature with calibrated thermometers, amount from mass and molar mass.",
+    "w6": {
+     "v": "DROP",
+     "why": "measurement methods not on page"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#19",
+    "field": "analogy.text",
+    "text": "Balls bouncing in a box: more balls, faster balls or a smaller box all mean more hits on the walls.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#20",
+    "field": "analogy.limits",
+    "text": "Real molecules have size and attract each other weakly; the simple picture ignores both, which is why it fails for dense or cold gases.",
+    "w6": {
+     "v": "FIX",
+     "why": "failure for dense or cold gases not on page"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#21",
+    "field": "equations.expr",
+    "text": "Ideal gas law (molar form): P·V = n·R·T",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "formula is an image; page text lacks it"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#22",
+    "field": "equations.validity",
+    "text": "Low density, temperatures well above condensation.",
+    "w6": {
+     "v": "DROP",
+     "why": "validity conditions not on page"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#23",
+    "field": "equations.variable",
+    "text": "P = absolute pressure [Pa]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#24",
+    "field": "equations.variable",
+    "text": "V = volume [m³]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#25",
+    "field": "equations.variable",
+    "text": "n = amount of gas [mol]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#26",
+    "field": "equations.variable",
+    "text": "R = molar gas constant, 8.3145 J/(mol·K) (= N_A·k_B) [J mol⁻¹ K⁻¹]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#27",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#28",
+    "field": "equations.expr",
+    "text": "Ideal gas law (molecular form): P·V = N·k_B·T",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "formula is an image; page text lacks it"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#29",
+    "field": "equations.variable",
+    "text": "N = number of molecules [1]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#30",
+    "field": "equations.variable",
+    "text": "k_B = Boltzmann constant, 1.380 649 × 10⁻²³ J/K (exact) [J/K]",
+    "w6": {
+     "v": "FIX",
+     "why": "page gives 1.38066e-23, not 1.380649e-23 'exact'"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#31",
+    "field": "misconceptions.claim",
+    "text": "Doubling the temperature from 10 °C to 20 °C doubles the pressure.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "ideal-gas-law#32",
+    "field": "misconceptions.correction",
+    "text": "Only kelvin temperatures are proportional: 283 K → 293 K is a rise of about 3.5 %.",
+    "w6": {
+     "v": "FIX",
+     "why": "283 K to 293 K and 3.5 % not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "second-law-of-thermodynamics",
+  "title": "Second law of thermodynamics and entropy",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-second-law",
+    "title": "Second Law of Thermodynamics",
+    "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw.html",
+    "usedFor": [
+     "Kelvin–Planck (heat-engine) and Clausius (refrigerator) statements; in any cyclic process the entropy will either increase or remain the same"
+    ]
+   },
+   {
+    "id": "carnot-1824",
+    "title": "Réflexions sur la puissance motrice du feu",
+    "url": "https://archive.org/details/bub_gb_QX9iIWF3yOMC",
+    "usedFor": [
+     "the motive power of heat fixed only by the temperatures (p. 38)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "second-law-of-thermodynamics#1",
+    "field": "summary",
+    "text": "Heat flows on its own only from hot to cold, no engine turns all heat into work, and total entropy never decreases.",
+    "w6": {
+     "v": "FIX",
+     "why": "'never decreases' limited to cyclic processes on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#2",
+    "field": "foundational.body",
+    "text": "Heat (energy moving because of a temperature difference) flows by itself only from hot things to cold things.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#3",
+    "field": "foundational.body",
+    "text": "A hot drink cools to room temperature; a cold room never warms the drink up.",
+    "w6": {
+     "v": "DROP",
+     "why": "drink example not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#4",
+    "field": "foundational.body",
+    "text": "A fridge can move heat from cold to hot, but only by using energy from the plug.",
+    "w6": {
+     "v": "FIX",
+     "why": "'energy from the plug' not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#5",
+    "field": "foundational.body",
+    "text": "Entropy is a measure of how spread out energy is, and in a closed system it never goes down.",
+    "w6": {
+     "v": "FIX",
+     "why": "'spread out' wording and 'closed system' not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#6",
+    "field": "intermediate.body",
+    "text": "Kelvin–Planck statement: no cyclic engine can take heat from a hot reservoir and turn all of it into work.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#7",
+    "field": "intermediate.body",
+    "text": "Clausius statement: heat cannot flow from a colder body to a warmer one without work being done.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#8",
+    "field": "intermediate.body",
+    "text": "The two statements are equivalent.",
+    "w6": {
+     "v": "DROP",
+     "why": "equivalence of the statements not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#9",
+    "field": "intermediate.body",
+    "text": "They limit the efficiency of every heat engine to the Carnot value, which depends only on the hot and cold temperatures.",
+    "w6": {
+     "v": "FIX",
+     "why": "dependence only on hot and cold temperatures not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#10",
+    "field": "advanced.body",
+    "text": "For a reversible transfer dS = δQ/T.",
+    "w6": {
+     "v": "FIX",
+     "why": "dS = dQ/T formula is an image"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#11",
+    "field": "advanced.body",
+    "text": "For an isolated system ΔS ≥ 0, with equality only for reversible processes.",
+    "w6": {
+     "v": "FIX",
+     "why": "equality-for-reversible condition not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#12",
+    "field": "advanced.body",
+    "text": "Statistically, S = k_B ln Ω, where Ω is the number of microscopic arrangements consistent with the macroscopic state.",
+    "w6": {
+     "v": "FIX",
+     "why": "S = k ln Omega formula not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#13",
+    "field": "advanced.body",
+    "text": "Validity: a statistical law; for macroscopic systems violations are so improbable they are never seen, but for very small systems over short times fluctuations can briefly lower entropy.",
+    "w6": {
+     "v": "DROP",
+     "why": "statistical validity and fluctuations not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#14",
+    "field": "equations.expr",
+    "text": "Carnot efficiency: η_max = 1 − T_c / T_h",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page names Carnot efficiency but formula not in text; Carnot 1824 scan unreadable"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#15",
+    "field": "equations.validity",
+    "text": "Reversible engine between two reservoirs.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#16",
+    "field": "equations.variable",
+    "text": "η_max = maximum fraction of heat convertible to work [1]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#17",
+    "field": "equations.variable",
+    "text": "T_c = cold reservoir temperature [K]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#18",
+    "field": "equations.variable",
+    "text": "T_h = hot reservoir temperature [K]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#19",
+    "field": "equations.expr",
+    "text": "Boltzmann entropy: S = k_B · ln Ω",
+    "w6": {
+     "v": "DROP",
+     "why": "Boltzmann formula not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#20",
+    "field": "equations.variable",
+    "text": "S = entropy [J/K]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#21",
+    "field": "equations.variable",
+    "text": "k_B = Boltzmann constant [J/K]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#22",
+    "field": "equations.variable",
+    "text": "Ω = number of microstates [1]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#23",
+    "field": "misconceptions.claim",
+    "text": "Living things break the second law by creating order.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#24",
+    "field": "misconceptions.correction",
+    "text": "They are open systems; they lower their own entropy by raising the entropy of their surroundings more (e.g. by releasing heat).",
+    "w6": {
+     "v": "DROP",
+     "why": "page only poses the question about biological systems"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#25",
+    "field": "misconceptions.claim",
+    "text": "Entropy simply means disorder.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#26",
+    "field": "misconceptions.correction",
+    "text": "“Disorder” is a loose picture.",
+    "w6": {
+     "v": "FIX",
+     "why": "'loose picture' not on page; page itself calls entropy a measure of disorder"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#27",
+    "field": "misconceptions.correction",
+    "text": "Entropy counts the microscopic arrangements available to a system; sometimes the higher-entropy state looks more ordered (e.g. some crystallisations).",
+    "w6": {
+     "v": "FIX",
+     "why": "crystallisation example not on page"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#28",
+    "field": "openQuestions",
+    "text": "Why the early universe had such low entropy — the origin of the thermodynamic arrow of time — is an open question in cosmology.",
+    "w6": {
+     "v": "DROP",
+     "why": "early-universe entropy not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "orbital-and-escape-velocity",
+  "title": "Orbital speed and escape velocity",
+  "discipline": "astronomy",
+  "file": "src/shared/knowledge/concepts/astronomy.ts",
+  "sources": [
+   {
+    "id": "nasa-grc-orbit",
+    "title": "Flight To Orbit",
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-to-orbit/",
+    "usedFor": [
+     "V = √(g0Re²/(Re+h)); 17,478 mph at 100 miles"
+    ]
+   },
+   {
+    "id": "moulton-1914",
+    "title": "An Introduction to Celestial Mechanics",
+    "url": "https://archive.org/details/cu31924072676756",
+    "usedFor": [
+     "escape speed V² = 2gR (11,180 m/s); vis-viva; V_p : V_c = √2 : 1; Kepler’s third law"
+    ]
+   },
+   {
+    "id": "iau-2015-b3",
+    "title": "IAU 2015 Resolution B3",
+    "url": "https://www.iau.org/Iau/Publications/List-of-Resolutions",
+    "usedFor": [
+     "nominal solar radius, luminosity, GM☉, effective temperature 5772 K; GM⊕",
+     "nominal jovian GM and equatorial radii of Jupiter and Earth (exoplanet unit conversions)",
+     "parsec definition (B2)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "orbital-and-escape-velocity#1",
+    "field": "summary",
+    "text": "An orbit is a fall that keeps missing the ground; escape speed is √2 times the circular orbital speed at the same distance.",
+    "w6": {
+     "v": "FIX",
+     "why": "Fall-that-misses and sqrt(2) ratio are not on the pages."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#2",
+    "field": "foundational.body",
+    "text": "An orbiting spacecraft is falling all the time, but moving sideways so fast that the ground curves away beneath it as quickly as it falls.",
+    "w6": {
+     "v": "DROP",
+     "why": "Falling-while-moving-sideways mechanism is not on NASA page; Moulton page has no text."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#3",
+    "field": "foundational.body",
+    "text": "Throw a ball harder and it lands farther away; throw it fast enough and it never lands — it is in orbit.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Thrown-ball thought experiment used as analogy."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#4",
+    "field": "foundational.body",
+    "text": "Faster still and it escapes Earth’s gravity completely.",
+    "w6": {
+     "v": "DROP",
+     "why": "Escaping Earth's gravity is not discussed on any readable page."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#5",
+    "field": "foundational.body",
+    "text": "That is escape velocity.",
+    "w6": {
+     "v": "DROP",
+     "why": "Escape velocity is not on any readable page."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#6",
+    "field": "intermediate.body",
+    "text": "Circular orbital speed falls with distance from the planet’s centre.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#7",
+    "field": "intermediate.body",
+    "text": "Low orbits are fast; NASA Glenn quotes about 17,478 mph for a circular orbit 100 miles up.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#8",
+    "field": "intermediate.body",
+    "text": "Escape speed is the speed at which kinetic energy just equals the energy needed to climb out of the gravity well.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Only Moulton could carry escape speed; archive.org item page has metadata only, book text not readable."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#9",
+    "field": "intermediate.body",
+    "text": "At the same distance it is √2 times the circular speed; Moulton gives about 11,180 m/s for Earth’s surface.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "sqrt2 ratio and 11,180 m/s are in the book scan only; item page has no text."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#10",
+    "field": "advanced.body",
+    "text": "Circular: v_c = √(GM/r).",
+    "w6": {
+     "v": "FIX",
+     "why": "Page gives this form, not v=sqrt(GM/r)."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#11",
+    "field": "advanced.body",
+    "text": "Escape: v_e = √(2GM/r).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Escape formula would be in the book only; unreadable."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#12",
+    "field": "advanced.body",
+    "text": "General (vis-viva): v² = GM(2/r − 1/a).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Vis-viva would be in the book only; unreadable."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#13",
+    "field": "advanced.body",
+    "text": "Validity: point-mass or spherical central body, no drag and no other bodies.",
+    "w6": {
+     "v": "DROP",
+     "why": "Validity conditions are not on any readable page."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#14",
+    "field": "advanced.body",
+    "text": "Real launches also pay for air drag and gravity losses; the rocket equation sets how much propellant is needed.",
+    "w6": {
+     "v": "DROP",
+     "why": "NASA page says aerodynamic forces matter little for launchers; drag losses, gravity losses and rocket equation are absent."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#15",
+    "field": "equations.expr",
+    "text": "Circular orbital speed: v_c = √(G M / r)",
+    "w6": {
+     "v": "FIX",
+     "why": "Page states this form; GM/r form is not on page."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#16",
+    "field": "equations.variable",
+    "text": "v_c = circular orbit speed [m/s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#17",
+    "field": "equations.variable",
+    "text": "GM = gravitational parameter of the central body (Earth: 3.986 004 × 10¹⁴ m³/s², IAU nominal) [m³/s²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "IAU page is only an index of PDF resolutions; GM value is in the PDF."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#18",
+    "field": "equations.variable",
+    "text": "r = distance from the body’s centre [m]",
+    "w6": {
+     "v": "FIX",
+     "why": "Page uses Re+h, not a bare distance symbol r."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#19",
+    "field": "equations.expr",
+    "text": "Escape speed: v_e = √(2 G M / r)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Escape formula only in unreadable book."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#20",
+    "field": "equations.validity",
+    "text": "No drag; starting at distance r.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Validity of escape formula only in unreadable book."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#21",
+    "field": "equations.variable",
+    "text": "v_e = escape speed [m/s]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Escape speed only in unreadable book."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#22",
+    "field": "equations.expr",
+    "text": "Vis-viva equation: v² = G M (2/r − 1/a)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Vis-viva only in unreadable book."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#23",
+    "field": "equations.variable",
+    "text": "a = semi-major axis of the orbit [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Vis-viva variable in unreadable book."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#24",
+    "field": "misconceptions.claim",
+    "text": "Astronauts float because they are beyond gravity.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#25",
+    "field": "misconceptions.correction",
+    "text": "They are in free fall together with their spacecraft.",
+    "w6": {
+     "v": "DROP",
+     "why": "Free fall of astronauts is not on any readable page."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#26",
+    "field": "misconceptions.claim",
+    "text": "You need escape velocity to reach orbit.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#27",
+    "field": "misconceptions.correction",
+    "text": "Orbit needs only circular speed (lower); escape is for leaving Earth altogether.",
+    "w6": {
+     "v": "FIX",
+     "why": "Escape-speed comparison is not on a readable page."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "bernoulli-and-continuity",
+  "title": "Flow in pipes: continuity and Bernoulli’s equation",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "nasa-grc-bernoulli",
+    "title": "Beginners Guide to Aeronautics — Bernoulli’s Equation",
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoullis-equation/",
+    "usedFor": [
+     "p_t = p_s + ρV²/2 and its restrictions: steady, incompressible, inviscid, no heat added, along one streamline, negligible height change"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "bernoulli-and-continuity#1",
+    "field": "summary",
+    "text": "Fluid speeds up where a pipe narrows, and where it flows faster its pressure is lower — under stated ideal conditions.",
+    "w6": {
+     "v": "FIX",
+     "why": "narrowing-pipe speed-up (continuity) not on page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#2",
+    "field": "foundational.body",
+    "text": "Put your thumb over the end of a garden hose and the water shoots out faster: the same amount of water must get through a smaller opening each second.",
+    "w6": {
+     "v": "DROP",
+     "why": "hose/continuity example not on page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#3",
+    "field": "foundational.body",
+    "text": "Bernoulli’s idea adds that, in smooth flow, where a fluid moves faster its pressure is lower.",
+    "w6": {
+     "v": "FIX",
+     "why": "'smooth flow' replaced by the page's stated conditions"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#4",
+    "field": "foundational.body",
+    "text": "Engineers use this to measure flow speed and to design nozzles and carburettors.",
+    "w6": {
+     "v": "FIX",
+     "why": "nozzle and carburettor uses not on page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#5",
+    "field": "intermediate.body",
+    "text": "Continuity: for a fluid that cannot be compressed, the volume flow rate Q = A·v is the same everywhere along a pipe, so A₁v₁ = A₂v₂ — halve the area and the speed doubles.",
+    "w6": {
+     "v": "DROP",
+     "why": "continuity A1v1=A2v2 not on the page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#6",
+    "field": "intermediate.body",
+    "text": "Bernoulli: along a streamline, p + ½ρv² + ρgh stays constant.",
+    "w6": {
+     "v": "FIX",
+     "why": "page's form has no ρgh term in the simple version"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#7",
+    "field": "intermediate.body",
+    "text": "At constant height, a rise in speed means a fall in pressure.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#8",
+    "field": "intermediate.body",
+    "text": "A Venturi meter uses the pressure drop in a narrow throat to measure flow rate.",
+    "w6": {
+     "v": "DROP",
+     "why": "Venturi meter not on the page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#9",
+    "field": "advanced.body",
+    "text": "Bernoulli’s equation is an energy balance per unit volume and holds only under restrictive assumptions: steady flow, incompressible fluid (flow speed well below the speed of sound for gases), no viscous losses, no heat or work added, and along one streamline.",
+    "w6": {
+     "v": "FIX",
+     "why": "'per unit volume' and 'work added' wording not on page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#10",
+    "field": "advanced.body",
+    "text": "Real pipes lose pressure to friction; engineers add head-loss terms (and pumps add head).",
+    "w6": {
+     "v": "DROP",
+     "why": "head-loss and pumps not on the page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#11",
+    "field": "advanced.body",
+    "text": "In terms of measurement, a Pitot tube reads total pressure p_t = p_s + ½ρV², so the difference from static pressure gives the speed.",
+    "w6": {
+     "v": "FIX",
+     "why": "page does not give the p_t - p_s speed formula wording"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#12",
+    "field": "analogy.text",
+    "text": "Traffic on a motorway speeds up where lanes merge so the same number of cars per minute gets through.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#13",
+    "field": "analogy.limits",
+    "text": "Cars do not exert pressure on each other the way fluid parcels do, and real traffic often jams instead — the analogy only illustrates continuity, not Bernoulli’s pressure–speed link.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "analogy limits, pedagogical"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#14",
+    "field": "equations.expr",
+    "text": "Continuity (incompressible): A₁·v₁ = A₂·v₂",
+    "w6": {
+     "v": "DROP",
+     "why": "continuity equation not on the page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#15",
+    "field": "equations.validity",
+    "text": "Constant-density fluid; apply with caution to gases that are compressed or expanded.",
+    "w6": {
+     "v": "DROP",
+     "why": "continuity equation not on the page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#16",
+    "field": "equations.variable",
+    "text": "A = pipe cross-sectional area [m²]",
+    "w6": {
+     "v": "DROP",
+     "why": "continuity equation not on the page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#17",
+    "field": "equations.variable",
+    "text": "v = average flow speed [m/s]",
+    "w6": {
+     "v": "DROP",
+     "why": "continuity equation not on the page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#18",
+    "field": "equations.expr",
+    "text": "Bernoulli’s equation: p + ½ρv² + ρgh = constant",
+    "w6": {
+     "v": "FIX",
+     "why": "ρgh term appears only as an added 'buoyancy term' for large height differences"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#19",
+    "field": "equations.validity",
+    "text": "Steady, incompressible, inviscid flow along a streamline with no heat or work added.",
+    "w6": {
+     "v": "FIX",
+     "why": "'no work added' and height condition adjusted to page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#20",
+    "field": "equations.variable",
+    "text": "p = static pressure [Pa]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#21",
+    "field": "equations.variable",
+    "text": "ρ = fluid density [kg/m³]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#22",
+    "field": "equations.variable",
+    "text": "v = flow speed [m/s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#23",
+    "field": "equations.variable",
+    "text": "g = gravitational acceleration [m/s²]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#24",
+    "field": "equations.variable",
+    "text": "h = height above a reference level [m]",
+    "w6": {
+     "v": "FIX",
+     "why": "'above a reference level' not on page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#25",
+    "field": "misconceptions.claim",
+    "text": "Bernoulli’s equation holds everywhere in any flow.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#26",
+    "field": "misconceptions.correction",
+    "text": "It holds along a streamline in steady, incompressible, frictionless flow; viscous, turbulent or compressible flows need corrections.",
+    "w6": {
+     "v": "FIX",
+     "why": "'turbulent' and 'need corrections' not on page"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#27",
+    "field": "misconceptions.claim",
+    "text": "Fast-moving fluid always has low pressure, so it pulls things in.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "bernoulli-and-continuity#28",
+    "field": "misconceptions.correction",
+    "text": "Pressure is lower relative to slower parts of the same streamline; a jet of air blown into still room air is not at lower pressure than the room.",
+    "w6": {
+     "v": "DROP",
+     "why": "relative-pressure claim and air-jet example not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "buoyancy-flotation",
+  "title": "Buoyancy and flotation",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "archimedes-heath",
+    "title": "The Works of Archimedes",
+    "url": "https://archive.org/details/worksofarchimede00arch",
+    "usedFor": [
+     "the law of the lever"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "buoyancy-flotation#1",
+    "field": "summary",
+    "text": "A fluid pushes up on an immersed object with a force equal to the weight of fluid it displaces; average density decides float or sink.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#2",
+    "field": "foundational.body",
+    "text": "Water pushes up on anything placed in it.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#3",
+    "field": "foundational.body",
+    "text": "That upward push, called buoyancy, equals the weight of the water the object moves out of the way.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#4",
+    "field": "foundational.body",
+    "text": "A steel ship floats because its hollow hull displaces a lot of water, so its average density (steel plus the air inside) is less than water’s.",
+    "w6": {
+     "v": "DROP",
+     "why": "steel ship/bar example not on catalogue page"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#5",
+    "field": "foundational.body",
+    "text": "A solid steel bar of the same weight sinks.",
+    "w6": {
+     "v": "DROP",
+     "why": "steel ship/bar example not on catalogue page"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#6",
+    "field": "intermediate.body",
+    "text": "Pressure increases with depth, so the fluid pushes harder on the bottom of an object than on its top; the net upward force is the buoyant force.",
+    "w6": {
+     "v": "DROP",
+     "why": "pressure-depth argument not on catalogue page"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#7",
+    "field": "intermediate.body",
+    "text": "Archimedes’ principle: F_B equals the weight of displaced fluid, ρ_fluid·V_displaced·g.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#8",
+    "field": "intermediate.body",
+    "text": "An object floats if its average density is less than the fluid’s.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#9",
+    "field": "intermediate.body",
+    "text": "A floating object sinks until it displaces its own weight; the fraction submerged equals its density divided by the fluid’s density.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#10",
+    "field": "advanced.body",
+    "text": "Naval architects must also ensure stability: the centre of buoyancy (centroid of the displaced volume) shifts as the hull tilts, and the ship rights itself when the resulting torque opposes the tilt.",
+    "w6": {
+     "v": "DROP",
+     "why": "ship stability not on catalogue page"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#11",
+    "field": "advanced.body",
+    "text": "Submarines and fish change average density with ballast tanks or swim bladders; hot-air balloons apply the same principle in air.",
+    "w6": {
+     "v": "DROP",
+     "why": "submarines, fish, balloons not on catalogue page"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#12",
+    "field": "advanced.body",
+    "text": "Density of an irregular object can be measured by weighing it in air and submerged: the apparent loss of weight equals the buoyant force.",
+    "w6": {
+     "v": "DROP",
+     "why": "weighing method not on catalogue page"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#13",
+    "field": "equations.expr",
+    "text": "Archimedes’ principle: F_B = ρ_f · V_d · g",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#14",
+    "field": "equations.validity",
+    "text": "Fluid at rest in uniform gravity.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#15",
+    "field": "equations.variable",
+    "text": "F_B = buoyant force [N]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#16",
+    "field": "equations.variable",
+    "text": "ρ_f = fluid density [kg/m³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#17",
+    "field": "equations.variable",
+    "text": "V_d = volume of fluid displaced [m³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#18",
+    "field": "equations.variable",
+    "text": "g = gravitational acceleration [m/s²]",
+    "w6": {
+     "v": "DROP",
+     "why": "gravitational acceleration not on catalogue page"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#19",
+    "field": "equations.expr",
+    "text": "Fraction submerged (floating): V_sub / V = ρ_obj / ρ_f",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#20",
+    "field": "equations.validity",
+    "text": "Floating objects only (ρ_obj < ρ_f).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#21",
+    "field": "equations.variable",
+    "text": "V_sub / V = fraction of the object’s volume below the surface",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#22",
+    "field": "equations.variable",
+    "text": "ρ_obj = average density of the object [kg/m³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#23",
+    "field": "misconceptions.claim",
+    "text": "Heavy things sink and light things float.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#24",
+    "field": "misconceptions.correction",
+    "text": "Average density, not weight, decides it: a large ship floats and a small pebble sinks.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#25",
+    "field": "misconceptions.claim",
+    "text": "Buoyancy depends on how deep the object is.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#26",
+    "field": "misconceptions.correction",
+    "text": "For a fully submerged object in an incompressible fluid, the buoyant force does not change with depth; it depends on displaced volume.",
+    "w6": {
+     "v": "DROP",
+     "why": "depth independence not on catalogue page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "heat-engine-efficiency",
+  "title": "Heat engines and the Carnot limit",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "carnot-1824",
+    "title": "Réflexions sur la puissance motrice du feu",
+    "url": "https://archive.org/details/bub_gb_QX9iIWF3yOMC",
+    "usedFor": [
+     "the motive power of heat fixed only by the temperatures (p. 38)"
+    ]
+   },
+   {
+    "id": "rankine-1859",
+    "title": "A Manual of the Steam Engine and Other Prime Movers",
+    "url": "https://archive.org/details/amanualsteameng01rankgoog",
+    "usedFor": [
+     "efficiency (τ₁ − τ₂)/τ₁, eq. (2), p. 343"
+    ]
+   },
+   {
+    "id": "nasa-grc-otto",
+    "title": "Beginner’s Guide to Aeronautics — the Otto cycle",
+    "url": "https://www.grc.nasa.gov/www/k-12/airplane/otto.html",
+    "usedFor": [
+     "compression ratio r; T₃/T₂ = r^(γ−1); real cycles do less work"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "heat-engine-efficiency#1",
+    "field": "summary",
+    "text": "A heat engine turns part of the heat flowing from hot to cold into work; no engine can beat the Carnot efficiency 1 − T_c/T_h.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#2",
+    "field": "foundational.body",
+    "text": "A heat engine — a car engine, a steam turbine, a jet engine — uses heat flowing from something hot to something cold to do useful work.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#3",
+    "field": "foundational.body",
+    "text": "Some heat must always be thrown away to the cold side, which is why car engines need radiators.",
+    "w6": {
+     "v": "FIX",
+     "why": "'must always' and radiators not on readable page"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#4",
+    "field": "foundational.body",
+    "text": "The hotter the hot side compared with the cold side, the larger the share of heat that can become work.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#5",
+    "field": "intermediate.body",
+    "text": "Efficiency is the work out divided by the heat taken in from the hot reservoir, e = W/Q_h.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#6",
+    "field": "intermediate.body",
+    "text": "Sadi Carnot (1824) showed that the best possible efficiency depends only on the two temperatures.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#7",
+    "field": "intermediate.body",
+    "text": "A petrol engine follows (roughly) the Otto cycle: intake, compression, combustion at nearly constant volume, power stroke, exhaust.",
+    "w6": {
+     "v": "FIX",
+     "why": "'petrol' and 'nearly' not on page; ideal cycle is constant volume"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#8",
+    "field": "intermediate.body",
+    "text": "The real engine’s pressure–volume loop has a similar shape to the ideal one, but encloses less area, so it does less work.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#9",
+    "field": "intermediate.steps",
+    "text": "Take in heat Q_h from the hot source.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#10",
+    "field": "intermediate.steps",
+    "text": "Convert part of it to work W.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#11",
+    "field": "intermediate.steps",
+    "text": "Reject the rest, Q_c = Q_h − W, to the cold sink.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#12",
+    "field": "intermediate.steps",
+    "text": "Return to the starting state and repeat.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#13",
+    "field": "advanced.body",
+    "text": "Carnot’s principle: no engine working between two reservoirs at fixed temperatures can be more efficient than a reversible engine, whose efficiency is 1 − T_c/T_h with temperatures in kelvin.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#14",
+    "field": "advanced.body",
+    "text": "It follows from the second law of thermodynamics.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#15",
+    "field": "advanced.body",
+    "text": "Real engines fall short because of friction, finite-rate heat transfer, and combustion and exhaust losses.",
+    "w6": {
+     "v": "FIX",
+     "why": "specific loss list not on page"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#16",
+    "field": "advanced.body",
+    "text": "Efficiency is measured as shaft (brake) power divided by the fuel’s rate of heat release.",
+    "w6": {
+     "v": "DROP",
+     "why": "brake-power efficiency measurement not on any cited page"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#17",
+    "field": "equations.expr",
+    "text": "Thermal efficiency: e = W / Q_h",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#18",
+    "field": "equations.variable",
+    "text": "e = efficiency (dimensionless)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#19",
+    "field": "equations.variable",
+    "text": "W = net work per cycle [J]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#20",
+    "field": "equations.variable",
+    "text": "Q_h = heat taken from the hot reservoir per cycle [J]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#21",
+    "field": "equations.expr",
+    "text": "Carnot efficiency: e_C = 1 − T_c / T_h",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#22",
+    "field": "equations.validity",
+    "text": "Upper limit for any engine between two fixed temperatures; reached only by a reversible engine.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#23",
+    "field": "equations.variable",
+    "text": "T_c = absolute temperature of the cold reservoir [K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#24",
+    "field": "equations.variable",
+    "text": "T_h = absolute temperature of the hot reservoir [K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#25",
+    "field": "misconceptions.claim",
+    "text": "A perfect engine with no friction would be 100 % efficient.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#26",
+    "field": "misconceptions.correction",
+    "text": "Even a frictionless reversible engine must reject heat; its efficiency is capped at 1 − T_c/T_h.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#27",
+    "field": "misconceptions.claim",
+    "text": "The Carnot formula works with temperatures in °C.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#28",
+    "field": "misconceptions.correction",
+    "text": "It requires absolute temperatures in kelvin.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#29",
+    "field": "history (cites carnot-1824)",
+    "text": "Carnot argued in 1824 that the motive power of heat is fixed only by the temperatures of the bodies between which it is transferred.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   },
+   {
+    "sid": "heat-engine-efficiency#30",
+    "field": "history (cites rankine-1859)",
+    "text": "Rankine wrote the efficiency as (τ₁ − τ₂)/τ₁ in his 1859 steam-engine manual.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/date only; text unread"
+    }
+   }
+  ]
+ }
+]

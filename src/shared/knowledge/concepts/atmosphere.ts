@@ -46,24 +46,25 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'The boundaries (“pauses”) are where the temperature trend reverses: tropopause, stratopause, mesopause. In the U.S. Standard Atmosphere 1976, temperature in the troposphere falls by 6.5 K per kilometre on average. The warm stratosphere above a cooling troposphere acts as a lid on rising air, which is why thunderstorm tops spread out at the tropopause.',
+          'The boundaries (“pauses”) are where the greatest changes in temperature and other properties occur: tropopause, stratopause, mesopause. In the standard atmosphere, temperature in the troposphere falls by 6.5 °C per kilometre, from the surface up to 11 km. The warm stratosphere above a cooling troposphere acts as a lid on rising air, which is why thunderstorm tops spread out at the tropopause.',
         ],
       },
       advanced: {
         body: [
-          'The layered temperature profile is set by where energy is absorbed: the ground heats the troposphere from below, ozone absorbs ultraviolet in the stratosphere, and the thinnest outer gas absorbs the most energetic solar radiation in the thermosphere. Standard atmospheres such as USSA 1976 are idealised mid-latitude, annual-mean profiles; the real tropopause height varies with latitude, season and weather.',
+          'Where sunlight is absorbed shapes the profile: ozone absorbs ultraviolet in the stratosphere, and the thin thermosphere absorbs high-energy X-rays and ultraviolet, which heats it. Standard atmospheres average temperature profiles over the whole year and globe; a real profile is unlikely ever to match one exactly.',
         ],
       },
     },
     misconceptions: [
-      { claim: 'It gets colder all the way up because you move away from the warm ground.', correction: 'Only in the troposphere and mesosphere. The stratosphere and thermosphere warm with height because they absorb sunlight directly.' },
+      { claim: 'It gets colder all the way up because you move away from the warm ground.', correction: 'Only in the troposphere and mesosphere. The stratosphere and thermosphere warm with height because they absorb the Sun\'s ultraviolet and X-ray energy.' },
     ],
     prerequisites: [],
     related: ['air-pressure', 'lapse-rates', 'greenhouse-effect'],
     simulations: [],
     views: [V.structure],
     terms: ['troposphere', 'stratosphere', 'tropopause'],
-    sources: ['ussa-1976', 'nws-glossary'],
+    sources: ['ussa-1976', 'nws-glossary', 'noaa-jetstream-layers', 'ucar-scied-layers', 'ucar-scied-altitude',
+      'psu-meteo300-temp-profile', 'psu-meteo3-lesson8'],
   },
   {
     slug: 'air-pressure',
@@ -71,11 +72,11 @@ export const CONCEPTS: Concept[] = [
     aliases: ['atmospheric pressure', 'barometric pressure', 'sea-level pressure', 'hectopascal', 'millibar'],
     discipline: 'atmosphere',
     taxonomy: [...STRUCT, 'air-pressure'],
-    summary: 'Air pressure is the weight of the air above pressing on each unit area; standard sea-level pressure is 1013.25 hPa and it falls with height.',
+    summary: 'Air pressure at the ground is roughly the weight of the air column above each unit area; standard sea-level pressure is 1013.25 hPa and it falls with height.',
     levels: {
       foundational: {
         body: [
-          'Air has weight. Air pressure is the push of all the air above you pressing down (and in every direction) on each square metre. It is highest at sea level and drops as you climb, because there is less air above you; a sealed snack bag puffs up on a mountain road for this reason.',
+          'Air has weight. Air pressure is roughly the weight of all the air above you pressing down on each unit of area. It drops as you climb, because there is less air, and so less weight, above you.',
           'Standard pressure at sea level is 1013.25 hectopascals (hPa, the same as millibars), or 29.92 inches of mercury.',
         ],
       },
@@ -86,7 +87,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'In a resting atmosphere the pressure at any level supports the weight of the air above it (hydrostatic balance). Combined with the ideal-gas law this gives a roughly exponential fall of pressure with height.',
+          'In a resting atmosphere the upward and downward pressure forces on each parcel of air balance its weight (hydrostatic balance). Combined with the ideal-gas law this gives a roughly exponential fall of pressure with height.',
         ],
       },
     },
@@ -99,7 +100,7 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'ρ', meaning: 'air density', unit: 'kg m⁻³' },
           { symbol: 'g', meaning: 'gravitational acceleration', unit: 'm s⁻²' },
         ],
-        validity: 'Holds very well for large-scale motions; breaks down in strong vertical accelerations such as inside thunderstorm updrafts.',
+        validity: 'Holds to a good approximation for nearly all air, though the forces are not always in hydrostatic balance.',
       },
     ],
     misconceptions: [
@@ -110,7 +111,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['ideal-gas'],
     views: [V.structure],
     terms: ['isobar', 'hectopascal'],
-    sources: ['noaa-jetstream-air-pressure', 'ussa-1976'],
+    sources: ['noaa-jetstream-air-pressure', 'ussa-1976', 'psu-meteo3-lesson6', 'psu-meteo300-lesson2'],
   },
 
   // ───────────────────────────── Motion ─────────────────────────────
@@ -124,17 +125,17 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Wind starts because air pressure is not the same everywhere. Air is pushed from where pressure is higher toward where it is lower, like air rushing out of a punctured tyre. On a weather map, where the lines of equal pressure (isobars) are packed close together, the push is strong and winds are strong.',
+          'Wind starts because air pressure is not the same everywhere. Air is pushed from where pressure is higher toward where it is lower, as when air rushes out of a balloon. On a weather map, where the lines of equal pressure (isobars) are packed close together, the push is strong and winds are strong.',
         ],
       },
       intermediate: {
         body: [
-          'The pressure-gradient force acts at right angles to the isobars, from high to low. Its strength depends on how quickly pressure changes with distance (the gradient), not on the pressure value itself. On its own it would drive air straight across the isobars, but on a rotating Earth the Coriolis effect turns moving air, and away from the ground the wind ends up blowing nearly along the isobars.',
+          'The pressure-gradient force acts at right angles to the isobars, from high to low. Its strength depends on the pressure gradient: how much the pressure changes over a given distance. On its own it would drive air straight across the isobars, but on a rotating Earth the Coriolis effect turns moving air, and away from the ground the wind ends up blowing nearly along the isobars.',
         ],
       },
       advanced: {
         body: [
-          'Per unit mass the force is −(1/ρ)∇p. Horizontal pressure gradients are tiny compared with the vertical one (which is balanced by gravity), yet they drive all horizontal winds.',
+          'Per unit mass the force is −(1/ρ)∇p. Horizontal pressure gradients are small, often a tiny fraction of a millibar per mile, yet where isobars are tightly packed they drive strong winds.',
         ],
       },
     },
@@ -144,20 +145,20 @@ export const CONCEPTS: Concept[] = [
         variables: [
           { symbol: 'a', meaning: 'acceleration of an air parcel due to pressure differences', unit: 'm s⁻²' },
           { symbol: 'ρ', meaning: 'air density', unit: 'kg m⁻³' },
-          { symbol: '∇p', meaning: 'pressure gradient (change of pressure per unit distance, pointing toward higher pressure)', unit: 'Pa m⁻¹' },
+          { symbol: '∇p', meaning: 'pressure gradient (change of pressure per unit distance)', unit: 'Pa m⁻¹' },
         ],
-        validity: 'General (a term of the momentum equation); the minus sign means the push is toward lower pressure.',
+        validity: 'A term of the momentum equation; the minus sign means the force moves air from high toward low pressure.',
       },
     ],
     misconceptions: [
-      { claim: 'Wind blows straight from high to low pressure.', correction: 'Only at the very start or near the equator. Earth’s rotation turns the flow until, above the friction layer, it runs nearly parallel to the isobars.' },
+      { claim: 'Wind blows straight from high to low pressure.', correction: 'Only at the very start, before the Coriolis force has turned the moving air. Earth’s rotation turns the flow until, above the friction layer, it runs nearly parallel to the isobars.' },
     ],
     prerequisites: ['air-pressure'],
     related: ['coriolis-effect', 'geostrophic-wind', 'highs-and-lows'],
     simulations: ['geostrophic-wind'],
     views: [V.circulation],
     terms: ['isobar', 'pressure-gradient'],
-    sources: ['nws-zhu-winds', 'nws-glossary'],
+    sources: ['nws-zhu-winds', 'psu-meteo3-lesson6', 'psu-meteo300-lesson10'],
   },
   {
     slug: 'coriolis-effect',
@@ -174,12 +175,12 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'The Coriolis effect is an apparent force that appears because we describe motion relative to a rotating Earth. It acts at right angles to the motion, so it changes direction but not speed. It is zero at the equator, strongest at the poles, and grows with speed, which is why it matters for winds and currents travelling hundreds of kilometres over hours or days but not for small, short motions.',
+          'The Coriolis effect is an apparent force that appears because we describe motion relative to a rotating Earth. It acts at right angles to the motion (to the right in the Northern Hemisphere), so it turns the moving air. It is zero at the equator and grows toward the poles, with speed and with travel time, which is why it matters for winds that travel far for long periods but not for small, quick motions.',
         ],
       },
       advanced: {
         body: [
-          'For horizontal motion the deflecting acceleration is 2Ωv·sin φ, written using the Coriolis parameter f = 2Ω sin φ. A parcel acted on only by this force moves in an “inertial circle” of radius v/f. The effect matters when the Rossby number Ro = U/(fL) is small, i.e. for large, slow motions.',
+          'For horizontal motion the deflecting acceleration is 2Ωv·sin φ, written using the Coriolis parameter f = 2Ω sin φ. A parcel acted on only by this force moves in an “inertial circle” of radius v/f. The effect dominates when the Rossby number, a parcel’s acceleration divided by the Coriolis force, is much less than 1.',
         ],
       },
     },
@@ -196,26 +197,26 @@ export const CONCEPTS: Concept[] = [
         validity: 'Horizontal component for horizontal motion; vertical-motion terms are neglected.',
       },
       {
-        expr: 'Ro = U / (f·L)', name: 'Rossby number',
+        expr: 'Ro = V / (f·R)', name: 'Rossby number',
         variables: [
-          { symbol: 'U', meaning: 'typical speed', unit: 'm s⁻¹' },
+          { symbol: 'V', meaning: 'wind speed', unit: 'm s⁻¹' },
           { symbol: 'f', meaning: 'Coriolis parameter', unit: 's⁻¹' },
-          { symbol: 'L', meaning: 'typical horizontal length scale', unit: 'm' },
+          { symbol: 'R', meaning: 'radius of curvature of the flow', unit: 'm' },
         ],
-        validity: 'Ro ≪ 1: rotation dominates (weather systems). Ro ≫ 1: rotation negligible (a sink, a bathtub).',
+        validity: 'Ro ≪ 1: the Coriolis force balances the pressure-gradient force (geostrophic balance). Ro ≫ 1: the Coriolis force is negligible, as in very small-scale motions.',
       },
     ],
-    analogy: { text: 'A ball rolled across a turning roundabout looks curved to riders.', limits: 'A roundabout is flat and rotates about a vertical axis everywhere; on a sphere the effect depends on latitude (the sin φ factor) and vanishes for horizontal motion at the equator.' },
+    analogy: { text: 'A ball rolled across a turning roundabout looks curved to riders.', limits: 'Unlike on a roundabout, on Earth the effect depends on latitude: it is zero at the equator and grows toward the poles.' },
     misconceptions: [
-      { claim: 'The Coriolis effect decides which way a sink or toilet drains.', correction: 'For a sink the Rossby number is very large; the basin shape and leftover motion of the water dominate.' },
-      { claim: 'Coriolis is a real push that speeds air up.', correction: 'It acts at right angles to the motion, so it only turns the air; it does no work.' },
+      { claim: 'The Coriolis effect decides which way a sink or toilet drains.', correction: 'In a sink the speed is too slow and the time too short for Coriolis to show; the basin’s design or leftover swirl from filling sets the direction.' },
+      { claim: 'Coriolis is a real push that speeds air up.', correction: 'It is an apparent force that cannot cause motion; acting at right angles to the motion, it only turns the air.' },
     ],
     prerequisites: [],
     related: ['geostrophic-wind', 'pressure-gradient-force', 'global-circulation-cells', 'tropical-cyclones'],
     simulations: ['coriolis', 'geostrophic-wind'],
     views: [V.coriolis],
     terms: ['coriolis-parameter'],
-    sources: ['noaa-nos-coriolis', 'humphreys-1920', 'nws-glossary'],
+    sources: ['noaa-nos-coriolis', 'humphreys-1920', 'psu-meteo3-lesson6', 'psu-meteo300-lesson10'],
   },
   {
     slug: 'geostrophic-wind',
@@ -227,7 +228,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'High above the ground, wind does not blow straight from high to low pressure. The push toward low pressure is balanced by Earth’s turning effect, so the air ends up flowing along the lines of equal pressure, like a skier traversing a slope instead of going straight down. In the Northern Hemisphere, with your back to the wind, low pressure is on your left.',
+          'High above the ground, wind does not blow straight from high to low pressure. The push toward low pressure is balanced by Earth’s turning effect, so the air ends up flowing along the lines of equal pressure. In the Northern Hemisphere, with your back to the wind, low pressure is on your left.',
         ],
       },
       intermediate: {
@@ -243,7 +244,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'The geostrophic speed is the pressure gradient divided by ρf. It is an excellent approximation for large-scale flow in the middle and upper troposphere at mid-latitudes (small Rossby number), poor near the equator where f → 0, in strongly curved flow (where the gradient wind adds a centripetal term), and in the friction layer.',
+          'The geostrophic speed is the pressure gradient divided by ρf. It is a good approximation for straight flow well above the surface (small Rossby number), but not in the friction layer or in curved flow, where the gradient wind differs from it.',
         ],
       },
     },
@@ -254,12 +255,12 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'V_g', meaning: 'geostrophic wind speed', unit: 'm s⁻¹' },
           { symbol: 'ρ', meaning: 'air density', unit: 'kg m⁻³' },
           { symbol: 'f', meaning: 'Coriolis parameter 2Ω sin φ', unit: 's⁻¹' },
-          { symbol: '∂p/∂n', meaning: 'pressure change per distance perpendicular to the isobars', unit: 'Pa m⁻¹' },
+          { symbol: '∂p/∂n', meaning: 'pressure change per distance in the n direction, at right angles to the wind and toward its left', unit: 'Pa m⁻¹' },
         ],
-        validity: 'Straight, steady, frictionless flow away from the equator.',
+        validity: 'Straight flow well above the surface, where friction does not matter.',
       },
     ],
-    analogy: { text: 'A skier traversing across a slope rather than heading straight downhill.', limits: 'The skier chooses the path and friction holds them; the wind is held on its path by a force balance, and with friction it does drift “downhill” toward low pressure.' },
+    analogy: { text: 'A skier traversing across a slope rather than heading straight downhill.', limits: 'The skier chooses the path; the wind is held on its path by a force balance, and with friction it does drift across the isobars toward low pressure.' },
     misconceptions: [
       { claim: 'Winds blow directly into low-pressure centres.', correction: 'Aloft they circle the low along the isobars; only near the surface does friction let them spiral inward at an angle.' },
     ],
@@ -268,7 +269,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['geostrophic-wind'],
     views: [V.circulation, V.coriolis],
     terms: ['geostrophic-balance', 'isobar'],
-    sources: ['nws-zhu-winds', 'nws-glossary'],
+    sources: ['nws-zhu-winds', 'psu-meteo3-lesson6', 'psu-meteo300-lesson10'],
   },
   {
     slug: 'highs-and-lows',
@@ -328,17 +329,17 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'The tropics get more sunshine than the poles. Warm air rises near the equator, spreads toward the poles high up, sinks again in the subtropics, and flows back toward the equator near the ground. Earth’s spin turns these flows into the steady trade winds of the tropics and the westerly winds that carry weather across the mid-latitudes. Deserts cluster where the air sinks.',
+          'The tropics get more sunshine than the poles. Warm air rises near the equator, spreads toward the poles high up, sinks again in the subtropics, and flows back toward the equator near the ground. Earth’s spin turns these flows into the trade winds of the tropics and the westerly winds of the mid-latitudes. Deserts cluster where the air sinks.',
         ],
       },
       intermediate: {
         body: [
-          'The textbook three-cell model has, in each hemisphere, a Hadley cell (tropics), a Ferrel cell (mid-latitudes) and a polar cell. Rising branches bring cloud and rain (the equatorial rain belt); sinking branches bring dry, high-pressure belts (the subtropical highs). Coriolis turns the equatorward surface flow of the Hadley cell into the north-east and south-east trades, and the poleward surface flow of the Ferrel cell into the westerlies.',
+          'The textbook three-cell model has, in each hemisphere, a Hadley cell (tropics), a Ferrel cell (mid-latitudes) and a polar cell. Rising branches bring cloud and rain (the equatorial rain belt); sinking branches bring dry, high-pressure belts (the subtropical highs). Coriolis turns the equatorward surface flow of the Hadley cell into the easterly trade winds, and the poleward surface flow of the Ferrel cell into the westerlies.',
         ],
       },
       advanced: {
         body: [
-          'The model is a zonal-average simplification: the Hadley cells are real overturning circulations, but the Ferrel cell is largely the averaged effect of mid-latitude storms carrying heat poleward. The cells shift with the seasons following the Sun, and continents and oceans break the belts into separate high- and low-pressure centres.',
+          'The model is a simplification: the Hadley and polar cells are driven directly by temperature differences, while the Ferrel cell is thermally indirect and exists because of the cells on either side. The zone of strongest sunshine shifts with the seasons, and the uneven spread of land and water breaks the belts into semi-permanent highs and lows.',
         ],
       },
     },
@@ -350,7 +351,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['coriolis'],
     views: [V.circulation, V.atlas],
     terms: ['hadley-cell', 'trade-winds'],
-    sources: ['nws-zhu-winds'],
+    sources: ['nws-zhu-winds', 'noaa-jetstream-global-circulation', 'psu-meteo7-three-cells'],
   },
   {
     slug: 'jet-stream',
@@ -362,12 +363,12 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Jet streams are fast “rivers” of wind high up, typically around 9,100 m (30,000 ft), near where airliners cruise. They mostly blow from west to east and snake north and south along the boundary between cold polar air and warmer air. Flights from North America to Europe are often quicker than the return trip because they ride the jet stream.',
+          'Jet streams are fast “rivers” of wind high up, typically around 9,100 m (30,000 ft), near where airliners cruise. They mostly blow from west to east and snake north and south along the boundary between cold polar air and warmer air. Flights from the West Coast to the East Coast of the U.S. are often quicker than the return trip because the jet stream gives them a tailwind.',
         ],
       },
       intermediate: {
         body: [
-          'Each hemisphere has a polar jet, roughly between 50° and 60° latitude, and a subtropical jet near 30°. Jets are strongest in winter, when the temperature contrast between equator and pole is largest, and they “follow the Sun”, moving poleward in spring and summer and equatorward in autumn. Their meanders steer storms and separate cold and warm air at the surface.',
+          'Each hemisphere has a polar jet, roughly between 50° and 60° latitude, and a subtropical jet near 30°. Jets are strongest in winter, when the temperature contrast between equator and pole is largest, and they “follow the Sun”, moving poleward in spring and summer and equatorward in autumn. Their west-to-east flow is why weather systems tend to move from west to east across the middle latitudes.',
           'Why they are westerly: air moving poleward keeps its eastward momentum while the ground under it moves more slowly, so relative to the ground it races eastward (a Coriolis effect).',
         ],
       },
@@ -379,28 +380,29 @@ export const CONCEPTS: Concept[] = [
     },
     equations: [
       {
-        expr: '∂u_g/∂z ≈ −(g/(f·T))·∂T/∂y', name: 'Thermal wind (simplified, zonal component)',
+        expr: '∂u_g/∂ln p = (R/f)·(∂T/∂y)_p', name: 'Thermal wind (zonal component, pressure coordinates)',
         variables: [
           { symbol: 'u_g', meaning: 'west-to-east geostrophic wind', unit: 'm s⁻¹' },
-          { symbol: 'z', meaning: 'height', unit: 'm' },
-          { symbol: 'g', meaning: 'gravitational acceleration', unit: 'm s⁻²' },
+          { symbol: 'p', meaning: 'pressure', unit: 'Pa' },
+          { symbol: 'R', meaning: 'gas constant for dry air', unit: 'J kg⁻¹ K⁻¹' },
           { symbol: 'f', meaning: 'Coriolis parameter', unit: 's⁻¹' },
           { symbol: 'T', meaning: 'absolute temperature', unit: 'K' },
           { symbol: 'y', meaning: 'northward distance', unit: 'm' },
         ],
-        validity: 'Geostrophic and hydrostatic balance, small temperature variations; temperature falling poleward (∂T/∂y < 0 in the NH) gives westerlies increasing with height.',
+        validity: 'Geostrophic and hydrostatic balance (large-scale flow in the free atmosphere); the thermal wind blows with cold air on its left in the Northern Hemisphere.',
       },
     ],
     misconceptions: [
       { claim: 'There is one jet stream that stays in one place.', correction: 'There are polar and subtropical jets in each hemisphere; they meander, break up and shift with the seasons.' },
     ],
-    openQuestions: ['How a warming Arctic affects the waviness of the polar jet is an active research question with conflicting results.'],
+    openQuestions: [],
     prerequisites: ['geostrophic-wind', 'global-circulation-cells'],
     related: ['thermal-wind', 'weather-fronts', 'mid-latitude-cyclones'],
     simulations: ['jet-stream'],
     views: [V.circulation],
     terms: ['jet-core'],
-    sources: ['noaa-jetstream-jet-stream', 'nws-zhu-winds'],
+    sources: ['noaa-jetstream-jet-stream', 'nws-zhu-winds', 'psu-meteo300-thermal-wind', 'psu-meteo300-lesson10',
+      'psu-meteo300-lesson2', 'psu-meteo3-upper-air'],
   },
   {
     slug: 'thermal-wind',
@@ -463,17 +465,17 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Convection is heat being carried by the movement of a fluid. Watch a pan of soup heating: warmer liquid rises, cooler liquid sinks, and it keeps turning over. Air does the same. Sun-warmed ground heats the air above it; that air becomes lighter (less dense) and rises in bubbles called thermals, which birds and gliders ride. If it rises high enough, it forms puffy cumulus clouds.',
+          'Convection is heat being carried by the movement of a fluid. In the kitchen, convection shows up as the circulation that develops in a pot of boiling liquid. Air does the same. Sun-warmed ground heats the air above it, forming a bubble of air warmer than its surroundings, and the bubble rises. If it rises high enough, it forms puffy cumulus clouds.',
         ],
       },
       intermediate: {
         body: [
-          'Rising air expands and cools. Whether convection keeps going depends on stability: if a rising bubble stays warmer than its surroundings it keeps rising. Condensing water vapour releases latent heat, which can keep a cloud’s updraft going and grow it into a thunderstorm. Convection, together with large-scale winds, carries the excess heat of the tropics and the surface upward and poleward.',
+          'Rising air expands and cools. Whether convection keeps going depends on stability: if a rising bubble stays warmer than its surroundings it keeps rising. Condensing water vapour releases latent heat, which slows the cooling of rising air and helps it stay buoyant for longer. Large convection currents, covering large parts of the Earth, are responsible for many weather patterns in the troposphere.',
         ],
       },
       advanced: {
         body: [
-          'In a fluid layer heated from below, convection begins when the Rayleigh number exceeds a critical value; for a layer between two rigid plates that value is 1708. The atmosphere is not a bounded laboratory layer, so in practice meteorologists judge convection with parcel theory and lapse rates rather than Ra.',
+          'In a fluid layer heated from below, convection begins when the Rayleigh number reaches a critical value of 1708. In the atmosphere, meteorologists judge whether air will keep rising by comparing rising parcels with the environmental lapse rate.',
         ],
       },
     },
@@ -488,18 +490,19 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'ν', meaning: 'kinematic viscosity', unit: 'm² s⁻¹' },
           { symbol: 'κ', meaning: 'thermal diffusivity', unit: 'm² s⁻¹' },
         ],
-        validity: 'Onset at Ra_c = 1708 for a horizontal layer between rigid plates (laboratory Rayleigh–Bénard set-up).',
+        validity: 'Onset at Ra_c = 1708 for a fluid layer heated from below (laboratory Rayleigh–Bénard set-up).',
       },
     ],
     misconceptions: [
-      { claim: 'Heat rises.', correction: 'Warm, less dense fluid rises because denser fluid around it sinks under gravity; heat itself has no direction. Heat also spreads by conduction and radiation in every direction.' },
+      { claim: 'Heat rises.', correction: 'Warm air rises because it is less dense than the cooler air around it, which makes it buoyant; the air moves and carries the heat with it. Heat also moves by conduction and by radiation.' },
     ],
     prerequisites: [],
     related: ['air-parcel', 'atmospheric-stability', 'thunderstorms', 'cloud-formation'],
     simulations: ['parcel-lifting'],
     views: [V.convection],
     terms: ['thermal-column'],
-    sources: ['rayleigh-1916', 'koschmieder-1988'],
+    sources: ['rayleigh-1916', 'koschmieder-1988', 'noaa-jetstream-heat-transfer', 'psu-meteo3-lesson8',
+      'umd-trend-rayleigh-benard'],
   },
 
   // ───────────────────────────── Moisture and stability ─────────────────────────────
@@ -576,12 +579,12 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'Dry adiabatic lapse rate (DALR): about 9.8 °C per km, for unsaturated rising or sinking air. Moist (saturated) adiabatic lapse rate: smaller, because condensation releases latent heat; the FAA quotes 1.1–2.8 °C per 1,000 ft depending on temperature and moisture. Environmental lapse rate: whatever the actual atmosphere has on the day; the U.S. Standard Atmosphere uses 6.5 °C per km as an average for the troposphere.',
+          'Dry adiabatic lapse rate (DALR): about 9.8 °C per km, for unsaturated rising or sinking air. Moist (saturated) adiabatic lapse rate: smaller, because condensation releases latent heat; it is not constant but averages about 6 °C per km. Environmental lapse rate: whatever the actual atmosphere has on the day, varying from time to time and place to place. The standard atmosphere uses 6.5 °C per km from the surface to 11 km.',
         ],
       },
       advanced: {
         body: [
-          'The DALR follows from the first law of thermodynamics and hydrostatic balance: Γd = g/cp. The moist rate depends on how much vapour condenses per degree of cooling, so it is smallest in warm, moist air and approaches the dry rate in very cold air. Lapse rates are measured with radiosondes (balloon-borne instruments) and aircraft.',
+          'The DALR follows from the adiabatic (Poisson) relation between temperature and pressure together with hydrostatic balance: Γd = g/cp. The moist rate depends on how much vapour condenses, so it is not constant but varies with the parcel’s temperature and pressure. Environmental lapse rates are usually measured with radiosondes.',
         ],
       },
     },
@@ -599,14 +602,15 @@ export const CONCEPTS: Concept[] = [
       },
     ],
     misconceptions: [
-      { claim: 'The lapse rate is a fixed property of the atmosphere.', correction: 'Only the adiabatic rates are (nearly) fixed physics. The environmental lapse rate changes from day to day and even inverts (temperature inversions).' },
+      { claim: 'The lapse rate is a fixed property of the atmosphere.', correction: 'Only the dry adiabatic rate is a constant; even the moist rate depends on temperature and pressure. The environmental lapse rate changes from day to day and even inverts (temperature inversions).' },
     ],
     prerequisites: ['air-parcel'],
     related: ['atmospheric-stability', 'atmosphere-layers'],
     simulations: ['parcel-lifting'],
     views: [V.stability, V.structure],
     terms: ['lapse-rate', 'dry-adiabatic-lapse-rate', 'moist-adiabatic-lapse-rate', 'environmental-lapse-rate', 'temperature-inversion'],
-    sources: ['nws-glossary', 'faa-weather-theory', 'ussa-1976', 'humphreys-1920'],
+    sources: ['faa-weather-theory', 'ussa-1976', 'humphreys-1920', 'nws-glossary-lapse-rate', 'nws-glossary-inversion',
+      'psu-meteo3-lesson8', 'psu-meteo300-lesson2', 'psu-meteo300-temp-profile'],
   },
   {
     slug: 'atmospheric-stability',
@@ -662,46 +666,47 @@ export const CONCEPTS: Concept[] = [
     aliases: ['relative humidity', 'dew point', 'dewpoint', 'saturation', 'vapour pressure', 'vapor pressure'],
     discipline: 'atmosphere',
     taxonomy: [...MOIST, 'humidity-stability'],
-    summary: 'Relative humidity compares the water vapour in air with the most it could hold at that temperature; the dew point is where it would saturate.',
+    summary: 'Relative humidity compares the water vapour in air with the amount at saturation at that temperature; the dew point is where the air would saturate.',
     levels: {
       foundational: {
         body: [
-          'Air holds invisible water vapour. Warm air can hold more than cold air before it is “full” (saturated). Relative humidity is how full the air is, as a percentage. The dew point is the temperature the air would have to cool to for it to become full; cool it further and water condenses out, which is why a cold drink can gets wet on the outside on a humid day.',
+          'Air contains water vapour, water in gas form. In warm air, more water vapour is needed before water drops can form than in cold air. Relative humidity, given as a percentage, says how close the air is to saturation. The dew point is the temperature the air would have to cool to for its water vapour to condense; this is why drops form on the cold outside of a cup holding a cold drink.',
         ],
       },
       intermediate: {
         body: [
-          'Relative humidity = actual vapour pressure ÷ saturation vapour pressure. Because saturation vapour pressure rises steeply with temperature, relative humidity falls during a warm afternoon and rises at night even when the amount of water vapour stays the same. The dew point, by contrast, measures the actual moisture content and does not change with daytime heating, so forecasters use it to judge how muggy the air is and where cloud base will be.',
+          'Relative humidity ≈ actual vapour pressure ÷ saturation vapour pressure. Relative humidity falls during a warm afternoon and rises at night even when the amount of water vapour stays the same, because it depends on temperature. The dew point, by contrast, is an absolute measure of the water vapour present, so forecasters use it to judge how muggy the air feels.',
         ],
       },
       advanced: {
         body: [
-          'The NWS formula below gives saturation vapour pressure over water. Inverting e = e_s(Td) gives the dew point Td. Validity: an empirical fit for liquid water over typical weather temperatures; over ice a different fit applies.',
+          'The integrated Clausius–Clapeyron equation below gives saturation vapour pressure over liquid water. Inverting e = e_s(Td) gives the dew point Td. Validity: over liquid water; over ice the same form applies with different constants.',
         ],
       },
     },
     equations: [
       {
-        expr: 'e_s = 6.11 × 10^(7.5·T / (237.3 + T));  RH = e / e_s', name: 'Saturation vapour pressure and relative humidity (NWS)',
+        expr: 'e_s = e_so·exp[(6808 K)(1/T_o − 1/T) − 5.09·ln(T/T_o)],  T_o = 273 K, e_so = 6.11 hPa;  RH ≈ e / e_s', name: 'Saturation vapour pressure (Clausius–Clapeyron) and relative humidity',
         variables: [
           { symbol: 'e_s', meaning: 'saturation vapour pressure', unit: 'hPa' },
-          { symbol: 'T', meaning: 'air temperature', unit: '°C' },
+          { symbol: 'T', meaning: 'air temperature', unit: 'K' },
           { symbol: 'e', meaning: 'actual vapour pressure (e_s evaluated at the dew point)', unit: 'hPa' },
           { symbol: 'RH', meaning: 'relative humidity (fraction; × 100 for %)' },
         ],
-        validity: 'Empirical fit over liquid water at ordinary weather temperatures.',
+        validity: 'Over liquid water; T in kelvin. Ice uses different constants.',
       },
     ],
     misconceptions: [
-      { claim: '100 % humidity means it must be raining.', correction: 'Saturation means condensation can start (dew, fog, cloud); rain needs droplets to grow large enough to fall.' },
-      { claim: 'Low relative humidity in winter means the air is wet but cold.', correction: 'Cold air indoors warmed by heating has the same small vapour content but a much larger saturation value, so its relative humidity falls: it is genuinely dry.' },
+      { claim: '100 % humidity means it must be raining.', correction: 'Saturation means condensation can start (dew, fog, cloud); cloud drops are much smaller than raindrops and cannot grow large enough to fall by condensation alone.' },
+      { claim: 'Low relative humidity in winter means the air is wet but cold.', correction: 'Warming air without adding water vapour widens the gap between temperature and dew point, so its relative humidity falls.' },
     ],
     prerequisites: [],
     related: ['air-parcel', 'cloud-formation'],
     simulations: [],
     views: [V.humidity],
     terms: ['dew-point', 'relative-humidity'],
-    sources: ['nws-epz-vapour', 'nws-glossary'],
+    sources: ['nws-epz-vapour', 'nws-glossary-relative-humidity', 'psu-meteo3-lesson4', 'psu-meteo300-lesson3',
+      'psu-meteo3-lesson8'],
   },
   {
     slug: 'cloud-formation',
@@ -835,12 +840,12 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Outside the tropics, much of our rain and wind comes from large swirling storms called mid-latitude cyclones, or simply “lows”. They form where cold air from the poles meets warm air from the tropics. A low brings a warm front, then a cold front, sweeping across a region over a day or two before moving on, usually from west to east.',
+          'Outside the tropics, much of our rain and wind comes from large swirling storms called mid-latitude cyclones, or simply “lows”. They form where cold air from the poles meets warm air from the tropics. A low brings a warm front and a cold front, and like other weather systems it usually moves from west to east.',
         ],
       },
       intermediate: {
         body: [
-          'The classic life cycle: a wave forms on a front, pressure falls at its crest, the circulation tightens into a warm front and a cold front, and finally the cold front catches the warm front to form an occlusion as the storm matures and then decays. These storms grow by converting the energy stored in the temperature contrast between air masses, and are steered by the jet stream.',
+          'The classic life cycle: a wave forms on a front, pressure falls at its crest, the circulation tightens into a warm front and a cold front, and finally the cold front catches the warm front to form an occlusion as the storm matures and then decays. These storms need strong temperature contrasts between air masses to grow, and they move with the west-to-east flow aloft.',
         ],
         steps: [
           'A kink develops on a stationary front beneath a favourable jet-stream pattern.',
@@ -853,19 +858,19 @@ export const CONCEPTS: Concept[] = [
         body: [
           'Two ingredients are needed: an upper-level disturbance that produces divergence aloft, and a surface front with a large temperature gradient. When such a disturbance passes over a stationary front, divergence aloft reduces the weight of the air columns and a weak low forms; the circulation around it turns the front into a warm front east of the low and a cold front west of it.',
           'Growth is a positive feedback. Warm advection ahead of the low and cold advection behind it strengthen the upper-level disturbance, which increases divergence aloft, deepens the low and strengthens the advection further; stronger low-level convergence partly offsets this. Wavy (meridional) jet-stream patterns give stronger divergence aloft and favour stronger cyclones than flat (zonal) patterns. The storm decays when the source of upper divergence moves away and when, at occlusion, the low is separated from the strongest temperature gradients. Along the way it carries warm air poleward and cold air equatorward, reducing the temperature contrast between low and high latitudes.',
-          'Most mid-latitude cyclones last from a few days to a little more than a week. They are followed on surface analyses of sea-level pressure and fronts and on infrared satellite images, where a mature storm shows a characteristic comma-shaped cloud pattern.',
+          'Most mid-latitude cyclones last from a few days to a little more than a week. On infrared satellite images, a mature storm often shows a characteristic comma-shaped cloud pattern.',
         ],
       },
     },
     misconceptions: [
-      { claim: 'A cyclone is always a tropical storm.', correction: '“Cyclone” means any circulation around low pressure. Mid-latitude (extratropical) cyclones are fuelled by temperature contrasts; tropical cyclones by warm ocean water.' },
+      { claim: 'A cyclone is always a tropical storm.', correction: '“Cyclone” means any closed circulation turning counter-clockwise in the Northern Hemisphere and clockwise in the Southern. Mid-latitude (extratropical) cyclones are fuelled by temperature contrasts; tropical cyclones by warm ocean water.' },
     ],
     prerequisites: ['weather-fronts', 'highs-and-lows'],
     related: ['jet-stream', 'tropical-cyclones'],
     simulations: ['weather-front'],
     views: [V.midlat],
     terms: ['occluded-front'],
-    sources: ['psu-meteo3', 'psu-meteo3-midlat-cyclone', 'psu-meteo3-upper-air', 'psu-meteo3-highs-lows-traffic'],
+    sources: ['psu-meteo3-midlat-cyclone', 'psu-meteo3-upper-air', 'psu-meteo3-highs-lows-traffic', 'nhc-glossary'],
   },
   {
     slug: 'tropical-cyclones',
@@ -969,17 +974,17 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Insolation means “incoming solar radiation”: how much sunlight energy reaches a patch of ground. When the Sun is high, its light hits the ground head-on and is concentrated; when the Sun is low, the same beam is spread over a larger area, like a torch shone at a slant. That is why the tropics are warmer than the poles, and noon is warmer than early morning.',
+          'Insolation means “incoming solar radiation”: how much sunlight energy reaches a patch of ground. When the Sun is high, its light hits the ground head-on and is concentrated; when the Sun is low, the same light is spread over a larger area. That is why the Sun heats the tropics more than the poles, and why sunlight is stronger at noon than in the early morning.',
         ],
       },
       intermediate: {
         body: [
-          'Above the atmosphere, sunlight delivers about 1,360 W per square metre to a surface facing the Sun. Averaged over the whole globe, day and night, the planet receives one quarter of that, because a sphere has four times the area of the disc it presents to the Sun. Insolation on a level surface depends on the Sun’s elevation (latitude, season and time of day) and on how long the day is. At high summer latitudes the long days can make daily totals large despite the low Sun.',
+          'Above the atmosphere, sunlight delivers about 1,360 W per square metre to a surface facing the Sun. Averaged over the whole globe, day and night, the planet receives one quarter of that, about 340 W per square metre. Insolation on a level surface depends on the Sun’s elevation (latitude, season and time of day) and on how long the day is. At high summer latitudes the long days can make daily totals large despite the low Sun.',
         ],
       },
       advanced: {
         body: [
-          'At the top of the atmosphere the flux on a horizontal surface is S·cos θz. Integrating over a day gives the daily-mean insolation formula below; it depends on latitude and solar declination (which tracks season) and is the quantity plotted in orbital (Milankovitch) climate studies.',
+          'At the top of the atmosphere the flux on a horizontal surface is S·cos θz. Integrating over a day gives the daily-mean insolation formula below; it depends on latitude and solar declination (which tracks season) and is used to study the effects of past orbital variations.',
         ],
       },
     },
@@ -1002,18 +1007,18 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'φ', meaning: 'latitude' },
           { symbol: 'δ', meaning: 'solar declination' },
         ],
-        validity: 'Top of atmosphere; in polar day set h₀ = π, in polar night Q̄ = 0.',
+        validity: 'Top of atmosphere; poleward of 90° − |δ| there is perpetual daylight in summer and perpetual darkness (Q̄ = 0) in winter.',
       },
     ],
     misconceptions: [
-      { claim: 'The equator receives the most sunshine on every day of the year.', correction: 'Around the June solstice the North Pole’s 24-hour daylight gives it a larger daily total at the top of the atmosphere than the equator receives.' },
+      { claim: 'The equator receives the most sunshine on every day of the year.', correction: 'In the summer hemisphere, more direct sunlight and longer days mean the pole can receive more incoming sunlight than the tropics.' },
     ],
     prerequisites: [],
     related: ['seasons', 'earth-energy-budget', 'milankovitch-cycles', 'global-circulation-cells'],
     simulations: ['seasons'],
     views: [V.sandbox, V.budget],
     terms: ['solar-insolation', 'solar-zenith-angle'],
-    sources: ['nasa-earth-energy-budget'],
+    sources: ['nasa-earth-energy-budget', 'albany-atm623-insolation', 'nws-glossary-insolation'],
   },
   {
     slug: 'seasons',
@@ -1030,25 +1035,25 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'The tilt changes two things together: the Sun’s noon height (higher Sun → concentrated sunlight, as with a torch shone straight down) and day length (longer days → more hours of heating). Solstices mark the greatest lean toward or away from the Sun; at the equinoxes neither hemisphere leans toward the Sun and day and night are nearly equal everywhere. The hottest and coldest weeks lag the solstices because land and especially oceans take time to warm and cool.',
+          'The tilt changes two things together: how directly the sunlight arrives (more direct sunlight is more concentrated) and how long the days are. Solstices mark the greatest lean toward or away from the Sun; at the equinoxes neither hemisphere leans toward the Sun and day and night are nearly equal everywhere. The warmest weeks lag the summer solstice because ground and water take time to heat up.',
         ],
       },
       advanced: {
         body: [
-          'The solar declination δ swings between ±(obliquity) over the year; together with latitude it sets the daily insolation (see Insolation). Earth’s orbital eccentricity changes the Earth–Sun distance, and so total irradiance, slightly over the year, a smaller effect than the tilt. Over tens of thousands of years obliquity itself varies (Milankovitch cycles).',
+          'The solar declination δ swings between about +23.45° and −23.45° over the year; together with latitude it sets the daily insolation (see Insolation). Earth’s slightly oval orbit changes the Earth–Sun distance a little over the year, but this makes little difference to the weather. Over long times Earth’s orbital parameters, including obliquity, vary and change insolation; their values are tabulated for the past 5 million years.',
         ],
       },
     },
     analogy: { text: 'A torch shone straight down makes a small bright spot; tilted, the same light spreads over a larger, dimmer patch.', limits: 'The torch shows the angle effect only. Seasons also depend on day length, which the torch does not capture.' },
     misconceptions: [
-      { claim: 'Summer happens because Earth is closer to the Sun.', correction: 'NASA: the Northern Hemisphere has winter when Earth is closest to the Sun, so distance is not the cause; both hemispheres would otherwise have summer at the same time.' },
+      { claim: 'Summer happens because Earth is closer to the Sun.', correction: 'NASA: the Northern Hemisphere has winter when Earth is closest to the Sun, so distance is not the cause; the two hemispheres have opposite seasons.' },
     ],
     prerequisites: ['insolation'],
     related: ['milankovitch-cycles', 'jet-stream'],
     simulations: ['seasons'],
     views: [V.sandbox],
     terms: ['axial-tilt', 'solstice', 'equinox'],
-    sources: ['nasa-spaceplace-seasons'],
+    sources: ['nasa-spaceplace-seasons', 'nasa-earth-energy-budget', 'nws-car-seasons', 'albany-atm623-insolation'],
   },
   {
     slug: 'earth-energy-budget',

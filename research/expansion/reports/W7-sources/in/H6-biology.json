@@ -1,0 +1,3021 @@
+[
+ {
+  "slug": "cell-types-prokaryote-eukaryote",
+  "title": "Prokaryotic and eukaryotic cells",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-glossary",
+    "title": "Talking Glossary of Genomic and Genetic Terms",
+    "url": "https://www.genome.gov/genetics-glossary",
+    "usedFor": [
+     "quoted definitions of amino acids, base pairs, codons, the genetic code, nucleotides, proteins, translation and uracil",
+     "quoted definitions of the cell, nucleus, mitochondria, ribosome, cell membrane, organelle and cytoplasm"
+    ]
+   },
+   {
+    "id": "seer-cell-structure",
+    "title": "SEER Training Modules: Cell Structure",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+    "usedFor": [
+     "plasma membrane as phospholipid bilayer with channel, carrier and receptor proteins; organelles; diffusion works only over short distances"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-types-prokaryote-eukaryote#1",
+    "field": "summary",
+    "text": "All life is made of cells.",
+    "w6": {
+     "v": "DROP",
+     "why": "No cited page says all life is made of cells"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#2",
+    "field": "summary",
+    "text": "Prokaryotes (bacteria, archaea) lack a nucleus; eukaryotes keep DNA in a nucleus and have membrane-bound organelles.",
+    "w6": {
+     "v": "DROP",
+     "why": "Pages never define prokaryote/eukaryote"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#3",
+    "field": "foundational.body",
+    "text": "A cell is the smallest unit that is alive: a tiny bag of watery fluid (cytoplasm) wrapped in a thin skin (the plasma membrane), carrying DNA instructions and ribosomes, the machines that build proteins.",
+    "w6": {
+     "v": "FIX",
+     "why": "Smallest-unit-alive, DNA and ribosome claims not on SEER; reduced to supported parts"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#4",
+    "field": "foundational.body",
+    "text": "There are two basic designs.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "transition"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#5",
+    "field": "foundational.body",
+    "text": "Prokaryotes, such as the bacteria in yogurt, have no nucleus (no inner compartment for their DNA).",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither page defines prokaryotes or eukaryotes or says it"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#6",
+    "field": "foundational.body",
+    "text": "Eukaryotes, including every plant, animal and fungus, keep their DNA in a nucleus and have many other inner compartments.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither page defines prokaryotes or eukaryotes or says it"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#7",
+    "field": "intermediate.body",
+    "text": "All cells share four parts: plasma membrane, cytoplasm, DNA and ribosomes.",
+    "w6": {
+     "v": "DROP",
+     "why": "No page lists four shared parts; SEER lists membrane, nucleus, cytoplasm"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#8",
+    "field": "intermediate.body",
+    "text": "Prokaryotes (domains Bacteria and Archaea) keep their DNA in a nucleoid region, not a membrane-bound nucleus, and many have a cell wall, a capsule, flagella or pili.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neither page defines prokaryotes or eukaryotes or says it (nucleoid, cell wall, etc.)"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#9",
+    "field": "intermediate.body",
+    "text": "Eukaryotic cells have a nucleus, membrane-bound organelles and linear chromosomes.",
+    "w6": {
+     "v": "DROP",
+     "why": "Linear chromosomes and eukaryote definition not on pages"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#10",
+    "field": "intermediate.body",
+    "text": "They are usually much larger.",
+    "w6": {
+     "v": "DROP",
+     "why": "No size comparison on pages"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#11",
+    "field": "advanced.body",
+    "text": "Size differences matter because exchange happens across the surface while demand scales with volume (see surface-area-to-volume).",
+    "w6": {
+     "v": "FIX",
+     "why": "Demand-scales-with-volume not on page; kept membrane-access and short-distance diffusion"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#12",
+    "field": "advanced.body",
+    "text": "Internal membranes let eukaryotes compartmentalise reactions and transport materials internally rather than relying on diffusion alone.",
+    "w6": {
+     "v": "DROP",
+     "why": "Compartmentalisation vs diffusion in eukaryotes not on pages"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#13",
+    "field": "advanced.body",
+    "text": "The two-category split is a simplification of the three-domain view: Archaea and Bacteria are both prokaryotic but differ deeply in membrane lipids and molecular machinery.",
+    "w6": {
+     "v": "DROP",
+     "why": "Three-domain view and archaeal lipids not on pages"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#14",
+    "field": "analogy.text",
+    "text": "A prokaryote is a one-room workshop with the blueprints on the bench; a eukaryote is a factory with a locked archive (nucleus) and separate departments (organelles).",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#15",
+    "field": "analogy.limits",
+    "text": "Cells are not designed and have no managers; “rooms” are dynamic membranes, and many prokaryotes are highly organised internally without membranes.",
+    "w6": {
+     "v": "DROP",
+     "why": "Claims about prokaryote internal organisation are unsupported"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#16",
+    "field": "examples",
+    "text": "Escherichia coli (a prokaryote) beside a human cheek cell (a eukaryote).",
+    "w6": {
+     "v": "DROP",
+     "why": "Example organisms not on pages"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#17",
+    "field": "misconceptions.claim",
+    "text": "Bacteria are just small, simple versions of our cells.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#18",
+    "field": "misconceptions.correction",
+    "text": "Prokaryotes are a different architecture with their own sophisticated machinery, not a miniature eukaryote.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on pages"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "membrane-diffusion-osmosis",
+  "title": "Passive transport: diffusion and osmosis across membranes",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "seer-cell-structure",
+    "title": "SEER Training Modules: Cell Structure",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+    "usedFor": [
+     "plasma membrane as phospholipid bilayer with channel, carrier and receptor proteins; organelles; diffusion works only over short distances"
+    ]
+   },
+   {
+    "id": "fick-1855",
+    "title": "On liquid diffusion",
+    "url": "https://archive.org/details/londonedinburghp10maga",
+    "usedFor": [
+     "the law of diffusion (p. 30) and equation (2), δy/δt = −k δ²y/δx² (p. 31)"
+    ]
+   },
+   {
+    "id": "van-t-hoff-1887",
+    "title": "Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen",
+    "url": "https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1",
+    "usedFor": [
+     "PV = RT holds for the osmotic pressure of dilute solutions (§V, p. 491), with his numbers for R"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "membrane-diffusion-osmosis#1",
+    "field": "summary",
+    "text": "Substances move down their concentration gradients without energy; water does so by osmosis, which makes cells swell or shrink.",
+    "w6": {
+     "v": "DROP",
+     "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#2",
+    "field": "foundational.body",
+    "text": "Diffusion is the spreading of particles from where they are crowded to where they are sparse, like the smell of toast filling a kitchen.",
+    "w6": {
+     "v": "DROP",
+     "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#3",
+    "field": "foundational.body",
+    "text": "Small molecules such as oxygen slip straight through the membrane this way, with no energy spent.",
+    "w6": {
+     "v": "DROP",
+     "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#4",
+    "field": "foundational.body",
+    "text": "Osmosis is diffusion of water across a membrane toward the side with more dissolved stuff.",
+    "w6": {
+     "v": "DROP",
+     "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#5",
+    "field": "foundational.body",
+    "text": "That is why a red blood cell in pure water swells and can burst, and why a plant wilts in salty soil.",
+    "w6": {
+     "v": "DROP",
+     "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#6",
+    "field": "intermediate.body",
+    "text": "Membranes are selectively permeable.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Selectively permeable' not on SEER; reworded"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#7",
+    "field": "intermediate.body",
+    "text": "Small nonpolar molecules (O₂, CO₂) cross the lipid core; ions and polar molecules need facilitated diffusion through channels (highly specific, often gated; aquaporins for water) or carriers (which change shape and can saturate).",
+    "w6": {
+     "v": "FIX",
+     "why": "Nonpolar/ion split, gating, aquaporins, saturation not on page"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#8",
+    "field": "intermediate.body",
+    "text": "Tonicity describes the effect on a cell: in hypotonic solution water enters (animal cells may lyse; plant cells become turgid), in hypertonic solution water leaves (animal cells crenate; plant cells plasmolyse), and isotonic solutions cause no net flow.",
+    "w6": {
+     "v": "DROP",
+     "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#9",
+    "field": "intermediate.body",
+    "text": "At equilibrium molecules keep moving but net flow stops.",
+    "w6": {
+     "v": "DROP",
+     "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#10",
+    "field": "advanced.body",
+    "text": "Fick’s first law gives the flux down a gradient; the van ’t Hoff relation gives the osmotic pressure of a dilute solution.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Archive.org pages are landing pages with no readable text of Fick or van 't Hoff"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#11",
+    "field": "advanced.body",
+    "text": "Both are idealisations: real membranes have finite permeability and real solutions deviate from ideality at high concentration.",
+    "w6": {
+     "v": "DROP",
+     "why": "Idealisation caveats not on any readable cited page"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#12",
+    "field": "analogy.text",
+    "text": "Diffusion is like people leaving a packed room for an empty corridor simply by wandering at random.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#13",
+    "field": "analogy.limits",
+    "text": "Molecules have no intent; net flow emerges from random motion, and individual molecules keep moving both ways at equilibrium.",
+    "w6": {
+     "v": "DROP",
+     "why": "Claims about molecules and equilibrium not on readable pages"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#14",
+    "field": "equations.expr",
+    "text": "Fick’s first law: J = −D · dc/dx",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#15",
+    "field": "equations.validity",
+    "text": "Dilute solutions, no bulk flow; for a membrane, replace D·dc/dx by permeability × concentration difference.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#16",
+    "field": "equations.variable",
+    "text": "J = diffusive flux [mol m⁻² s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#17",
+    "field": "equations.variable",
+    "text": "D = diffusion coefficient [m² s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#18",
+    "field": "equations.variable",
+    "text": "c = concentration [mol m⁻³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#19",
+    "field": "equations.variable",
+    "text": "x = position [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#20",
+    "field": "equations.expr",
+    "text": "van ’t Hoff osmotic pressure: Π = c·R·T",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#21",
+    "field": "equations.validity",
+    "text": "Ideal dilute solutions with a membrane fully impermeable to the solute.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#22",
+    "field": "equations.variable",
+    "text": "Π = osmotic pressure [Pa]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#23",
+    "field": "equations.variable",
+    "text": "c = molar concentration of solute particles [mol m⁻³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#24",
+    "field": "equations.variable",
+    "text": "R = molar gas constant [J mol⁻¹ K⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#25",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#26",
+    "field": "misconceptions.claim",
+    "text": "Diffusion stops at equilibrium.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#27",
+    "field": "misconceptions.correction",
+    "text": "Molecules keep moving in both directions; only the net flow stops (dynamic equilibrium).",
+    "w6": {
+     "v": "DROP",
+     "why": "Dynamic equilibrium not on readable pages"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#28",
+    "field": "misconceptions.claim",
+    "text": "In osmosis, the solute moves to dilute the water.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#29",
+    "field": "misconceptions.correction",
+    "text": "In osmosis it is water that crosses; the solute cannot pass the membrane.",
+    "w6": {
+     "v": "DROP",
+     "why": "Osmosis not described on readable pages"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "enzyme-function",
+  "title": "How enzymes work",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "michaelis-menten-1913",
+    "title": "Die Kinetik der Invertinwirkung",
+    "url": "https://archive.org/details/sim_biochemische-zeitschrift-beitraege-zur-chemischen_1913_49",
+    "usedFor": [
+     "equations (2)–(4): bound enzyme and initial rate v = CΦ[S]/([S] + k)",
+     "log k = −1.78 for invertase on sucrose (Fig. 4a)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "enzyme-function#1",
+    "field": "summary",
+    "text": "Enzymes are (mostly protein) catalysts that lower activation energy at an active site; temperature, pH and inhibitors control their rate.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#2",
+    "field": "foundational.body",
+    "text": "An enzyme is a protein that speeds up a chemical reaction without being used up.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#3",
+    "field": "foundational.body",
+    "text": "The molecule it acts on (its substrate) fits into a pocket called the active site.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#4",
+    "field": "foundational.body",
+    "text": "Biological washing powder uses enzymes to break down food stains at low temperatures.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#5",
+    "field": "foundational.body",
+    "text": "Too much heat or the wrong acidity bends the enzyme out of shape so it stops working.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#6",
+    "field": "intermediate.body",
+    "text": "Enzymes lower the activation energy needed to reach the transition state; they do not change the overall free-energy change, so they cannot make an unfavourable reaction favourable.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#7",
+    "field": "intermediate.body",
+    "text": "In the induced-fit model, enzyme and substrate both change shape slightly on binding.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#8",
+    "field": "intermediate.body",
+    "text": "Rates rise with temperature until the enzyme denatures; pH changes disrupt active-site residues.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#9",
+    "field": "intermediate.body",
+    "text": "Competitive inhibitors occupy the active site (overcome by more substrate); noncompetitive inhibitors bind elsewhere and lower maximal activity.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#10",
+    "field": "intermediate.body",
+    "text": "Allosteric regulators and feedback inhibition tune pathways; many enzymes need cofactors (metal ions) or coenzymes (often vitamin-derived).",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#11",
+    "field": "advanced.body",
+    "text": "The Michaelis–Menten equation describes initial rate versus substrate concentration for a single-substrate enzyme.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+    }
+   },
+   {
+    "sid": "enzyme-function#12",
+    "field": "advanced.body",
+    "text": "It is measured by recording product formation at several substrate concentrations and fitting Vmax and Km.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+    }
+   },
+   {
+    "sid": "enzyme-function#13",
+    "field": "advanced.body",
+    "text": "It assumes the enzyme–substrate complex is at steady state and substrate is in large excess over enzyme.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+    }
+   },
+   {
+    "sid": "enzyme-function#14",
+    "field": "analogy.text",
+    "text": "Lock and key: only the right substrate fits the active site.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "enzyme-function#15",
+    "field": "analogy.limits",
+    "text": "Enzymes flex (induced fit), some accept several substrates, and the “key” is changed by the reaction.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#16",
+    "field": "equations.expr",
+    "text": "Michaelis–Menten equation: v = Vmax·[S] / (Km + [S])",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+    }
+   },
+   {
+    "sid": "enzyme-function#17",
+    "field": "equations.validity",
+    "text": "Initial rates, steady-state complex, [S] ≫ [enzyme], no cooperativity or product inhibition.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+    }
+   },
+   {
+    "sid": "enzyme-function#18",
+    "field": "equations.variable",
+    "text": "v = initial reaction rate [mol L⁻¹ s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+    }
+   },
+   {
+    "sid": "enzyme-function#19",
+    "field": "equations.variable",
+    "text": "Vmax = maximum rate at saturating substrate [mol L⁻¹ s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+    }
+   },
+   {
+    "sid": "enzyme-function#20",
+    "field": "equations.variable",
+    "text": "[S] = substrate concentration [mol L⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+    }
+   },
+   {
+    "sid": "enzyme-function#21",
+    "field": "equations.variable",
+    "text": "Km = Michaelis constant: [S] at which v = Vmax/2 [mol L⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+    }
+   },
+   {
+    "sid": "enzyme-function#22",
+    "field": "misconceptions.claim",
+    "text": "Enzymes are used up in the reaction.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "enzyme-function#23",
+    "field": "misconceptions.correction",
+    "text": "Enzymes are catalysts and are released unchanged after each reaction.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   },
+   {
+    "sid": "enzyme-function#24",
+    "field": "misconceptions.claim",
+    "text": "Enzymes are killed by heat.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "enzyme-function#25",
+    "field": "misconceptions.correction",
+    "text": "Enzymes are not alive; heat denatures them by unfolding the protein.",
+    "w6": {
+     "v": "DROP",
+     "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "cellular-respiration",
+  "title": "Cellular respiration",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "berg-biochemistry-2019",
+    "title": "Biochemistry",
+    "url": "https://www.macmillanlearning.com/college/us/product/Biochemistry/p/1319114679",
+    "usedFor": [
+     "net equations of photosynthesis, respiration, fermentation, ATP hydrolysis"
+    ]
+   },
+   {
+    "id": "nasa-carbon-cycle-2011",
+    "title": "The Carbon Cycle",
+    "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+    "usedFor": [
+     "photosynthesis: CO2 + H2O + energy = CH2O + O2; respiration and decay: CH2O + O2 = CO2 + H2O + energy"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cellular-respiration#1",
+    "field": "summary",
+    "text": "Cells break glucose down with oxygen to CO₂ and water, capturing energy as ATP in three stages: glycolysis, the citric acid cycle and oxidative phosphorylation.",
+    "w6": {
+     "v": "FIX",
+     "why": "Three-stage structure and ATP capture not on cited pages"
+    }
+   },
+   {
+    "sid": "cellular-respiration#2",
+    "field": "foundational.body",
+    "text": "Cellular respiration is how your cells release energy stored in food.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Energy stored in food' narrowed to sugar as NASA states"
+    }
+   },
+   {
+    "sid": "cellular-respiration#3",
+    "field": "foundational.body",
+    "text": "It is not breathing, though breathing supplies the oxygen it uses and removes the carbon dioxide it makes.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on NASA page; Berg page is only a publisher description"
+    }
+   },
+   {
+    "sid": "cellular-respiration#4",
+    "field": "foundational.body",
+    "text": "Glucose (a sugar) is broken down step by step, and the energy is stored in small molecules called ATP, which cells spend like coins to power muscles, pumps and building work.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on NASA page; Berg page is only a publisher description (ATP, step-by-step breakdown)"
+    }
+   },
+   {
+    "sid": "cellular-respiration#5",
+    "field": "foundational.body",
+    "text": "It is a slow, controlled version of burning sugar.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Slow, controlled' not stated; page says same reaction as fire"
+    }
+   },
+   {
+    "sid": "cellular-respiration#6",
+    "field": "intermediate.body",
+    "text": "Overall: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energy.",
+    "w6": {
+     "v": "FIX",
+     "why": "NASA gives sugar as CH2O; glucose formula and 6:6:6 ratio not on page"
+    }
+   },
+   {
+    "sid": "cellular-respiration#7",
+    "field": "intermediate.body",
+    "text": "The work happens in stages, in this order:",
+    "w6": {
+     "v": "FRAMING",
+     "why": "transition"
+    }
+   },
+   {
+    "sid": "cellular-respiration#8",
+    "field": "intermediate.steps",
+    "text": "Glycolysis (cytoplasm): glucose → pyruvate, with a small net gain of ATP and NADH; no oxygen used directly.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+    }
+   },
+   {
+    "sid": "cellular-respiration#9",
+    "field": "intermediate.steps",
+    "text": "Pyruvate oxidation and the citric acid cycle (mitochondrial matrix): carbons leave as CO₂; electrons are loaded onto NADH and FADH₂.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+    }
+   },
+   {
+    "sid": "cellular-respiration#10",
+    "field": "intermediate.steps",
+    "text": "Oxidative phosphorylation (inner mitochondrial membrane): the electron transport chain uses those electrons to pump protons, and ATP synthase makes most of the ATP.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+    }
+   },
+   {
+    "sid": "cellular-respiration#11",
+    "field": "intermediate.steps",
+    "text": "Oxygen is the final electron acceptor, forming water.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+    }
+   },
+   {
+    "sid": "cellular-respiration#12",
+    "field": "advanced.body",
+    "text": "Most of the ATP comes from chemiosmosis; only part of glucose’s energy is captured and the rest is released as heat.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+    }
+   },
+   {
+    "sid": "cellular-respiration#13",
+    "field": "advanced.body",
+    "text": "The total ATP per glucose is not a fixed number: protons pumped per complex differ between species, NADH made in the cytoplasm enters mitochondria by different shuttle systems with different yields, and intermediates are drawn off for biosynthesis.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on NASA page; Berg page is only a publisher description"
+    }
+   },
+   {
+    "sid": "cellular-respiration#14",
+    "field": "advanced.body",
+    "text": "Respiration rates are measured as oxygen consumption or CO₂ production (respirometry); the ratio CO₂/O₂ indicates which fuel is being used.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on NASA page; Berg page is only a publisher description"
+    }
+   },
+   {
+    "sid": "cellular-respiration#15",
+    "field": "analogy.text",
+    "text": "Like a hydroelectric dam: electrons fall from food to oxygen, pumping protons up behind a membrane “dam”, and their flow back through ATP synthase turns the turbine.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "cellular-respiration#16",
+    "field": "analogy.limits",
+    "text": "Protons cross a membrane rather than fall under gravity, and the “dam” leaks; the energy stored is electrochemical, not gravitational.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on NASA page; Berg page is only a publisher description"
+    }
+   },
+   {
+    "sid": "cellular-respiration#17",
+    "field": "equations.expr",
+    "text": "Net equation of aerobic respiration of glucose: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O",
+    "w6": {
+     "v": "FIX",
+     "why": "Page gives CH2O (sugar), not glucose C6H12O6"
+    }
+   },
+   {
+    "sid": "cellular-respiration#18",
+    "field": "equations.validity",
+    "text": "Net stoichiometry only; hides dozens of enzyme steps and the variable ATP yield.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on NASA page; Berg page is only a publisher description"
+    }
+   },
+   {
+    "sid": "cellular-respiration#19",
+    "field": "equations.variable",
+    "text": "C₆H₁₂O₆ = glucose",
+    "w6": {
+     "v": "FIX",
+     "why": "Page gives sugar as CH2O, not glucose"
+    }
+   },
+   {
+    "sid": "cellular-respiration#20",
+    "field": "equations.variable",
+    "text": "O₂ = oxygen",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "cellular-respiration#21",
+    "field": "equations.variable",
+    "text": "CO₂ = carbon dioxide",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "cellular-respiration#22",
+    "field": "equations.variable",
+    "text": "H₂O = water",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "cellular-respiration#23",
+    "field": "misconceptions.claim",
+    "text": "Respiration is the same as breathing.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "cellular-respiration#24",
+    "field": "misconceptions.correction",
+    "text": "Breathing is gas exchange in the lungs; cellular respiration is the chemistry inside cells that uses the oxygen.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on NASA page; Berg page is only a publisher description"
+    }
+   },
+   {
+    "sid": "cellular-respiration#25",
+    "field": "misconceptions.claim",
+    "text": "Plants photosynthesise instead of respiring.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "cellular-respiration#26",
+    "field": "misconceptions.correction",
+    "text": "Plants respire all the time in their mitochondria; photosynthesis is an additional process.",
+    "w6": {
+     "v": "FIX",
+     "why": "Mitochondria and 'all the time' not on page"
+    }
+   },
+   {
+    "sid": "cellular-respiration#27",
+    "field": "misconceptions.claim",
+    "text": "Each glucose always yields one fixed number of ATP.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "cellular-respiration#28",
+    "field": "misconceptions.correction",
+    "text": "The yield varies with cell type, shuttle and conditions; textbook counts are idealised maxima.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on NASA page; Berg page is only a publisher description"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "cell-cycle",
+  "title": "The cell cycle",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-cell-cycle",
+    "title": "Talking Glossary: Cell Cycle",
+    "url": "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+    "usedFor": [
+     "cell cycle: interphase (G1, S, G2) then mitosis (M)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-cycle#1",
+    "field": "summary",
+    "text": "A dividing cell grows (G1), copies its DNA (S), prepares (G2), then divides (M: mitosis and cytokinesis); non-dividing cells rest in G0.",
+    "w6": {
+     "v": "FIX",
+     "why": "G0 and cytokinesis detail not on page"
+    }
+   },
+   {
+    "sid": "cell-cycle#2",
+    "field": "foundational.body",
+    "text": "Cells make more cells by copying themselves.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "cell-cycle#3",
+    "field": "foundational.body",
+    "text": "The cell cycle is the repeating routine: grow, copy the DNA, check everything, then split into two.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Check everything' not on page"
+    }
+   },
+   {
+    "sid": "cell-cycle#4",
+    "field": "foundational.body",
+    "text": "Your skin and gut lining are replaced this way.",
+    "w6": {
+     "v": "DROP",
+     "why": "Skin and gut replacement not on cited page"
+    }
+   },
+   {
+    "sid": "cell-cycle#5",
+    "field": "foundational.body",
+    "text": "Some cells, such as most mature nerve cells, stop dividing and leave the cycle.",
+    "w6": {
+     "v": "DROP",
+     "why": "Nerve cells leaving the cycle not on cited page"
+    }
+   },
+   {
+    "sid": "cell-cycle#6",
+    "field": "intermediate.body",
+    "text": "Interphase: G1 (growth, building up resources), S (DNA replication, making sister chromatids; centrosome duplicated), G2 (final preparation, e.g. proteins for chromosome movement).",
+    "w6": {
+     "v": "FIX",
+     "why": "Sister chromatids, centrosome and chromosome-movement proteins not on page"
+    }
+   },
+   {
+    "sid": "cell-cycle#7",
+    "field": "intermediate.body",
+    "text": "M phase: mitosis (karyokinesis) and usually cytokinesis.",
+    "w6": {
+     "v": "FIX",
+     "why": "Karyokinesis term and 'usually cytokinesis' not on page"
+    }
+   },
+   {
+    "sid": "cell-cycle#8",
+    "field": "intermediate.body",
+    "text": "Cells that exit the cycle enter G0 — temporarily (e.g. when growth factors are absent) or permanently (e.g. most mature nerve cells).",
+    "w6": {
+     "v": "DROP",
+     "why": "G0 not on cited page"
+    }
+   },
+   {
+    "sid": "cell-cycle#9",
+    "field": "advanced.body",
+    "text": "Progress is gated by checkpoints driven by cyclin–Cdk complexes (see cell-cycle control).",
+    "w6": {
+     "v": "DROP",
+     "why": "Checkpoints and cyclin-Cdk not on cited page"
+    }
+   },
+   {
+    "sid": "cell-cycle#10",
+    "field": "advanced.body",
+    "text": "Phase durations vary widely between cell types and conditions; they are commonly estimated by counting the fraction of cells in each stage of an asynchronous population, which is proportional to the stage’s share of the cycle time if the population is in steady state.",
+    "w6": {
+     "v": "DROP",
+     "why": "Phase-duration estimation not on cited page"
+    }
+   },
+   {
+    "sid": "cell-cycle#11",
+    "field": "misconceptions.claim",
+    "text": "Interphase is a resting phase.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "cell-cycle#12",
+    "field": "misconceptions.correction",
+    "text": "Interphase is when the cell grows and replicates its DNA; it is very active.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "mitosis",
+  "title": "Mitosis and cytokinesis",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-mitosis",
+    "title": "Talking Glossary: Mitosis",
+    "url": "https://www.genome.gov/genetics-glossary/Mitosis",
+    "usedFor": [
+     "mitosis replicates and segregates chromosomes into two identical nuclei, generally followed by division into two daughter cells with identical genomes"
+    ]
+   },
+   {
+    "id": "nhgri-gg-cell-cycle",
+    "title": "Talking Glossary: Cell Cycle",
+    "url": "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+    "usedFor": [
+     "cell cycle: interphase (G1, S, G2) then mitosis (M)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mitosis#1",
+    "field": "summary",
+    "text": "Mitosis separates copied chromosomes into two identical nuclei (prophase → telophase); cytokinesis then splits the cell.",
+    "w6": {
+     "v": "FIX",
+     "why": "Prophase-to-telophase stages and named cytokinesis not on page"
+    }
+   },
+   {
+    "sid": "mitosis#2",
+    "field": "foundational.body",
+    "text": "Mitosis is how one cell divides into two cells with identical DNA.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mitosis#3",
+    "field": "foundational.body",
+    "text": "First each chromosome (a bundle of DNA) has been copied, so it looks like an X of two identical halves.",
+    "w6": {
+     "v": "FIX",
+     "why": "The X shape not on page"
+    }
+   },
+   {
+    "sid": "mitosis#4",
+    "field": "foundational.body",
+    "text": "Then a web of fibres pulls the halves apart to opposite ends, and the cell pinches in two.",
+    "w6": {
+     "v": "DROP",
+     "why": "Fibres/spindle and pinching not on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#5",
+    "field": "foundational.body",
+    "text": "It is how a cut on your finger heals: nearby cells divide by mitosis to fill the gap.",
+    "w6": {
+     "v": "DROP",
+     "why": "Wound-healing example not on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#6",
+    "field": "intermediate.body",
+    "text": "The stages, in order:",
+    "w6": {
+     "v": "FRAMING",
+     "why": "transition"
+    }
+   },
+   {
+    "sid": "mitosis#7",
+    "field": "intermediate.steps",
+    "text": "Prophase: chromosomes condense; the spindle begins to form; the nuclear envelope breaks down.",
+    "w6": {
+     "v": "DROP",
+     "why": "Mitosis stages not described on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#8",
+    "field": "intermediate.steps",
+    "text": "Prometaphase: kinetochores form at the centromeres and attach to spindle microtubules.",
+    "w6": {
+     "v": "DROP",
+     "why": "Mitosis stages not described on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#9",
+    "field": "intermediate.steps",
+    "text": "Metaphase: chromosomes line up at the metaphase plate.",
+    "w6": {
+     "v": "DROP",
+     "why": "Mitosis stages not described on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#10",
+    "field": "intermediate.steps",
+    "text": "Anaphase: cohesin breaks down; sister chromatids separate and move to opposite poles.",
+    "w6": {
+     "v": "DROP",
+     "why": "Mitosis stages not described on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#11",
+    "field": "intermediate.steps",
+    "text": "Telophase: chromosomes decondense; new nuclear envelopes form.",
+    "w6": {
+     "v": "DROP",
+     "why": "Mitosis stages not described on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#12",
+    "field": "intermediate.steps",
+    "text": "Cytokinesis: an actin ring forms a cleavage furrow (animal cells), or vesicles build a cell plate that becomes a new wall (plant cells).",
+    "w6": {
+     "v": "DROP",
+     "why": "Mitosis stages not described on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#13",
+    "field": "advanced.body",
+    "text": "Correct segregation depends on bi-orientation: the spindle (M) checkpoint holds anaphase until each sister pair is attached to opposite poles.",
+    "w6": {
+     "v": "DROP",
+     "why": "Bi-orientation and spindle checkpoint not on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#14",
+    "field": "advanced.body",
+    "text": "Errors give aneuploid daughter cells.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Aneuploid' not on page"
+    }
+   },
+   {
+    "sid": "mitosis#15",
+    "field": "advanced.body",
+    "text": "Prokaryotes do not use mitosis; they divide by binary fission.",
+    "w6": {
+     "v": "DROP",
+     "why": "Prokaryotic division not on cited pages"
+    }
+   },
+   {
+    "sid": "mitosis#16",
+    "field": "analogy.text",
+    "text": "Like photocopying a recipe book and then dealing one full copy into each of two new kitchens.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy (the page uses the same analogy)"
+    }
+   },
+   {
+    "sid": "mitosis#17",
+    "field": "analogy.limits",
+    "text": "Copying happens in S phase before mitosis begins, and mitosis is a physical sorting by motor proteins and microtubules, not a reading process.",
+    "w6": {
+     "v": "FIX",
+     "why": "Motor proteins and microtubules not on page"
+    }
+   },
+   {
+    "sid": "mitosis#18",
+    "field": "misconceptions.claim",
+    "text": "Chromosomes are duplicated during mitosis.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "mitosis#19",
+    "field": "misconceptions.correction",
+    "text": "DNA is copied earlier, in S phase; mitosis only separates the copies.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mitosis#20",
+    "field": "misconceptions.claim",
+    "text": "Mitosis makes the cell’s DNA half as much.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "mitosis#21",
+    "field": "misconceptions.correction",
+    "text": "Each daughter gets the full set; halving the chromosome number is what meiosis does.",
+    "w6": {
+     "v": "FIX",
+     "why": "Meiosis comparison not on cited pages"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "meiosis",
+  "title": "Meiosis",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-meiosis",
+    "title": "Talking Glossary: Meiosis",
+    "url": "https://www.genome.gov/genetics-glossary/Meiosis",
+    "usedFor": [
+     "meiosis: one diploid cell divides twice to give four haploid gametes; humans have 46 chromosomes, 23 from each parent"
+    ]
+   },
+   {
+    "id": "nhgri-gg-crossing-over",
+    "title": "Talking Glossary: Crossing Over",
+    "url": "https://www.genome.gov/genetics-glossary/Crossing-Over",
+    "usedFor": [
+     "exchange of DNA between paired homologous chromosomes in meiosis; new allele combinations"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "meiosis#1",
+    "field": "summary",
+    "text": "Meiosis makes four genetically different haploid cells from one diploid cell, via crossing over and independent assortment.",
+    "w6": {
+     "v": "FIX",
+     "why": "Independent assortment not on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#2",
+    "field": "foundational.body",
+    "text": "Meiosis is the special cell division that makes sex cells (eggs and sperm).",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "meiosis#3",
+    "field": "foundational.body",
+    "text": "Your body cells have two sets of chromosomes, one from each parent; meiosis halves this to one set, so that when egg and sperm join the baby has two sets again.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "meiosis#4",
+    "field": "foundational.body",
+    "text": "It also shuffles the genes, which is why brothers and sisters are not identical (unless they are identical twins).",
+    "w6": {
+     "v": "FIX",
+     "why": "Siblings-not-identical comparison not on page"
+    }
+   },
+   {
+    "sid": "meiosis#5",
+    "field": "intermediate.body",
+    "text": "After one round of DNA replication there are two divisions:",
+    "w6": {
+     "v": "FIX",
+     "why": "One round of DNA replication not on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#6",
+    "field": "intermediate.steps",
+    "text": "Prophase I: homologous chromosomes pair (synapsis, held by the synaptonemal complex); non-sister chromatids exchange segments (crossing over), visible as chiasmata.",
+    "w6": {
+     "v": "FIX",
+     "why": "Prophase I labelling, synaptonemal complex, chiasmata, non-sister chromatids not on page"
+    }
+   },
+   {
+    "sid": "meiosis#7",
+    "field": "intermediate.steps",
+    "text": "Metaphase I: homologous pairs line up; each pair’s orientation is random and independent of the others (independent assortment).",
+    "w6": {
+     "v": "DROP",
+     "why": "Meiotic stages not described on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#8",
+    "field": "intermediate.steps",
+    "text": "Anaphase I / telophase I: homologues separate — the chromosome-set number is halved (reductional division).",
+    "w6": {
+     "v": "DROP",
+     "why": "Meiotic stages not described on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#9",
+    "field": "intermediate.steps",
+    "text": "Meiosis II: like mitosis, sister chromatids separate, with no further DNA replication.",
+    "w6": {
+     "v": "DROP",
+     "why": "Meiotic stages not described on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#10",
+    "field": "intermediate.steps",
+    "text": "Result: four haploid cells.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "meiosis#11",
+    "field": "advanced.body",
+    "text": "Independent assortment alone gives 2ⁿ chromosome combinations for n homologous pairs; for humans (n = 23) that is 2²³, over eight million, before counting crossing over and random fertilisation.",
+    "w6": {
+     "v": "DROP",
+     "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#12",
+    "field": "advanced.body",
+    "text": "Each homologous pair needs at least one chiasma to segregate correctly; errors (nondisjunction) produce aneuploid gametes.",
+    "w6": {
+     "v": "DROP",
+     "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#13",
+    "field": "equations.expr",
+    "text": "Combinations from independent assortment: N = 2ⁿ",
+    "w6": {
+     "v": "DROP",
+     "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#14",
+    "field": "equations.validity",
+    "text": "Ignores crossing over (which raises the number enormously) and assumes all homologues differ.",
+    "w6": {
+     "v": "DROP",
+     "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#15",
+    "field": "equations.variable",
+    "text": "N = number of distinct chromosome combinations in gametes",
+    "w6": {
+     "v": "DROP",
+     "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#16",
+    "field": "equations.variable",
+    "text": "n = number of homologous chromosome pairs (haploid number)",
+    "w6": {
+     "v": "DROP",
+     "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#17",
+    "field": "misconceptions.claim",
+    "text": "Meiosis is just mitosis twice.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "meiosis#18",
+    "field": "misconceptions.correction",
+    "text": "Meiosis I separates homologous chromosomes (not sister chromatids) and includes pairing and crossing over; DNA is replicated only once.",
+    "w6": {
+     "v": "FIX",
+     "why": "Sister-chromatid and replication-once detail not on cited pages"
+    }
+   },
+   {
+    "sid": "meiosis#19",
+    "field": "misconceptions.claim",
+    "text": "Crossing over happens between sister chromatids.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception"
+    }
+   },
+   {
+    "sid": "meiosis#20",
+    "field": "misconceptions.correction",
+    "text": "It occurs between non-sister chromatids of homologous chromosomes; swaps between identical sisters would change nothing.",
+    "w6": {
+     "v": "FIX",
+     "why": "Non-sister chromatid detail not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "dna-replication",
+  "title": "DNA replication",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-dna-replication",
+    "title": "Talking Glossary: DNA Replication",
+    "url": "https://www.genome.gov/genetics-glossary/DNA-Replication",
+    "usedFor": [
+     "the genome is copied before division by DNA polymerases; takes several hours in a human cell"
+    ]
+   },
+   {
+    "id": "nhgri-gg-double-helix",
+    "title": "Talking Glossary: Double Helix",
+    "url": "https://www.genome.gov/genetics-glossary/Double-Helix",
+    "usedFor": [
+     "two strands with sugar–phosphate backbones; A pairs with T, C with G; each strand is a template for the other; structure discovered in the 1950s"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "dna-replication#1",
+    "field": "summary",
+    "text": "DNA is copied semiconservatively: helicase unzips it and polymerase builds new strands 5′→3′, continuously on one strand and in fragments on the other.",
+    "w6": {
+     "v": "FIX",
+     "why": "helicase, 5'->3', semiconservative detail not on pages"
+    }
+   },
+   {
+    "sid": "dna-replication#2",
+    "field": "foundational.body",
+    "text": "Before a cell divides it copies all its DNA.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "dna-replication#3",
+    "field": "foundational.body",
+    "text": "The double helix is unzipped and each old strand is used as a template (a pattern) to build a new partner strand, following the pairing rule A–T and G–C.",
+    "w6": {
+     "v": "FIX",
+     "why": "'unzipped' step not on page; template and pairing are"
+    }
+   },
+   {
+    "sid": "dna-replication#4",
+    "field": "foundational.body",
+    "text": "Each new DNA molecule ends up with one old strand and one new strand, like a zip where each half gets a fresh partner.",
+    "w6": {
+     "v": "FIX",
+     "why": "one-old-one-new claim not on page; template claim is"
+    }
+   },
+   {
+    "sid": "dna-replication#5",
+    "field": "intermediate.body",
+    "text": "Replication is semiconservative: each daughter molecule keeps one parental strand.",
+    "w6": {
+     "v": "DROP",
+     "why": "semiconservative replication not stated on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#6",
+    "field": "intermediate.body",
+    "text": "Density-labelling experiments, growing bacteria on heavy nitrogen and then on normal nitrogen, confirmed this.",
+    "w6": {
+     "v": "DROP",
+     "why": "density-labelling experiments not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#7",
+    "field": "intermediate.body",
+    "text": "At the replication fork:",
+    "w6": {
+     "v": "FRAMING",
+     "why": "transition label"
+    }
+   },
+   {
+    "sid": "dna-replication#8",
+    "field": "intermediate.steps",
+    "text": "Helicase unwinds the helix (using ATP); single-strand binding proteins stop it re-pairing; topoisomerase relieves overwinding ahead of the fork.",
+    "w6": {
+     "v": "DROP",
+     "why": "enzyme/fork/origin details not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#9",
+    "field": "intermediate.steps",
+    "text": "Primase lays down a short RNA primer, giving a free 3′-OH end.",
+    "w6": {
+     "v": "DROP",
+     "why": "enzyme/fork/origin details not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#10",
+    "field": "intermediate.steps",
+    "text": "DNA polymerase III adds nucleotides 5′→3′: continuously on the leading strand, in short Okazaki fragments on the lagging strand.",
+    "w6": {
+     "v": "DROP",
+     "why": "enzyme/fork/origin details not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#11",
+    "field": "intermediate.steps",
+    "text": "DNA polymerase I replaces RNA primers with DNA; DNA ligase seals the nicks.",
+    "w6": {
+     "v": "DROP",
+     "why": "enzyme/fork/origin details not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#12",
+    "field": "advanced.body",
+    "text": "A bacterial chromosome is typically copied from a single origin by two forks moving in opposite directions, so the time needed is roughly the genome length divided by twice the fork speed.",
+    "w6": {
+     "v": "DROP",
+     "why": "enzyme/fork/origin details not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#13",
+    "field": "advanced.body",
+    "text": "Copying all the DNA of a human cell takes several hours even though eukaryotic chromosomes use many origins at once.",
+    "w6": {
+     "v": "FIX",
+     "why": "origins clause not on page"
+    }
+   },
+   {
+    "sid": "dna-replication#14",
+    "field": "advanced.body",
+    "text": "Fork speeds are measured by labelling newly made DNA for a set time and measuring the labelled stretches.",
+    "w6": {
+     "v": "DROP",
+     "why": "enzyme/fork/origin details not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#15",
+    "field": "analogy.text",
+    "text": "Unzipping a zip and giving each half a new matching half.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "dna-replication#16",
+    "field": "analogy.limits",
+    "text": "The two new strands are built in opposite directions and one in pieces; a zip has no such asymmetry.",
+    "w6": {
+     "v": "DROP",
+     "why": "claims about strand directions and fragments not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#17",
+    "field": "equations.expr",
+    "text": "Replication time for one origin with two forks: t ≈ L / (2·v)",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#18",
+    "field": "equations.validity",
+    "text": "Simplification: one origin, constant fork speed, no pauses; ignores multiple origins (eukaryotes) and overlapping rounds in fast-growing bacteria.",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#19",
+    "field": "equations.variable",
+    "text": "t = time to replicate the chromosome [s]",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#20",
+    "field": "equations.variable",
+    "text": "L = genome length [base pairs]",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#21",
+    "field": "equations.variable",
+    "text": "v = speed of one fork [nucleotides s⁻¹]",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#22",
+    "field": "misconceptions.claim",
+    "text": "Both new strands are made the same way.",
+    "w6": {
+     "v": "DROP",
+     "why": "misconception content not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#23",
+    "field": "misconceptions.correction",
+    "text": "Polymerase works only 5′→3′, so one strand is made continuously and the other in Okazaki fragments.",
+    "w6": {
+     "v": "DROP",
+     "why": "misconception content not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#24",
+    "field": "misconceptions.claim",
+    "text": "The copy keeps both old strands together and makes an all-new molecule.",
+    "w6": {
+     "v": "DROP",
+     "why": "misconception content not on cited pages"
+    }
+   },
+   {
+    "sid": "dna-replication#25",
+    "field": "misconceptions.correction",
+    "text": "That is the conservative model, ruled out by density-labelling experiments; each daughter has one old and one new strand.",
+    "w6": {
+     "v": "DROP",
+     "why": "misconception content not on cited pages"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "genetic-drift",
+  "title": "Genetic drift, bottlenecks and founder effects",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-genetic-drift",
+    "title": "Talking Glossary: Genetic Drift",
+    "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+    "usedFor": [
+     "random fluctuations in allele frequency; strongest in small, isolated populations; can eliminate or fix alleles"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "genetic-drift#1",
+    "field": "summary",
+    "text": "Chance alone changes allele frequencies, strongly in small populations; bottlenecks and founder events are dramatic cases.",
+    "w6": {
+     "v": "FIX",
+     "why": "bottleneck/founder events not on page"
+    }
+   },
+   {
+    "sid": "genetic-drift#2",
+    "field": "foundational.body",
+    "text": "Genetic drift is change in a population’s genes caused purely by luck — who happens to survive and reproduce — not by any advantage.",
+    "w6": {
+     "v": "FIX",
+     "why": "survive-and-reproduce / no-advantage gloss not on page"
+    }
+   },
+   {
+    "sid": "genetic-drift#3",
+    "field": "foundational.body",
+    "text": "Picture drawing 10 marbles from a bag that is half red and half blue: you might easily get 7 red.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "hypothetical illustration, not a claim about a real system"
+    }
+   },
+   {
+    "sid": "genetic-drift#4",
+    "field": "foundational.body",
+    "text": "In a small population, such accidents can wipe an allele out entirely.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "genetic-drift#5",
+    "field": "intermediate.body",
+    "text": "Drift is stronger in smaller populations.",
+    "w6": {
+     "v": "FIX",
+     "why": "'stronger in smaller' comparison not stated; 'primarily affects' is"
+    }
+   },
+   {
+    "sid": "genetic-drift#6",
+    "field": "intermediate.body",
+    "text": "In a bottleneck, a catastrophe leaves a few survivors whose genes become the whole population’s gene pool.",
+    "w6": {
+     "v": "DROP",
+     "why": "bottleneck and founder effect not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#7",
+    "field": "intermediate.body",
+    "text": "In a founder effect, a small group starting a new population carries only part of the original variation.",
+    "w6": {
+     "v": "DROP",
+     "why": "bottleneck and founder effect not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#8",
+    "field": "intermediate.body",
+    "text": "Both can make an otherwise rare allele common in the new population.",
+    "w6": {
+     "v": "DROP",
+     "why": "bottleneck and founder effect not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#9",
+    "field": "advanced.body",
+    "text": "In the idealised Wright–Fisher model, each generation’s 2N gene copies are a random binomial sample of the last.",
+    "w6": {
+     "v": "DROP",
+     "why": "Wright-Fisher / effective size content not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#10",
+    "field": "advanced.body",
+    "text": "Expected heterozygosity then decays as Hₜ = H₀(1 − 1/(2N))ᵗ, and a neutral allele eventually fixes with probability equal to its current frequency.",
+    "w6": {
+     "v": "DROP",
+     "why": "Wright-Fisher / effective size content not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#11",
+    "field": "advanced.body",
+    "text": "Real populations are summarised by an effective size Nₑ that is usually smaller than the census size.",
+    "w6": {
+     "v": "DROP",
+     "why": "Wright-Fisher / effective size content not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#12",
+    "field": "equations.expr",
+    "text": "Loss of heterozygosity under drift (Wright–Fisher): Hₜ = H₀ · (1 − 1/(2N))ᵗ",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#13",
+    "field": "equations.validity",
+    "text": "Idealised: constant N, non-overlapping generations, random mating, no selection, mutation or migration.",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#14",
+    "field": "equations.variable",
+    "text": "Hₜ = expected heterozygosity after t generations",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#15",
+    "field": "equations.variable",
+    "text": "H₀ = initial heterozygosity",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#16",
+    "field": "equations.variable",
+    "text": "N = effective number of diploid individuals",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#17",
+    "field": "equations.variable",
+    "text": "t = number of generations",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "genetic-drift#18",
+    "field": "misconceptions.claim",
+    "text": "Evolution always makes organisms better adapted.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement; label for the correction"
+    }
+   },
+   {
+    "sid": "genetic-drift#19",
+    "field": "misconceptions.correction",
+    "text": "Drift changes allele frequencies at random and can remove beneficial alleles, especially in small populations.",
+    "w6": {
+     "v": "FIX",
+     "why": "'beneficial alleles' not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "natural-selection",
+  "title": "Evolution by natural selection",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-evolution",
+    "title": "Talking Glossary: Evolution",
+    "url": "https://www.genome.gov/genetics-glossary/Evolution",
+    "usedFor": [
+     "evolution as change over time from genomic variation; better-suited individuals leave more offspring"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "natural-selection#1",
+    "field": "summary",
+    "text": "Heritable variation plus overproduction and differential survival make advantageous traits more common over generations.",
+    "w6": {
+     "v": "FIX",
+     "why": "overproduction and heritability steps not on page"
+    }
+   },
+   {
+    "sid": "natural-selection#2",
+    "field": "foundational.body",
+    "text": "In every generation more young are born than can survive.",
+    "w6": {
+     "v": "DROP",
+     "why": "overproduction not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#3",
+    "field": "foundational.body",
+    "text": "They vary, and much of that variation is inherited.",
+    "w6": {
+     "v": "DROP",
+     "why": "inherited variation claim not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#4",
+    "field": "foundational.body",
+    "text": "Individuals with traits that help them survive and reproduce leave more offspring, so those traits become more common over many generations.",
+    "w6": {
+     "v": "FIX",
+     "why": "'survive and reproduce' wording and 'become more common' go beyond page"
+    }
+   },
+   {
+    "sid": "natural-selection#5",
+    "field": "foundational.body",
+    "text": "Bacteria becoming resistant to an antibiotic is a fast, everyday example: the few that happen to resist survive the treatment and multiply.",
+    "w6": {
+     "v": "DROP",
+     "why": "antibiotic resistance example not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#6",
+    "field": "intermediate.body",
+    "text": "Natural selection, the mechanism proposed by Darwin and Wallace, rests on: variation among individuals; inheritance of that variation; overproduction, so resources are limited and individuals compete; and differential survival and reproduction.",
+    "w6": {
+     "v": "DROP",
+     "why": "Darwin/Wallace and four-part list not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#7",
+    "field": "intermediate.body",
+    "text": "Darwin called the outcome descent with modification.",
+    "w6": {
+     "v": "DROP",
+     "why": "'descent with modification' not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#8",
+    "field": "intermediate.body",
+    "text": "Populations evolve, not individuals.",
+    "w6": {
+     "v": "DROP",
+     "why": "populations-not-individuals claim not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#9",
+    "field": "intermediate.body",
+    "text": "Selection acts on phenotypes but changes allele frequencies, and it can only work on variation already present.",
+    "w6": {
+     "v": "DROP",
+     "why": "phenotype/allele-frequency claim not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#10",
+    "field": "advanced.body",
+    "text": "One-locus viability selection: with relative fitnesses w_AA, w_Aa, w_aa and random mating, the next-generation allele frequency is p′ = (p²w_AA + pq·w_Aa)/w̄, where w̄ = p²w_AA + 2pq·w_Aa + q²w_aa.",
+    "w6": {
+     "v": "DROP",
+     "why": "selection model details not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#11",
+    "field": "advanced.body",
+    "text": "A rare recessive advantageous allele spreads slowly at first because it is mostly hidden in heterozygotes.",
+    "w6": {
+     "v": "DROP",
+     "why": "selection model details not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#12",
+    "field": "advanced.body",
+    "text": "Selection is measured by tracking allele or trait frequencies over generations, or by comparing survival and reproduction among genotypes.",
+    "w6": {
+     "v": "DROP",
+     "why": "selection model details not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#13",
+    "field": "analogy.text",
+    "text": "Like a sieve that, generation after generation, lets through more of the variants that fit the current environment.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "natural-selection#14",
+    "field": "analogy.limits",
+    "text": "A sieve is passive and fixed; environments change, the “holes” depend on other organisms, and selection works on reproduction, not just survival.",
+    "w6": {
+     "v": "FIX",
+     "why": "claims about environments changing not on page"
+    }
+   },
+   {
+    "sid": "natural-selection#15",
+    "field": "equations.expr",
+    "text": "One-locus viability selection: p′ = (p²·w_AA + p·q·w_Aa) / w̄,   w̄ = p²·w_AA + 2pq·w_Aa + q²·w_aa",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#16",
+    "field": "equations.validity",
+    "text": "Infinite population (no drift), random mating, constant fitnesses, discrete generations, no mutation or migration.",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#17",
+    "field": "equations.variable",
+    "text": "p, q = frequencies of alleles A and a (p + q = 1)",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#18",
+    "field": "equations.variable",
+    "text": "p′ = frequency of A in the next generation",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#19",
+    "field": "equations.variable",
+    "text": "w_AA, w_Aa, w_aa = relative fitnesses of the three genotypes",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#20",
+    "field": "equations.variable",
+    "text": "w̄ = mean fitness of the population",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on cited page"
+    }
+   },
+   {
+    "sid": "natural-selection#21",
+    "field": "misconceptions.claim",
+    "text": "Individuals evolve during their lifetimes.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement; label for the correction"
+    }
+   },
+   {
+    "sid": "natural-selection#22",
+    "field": "misconceptions.correction",
+    "text": "Individuals develop and change, but evolution is a change in a population across generations.",
+    "w6": {
+     "v": "FIX",
+     "why": "'individuals develop and change' not on page"
+    }
+   },
+   {
+    "sid": "natural-selection#23",
+    "field": "misconceptions.claim",
+    "text": "Organisms evolve on purpose, to meet a need.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement; label for the correction"
+    }
+   },
+   {
+    "sid": "natural-selection#24",
+    "field": "misconceptions.correction",
+    "text": "Evolution is not goal-directed; selection sorts variation that already exists.",
+    "w6": {
+     "v": "FIX",
+     "why": "'not goal-directed' not on page"
+    }
+   },
+   {
+    "sid": "natural-selection#25",
+    "field": "misconceptions.claim",
+    "text": "Evolution is “just a theory”.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement; label for the correction"
+    }
+   },
+   {
+    "sid": "natural-selection#26",
+    "field": "misconceptions.correction",
+    "text": "In science a theory is a well-tested body of explanation supported by many lines of evidence.",
+    "w6": {
+     "v": "DROP",
+     "why": "meaning of 'theory' not on cited page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "evidence-for-evolution",
+  "title": "Evidence for evolution",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-evolution",
+    "title": "Talking Glossary: Evolution",
+    "url": "https://www.genome.gov/genetics-glossary/Evolution",
+    "usedFor": [
+     "evolution as change over time from genomic variation; better-suited individuals leave more offspring"
+    ]
+   },
+   {
+    "id": "ncbi-genetic-codes",
+    "title": "The Genetic Codes",
+    "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+    "usedFor": [
+     "the Standard Code (transl_table=1) and the Vertebrate Mitochondrial Code (transl_table=2): codons, stops and initiation codons"
+    ]
+   },
+   {
+    "id": "nps-radiometric-age-dating",
+    "title": "Radiometric Age Dating",
+    "url": "https://www.nps.gov/subjects/geology/radiometric-age-dating.htm",
+    "usedFor": [
+     "half-life = time for one-half of the original radioactive isotope to decay; decay occurs at a fixed rate",
+     "U-238→Pb-206 (4.5 billion yr) and U-235→Pb-207 (704 million yr) in zircon; K-40→Ar-40 (1.25 billion yr) in whole crushed volcanic rock incl. lava flows and ash; C-14→N-14 (5,730 yr) in previously living things, effective range 100–50,000 years"
+    ]
+   },
+   {
+    "id": "nps-old-dog-in-the-sand-2022",
+    "title": "The Curious Case of the Old Dog in the Sand",
+    "url": "https://www.nps.gov/articles/000/the-curious-case-of-the-old-dog-in-the-sand.htm",
+    "usedFor": [
+     "fossils are often in rock types that cannot be dated directly; radiocarbon unusable because fossilisation replaces organic matter and C-14 is gone after 50,000 years",
+     "volcanic ash dated by argon-40/argon-39; fossils dated as younger (above) or older (below) a dated ash bed; canid jaw between bed G ash (3.84 million yr) and bed F (at least 3.9 million yr)"
+    ]
+   },
+   {
+    "id": "kimball-evolution-adaptation",
+    "title": "Biology (Kimball): 18.1: Evolution and Adaptation",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.01%3A_Evolution_and_Adaptation",
+    "usedFor": [
+     "Grants’ Daphne Major study (from 1973): 1976–77 drought, Geospiza fortis fell from 1400 to 200; survivors had larger beaks; offspring beak depth up 4–5%",
+     "peppered moth: black form found near Manchester in 1849 reached 90% of the population there within a century"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "evidence-for-evolution#1",
+    "field": "summary",
+    "text": "Fossils, shared anatomy and embryology, the geography of species and DNA similarity all point to common descent.",
+    "w6": {
+     "v": "DROP",
+     "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#2",
+    "field": "foundational.body",
+    "text": "Many independent kinds of evidence show that living things share ancestors.",
+    "w6": {
+     "v": "DROP",
+     "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#3",
+    "field": "foundational.body",
+    "text": "Fossils record change over millions of years.",
+    "w6": {
+     "v": "DROP",
+     "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#4",
+    "field": "foundational.body",
+    "text": "The same set of bones shapes a human arm and a whale flipper.",
+    "w6": {
+     "v": "DROP",
+     "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#5",
+    "field": "foundational.body",
+    "text": "Islands have species found nowhere else.",
+    "w6": {
+     "v": "DROP",
+     "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#6",
+    "field": "foundational.body",
+    "text": "And related species have similar DNA.",
+    "w6": {
+     "v": "DROP",
+     "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#7",
+    "field": "intermediate.body",
+    "text": "Fossils show how organisms have changed through time.",
+    "w6": {
+     "v": "DROP",
+     "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#8",
+    "field": "intermediate.body",
+    "text": "Homologous structures (same underlying structure, different use) and vestigial structures point to shared ancestry, as do early embryonic features shared by related groups.",
+    "w6": {
+     "v": "DROP",
+     "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#9",
+    "field": "intermediate.body",
+    "text": "Biogeography — the distribution of species, shaped also by plate movements — matches descent and dispersal; isolated islands often host unique species.",
+    "w6": {
+     "v": "DROP",
+     "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#10",
+    "field": "intermediate.body",
+    "text": "Molecular evidence: the near-universal genetic code and graded DNA similarity among groups.",
+    "w6": {
+     "v": "DROP",
+     "why": "NCBI page lists code variants; 'near-universal' and DNA similarity not stated"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#11",
+    "field": "advanced.body",
+    "text": "Fossil ages come from radiometric dating.",
+    "w6": {
+     "v": "FIX",
+     "why": "fossils are not dated directly in most cases"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#12",
+    "field": "advanced.body",
+    "text": "A radioactive isotope decays to its product at a fixed rate, described by its half-life: the time for one-half of the original atoms to decay.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#13",
+    "field": "advanced.body",
+    "text": "Each isotope system suits different materials and time spans.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#14",
+    "field": "advanced.body",
+    "text": "Uranium-238 → lead-206 (half-life 4.5 billion years) dates zircon crystals; potassium-40 → argon-40 (1.25 billion years) dates volcanic rock, including lava flows and ash; carbon-14 → nitrogen-14 (5,730 years) dates previously living material, but only over about 100 to 50,000 years.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#15",
+    "field": "advanced.body",
+    "text": "Validity limits: fossils are often found in rock types that cannot be dated directly, and fossilisation replaces the original organic matter with minerals, so most fossils are dated by bracketing.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#16",
+    "field": "advanced.body",
+    "text": "Volcanic ash beds are dated (for example by the argon-40/argon-39 method), and a fossil found above a dated bed is younger and one below it is older.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#17",
+    "field": "advanced.body",
+    "text": "At Hagerman Fossil Beds National Monument, a fossil dog jaw lies below an ash bed dated to 3.84 million years and above a bed put at at least 3.9 million years, so its age is a range, not a single date.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#18",
+    "field": "advanced.body",
+    "text": "Evolution can also be measured directly in living populations.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#19",
+    "field": "advanced.body",
+    "text": "On Daphne Major in the Galápagos, a 1976–77 drought cut a population of the finch Geospiza fortis from 1400 to 200; survivors had larger beaks, and their offspring’s average beak depth was 4–5% greater than before.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "evidence-for-evolution#20",
+    "field": "advanced.body",
+    "text": "Near Manchester, a black form of the peppered moth first found in 1849 made up 90% of the local population within a century.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "resting-membrane-potential",
+  "title": "Resting membrane potential",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "hodgkin-katz-1949",
+    "title": "The effect of sodium ions on the electrical activity of the giant axon of the squid",
+    "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1949_108",
+    "usedFor": [
+     "membrane-potential equation (4), p. 66, with its outside − inside sign convention",
+     "internal concentrations of the squid axon (K 345, Na 72, Cl 61 mM)",
+     "Table 7 (p. 67): test solutions, permeability ratios for resting, active and refractory nerve, observed and calculated potentials"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "resting-membrane-potential#1",
+    "field": "summary",
+    "text": "Unequal ion concentrations and selective leakiness leave the inside of a resting neuron negative relative to the outside.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#2",
+    "field": "foundational.body",
+    "text": "Every cell is a tiny battery.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy (cell as battery)"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#3",
+    "field": "foundational.body",
+    "text": "Pumps in the membrane keep more potassium inside and more sodium outside.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#4",
+    "field": "foundational.body",
+    "text": "Potassium leaks out more easily than sodium leaks in, leaving the inside slightly negative.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#5",
+    "field": "foundational.body",
+    "text": "In a resting nerve cell the inside sits a few tens of millivolts (thousandths of a volt) below the outside — the stored charge that nerve signals use.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#6",
+    "field": "intermediate.body",
+    "text": "The Na⁺/K⁺ pump builds the gradients (more K⁺ inside, more Na⁺ outside).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#7",
+    "field": "intermediate.body",
+    "text": "At rest, K⁺ leak channels outnumber Na⁺ leak channels, so the membrane is most permeable to K⁺ and the potential sits close to (but less negative than) the K⁺ equilibrium potential.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#8",
+    "field": "intermediate.body",
+    "text": "The exact value varies with cell type and species.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#9",
+    "field": "advanced.body",
+    "text": "For one ion, the Nernst equation gives the voltage that exactly balances its concentration gradient.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#10",
+    "field": "advanced.body",
+    "text": "With several permeant ions, the Goldman–Hodgkin–Katz equation weights each by its permeability; Hodgkin and Katz (1949) used it to show that the nerve impulse involves a large rise in sodium permeability.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#11",
+    "field": "advanced.body",
+    "text": "Membrane potential is measured with an intracellular microelectrode relative to the bath.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#12",
+    "field": "equations.expr",
+    "text": "Nernst equation: E_X = (R·T / (z·F)) · ln([X]out / [X]in)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#13",
+    "field": "equations.validity",
+    "text": "One ion at equilibrium; uses concentrations in place of activities.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#14",
+    "field": "equations.variable",
+    "text": "E_X = equilibrium potential of ion X (inside relative to outside) [V]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#15",
+    "field": "equations.variable",
+    "text": "R = molar gas constant [J mol⁻¹ K⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#16",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#17",
+    "field": "equations.variable",
+    "text": "z = charge number of the ion",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#18",
+    "field": "equations.variable",
+    "text": "F = Faraday constant [C mol⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#19",
+    "field": "equations.variable",
+    "text": "[X]out, [X]in = concentrations outside and inside [mol m⁻³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#20",
+    "field": "equations.expr",
+    "text": "Goldman–Hodgkin–Katz voltage equation: V = (R·T/F) · ln((P_K[K⁺]out + P_Na[Na⁺]out + P_Cl[Cl⁻]in) / (P_K[K⁺]in + P_Na[Na⁺]in + P_Cl[Cl⁻]out))",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#21",
+    "field": "equations.validity",
+    "text": "Steady state, constant field across the membrane, independent ion movement, monovalent ions; ignores pump current.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#22",
+    "field": "equations.variable",
+    "text": "V = membrane potential (inside relative to outside) [V]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#23",
+    "field": "equations.variable",
+    "text": "P_K, P_Na, P_Cl = membrane permeabilities to each ion [m s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#24",
+    "field": "equations.variable",
+    "text": "[ion]in/out = concentrations inside and outside [mol m⁻³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#25",
+    "field": "equations.variable",
+    "text": "R, T, F = gas constant, absolute temperature, Faraday constant",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#26",
+    "field": "misconceptions.claim",
+    "text": "The resting potential is mainly made by the pump moving more charge out.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement; label for the correction"
+    }
+   },
+   {
+    "sid": "resting-membrane-potential#27",
+    "field": "misconceptions.correction",
+    "text": "The pump’s direct charge effect is small; the potential arises mostly from K⁺ leaking down the gradients the pump maintains.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "action-potential",
+  "title": "The action potential (nerve impulse)",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "seer-nerve-tissue",
+    "title": "SEER Training Modules: Nerve Tissue",
+    "url": "https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+    "usedFor": [
+     "neuron cell body, dendrites, single axon; myelin from Schwann cells and oligodendrocytes; nodes of Ranvier"
+    ]
+   },
+   {
+    "id": "hodgkin-huxley-1952",
+    "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+    "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1952_117",
+    "usedFor": [
+     "membrane equation (26) and gating equations (7), (15), (16); rate constants (12), (13), (20), (21), (23), (24)",
+     "Table 3 constants; Q10 = 3 and φ = 3^((T − 6·3)/10)",
+     "eq. (34): 18·8 m/sec calculated, 21·2 m/sec measured"
+    ]
+   },
+   {
+    "id": "hodgkin-katz-1949",
+    "title": "The effect of sodium ions on the electrical activity of the giant axon of the squid",
+    "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1949_108",
+    "usedFor": [
+     "membrane-potential equation (4), p. 66, with its outside − inside sign convention",
+     "internal concentrations of the squid axon (K 345, Na 72, Cl 61 mM)",
+     "Table 7 (p. 67): test solutions, permeability ratios for resting, active and refractory nerve, observed and calculated potentials"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "action-potential#1",
+    "field": "summary",
+    "text": "Reaching threshold opens voltage-gated sodium channels; the inside briefly turns positive, then potassium outflow resets it.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#2",
+    "field": "foundational.body",
+    "text": "A nerve signal is a brief flip in a neuron’s voltage that races along its long fibre (the axon).",
+    "w6": {
+     "v": "FIX",
+     "why": "'brief flip in voltage' not on SEER page; impulse conduction by the axon is"
+    }
+   },
+   {
+    "sid": "action-potential#3",
+    "field": "foundational.body",
+    "text": "Once the voltage is pushed past a trigger level (threshold), sodium gates fly open, sodium rushes in and the inside turns positive; then potassium gates open and restore it.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#4",
+    "field": "foundational.body",
+    "text": "It is all-or-nothing, like a mousetrap: once it is triggered, it fires fully.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#5",
+    "field": "foundational.body",
+    "text": "A stronger stimulus gives more frequent spikes, not bigger ones.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#6",
+    "field": "intermediate.body",
+    "text": "The sequence:",
+    "w6": {
+     "v": "FRAMING",
+     "why": "transition label"
+    }
+   },
+   {
+    "sid": "action-potential#7",
+    "field": "intermediate.steps",
+    "text": "Depolarisation to threshold opens voltage-gated Na⁺ channels.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#8",
+    "field": "intermediate.steps",
+    "text": "Na⁺ influx drives the membrane potential positive (the overshoot).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#9",
+    "field": "intermediate.steps",
+    "text": "Repolarisation: Na⁺ channels inactivate and voltage-gated K⁺ channels open; K⁺ leaves.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#10",
+    "field": "intermediate.steps",
+    "text": "Hyperpolarisation: K⁺ outflow briefly overshoots the resting level.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#11",
+    "field": "intermediate.steps",
+    "text": "Refractory period: Na⁺ channels cannot reopen yet, so the impulse travels one way.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#12",
+    "field": "advanced.body",
+    "text": "Hodgkin and Huxley (1952) described the squid giant axon membrane as a capacitor in parallel with voltage- and time-dependent Na⁺ and K⁺ conductances and a leak; their model predicted the propagated spike and a conduction velocity of 18·8 m/s against 21·2 m/s measured.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#13",
+    "field": "advanced.body",
+    "text": "In myelinated axons the spike regenerates only at nodes of Ranvier (gaps between myelin segments), jumping between them (saltatory conduction), which is faster and uses less energy.",
+    "w6": {
+     "v": "FIX",
+     "why": "saltatory conduction, speed and energy claims not on SEER page"
+    }
+   },
+   {
+    "sid": "action-potential#14",
+    "field": "analogy.text",
+    "text": "A row of dominoes: each section of membrane, once tipped past threshold, tips the next.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "action-potential#15",
+    "field": "analogy.limits",
+    "text": "Unlike dominoes, the membrane resets itself within milliseconds and the refractory period, not gravity, sets the direction.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#16",
+    "field": "equations.expr",
+    "text": "Hodgkin–Huxley membrane equation: C_m·dV/dt = −[g_Na·m³h·(V − E_Na) + g_K·n⁴·(V − E_K) + g_L·(V − E_L)] + I_ext",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#17",
+    "field": "equations.validity",
+    "text": "Fitted to the squid giant axon at a given temperature (rates scale with Q10); other neurons have additional channel types.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#18",
+    "field": "equations.validity",
+    "text": "Written here in the modern sign convention.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#19",
+    "field": "equations.variable",
+    "text": "C_m = membrane capacitance per area [F m⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#20",
+    "field": "equations.variable",
+    "text": "V = membrane potential [V]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#21",
+    "field": "equations.variable",
+    "text": "g_Na, g_K, g_L = maximum sodium, potassium and leak conductances per area [S m⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#22",
+    "field": "equations.variable",
+    "text": "m, h, n = gating variables (0–1) with their own voltage-dependent kinetics",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#23",
+    "field": "equations.variable",
+    "text": "E_Na, E_K, E_L = reversal potentials [V]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#24",
+    "field": "equations.variable",
+    "text": "I_ext = applied current per area [A m⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#25",
+    "field": "equations.variable",
+    "text": "t = time [s]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#26",
+    "field": "misconceptions.claim",
+    "text": "Stronger stimuli make bigger action potentials.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement; label for the correction"
+    }
+   },
+   {
+    "sid": "action-potential#27",
+    "field": "misconceptions.correction",
+    "text": "Spikes are all-or-nothing; intensity is coded mainly by firing frequency and the number of neurons firing.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   },
+   {
+    "sid": "action-potential#28",
+    "field": "misconceptions.claim",
+    "text": "Nerve signals are electrons flowing along the nerve like current in a wire.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement; label for the correction"
+    }
+   },
+   {
+    "sid": "action-potential#29",
+    "field": "misconceptions.correction",
+    "text": "The impulse is a wave of ion flows across the membrane, regenerated along the axon.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+    }
+   }
+  ]
+ }
+]

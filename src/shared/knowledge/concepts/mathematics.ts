@@ -33,18 +33,18 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'The derivative is defined as a limit (below). It exists only where the limit exists: at a corner (|x| at 0), a jump, or a vertical tangent, the function is not differentiable. Differentiability implies continuity, but not the reverse.',
-          'In practice a derivative of measured data is estimated by finite differences, which amplify noise; smaller steps reduce truncation error but increase the effect of measurement noise. Gradient descent, used to train neural networks, moves parameters against the derivative (gradient) of an error function.',
+          'The derivative is defined as a limit (below). It exists only where the limit exists: at a corner, such as |x| at 0, the function is not differentiable. Differentiability implies continuity, but not the reverse.',
+          'Gradient descent, used to train neural networks, moves parameters against the derivative (gradient) of an error function.',
         ],
       },
     },
     analogy: {
       text: 'A speedometer reading is the derivative of the odometer reading with respect to time.',
-      limits: 'A real speedometer averages over a short interval and has a response delay; the mathematical derivative is an exact instantaneous limit.',
+      limits: 'The mathematical derivative is an exact instantaneous rate of change, found as a limit, not an average over a short interval.',
     },
     examples: [
       'Velocity is the derivative of position; acceleration is the derivative of velocity.',
-      'The current into a capacitor is proportional to the derivative of its voltage.',
+      'The current into a capacitor is the derivative of its charge: how fast the charge changes.',
       'Training a neural network follows the derivative of its loss downhill.',
     ],
     equations: [
@@ -69,7 +69,8 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [{ label: 'Train a network (gradient descent)', route: '#/engineering/ai?tab=learning' }],
     terms: ['derivative-term', 'limit-math', 'tangent-line'],
-    sources: ['cauchy-1847', 'd2l'],
+    sources: ['cauchy-1847', 'lamar-tangents-rates', 'lamar-derivative-definition', 'lamar-derivative-interpretation',
+      'lamar-higher-order-derivatives', 'd2l-gradient-descent', 'hyperphysics-capacitor-discharge'],
     keywords: ['calculus', 'slope', 'tangent', 'differentiate', 'gradient'],
   },
   {
@@ -143,7 +144,7 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'The theorem links the two halves of calculus. Finding a rate (a derivative) and adding up a total (an integral) are opposite operations, like walking forward and walking back.',
-          'Example: if you know your position at every moment, you can find your speed; if you know your speed at every moment and where you started, you can find your position.',
+          'Example: if you know your position at every moment, its derivative gives your velocity; the theorem lets you go back from velocity to position.',
         ],
       },
       intermediate: {
@@ -154,7 +155,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Both parts require f to be continuous on [a, b]. Part 2 turns the limit of a sum into a subtraction, which is why closed-form integration is possible; where no elementary antiderivative exists (for example e^(−x²)), integrals are evaluated numerically or through special functions such as the error function.',
+          'Both parts require f to be continuous on [a, b]. Part 2 turns the limit of a sum into a subtraction, but not every integral can be computed this way (for example ∫₀² e^(x²) dx); such integrals are estimated numerically.',
         ],
       },
     },
@@ -187,7 +188,8 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [],
     terms: ['antiderivative'],
-    sources: ['nist-dlmf'],
+    sources: ['lamar-definite-integral', 'lamar-computing-definite-integrals', 'lamar-approximating-integrals',
+      'lamar-derivative-interpretation'],
     keywords: ['calculus', 'antiderivative', 'inverse operations'],
   },
   {
@@ -200,30 +202,30 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A differential equation is a rule about change. Instead of saying what a quantity is, it says how fast it changes — for example, “a hot drink cools faster the hotter it is compared with the room.”',
-          'Given the rule and a starting value, you can work out the whole future of the quantity. Most of physics, engineering and population biology is written this way.',
+          'A differential equation is a rule about change. Instead of saying what a quantity is, it says how fast it changes — for example, “a population grows at a rate proportional to its current size.”',
+          'For “nice enough” equations, the rule plus a starting value picks out a single solution: the whole future of the quantity. Almost every physical situation in nature can be described by a differential equation.',
         ],
       },
       intermediate: {
         body: [
           'A differential equation involves an unknown function and one or more of its derivatives. Its order is the highest derivative that appears. A solution is a function that makes the equation true when substituted in.',
-          'A differential equation plus starting values is an initial-value problem. A first-order equation needs one initial value; a second-order equation (like Newton’s second law for position) needs two, such as initial position and velocity.',
+          'A differential equation plus starting values is an initial-value problem. The number of initial values needed depends on the order; a second-order equation (like Newton’s second law for position) is given two, such as initial position and velocity.',
         ],
       },
       advanced: {
         body: [
-          'Linear equations with constant coefficients have closed-form solutions (exponentials and sinusoids); most nonlinear equations, such as the gravitational N-body problem, are solved numerically by stepping forward in small time steps (Euler, Runge–Kutta, symplectic integrators). Numerical error depends on step size and method; long integrations of chaotic systems lose accuracy regardless.',
+          'Some equations can be solved exactly, but the vast majority cannot; these are approximated numerically by stepping forward in small steps, as in Euler’s method. Numerical error depends on step size: in one Euler example, a step ten times smaller gave about ten times less error.',
         ],
         steps: [
           'Write the rate law, e.g. dy/dt = k·y.',
-          'Supply initial conditions (one per order).',
-          'Solve analytically if possible; otherwise integrate numerically and check convergence by halving the step.',
+          'Supply initial conditions (how many depends on the order).',
+          'Solve analytically if possible; otherwise approximate numerically, using smaller steps for better accuracy.',
         ],
       },
     },
     examples: [
       'dy/dt = k·y: exponential growth or decay.',
-      'dq/dt = (V − q/C)/R: a capacitor charging through a resistor.',
+      'A capacitor charging through a resistor: a differential equation built from Ohm’s law, the voltage law and the definition of capacitance.',
       'Newton’s second law: m·d²x/dt² = F.',
     ],
     equations: [
@@ -250,7 +252,8 @@ export const CONCEPTS: Concept[] = [
       { label: 'Control: governor stability', route: '#/engineering/machines?tab=control' },
     ],
     terms: ['differential-equation-term', 'initial-value-problem', 'order-of-equation'],
-    sources: ['maxwell-1868'],
+    sources: ['maxwell-1868', 'lamar-de-definitions', 'lamar-de-eulers-method', 'lamar-de-direction-fields', 'lamar-de-modeling',
+      'lamar-exp-log-applications', 'chasnov-malthusian-growth', 'hyperphysics-capacitor-discharge'],
     keywords: ['ODE', 'dynamics', 'model', 'rate law'],
   },
   {
@@ -393,14 +396,14 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'An experiment is a repeatable procedure; the set of all its possible outcomes is the sample space S; an event is a subset of the sample space. The probability of an event is the sum of the probabilities of its outcomes, so when all n(S) outcomes are equally likely, P(A) = n(A)/n(S).',
+          'An experiment’s set of all possible outcomes is the sample space S; an event is a subset of the sample space. The probability of an event is the sum of the probabilities of its outcomes, so when all n(S) outcomes are equally likely, P(A) = n(A)/n(S).',
           'For disjoint events (no outcomes in common), P(A or B) = P(A) + P(B), and P(not A) = 1 − P(A). Events are independent when knowing that one happened does not change the probability of the other; then P(A and B) = P(A)·P(B).',
         ],
       },
       advanced: {
         body: [
-          'The law of large numbers: for independent repeats with mean μ, the probability that the average of n results is within any small distance of μ goes to 1 as n grows. It is a statement about probability, not a guarantee: 1000 heads in 1000 fair tosses is possible, just very unlikely.',
-          'A continuous random variable has a probability density f(x) ≥ 0 with total integral 1, and P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx. In polling, the rule of thumb is that a sample of n people gives a margin of error of about ±1/√n.',
+          'The law of large numbers: for independent repeats with mean μ, the probability that the average of n results is within any small distance of μ goes to 1 as n grows. It is a statement about probability, not a guarantee: a large gap between the average and μ becomes ever less likely as n grows, but is not impossible.',
+          'A continuous random variable has a probability density f(x) ≥ 0 with total integral 1, and P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx. In polling, the standard error of a sample proportion is √(p(1−p)/n), so it shrinks as the sample size n grows.',
         ],
       },
     },
@@ -430,7 +433,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['radioactive-decay', 'natural-selection'],
     views: [],
     terms: ['sample-space', 'event-probability', 'law-of-large-numbers'],
-    sources: ['mit-1805-s22-probability-basics', 'mit-1805-s22-independence', 'mit-1805-s22-clt-lln', 'lamar-probability'],
+    sources: ['mit-1805-s22-probability-basics', 'mit-1805-s22-independence', 'mit-1805-s22-clt-lln', 'lamar-probability',
+      'psu-stat414-lesson02', 'psu-stat500-lesson02', 'probabilitycourse-lln', 'psu-stat500-lesson04'],
     keywords: ['odds', 'random', 'chance', 'statistics'],
   },
   {
@@ -503,19 +507,19 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'If you take many samples and work out the average of each, those averages pile up in a bell shape (a normal distribution) around the true average — even if the original data were not bell-shaped.',
-          'Bigger samples give averages that cluster more tightly. This is why averaging repeated measurements makes a result more precise.',
+          'Bigger samples give averages that cluster more tightly. Averaging repeated measurements likewise makes a result more precise, because the standard deviation of the average shrinks as 1/√n.',
         ],
       },
       intermediate: {
         body: [
           'The distribution of sample means is called the sampling distribution. As the sample size n increases, it approaches a normal distribution centred on the population mean μ, and its standard deviation approaches σ/√n, called the standard error.',
-          'Because the standard error goes as 1/√n, quadrupling the sample size halves it. For a normal distribution about 68 %, 95 % and 99.7 % of values lie within 1, 2 and 3 standard deviations of the mean.',
+          'Because the standard error goes as 1/√n, it shrinks as the sample size grows. For a normal distribution about 68 %, 95 % and 99.7 % of values lie within 1, 2 and 3 standard deviations of the mean.',
         ],
       },
       advanced: {
         body: [
           'The theorem is about independent samples from the same distribution, and it applies whenever that distribution has a mean and a variance. Often n need not be very large, but lopsided (asymmetric) distributions need more terms before the average looks normal than symmetric ones do.',
-          'It does not remove systematic error: if the measuring device is defective or poorly calibrated, the average of many measurements is a highly accurate estimate of the wrong thing. That difference between the average and the true value is called bias, and it is reduced by calibration, not by more averaging.',
+          'It does not remove systematic error: even the mean of infinitely many repeated measurements differs from the true value by the systematic error. That difference between the average and the true value is called bias, and it is reduced by calibrating standards or instruments.',
         ],
       },
     },
@@ -533,14 +537,15 @@ export const CONCEPTS: Concept[] = [
     ],
     misconceptions: [
       { claim: 'The CLT says the data themselves become normal with more samples.', correction: 'It is the distribution of the sample means that becomes approximately normal, regardless of the distribution of the original data.' },
-      { claim: 'Averaging more readings fixes any measurement error.', correction: 'Averaging controls random error only; systematic error from a defective or poorly calibrated instrument stays.' },
+      { claim: 'Averaging more readings fixes any measurement error.', correction: 'Averaging reduces random error only; systematic error remains even in the mean of infinitely many measurements.' },
     ],
     prerequisites: ['mean-and-standard-deviation', 'probability-basics'],
     related: [],
     simulations: [],
     views: [],
     terms: ['standard-error'],
-    sources: ['nist-ehandbook-normal', 'mit-1805-s22-clt-lln', 'nist-ehandbook-gauge-remedies', 'nist-ehandbook-bias'],
+    sources: ['nist-ehandbook-normal', 'mit-1805-s22-clt-lln', 'nist-ehandbook-gauge-remedies', 'nist-ehandbook-bias',
+      'psu-stat414-lesson27', 'psu-stat500-lesson04', 'psu-stat500-lesson03', 'nist-tn1297-appendix-d'],
     keywords: ['normal distribution', 'bell curve', 'sampling', 'statistics'],
   },
   {
@@ -549,7 +554,7 @@ export const CONCEPTS: Concept[] = [
     aliases: ['Boolean logic', 'binary logic', 'logic algebra'],
     discipline: 'mathematics',
     taxonomy: ['mathematics', 'discrete-mathematics', 'logic-boolean'],
-    summary: 'An algebra of true/false (1/0) values with AND, OR and NOT; the mathematics behind every digital circuit.',
+    summary: 'An algebra of true/false (1/0) values with AND, OR and NOT; a powerful mathematical tool for designing and analysing digital circuits.',
     levels: {
       foundational: {
         body: [
@@ -589,15 +594,16 @@ export const CONCEPTS: Concept[] = [
       { claim: 'In Boolean algebra 1 + 1 = 2.', correction: 'With + read as OR, 1 + 1 = 1. Binary arithmetic (where 1 + 1 = 10₂) is a different operation built from XOR and AND.' },
     ],
     history: [
-      { text: 'Boole stated the law x² = x as a law of thought in 1854.', source: 'boole-1854' },
-      { text: 'Shannon’s 1938 paper drew the analogy between relay switching circuits and Boolean logic.', source: 'shannon-1938' },
+      { text: 'In his 1854 Laws of Thought, Boole stated the law x² = x, which he called the law of duality.', source: 'sep-boole' },
+      { text: 'Shannon’s 1938 paper drew the analogy between relay switching circuits and Boolean logic.', source: 'norman-hoi-shannon-thesis' },
     ],
     prerequisites: [],
     related: ['logic-gates'],
     simulations: [],
     views: [{ label: 'Logic gates', route: '#/engineering?tab=gates' }],
     terms: ['truth-table', 'functional-completeness'],
-    sources: ['boole-1854', 'shannon-1938'],
+    sources: ['boole-1854', 'shannon-1938', 'mit-6004-combinational-logic', 'kuphaldt-lec-digital-ch7-boolean-algebra',
+      'kuphaldt-lec-digital-ch9-combinational-functions', 'sep-boole', 'norman-hoi-shannon-thesis'],
     keywords: ['AND', 'OR', 'NOT', 'binary', 'logic', 'De Morgan'],
   },
 ];

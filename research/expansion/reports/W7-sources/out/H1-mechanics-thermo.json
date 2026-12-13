@@ -1,0 +1,2916 @@
+{
+ "group": "H1-mechanics-thermo",
+ "pages": [
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Fluids/venturi.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/idegas.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/waal.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Newt.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/conser.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/grav.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/ke.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/mass.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/pber.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/pbuoy.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/carnot.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/firlaw.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/heaeng.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw2.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/vesc.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/work.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/buoyancy/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/energy-conservation/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/energy-kinetic/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/energy-potential/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/energy/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/engines/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/flow/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/gas-laws/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/general-relativity/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/gravitation-energy/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/gravitation/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/kmt/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/kmt/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/mass-energy/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/momentum-conservation/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/momentum-conservation/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/momentum-energy/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/momentum/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/momentum/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/newton-first/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/newton-first/summary.shtml",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/newton-second/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/newton-third/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/thermo-second/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?k",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Sframes2.htm",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Sgravity.htm",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Smass.htm",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Smoment.htm",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Snewton.htm",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Sorbit.htm",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/otto.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://www.physics.unlv.edu/~jeffery/astro/orbit/orbit_velocity_circular_escape.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://www.schoolphysics.co.uk/age11-14/Mechanics/Statics/text/Icebergs/index.html",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoullis-equation/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-to-orbit/",
+   "status": "read",
+   "note": "cited"
+  },
+  {
+   "url": "https://physics.info/frames/",
+   "status": "read",
+   "note": "stub page; not cited"
+  },
+  {
+   "url": "https://physics.info/orbital-mechanics-1/",
+   "status": "read",
+   "note": "v = √(Gm/r) present but UNLV page used instead"
+  },
+  {
+   "url": "https://physics.info/orbital-mechanics-2/",
+   "status": "read",
+   "note": "outline only, no vis-viva text"
+  },
+  {
+   "url": "https://physics.info/thermo-first/",
+   "status": "read",
+   "note": "uses ΔU = Q + W (work on system); HyperPhysics first-law page cited instead"
+  },
+  {
+   "url": "https://physics.info/kinetic-molecular/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/entropy/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/heat-work/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/venturi-tube/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/pitot-static-tube-speedometer/",
+   "status": "read",
+   "note": "not needed; Bernoulli page covers pitot tube"
+  },
+  {
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Snewton3.htm",
+   "status": "read",
+   "note": "third-law examples; not cited"
+  },
+  {
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Srocket.htm",
+   "status": "read",
+   "note": "rocket principle; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/orbv.html",
+   "status": "read",
+   "note": "formulas are images; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/pegrav.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/pend.html",
+   "status": "read",
+   "note": "no energy-exchange text for swing example"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/kinthe.html",
+   "status": "read",
+   "note": "formulas are images; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/pber2.html",
+   "status": "read",
+   "note": "constriction demo; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/pbuoy3.html",
+   "status": "read",
+   "note": "Cartesian diver only"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/entropcon.html",
+   "status": "read",
+   "note": "index page only"
+  },
+  {
+   "url": "https://phys.libretexts.org/Courses/Prince_Georges_Community_College/General_Physics_I%3A_Classical_Mechanics/57%3A__Celestial_Mechanics/57.10%3A_The_Vis_Viva_Equation",
+   "status": "read",
+   "note": "LibreTexts; body not in extracted text, not used"
+  },
+  {
+   "url": "https://pages.uoregon.edu/jschombe/glossary/escape_velocity.html",
+   "status": "read",
+   "note": "Britannica excerpt; off-limits, not used"
+  },
+  {
+   "url": "https://www.pa.uky.edu/~kwng/phy211/hws98/p10_30/p10_30.htm",
+   "status": "read",
+   "note": "homework solution; schoolphysics page used instead"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bg",
+   "status": "read",
+   "note": "2022 CODATA G (same value); JPL page used for the 2018 label"
+  },
+  {
+   "url": "https://www.iau.org/Iau/Publications/List-of-Resolutions",
+   "status": "failed",
+   "note": "not re-read; W6: index of PDF resolutions"
+  },
+  {
+   "url": "https://archive.org/details/cu31924072676756",
+   "status": "failed",
+   "note": "not re-read; W6: catalogue record, book text unreadable"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "physinfo-forces",
+   "title": "Forces – The Physics Hypertextbook",
+   "url": "https://physics.info/newton-first/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Notes textbooks informally define force as a push or a pull; lists weight, normal, friction, tension, drag and other forces",
+    "Fictitious forces (centrifugal, Coriolis) appear in accelerating or rotating coordinate systems; free-body diagrams draw every force on the object as arrows"
+   ]
+  },
+  {
+   "id": "physinfo-newton-first-summary",
+   "title": "Forces - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/newton-first/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "First law (law of inertia); in mechanics inertia is resistance to change in velocity; a force is an interaction that causes a change in velocity; moving objects need no push to keep moving"
+   ]
+  },
+  {
+   "id": "physinfo-force-mass",
+   "title": "Force and Mass – The Physics Hypertextbook",
+   "url": "https://physics.info/newton-second/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Second law: acceleration proportional to net force, inversely proportional to mass; written ∑F = ma",
+    "Net external force matters; forces are vectors combined by geometry; SI units kg and N = kg m/s²"
+   ]
+  },
+  {
+   "id": "physinfo-action-reaction",
+   "title": "Action-Reaction – The Physics Hypertextbook",
+   "url": "https://physics.info/newton-third/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Third law with Principia translation; force pairs act on different objects in opposite directions, so action and reaction do not cancel"
+   ]
+  },
+  {
+   "id": "physinfo-momentum",
+   "title": "Impulse and Momentum – The Physics Hypertextbook",
+   "url": "https://physics.info/momentum/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Momentum p = mv in kg m/s; force is proportional to the rate of change of momentum; impulse-momentum theorem"
+   ]
+  },
+  {
+   "id": "physinfo-momentum-conservation",
+   "title": "Conservation of Momentum – The Physics Hypertextbook",
+   "url": "https://physics.info/momentum-conservation/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Derives momentum conservation from the third law plus the impulse-momentum theorem; total momentum of a closed system is constant; changing-mass form and rocket equation"
+   ]
+  },
+  {
+   "id": "nasa-stargaze-frames",
+   "title": "Accelerated Frames of Reference",
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Sframes2.htm",
+   "year": "2004",
+   "kind": "book",
+   "authors": "David P. Stern",
+   "institution": "NASA Goddard Space Flight Center, From Stargazers to Starships (ISTP archival pages)",
+   "usedFor": [
+    "Braking bus example: passengers feel pushed forward; analysed in the outside frame and as an inertial (fictitious) force in the decelerating frame"
+   ]
+  },
+  {
+   "id": "nasa-stargaze-newton",
+   "title": "Newton's Laws of Motion - 1. Force and Inertia",
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Snewton.htm",
+   "year": "2004",
+   "kind": "book",
+   "authors": "David P. Stern",
+   "institution": "NASA Goddard Space Flight Center, From Stargazers to Starships (ISTP archival pages)",
+   "usedFor": [
+    "States the three laws; acceleration is along the force, proportional to it and inversely proportional to mass (a = F/m)",
+    "Friction is what stops sliding motions; inertia increases with the amount of matter"
+   ]
+  },
+  {
+   "id": "hyperphysics-gravity",
+   "title": "Gravity Concepts and Applications",
+   "url": "https://hyperphysics.gsu.edu/hbase/grav.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Gravity is the weakest fundamental force but dominates large-scale structure; force is always attractive, along the line joining the centres, equal and opposite on the two masses",
+    "General relativity links gravity to space-time curvature; without drag, dropped and fired bullets fall with the same downward acceleration"
+   ]
+  },
+  {
+   "id": "hyperphysics-work-energy-power",
+   "title": "Work, Energy and Power",
+   "url": "https://hyperphysics.gsu.edu/hbase/work.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Work involves a force and movement in the direction of the force; energy is the capacity for doing work; power is the rate of doing work (100 J in one second is 100 W)"
+   ]
+  },
+  {
+   "id": "hyperphysics-kinetic-energy",
+   "title": "Kinetic Energy",
+   "url": "https://hyperphysics.gsu.edu/hbase/ke.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Kinetic energy is energy of motion of a point mass; the classical expression assumes speeds much less than c; total mechanical energy is kinetic plus potential"
+   ]
+  },
+  {
+   "id": "physinfo-energy-summary",
+   "title": "Energy - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/energy/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Energy as ability to do work; forms: potential (position, arrangement) and kinetic (motion), including thermal energy as random microscopic motion; work-energy theorem"
+   ]
+  },
+  {
+   "id": "physinfo-kinetic-energy-summary",
+   "title": "Kinetic Energy - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/energy-kinetic/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Kinetic energy is the energy of motion; general equation K = ½mv²"
+   ]
+  },
+  {
+   "id": "physinfo-potential-energy-summary",
+   "title": "Potential Energy - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/energy-potential/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "∆Ug = mg∆h assumes nearly constant g and small height change; conservative forces do path-independent work with a potential energy, nonconservative forces do path-dependent work"
+   ]
+  },
+  {
+   "id": "physinfo-energy-conservation-summary",
+   "title": "Conservation of Energy - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/energy-conservation/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "When objects interact energy can change form or be transferred; total energy of a closed system is constant; energy can neither be created nor destroyed"
+   ]
+  },
+  {
+   "id": "hyperphysics-first-law",
+   "title": "First Law of Thermodynamics",
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/firlaw.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "First law applies energy conservation to heat and work; joule as unit; work done by a system decreases its internal energy; chemistry texts write ΔU = Q + W with W done on the system"
+   ]
+  },
+  {
+   "id": "physinfo-mass-energy",
+   "title": "Mass-Energy – The Physics Hypertextbook",
+   "url": "https://physics.info/mass-energy/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Relativistic momentum p = mv/√(1 − v²/c²) reduces to mv when v ≪ c; E = mc² for a body at rest (mass-energy equivalence)"
+   ]
+  },
+  {
+   "id": "physinfo-entropy",
+   "title": "Energy and Entropy – The Physics Hypertextbook",
+   "url": "https://physics.info/thermo-second/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Kelvin, Clausius and Carnot statements of the second law with Carnot 1824 quotation; ∆S = ∆Q/T; S = k log w",
+    "Macroscopic mechanical energy always dissipates as heat; Boltzmann statistical arrow of time; entropy decreases seen in small systems over short times"
+   ]
+  },
+  {
+   "id": "physinfo-momentum-summary",
+   "title": "Impulse and Momentum - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/momentum/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Momentum is the product of mass and velocity, p = mv, a vector; SI unit kilogram meter per second; impulse-momentum theorem, with constant- and changing-mass forms"
+   ]
+  },
+  {
+   "id": "physinfo-momentum-conservation-summary",
+   "title": "Conservation of Momentum - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/momentum-conservation/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Total momentum of a closed system is constant, ∑p before = ∑p after; recoil from zero total momentum; momentum conserved in all collisions; equivalent to the third law"
+   ]
+  },
+  {
+   "id": "physinfo-momentum-energy",
+   "title": "Momentum and Energy – The Physics Hypertextbook",
+   "url": "https://physics.info/momentum-energy/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Collision types: kinetic energy absolutely conserved in elastic collisions, decreases in inelastic and perfectly inelastic ones; coefficient of restitution"
+   ]
+  },
+  {
+   "id": "nasa-stargaze-momentum",
+   "title": "Momentum",
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Smoment.htm",
+   "year": "2004",
+   "kind": "book",
+   "authors": "David P. Stern",
+   "institution": "NASA Goddard Space Flight Center, From Stargazers to Starships (ISTP archival pages)",
+   "usedFor": [
+    "Cannon recoil worked from the second and third laws; with no outside forces the vector sum of momenta is conserved; a rocket gains forward momentum equal to the backward momentum of its jet"
+   ]
+  },
+  {
+   "id": "physinfo-gravitation-summary",
+   "title": "Universal Gravitation - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/gravitation/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Law of universal gravitation: universal, attractive, proportional to each mass, inverse square of separation of centres; Fg = Gm1m2/r² with each symbol defined; G ≈ 6.67 × 10⁻¹¹ N m²/kg²",
+    "Gravity is weak because G is small; only the Earth exerts an appreciable gravitational force in daily life"
+   ]
+  },
+  {
+   "id": "hyperphysics-mass-weight",
+   "title": "Mass, Weight, Density",
+   "url": "https://hyperphysics.gsu.edu/hbase/mass.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Mass measures inertia and amount of matter; weight is the force of gravity on an object, w = mg, in newtons; weightlessness as free fall with no perceived support"
+   ]
+  },
+  {
+   "id": "nasa-stargaze-gravity",
+   "title": "Newton's theory of \"Universal Gravitation\"",
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Sgravity.htm",
+   "year": "2016",
+   "kind": "book",
+   "authors": "David P. Stern",
+   "institution": "NASA Goddard Space Flight Center, From Stargazers to Starships (ISTP archival pages)",
+   "usedFor": [
+    "Newton linked falling bodies to the Moon’s orbit via the inverse-square law; F = G mM/r²; Earth’s attraction replaced by mass at its centre; Cavendish torsion balance (1796) measured G; flat galaxy rotation attributed to dark matter"
+   ]
+  },
+  {
+   "id": "nasa-stargaze-mass",
+   "title": "Mass",
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Smass.htm",
+   "year": "2004",
+   "kind": "book",
+   "authors": "David P. Stern",
+   "institution": "NASA Goddard Space Flight Center, From Stargazers to Starships (ISTP archival pages)",
+   "usedFor": [
+    "Heavier objects have proportionally greater inertia, so all fall at the same rate ignoring air resistance; weight depends on gravity (less on the Moon) while inertia does not; gravity still acts on an orbiting station"
+   ]
+  },
+  {
+   "id": "jpl-astrodynamic-parameters",
+   "title": "Astrodynamic Parameters",
+   "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+   "kind": "database",
+   "authors": "JPL Solar System Dynamics",
+   "year": "n.d.",
+   "institution": "NASA Jet Propulsion Laboratory / Caltech",
+   "usedFor": [
+    "G = 6.67430 (± 0.00015) × 10⁻¹¹ kg⁻¹ m³ s⁻² (2018 CODATA); planetary GM values from ephemeris DE440, Earth GM = 398600.435507 km³ s⁻²"
+   ]
+  },
+  {
+   "id": "physinfo-general-relativity",
+   "title": "General Relativity – The Physics Hypertextbook",
+   "url": "https://physics.info/general-relativity/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Mercury perihelion anomaly of 43 arcsec per century unexplained by Newton’s laws; light bending confirmed by Eddington in 1919; general relativity replaces Newton’s theory as most complete theory of gravitation"
+   ]
+  },
+  {
+   "id": "physinfo-gas-laws-summary",
+   "title": "Gas Laws - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/gas-laws/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Boyle’s law (P inversely proportional to V at constant T), Charles’ law (V proportional to T at constant P), pressure proportional to T at constant V",
+    "Ideal gas law PV = nRT and PV = NkT with absolute pressure, absolute temperature, volume, moles, particles; R = 8.31 J/mol K"
+   ]
+  },
+  {
+   "id": "physinfo-kmt",
+   "title": "Kinetic-Molecular Theory – The Physics Hypertextbook",
+   "url": "https://physics.info/kmt/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Postulates: molecules small, moving randomly, colliding elastically; box derivation gives PV = ⅔NK and, with PV = NkT, mean kinetic energy ⟨K⟩ = (3/2)kT"
+   ]
+  },
+  {
+   "id": "physinfo-kmt-summary",
+   "title": "Kinetic-Molecular Theory - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/kmt/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Molecules in constant random motion; absolute pressure is the rate per area of momentum change at the walls; absolute temperature is proportional to mean molecular kinetic energy"
+   ]
+  },
+  {
+   "id": "hyperphysics-van-der-waals",
+   "title": "van der Waals Equation of State",
+   "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/waal.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Ideal gas law treats molecules as point particles with elastic collisions and works well for dilute gases; van der Waals (1873) corrects for molecular size and attraction; about 3% departure at 20 atm for oxygen"
+   ]
+  },
+  {
+   "id": "nist-codata-boltzmann",
+   "title": "CODATA Value: Boltzmann constant",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?k",
+   "kind": "database",
+   "authors": "NIST Physical Measurement Laboratory",
+   "year": "2022",
+   "institution": "National Institute of Standards and Technology",
+   "usedFor": [
+    "Boltzmann constant k = 1.380 649 × 10⁻²³ J K⁻¹, exact (2022 CODATA recommended values)"
+   ]
+  },
+  {
+   "id": "hyperphysics-carnot-cycle",
+   "title": "Carnot Cycle",
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/carnot.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Carnot cycle sets the maximum efficiency between TH and TC; requires reversible processes; temperatures in kelvins; real processes raise entropy (Clausius inequality)"
+   ]
+  },
+  {
+   "id": "physinfo-engines",
+   "title": "Engines – The Physics Hypertextbook",
+   "url": "https://physics.info/engines/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Engine classification and Otto cycle strokes (intake, compression, constant-volume ignition, power, exhaust)",
+    "Efficiency = work out / energy in = 1 − Qcold/Qhot; ideal efficiency 1 − TC/TH; table of real efficiencies"
+   ]
+  },
+  {
+   "id": "physinfo-gravitation-energy",
+   "title": "Gravitational Potential Energy – The Physics Hypertextbook",
+   "url": "https://physics.info/gravitation-energy/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Ug = −Gm1m2/r and its mg∆h limit; escape velocity is the minimum speed to go up and never come down, derived from energy conservation as v = √(2Gm/r); gravity never fully escaped"
+   ]
+  },
+  {
+   "id": "unlv-jeffery-orbit-escape",
+   "title": "An introduction to circular orbit velocity and escape velocity",
+   "url": "https://www.physics.unlv.edu/~jeffery/astro/orbit/orbit_velocity_circular_escape.html",
+   "kind": "report",
+   "authors": "David J. Jeffery",
+   "year": "n.d.",
+   "institution": "Department of Physics and Astronomy, University of Nevada, Las Vegas",
+   "usedFor": [
+    "v_circular = √(GM/R) (7.9053 km/s for Earth) and v_escape = √(2GM/R) (11.180 km/s) for a test particle around a spherically symmetric primary; R is the launch radius; ideal formulas ignore air drag"
+   ]
+  },
+  {
+   "id": "hyperphysics-escape-velocity",
+   "title": "Escape Velocity",
+   "url": "https://hyperphysics.gsu.edu/hbase/vesc.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "An object escapes if its kinetic energy equals the magnitude of its gravitational potential energy, without friction; orbit velocity found by setting gravity equal to the centripetal force"
+   ]
+  },
+  {
+   "id": "nasa-stargaze-orbits",
+   "title": "Orbits in Space",
+   "url": "https://pwg.gsfc.nasa.gov/stargaze/Sorbit.htm",
+   "year": "2016",
+   "kind": "book",
+   "authors": "David P. Stern",
+   "institution": "NASA Goddard Space Flight Center, From Stargazers to Starships (ISTP archival pages)",
+   "usedFor": [
+    "Spacecraft need 8 km/s to enter low Earth orbit and 11.2 km/s to escape Earth altogether; Kepler formula uses the semi-major axis for ellipses; drag causes re-entry"
+   ]
+  },
+  {
+   "id": "physinfo-fluid-flow-summary",
+   "title": "Fluid Flow - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/flow/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Mass and volume flow rates (qV = Av); continuity ρ1A1v1 = ρ2A2v2 for compressible and A1v1 = A2v2 for incompressible fluids",
+    "Bernoulli’s equation as conservation of energy per volume: P + ρgy + ½ρv² equal at two points"
+   ]
+  },
+  {
+   "id": "hyperphysics-bernoulli",
+   "title": "Bernoulli Equation",
+   "url": "https://hyperphysics.gsu.edu/hbase/pber.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Bernoulli effect: pressure lowered where flow velocity increases, e.g. in a constriction; limited to steady (laminar) flow; turbulence and fluid-friction losses break it; combine with Poiseuille’s law"
+   ]
+  },
+  {
+   "id": "hyperphysics-venturi",
+   "title": "Venturi Flowmeter",
+   "url": "https://hyperphysics.gsu.edu/hbase/Fluids/venturi.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "A venturi flowmeter uses the Bernoulli effect and a manometer; inlet velocity is found from the measured pressure difference, assuming constant gas density"
+   ]
+  },
+  {
+   "id": "physinfo-buoyancy-summary",
+   "title": "Buoyancy - Summary – The Physics Hypertextbook",
+   "url": "https://physics.info/buoyancy/summary.shtml",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "Buoyancy is the upward force on an immersed object, in newtons, caused by pressure increasing with depth in a static fluid; Archimedes’ principle B = ρgV displaced",
+    "Factors: fluid density, displaced volume, local g; object density relative to fluid decides rise, float, neutral buoyancy or sink"
+   ]
+  },
+  {
+   "id": "hyperphysics-buoyancy",
+   "title": "Buoyancy",
+   "url": "https://hyperphysics.gsu.edu/hbase/pbuoy.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Buoyancy from pressure increasing with depth; Archimedes’ principle; equal volumes feel equal buoyant forces; density of irregular objects from mass in air and apparent mass submerged"
+   ]
+  },
+  {
+   "id": "schoolphysics-icebergs",
+   "title": "Floating and immersion - icebergs",
+   "url": "https://www.schoolphysics.co.uk/age11-14/Mechanics/Statics/text/Icebergs/index.html",
+   "kind": "book",
+   "authors": "Keith Gibbs",
+   "year": "2020",
+   "institution": "schoolphysics",
+   "usedFor": [
+    "For a floating object the upthrust equals its weight, so submerged volume / total volume = density of object / density of fluid; worked iceberg example"
+   ]
+  },
+  {
+   "id": "hyperphysics-heat-engines",
+   "title": "Heat Engines",
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/heaeng.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Heat engine takes energy from a hot reservoir, uses part for work and must exhaust part to a cold reservoir; for a car the cold reservoir is the environment; cyclic operation; PV loop area is work per cycle"
+   ]
+  },
+  {
+   "id": "hyperphysics-thermal-bottleneck",
+   "title": "Second Law of Thermodynamics (The Thermal Bottleneck)",
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw2.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "No heat engine can use all the heat to do work; Carnot sets the ideal efficiency with no friction, mechanical losses or leakage, and real efficiencies are much less; qualitative statements of the second law"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "newtons-laws-of-motion",
+   "add_sources": [
+    "physinfo-forces",
+    "physinfo-newton-first-summary",
+    "physinfo-force-mass",
+    "physinfo-action-reaction",
+    "physinfo-momentum",
+    "physinfo-momentum-conservation",
+    "nasa-stargaze-frames",
+    "nasa-stargaze-newton",
+    "hyperphysics-gravity"
+   ],
+   "remove_sources": [],
+   "note": "HyperPhysics F = ma etc. are images; added text pages from physics.info, NASA Stargazers and HyperPhysics gravity for the equations, examples and frame/validity claims."
+  },
+  {
+   "slug": "conservation-of-energy",
+   "add_sources": [
+    "hyperphysics-work-energy-power",
+    "hyperphysics-kinetic-energy",
+    "physinfo-energy-summary",
+    "physinfo-kinetic-energy-summary",
+    "physinfo-potential-energy-summary",
+    "physinfo-energy-conservation-summary",
+    "hyperphysics-first-law",
+    "physinfo-mass-energy",
+    "physinfo-entropy"
+   ],
+   "remove_sources": [],
+   "note": "Single HyperPhysics page lacked forms, work, power, equations; added HyperPhysics and physics.info text pages for KE, PE, work, power, first law, E = mc² and dissipation."
+  },
+  {
+   "slug": "conservation-of-momentum",
+   "add_sources": [
+    "physinfo-momentum-summary",
+    "physinfo-momentum-conservation-summary",
+    "physinfo-momentum-energy",
+    "nasa-stargaze-momentum",
+    "physinfo-mass-energy",
+    "physinfo-momentum-conservation"
+   ],
+   "remove_sources": [],
+   "note": "HyperPhysics pages lacked recoil, collisions, rockets and units; added physics.info momentum pages and NASA Stargazers momentum page."
+  },
+  {
+   "slug": "universal-gravitation",
+   "add_sources": [
+    "physinfo-gravitation-summary",
+    "hyperphysics-mass-weight",
+    "nasa-stargaze-gravity",
+    "nasa-stargaze-mass",
+    "jpl-astrodynamic-parameters",
+    "physinfo-general-relativity",
+    "hyperphysics-gravity"
+   ],
+   "remove_sources": [
+    {
+     "id": "codata-2018",
+     "why": "NIST constants landing page; G value not in its text"
+    },
+    {
+     "id": "iau-2015-b3",
+     "why": "index page of PDF resolutions; GM value not in its text"
+    }
+   ],
+   "note": "Sources were a book scan, a NIST landing page and a PDF index; replaced with readable physics.info, HyperPhysics, NASA Stargazers and JPL constants pages."
+  },
+  {
+   "slug": "ideal-gas-law",
+   "add_sources": [
+    "physinfo-gas-laws-summary",
+    "physinfo-kmt",
+    "physinfo-kmt-summary",
+    "hyperphysics-van-der-waals",
+    "nist-codata-boltzmann"
+   ],
+   "remove_sources": [
+    {
+     "id": "codata-2018",
+     "why": "NIST constants landing page; k_B value not in its text"
+    }
+   ],
+   "note": "HyperPhysics formulas are images and k was outdated; added physics.info gas-law and kinetic-theory pages, HyperPhysics van der Waals page and NIST k value page."
+  },
+  {
+   "slug": "second-law-of-thermodynamics",
+   "add_sources": [
+    "physinfo-entropy",
+    "hyperphysics-carnot-cycle",
+    "physinfo-engines",
+    "nist-codata-boltzmann"
+   ],
+   "remove_sources": [],
+   "note": "HyperPhysics formulas are images and Carnot scan unreadable; added physics.info entropy and engines pages, HyperPhysics Carnot page and NIST k page."
+  },
+  {
+   "slug": "orbital-and-escape-velocity",
+   "add_sources": [
+    "physinfo-gravitation-energy",
+    "unlv-jeffery-orbit-escape",
+    "hyperphysics-escape-velocity",
+    "nasa-stargaze-orbits",
+    "hyperphysics-mass-weight",
+    "jpl-astrodynamic-parameters"
+   ],
+   "remove_sources": [
+    {
+     "id": "iau-2015-b3",
+     "why": "index page of PDF resolutions; GM value not in its text"
+    }
+   ],
+   "note": "Escape and GM claims rested on an unreadable book scan and a PDF index; added UNLV, HyperPhysics, physics.info, NASA Stargazers and JPL pages. Vis-viva still unsourced."
+  },
+  {
+   "slug": "bernoulli-and-continuity",
+   "add_sources": [
+    "physinfo-fluid-flow-summary",
+    "hyperphysics-bernoulli",
+    "hyperphysics-venturi"
+   ],
+   "remove_sources": [],
+   "note": "NASA page lacked continuity, Venturi, friction losses and the ρgh form; added physics.info fluid-flow summary and HyperPhysics Bernoulli and Venturi pages."
+  },
+  {
+   "slug": "buoyancy-flotation",
+   "add_sources": [
+    "physinfo-buoyancy-summary",
+    "hyperphysics-buoyancy",
+    "schoolphysics-icebergs"
+   ],
+   "remove_sources": [],
+   "note": "Only source was an archive.org catalogue record; added physics.info buoyancy summary, HyperPhysics buoyancy page and schoolphysics floating-fraction page. Ship, stability and submarine claims still unsourced."
+  },
+  {
+   "slug": "heat-engine-efficiency",
+   "add_sources": [
+    "hyperphysics-heat-engines",
+    "hyperphysics-thermal-bottleneck",
+    "hyperphysics-carnot-cycle",
+    "physinfo-engines",
+    "physinfo-entropy",
+    "hyperphysics-second-law"
+   ],
+   "remove_sources": [],
+   "note": "Carnot and Rankine are unreadable archive.org records; added HyperPhysics heat-engine, Carnot and bottleneck pages and physics.info engines/entropy pages (Carnot 1824 quotation)."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "newtons-laws-of-motion#1",
+   "v": "SUPPORTED",
+   "src": "physinfo-force-mass",
+   "quote": "Newton's second law of motion is often written with net force as the subject of the equation like this… ∑ F = ma"
+  },
+  {
+   "sid": "newtons-laws-of-motion#2",
+   "v": "SUPPORTED",
+   "src": "physinfo-forces",
+   "quote": "Many introductory textbooks often define a force as \"a push or a pull\". This is a reasonable informal definition"
+  },
+  {
+   "sid": "newtons-laws-of-motion#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "an object will remain at rest or in uniform motion in a straight line unless acted upon by an external force"
+  },
+  {
+   "sid": "newtons-laws-of-motion#4",
+   "v": "FIX",
+   "new": "That is why passengers feel pushed forward when a bus suddenly brakes.",
+   "src": "nasa-stargaze-frames",
+   "quote": "Suddenly the driver applies brakes and all passengers feel pushed forward.",
+   "why": "page gives the braking-bus example; \"body keeps going\" wording not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#5",
+   "v": "SUPPORTED",
+   "src": "physinfo-force-mass",
+   "quote": "acceleration is directly proportional to net force when mass is constant… a ∝ ∑F and that acceleration is inversely proportional to mass when net force is constant"
+  },
+  {
+   "sid": "newtons-laws-of-motion#6",
+   "v": "SUPPORTED",
+   "src": "physinfo-action-reaction",
+   "quote": "Whatever draws or presses another is as much drawn or pressed by that other."
+  },
+  {
+   "sid": "newtons-laws-of-motion#7",
+   "v": "FIX",
+   "new": "Newton’s laws hold in an inertial frame: a reference frame that is not itself accelerating.",
+   "src": "hyperphysics-newton",
+   "quote": "presuming that the measurements are being made in a reference frame which is not itself accelerating. Such a frame is often referred to as an \"inertial frame\"",
+   "why": "page says the laws presume this frame; not that the first law defines it"
+  },
+  {
+   "sid": "newtons-laws-of-motion#8",
+   "v": "SUPPORTED",
+   "src": "physinfo-newton-first-summary",
+   "quote": "In mechanics, inertia is resistance to change in velocity"
+  },
+  {
+   "sid": "newtons-laws-of-motion#9",
+   "v": "SUPPORTED",
+   "src": "physinfo-force-mass",
+   "quote": "When several forces act on a system it is the net, external force that matters. Since force is a vector quantity, use geometry instead of arithmetic when combining forces."
+  },
+  {
+   "sid": "newtons-laws-of-motion#10",
+   "v": "FIX",
+   "new": "Acceleration is in the direction of the net force and proportional to its strength.",
+   "src": "nasa-stargaze-newton",
+   "quote": "The acceleration a is in the direction of the force and proportional to its strength",
+   "why": "page does not say acceleration may differ from the direction of motion"
+  },
+  {
+   "sid": "newtons-laws-of-motion#11",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "Newtons = kg * m/s2"
+  },
+  {
+   "sid": "newtons-laws-of-motion#12",
+   "v": "SUPPORTED",
+   "src": "physinfo-action-reaction",
+   "quote": "Action and reaction are exerted on different objects and so don't cancel."
+  },
+  {
+   "sid": "newtons-laws-of-motion#13",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-gravity",
+   "quote": "The forces on the two masses are equal in size but opposite in direction, obeying Newton's third law."
+  },
+  {
+   "sid": "newtons-laws-of-motion#14",
+   "v": "FRAMING",
+   "why": "instruction step, no factual claim"
+  },
+  {
+   "sid": "newtons-laws-of-motion#15",
+   "v": "SUPPORTED",
+   "src": "physinfo-forces",
+   "quote": "The forces acting on an object are represented by arrows coming out of the box"
+  },
+  {
+   "sid": "newtons-laws-of-motion#16",
+   "v": "SUPPORTED",
+   "src": "physinfo-force-mass",
+   "quote": "Since force is a vector quantity, use geometry instead of arithmetic when combining forces."
+  },
+  {
+   "sid": "newtons-laws-of-motion#17",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-newton",
+   "quote": "is also inversely proportional to the mass being moved. In suitable units: a = F/m"
+  },
+  {
+   "sid": "newtons-laws-of-motion#18",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum",
+   "quote": "Force is directly proportional to the rate of change of momentum with time. ∑ F = ma"
+  },
+  {
+   "sid": "newtons-laws-of-motion#19",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-conservation",
+   "quote": "Start with Newton's third law of motion, toss in the impulse-momentum theorem, and see what happens."
+  },
+  {
+   "sid": "newtons-laws-of-motion#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "close to the speed of light where relativistic effects must be included. It does not apply directly on the very small scale of the atom where quantum mechanics"
+  },
+  {
+   "sid": "newtons-laws-of-motion#21",
+   "v": "SUPPORTED",
+   "src": "physinfo-forces",
+   "quote": "Fictitious forces. These are apparent forces that objects experience in an accelerating coordinate system"
+  },
+  {
+   "sid": "newtons-laws-of-motion#22",
+   "v": "DROP",
+   "why": "measurement methods (load cells, accelerometers, timing gates, video tracking) not on any readable page found"
+  },
+  {
+   "sid": "newtons-laws-of-motion#23",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "newtons-laws-of-motion#24",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-newton",
+   "quote": "Newton realized that what ultimately stopped such motions was the friction of the surface."
+  },
+  {
+   "sid": "newtons-laws-of-motion#25",
+   "v": "SUPPORTED",
+   "src": "physinfo-force-mass",
+   "quote": "∑ F = ma"
+  },
+  {
+   "sid": "newtons-laws-of-motion#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "It does not apply directly to situations where the mass is changing"
+  },
+  {
+   "sid": "newtons-laws-of-motion#27",
+   "v": "SUPPORTED",
+   "src": "physinfo-force-mass",
+   "quote": "When several forces act on a system it is the net, external force that matters."
+  },
+  {
+   "sid": "newtons-laws-of-motion#28",
+   "v": "SUPPORTED",
+   "src": "physinfo-force-mass",
+   "quote": "The SI unit of mass is the kilogram [kg]."
+  },
+  {
+   "sid": "newtons-laws-of-motion#29",
+   "v": "SUPPORTED",
+   "src": "physinfo-force-mass",
+   "quote": "Newton's second law of motion states that acceleration is directly proportional to net force"
+  },
+  {
+   "sid": "newtons-laws-of-motion#30",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum",
+   "quote": "Force is directly proportional to the rate of change of momentum with time."
+  },
+  {
+   "sid": "newtons-laws-of-motion#31",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum",
+   "quote": "p = mv Units [kg m/s]"
+  },
+  {
+   "sid": "newtons-laws-of-motion#32",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum",
+   "quote": "Force is directly proportional to the rate of change of momentum with time."
+  },
+  {
+   "sid": "newtons-laws-of-motion#33",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "newtons-laws-of-motion#34",
+   "v": "SUPPORTED",
+   "src": "physinfo-newton-first-summary",
+   "quote": "In mechanics, a force is an interaction that causes a change in velocity"
+  },
+  {
+   "sid": "newtons-laws-of-motion#35",
+   "v": "SUPPORTED",
+   "src": "physinfo-forces",
+   "quote": "Drag (R, D, Fd) The force that resists the motion of an object through a fluid."
+  },
+  {
+   "sid": "newtons-laws-of-motion#36",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "newtons-laws-of-motion#37",
+   "v": "SUPPORTED",
+   "src": "physinfo-action-reaction",
+   "quote": "Action and reaction are exerted on different objects and so don't cancel."
+  },
+  {
+   "sid": "conservation-of-energy#1",
+   "v": "SUPPORTED",
+   "src": "physinfo-energy-conservation-summary",
+   "quote": "When objects interact… energy can change form (energy transduction) energy can be transferred (energy transfer)"
+  },
+  {
+   "sid": "conservation-of-energy#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "the total energy of an isolated system remains constant"
+  },
+  {
+   "sid": "conservation-of-energy#3",
+   "v": "FIX",
+   "new": "Energy is the capacity for doing work: you must have energy to accomplish work.",
+   "src": "hyperphysics-work-energy-power",
+   "quote": "is the capacity for doing work. You must have energy to accomplish work",
+   "why": "\"move, heat or light\" not on page"
+  },
+  {
+   "sid": "conservation-of-energy#4",
+   "v": "SUPPORTED",
+   "src": "physinfo-energy-summary",
+   "quote": "Kinetic energy Definition energy due to motion Types mechanical energy: macroscopic motion thermal energy (heat, internal energy)"
+  },
+  {
+   "sid": "conservation-of-energy#5",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "One way to state this principle is \"Energy can neither be created nor destroyed\""
+  },
+  {
+   "sid": "conservation-of-energy#6",
+   "v": "DROP",
+   "why": "swing example not on any readable page found"
+  },
+  {
+   "sid": "conservation-of-energy#7",
+   "v": "FIX",
+   "new": "Left alone, a swing slowly stops: its mechanical energy is not destroyed but dissipated as heat.",
+   "src": "physinfo-entropy",
+   "quote": "macroscopic systems will always dissipate. Fresh energy must be added to keep them going. The energy is not destroyed, of course, it just gets dissipated as heat.",
+   "why": "page gives dissipation as heat; air and chains not named"
+  },
+  {
+   "sid": "conservation-of-energy#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-work-energy-power",
+   "quote": "refers to an activity involving a force and movement in the directon of the force."
+  },
+  {
+   "sid": "conservation-of-energy#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-work-energy-power",
+   "quote": "If you do 100 joules of work in one second (using 100 joules of energy), the power is 100 watts."
+  },
+  {
+   "sid": "conservation-of-energy#10",
+   "v": "FIX",
+   "new": "Conservative forces such as gravity do work that does not depend on the path, so they can be described by a potential energy.",
+   "src": "physinfo-potential-energy-summary",
+   "quote": "For conservative forces, the work done… is path independent (does not depend on the path taken) can be associated with a potential energy function",
+   "why": "page gives the conservative-force property, not constant KE + PE"
+  },
+  {
+   "sid": "conservation-of-energy#11",
+   "v": "FIX",
+   "new": "Non-conservative forces make mechanical energy dissipate (as heat), but the total energy is still conserved.",
+   "src": "physinfo-entropy",
+   "quote": "All interactions between systems include nonconservative forces. The mechanical energy of macroscopic systems will always dissipate.",
+   "why": "friction and drag not named on page"
+  },
+  {
+   "sid": "conservation-of-energy#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "the total energy of an isolated system remains constant"
+  },
+  {
+   "sid": "conservation-of-energy#13",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-first-law",
+   "quote": "The first law of thermodynamics is the application of the conservation of energy principle to heat and thermodynamic processes"
+  },
+  {
+   "sid": "conservation-of-energy#14",
+   "v": "FIX",
+   "new": "In special relativity a body at rest has energy because it has mass (E = mc²), so mass is a form of energy.",
+   "src": "physinfo-mass-energy",
+   "quote": "the reason an object at rest has any energy at all is because it has mass, which is why this equation is also known as the mass-energy equivalence.",
+   "why": "page does not state conservation of mass–energy"
+  },
+  {
+   "sid": "conservation-of-energy#15",
+   "v": "FIX",
+   "new": "Validity: the law is exact for an isolated system.",
+   "src": "hyperphysics-conservation",
+   "quote": "The conservation laws are exact for an isolated system.",
+   "why": "\"every tested regime\" not on page"
+  },
+  {
+   "sid": "conservation-of-energy#16",
+   "v": "DROP",
+   "why": "general-relativity energy subtlety not on any readable page found"
+  },
+  {
+   "sid": "conservation-of-energy#17",
+   "v": "DROP",
+   "why": "measurement methods (calorimetry, dynamometers, electrical metering) not stated on a readable page"
+  },
+  {
+   "sid": "conservation-of-energy#18",
+   "v": "SUPPORTED",
+   "src": "physinfo-kinetic-energy-summary",
+   "quote": "General equation K = ½mv2"
+  },
+  {
+   "sid": "conservation-of-energy#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-kinetic-energy",
+   "quote": "This assumes that the speed is much less than the speed of light."
+  },
+  {
+   "sid": "conservation-of-energy#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-kinetic-energy",
+   "quote": "The kinetic energy of a point mass m is given by"
+  },
+  {
+   "sid": "conservation-of-energy#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-kinetic-energy",
+   "quote": "The kinetic energy of an object is the energy it possesses because of its motion."
+  },
+  {
+   "sid": "conservation-of-energy#22",
+   "v": "SUPPORTED",
+   "src": "physinfo-potential-energy-summary",
+   "quote": "The simplified equation… ∆Ug = mg∆h assumes that… acceleration due to gravity is nearly constant"
+  },
+  {
+   "sid": "conservation-of-energy#23",
+   "v": "SUPPORTED",
+   "src": "physinfo-potential-energy-summary",
+   "quote": "acceleration due to gravity is nearly constant height change is small compared to the separation between centers"
+  },
+  {
+   "sid": "conservation-of-energy#24",
+   "v": "FIX",
+   "new": "g = acceleration due to gravity [m/s²]",
+   "src": "physinfo-potential-energy-summary",
+   "quote": "acceleration due to gravity is nearly constant",
+   "why": "page names g as acceleration due to gravity; field-strength wording not on page"
+  },
+  {
+   "sid": "conservation-of-energy#25",
+   "v": "SUPPORTED",
+   "src": "physinfo-potential-energy-summary",
+   "quote": "height change is small compared to the separation between centers"
+  },
+  {
+   "sid": "conservation-of-energy#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-first-law",
+   "quote": "Work done by a system decreases the internal energy of the system, as indicated in the First Law of Thermodynamics."
+  },
+  {
+   "sid": "conservation-of-energy#27",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-first-law",
+   "quote": "The first law makes use of the key concepts of internal energy, heat, and system work."
+  },
+  {
+   "sid": "conservation-of-energy#28",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-first-law",
+   "quote": "the common scenario is one of adding heat to a volume of gas and using the expansion of that gas to do work"
+  },
+  {
+   "sid": "conservation-of-energy#29",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-first-law",
+   "quote": "Work done by a system decreases the internal energy of the system"
+  },
+  {
+   "sid": "conservation-of-energy#30",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "conservation-of-energy#31",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "Entropy is the degree to which energy is wasted (dispersed) a measure of the unavailability of heat energy for work"
+  },
+  {
+   "sid": "conservation-of-energy#32",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "\"Energy can neither be created nor destroyed\""
+  },
+  {
+   "sid": "conservation-of-momentum#1",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-conservation-summary",
+   "quote": "The total momentum of a closed system is constant."
+  },
+  {
+   "sid": "conservation-of-momentum#2",
+   "v": "FIX",
+   "new": "Momentum is the product of an object’s mass and its velocity.",
+   "src": "physinfo-momentum-summary",
+   "quote": "is the product of an object's mass and velocity.",
+   "why": "\"mass in motion\" wording and velocity definition not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "The vector sum of the momenta mv of all the objects of a system cannot be changed by interactions within the system."
+  },
+  {
+   "sid": "conservation-of-momentum#4",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-conservation-summary",
+   "quote": "Recoil occurs when one object moves abruptly backward in reaction to pushing or propelling another object forward."
+  },
+  {
+   "sid": "conservation-of-momentum#5",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-conservation-summary",
+   "quote": "In order for the total momentum to remain zero, the momentum of one object is equal and opposite the other"
+  },
+  {
+   "sid": "conservation-of-momentum#6",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-summary",
+   "quote": "is a vector quantity (since velocity is a vector and mass is a scalar)."
+  },
+  {
+   "sid": "conservation-of-momentum#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "some other part or parts of the system must simultaneously be given exactly the same momentum in the opposite direction"
+  },
+  {
+   "sid": "conservation-of-momentum#8",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-conservation-summary",
+   "quote": "Momentum is conserved for all types of collisions."
+  },
+  {
+   "sid": "conservation-of-momentum#9",
+   "v": "FIX",
+   "new": "Kinetic energy is conserved only in elastic collisions; in inelastic ones it decreases.",
+   "src": "physinfo-momentum-energy",
+   "quote": "inelastic decreases by any amount all collisions between macroscopic bodies",
+   "why": "heat, sound and deformation not named on page"
+  },
+  {
+   "sid": "conservation-of-momentum#10",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-momentum",
+   "quote": "In a system of objects subject to no forces from the outside, the vector sum of all momenta stays the same (\"is conserved\")."
+  },
+  {
+   "sid": "conservation-of-momentum#11",
+   "v": "FIX",
+   "new": "More deeply, momentum conservation is treated as an absolute symmetry of nature.",
+   "src": "hyperphysics-conservation",
+   "quote": "As far as we can tell, conservation of momentum is an absolute symmetry of nature.",
+   "why": "uniformity of space / translation symmetry not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#12",
+   "v": "FIX",
+   "new": "Validity: as far as we can tell, nothing in nature violates it.",
+   "src": "hyperphysics-conservation",
+   "quote": "As far as we can tell, conservation of momentum is an absolute symmetry of nature. That is, we do not know of anything in nature that violates it.",
+   "why": "relativistic and field-momentum clauses not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#13",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-summary",
+   "quote": "p = mv"
+  },
+  {
+   "sid": "conservation-of-momentum#14",
+   "v": "SUPPORTED",
+   "src": "physinfo-mass-energy",
+   "quote": "the denominator is approximately equal to one and the equation reduces to its classical version… v ≪ c ⇒ p ≈ mv"
+  },
+  {
+   "sid": "conservation-of-momentum#15",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-summary",
+   "quote": "The SI unit of momentum is the kilogram meter per second."
+  },
+  {
+   "sid": "conservation-of-momentum#16",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-summary",
+   "quote": "is the product of an object's mass and velocity."
+  },
+  {
+   "sid": "conservation-of-momentum#17",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-summary",
+   "quote": "is the product of an object's mass and velocity."
+  },
+  {
+   "sid": "conservation-of-momentum#18",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-conservation-summary",
+   "quote": "∑pbefore = ∑pafter"
+  },
+  {
+   "sid": "conservation-of-momentum#19",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-momentum",
+   "quote": "In a system of objects subject to no forces from the outside"
+  },
+  {
+   "sid": "conservation-of-momentum#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "The vector sum of the momenta mv of all the objects of a system"
+  },
+  {
+   "sid": "conservation-of-momentum#21",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "conservation-of-momentum#22",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-momentum",
+   "quote": "as it throws mass backwards in a fast jet of gas, it receives an amount of forward momentum equal to the backward momentum given to the jet."
+  },
+  {
+   "sid": "conservation-of-momentum#23",
+   "v": "SUPPORTED",
+   "src": "physinfo-momentum-conservation",
+   "quote": "The net external force on the rocket is zero. Nothing is pushing the spacecraft but itself."
+  },
+  {
+   "sid": "universal-gravitation#1",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-summary",
+   "quote": "directly proportional to the mass of each object (mass makes gravity) inversely proportional to the square of the separation between their centers (inverse square rule)"
+  },
+  {
+   "sid": "universal-gravitation#2",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-summary",
+   "quote": "any two objects with mass will experience a gravitational force that is… universal (acts on all objects) attractive"
+  },
+  {
+   "sid": "universal-gravitation#3",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-summary",
+   "quote": "Since the universal gravitational constant is a \"small\" number, gravity is a \"weak\" force."
+  },
+  {
+   "sid": "universal-gravitation#4",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-gravity",
+   "quote": "then indeed the acceleration g measured at the Earth's surface would correctly predict the orbital period T of the Moon."
+  },
+  {
+   "sid": "universal-gravitation#5",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-summary",
+   "quote": "inversely proportional to the square of the separation between their centers (inverse square rule)"
+  },
+  {
+   "sid": "universal-gravitation#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-gravity",
+   "quote": "The force is always attractive and acts along the line joining the centers of mass of the two masses."
+  },
+  {
+   "sid": "universal-gravitation#7",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-gravity",
+   "quote": "he proved to his satisfaction that the Earth's attraction could always be replaced by the one of a mass concentrated at its center."
+  },
+  {
+   "sid": "universal-gravitation#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-mass-weight",
+   "quote": "The weight of an object is the force of gravity on the object"
+  },
+  {
+   "sid": "universal-gravitation#9",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-mass",
+   "quote": "A person weighing on Earth 120 pounds (or 120 kilograms, if you wish) weighs only 40 on Mars and 20 on the Moon."
+  },
+  {
+   "sid": "universal-gravitation#10",
+   "v": "FIX",
+   "new": "G = 6.674 30 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2018), with an uncertainty of ± 0.000 15 × 10⁻¹¹.",
+   "src": "jpl-astrodynamic-parameters",
+   "quote": "Newtonian constant of gravitation G 6.67430 (± 0.00015) x 10-11 kg-1 m3 s-2 2018 CODATA recommended values",
+   "why": "\"least precisely known\" not on page; page gives the uncertainty"
+  },
+  {
+   "sid": "universal-gravitation#11",
+   "v": "FIX",
+   "new": "Planetary ephemerides list the product GM for each planet rather than its mass (e.g.",
+   "src": "jpl-astrodynamic-parameters",
+   "quote": "Planetary Masses These data are from the JPL planetary ephemeris DE440 (ref. 4, below). Planet GM (km3 s-2)",
+   "why": "precision comparison with G not on page"
+  },
+  {
+   "sid": "universal-gravitation#12",
+   "v": "FIX",
+   "new": "GM⊕ = 3.986 004 × 10¹⁴ m³/s², JPL DE440).",
+   "src": "jpl-astrodynamic-parameters",
+   "quote": "Earth 398600.435507",
+   "why": "value read from JPL table; IAU nominal value only in PDF"
+  },
+  {
+   "sid": "universal-gravitation#13",
+   "v": "DROP",
+   "why": "validity range (weak fields, slow speeds) not stated on any readable page found"
+  },
+  {
+   "sid": "universal-gravitation#14",
+   "v": "FIX",
+   "new": "General relativity replaces Newton’s theory as the most complete theory of gravitation; it predicted the bending of light, confirmed in 1919.",
+   "src": "physinfo-general-relativity",
+   "quote": "gravitational bending of light Confirmed by Arthur Eddington (1882–1944) England in 1919. General relativity replaces Newton's theory of universal gravitation as the most complete theory of gravitation.",
+   "why": "strong-field and Mercury claims not stated as GR results on page"
+  },
+  {
+   "sid": "universal-gravitation#15",
+   "v": "FIX",
+   "new": "Measurement: G was first measured by Cavendish with a torsion balance, from the slight twist of a suspended dumbbell.",
+   "src": "nasa-stargaze-gravity",
+   "quote": "Henry Cavendish actually measure such weak gravitational attraction, by noting the slight twist of a dumbbell suspended by a long thread",
+   "why": "GM-from-orbits method not on this page"
+  },
+  {
+   "sid": "universal-gravitation#16",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-gravity",
+   "quote": "F = G mM/r2"
+  },
+  {
+   "sid": "universal-gravitation#17",
+   "v": "FIX",
+   "new": "Point masses, or bodies whose pull can be treated as if their mass were concentrated at the centre.",
+   "src": "nasa-stargaze-gravity",
+   "quote": "the Earth's attraction could always be replaced by the one of a mass concentrated at its center",
+   "why": "weak-field and speed conditions not on page"
+  },
+  {
+   "sid": "universal-gravitation#18",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-summary",
+   "quote": "magnitude of the gravitational force between two objects"
+  },
+  {
+   "sid": "universal-gravitation#19",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-summary",
+   "quote": "universal gravitational constant, often shortened to gravitational constant"
+  },
+  {
+   "sid": "universal-gravitation#20",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-summary",
+   "quote": "m1, m2 = masses of the two objects"
+  },
+  {
+   "sid": "universal-gravitation#21",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-summary",
+   "quote": "r = separation between the centers of the two objects"
+  },
+  {
+   "sid": "universal-gravitation#22",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "universal-gravitation#23",
+   "v": "FIX",
+   "new": "Gravity still acts there: it keeps the station, and everyone in it, moving in orbit, so none of it is felt inside.",
+   "src": "nasa-stargaze-mass",
+   "quote": "environment of the space station, gravity is already doing all it can in moving the station in its orbit, and none of it is evident inside the station",
+   "why": "\"only slightly weaker\" and \"falling together\" not on page"
+  },
+  {
+   "sid": "universal-gravitation#24",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "universal-gravitation#25",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-mass",
+   "quote": "heavier objects also have greater inertia. Not only is the cannonball pulled down with a force that is (say) 10 times larger, it also resists acceleration 10 times more strongly."
+  },
+  {
+   "sid": "universal-gravitation#26",
+   "v": "FIX",
+   "new": "Galaxy outskirts rotate too fast for Kepler’s law; this is attributed to invisible “dark matter”, still under study (see the Dark matter or modified gravity view).",
+   "src": "nasa-stargaze-gravity",
+   "quote": "This observed fact has been attributed to invisible \"dark matter\" whose main attribute is mass and therefore, gravitational attraction",
+   "why": "page does not describe modified gravity or a debate"
+  },
+  {
+   "sid": "ideal-gas-law#1",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "The ideal gas law (presented two ways)… functional thermodynamics PV = nRT where… P = absolute pressure T = absolute temperature"
+  },
+  {
+   "sid": "ideal-gas-law#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "The ideal gas law can be viewed as arising from the kinetic pressure of gas molecules colliding with the walls of a container in accordance with Newton's laws."
+  },
+  {
+   "sid": "ideal-gas-law#3",
+   "v": "SUPPORTED",
+   "src": "physinfo-kmt-summary",
+   "quote": "Absolute pressure is the time-averaged rate per unit of area at which momentum is changed when the molecules of a gas collide with the walls of its container."
+  },
+  {
+   "sid": "ideal-gas-law#4",
+   "v": "FIX",
+   "new": "Squeeze a gas into less space at the same temperature and its pressure rises.",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "The pressure of a gas is inversely proportional to its volume when temperature is constant.",
+   "why": "\"hit the walls more often\" mechanism not on page"
+  },
+  {
+   "sid": "ideal-gas-law#5",
+   "v": "FIX",
+   "new": "Heat it and the molecules move faster: temperature is proportional to their average kinetic energy.",
+   "src": "physinfo-kmt-summary",
+   "quote": "Absolute temperature is proportional to the time-averaged kinetic energy of the molecules in a gas",
+   "why": "\"hit harder\" not on page"
+  },
+  {
+   "sid": "ideal-gas-law#6",
+   "v": "DROP",
+   "why": "bicycle-tyre example not on any readable page found"
+  },
+  {
+   "sid": "ideal-gas-law#7",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "The pressure of a gas is inversely proportional to its volume when temperature is constant."
+  },
+  {
+   "sid": "ideal-gas-law#8",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "The volume of a gas is directly proportional to its temperature when pressure is constant."
+  },
+  {
+   "sid": "ideal-gas-law#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "which is referred to as Boyle's Law. If the pressure is constant, then the ideal gas law takes the form which has been historically called Charles' Law."
+  },
+  {
+   "sid": "ideal-gas-law#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "three state variables: absolute pressure (P), volume (V), and absolute temperature (T)"
+  },
+  {
+   "sid": "ideal-gas-law#11",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "n = number of moles R = universal gas constant = 8.3145 J/mol K N = number of molecules"
+  },
+  {
+   "sid": "ideal-gas-law#12",
+   "v": "FRAMING",
+   "why": "instruction step"
+  },
+  {
+   "sid": "ideal-gas-law#13",
+   "v": "FRAMING",
+   "why": "instruction step"
+  },
+  {
+   "sid": "ideal-gas-law#14",
+   "v": "FIX",
+   "new": "Hold the quantities that are fixed; the rest must change together, e.g. P₁V₁ = P₂V₂ when temperature is constant.",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "The product of pressure and volume is constant when temperature is constant.",
+   "why": "PV/(nT) = R form not in page text"
+  },
+  {
+   "sid": "ideal-gas-law#15",
+   "v": "FIX",
+   "new": "Kinetic theory treats molecules as small particles in random motion with elastic collisions; with PV = NkT it gives a mean kinetic energy per molecule of (3/2)kT.",
+   "src": "physinfo-kmt",
+   "quote": "For an ideal gas, the time-averaged kinetic energy of the molecules is directly proportional to its temperature. ⟨K⟩ = 32kT",
+   "why": "page uses PV = NkT as input, not as derived result"
+  },
+  {
+   "sid": "ideal-gas-law#16",
+   "v": "FIX",
+   "new": "Validity: the ideal law works well for dilute gases; real gases depart from it because molecules have size and attract each other.",
+   "src": "hyperphysics-van-der-waals",
+   "quote": "The ideal gas law treats the molecules of a gas as point particles with perfectly elastic collisions. This works well for dilute gases in many experimental circumstances.",
+   "why": "low-temperature condensation condition not on page"
+  },
+  {
+   "sid": "ideal-gas-law#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-van-der-waals",
+   "quote": "A modification of the ideal gas law was proposed by Johannes D. van der Waals in 1873 to take into account molecular size and molecular interaction forces."
+  },
+  {
+   "sid": "ideal-gas-law#18",
+   "v": "FIX",
+   "new": "Measurement: most pressure gauges read gauge pressure, which must be converted to absolute pressure for the gas law.",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "Most gauges read the excess of pressure over atmospheric pressure and this excess is called \"gauge pressure\".",
+   "why": "thermometer and molar-mass methods not on page"
+  },
+  {
+   "sid": "ideal-gas-law#19",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "ideal-gas-law#20",
+   "v": "FIX",
+   "new": "Real molecules have size and attract each other; the simple picture ignores both, so it works best for dilute gases.",
+   "src": "hyperphysics-van-der-waals",
+   "quote": "A modification of the ideal gas law was proposed by Johannes D. van der Waals in 1873 to take into account molecular size and molecular interaction forces.",
+   "why": "failure for \"cold\" gases not on page"
+  },
+  {
+   "sid": "ideal-gas-law#21",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "PV = nRT"
+  },
+  {
+   "sid": "ideal-gas-law#22",
+   "v": "FIX",
+   "new": "Dilute (low-density) gases.",
+   "src": "hyperphysics-van-der-waals",
+   "quote": "This works well for dilute gases in many experimental circumstances.",
+   "why": "condensation condition not on page"
+  },
+  {
+   "sid": "ideal-gas-law#23",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "P = absolute pressure"
+  },
+  {
+   "sid": "ideal-gas-law#24",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "V = volume"
+  },
+  {
+   "sid": "ideal-gas-law#25",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "n = number of moles"
+  },
+  {
+   "sid": "ideal-gas-law#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "R = universal gas constant = 8.3145 J/mol K"
+  },
+  {
+   "sid": "ideal-gas-law#27",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "T = absolute temperature"
+  },
+  {
+   "sid": "ideal-gas-law#28",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "statistical thermodynamics PV = NkT"
+  },
+  {
+   "sid": "ideal-gas-law#29",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "N = number of molecules"
+  },
+  {
+   "sid": "ideal-gas-law#30",
+   "v": "SUPPORTED",
+   "src": "nist-codata-boltzmann",
+   "quote": "1.380 649 x 10-23 J K-1 Standard uncertainty (exact)"
+  },
+  {
+   "sid": "ideal-gas-law#31",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "ideal-gas-law#32",
+   "v": "SUPPORTED",
+   "src": "physinfo-gas-laws-summary",
+   "quote": "The pressure of a gas is directly proportional to its temperature when volume is constant."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#1",
+   "v": "FIX",
+   "new": "Heat flows on its own only from hot to cold, no engine turns all heat into work, and an isolated system moves toward higher entropy.",
+   "src": "hyperphysics-second-law",
+   "quote": "For an isolated system, the natural course of events takes the system to a more disordered (higher entropy) state.",
+   "why": "\"total entropy never decreases\" stated on page only for cyclic processes"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-second-law",
+   "quote": "Energy will not flow spontaneously from a low temperature object to a higher temperature object."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#3",
+   "v": "DROP",
+   "why": "hot-drink example not on any readable page found"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#4",
+   "v": "FIX",
+   "new": "A fridge can move heat from cold to hot, but only if work is done to drive that flow.",
+   "src": "hyperphysics-second-law",
+   "quote": "It is not possible for heat to flow from a colder body to a warmer body without any work having been done to accomplish this flow.",
+   "why": "\"energy from the plug\" not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#5",
+   "v": "FIX",
+   "new": "Entropy is linked to how disordered a system is, and an isolated system moves toward higher entropy.",
+   "src": "hyperphysics-second-law",
+   "quote": "For an isolated system, the natural course of events takes the system to a more disordered (higher entropy) state.",
+   "why": "\"spread out\" wording and \"closed system ... never\" not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-second-law",
+   "quote": "It is impossible to extract an amount of heat QH from a hot reservoir and use it all to do work W."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-second-law",
+   "quote": "It is not possible for heat to flow from a colder body to a warmer body without any work having been done to accomplish this flow."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#8",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "Equivalence of Kelvin, Clausius, and Carnot statements."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "The conceptual value of the Carnot cycle is that it establishes the maximum possible efficiency for an engine cycle operating between TH and TC."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-second-law",
+   "quote": "a state variable whose change is defined for a reversible process at T where Q is the heat absorbed."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#11",
+   "v": "FIX",
+   "new": "For an isolated system entropy does not decrease: reversible processes leave it unchanged, and real processes increase it.",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "no real engine processes are reversible and all real physical processes involve some increase in entropy",
+   "why": "ΔS ≥ 0 notation not in page text"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#12",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "statistical concept of entropy as a logarithmic tally of the number of microscopic states corresponding to a given macroscopic (thermodynamic) state."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#13",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "Entropy decreases may occur in small systems over short time-scales."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#14",
+   "v": "SUPPORTED",
+   "src": "physinfo-engines",
+   "quote": "ηideal = 1 − TC TH"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "In order to approach the Carnot efficiency, the processes involved in the heat engine cycle must be reversible and involve no change in entropy."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "the Carnot efficiency sets the limiting value on the fraction of the heat which can be so used."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "The temperatures in the Carnot efficiency expression must be expressed in Kelvins."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "The temperatures in the Carnot efficiency expression must be expressed in Kelvins."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#19",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "entropy = k ln(number of states)"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#20",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "the number of identical microstates S = k log w"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#21",
+   "v": "SUPPORTED",
+   "src": "nist-codata-boltzmann",
+   "quote": "1.380 649 x 10-23 J K-1 Standard uncertainty (exact)"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#22",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "the number of identical microstates"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#24",
+   "v": "DROP",
+   "why": "HyperPhysics only poses the biological-order question; no readable page answers it"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#25",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#26",
+   "v": "FIX",
+   "new": "“Disorder” is only one of several descriptions of entropy.",
+   "src": "hyperphysics-second-law",
+   "quote": "Entropy: a measure of the disorder of a system. Entropy: a measure of the multiplicity of a system.",
+   "why": "\"loose picture\" judgement not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#27",
+   "v": "FIX",
+   "new": "Entropy counts the microscopic states that correspond to a system’s macroscopic state.",
+   "src": "physinfo-entropy",
+   "quote": "statistical concept of entropy as a logarithmic tally of the number of microscopic states corresponding to a given macroscopic (thermodynamic) state.",
+   "why": "crystallisation example not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#28",
+   "v": "DROP",
+   "why": "page says the universe began most ordered but not that its cause is an open question"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#1",
+   "v": "FIX",
+   "new": "An orbit needs a particular circular speed; escape speed is √2 times that circular speed at the same distance.",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "v_circular = sqrt(GM/R) = (7.9053 km/s) * sqrt[(M/M_⊕)/(R/R_eq_⊕)] v_escape = sqrt(2GM/R)",
+   "why": "\"fall that keeps missing the ground\" not on a readable page"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#2",
+   "v": "FIX",
+   "new": "Orbital flight is a combination of altitude and enough horizontal (sideways) speed.",
+   "src": "nasa-grc-orbit",
+   "quote": "Notice that orbital flight is a combination of altitude and horizontal velocity.",
+   "why": "\"falling all the time\" mechanism not on page"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#3",
+   "v": "FRAMING",
+   "why": "thrown-ball thought experiment used as analogy"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#4",
+   "v": "FIX",
+   "new": "Faster still and it goes up and never comes back down, though Earth’s pull never quite vanishes.",
+   "src": "physinfo-gravitation-energy",
+   "quote": "If an object is thrown upward fast enough it will go up and never come down.",
+   "why": "page says gravity can never be escaped completely"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#5",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-energy",
+   "quote": "The minimum speed needed to do this is called the escape velocity."
+  },
+  {
+   "sid": "orbital-and-escape-velocity#6",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-orbit",
+   "quote": "as the height above the planet increases, the velocity needed to maintain an orbit decreases."
+  },
+  {
+   "sid": "orbital-and-escape-velocity#7",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-orbit",
+   "quote": "For a 100-mile-high orbit around the Earth, the orbital velocity is 17,478 mph."
+  },
+  {
+   "sid": "orbital-and-escape-velocity#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-escape-velocity",
+   "quote": "kinetic energy of an object launched from the Earth were equal in magnitude to the potential energy, then in the absence of friction resistance it could escape"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#9",
+   "v": "FIX",
+   "new": "At the same distance it is √2 times the circular speed; for Earth’s surface it is about 11.180 km/s.",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "v_escape = sqrt(2GM/R) = (11.180 km/s)",
+   "why": "value from UNLV page; Moulton scan unreadable"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#10",
+   "v": "SUPPORTED",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "v_circular = sqrt(GM/R)"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#11",
+   "v": "SUPPORTED",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "v_escape = sqrt(2GM/R)"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#12",
+   "v": "DROP",
+   "why": "vis-viva equation: only unreadable source (Moulton book scan); no readable page found"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#13",
+   "v": "SUPPORTED",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "Note also the formulae are for the ideal cases without air drag and other complicating effects."
+  },
+  {
+   "sid": "orbital-and-escape-velocity#14",
+   "v": "FIX",
+   "new": "Real launches need somewhat higher speeds than these formulas give, because of air drag and other effects.",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "With those effects probably somewhat higher velocities are needed than those specified by the formulae.",
+   "why": "gravity losses and rocket equation not on page"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#15",
+   "v": "SUPPORTED",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "v_circular = sqrt(GM/R)"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#16",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-orbit",
+   "quote": "where V is the velocity for a circular orbit"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#17",
+   "v": "FIX",
+   "new": "GM = gravitational parameter of the central body (Earth: 3.986 004 × 10¹⁴ m³/s², JPL DE440) [m³/s²]",
+   "src": "jpl-astrodynamic-parameters",
+   "quote": "Earth 398600.435507",
+   "why": "value read from JPL table; IAU nominal value only in PDF"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#18",
+   "v": "SUPPORTED",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "R is the radius of launch (which is NOT necessarily the radius of the primary)"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#19",
+   "v": "SUPPORTED",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "v_escape = sqrt(2GM/R)"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#20",
+   "v": "SUPPORTED",
+   "src": "unlv-jeffery-orbit-escape",
+   "quote": "the formulae are for the ideal cases without air drag"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#21",
+   "v": "SUPPORTED",
+   "src": "physinfo-gravitation-energy",
+   "quote": "Solving for v gives us the following equation for escape velocity…"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#22",
+   "v": "DROP",
+   "why": "vis-viva equation: only unreadable source (Moulton book scan)"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#23",
+   "v": "DROP",
+   "why": "vis-viva variable: only unreadable source (Moulton book scan)"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#24",
+   "v": "FRAMING",
+   "why": "misconception stated in order to be corrected"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#25",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-mass-weight",
+   "quote": "weightlessness refers to a state of being in free fall in which there is no perceived support."
+  },
+  {
+   "sid": "orbital-and-escape-velocity#26",
+   "v": "FRAMING",
+   "why": "misconception stated in order to be corrected"
+  },
+  {
+   "sid": "orbital-and-escape-velocity#27",
+   "v": "SUPPORTED",
+   "src": "nasa-stargaze-orbits",
+   "quote": "8 km/s to enter low Earth orbit, 11.2 km/s to escape Earth altogether."
+  },
+  {
+   "sid": "bernoulli-and-continuity#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bernoulli",
+   "quote": "In the high velocity flow through the constriction, kinetic energy must increase at the expense of pressure energy."
+  },
+  {
+   "sid": "bernoulli-and-continuity#2",
+   "v": "FIX",
+   "new": "Narrow the opening and the water comes out faster: the same volume must get through a smaller opening each second.",
+   "src": "physinfo-fluid-flow-summary",
+   "quote": "volume continuity (for incompressible fluids) A1v1 = A2v2",
+   "why": "garden-hose example not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bernoulli",
+   "quote": "the lowering of fluid pressure in regions where the flow velocity is increased"
+  },
+  {
+   "sid": "bernoulli-and-continuity#4",
+   "v": "FIX",
+   "new": "Engineers use this to measure flow speed, for example with an aircraft’s pitot-static tube.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "Bernoulli's equation is also used on aircraft to provide a speedometer called a pitot-static tube.",
+   "why": "nozzle and carburettor design not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#5",
+   "v": "SUPPORTED",
+   "src": "physinfo-fluid-flow-summary",
+   "quote": "volume continuity (for incompressible fluids) A1v1 = A2v2"
+  },
+  {
+   "sid": "bernoulli-and-continuity#6",
+   "v": "SUPPORTED",
+   "src": "physinfo-fluid-flow-summary",
+   "quote": "Bernoulli's Equation conservation of energy for fluids energy per volume = energy density P1 + ρgy1 + ½ρv12 = P2 + ρgy2 + ½ρv22"
+  },
+  {
+   "sid": "bernoulli-and-continuity#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bernoulli",
+   "quote": "the lowering of fluid pressure in regions where the flow velocity is increased"
+  },
+  {
+   "sid": "bernoulli-and-continuity#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-venturi",
+   "quote": "you can express the fluid velocity v1 at the inlet of the device in terms of the difference in pressure measured by the manometer"
+  },
+  {
+   "sid": "bernoulli-and-continuity#9",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "the restrictions for this form are that the flow is inviscid, incompressible, steady, without heat addition, and with negligible change in height."
+  },
+  {
+   "sid": "bernoulli-and-continuity#10",
+   "v": "FIX",
+   "new": "Real pipes lose pressure to fluid friction; more accurate models combine Bernoulli’s equation with Poiseuille’s law.",
+   "src": "hyperphysics-bernoulli",
+   "quote": "More accurate modeling can be done by combining the Bernoulli equation with Poiseuille's law.",
+   "why": "head-loss terms and pumps not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#11",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "In a pitot-static tube, we measure the static and total pressure and can then use Bernoulli's equation to compute the velocity."
+  },
+  {
+   "sid": "bernoulli-and-continuity#12",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "bernoulli-and-continuity#13",
+   "v": "FRAMING",
+   "why": "analogy limits, pedagogical"
+  },
+  {
+   "sid": "bernoulli-and-continuity#14",
+   "v": "SUPPORTED",
+   "src": "physinfo-fluid-flow-summary",
+   "quote": "volume continuity (for incompressible fluids) A1v1 = A2v2"
+  },
+  {
+   "sid": "bernoulli-and-continuity#15",
+   "v": "SUPPORTED",
+   "src": "physinfo-fluid-flow-summary",
+   "quote": "mass continuity (for compressible fluids) ρ1A1v1 = ρ2A2v2 volume continuity (for incompressible fluids) A1v1 = A2v2"
+  },
+  {
+   "sid": "bernoulli-and-continuity#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bernoulli",
+   "quote": "For an inlet tube area A1= cm2 (radius r1 =cm), the geometry of flow leads to an effective fluid velocity of v1 =cm/s."
+  },
+  {
+   "sid": "bernoulli-and-continuity#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bernoulli",
+   "quote": "For an inlet tube area A1= cm2 (radius r1 =cm), the geometry of flow leads to an effective fluid velocity of v1 =cm/s."
+  },
+  {
+   "sid": "bernoulli-and-continuity#18",
+   "v": "SUPPORTED",
+   "src": "physinfo-fluid-flow-summary",
+   "quote": "P1 + ρgy1 + ½ρv12 = P2 + ρgy2 + ½ρv22"
+  },
+  {
+   "sid": "bernoulli-and-continuity#19",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "the restrictions for this form are that the flow is inviscid, incompressible, steady, without heat addition"
+  },
+  {
+   "sid": "bernoulli-and-continuity#20",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "The equation states that the static pressure ps in the flow plus the dynamic pressure"
+  },
+  {
+   "sid": "bernoulli-and-continuity#21",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "one half of the density rho (ρ) times the velocity V squared"
+  },
+  {
+   "sid": "bernoulli-and-continuity#22",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "one half of the density rho (ρ) times the velocity V squared"
+  },
+  {
+   "sid": "bernoulli-and-continuity#23",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "add a buoyancy term {density x gravity x height}"
+  },
+  {
+   "sid": "bernoulli-and-continuity#24",
+   "v": "FIX",
+   "new": "h = height [m]",
+   "src": "nasa-grc-bernoulli",
+   "quote": "add a buoyancy term {density x gravity x height}",
+   "why": "\"above a reference level\" not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#25",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "bernoulli-and-continuity#26",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "an assumption was also introduced that restricts this equation to be true only along a single streamline."
+  },
+  {
+   "sid": "bernoulli-and-continuity#27",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "bernoulli-and-continuity#28",
+   "v": "FIX",
+   "new": "Bernoulli compares points on the same streamline; the constant can differ from one streamline to another.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "If you have a flow with many streamlines, the total pressure is a constant along any streamline, but may vary from streamline to streamline.",
+   "why": "air-jet example not on page"
+  },
+  {
+   "sid": "buoyancy-flotation#1",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "The magnitude of the buoyant force on an object is equal to the weight of the fluid it displaces."
+  },
+  {
+   "sid": "buoyancy-flotation#2",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "Buoyancy acts upward for the kind of situations encountered in everyday experience."
+  },
+  {
+   "sid": "buoyancy-flotation#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-buoyancy",
+   "quote": "The buoyant force on a submerged object is equal to the weight of the liquid displaced by the object."
+  },
+  {
+   "sid": "buoyancy-flotation#4",
+   "v": "DROP",
+   "why": "steel-ship example not on any readable page found"
+  },
+  {
+   "sid": "buoyancy-flotation#5",
+   "v": "DROP",
+   "why": "steel-bar example not on any readable page found"
+  },
+  {
+   "sid": "buoyancy-flotation#6",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "The pressure on the bottom of an object is greater than the top (since pressure increases with depth)."
+  },
+  {
+   "sid": "buoyancy-flotation#7",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "B = ρgVdisplaced"
+  },
+  {
+   "sid": "buoyancy-flotation#8",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "ρobject < ρfluid object rises (wholly immersed ) float on surface (partly immersed)"
+  },
+  {
+   "sid": "buoyancy-flotation#9",
+   "v": "SUPPORTED",
+   "src": "schoolphysics-icebergs",
+   "quote": "Volume of submerged part of object/volume of object = density of object/density of fluid"
+  },
+  {
+   "sid": "buoyancy-flotation#10",
+   "v": "DROP",
+   "why": "ship stability (centre of buoyancy, righting torque) not on any readable page found"
+  },
+  {
+   "sid": "buoyancy-flotation#11",
+   "v": "DROP",
+   "why": "submarines, swim bladders and hot-air balloons not on any readable page found"
+  },
+  {
+   "sid": "buoyancy-flotation#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-buoyancy",
+   "quote": "determining the volume and therefore the density of an irregularly shaped object by measuring its mass in air and its effective mass when submerged in water"
+  },
+  {
+   "sid": "buoyancy-flotation#13",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "B = ρgVdisplaced"
+  },
+  {
+   "sid": "buoyancy-flotation#14",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "Buoyancy is caused by differences in pressure acting on opposite sides of an object immersed in a static fluid."
+  },
+  {
+   "sid": "buoyancy-flotation#15",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "As with other forces, the SI unit of buoyancy is the newton [N]."
+  },
+  {
+   "sid": "buoyancy-flotation#16",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "The factors that affect buoyancy are… the density of the fluid the volume of the fluid displaced the local acceleration due to gravity"
+  },
+  {
+   "sid": "buoyancy-flotation#17",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "The factors that affect buoyancy are… the density of the fluid the volume of the fluid displaced the local acceleration due to gravity"
+  },
+  {
+   "sid": "buoyancy-flotation#18",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "The factors that affect buoyancy are… the density of the fluid the volume of the fluid displaced the local acceleration due to gravity"
+  },
+  {
+   "sid": "buoyancy-flotation#19",
+   "v": "SUPPORTED",
+   "src": "schoolphysics-icebergs",
+   "quote": "Volume of submerged part of object/volume of object = density of object/density of fluid"
+  },
+  {
+   "sid": "buoyancy-flotation#20",
+   "v": "SUPPORTED",
+   "src": "schoolphysics-icebergs",
+   "quote": "Therefore if an object is floating the upthrust must equal the weight of the object."
+  },
+  {
+   "sid": "buoyancy-flotation#21",
+   "v": "SUPPORTED",
+   "src": "schoolphysics-icebergs",
+   "quote": "Volume of submerged part of object/volume of object = density of object/density of fluid"
+  },
+  {
+   "sid": "buoyancy-flotation#22",
+   "v": "SUPPORTED",
+   "src": "schoolphysics-icebergs",
+   "quote": "Volume of submerged part of object/volume of object = density of object/density of fluid"
+  },
+  {
+   "sid": "buoyancy-flotation#23",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "buoyancy-flotation#24",
+   "v": "FIX",
+   "new": "Density, not weight alone, decides it: an object denser than the fluid sinks, a less dense one floats.",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "ρobject > ρfluid object sinks",
+   "why": "ship and pebble examples not on page"
+  },
+  {
+   "sid": "buoyancy-flotation#25",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "buoyancy-flotation#26",
+   "v": "SUPPORTED",
+   "src": "physinfo-buoyancy-summary",
+   "quote": "The factors that affect buoyancy are… the density of the fluid the volume of the fluid displaced the local acceleration due to gravity"
+  },
+  {
+   "sid": "heat-engine-efficiency#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-heat-engines",
+   "quote": "uses part of it to do work, but is constrained by the second law of thermodynamics to exhaust part of the energy to a cold reservoir."
+  },
+  {
+   "sid": "heat-engine-efficiency#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-heat-engines",
+   "quote": "Heat engines such as automobile engines operate in a cyclic manner, adding energy in the form of heat in one part of the cycle"
+  },
+  {
+   "sid": "heat-engine-efficiency#3",
+   "v": "FIX",
+   "new": "Some heat must always be exhausted to the cold side; for a car engine, the cold side is the surrounding environment.",
+   "src": "hyperphysics-heat-engines",
+   "quote": "In the case of the automobile engine, the hot reservoir is the burning fuel and the cold reservoir is the environment to which the combustion products are exhausted.",
+   "why": "radiators not on page"
+  },
+  {
+   "sid": "heat-engine-efficiency#4",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "the motive power undoubtedly increases with the difference of temperature between the warm and the cold bodies"
+  },
+  {
+   "sid": "heat-engine-efficiency#5",
+   "v": "SUPPORTED",
+   "src": "physinfo-engines",
+   "quote": "efficiency = work out energy in"
+  },
+  {
+   "sid": "heat-engine-efficiency#6",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "its quantity is fired solely by the temperatures of the bodies between which is effected, finally, the transfer of the caloric"
+  },
+  {
+   "sid": "heat-engine-efficiency#7",
+   "v": "SUPPORTED",
+   "src": "physinfo-engines",
+   "quote": "It occurs so rapidly, however, that there isn't a lot of time for the piston to react and the volume above it is effectively constant."
+  },
+  {
+   "sid": "heat-engine-efficiency#8",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-otto",
+   "quote": "For a real cycle, the shape of the p-V diagram is similar to the ideal, but the area (work) is always less than the ideal value."
+  },
+  {
+   "sid": "heat-engine-efficiency#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-heat-engines",
+   "quote": "The engine takes energy from a hot reservoir and uses part of it to do work"
+  },
+  {
+   "sid": "heat-engine-efficiency#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-heat-engines",
+   "quote": "The engine takes energy from a hot reservoir and uses part of it to do work"
+  },
+  {
+   "sid": "heat-engine-efficiency#11",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-heat-engines",
+   "quote": "constrained by the second law of thermodynamics to exhaust part of the energy to a cold reservoir."
+  },
+  {
+   "sid": "heat-engine-efficiency#12",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-otto",
+   "quote": "At the end of the exhaust stroke, conditions have returned to Stage 1 and the process repeats itself."
+  },
+  {
+   "sid": "heat-engine-efficiency#13",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "Carnot Statement: no engine can be more efficient than a reversible engine"
+  },
+  {
+   "sid": "heat-engine-efficiency#14",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-second-law",
+   "quote": "The second law of thermodynamics is a general principle which places constraints upon the direction of heat transfer and the attainable efficiencies of heat engines."
+  },
+  {
+   "sid": "heat-engine-efficiency#15",
+   "v": "FIX",
+   "new": "Real engines fall well short of it because of friction, mechanical losses, leakage and similar effects.",
+   "src": "hyperphysics-thermal-bottleneck",
+   "quote": "The Carnot cycle sets the ideal efficiency which can be obtained if there is no friction, mechanical losses, leakage, etc., but real machine efficiencies are much less.",
+   "why": "finite-rate heat transfer, combustion and exhaust losses not on page"
+  },
+  {
+   "sid": "heat-engine-efficiency#16",
+   "v": "DROP",
+   "why": "brake-power efficiency measurement not on any readable page found"
+  },
+  {
+   "sid": "heat-engine-efficiency#17",
+   "v": "SUPPORTED",
+   "src": "physinfo-engines",
+   "quote": "efficiency = work out energy in"
+  },
+  {
+   "sid": "heat-engine-efficiency#18",
+   "v": "SUPPORTED",
+   "src": "physinfo-engines",
+   "quote": "efficiency = work out energy in"
+  },
+  {
+   "sid": "heat-engine-efficiency#19",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-otto",
+   "quote": "The area enclosed by the cycle on a p-V diagram is proportional to the work produced by the cycle."
+  },
+  {
+   "sid": "heat-engine-efficiency#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-heat-engines",
+   "quote": "The engine takes energy from a hot reservoir and uses part of it to do work"
+  },
+  {
+   "sid": "heat-engine-efficiency#21",
+   "v": "SUPPORTED",
+   "src": "physinfo-engines",
+   "quote": "ηideal = 1 − TC TH"
+  },
+  {
+   "sid": "heat-engine-efficiency#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "In order to approach the Carnot efficiency, the processes involved in the heat engine cycle must be reversible and involve no change in entropy."
+  },
+  {
+   "sid": "heat-engine-efficiency#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "The temperatures in the Carnot efficiency expression must be expressed in Kelvins."
+  },
+  {
+   "sid": "heat-engine-efficiency#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "The temperatures in the Carnot efficiency expression must be expressed in Kelvins."
+  },
+  {
+   "sid": "heat-engine-efficiency#25",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "heat-engine-efficiency#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-thermal-bottleneck",
+   "quote": "The Carnot cycle sets the ideal efficiency which can be obtained if there is no friction, mechanical losses, leakage, etc."
+  },
+  {
+   "sid": "heat-engine-efficiency#27",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "heat-engine-efficiency#28",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-carnot-cycle",
+   "quote": "The temperatures in the Carnot efficiency expression must be expressed in Kelvins."
+  },
+  {
+   "sid": "heat-engine-efficiency#29",
+   "v": "SUPPORTED",
+   "src": "physinfo-entropy",
+   "quote": "its quantity is fired solely by the temperatures of the bodies between which is effected, finally, the transfer of the caloric"
+  },
+  {
+   "sid": "heat-engine-efficiency#30",
+   "v": "FIX",
+   "new": "Rankine described his steam-engine cycle in 1859.",
+   "src": "physinfo-engines",
+   "quote": "Rankine Cycle William Rankine (1820–1872) Scotland, described in 1859",
+   "why": "efficiency formula (τ₁ − τ₂)/τ₁ only in unreadable manual scan"
+  }
+ ]
+}

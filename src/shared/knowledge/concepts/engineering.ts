@@ -17,31 +17,31 @@ export const CONCEPTS: Concept[] = [
     aliases: ['V = IR', 'Ohm’s law', 'resistance calculation'],
     discipline: 'engineering',
     taxonomy: CIRCUIT_TAX,
-    summary: 'For an ohmic component, voltage equals current times resistance — the first tool for sizing any circuit.',
+    summary: 'For an ohmic component, voltage equals current times resistance — a simple, useful tool for analysing circuits.',
     levels: {
       foundational: {
         body: [
           'Voltage (the electrical “push”, in volts) drives current (the flow of charge, in amperes) through a component. Resistance (in ohms) is how strongly the component opposes that flow.',
-          'Ohm’s law links them: voltage = current × resistance. A torch bulb connected to a stronger battery glows brighter because more current flows through the same resistance.',
+          'Ohm’s law links them: voltage = current × resistance. A lamp connected to a higher-voltage battery draws more current through the same resistance, so it dissipates more power.',
         ],
       },
       intermediate: {
         body: [
-          'Engineers use V = IR three ways: to find the current a load will draw, to choose a resistor that limits current (for example to protect an LED), and to find the voltage dropped across a part.',
-          'Example arithmetic: 12 V across 4 Ω gives 3 A. Components that obey this straight-line relation are called ohmic; those that do not — such as diodes — are nonohmic.',
+          'Knowing any two of voltage, current and resistance, engineers use Ohm\'s law to find the third: the current a load draws, the resistance needed, or the voltage across a part.',
+          'Example arithmetic: 18 V across 3 Ω gives 6 A. Components that obey this straight-line relation are called ohmic; those whose resistance changes with voltage or current are nonlinear.',
         ],
         steps: ['Identify the two known quantities.', 'Rearrange: I = V/R, R = V/I, or V = IR.', 'Check units: volts, amperes, ohms.'],
       },
       advanced: {
         body: [
-          'Ohm’s law is empirical, not fundamental: resistance of real conductors changes with temperature, and many devices (diodes, transistors, gas discharges) have curved current–voltage characteristics. For those, engineers linearise around an operating point using the small-signal resistance dV/dI.',
-          'Resistance is measured with an ohmmeter (which drives a known current) or, for low values, a four-wire (Kelvin) measurement that excludes lead resistance.',
+          'Ohm\'s law has limits: the resistance of most metals changes with temperature, and some parts, such as lamp filaments and ionised gases, have nonlinear current–voltage curves.',
+          'Resistance is measured with an ohmmeter, which uses an internal battery to drive current through it, or, for low values, a four-wire (Kelvin) measurement that avoids errors from wire resistance.',
         ],
       },
     },
     analogy: {
       text: 'Water pressure pushes water through a narrow pipe; a narrower pipe (more resistance) lets less water through at the same pressure.',
-      limits: 'Water flow in pipes is not linear in pressure once flow turns turbulent, and electric charge does not “fill up” a wire the way water fills a pipe.',
+      limits: 'For water the relationship between pressure, flow and resistance is more complex than Ohm\'s law is for electric current.',
     },
     equations: [
       {
@@ -52,28 +52,29 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'I', meaning: 'current through it', unit: 'A' },
           { symbol: 'R', meaning: 'resistance', unit: 'Ω' },
         ],
-        validity: 'Ohmic components at constant temperature; not diodes, transistors or other nonlinear devices.',
+        validity: 'Conductors at a given temperature whose resistance stays constant; not nonlinear devices.',
       },
     ],
     misconceptions: [
-      { claim: 'Ohm’s law applies to every electrical component.', correction: 'Only to ohmic ones. A diode’s current rises exponentially with voltage, so it has no single resistance.' },
+      { claim: 'Ohm’s law applies to every electrical component.', correction: 'Only to ohmic ones. A diode\'s current and voltage follow an exponential relationship, so it does not behave like a resistor.' },
       { claim: 'A battery supplies a fixed current.', correction: 'A battery supplies a (roughly) fixed voltage; the current depends on the resistance connected to it.' },
     ],
-    history: [{ text: 'Georg Ohm published his mathematical treatment of the galvanic circuit in 1827.', source: 'ohm-1827' }],
+    history: [{ text: 'Georg Ohm published his mathematical treatment of the galvanic circuit in 1827.', source: 'mactutor-ohm-biography' }],
     prerequisites: [],
     related: ['kirchhoff-circuit-laws', 'series-parallel-resistors', 'electrical-power-dissipation', 'current-voltage-resistance'],
     simulations: ['circuit-builder'],
     views: [CIRCUITS_VIEW],
     terms: ['ohmic-device', 'load-resistance'],
-    sources: ['ohm-1827', 'hyperphysics-ohm', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits'],
+    sources: ['ohm-1827', 'hyperphysics-ohm', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits', 'kuphaldt-lec-dc-ch2-ohms-law',
+      'kuphaldt-lec-dc-ch5-series-parallel', 'kuphaldt-lec-dc-ch8-dc-metering', 'kuphaldt-lec-semi-ch3-diodes',
+      'hyperphysics-water-analogy', 'mactutor-ohm-biography', 'physics-info-batteries-in-circuits'],
     crossField: [
       {
         discipline: 'physics',
         concept: 'current-voltage-resistance',
         text: [
-          'The physics page explains what current, voltage and resistance are and treats Ohm’s law as a property of materials: a material is called ohmic when the ratio V/I stays constant over a wide range of voltages. It asks why charge flows and when the straight-line relation holds.',
-          'Here the same relation is a design rule. In circuit courses such as MIT’s 6.002 the resistor is one of a few ideal lumped elements — resistor V = IR, voltage source V = V₀, current source I = I₀ — and current is counted positive flowing into an element’s + terminal, so the power v·i it consumes comes out positive (6.002 calls this the associated variables discipline).',
-          'Engineers also allow for parts that are not ideal: a real battery has internal resistance, so its terminal voltage drops as it delivers current, and resistors are made to a stated tolerance, marked on colour-coded resistors as 5 % (gold band) or 10 % (silver).',
+          'Treated as a property of materials, a material is called ohmic when the ratio of voltage to current stays constant over a wide range of voltages. At the microscopic level, Ohm\'s law rests on the drift velocity of charges being proportional to the electric field in the conductor. Here the same relation is a design rule.',
+          'Engineers also allow for parts that are not ideal: a real battery has internal resistance, so its terminal voltage under load is less than its emf.',
         ],
       },
     ],
@@ -85,11 +86,11 @@ export const CONCEPTS: Concept[] = [
     aliases: ['Kirchhoff’s rules', 'junction rule', 'loop rule', 'KCL', 'KVL'],
     discipline: 'engineering',
     taxonomy: CIRCUIT_TAX,
-    summary: 'Current into a junction equals current out; voltages around any closed loop sum to zero. Together they solve any circuit.',
+    summary: 'Current into a junction equals current out; voltages around any closed loop sum to zero. Together they let you find the currents in any DC circuit.',
     levels: {
       foundational: {
         body: [
-          'Two simple rules let you work out any circuit. First: at a junction where wires meet, all the current flowing in must flow out — charge is not lost or created. Second: going round any closed loop, the voltage gains (from batteries) equal the voltage drops (across parts).',
+          'Two simple rules let you work out the currents in any DC circuit. First: at a junction where wires meet, all the current flowing in must flow out — charge is not lost or created. Second: going round any closed loop, the voltage gains (from batteries) equal the voltage drops (across parts).',
           'Like cars at a road junction: every car that arrives must leave by some road.',
         ],
       },
@@ -107,7 +108,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Nodal analysis — writing the current law at every node in terms of node voltages — gives a linear system G·v = i (conductance matrix G) that circuit simulators solve directly. The laws assume lumped elements: they break down when the circuit is comparable in size to the wavelength of the signals, or when changing magnetic flux threads a loop (then the loop integral of E is not zero).',
+          'The loop law fails when changing magnetic flux threads a loop: then the loop integral of E equals minus the rate of change of flux, not zero.',
         ],
       },
     },
@@ -116,32 +117,32 @@ export const CONCEPTS: Concept[] = [
         name: 'Junction (current) law',
         expr: 'Σ I_in = Σ I_out',
         variables: [{ symbol: 'I', meaning: 'branch currents at one junction', unit: 'A' }],
-        validity: 'Steady or slowly varying currents; no charge accumulates at the node.',
+        validity: 'Steady currents; no charge accumulates at the node.',
       },
       {
         name: 'Loop (voltage) law',
         expr: 'Σ ΔV = 0 around any closed loop',
         variables: [{ symbol: 'ΔV', meaning: 'potential change across each element in the loop', unit: 'V' }],
-        validity: 'Lumped circuits; no significant changing magnetic flux through the loop.',
+        validity: 'No significant changing magnetic flux through the loop.',
       },
     ],
     misconceptions: [
-      { claim: 'Current gets used up as it passes through a bulb.', correction: 'The same current leaves a bulb as enters it (junction rule); it is energy that is transferred, not charge.' },
+      { claim: 'Current gets used up as it passes through a bulb.', correction: 'Charge is not used up: in a steady circuit as much current flows back into the battery as flows out; what the circuit uses is energy.' },
     ],
-    history: [{ text: 'Gustav Kirchhoff stated the junction and loop laws in 1845.', source: 'kirchhoff-1845' }],
+    history: [{ text: 'Gustav Kirchhoff stated the junction and loop laws in 1845.', source: 'utexas-fitzpatrick-kirchhoff' }],
     prerequisites: ['ohms-law-engineering'],
     related: ['series-parallel-resistors', 'voltage-divider', 'kirchhoffs-circuit-rules'],
     simulations: ['circuit-builder'],
     views: [CIRCUITS_VIEW],
     terms: ['circuit-node', 'circuit-loop', 'nodal-analysis'],
-    sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits'],
+    sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits', 'hyperphysics-ohm',
+      'utexas-fitzpatrick-kirchhoff', 'utexas-fitzpatrick-induction', 'utexas-fitzpatrick-circuits'],
     crossField: [
       {
         discipline: 'physics',
         concept: 'kirchhoffs-circuit-rules',
         text: [
           'The physics page derives the two rules from conservation. The junction rule holds because otherwise charge would build up at the junction; the loop rule holds because the electrostatic force is conservative, so no net work is done carrying a charge round a closed loop. It then uses them to explain series and parallel circuits.',
-          'MIT’s 6.002 course shows how engineering inherits these laws: under the lumped matter discipline — no changing magnetic flux outside the elements and no net charge building up inside them — Maxwell’s equations reduce to the algebraic KVL and KCL. Engineers then organise the work with the node method: choose a ground node, take the other node voltages as unknowns, write KCL at every node except ground, and solve the resulting linear system.',
         ],
       },
     ],
@@ -158,20 +159,20 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'In a series circuit, parts are connected one after another with no branches, so the same current passes through each. A break anywhere opens the only path, and an open circuit carries no current.',
-          'In a parallel circuit, each part is connected across the same two points, so each has the same voltage across it. Loads such as lamps and heaters are generally connected in parallel across the power supply.',
+          'In a parallel circuit, each part is connected across the same two points, so each has the same voltage across it. Loads such as household lamps are connected in parallel across the power wiring.',
         ],
       },
       intermediate: {
         body: [
-          'Series: because charge is conserved, the current is the same in each resistor; the voltage drops add up to the supply voltage, and the equivalent resistance is the sum R₁ + R₂ + … If one resistance is much larger than the others, it sets most of the total.',
-          'Parallel: the voltage across each branch is the same, the supply current divides among the branches, and the equivalent resistance follows from 1/R = 1/R₁ + 1/R₂ + …. Every branch adds a term, so an extra branch lowers the total. If one branch has a much smaller resistance than the rest, almost all the current takes it — which is why a short circuit draws nearly all the current.',
-          'Circuit engineers often work with conductance G = 1/R. In parallel, conductances simply add: G = G₁ + G₂ + …',
+          'Series: with only one path, the current is the same in each resistor; the voltage drops add up to the supply voltage, and the equivalent resistance is the sum R₁ + R₂ + …',
+          'Parallel: the voltage across each branch is the same, the supply current divides among the branches, and the equivalent resistance follows from 1/R = 1/R₁ + 1/R₂ + …. Every branch adds a term, so an extra branch lowers the total. A branch with zero resistance — a short circuit — would in theory draw unlimited current from the source.',
+          'Conductance, G = 1/R, measures how easily current flows through a part. In parallel, conductances simply add: G = G₁ + G₂ + …',
         ],
       },
       advanced: {
         body: [
           'Real networks are reduced step by step, replacing series and parallel groups by their equivalents. A network that is not made only of such groups, such as a bridge, is solved with Kirchhoff’s laws or the node method.',
-          'Sources and meters have resistance of their own. A real battery has internal resistance, so its terminal voltage falls as it delivers current; an ideal ammeter would have zero resistance and an ideal voltmeter infinite resistance. When these resistances are not negligible, they must be included in the network.',
+          'Real power sources have resistance of their own. An ideal ammeter would have zero resistance and an ideal voltmeter infinite resistance. When these resistances are not negligible, they must be included in the network.',
         ],
       },
     },
@@ -196,7 +197,9 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [CIRCUITS_VIEW],
     terms: ['equivalent-resistance'],
-    sources: ['mit-802-ch7-dc-circuits', 'mit-6002-l2-kvl-kcl'],
+    sources: ['mit-802-ch7-dc-circuits', 'mit-6002-l2-kvl-kcl', 'kuphaldt-lec-dc-ch5-series-parallel',
+      'kuphaldt-lec-dc-ch7-series-parallel-combination', 'kuphaldt-lec-dc-ch8-dc-metering',
+      'kuphaldt-lec-dc-ch10-network-analysis'],
     keywords: ['series', 'parallel', 'resistor network', 'equivalent'],
   },
   {
@@ -205,7 +208,7 @@ export const CONCEPTS: Concept[] = [
     aliases: ['potential divider'],
     discipline: 'engineering',
     taxonomy: CIRCUIT_TAX,
-    summary: 'Two resistors in series split a voltage in proportion to their resistances — the basis of sensors and level shifting.',
+    summary: 'Two resistors in series split a voltage in proportion to their resistances — widely used in electric meter circuits.',
     levels: {
       foundational: {
         body: [
@@ -221,8 +224,8 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'The formula assumes nothing draws current from the output. A load R_L connected across R₂ is in parallel with it, so the output is set by R₂ and R_L in parallel. A load smaller than R₂ pulls the output down and makes the supply deliver more current and power.',
-          'Circuit analysis makes this precise. If a current I is fed into the output node, the node voltage is e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂). Seen from its output, the divider therefore behaves like a source of V·R₂/(R₁ + R₂) behind a resistance R₁R₂/(R₁ + R₂) — its Thévenin equivalent — and that internal resistance is why loading lowers the output.',
+          'The basic formula gives the open-circuit output, with no load connected. A load R_L connected across R₂ is in parallel with it, so the output is set by R₂ and R_L in parallel. A load smaller than R₂ pulls the output down and makes the supply deliver more current and power.',
+          'Circuit analysis makes this precise. Seen from its output, the divider can be replaced by a single voltage source in series with one resistance — its Thévenin equivalent.',
         ],
       },
     },
@@ -243,7 +246,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [CIRCUITS_VIEW],
     terms: [],
-    sources: ['mit-802-ch7-dc-circuits', 'hyperphysics-voltage-divider', 'mit-6002-l3-thevenin'],
+    sources: ['mit-802-ch7-dc-circuits', 'hyperphysics-voltage-divider', 'mit-6002-l3-thevenin',
+      'kuphaldt-lec-dc-ch6-divider-circuits', 'kuphaldt-lec-dc-ch8-dc-metering', 'kuphaldt-lec-dc-ch10-network-analysis'],
     keywords: ['divider', 'potentiometer', 'sensor', 'reference voltage'],
   },
   {
@@ -256,19 +260,19 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Power is how fast energy is transferred, measured in watts. For an electrical device it equals voltage × current. A kettle draws a large current to deliver a lot of power as heat.',
-          'Every wire and resistor turns some electrical energy into heat. That is useful in a toaster, and wasteful in a power line.',
+          'Power is how fast energy is transferred, measured in watts. For an electrical device it equals voltage × current.',
+          'Every resistor turns some electrical energy into heat as current overcomes its resistance. In power lines that heating is a loss: about 5% of U.S. electricity is lost in transmission and distribution.',
         ],
       },
       intermediate: {
         body: [
-          'P = IV holds for any device. For a resistor, substituting Ohm’s law gives P = I²R = V²/R. Because heating grows with the square of current, doubling the current through the same resistance quadruples the heat.',
+          'P = IV gives the instantaneous power in both DC and AC circuits. For a resistor, substituting Ohm’s law gives P = I²R = V²/R. Because heating grows with the square of current, doubling the current through the same resistance quadruples the heat.',
           'This is why electricity is transmitted at high voltage: for the same power, a higher voltage needs a lower current, and the I²R loss in the lines falls.',
         ],
       },
       advanced: {
         body: [
-          'Components carry a power rating; exceeding it raises temperature until the part fails, so designs include a margin and heat-sinking. For AC, the formulas use root-mean-square values, and with reactive loads the average power is I_rms·V_rms·cos φ.',
+          'Components carry a power rating; a part run beyond it overheats and can be damaged or fail. For AC, the formulas use root-mean-square values, and with reactive loads the average power is I_rms·V_rms·cos φ.',
         ],
       },
     },
@@ -290,7 +294,7 @@ export const CONCEPTS: Concept[] = [
       },
     ],
     misconceptions: [
-      { claim: 'A higher-resistance bulb always glows brighter.', correction: 'It depends on the circuit. In parallel at fixed voltage, P = V²/R, so the lower-resistance bulb is brighter; in series, P = I²R favours the higher resistance.' },
+      { claim: 'A higher-resistance bulb always glows brighter.', correction: 'It depends on the circuit. Applying Ohm\'s law and the power relationship to each circuit explains which bulb is brighter in parallel and which in series.' },
     ],
     prerequisites: ['ohms-law-engineering'],
     related: ['series-parallel-resistors'],
@@ -300,7 +304,8 @@ export const CONCEPTS: Concept[] = [
       { label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' },
     ],
     terms: ['power-rating'],
-    sources: ['eia-td-losses'],
+    sources: ['eia-td-losses', 'hyperphysics-electric-power', 'hyperphysics-ac-power', 'hyperphysics-bulbs-series-parallel',
+      'physics-info-electric-power', 'kuphaldt-lec-dc-ch2-ohms-law'],
     keywords: ['watt', 'heat', 'transmission loss', 'power'],
   },
   {
@@ -320,13 +325,12 @@ export const CONCEPTS: Concept[] = [
       intermediate: {
         body: [
           'As the capacitor charges, the voltage across it (q/C) rises and less of the supply voltage is left across the resistor, so the current — and the rate of charging — falls. The charge approaches its final value Q = C·V exponentially.',
-          'The time constant τ = RC sets the pace and is measured in seconds. After one τ the capacitor voltage has reached 1 − e⁻¹ ≈ 0.632 of its final value; in each τ the charging current falls by a factor e⁻¹ ≈ 0.368, and so does the voltage of a discharging capacitor. Larger R or larger C means slower charging.',
+          'The time constant τ = RC sets the pace and is measured in seconds. After one τ the charge has reached about 63 % of its final value, and the charging current has fallen to 37 % of its starting value. Larger R or larger C means slower charging.',
         ],
       },
       advanced: {
         body: [
-          'In circuit analysis the capacitor is an ideal lumped element with q = C·v and i = C·dv/dt. It stores energy ½C·v², so its voltage carries a memory of what happened before. Applying the node method to a source v_I driving R and C in series gives RC·dv_C/dt + v_C = v_I.',
-          'For a step input V_I and a starting voltage V₀, the solution is v_C = V_I + (V₀ − V_I)·e^(−t/RC), which covers both charging and discharging. This is why digital circuits have delays: the gate of a MOSFET behaves as a capacitor, so a logic signal driven through a resistance rises and falls along these exponentials instead of switching instantly.',
+          'A capacitor holds charge q = C·v, and the current is the rate at which that charge changes, i = dq/dt. It stores energy ½C·v², so its voltage carries a memory of what happened before. Kirchhoff’s loop rule for a source V driving R and C in series gives V = R·dq/dt + q/C.',
         ],
       },
     },
@@ -342,7 +346,7 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'R', meaning: 'series resistance', unit: 'Ω' },
           { symbol: 'C', meaning: 'capacitance', unit: 'F' },
         ],
-        validity: 'Ideal capacitor and resistor, constant supply voltage.',
+        validity: 'Constant battery voltage; capacitor uncharged when the switch closes.',
       },
       {
         name: 'Discharging',
@@ -358,14 +362,15 @@ export const CONCEPTS: Concept[] = [
     simulations: ['rc-capacitor'],
     views: [CIRCUITS_VIEW],
     terms: ['time-constant', 'capacitance-term'],
-    sources: ['mit-802-ch7-dc-circuits', 'mit-6002-l12-rc'],
+    sources: ['mit-802-ch7-dc-circuits', 'mit-6002-l12-rc', 'utexas-fitzpatrick-rc-circuit', 'hyperphysics-capacitor-charging',
+      'hyperphysics-capacitor-discharge', 'physics-info-rc-circuits'],
     crossField: [
       {
         discipline: 'physics',
         concept: 'rc-circuit-time-constant',
         text: [
-          'The physics page starts from what a capacitor is — charge stored on two plates, so much charge per volt — and derives the exponential charging and discharging from Kirchhoff’s loop rule. Its interest is the exponential itself: τ = RC has units of seconds, and each τ shrinks the discharge by the same factor e⁻¹ ≈ 0.368.',
-          'This page uses the same first-order equation, RC·dv/dt + v = v_I, as a working tool. Engineers usually reach it with the node method, solve it once in the general form v_C = V_I + (V₀ − V_I)·e^(−t/RC), and read τ as the delay a circuit introduces — for example, why a logic gate cannot switch instantly when its input behaves like a capacitor.',
+          'The physics page starts from what a capacitor is — charge stored on two plates, so much charge per volt — and derives the exponential charging and discharging from Kirchhoff’s loop rule. τ = RC sets the time scale: after one τ the charging current has fallen to 37 % of its starting value.',
+          'This page uses the same first-order differential equation as a working tool.',
         ],
       },
     ],
@@ -381,8 +386,8 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Put your thumb over the end of a garden hose and the water shoots out faster: the same amount of water must get through a smaller opening each second.',
-          'Bernoulli’s idea adds that, in smooth flow, where a fluid moves faster its pressure is lower. Engineers use this to measure flow speed and to design nozzles and carburettors.',
+          'Narrow the opening and the water comes out faster: the same volume must get through a smaller opening each second.',
+          'Bernoulli’s idea adds that, in smooth flow, where a fluid moves faster its pressure is lower. Engineers use this to measure flow speed, for example with an aircraft’s pitot-static tube.',
         ],
       },
       intermediate: {
@@ -393,7 +398,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Bernoulli’s equation is an energy balance per unit volume and holds only under restrictive assumptions: steady flow, incompressible fluid (flow speed well below the speed of sound for gases), no viscous losses, no heat or work added, and along one streamline. Real pipes lose pressure to friction; engineers add head-loss terms (and pumps add head). In terms of measurement, a Pitot tube reads total pressure p_t = p_s + ½ρV², so the difference from static pressure gives the speed.',
+          'Bernoulli’s equation is an energy balance per unit volume and holds only under restrictive assumptions: steady flow, incompressible fluid (flow speed well below the speed of sound for gases), no viscous losses, no heat or work added, and along one streamline. Real pipes lose pressure to fluid friction; more accurate models combine Bernoulli’s equation with Poiseuille’s law. In terms of measurement, a Pitot tube reads total pressure p_t = p_s + ½ρV², so the difference from static pressure gives the speed.',
         ],
       },
     },
@@ -419,21 +424,21 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'ρ', meaning: 'fluid density', unit: 'kg/m³' },
           { symbol: 'v', meaning: 'flow speed', unit: 'm/s' },
           { symbol: 'g', meaning: 'gravitational acceleration', unit: 'm/s²' },
-          { symbol: 'h', meaning: 'height above a reference level', unit: 'm' },
+          { symbol: 'h', meaning: 'height', unit: 'm' },
         ],
         validity: 'Steady, incompressible, inviscid flow along a streamline with no heat or work added.',
       },
     ],
     misconceptions: [
       { claim: 'Bernoulli’s equation holds everywhere in any flow.', correction: 'It holds along a streamline in steady, incompressible, frictionless flow; viscous, turbulent or compressible flows need corrections.' },
-      { claim: 'Fast-moving fluid always has low pressure, so it pulls things in.', correction: 'Pressure is lower relative to slower parts of the same streamline; a jet of air blown into still room air is not at lower pressure than the room.' },
+      { claim: 'Fast-moving fluid always has low pressure, so it pulls things in.', correction: 'Bernoulli compares points on the same streamline; the constant can differ from one streamline to another.' },
     ],
     prerequisites: [],
     related: ['buoyancy-flotation'],
     simulations: ['bernoulli'],
     views: [],
     terms: ['dynamic-pressure', 'streamline', 'volume-flow-rate'],
-    sources: ['nasa-grc-bernoulli'],
+    sources: ['nasa-grc-bernoulli', 'physinfo-fluid-flow-summary', 'hyperphysics-bernoulli', 'hyperphysics-venturi'],
     keywords: ['fluid', 'pipe', 'Venturi', 'Pitot', 'pressure', 'flow rate'],
   },
   {
@@ -447,7 +452,6 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Water pushes up on anything placed in it. That upward push, called buoyancy, equals the weight of the water the object moves out of the way.',
-          'A steel ship floats because its hollow hull displaces a lot of water, so its average density (steel plus the air inside) is less than water’s. A solid steel bar of the same weight sinks.',
         ],
       },
       intermediate: {
@@ -458,7 +462,6 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Naval architects must also ensure stability: the centre of buoyancy (centroid of the displaced volume) shifts as the hull tilts, and the ship rights itself when the resulting torque opposes the tilt. Submarines and fish change average density with ballast tanks or swim bladders; hot-air balloons apply the same principle in air.',
           'Density of an irregular object can be measured by weighing it in air and submerged: the apparent loss of weight equals the buoyant force.',
         ],
       },
@@ -486,7 +489,7 @@ export const CONCEPTS: Concept[] = [
       },
     ],
     misconceptions: [
-      { claim: 'Heavy things sink and light things float.', correction: 'Average density, not weight, decides it: a large ship floats and a small pebble sinks.' },
+      { claim: 'Heavy things sink and light things float.', correction: 'Density, not weight alone, decides it: an object denser than the fluid sinks, a less dense one floats.' },
       { claim: 'Buoyancy depends on how deep the object is.', correction: 'For a fully submerged object in an incompressible fluid, the buoyant force does not change with depth; it depends on displaced volume.' },
     ],
     prerequisites: [],
@@ -494,7 +497,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['bernoulli'],
     views: [],
     terms: ['buoyant-force', 'average-density'],
-    sources: ['archimedes-heath'],
+    sources: ['archimedes-heath', 'physinfo-buoyancy-summary', 'hyperphysics-buoyancy', 'schoolphysics-icebergs'],
     keywords: ['float', 'sink', 'ship', 'density', 'upthrust', 'Archimedes'],
   },
   {
@@ -507,7 +510,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A heat engine — a car engine, a steam turbine, a jet engine — uses heat flowing from something hot to something cold to do useful work. Some heat must always be thrown away to the cold side, which is why car engines need radiators.',
+          'A heat engine — a car engine, a steam turbine, a jet engine — uses heat flowing from something hot to something cold to do useful work. Some heat must always be exhausted to the cold side; for a car engine, the cold side is the surrounding environment.',
           'The hotter the hot side compared with the cold side, the larger the share of heat that can become work.',
         ],
       },
@@ -520,7 +523,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Carnot’s principle: no engine working between two reservoirs at fixed temperatures can be more efficient than a reversible engine, whose efficiency is 1 − T_c/T_h with temperatures in kelvin. It follows from the second law of thermodynamics. Real engines fall short because of friction, finite-rate heat transfer, and combustion and exhaust losses. Efficiency is measured as shaft (brake) power divided by the fuel’s rate of heat release.',
+          'Carnot’s principle: no engine working between two reservoirs at fixed temperatures can be more efficient than a reversible engine, whose efficiency is 1 − T_c/T_h with temperatures in kelvin. It follows from the second law of thermodynamics. Real engines fall well short of it because of friction, mechanical losses, leakage and similar effects.',
         ],
       },
     },
@@ -549,15 +552,16 @@ export const CONCEPTS: Concept[] = [
       { claim: 'The Carnot formula works with temperatures in °C.', correction: 'It requires absolute temperatures in kelvin.' },
     ],
     history: [
-      { text: 'Carnot argued in 1824 that the motive power of heat is fixed only by the temperatures of the bodies between which it is transferred.', source: 'carnot-1824' },
-      { text: 'Rankine wrote the efficiency as (τ₁ − τ₂)/τ₁ in his 1859 steam-engine manual.', source: 'rankine-1859' },
+      { text: 'Carnot argued in 1824 that the motive power of heat is fixed only by the temperatures of the bodies between which it is transferred.', source: 'physinfo-entropy' },
+      { text: 'Rankine described his steam-engine cycle in 1859.', source: 'physinfo-engines' },
     ],
     prerequisites: [],
     related: ['second-law-of-thermodynamics', 'ideal-gas-law'],
     simulations: ['ideal-gas'],
     views: [{ label: 'Heat engines (Carnot, Otto)', route: '#/engineering/machines?tab=engines' }],
     terms: ['thermal-efficiency', 'heat-reservoir'],
-    sources: ['carnot-1824', 'rankine-1859', 'nasa-grc-otto'],
+    sources: ['carnot-1824', 'rankine-1859', 'nasa-grc-otto', 'hyperphysics-heat-engines', 'hyperphysics-thermal-bottleneck',
+      'hyperphysics-carnot-cycle', 'physinfo-engines', 'physinfo-entropy', 'hyperphysics-second-law'],
     keywords: ['engine', 'Carnot', 'Otto', 'thermodynamics', 'efficiency', 'second law'],
   },
   {
@@ -566,12 +570,11 @@ export const CONCEPTS: Concept[] = [
     aliases: ['AND gate', 'OR gate', 'NOT gate', 'NAND gate', 'XOR gate', 'digital logic'],
     discipline: 'engineering',
     taxonomy: ['engineering', 'computing', 'digital-logic'],
-    summary: 'Small circuits that compute AND, OR, NOT and their combinations on 1/0 signals — the building blocks of every computer.',
+    summary: 'Small circuits that compute AND, OR, NOT and their combinations on 1/0 signals; together they can implement any logic function.',
     levels: {
       foundational: {
         body: [
           'A logic gate is a tiny electronic circuit that takes on/off signals (1 or 0) and produces an on/off answer. An AND gate outputs 1 only if both inputs are 1; an OR gate outputs 1 if either is; a NOT gate flips its input.',
-          'Example: a car’s seat-belt warning — “ignition on AND belt NOT fastened” — is a two-gate circuit.',
         ],
       },
       intermediate: {
@@ -582,13 +585,13 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'In hardware a gate is a few transistors acting as switches. Real gates take a finite time to switch (propagation delay), which limits clock speed, and they recognise a range of voltages as 0 or 1, giving noise margins. Circuit designers minimise gate count with Boolean identities and Karnaugh maps, and verify timing across the slowest path.',
+          'In hardware a gate is a few transistors acting as switches. Real gates take a finite time to produce a valid output (propagation delay), and they accept a range of voltages as 0 or 1, leaving noise margins. Designers simplify gate circuits with Boolean identities, and bound a circuit\'s delay by its slowest input-to-output path.',
         ],
       },
     },
     analogy: {
       text: 'Two light switches wired in series to one bulb make an AND gate; wired in parallel, an OR gate.',
-      limits: 'Mechanical switches are operated by hand; electronic gates are switched by other gates’ outputs, billions of times a second, and their output is regenerated to a clean level.',
+      limits: 'A hand-operated switch just opens or closes; an electronic gate must accept slightly noisy inputs yet produce clean output levels.',
     },
     equations: [
       {
@@ -604,7 +607,7 @@ export const CONCEPTS: Concept[] = [
     misconceptions: [
       { claim: 'XOR and OR are the same.', correction: 'OR gives 1 when both inputs are 1; XOR gives 0 in that case.' },
     ],
-    history: [{ text: 'Shannon (1938) showed that relay switching circuits can be analysed with Boolean algebra.', source: 'shannon-1938' }],
+    history: [{ text: 'Shannon (1938) showed that relay switching circuits can be analysed with Boolean algebra.', source: 'kuphaldt-lec-digital-ch7-boolean-algebra' }],
     prerequisites: ['boolean-algebra'],
     related: ['transistor-switch'],
     simulations: [],
@@ -614,7 +617,9 @@ export const CONCEPTS: Concept[] = [
       { label: 'Stored-program computer', route: '#/engineering/architecture' },
     ],
     terms: ['truth-table', 'half-adder', 'propagation-delay'],
-    sources: ['shannon-1938', 'boole-1854'],
+    sources: ['shannon-1938', 'boole-1854', 'mit-6004-combinational-logic', 'mit-6004-digital-abstraction',
+      'kuphaldt-lec-digital-ch7-boolean-algebra', 'kuphaldt-lec-digital-ch9-combinational-functions',
+      'hyperphysics-transistor-gates', 'hyperphysics-xor-gate'],
     keywords: ['AND', 'OR', 'NOT', 'NAND', 'XOR', 'binary', 'adder', 'digital'],
   },
   {
@@ -627,32 +632,33 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A semiconductor is a material, such as silicon, that conducts electricity better than an insulator but much worse than a metal. Crucially, its conductivity can be changed on purpose.',
-          'Doping means adding a tiny trace of another element. Some impurities add spare electrons that can move (n-type); others leave gaps, called holes, that behave like moving positive charges (p-type). Every computer chip is built from such regions.',
+          'A semiconductor is a material, such as silicon, whose electrical conductivity lies between that of a conductor and an insulator. Crucially, its conductivity can be changed on purpose.',
+          'Doping means adding a tiny trace of another element. Some impurities add spare electrons that can move (n-type); others leave gaps, called holes, that behave like moving positive charges (p-type). Doped semiconductors are the basis of solid-state electronics.',
         ],
       },
       intermediate: {
         body: [
-          'In a semiconductor the valence band is full and the conduction band is empty, separated by a fairly small energy gap — for silicon 1.12 eV — so heat or light can lift some electrons across.',
+          'In a semiconductor the valence and conduction bands are separated by a small energy gap, so heat or other excitation can lift some electrons across.',
           'Silicon has four valence electrons. Adding an impurity with one more (arsenic) gives a donor: its extra electron becomes a carrier, making n-type material. Adding one with one fewer (aluminium) gives an acceptor: it leaves a hole, making p-type material where holes are the main carriers.',
         ],
       },
       advanced: {
         body: [
-          'Donor levels lie just below the conduction band and acceptor levels just above the valence band, close enough that room-temperature thermal energy ionises them. Carrier density, and hence conductivity, is set by the dopant concentration rather than by temperature over a useful range. Doping is measured with Hall-effect and resistivity measurements.',
+          'Donor levels lie near the top of the band gap, so their electrons are easily excited into the conduction band; acceptor levels let valence electrons be excited, leaving mobile holes. The current carried by pure silicon is small compared with that in doped silicon at the same temperature.',
         ],
       },
     },
     misconceptions: [
       { claim: 'Holes are positively charged particles.', correction: 'A hole is a missing electron in the valence band; it moves as nearby electrons shift into it, and behaves like a positive carrier.' },
-      { claim: 'n-type material is negatively charged.', correction: 'Doped material is electrically neutral overall; each free electron is balanced by a positive donor ion.' },
+      { claim: 'n-type material is negatively charged.', correction: 'When a donor\'s extra electron moves away, it leaves behind a fixed positive ion at the donor site.' },
     ],
     prerequisites: [],
     related: ['pn-junction-diode', 'transistor-switch'],
     simulations: [],
     views: [{ label: 'Semiconductors and the p-n junction', route: '#/engineering/semiconductors' }],
     terms: ['doping', 'electron-hole', 'donor-acceptor', 'band-gap-term'],
-    sources: ['tudelft-ocw-solar', 'shockley-1949'],
+    sources: ['shockley-1949', 'hyperphysics-doped-semiconductors', 'hyperphysics-band-theory', 'hyperphysics-silicon-germanium',
+      'hyperphysics-pn-junction', 'pveducation-doping', 'pveducation-band-gap', 'physics-info-semiconductors'],
     keywords: ['silicon', 'dopant', 'band gap', 'carrier', 'chip'],
   },
   {
@@ -666,18 +672,18 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'A diode is an electrical one-way valve. It lets current pass in one direction and blocks it in the other.',
-          'It is made by joining p-type and n-type semiconductor. Phone chargers use diodes to turn the back-and-forth (AC) mains current into one-way (DC) current.',
+          'It is made by joining p-type and n-type semiconductor. Diodes are a basic tool for rectification in DC power supplies.',
         ],
       },
       intermediate: {
         body: [
           'At the junction, electrons from the n-side diffuse across and fill holes on the p-side, leaving a thin depletion layer with fixed charges on each side. Its electric field stops further diffusion.',
-          'Forward bias (positive terminal to the p-side) narrows the layer and current flows easily. Reverse bias (positive to the n-side) widens it and only a tiny current flows — until breakdown, when it rises sharply.',
+          'Forward bias (positive terminal to the p-side) narrows the layer and current flows easily. Reverse bias (positive to the n-side) widens it and only a tiny leakage current flows — until, at too great a voltage, the diode breaks down.',
         ],
       },
       advanced: {
         body: [
-          'The ideal-diode (Shockley) equation describes the current: it rises exponentially with forward voltage and saturates at −I₀ in reverse. The diode is nonohmic, so it is characterised by its I–V curve rather than a resistance. Real diodes add series resistance, recombination current and breakdown, which the ideal equation omits.',
+          'The ideal-diode equation gives the current as a function of voltage, rising exponentially with the applied voltage. A diode\'s voltage drop does not behave like a resistor\'s, so it is described by its current–voltage curve. Real diodes depart from the ideal law; an ideality factor n between 1 and 2 enters the exponent.',
         ],
       },
     },
@@ -689,23 +695,24 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'I', meaning: 'net current', unit: 'A' },
           { symbol: 'I₀', meaning: 'saturation current', unit: 'A' },
           { symbol: 'e', meaning: 'elementary charge', unit: 'C' },
-          { symbol: 'V', meaning: 'bias voltage (positive = forward)', unit: 'V' },
+          { symbol: 'V', meaning: 'applied voltage across the diode', unit: 'V' },
           { symbol: 'k_B', meaning: 'Boltzmann constant', unit: 'J/K' },
           { symbol: 'T', meaning: 'absolute temperature', unit: 'K' },
         ],
-        validity: 'Ideal junction; excludes series resistance, high injection and reverse breakdown.',
+        validity: 'Ideal diode; real diodes need an ideality factor n in the exponent.',
       },
     ],
     misconceptions: [
       { claim: 'A diode has zero current in reverse.', correction: 'A small reverse saturation current flows, and large reverse voltages cause breakdown.' },
     ],
-    history: [{ text: 'Shockley published the theory of the p-n junction and its current equation in 1949.', source: 'shockley-1949' }],
+    history: [{ text: 'Shockley published his theory of p-n junctions and junction transistors in 1949.', source: 'chm-1948-junction-transistor' }],
     prerequisites: ['semiconductor-doping'],
     related: ['transistor-switch', 'ohms-law-engineering'],
     simulations: [],
     views: [{ label: 'Semiconductors and the p-n junction', route: '#/engineering/semiconductors' }],
     terms: ['depletion-layer', 'forward-bias', 'reverse-bias'],
-    sources: ['shockley-1949'],
+    sources: ['shockley-1949', 'hyperphysics-pn-junction', 'hyperphysics-diode', 'kuphaldt-lec-semi-ch3-diodes',
+      'pveducation-diode-equation', 'pveducation-pn-junction-formation', 'chm-1948-junction-transistor'],
     keywords: ['diode', 'rectifier', 'junction', 'bias', 'LED', 'solar cell'],
   },
   {
@@ -719,18 +726,18 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'A transistor is an electrically controlled valve. A small signal at its control terminal turns a much larger current on, off, or anywhere in between.',
-          'Used partly open, it amplifies — a microphone’s tiny signal drives a loudspeaker. Used fully on or off, it is a switch, and billions of these switches make up a computer chip.',
+          'Used partly open, it amplifies: a low-power signal controls a much larger amount of power. Used fully on or off, it is a switch, and billions of these switches make up a computer chip.',
         ],
       },
       intermediate: {
         body: [
-          'A junction transistor has three regions: emitter, a thin base, and collector. A small base current I_B controls a larger collector current I_C ≈ β·I_B, where β is the current gain.',
+          'A junction transistor has three doped regions: emitter, base (the centre) and collector. A small base current I_B controls a larger collector current I_C ≈ β·I_B, where β is the current gain.',
           'In digital circuits the transistor is driven hard on or fully off, acting as an on-off switch. Logic gates are made from a few such switches.',
         ],
       },
       advanced: {
         body: [
-          'β varies between devices and with temperature, so amplifier designs use feedback to make gain depend on resistor ratios instead. Most modern digital chips use field-effect transistors (MOSFETs), controlled by gate voltage rather than base current; the integrated circuit puts all components into one piece of semiconductor.',
+          'β varies between devices and with temperature, so practical amplifiers use negative feedback to stabilise their operation. Most of today\'s transistors are field-effect transistors (MOSFETs), controlled by gate voltage rather than base current.',
         ],
       },
     },
@@ -749,7 +756,7 @@ export const CONCEPTS: Concept[] = [
     misconceptions: [
       { claim: 'A transistor creates energy when it amplifies.', correction: 'The extra power comes from the power supply; the transistor only controls how much flows.' },
     ],
-    history: [{ text: 'Kilby’s patent described a circuit with all components integrated into the body of semiconductor material.', source: 'kilby-us3138743' }],
+    history: [{ text: 'Kilby’s patent described a circuit with all components integrated into the body of semiconductor material.', source: 'google-patents-us3138743-kilby' }],
     prerequisites: ['pn-junction-diode'],
     related: ['logic-gates', 'semiconductor-doping'],
     simulations: [],
@@ -758,7 +765,9 @@ export const CONCEPTS: Concept[] = [
       { label: 'Semiconductors', route: '#/engineering/semiconductors' },
     ],
     terms: ['current-gain'],
-    sources: ['shockley-1949', 'kilby-us3138743'],
+    sources: ['shockley-1949', 'kilby-us3138743', 'hyperphysics-bjt', 'hyperphysics-transistor-operation',
+      'hyperphysics-transistor-gates', 'kuphaldt-lec-semi-ch4-bjt', 'mit-6004-cmos', 'physics-info-semiconductors',
+      'google-patents-us3138743-kilby'],
     keywords: ['transistor', 'amplifier', 'switch', 'chip', 'MOSFET', 'BJT'],
   },
 ];

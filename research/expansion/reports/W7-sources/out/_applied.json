@@ -1,0 +1,3777 @@
+[
+ {
+  "sid": "newtons-laws-of-motion#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "newtons-laws-of-motion#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "newtons-laws-of-motion#10",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "newtons-laws-of-motion#22",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "conservation-of-energy#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "conservation-of-energy#6",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "conservation-of-energy#7",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "conservation-of-energy#10",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "conservation-of-energy#11",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "conservation-of-energy#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "conservation-of-energy#15",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "conservation-of-energy#16",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "conservation-of-energy#17",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "conservation-of-energy#24",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "conservation-of-momentum#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "conservation-of-momentum#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "conservation-of-momentum#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "conservation-of-momentum#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "universal-gravitation#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "universal-gravitation#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "universal-gravitation#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "universal-gravitation#13",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "universal-gravitation#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "universal-gravitation#15",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "universal-gravitation#17",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "universal-gravitation#23",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "universal-gravitation#26",
+  "v": "FIX",
+  "field": "openQuestions"
+ },
+ {
+  "sid": "ideal-gas-law#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "ideal-gas-law#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "ideal-gas-law#6",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "ideal-gas-law#14",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "ideal-gas-law#15",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ideal-gas-law#16",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ideal-gas-law#18",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ideal-gas-law#20",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "ideal-gas-law#22",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "second-law-of-thermodynamics#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "second-law-of-thermodynamics#3",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "second-law-of-thermodynamics#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "second-law-of-thermodynamics#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "second-law-of-thermodynamics#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "second-law-of-thermodynamics#26",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "second-law-of-thermodynamics#27",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "second-law-of-thermodynamics#28",
+  "v": "DROP",
+  "field": "openQuestions"
+ },
+ {
+  "sid": "orbital-and-escape-velocity#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "orbital-and-escape-velocity#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "orbital-and-escape-velocity#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "orbital-and-escape-velocity#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "orbital-and-escape-velocity#12",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "orbital-and-escape-velocity#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "orbital-and-escape-velocity#17",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "orbital-and-escape-velocity#23",
+  "v": "DROP",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "bernoulli-and-continuity#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "bernoulli-and-continuity#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "bernoulli-and-continuity#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "bernoulli-and-continuity#24",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "bernoulli-and-continuity#28",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "buoyancy-flotation#4",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "buoyancy-flotation#5",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "buoyancy-flotation#10",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "buoyancy-flotation#11",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "buoyancy-flotation#24",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "heat-engine-efficiency#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "heat-engine-efficiency#15",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "heat-engine-efficiency#16",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "heat-engine-efficiency#29",
+  "v": "SUPPORTED",
+  "field": "history (cites carnot-1824)"
+ },
+ {
+  "sid": "heat-engine-efficiency#30",
+  "v": "FIX",
+  "field": "history (cites rankine-1859)"
+ },
+ {
+  "sid": "newtons-laws-of-motion",
+  "v": "SOURCES",
+  "added": [
+   "physinfo-forces",
+   "physinfo-newton-first-summary",
+   "physinfo-force-mass",
+   "physinfo-action-reaction",
+   "physinfo-momentum",
+   "physinfo-momentum-conservation",
+   "nasa-stargaze-frames",
+   "nasa-stargaze-newton",
+   "hyperphysics-gravity"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "conservation-of-energy",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-work-energy-power",
+   "hyperphysics-kinetic-energy",
+   "physinfo-energy-summary",
+   "physinfo-kinetic-energy-summary",
+   "physinfo-potential-energy-summary",
+   "physinfo-energy-conservation-summary",
+   "hyperphysics-first-law",
+   "physinfo-mass-energy",
+   "physinfo-entropy"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "conservation-of-momentum",
+  "v": "SOURCES",
+  "added": [
+   "physinfo-momentum-summary",
+   "physinfo-momentum-conservation-summary",
+   "physinfo-momentum-energy",
+   "nasa-stargaze-momentum",
+   "physinfo-mass-energy",
+   "physinfo-momentum-conservation"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "universal-gravitation",
+  "v": "SOURCES",
+  "added": [
+   "physinfo-gravitation-summary",
+   "hyperphysics-mass-weight",
+   "nasa-stargaze-gravity",
+   "nasa-stargaze-mass",
+   "jpl-astrodynamic-parameters",
+   "physinfo-general-relativity",
+   "hyperphysics-gravity"
+  ],
+  "removed": [
+   "codata-2018",
+   "iau-2015-b3"
+  ]
+ },
+ {
+  "sid": "ideal-gas-law",
+  "v": "SOURCES",
+  "added": [
+   "physinfo-gas-laws-summary",
+   "physinfo-kmt",
+   "physinfo-kmt-summary",
+   "hyperphysics-van-der-waals",
+   "nist-codata-boltzmann"
+  ],
+  "removed": [
+   "codata-2018"
+  ]
+ },
+ {
+  "sid": "second-law-of-thermodynamics",
+  "v": "SOURCES",
+  "added": [
+   "physinfo-entropy",
+   "hyperphysics-carnot-cycle",
+   "physinfo-engines",
+   "nist-codata-boltzmann"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "orbital-and-escape-velocity",
+  "v": "SOURCES",
+  "added": [
+   "physinfo-gravitation-energy",
+   "unlv-jeffery-orbit-escape",
+   "hyperphysics-escape-velocity",
+   "nasa-stargaze-orbits",
+   "hyperphysics-mass-weight",
+   "jpl-astrodynamic-parameters"
+  ],
+  "removed": [
+   "iau-2015-b3"
+  ]
+ },
+ {
+  "sid": "bernoulli-and-continuity",
+  "v": "SOURCES",
+  "added": [
+   "physinfo-fluid-flow-summary",
+   "hyperphysics-bernoulli",
+   "hyperphysics-venturi"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "buoyancy-flotation",
+  "v": "SOURCES",
+  "added": [
+   "physinfo-buoyancy-summary",
+   "hyperphysics-buoyancy",
+   "schoolphysics-icebergs"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "heat-engine-efficiency",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-heat-engines",
+   "hyperphysics-thermal-bottleneck",
+   "hyperphysics-carnot-cycle",
+   "physinfo-engines",
+   "physinfo-entropy",
+   "hyperphysics-second-law"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "blackbody-radiation#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "blackbody-radiation#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "blackbody-radiation#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "blackbody-radiation#6",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "blackbody-radiation#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "blackbody-radiation#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "blackbody-radiation#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "blackbody-radiation#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "blackbody-radiation#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "blackbody-radiation#19",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "blackbody-radiation#23",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "wave-speed-frequency-wavelength#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "wave-speed-frequency-wavelength#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "wave-speed-frequency-wavelength#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "wave-speed-frequency-wavelength#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "wave-speed-frequency-wavelength#15",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "wave-speed-frequency-wavelength#17",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "refraction-and-snells-law#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "refraction-and-snells-law#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "refraction-and-snells-law#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "refraction-and-snells-law#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "refraction-and-snells-law#20",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "refraction-and-snells-law#24",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "electromagnetic-spectrum#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electromagnetic-spectrum#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electromagnetic-spectrum#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electromagnetic-spectrum#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "electromagnetic-spectrum#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "electromagnetic-spectrum#22",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "electromagnetic-spectrum#23",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "photoelectric-effect#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "photoelectric-effect#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "photoelectric-effect#6",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "photoelectric-effect#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "photoelectric-effect#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "photoelectric-effect#14",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "photoelectric-effect#16",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "photoelectric-effect#25",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "heisenberg-uncertainty-principle#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "heisenberg-uncertainty-principle#11",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "heisenberg-uncertainty-principle#18",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "heisenberg-uncertainty-principle#19",
+  "v": "DROP",
+  "field": "openQuestions"
+ },
+ {
+  "sid": "particle-in-a-box#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "particle-in-a-box#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "particle-in-a-box#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "particle-in-a-box#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "particle-in-a-box#13",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "particle-in-a-box#15",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "particle-in-a-box#24",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "quantum-tunnelling#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "quantum-tunnelling#10",
+  "v": "FIX",
+  "field": "analogy.text"
+ },
+ {
+  "sid": "quantum-tunnelling#22",
+  "v": "SUPPORTED",
+  "field": "history (cites gurney-condon-1928)"
+ },
+ {
+  "sid": "radioactive-decay-and-half-life#10",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "radioactive-decay-and-half-life#11",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "radioactive-decay-and-half-life#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "radioactive-decay-and-half-life#15",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "radioactive-decay-and-half-life#16",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "radioactive-decay-and-half-life#18",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "radioactive-decay-and-half-life#20",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "radioactive-decay-and-half-life#23",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "special-relativity-time-dilation#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "special-relativity-time-dilation#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "special-relativity-time-dilation#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "special-relativity-time-dilation#14",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "special-relativity-time-dilation#24",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "blackbody-radiation",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-blackbody",
+   "hyperphysics-wien",
+   "hyperphysics-stefan",
+   "hyperphysics-good-absorber",
+   "hyperphysics-radiation-curves",
+   "nasa-ems-infrared"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "wave-speed-frequency-wavelength",
+  "v": "SOURCES",
+  "added": [
+   "nasa-ems-anatomy",
+   "hyperphysics-wave-motion",
+   "hyperphysics-transverse-longitudinal",
+   "hyperphysics-wave-equation",
+   "hyperphysics-string-waves",
+   "hyperphysics-sound-speed",
+   "hyperphysics-sound-interference",
+   "hyperphysics-sound-intensity",
+   "hyperphysics-ocean-waves",
+   "hyperphysics-refraction"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "refraction-and-snells-law",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-refraction-water",
+   "hyperphysics-total-internal-reflection",
+   "hyperphysics-dispersion",
+   "hyperphysics-fermat",
+   "physics-info-refraction",
+   "nasa-ems-behaviors",
+   "nasa-glossary"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "electromagnetic-spectrum",
+  "v": "SOURCES",
+  "added": [
+   "nasa-ems-intro",
+   "nasa-ems-anatomy",
+   "nasa-ems-xrays",
+   "nasa-glossary",
+   "nist-codata-c",
+   "nist-codata-h",
+   "hyperphysics-traveling-wave",
+   "physics-info-space-time"
+  ],
+  "removed": [
+   "codata-2018"
+  ]
+ },
+ {
+  "sid": "photoelectric-effect",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-photoelectric-observations",
+   "physics-info-photoelectric",
+   "nasa-ems-anatomy",
+   "nist-codata-e"
+  ],
+  "removed": [
+   "codata-2018"
+  ]
+ },
+ {
+  "sid": "heisenberg-uncertainty-principle",
+  "v": "SOURCES",
+  "added": [
+   "lancaster-phys223-waves-particles",
+   "lancaster-phys223-uncertainty",
+   "lancaster-phys223-measurement",
+   "hyperphysics-momentum"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "particle-in-a-box",
+  "v": "SOURCES",
+  "added": [
+   "lancaster-phys223-square-well",
+   "lancaster-phys223-schrodinger",
+   "lancaster-phys223-waves-particles",
+   "lancaster-phys223-uncertainty",
+   "hyperphysics-particle-in-box",
+   "hyperphysics-debroglie",
+   "hyperphysics-momentum",
+   "cu-boulder-quantum-dots"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "quantum-tunnelling",
+  "v": "SOURCES",
+  "added": [
+   "lancaster-phys223-tunnelling",
+   "hyperphysics-barrier-penetration",
+   "hyperphysics-alpha-tunneling",
+   "nature-gurney-condon-1928-page",
+   "lancaster-phys223-schrodinger",
+   "lancaster-phys223-waves-particles"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "radioactive-decay-and-half-life",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-half-life-basics",
+   "hyperphysics-radioactivity",
+   "hyperphysics-radiation-risk",
+   "hyperphysics-geiger",
+   "nasa-rps-faq",
+   "nature-gurney-condon-1928-page"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "special-relativity-time-dilation",
+  "v": "SOURCES",
+  "added": [
+   "physics-info-space-time",
+   "physics-info-mass-energy",
+   "hyperphysics-time-dilation",
+   "hyperphysics-hafele-keating",
+   "hyperphysics-muon-experiment",
+   "hyperphysics-relativistic-energy",
+   "nasa-glossary"
+  ],
+  "removed": [
+   "codata-2018"
+  ]
+ },
+ {
+  "sid": "electric-charge-and-coulombs-law#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electric-charge-and-coulombs-law#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electric-charge-and-coulombs-law#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "electric-charge-and-coulombs-law#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "electric-charge-and-coulombs-law#17",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#4",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#14",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#15",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#16",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#17",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#26",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#27",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#28",
+  "v": "SUPPORTED",
+  "field": "history (cites kirchhoff-1845)"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#29",
+  "v": "FIX",
+  "field": "crossField.engineering"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#30",
+  "v": "DROP",
+  "field": "crossField.engineering"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#31",
+  "v": "DROP",
+  "field": "crossField.engineering"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#32",
+  "v": "DROP",
+  "field": "crossField.engineering"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#2",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#15",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#16",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#18",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#21",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#24",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#25",
+  "v": "SUPPORTED",
+  "field": "history (cites kirchhoff-1845)"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#29",
+  "v": "DROP",
+  "field": "crossField.physics"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#30",
+  "v": "DROP",
+  "field": "crossField.physics"
+ },
+ {
+  "sid": "rc-circuit-time-constant#4",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "rc-circuit-time-constant#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "rc-circuit-time-constant#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "rc-circuit-time-constant#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "rc-circuit-time-constant#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "rc-circuit-time-constant#14",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "rc-circuit-time-constant#20",
+  "v": "DROP",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "rc-circuit-time-constant#26",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "rc-circuit-time-constant#32",
+  "v": "DROP",
+  "field": "crossField.engineering"
+ },
+ {
+  "sid": "rc-circuit-time-constant#33",
+  "v": "DROP",
+  "field": "crossField.engineering"
+ },
+ {
+  "sid": "rc-circuit-time-constant#34",
+  "v": "DROP",
+  "field": "crossField.engineering"
+ },
+ {
+  "sid": "rc-time-constant#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "rc-time-constant#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "rc-time-constant#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "rc-time-constant#13",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "rc-time-constant#14",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "rc-time-constant#16",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "rc-time-constant#28",
+  "v": "FIX",
+  "field": "crossField.physics"
+ },
+ {
+  "sid": "rc-time-constant#29",
+  "v": "FIX",
+  "field": "crossField.physics"
+ },
+ {
+  "sid": "rc-time-constant#30",
+  "v": "DROP",
+  "field": "crossField.physics"
+ },
+ {
+  "sid": "alternating-and-direct-current#5",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "alternating-and-direct-current#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "alternating-and-direct-current#25",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "magnetic-field-of-a-current#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "magnetic-field-of-a-current#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "magnetic-field-of-a-current#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "magnetic-field-of-a-current#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "magnetic-field-of-a-current#17",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "magnetic-field-of-a-current#25",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "solenoid-magnetic-field#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "solenoid-magnetic-field#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "solenoid-magnetic-field#5",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "solenoid-magnetic-field#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "solenoid-magnetic-field#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "solenoid-magnetic-field#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "solenoid-magnetic-field#19",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "faradays-law-of-induction#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "faradays-law-of-induction#5",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "faradays-law-of-induction#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "faradays-law-of-induction#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "faradays-law-of-induction#25",
+  "v": "SUPPORTED",
+  "field": "history (cites faraday-1832)"
+ },
+ {
+  "sid": "electric-charge-and-coulombs-law",
+  "v": "SOURCES",
+  "added": [
+   "utexas-fitzpatrick-charge-history",
+   "utexas-fitzpatrick-coulomb",
+   "utexas-fitzpatrick-dielectrics",
+   "hyperphysics-coulomb",
+   "nist-codata-epsilon0"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "electric-field",
+  "v": "SOURCES",
+  "added": [
+   "utexas-fitzpatrick-electric-field",
+   "utexas-fitzpatrick-potential",
+   "utexas-fitzpatrick-potential-field",
+   "utexas-fitzpatrick-maxwell"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules",
+  "v": "SOURCES",
+  "added": [
+   "utexas-fitzpatrick-kirchhoff",
+   "utexas-fitzpatrick-series-parallel",
+   "utexas-fitzpatrick-induction"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "kirchhoff-circuit-laws",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-ohm",
+   "utexas-fitzpatrick-kirchhoff",
+   "utexas-fitzpatrick-induction",
+   "utexas-fitzpatrick-circuits"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "rc-circuit-time-constant",
+  "v": "SOURCES",
+  "added": [
+   "utexas-fitzpatrick-rc-circuit",
+   "physics-info-rc-circuits"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "rc-time-constant",
+  "v": "SOURCES",
+  "added": [
+   "utexas-fitzpatrick-rc-circuit",
+   "hyperphysics-capacitor-charging",
+   "hyperphysics-capacitor-discharge",
+   "physics-info-rc-circuits"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "alternating-and-direct-current",
+  "v": "SOURCES",
+  "added": [
+   "utexas-fitzpatrick-circuits",
+   "hyperphysics-ac-resistor"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "magnetic-field-of-a-current",
+  "v": "SOURCES",
+  "added": [
+   "utexas-fitzpatrick-ampere-experiments",
+   "utexas-fitzpatrick-gauss-magnetic",
+   "utexas-fitzpatrick-em-biot-savart",
+   "utexas-fitzpatrick-hall-effect",
+   "utexas-fitzpatrick-maxwell",
+   "hyperphysics-current-loop",
+   "nist-codata-mu0"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "solenoid-magnetic-field",
+  "v": "SOURCES",
+  "added": [
+   "utexas-fitzpatrick-solenoid",
+   "hyperphysics-electromagnets",
+   "hyperphysics-ferromagnetism"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "faradays-law-of-induction",
+  "v": "SOURCES",
+  "added": [
+   "utexas-fitzpatrick-faraday",
+   "utexas-fitzpatrick-induction",
+   "alkhalili-2015-faraday-induction"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "ohms-law-engineering#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "ohms-law-engineering#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "ohms-law-engineering#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "ohms-law-engineering#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "ohms-law-engineering#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "ohms-law-engineering#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ohms-law-engineering#13",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ohms-law-engineering#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ohms-law-engineering#16",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "ohms-law-engineering#18",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "ohms-law-engineering#24",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "ohms-law-engineering#27",
+  "v": "SUPPORTED",
+  "field": "history (cites ohm-1827)"
+ },
+ {
+  "sid": "ohms-law-engineering#28",
+  "v": "FIX",
+  "field": "crossField.physics"
+ },
+ {
+  "sid": "ohms-law-engineering#29",
+  "v": "FIX",
+  "field": "crossField.physics"
+ },
+ {
+  "sid": "ohms-law-engineering#31",
+  "v": "DROP",
+  "field": "crossField.physics"
+ },
+ {
+  "sid": "ohms-law-engineering#32",
+  "v": "FIX",
+  "field": "crossField.physics"
+ },
+ {
+  "sid": "series-parallel-resistors#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "series-parallel-resistors#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "series-parallel-resistors#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "series-parallel-resistors#10",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "series-parallel-resistors#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "series-parallel-resistors#15",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "voltage-divider#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "voltage-divider#8",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "voltage-divider#12",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "voltage-divider#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "electrical-power-dissipation#4",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electrical-power-dissipation#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electrical-power-dissipation#6",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electrical-power-dissipation#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "electrical-power-dissipation#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "electrical-power-dissipation#22",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "logic-gates#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "logic-gates#4",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "logic-gates#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "logic-gates#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "logic-gates#13",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "logic-gates#20",
+  "v": "SUPPORTED",
+  "field": "history (cites shannon-1938)"
+ },
+ {
+  "sid": "semiconductor-doping#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "semiconductor-doping#6",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "semiconductor-doping#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "semiconductor-doping#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "semiconductor-doping#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "semiconductor-doping#13",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "semiconductor-doping#17",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "pn-junction-diode#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "pn-junction-diode#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "pn-junction-diode#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "pn-junction-diode#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "pn-junction-diode#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "pn-junction-diode#14",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "pn-junction-diode#18",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "pn-junction-diode#23",
+  "v": "FIX",
+  "field": "history (cites shockley-1949)"
+ },
+ {
+  "sid": "transistor-switch#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "transistor-switch#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "transistor-switch#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "transistor-switch#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "transistor-switch#19",
+  "v": "SUPPORTED",
+  "field": "history (cites kilby-us3138743)"
+ },
+ {
+  "sid": "boolean-algebra#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "boolean-algebra#21",
+  "v": "FIX",
+  "field": "history (cites boole-1854)"
+ },
+ {
+  "sid": "boolean-algebra#22",
+  "v": "SUPPORTED",
+  "field": "history (cites shannon-1938)"
+ },
+ {
+  "sid": "ohms-law-engineering",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-lec-dc-ch2-ohms-law",
+   "kuphaldt-lec-dc-ch5-series-parallel",
+   "kuphaldt-lec-dc-ch8-dc-metering",
+   "kuphaldt-lec-semi-ch3-diodes",
+   "hyperphysics-water-analogy",
+   "mactutor-ohm-biography",
+   "physics-info-batteries-in-circuits"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "series-parallel-resistors",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-lec-dc-ch5-series-parallel",
+   "kuphaldt-lec-dc-ch7-series-parallel-combination",
+   "kuphaldt-lec-dc-ch8-dc-metering",
+   "kuphaldt-lec-dc-ch10-network-analysis"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "voltage-divider",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-lec-dc-ch6-divider-circuits",
+   "kuphaldt-lec-dc-ch8-dc-metering",
+   "kuphaldt-lec-dc-ch10-network-analysis"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "electrical-power-dissipation",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-electric-power",
+   "hyperphysics-ac-power",
+   "hyperphysics-bulbs-series-parallel",
+   "physics-info-electric-power",
+   "kuphaldt-lec-dc-ch2-ohms-law"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "logic-gates",
+  "v": "SOURCES",
+  "added": [
+   "mit-6004-combinational-logic",
+   "mit-6004-digital-abstraction",
+   "kuphaldt-lec-digital-ch7-boolean-algebra",
+   "kuphaldt-lec-digital-ch9-combinational-functions",
+   "hyperphysics-transistor-gates",
+   "hyperphysics-xor-gate"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "semiconductor-doping",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-doped-semiconductors",
+   "hyperphysics-band-theory",
+   "hyperphysics-silicon-germanium",
+   "hyperphysics-pn-junction",
+   "pveducation-doping",
+   "pveducation-band-gap",
+   "physics-info-semiconductors"
+  ],
+  "removed": [
+   "tudelft-ocw-solar"
+  ]
+ },
+ {
+  "sid": "pn-junction-diode",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-pn-junction",
+   "hyperphysics-diode",
+   "kuphaldt-lec-semi-ch3-diodes",
+   "pveducation-diode-equation",
+   "pveducation-pn-junction-formation",
+   "chm-1948-junction-transistor"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "transistor-switch",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-bjt",
+   "hyperphysics-transistor-operation",
+   "hyperphysics-transistor-gates",
+   "kuphaldt-lec-semi-ch4-bjt",
+   "mit-6004-cmos",
+   "physics-info-semiconductors",
+   "google-patents-us3138743-kilby"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "boolean-algebra",
+  "v": "SOURCES",
+  "added": [
+   "mit-6004-combinational-logic",
+   "kuphaldt-lec-digital-ch7-boolean-algebra",
+   "kuphaldt-lec-digital-ch9-combinational-functions",
+   "sep-boole",
+   "norman-hoi-shannon-thesis"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "stellar-spectral-classification#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "stellar-spectral-classification#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "stellar-spectral-classification#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "stellar-spectral-classification#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "stellar-spectral-classification#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "stellar-spectral-classification#16",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "hertzsprung-russell-diagram#9",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "hertzsprung-russell-diagram#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "hertzsprung-russell-diagram#15",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "hertzsprung-russell-diagram#20",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "stellar-nuclear-fusion#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "stellar-nuclear-fusion#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "stellar-nuclear-fusion#23",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "expanding-universe-hubble-law#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "expanding-universe-hubble-law#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "expanding-universe-hubble-law#24",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "expanding-universe-hubble-law#26",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "atomic-energy-levels#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "atomic-energy-levels#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "atomic-energy-levels#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "atomic-energy-levels#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "atomic-energy-levels#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "atomic-energy-levels#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "atomic-energy-levels#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "atomic-energy-levels#26",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "atomic-energy-levels#27",
+  "v": "SUPPORTED",
+  "field": "history (cites bohr-1913)"
+ },
+ {
+  "sid": "periodic-table-organisation#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "periodic-table-organisation#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "periodic-table-organisation#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "periodic-table-organisation#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "mole-and-avogadro-constant#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "mole-and-avogadro-constant#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "mole-and-avogadro-constant#8",
+  "v": "DROP",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "mole-and-avogadro-constant#10",
+  "v": "DROP",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "mole-and-avogadro-constant#11",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "mole-and-avogadro-constant#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "le-chatelier-principle#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "le-chatelier-principle#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "le-chatelier-principle#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "le-chatelier-principle#17",
+  "v": "DROP",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "ph-acids-and-bases#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "ph-acids-and-bases#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ph-acids-and-bases#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ph-acids-and-bases#15",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ph-acids-and-bases#16",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "ph-acids-and-bases#18",
+  "v": "DROP",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "ph-acids-and-bases#19",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "ph-acids-and-bases#23",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "stellar-spectral-classification",
+  "v": "SOURCES",
+  "added": [
+   "atnf-spectral-classes",
+   "atnf-star-colour",
+   "atnf-spectra-types",
+   "nasa-sun-facts"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "hertzsprung-russell-diagram",
+  "v": "SOURCES",
+  "added": [
+   "atnf-hr-diagram",
+   "atnf-post-main-sequence",
+   "atnf-star-clusters",
+   "atnf-spectral-classes",
+   "nssdc-sun-factsheet",
+   "nist-codata-stefan-boltzmann"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "stellar-nuclear-fusion",
+  "v": "SOURCES",
+  "added": [
+   "atnf-main-sequence",
+   "hyperphysics-proton-proton",
+   "atnf-spectra-info",
+   "nasa-sun-facts"
+  ],
+  "removed": [
+   "pdg-2025"
+  ]
+ },
+ {
+  "sid": "expanding-universe-hubble-law",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-hubble-law",
+   "hyperphysics-redshift",
+   "wright-cosmology-tutorial-1",
+   "wright-cosmology-faq",
+   "wright-no-center",
+   "nasa-dark-matter",
+   "atnf-spectra-info"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "atomic-energy-levels",
+  "v": "SOURCES",
+  "added": [
+   "chemguide-atomic-structure",
+   "chemguide-electronic-structures",
+   "purdue-bohr-model",
+   "purdue-quantum-numbers",
+   "hyperphysics-bohr-energy",
+   "hyperphysics-sodium-doublet",
+   "nist-codata-rydberg-energy",
+   "aip-bohr-he-spectrum",
+   "atnf-spectra-info"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "periodic-table-organisation",
+  "v": "SOURCES",
+  "added": [
+   "chemguide-atomic-structure",
+   "chemguide-electronic-structures",
+   "chemguide-group1-water",
+   "chemguide-atomic-radius",
+   "chemguide-ionisation-energy",
+   "chemguide-electronegativity",
+   "purdue-size-of-atoms",
+   "purdue-metals-nonmetals"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "mole-and-avogadro-constant",
+  "v": "SOURCES",
+  "added": [
+   "nist-codata-avogadro",
+   "nist-codata-molar-gas-constant",
+   "nist-si-base-units",
+   "nist-redefining-mole",
+   "purdue-stoichiometry-mole",
+   "purdue-gas-laws-avogadro",
+   "ciaaw-standard-atomic-weights",
+   "hyperphysics-ideal-gas"
+  ],
+  "removed": [
+   "codata-2018",
+   "iupac-ciaaw"
+  ]
+ },
+ {
+  "sid": "le-chatelier-principle",
+  "v": "SOURCES",
+  "added": [
+   "chemguide-le-chatelier",
+   "chemguide-equilibrium-intro",
+   "chemguide-kc",
+   "purdue-free-energy-equilibrium"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "ph-acids-and-bases",
+  "v": "SOURCES",
+  "added": [
+   "purdue-acid-base-definitions",
+   "purdue-ph-ka",
+   "chemguide-acid-base-theories",
+   "chemguide-strong-weak-acids",
+   "chemguide-kw",
+   "chemguide-buffers",
+   "chemguide-indicators"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#6",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#12",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#15",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#16",
+  "v": "FIX",
+  "field": "examples"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote#18",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "membrane-diffusion-osmosis#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "membrane-diffusion-osmosis#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "membrane-diffusion-osmosis#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "membrane-diffusion-osmosis#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "membrane-diffusion-osmosis#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "membrane-diffusion-osmosis#15",
+  "v": "DROP",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "enzyme-function#4",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "enzyme-function#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "enzyme-function#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "enzyme-function#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "enzyme-function#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "enzyme-function#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "enzyme-function#17",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "enzyme-function#25",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "cellular-respiration#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "cellular-respiration#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "cellular-respiration#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "cellular-respiration#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "cellular-respiration#14",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "cellular-respiration#16",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "cellular-respiration#18",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "cellular-respiration#26",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "cellular-respiration#28",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "cell-cycle#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "cell-cycle#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "cell-cycle#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "cell-cycle#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "cell-cycle#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "cell-cycle#10",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "mitosis#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "mitosis#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "mitosis#7",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "mitosis#12",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "mitosis#14",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "mitosis#17",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "meiosis#14",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "meiosis#20",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "dna-replication#8",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "dna-replication#9",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "dna-replication#10",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "dna-replication#11",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "dna-replication#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "dna-replication#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "dna-replication#14",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "dna-replication#18",
+  "v": "DROP",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "dna-replication#19",
+  "v": "DROP",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "dna-replication#20",
+  "v": "DROP",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "dna-replication#21",
+  "v": "DROP",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "dna-replication#25",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "genetic-drift#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "genetic-drift#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "genetic-drift#9",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "genetic-drift#10",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "genetic-drift#11",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "genetic-drift#13",
+  "v": "DROP",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "genetic-drift#14",
+  "v": "DROP",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "genetic-drift#15",
+  "v": "DROP",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "genetic-drift#16",
+  "v": "DROP",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "genetic-drift#17",
+  "v": "DROP",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "genetic-drift#19",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "natural-selection#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "natural-selection#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "natural-selection#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "natural-selection#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "natural-selection#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "natural-selection#11",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "natural-selection#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "natural-selection#14",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "natural-selection#16",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "natural-selection#22",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "natural-selection#24",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "evidence-for-evolution#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "evidence-for-evolution#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "evidence-for-evolution#4",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "evidence-for-evolution#6",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "evidence-for-evolution#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "evidence-for-evolution#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "evidence-for-evolution#10",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "evidence-for-evolution#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "resting-membrane-potential#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "resting-membrane-potential#13",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "resting-membrane-potential#21",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "action-potential#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "action-potential#17",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "action-potential#27",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "cell-types-prokaryote-eukaryote",
+  "v": "SOURCES",
+  "added": [
+   "nhgri-gg-cell",
+   "kimball-bio-bacteria",
+   "umd-bsci223-prokaryotic-vs-eukaryotic"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "membrane-diffusion-osmosis",
+  "v": "SOURCES",
+  "added": [
+   "kimball-bio-membrane-transport",
+   "mathbench-umd-diffusion-watching",
+   "mathbench-umd-fick-first-law",
+   "mathbench-umd-diffusion-summary",
+   "uw-chem452-osmotic-pressure"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "enzyme-function",
+  "v": "SOURCES",
+  "added": [
+   "kimball-bio-enzymes",
+   "uw-chem452-enzyme-kinetics"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "cellular-respiration",
+  "v": "SOURCES",
+  "added": [
+   "kimball-bio-respiration",
+   "kimball-bio-glycolysis",
+   "kimball-bio-human-respiratory-system"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "cell-cycle",
+  "v": "SOURCES",
+  "added": [
+   "kimball-bio-cell-cycle",
+   "nickle-barrette-ng-dna-content",
+   "nih-stem-cell-basics"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "mitosis",
+  "v": "SOURCES",
+  "added": [
+   "kimball-bp-mitosis",
+   "umd-bsci223-prokaryotic-vs-eukaryotic",
+   "nickle-barrette-ng-dna-content",
+   "nih-stem-cell-basics"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "meiosis",
+  "v": "SOURCES",
+  "added": [
+   "kimball-bp-meiosis"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "dna-replication",
+  "v": "SOURCES",
+  "added": [
+   "kimball-bp-dna-replication",
+   "mun-carr-meselson-stahl"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "genetic-drift",
+  "v": "SOURCES",
+  "added": [
+   "kimball-hardy-weinberg",
+   "mun-carr-bottleneck"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "natural-selection",
+  "v": "SOURCES",
+  "added": [
+   "kimball-evolution-adaptation",
+   "kimball-hardy-weinberg",
+   "kimball-bp-antibiotics"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "evidence-for-evolution",
+  "v": "SOURCES",
+  "added": [
+   "usgs-gip-fossil-succession",
+   "kimball-speciation",
+   "kimball-bp-recapitulation",
+   "nhgri-comparative-genomics"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "resting-membrane-potential",
+  "v": "SOURCES",
+  "added": [
+   "kimball-neurons",
+   "heitler-resting-potential",
+   "neurotext-equilibrium-potential",
+   "neurotext-goldman-equation",
+   "uoregon-neurobio-membrane-at-rest"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "action-potential",
+  "v": "SOURCES",
+  "added": [
+   "kimball-neurons",
+   "heitler-resting-potential",
+   "hyperphysics-action-potentials",
+   "neurotext-na-k-conductances",
+   "neurotext-ap-conduction",
+   "neurotext-voltage-gated-channels",
+   "neurotext-ap-small-cell"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "atmosphere-layers#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "atmosphere-layers#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "atmosphere-layers#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "atmosphere-layers#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "atmosphere-layers#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "atmosphere-layers#14",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "air-pressure#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "air-pressure#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "air-pressure#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "air-pressure#9",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "air-pressure#12",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "pressure-gradient-force#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "pressure-gradient-force#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "pressure-gradient-force#9",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "pressure-gradient-force#11",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "pressure-gradient-force#14",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "pressure-gradient-force#16",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "coriolis-effect#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "coriolis-effect#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "coriolis-effect#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "coriolis-effect#13",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "coriolis-effect#22",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "coriolis-effect#23",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "coriolis-effect#28",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "coriolis-effect#30",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "geostrophic-wind#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "geostrophic-wind#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "geostrophic-wind#15",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "geostrophic-wind#17",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "geostrophic-wind#21",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "global-circulation-cells#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "global-circulation-cells#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "global-circulation-cells#9",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "global-circulation-cells#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "jet-stream#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "jet-stream#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "jet-stream#13",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "jet-stream#22",
+  "v": "DROP",
+  "field": "openQuestions"
+ },
+ {
+  "sid": "atmospheric-convection#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "atmospheric-convection#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "atmospheric-convection#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "atmospheric-convection#10",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "atmospheric-convection#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "atmospheric-convection#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "atmospheric-convection#14",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "atmospheric-convection#22",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "atmospheric-convection#23",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "lapse-rates#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "lapse-rates#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "lapse-rates#10",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "lapse-rates#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "lapse-rates#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "lapse-rates#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "lapse-rates#23",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "humidity-and-dew-point#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "humidity-and-dew-point#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "humidity-and-dew-point#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "humidity-and-dew-point#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "humidity-and-dew-point#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "humidity-and-dew-point#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "humidity-and-dew-point#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "humidity-and-dew-point#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "humidity-and-dew-point#9",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "humidity-and-dew-point#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "humidity-and-dew-point#13",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "humidity-and-dew-point#15",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "humidity-and-dew-point#19",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "humidity-and-dew-point#21",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "mid-latitude-cyclones#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "mid-latitude-cyclones#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "mid-latitude-cyclones#19",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "mid-latitude-cyclones#21",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "insolation#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "insolation#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "insolation#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "insolation#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "insolation#18",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "insolation#25",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "seasons#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "seasons#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "seasons#9",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "seasons#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "seasons#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "seasons#16",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "atmosphere-layers",
+  "v": "SOURCES",
+  "added": [
+   "noaa-jetstream-layers",
+   "ucar-scied-layers",
+   "ucar-scied-altitude",
+   "psu-meteo300-temp-profile",
+   "psu-meteo3-lesson8"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "air-pressure",
+  "v": "SOURCES",
+  "added": [
+   "psu-meteo3-lesson6",
+   "psu-meteo300-lesson2"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "pressure-gradient-force",
+  "v": "SOURCES",
+  "added": [
+   "psu-meteo3-lesson6",
+   "psu-meteo300-lesson10"
+  ],
+  "removed": [
+   "nws-glossary"
+  ]
+ },
+ {
+  "sid": "coriolis-effect",
+  "v": "SOURCES",
+  "added": [
+   "psu-meteo3-lesson6",
+   "psu-meteo300-lesson10"
+  ],
+  "removed": [
+   "nws-glossary"
+  ]
+ },
+ {
+  "sid": "geostrophic-wind",
+  "v": "SOURCES",
+  "added": [
+   "psu-meteo3-lesson6",
+   "psu-meteo300-lesson10"
+  ],
+  "removed": [
+   "nws-glossary"
+  ]
+ },
+ {
+  "sid": "global-circulation-cells",
+  "v": "SOURCES",
+  "added": [
+   "noaa-jetstream-global-circulation",
+   "psu-meteo7-three-cells"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "jet-stream",
+  "v": "SOURCES",
+  "added": [
+   "psu-meteo300-thermal-wind",
+   "psu-meteo300-lesson10",
+   "psu-meteo300-lesson2",
+   "psu-meteo3-upper-air"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "atmospheric-convection",
+  "v": "SOURCES",
+  "added": [
+   "noaa-jetstream-heat-transfer",
+   "psu-meteo3-lesson8",
+   "umd-trend-rayleigh-benard"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "lapse-rates",
+  "v": "SOURCES",
+  "added": [
+   "nws-glossary-lapse-rate",
+   "nws-glossary-inversion",
+   "psu-meteo3-lesson8",
+   "psu-meteo300-lesson2",
+   "psu-meteo300-temp-profile"
+  ],
+  "removed": [
+   "nws-glossary"
+  ]
+ },
+ {
+  "sid": "humidity-and-dew-point",
+  "v": "SOURCES",
+  "added": [
+   "nws-glossary-relative-humidity",
+   "psu-meteo3-lesson4",
+   "psu-meteo300-lesson3",
+   "psu-meteo3-lesson8"
+  ],
+  "removed": [
+   "nws-glossary"
+  ]
+ },
+ {
+  "sid": "mid-latitude-cyclones",
+  "v": "SOURCES",
+  "added": [
+   "nhc-glossary"
+  ],
+  "removed": [
+   "psu-meteo3"
+  ]
+ },
+ {
+  "sid": "insolation",
+  "v": "SOURCES",
+  "added": [
+   "albany-atm623-insolation",
+   "nws-glossary-insolation"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "seasons",
+  "v": "SOURCES",
+  "added": [
+   "nasa-earth-energy-budget",
+   "nws-car-seasons",
+   "albany-atm623-insolation"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "earth-layers#6",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "earth-layers#11",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "earth-layers#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "earth-layers#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "earth-layers#15",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "earth-layers#20",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "earth-layers#21",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "earth-layers#22",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "plate-tectonics#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "plate-tectonics#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "plate-tectonics#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "plate-tectonics#15",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "plate-tectonics#17",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "plate-tectonics#19",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "plate-tectonics#21",
+  "v": "FIX",
+  "field": "openQuestions"
+ },
+ {
+  "sid": "seismic-waves#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "seismic-waves#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "seismic-waves#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "seismic-waves#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "seismic-waves#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "seismic-waves#9",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "seismic-waves#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "earthquake-magnitude#1",
+  "v": "FIX",
+  "field": "summary"
+ },
+ {
+  "sid": "earthquake-magnitude#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "earthquake-magnitude#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "earthquake-magnitude#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "earthquake-magnitude#12",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "earthquake-magnitude#16",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "earthquake-magnitude#21",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "earthquake-magnitude#23",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "geologic-time-scale#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "geologic-time-scale#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "geologic-time-scale#9",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "geologic-time-scale#11",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "geologic-time-scale#12",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "geologic-time-scale#17",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "derivative#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "derivative#16",
+  "v": "DROP",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "derivative#19",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "derivative#21",
+  "v": "FIX",
+  "field": "examples"
+ },
+ {
+  "sid": "fundamental-theorem-of-calculus#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "fundamental-theorem-of-calculus#9",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "differential-equations#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "differential-equations#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "differential-equations#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "differential-equations#10",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "differential-equations#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "differential-equations#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "differential-equations#14",
+  "v": "FIX",
+  "field": "advanced.steps"
+ },
+ {
+  "sid": "differential-equations#15",
+  "v": "FIX",
+  "field": "advanced.steps"
+ },
+ {
+  "sid": "differential-equations#17",
+  "v": "FIX",
+  "field": "examples"
+ },
+ {
+  "sid": "probability-basics#5",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "probability-basics#10",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "probability-basics#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "central-limit-theorem#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "central-limit-theorem#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "central-limit-theorem#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "central-limit-theorem#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "central-limit-theorem#21",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "earth-layers",
+  "v": "SOURCES",
+  "added": [
+   "usgs-dynamic-inside",
+   "usgs-interior-earth",
+   "usgs-dynamic-understanding",
+   "usgs-dynamic-unanswered"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "plate-tectonics",
+  "v": "SOURCES",
+  "added": [
+   "usgs-dynamic-understanding",
+   "usgs-dynamic-developing",
+   "usgs-dynamic-unanswered",
+   "usgs-dynamic-hotspots",
+   "usgs-dynamic-inside",
+   "usgs-interior-earth"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "seismic-waves",
+  "v": "SOURCES",
+  "added": [
+   "mtu-upseis-body-waves",
+   "mtu-upseis-surface-waves",
+   "iris-shadow-zone",
+   "usgs-interior-earth"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "earthquake-magnitude",
+  "v": "SOURCES",
+  "added": [
+   "usgs-magnitude-energy-intensity",
+   "usgs-glossary-earthquake",
+   "usgs-seismogenic-zone-moment"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "geologic-time-scale",
+  "v": "SOURCES",
+  "added": [
+   "nps-geologic-time-scale",
+   "usgs-geologic-age-radioactive-decay",
+   "usgs-geotime-radiometric",
+   "ucl-vermeesch-geochronology-ch2",
+   "nps-radiometric-age-dating"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "derivative",
+  "v": "SOURCES",
+  "added": [
+   "lamar-tangents-rates",
+   "lamar-derivative-definition",
+   "lamar-derivative-interpretation",
+   "lamar-higher-order-derivatives",
+   "d2l-gradient-descent",
+   "hyperphysics-capacitor-discharge"
+  ],
+  "removed": [
+   "d2l"
+  ]
+ },
+ {
+  "sid": "fundamental-theorem-of-calculus",
+  "v": "SOURCES",
+  "added": [
+   "lamar-definite-integral",
+   "lamar-computing-definite-integrals",
+   "lamar-approximating-integrals",
+   "lamar-derivative-interpretation"
+  ],
+  "removed": [
+   "nist-dlmf"
+  ]
+ },
+ {
+  "sid": "differential-equations",
+  "v": "SOURCES",
+  "added": [
+   "lamar-de-definitions",
+   "lamar-de-eulers-method",
+   "lamar-de-direction-fields",
+   "lamar-de-modeling",
+   "lamar-exp-log-applications",
+   "chasnov-malthusian-growth",
+   "hyperphysics-capacitor-discharge"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "probability-basics",
+  "v": "SOURCES",
+  "added": [
+   "psu-stat414-lesson02",
+   "psu-stat500-lesson02",
+   "probabilitycourse-lln",
+   "psu-stat500-lesson04"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "central-limit-theorem",
+  "v": "SOURCES",
+  "added": [
+   "psu-stat414-lesson27",
+   "psu-stat500-lesson04",
+   "psu-stat500-lesson03",
+   "nist-tn1297-appendix-d"
+  ],
+  "removed": []
+ }
+]

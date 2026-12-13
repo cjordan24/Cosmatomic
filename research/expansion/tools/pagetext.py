@@ -7,12 +7,12 @@
 Text extraction is deliberately simple and fixed (stdlib html.parser: drop script/style/nav markup, keep text
 with spaces between blocks) so the agents and the orchestrator read exactly the same words. PDFs are not
 extracted (no PDF tooling on this machine): fetch reports ERROR pdf.
-Cache: <scratchpad>/w6-pages/ (untrusted downloaded data; never executed).
+Cache: $PAGETEXT_CACHE (default: the W7 session scratchpad w7-pages/) (untrusted downloaded data; never executed).
 """
 import hashlib, html, os, re, sys, unicodedata, urllib.parse, urllib.request, urllib.robotparser
 from html.parser import HTMLParser
 
-CACHE = '/private/tmp/claude-501/s/515535870044/scratchpad/w6-pages'
+CACHE = os.environ.get('PAGETEXT_CACHE', '/private/tmp/claude-501/s/207238914700/scratchpad/w7-pages')
 UA = 'Mozilla/5.0 (compatible; science-source-check/1.0)'
 os.makedirs(CACHE, exist_ok=True)
 
@@ -55,7 +55,8 @@ def fetch(url):
     if not ok: raise RuntimeError(f'disallowed by {why}')
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'text/html,text/plain,*/*'})
     with urllib.request.urlopen(req, timeout=60) as r:
-        ctype = r.headers.get('Content-Type', ''); raw = r.read()
+        ctype = r.headers.get('Content-Type', ''); raw = r.read(); status = r.status
+    if status != 200: raise RuntimeError(f'HTTP {status} (not a normal page: challenge or rate limit)')
     if 'pdf' in ctype or raw[:5] == b'%PDF-': raise RuntimeError('pdf (not extractable here)')
     s = raw.decode('utf-8', 'replace')
     if 'html' in ctype or '<html' in s[:2000].lower():

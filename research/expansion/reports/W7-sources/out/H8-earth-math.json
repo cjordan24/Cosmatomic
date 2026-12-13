@@ -1,0 +1,2255 @@
+{
+ "group": "H8-earth-math",
+ "pages": [
+  {
+   "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+   "status": "read",
+   "note": "crust, mantle, core, lithosphere, asthenosphere, egg analogy"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/interior/",
+   "status": "read",
+   "note": "seismic evidence, Moho, S waves and liquid outer core, iron core"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+   "status": "read",
+   "note": "plate boundaries, subduction, GPS, boundary zones"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/dynamic/unanswered.html",
+   "status": "read",
+   "note": "driving forces, mantle flow"
+  },
+  {
+   "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/dynamic/historical.html",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/dynamic/developing.html",
+   "status": "read",
+   "note": "seafloor spreading, recycling of crust"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/dynamic/hotspots.html",
+   "status": "read",
+   "note": "hotspots mostly under plate interiors"
+  },
+  {
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://www.mtu.edu/geo/community/seismology/learn/seismology-study/body-wave/",
+   "status": "read",
+   "note": "P and S waves, liquids"
+  },
+  {
+   "url": "https://www.mtu.edu/geo/community/seismology/learn/seismology-study/surface-wave/",
+   "status": "read",
+   "note": "surface waves slower, arrive after body waves"
+  },
+  {
+   "url": "https://www.iris.edu/hq/inclass/animation/121",
+   "status": "read",
+   "note": "S and P shadow zones"
+  },
+  {
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/what-are-effects-earthquakes",
+   "status": "read",
+   "note": "says S waves most damaging; not cited"
+  },
+  {
+   "url": "https://www.usgs.gov/media/images/p-wave-and-s-wave-paths-through-earth",
+   "status": "read",
+   "note": "one-line caption; not cited"
+  },
+  {
+   "url": "https://www.usgs.gov/media/images/shadowzonegif",
+   "status": "read",
+   "note": "caption only; IRIS page preferred"
+  },
+  {
+   "url": "https://www.mtu.edu/geo/community/seismology/learn/earthquake-measure/seismic-waves/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.usgs.gov/faqs/what-are-seismic-waves",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/magnitude-types",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+   "status": "read",
+   "note": "tenfold amplitude, 32x energy, rigidity/area/slip; moment formula itself only in an image"
+  },
+  {
+   "url": "https://www.usgs.gov/glossary/earthquake-hazards-program",
+   "status": "read",
+   "note": "magnitude, seismic moment, Richter scale entries"
+  },
+  {
+   "url": "https://www.usgs.gov/media/images/seismogenic-zonegif",
+   "status": "read",
+   "note": "Moment = (mu) A D with variable definitions; mu renders as '?' in page text"
+  },
+  {
+   "url": "https://earthquake.usgs.gov/learn/glossary/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+   "status": "read",
+   "note": "existing source; 4.54 Ga, consistency within a few percent"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/geotime/radiometric.html",
+   "status": "read",
+   "note": "age equation is an image; two or more methods to confirm"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/geotime/relative.html",
+   "status": "read",
+   "note": "relative time; not cited (same text on USGS educational page)"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/geotime/divisions.html",
+   "status": "read",
+   "note": "divisions only in an image"
+  },
+  {
+   "url": "https://www.usgs.gov/educational-resources/geologic-age-using-radioactive-decay-determine-geologic-age",
+   "status": "read",
+   "note": "age equation and variables in text"
+  },
+  {
+   "url": "https://pieter-vermeesch.es.ucl.ac.uk/geotopes/indexch2.html",
+   "status": "read",
+   "note": "derivation of age equation, P0 = P + D"
+  },
+  {
+   "url": "https://www.nps.gov/subjects/geology/time-scale.htm",
+   "status": "read",
+   "note": "eons, eras, periods, epochs; ICS refines scale"
+  },
+  {
+   "url": "https://www.nps.gov/subjects/geology/radiometric-age-dating.htm",
+   "status": "read",
+   "note": "existing source; fixed decay rate, ratio gives age"
+  },
+  {
+   "url": "https://www.nps.gov/subjects/fossils/mass-extinctions-through-geologic-time.htm",
+   "status": "read",
+   "note": "existing source"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/clkroc.html",
+   "status": "read",
+   "note": "half-life table only; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/raddat.html",
+   "status": "read",
+   "note": "general; not cited"
+  },
+  {
+   "url": "https://stratigraphy.org/timescale/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://stratigraphy.org/chart",
+   "status": "failed",
+   "note": "no text"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/Tangents_Rates.aspx",
+   "status": "read",
+   "note": "secant to tangent, average vs instantaneous rate"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DefnofDerivative.aspx",
+   "status": "read",
+   "note": "limit definition, |x| not differentiable, differentiable implies continuous"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DerivativeInterp.aspx",
+   "status": "read",
+   "note": "rate of change, slope, velocity"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/HigherOrderDerivatives.aspx",
+   "status": "read",
+   "note": "acceleration as derivative of velocity"
+  },
+  {
+   "url": "https://d2l.ai/chapter_optimization/gd.html",
+   "status": "read",
+   "note": "gradient descent: step opposite the gradient of the loss"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capdis.html",
+   "status": "read",
+   "note": "existing source; current defined by a derivative of charge"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capac.html",
+   "status": "read",
+   "note": "no derivative statement; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/accap.html",
+   "status": "read",
+   "note": "no I = C dV/dt in text; not cited"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDefiniteIntegral.aspx",
+   "status": "read",
+   "note": "existing source; FTC Part I"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/ComputingDefiniteIntegrals.aspx",
+   "status": "read",
+   "note": "FTC Part II, any antiderivative, constant cancels"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/ApproximatingDefIntegrals.aspx",
+   "status": "read",
+   "note": "existing source; not all integrals can be computed"
+  },
+  {
+   "url": "https://dlmf.nist.gov/7.2",
+   "status": "read",
+   "note": "error function defined as integral of e^(-t^2); not cited after FIX"
+  },
+  {
+   "url": "https://dlmf.nist.gov/",
+   "status": "read",
+   "note": "front page, contents only"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/Definitions.aspx",
+   "status": "read",
+   "note": "order, solution, initial conditions, IVP, Newton's second law"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.aspx",
+   "status": "read",
+   "note": "most equations unsolvable; Euler's method; step size vs error"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/Modeling.aspx",
+   "status": "read",
+   "note": "existing source; modeling, population rate proportional"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/DirectionFields.aspx",
+   "status": "read",
+   "note": "almost every physical situation described by a DE"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/Alg/ExpLogApplications.aspx",
+   "status": "read",
+   "note": "existing source; Q = Q0 e^(kt), k sign"
+  },
+  {
+   "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.01%3A_The_Malthusian_Growth_Model",
+   "status": "read",
+   "note": "existing source; dN/dt = (b-d)N"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capchg.html",
+   "status": "read",
+   "note": "charging description; equation in image"
+  },
+  {
+   "url": "https://online.stat.psu.edu/stat414/Lesson02",
+   "status": "read",
+   "note": "sample space, event, classical N(A)/N(S), relative frequency"
+  },
+  {
+   "url": "https://online.stat.psu.edu/stat500/Lesson02",
+   "status": "read",
+   "note": "probability rules, complements, mutually exclusive, independence"
+  },
+  {
+   "url": "https://www.probabilitycourse.com/chapter7/7_1_1_law_of_large_numbers.php",
+   "status": "read",
+   "note": "law of large numbers"
+  },
+  {
+   "url": "https://online.stat.psu.edu/stat500/Lesson04",
+   "status": "read",
+   "note": "standard error of mean and of sample proportion"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/Probability.aspx",
+   "status": "read",
+   "note": "existing source; density functions"
+  },
+  {
+   "url": "https://online.stat.psu.edu/stat414/book/export/html/632",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://online.stat.psu.edu/stat414/Lesson27",
+   "status": "read",
+   "note": "CLT statement, finite mean and variance, skewness vs sample size"
+  },
+  {
+   "url": "https://online.stat.psu.edu/stat500/Lesson03",
+   "status": "read",
+   "note": "empirical rule 68-95-99.7"
+  },
+  {
+   "url": "https://www.nist.gov/pml/nist-tn-1297-appendix-d-clarification-and-additional-guidance",
+   "status": "read",
+   "note": "systematic error defined via mean of infinitely many measurements"
+  },
+  {
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm",
+   "status": "read",
+   "note": "existing source; CLT paragraph"
+  },
+  {
+   "url": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc456.htm",
+   "status": "read",
+   "note": "existing source; 1/sqrt(n)"
+  },
+  {
+   "url": "https://www.itl.nist.gov/div898/handbook/mpc/section1/mpc113.htm",
+   "status": "read",
+   "note": "existing source; bias, calibration"
+  },
+  {
+   "url": "https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc52.htm",
+   "status": "read",
+   "note": "random errors cannot be corrected, biases can; not cited"
+  },
+  {
+   "url": "https://online.stat.psu.edu/stat500/lesson/3/3.3/3.3.4",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://online.stat.psu.edu/stat500/book/export/html/507",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://online.stat.psu.edu/stat200/lesson/2/2.2/2.2.7",
+   "status": "read",
+   "note": "short; not cited"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "usgs-dynamic-inside",
+   "title": "Inside the Earth [This Dynamic Earth, USGS]",
+   "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+   "kind": "book",
+   "authors": "W. Jacquelyne Kious and Robert I. Tilling (USGS)",
+   "year": "1996",
+   "institution": "U.S. Geological Survey",
+   "usedFor": [
+    "Earth has three main layers, crust, mantle and core, compared to a boiled egg; crust rigid and very thin; mantle hot semi-solid rock about 2,900 km thick",
+    "Core metallic (iron-nickel), with a liquid outer core and a solid inner core",
+    "Crust plus cooler rigid upper mantle form the lithosphere (Greek for stone), broken into moving plates that move on the slowly flowing asthenosphere (Greek for weak)"
+   ]
+  },
+  {
+   "id": "usgs-interior-earth",
+   "title": "The Interior of the Earth",
+   "url": "https://pubs.usgs.gov/gip/interior/",
+   "kind": "book",
+   "authors": "Eugene C. Robertson (USGS)",
+   "year": "n.d.",
+   "institution": "U.S. Geological Survey",
+   "usedFor": [
+    "Knowledge of the interior comes mainly from paths of earthquake waves; nobody has seen the Moho, detected by a jump in wave speed; deepest hole 12 km",
+    "Wave paths curve because speed changes with depth; outer core presumed liquid because it does not transmit S waves; core mainly iron",
+    "Plates include crust and part of upper mantle and move a few centimetres per year; crust much thinner under oceans"
+   ]
+  },
+  {
+   "id": "mtu-upseis-body-waves",
+   "title": "Body Waves (UPSeis, Michigan Technological University)",
+   "url": "https://www.mtu.edu/geo/community/seismology/learn/seismology-study/body-wave/",
+   "kind": "book",
+   "authors": "Michigan Technological University, UPSeis",
+   "year": "n.d.",
+   "institution": "Michigan Technological University",
+   "usedFor": [
+    "P (primary) waves are fastest, compressional, push and pull rock like sound waves, and move through solid rock and fluids",
+    "S (secondary) waves are about 1.7 times slower, move rock perpendicular to travel, and cannot move through liquids, showing the outer core is liquid"
+   ]
+  },
+  {
+   "id": "mtu-upseis-surface-waves",
+   "title": "Surface Waves (UPSeis, Michigan Technological University)",
+   "url": "https://www.mtu.edu/geo/community/seismology/learn/seismology-study/surface-wave/",
+   "kind": "book",
+   "authors": "Michigan Technological University, UPSeis",
+   "year": "n.d.",
+   "institution": "Michigan Technological University",
+   "usedFor": [
+    "Surface waves travel more slowly than body waves and arrive after them, with lower frequency and larger amplitude",
+    "Love waves move the ground horizontally; Rayleigh waves roll and cause most of the shaking felt"
+   ]
+  },
+  {
+   "id": "iris-shadow-zone",
+   "title": "Seismic Shadow Zone: Basic Introduction",
+   "url": "https://www.iris.edu/hq/inclass/animation/121",
+   "kind": "book",
+   "authors": "IRIS / EarthScope Consortium",
+   "year": "n.d.",
+   "institution": "EarthScope Consortium (NSF SAGE)",
+   "usedFor": [
+    "S waves are stopped by the liquid outer core and do not reappear beyond about 103-104 degrees; P waves are refracted and absent between about 104 and 140 degrees",
+    "This led scientists in the early 1900s to deduce a liquid outer core"
+   ]
+  },
+  {
+   "id": "usgs-magnitude-energy-intensity",
+   "title": "Earthquake Magnitude, Energy Release, and Shaking Intensity",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+   "kind": "report",
+   "authors": "U.S. Geological Survey Earthquake Hazards Program",
+   "year": "n.d.",
+   "institution": "U.S. Geological Survey",
+   "usedFor": [
+    "Each whole magnitude step is a tenfold increase in seismogram amplitude and about 32 times more energy release",
+    "Richter ML now used mainly for small local quakes; moment magnitude more accurate otherwise; seismic moment uses rigidity, slipped fault area and slip distance"
+   ]
+  },
+  {
+   "id": "usgs-glossary-earthquake",
+   "title": "Earthquake Hazards Program glossary",
+   "url": "https://www.usgs.gov/glossary/earthquake-hazards-program",
+   "kind": "database",
+   "authors": "U.S. Geological Survey",
+   "year": "n.d.",
+   "institution": "U.S. Geological Survey",
+   "usedFor": [
+    "ML, Ms and Mb have limited range and do not measure the largest earthquakes well; Mw, based on seismic moment, applies to all sizes",
+    "Seismic moment is based on rupture area, average slip and the force needed to overcome friction"
+   ]
+  },
+  {
+   "id": "usgs-seismogenic-zone-moment",
+   "title": "seismogenic zone.gif (USGS image page)",
+   "url": "https://www.usgs.gov/media/images/seismogenic-zonegif",
+   "kind": "database",
+   "authors": "U.S. Geological Survey",
+   "year": "2021",
+   "institution": "U.S. Geological Survey",
+   "usedFor": [
+    "Moment = shear modulus x A x D, with shear modulus about 32 GPa in crust and 75 GPa in mantle, A = LW the rupture area, D the average displacement"
+   ]
+  },
+  {
+   "id": "nps-geologic-time-scale",
+   "title": "Geologic Time Scale - Geology (U.S. National Park Service)",
+   "url": "https://www.nps.gov/subjects/geology/time-scale.htm",
+   "kind": "report",
+   "authors": "National Park Service, Geologic Resources Division",
+   "year": "n.d.",
+   "institution": "U.S. National Park Service",
+   "usedFor": [
+    "Geologists subdivide time like a calendar; the time scale has eons, eras, periods and epochs with dates in millions of years",
+    "Segments defined by major geologic events and appearance or disappearance of life-forms; scale refined by international committees including ICS"
+   ]
+  },
+  {
+   "id": "usgs-geologic-age-radioactive-decay",
+   "title": "Geologic Age: Using Radioactive Decay to Determine Geologic Age",
+   "url": "https://www.usgs.gov/educational-resources/geologic-age-using-radioactive-decay-determine-geologic-age",
+   "kind": "report",
+   "authors": "U.S. Geological Survey",
+   "year": "n.d.",
+   "institution": "U.S. Geological Survey",
+   "usedFor": [
+    "Age equation t = (1/decay constant) ln(1 + D/P), with t the age, D daughter atoms today, P parent atoms today; half-life = ln2/decay constant",
+    "Geologists reconstruct the sequence of events from stratigraphy and paleontology"
+   ]
+  },
+  {
+   "id": "usgs-geotime-radiometric",
+   "title": "Geologic Time: Radiometric Time Scale",
+   "url": "https://pubs.usgs.gov/gip/geotime/radiometric.html",
+   "kind": "book",
+   "authors": "William L. Newman (USGS)",
+   "year": "n.d.",
+   "institution": "U.S. Geological Survey",
+   "usedFor": [
+    "Parent-daughter pairs and half-lives used to date rocks; two or more methods used on the same rock to confirm results; time scale revised as isotope behaviour is better understood"
+   ]
+  },
+  {
+   "id": "ucl-vermeesch-geochronology-ch2",
+   "title": "2 Basic notions of radiometric geochronology",
+   "url": "https://pieter-vermeesch.es.ucl.ac.uk/geotopes/indexch2.html",
+   "kind": "book",
+   "authors": "Pieter Vermeesch",
+   "year": "n.d.",
+   "institution": "University College London",
+   "usedFor": [
+    "Derives the age equation from exponential decay dP/dt = -λP, using P0 = P + D, so t = (1/λ) ln(1 + D/P); half-life = ln(2)/λ"
+   ]
+  },
+  {
+   "id": "lamar-tangents-rates",
+   "title": "Calculus I - Tangent Lines and Rates of Change",
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/Tangents_Rates.aspx",
+   "kind": "book",
+   "authors": "Paul Dawkins",
+   "year": "n.d.",
+   "institution": "Lamar University (Paul's Online Notes)",
+   "usedFor": [
+    "Secant slopes approach the tangent slope as the second point moves closer; average rate of change estimates the instantaneous rate; units of rate are output per input"
+   ]
+  },
+  {
+   "id": "lamar-derivative-definition",
+   "title": "Calculus I - The Definition of the Derivative",
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DefnofDerivative.aspx",
+   "kind": "book",
+   "authors": "Paul Dawkins",
+   "year": "n.d.",
+   "institution": "Lamar University (Paul's Online Notes)",
+   "usedFor": [
+    "f'(x) = lim h->0 [f(x+h) - f(x)]/h; derivative does not exist if the limit does not exist; |x| not differentiable at 0",
+    "Differentiable at a point implies continuous there, not the reverse"
+   ]
+  },
+  {
+   "id": "lamar-derivative-interpretation",
+   "title": "Calculus I - Interpretation of the Derivative",
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DerivativeInterp.aspx",
+   "kind": "book",
+   "authors": "Paul Dawkins",
+   "year": "n.d.",
+   "institution": "Lamar University (Paul's Online Notes)",
+   "usedFor": [
+    "Derivative as instantaneous rate of change, slope of the tangent line, and velocity of a moving object; horizontal tangent means zero derivative"
+   ]
+  },
+  {
+   "id": "lamar-higher-order-derivatives",
+   "title": "Calculus I - Higher Order Derivatives",
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/HigherOrderDerivatives.aspx",
+   "kind": "book",
+   "authors": "Paul Dawkins",
+   "year": "n.d.",
+   "institution": "Lamar University (Paul's Online Notes)",
+   "usedFor": [
+    "Acceleration is the first derivative of velocity and the second derivative of position"
+   ]
+  },
+  {
+   "id": "d2l-gradient-descent",
+   "title": "Gradient Descent - Dive into Deep Learning",
+   "url": "https://d2l.ai/chapter_optimization/gd.html",
+   "kind": "book",
+   "authors": "Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola",
+   "year": "n.d.",
+   "institution": "d2l.ai (Dive into Deep Learning)",
+   "usedFor": [
+    "Deep learning optimizers evaluate the gradient of the loss and step in the opposite direction; the negative gradient is the direction of steepest local descent"
+   ]
+  },
+  {
+   "id": "lamar-computing-definite-integrals",
+   "title": "Calculus I - Computing Definite Integrals",
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/ComputingDefiniteIntegrals.aspx",
+   "kind": "book",
+   "authors": "Paul Dawkins",
+   "year": "n.d.",
+   "institution": "Lamar University (Paul's Online Notes)",
+   "usedFor": [
+    "FTC Part II: for f continuous on [a,b] and any antiderivative F, the integral equals F(b) - F(a); the constant of integration cancels; integrand must be continuous on the interval"
+   ]
+  },
+  {
+   "id": "lamar-de-definitions",
+   "title": "Differential Equations - Definitions",
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/Definitions.aspx",
+   "kind": "book",
+   "authors": "Paul Dawkins",
+   "year": "n.d.",
+   "institution": "Lamar University (Paul's Online Notes)",
+   "usedFor": [
+    "A differential equation contains derivatives; order is the largest derivative; a solution satisfies the equation; Newton's second law as a DE",
+    "Initial conditions pick out one of infinitely many solutions; an IVP is a DE plus the needed initial conditions, whose number depends on order"
+   ]
+  },
+  {
+   "id": "lamar-de-eulers-method",
+   "title": "Differential Equations - Euler's Method",
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.aspx",
+   "kind": "book",
+   "authors": "Paul Dawkins",
+   "year": "n.d.",
+   "institution": "Lamar University (Paul's Online Notes)",
+   "usedFor": [
+    "Most first order differential equations cannot be solved exactly and are approximated numerically by Euler's method; smaller step size improves accuracy (10x smaller step, about 10x less error in the example)"
+   ]
+  },
+  {
+   "id": "lamar-de-direction-fields",
+   "title": "Differential Equations - Direction Fields",
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/DirectionFields.aspx",
+   "kind": "book",
+   "authors": "Paul Dawkins",
+   "year": "n.d.",
+   "institution": "Lamar University (Paul's Online Notes)",
+   "usedFor": [
+    "Almost every physical situation in nature can be described with a differential equation; modeling a falling object with gravity and air resistance"
+   ]
+  },
+  {
+   "id": "psu-stat414-lesson02",
+   "title": "2 Properties of Probability – STAT 414 | Introduction to Probability Theory",
+   "url": "https://online.stat.psu.edu/stat414/Lesson02",
+   "kind": "book",
+   "authors": "Penn State Department of Statistics",
+   "year": "n.d.",
+   "institution": "Pennsylvania State University, Eberly College of Science",
+   "usedFor": [
+    "Sample space is the collection of all possible outcomes of a random experiment; an event is a subset of it; P(S) = 1",
+    "Classical approach P(A) = N(A)/N(S) for equally likely outcomes; relative frequency of heads approximates 0.50 for a fair coin"
+   ]
+  },
+  {
+   "id": "psu-stat500-lesson02",
+   "title": "2 Probability – STAT 500 | Applied Statistics",
+   "url": "https://online.stat.psu.edu/stat500/Lesson02",
+   "kind": "book",
+   "authors": "Penn State Department of Statistics",
+   "year": "n.d.",
+   "institution": "Pennsylvania State University, Eberly College of Science",
+   "usedFor": [
+    "Probabilities lie between 0 and 1; complement rule; P(A or B) = P(A) + P(B) for mutually exclusive events; relative frequency approaches the true probability over many trials",
+    "Independent if knowing B does not change P(A); then P(A and B) = P(A)P(B); coin flips do not affect later flips"
+   ]
+  },
+  {
+   "id": "probabilitycourse-lln",
+   "title": "7.1.1 Law of Large Numbers",
+   "url": "https://www.probabilitycourse.com/chapter7/7_1_1_law_of_large_numbers.php",
+   "kind": "book",
+   "authors": "Hossein Pishro-Nik",
+   "year": "n.d.",
+   "institution": "Introduction to Probability, Statistics and Random Processes (Kappa Research)",
+   "usedFor": [
+    "Repeating an experiment independently many times, the average should be close to the expected value; weak law: P(|mean - mu| >= epsilon) -> 0 as n -> infinity for i.i.d. variables"
+   ]
+  },
+  {
+   "id": "psu-stat500-lesson04",
+   "title": "4 Sampling Distributions – STAT 500 | Applied Statistics",
+   "url": "https://online.stat.psu.edu/stat500/Lesson04",
+   "kind": "book",
+   "authors": "Penn State Department of Statistics",
+   "year": "n.d.",
+   "institution": "Pennsylvania State University, Eberly College of Science",
+   "usedFor": [
+    "Standard deviation of the sample mean, the standard error, is sigma/sqrt(n); CLT needs a large sample (n > 30 rule of thumb)",
+    "Standard error of a sample proportion is sqrt(p(1-p)/n)"
+   ]
+  },
+  {
+   "id": "psu-stat414-lesson27",
+   "title": "27 The Central Limit Theorem – STAT 414 | Introduction to Probability Theory",
+   "url": "https://online.stat.psu.edu/stat414/Lesson27",
+   "kind": "book",
+   "authors": "Penn State Department of Statistics",
+   "year": "n.d.",
+   "institution": "Pennsylvania State University, Eberly College of Science",
+   "usedFor": [
+    "For a random sample from any distribution with finite mean and variance, the sample mean is approximately N(mu, sigma^2/n) for sufficiently large n",
+    "Symmetric distributions need n of 4-5; skewed need 25-30 or more; larger n gives smaller variance of the sample mean"
+   ]
+  },
+  {
+   "id": "psu-stat500-lesson03",
+   "title": "3 Probability Distributions – STAT 500 | Applied Statistics",
+   "url": "https://online.stat.psu.edu/stat500/Lesson03",
+   "kind": "book",
+   "authors": "Penn State Department of Statistics",
+   "year": "n.d.",
+   "institution": "Pennsylvania State University, Eberly College of Science",
+   "usedFor": [
+    "Empirical rule: in a normal distribution roughly 68%, 95% and 99.7% of observations lie within one, two and three standard deviations of the mean"
+   ]
+  },
+  {
+   "id": "nist-tn1297-appendix-d",
+   "title": "NIST TN 1297: Appendix D. Clarification and Additional Guidance",
+   "url": "https://www.nist.gov/pml/nist-tn-1297-appendix-d-clarification-and-additional-guidance",
+   "kind": "report",
+   "authors": "Barry N. Taylor and Chris E. Kuyatt (NIST)",
+   "year": "1994",
+   "institution": "National Institute of Standards and Technology",
+   "usedFor": [
+    "Systematic error is the mean of an infinite number of repeated measurements minus the value of the measurand; random error is a result minus that mean",
+    "Systematic error cannot be completely known, so correction cannot be complete"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "earth-layers",
+   "add_sources": [
+    "usgs-dynamic-inside",
+    "usgs-interior-earth",
+    "usgs-dynamic-understanding",
+    "usgs-dynamic-unanswered"
+   ],
+   "remove_sources": [],
+   "note": "Only an NPS plate page was cited; USGS 'Inside the Earth' and 'Interior of the Earth' cover layers, seismology and the liquid outer core."
+  },
+  {
+   "slug": "plate-tectonics",
+   "add_sources": [
+    "usgs-dynamic-understanding",
+    "usgs-dynamic-developing",
+    "usgs-dynamic-unanswered",
+    "usgs-dynamic-hotspots",
+    "usgs-dynamic-inside",
+    "usgs-interior-earth"
+   ],
+   "remove_sources": [],
+   "note": "Cited pages lacked boundaries, forces and measurement; other This Dynamic Earth chapters (existing ids) and USGS Interior page cover them."
+  },
+  {
+   "slug": "seismic-waves",
+   "add_sources": [
+    "mtu-upseis-body-waves",
+    "mtu-upseis-surface-waves",
+    "iris-shadow-zone",
+    "usgs-interior-earth"
+   ],
+   "remove_sources": [],
+   "note": "Only a general USGS page was cited; Michigan Tech UPSeis body/surface-wave pages and the IRIS shadow-zone page cover wave types, liquids and shadows."
+  },
+  {
+   "slug": "earthquake-magnitude",
+   "add_sources": [
+    "usgs-magnitude-energy-intensity",
+    "usgs-glossary-earthquake",
+    "usgs-seismogenic-zone-moment"
+   ],
+   "remove_sources": [],
+   "note": "Moment equation and 32x claim lacked pages; USGS energy page (32x energy, not moment), glossary and moment-diagram page added. Moment factor reworded to energy."
+  },
+  {
+   "slug": "geologic-time-scale",
+   "add_sources": [
+    "nps-geologic-time-scale",
+    "usgs-geologic-age-radioactive-decay",
+    "usgs-geotime-radiometric",
+    "ucl-vermeesch-geochronology-ch2",
+    "nps-radiometric-age-dating"
+   ],
+   "remove_sources": [],
+   "note": "Divisions and age equation were only in the ICS PDF or images; NPS time-scale page and USGS/UCL text pages state them."
+  },
+  {
+   "slug": "derivative",
+   "add_sources": [
+    "lamar-tangents-rates",
+    "lamar-derivative-definition",
+    "lamar-derivative-interpretation",
+    "lamar-higher-order-derivatives",
+    "d2l-gradient-descent",
+    "hyperphysics-capacitor-discharge"
+   ],
+   "remove_sources": [
+    {
+     "id": "d2l",
+     "why": "d2l.ai front page is only a table of contents; replaced by its gradient-descent chapter"
+    }
+   ],
+   "note": "Only a d2l front page and an unreadable Cauchy scan were cited; Paul's Online Notes calculus pages and the d2l gradient-descent chapter now back the text."
+  },
+  {
+   "slug": "fundamental-theorem-of-calculus",
+   "add_sources": [
+    "lamar-definite-integral",
+    "lamar-computing-definite-integrals",
+    "lamar-approximating-integrals",
+    "lamar-derivative-interpretation"
+   ],
+   "remove_sources": [
+    {
+     "id": "nist-dlmf",
+     "why": "DLMF front page is a chapter list with nothing on the theorem"
+    }
+   ],
+   "note": "Only the DLMF front page was cited; Paul's Online Notes pages state both parts, continuity conditions and the cancelling constant."
+  },
+  {
+   "slug": "differential-equations",
+   "add_sources": [
+    "lamar-de-definitions",
+    "lamar-de-eulers-method",
+    "lamar-de-direction-fields",
+    "lamar-de-modeling",
+    "lamar-exp-log-applications",
+    "chasnov-malthusian-growth",
+    "hyperphysics-capacitor-discharge"
+   ],
+   "remove_sources": [],
+   "note": "Only an archive.org record for Maxwell was cited; Paul's Online Notes DE pages, Chasnov and HyperPhysics now back definitions, examples and numerics."
+  },
+  {
+   "slug": "probability-basics",
+   "add_sources": [
+    "psu-stat414-lesson02",
+    "psu-stat500-lesson02",
+    "probabilitycourse-lln",
+    "psu-stat500-lesson04"
+   ],
+   "remove_sources": [],
+   "note": "MIT 18.05 PDFs unreadable; Penn State STAT 414/500 lessons and Pishro-Nik's LLN page cover the same content. MIT PDFs kept (unreadable, not wrong)."
+  },
+  {
+   "slug": "central-limit-theorem",
+   "add_sources": [
+    "psu-stat414-lesson27",
+    "psu-stat500-lesson04",
+    "psu-stat500-lesson03",
+    "nist-tn1297-appendix-d"
+   ],
+   "remove_sources": [],
+   "note": "Conditions, 68-95-99.7 and systematic error were only in the unreadable MIT PDF; Penn State lessons and NIST TN 1297 Appendix D now cover them."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "earth-layers#1",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-inside",
+   "quote": "The rigid lithosphere is thought to \"float\" or move about on the slowly flowing asthenosphere."
+  },
+  {
+   "sid": "earth-layers#2",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-inside",
+   "quote": "This layered structure can be compared to that of a boiled egg."
+  },
+  {
+   "sid": "earth-layers#3",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-inside",
+   "quote": "The crust, the outermost layer, is rigid and very thin compared with the other two."
+  },
+  {
+   "sid": "earth-layers#4",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-unanswered",
+   "quote": "so too can solid rock in the mantle when subjected to heat and pressure in the Earth's interior over millions of years"
+  },
+  {
+   "sid": "earth-layers#5",
+   "v": "SUPPORTED",
+   "src": "usgs-interior-earth",
+   "quote": "The core is presumed to be composed principally of iron"
+  },
+  {
+   "sid": "earth-layers#6",
+   "v": "FIX",
+   "new": "The top of the mantle and the crust together form the lithosphere (from the Greek for “stone”), a rigid outer layer that is broken into plates.",
+   "src": "usgs-dynamic-inside",
+   "quote": "Together they form a rigid layer of rock called the lithosphere (from lithos, Greek for stone)",
+   "why": "page glosses lithos as stone, not rock sphere"
+  },
+  {
+   "sid": "earth-layers#7",
+   "v": "FRAMING",
+   "why": "transition introducing the two lists that follow"
+  },
+  {
+   "sid": "earth-layers#8",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-inside",
+   "quote": "our planet is made up of three main layers: crust, mantle, and core"
+  },
+  {
+   "sid": "earth-layers#9",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-inside",
+   "quote": "a 2,200 km-thick liquid outer core and a 1,250 km-thick solid inner core"
+  },
+  {
+   "sid": "earth-layers#10",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-inside",
+   "quote": "Not surprisingly, the Earth's internal structure influences plate tectonics."
+  },
+  {
+   "sid": "earth-layers#11",
+   "v": "FIX",
+   "new": "Oceanic crust is much thinner than continental crust, and continental rocks are relatively light, which is why it is oceanic plates that sink at subduction zones.",
+   "src": "usgs-dynamic-understanding",
+   "quote": "neither is subducted because the continental rocks are relatively light",
+   "why": "pages give thinness and continental lightness, not oceanic crust density"
+  },
+  {
+   "sid": "earth-layers#12",
+   "v": "SUPPORTED",
+   "src": "usgs-interior-earth",
+   "quote": "No one has ever seen this boundary, but it can be detected by a sharp increase downward in the speed of earthquake waves there."
+  },
+  {
+   "sid": "earth-layers#13",
+   "v": "FIX",
+   "new": "Seismic wave speeds change with depth, so wave paths curve; waves can also bounce (reflect), for example off the surface.",
+   "src": "usgs-interior-earth",
+   "quote": "The paths curve because the different rock types found at different depths change the speed at which the waves travel.",
+   "why": "page shows reflection at the surface, not at every boundary"
+  },
+  {
+   "sid": "earth-layers#14",
+   "v": "FIX",
+   "new": "Shear (S) waves do not pass through the outer core, which is the main reason it is thought to be liquid.",
+   "src": "usgs-interior-earth",
+   "quote": "The outer core is presumed to be liquid because it does not transmit shear (S) waves",
+   "why": "page gives S-wave evidence, not the far-side shadow argument"
+  },
+  {
+   "sid": "earth-layers#15",
+   "v": "FIX",
+   "new": "Simplification: real layers vary from place to place; the lithosphere, for example, is thinnest under the oceans.",
+   "src": "usgs-dynamic-inside",
+   "quote": "The lithosphere tends to be thinnest under the oceans and in volcanically active continental areas",
+   "why": "no readable page found on seismic tomography"
+  },
+  {
+   "sid": "earth-layers#16",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-inside",
+   "quote": "the mantle might be thought of as the white of a boiled egg"
+  },
+  {
+   "sid": "earth-layers#17",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-inside",
+   "quote": "Unlike the yolk of an egg, however, the Earth's core is actually made up of two distinct parts"
+  },
+  {
+   "sid": "earth-layers#18",
+   "v": "FRAMING",
+   "why": "limit of the analogy, not a data claim"
+  },
+  {
+   "sid": "earth-layers#19",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "earth-layers#20",
+   "v": "FIX",
+   "new": "The mantle is a dense, hot layer of semi-solid rock.",
+   "src": "usgs-dynamic-inside",
+   "quote": "Below the crust is the mantle, a dense, hot layer of semi-solid rock",
+   "why": "page says semi-solid, not almost entirely solid"
+  },
+  {
+   "sid": "earth-layers#21",
+   "v": "FIX",
+   "new": "It can flow, but only slowly, over long periods of geological time.",
+   "src": "usgs-dynamic-unanswered",
+   "quote": "can flow, albeit slowly, in response to steady forces applied for long periods of time",
+   "why": "putty comparison not on page"
+  },
+  {
+   "sid": "earth-layers#22",
+   "v": "FIX",
+   "new": "Magma forms where rock partly melts, for example in a plate sinking beneath another.",
+   "src": "usgs-dynamic-understanding",
+   "quote": "Magmas that form island arcs are produced by the partial melting of the descending plate",
+   "why": "'only' and 'local conditions' generalisation not on page"
+  },
+  {
+   "sid": "plate-tectonics#1",
+   "v": "SUPPORTED",
+   "src": "nps-plate-tectonics",
+   "quote": "The thin outer layer, the one we live on, is broken into several plates that move relative to one another."
+  },
+  {
+   "sid": "plate-tectonics#2",
+   "v": "FIX",
+   "new": "The outer shell of the Earth, the lithosphere (the crust plus the top of the mantle), is broken into a dozen or more large and small plates, like the cracked shell of a boiled egg.",
+   "src": "usgs-dynamic-earth",
+   "quote": "the Earth's outermost layer is fragmented into a dozen or more large and small plates",
+   "why": "page says a dozen or more large and small plates, not a few large"
+  },
+  {
+   "sid": "plate-tectonics#3",
+   "v": "SUPPORTED",
+   "src": "usgs-interior-earth",
+   "quote": "they move over a hot, yielding upper mantle zone at very slow rates of a few centimeters per year, slower than the rate at which fingernails grow"
+  },
+  {
+   "sid": "plate-tectonics#4",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-understanding",
+   "quote": "The descending plate also provides a source of stress as the two plates interact"
+  },
+  {
+   "sid": "plate-tectonics#5",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-hotspots",
+   "quote": "The vast majority of earthquakes and volcanic eruptions occur near plate boundaries"
+  },
+  {
+   "sid": "plate-tectonics#6",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-developing",
+   "quote": "As old oceanic crust was consumed in the trenches, new magma rose and erupted along the spreading ridges to form new crust."
+  },
+  {
+   "sid": "plate-tectonics#7",
+   "v": "FIX",
+   "new": "The main kinds of plate boundary are divergent (apart), convergent (together, often with subduction) and transform (sideways); some are broad, poorly defined zones.",
+   "src": "usgs-dynamic-understanding",
+   "quote": "Plate boundary zones -- broad belts in which boundaries are not well defined and the effects of plate interaction are unclear.",
+   "why": "USGS lists a fourth type, broad plate-boundary zones"
+  },
+  {
+   "sid": "plate-tectonics#8",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-hotspots",
+   "quote": "Most of these are located under plate interiors (for example, the African Plate), but some occur near diverging plate boundaries."
+  },
+  {
+   "sid": "plate-tectonics#9",
+   "v": "SUPPORTED",
+   "src": "nps-plate-tectonics",
+   "quote": "Features in the East, such as the Appalachian Mountains and Atlantic Coast, formed at plate boundaries, but that was a long time ago."
+  },
+  {
+   "sid": "plate-tectonics#10",
+   "v": "FIX",
+   "new": "Driving forces are discussed in terms of slab pull (the sinking of a cold, dense subducting slab), ridge push (from magma pushed into spreading ridges) and coupling to mantle convection.",
+   "src": "usgs-dynamic-unanswered",
+   "quote": "The gravity-controlled sinking of a cold, denser oceanic slab into the subduction zone (called \"slab pull\")",
+   "why": "page ties ridge push to magma intrusion, not gravity sliding of elevated lithosphere"
+  },
+  {
+   "sid": "plate-tectonics#11",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-understanding",
+   "quote": "Because the ocean-floor magnetic striping records the flip-flops in the Earth's magnetic field"
+  },
+  {
+   "sid": "plate-tectonics#12",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-understanding",
+   "quote": "the boundaries are not well defined because the plate-movement deformation occurring there extends over a broad belt"
+  },
+  {
+   "sid": "plate-tectonics#13",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "plate-tectonics#14",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-understanding",
+   "quote": "Convergent boundaries -- where crust is destroyed as one plate dives under another."
+  },
+  {
+   "sid": "plate-tectonics#15",
+   "v": "FIX",
+   "new": "And the mantle under them is hot, semi-solid rock, not a liquid.",
+   "src": "usgs-dynamic-inside",
+   "quote": "Below the crust is the mantle, a dense, hot layer of semi-solid rock",
+   "why": "page says semi-solid rather than solid"
+  },
+  {
+   "sid": "plate-tectonics#16",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "plate-tectonics#17",
+   "v": "FIX",
+   "new": "The asthenosphere beneath the plates is hot, semi-solid material that can soften and flow slowly over geologic time.",
+   "src": "usgs-dynamic-inside",
+   "quote": "This zone is composed of hot, semi-solid material, which can soften and flow after being subjected to high temperature and pressure over geologic time.",
+   "why": "page says semi-solid; USGS also says the mantle is partly molten at some depth"
+  },
+  {
+   "sid": "plate-tectonics#18",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "plate-tectonics#19",
+   "v": "FIX",
+   "new": "Many plates carry both continents and ocean basins, so plates are not the same as continents and oceans.",
+   "src": "usgs-interior-earth",
+   "quote": "about twelve plates, which contain combinations of continents and ocean basins",
+   "why": "coastline mismatch not stated on a readable page"
+  },
+  {
+   "sid": "plate-tectonics#20",
+   "v": "SUPPORTED",
+   "src": "usgs-dynamic-earth",
+   "quote": "the supercontinent Pangaea began to break up about 225-200 million years ago"
+  },
+  {
+   "sid": "plate-tectonics#21",
+   "v": "FIX",
+   "new": "The relative importance of slab pull, ridge push and mantle convection is still debated.",
+   "src": "usgs-dynamic-unanswered",
+   "quote": "none of the proposed mechanisms can explain all the facets of plate movement",
+   "why": "when plate tectonics began is not on a readable page"
+  },
+  {
+   "sid": "seismic-waves#1",
+   "v": "FIX",
+   "new": "Earthquake energy travels as body waves (fast compressional P and slower shear S waves) and slower surface waves, which cause most of the shaking people feel.",
+   "src": "mtu-upseis-surface-waves",
+   "quote": "Most of the shaking felt from an earthquake is due to the Rayleigh wave, which can be much larger than the other waves.",
+   "why": "page credits felt shaking to surface waves; 'most damage' not stated (USGS calls S waves most damaging)"
+  },
+  {
+   "sid": "seismic-waves#2",
+   "v": "SUPPORTED",
+   "src": "usgs-science-of-earthquakes",
+   "quote": "The energy radiates outward from the fault in all directions in the form of seismic waves like ripples on a pond."
+  },
+  {
+   "sid": "seismic-waves#3",
+   "v": "FIX",
+   "new": "The fastest waves (P waves) push and pull the rock in the direction they travel, the way sound waves squeeze and stretch air.",
+   "src": "mtu-upseis-body-waves",
+   "quote": "It squishes and stretches the rock it moves through just like sound waves compress and expand the air as they move through it.",
+   "why": "page uses a sound-wave comparison, not a stretched spring"
+  },
+  {
+   "sid": "seismic-waves#4",
+   "v": "SUPPORTED",
+   "src": "usgs-science-of-earthquakes",
+   "quote": "S Waves cause the crustal material to move back and forth perpendicular to the direction they are travelling."
+  },
+  {
+   "sid": "seismic-waves#5",
+   "v": "FIX",
+   "new": "Waves along the surface arrive last, and one kind, the Rayleigh wave, causes most of the shaking people feel.",
+   "src": "mtu-upseis-surface-waves",
+   "quote": "Most of the shaking felt from an earthquake is due to the Rayleigh wave, which can be much larger than the other waves.",
+   "why": "'shake buildings hardest' not supported; USGS calls S waves most damaging"
+  },
+  {
+   "sid": "seismic-waves#6",
+   "v": "FIX",
+   "new": "P (primary) waves are compressional and travel through solid rock and through liquids.",
+   "src": "mtu-upseis-body-waves",
+   "quote": "P waves can move through solid rock and fluids, like water or the liquid layers of the Earth.",
+   "why": "gases not mentioned on page"
+  },
+  {
+   "sid": "seismic-waves#7",
+   "v": "SUPPORTED",
+   "src": "mtu-upseis-body-waves",
+   "quote": "The biggest difference is that S waves can’t move through liquids."
+  },
+  {
+   "sid": "seismic-waves#8",
+   "v": "FIX",
+   "new": "Because P waves arrive first, the delay between P and S arrivals at a station grows with distance, which lets seismologists estimate how far away an earthquake was; three stations locate it.",
+   "src": "usgs-science-of-earthquakes",
+   "quote": "it takes three seismographs to locate an earthquake",
+   "why": "page says three, not three or more"
+  },
+  {
+   "sid": "seismic-waves#9",
+   "v": "FIX",
+   "new": "Body-wave speeds depend on the kind of rock they pass through, so travel times sample Earth’s interior.",
+   "src": "usgs-interior-earth",
+   "quote": "The paths curve because the different rock types found at different depths change the speed at which the waves travel.",
+   "why": "elastic properties and density not named on a readable page"
+  },
+  {
+   "sid": "seismic-waves#10",
+   "v": "SUPPORTED",
+   "src": "iris-shadow-zone",
+   "quote": "P waves are refracted by the liquid outer core and are not detected between 104° and 140°"
+  },
+  {
+   "sid": "seismic-waves#11",
+   "v": "FIX",
+   "new": "Simplification: a uniform-speed model is often used for teaching the S–P distance method, but real speeds change with depth, curving ray paths.",
+   "src": "usgs-interior-earth",
+   "quote": "The paths curve because the different rock types found at different depths change the speed at which the waves travel.",
+   "why": "page says speeds change with depth; they drop at the core, not always increase"
+  },
+  {
+   "sid": "seismic-waves#12",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "seismic-waves#13",
+   "v": "SUPPORTED",
+   "src": "mtu-upseis-surface-waves",
+   "quote": "Surface waves arrive after the body waves."
+  },
+  {
+   "sid": "earthquake-magnitude#1",
+   "v": "FIX",
+   "new": "Magnitude is a logarithmic measure of an earthquake’s size; the moment magnitude Mw, based on seismic moment, works for all sizes, including the largest quakes.",
+   "src": "usgs-glossary-earthquake",
+   "quote": "The moment magnitude (Mw) scale, based on the concept of seismic moment, is uniformly applicable to all sizes of earthquakes",
+   "why": "page says applicable to all sizes, not 'the standard'"
+  },
+  {
+   "sid": "earthquake-magnitude#2",
+   "v": "SUPPORTED",
+   "src": "usgs-magnitude-energy-intensity",
+   "quote": "Magnitude is the size of the earthquake. An earthquake has a single magnitude."
+  },
+  {
+   "sid": "earthquake-magnitude#3",
+   "v": "FIX",
+   "new": "The scale is logarithmic: each whole step up means ten times the wave amplitude on a seismogram, not just a little more.",
+   "src": "usgs-magnitude-energy-intensity",
+   "quote": "each whole number increase in magnitude represents a tenfold increase in measured amplitude as measured on a seismogram",
+   "why": "pebble/boulder comparison not on page; page gives tenfold amplitude"
+  },
+  {
+   "sid": "earthquake-magnitude#4",
+   "v": "FIX",
+   "new": "The original scale was defined by Richter and Gutenberg in 1935; today it is used mainly for small local quakes, and moment magnitude for the rest.",
+   "src": "usgs-magnitude-energy-intensity",
+   "quote": "in practice it is not commonly used anymore, except for small earthquakes recorded locally",
+   "why": "'most agencies' not stated; page describes current use"
+  },
+  {
+   "sid": "earthquake-magnitude#5",
+   "v": "SUPPORTED",
+   "src": "usgs-magnitude-types",
+   "quote": "It is based on the maximum amplitude of a seismogram recorded on a Wood-Anderson torsion seismograph."
+  },
+  {
+   "sid": "earthquake-magnitude#6",
+   "v": "SUPPORTED",
+   "src": "usgs-glossary-earthquake",
+   "quote": "Scales 1-3 have limited range and applicability and do not satisfactorily measure the size of the largest earthquakes."
+  },
+  {
+   "sid": "earthquake-magnitude#7",
+   "v": "SUPPORTED",
+   "src": "usgs-glossary-earthquake",
+   "quote": "A measure of the size of an earthquake based on the area of fault rupture, the average amount of slip"
+  },
+  {
+   "sid": "earthquake-magnitude#8",
+   "v": "SUPPORTED",
+   "src": "usgs-magnitude-types",
+   "quote": "Derived from a centroid moment tensor inversion of the long-period surface waves"
+  },
+  {
+   "sid": "earthquake-magnitude#9",
+   "v": "SUPPORTED",
+   "src": "usgs-magnitude-types",
+   "quote": "the formula above is for moment in dyne-cm"
+  },
+  {
+   "sid": "earthquake-magnitude#10",
+   "v": "FIX",
+   "new": "Each whole unit of magnitude corresponds to about 32 times more energy released.",
+   "src": "usgs-magnitude-energy-intensity",
+   "quote": "it represents an 32 times more energy release",
+   "why": "page states 32x for energy; the 32x moment factor is derived, not stated"
+  },
+  {
+   "sid": "earthquake-magnitude#11",
+   "v": "SUPPORTED",
+   "src": "usgs-magnitude-types",
+   "quote": "MW = 2/3 * (log10(MO) - 16.1), where MO is the seismic moment."
+  },
+  {
+   "sid": "earthquake-magnitude#12",
+   "v": "FIX",
+   "new": "As stated by USGS, the constant 16.1 is for M₀ in dyne-cm; with M₀ in N·m the constant is 9.1.",
+   "src": "usgs-magnitude-types",
+   "quote": "If using metric units (N.m), the constant is 9.1.",
+   "why": "10^-7 conversion not stated; page gives the N·m constant"
+  },
+  {
+   "sid": "earthquake-magnitude#13",
+   "v": "SUPPORTED",
+   "src": "usgs-magnitude-types",
+   "quote": "MW = 2/3 * (log10(MO) - 16.1), where MO is the seismic moment."
+  },
+  {
+   "sid": "earthquake-magnitude#14",
+   "v": "SUPPORTED",
+   "src": "usgs-magnitude-types",
+   "quote": "the formula above is for moment in dyne-cm"
+  },
+  {
+   "sid": "earthquake-magnitude#15",
+   "v": "SUPPORTED",
+   "src": "usgs-seismogenic-zone-moment",
+   "quote": "Moment = ? A D"
+  },
+  {
+   "sid": "earthquake-magnitude#16",
+   "v": "FIX",
+   "new": "In metric units the seismic moment is in N·m.",
+   "src": "usgs-magnitude-types",
+   "quote": "If using metric units (N.m), the constant is 9.1.",
+   "why": "point-source far-field validity not on a readable page"
+  },
+  {
+   "sid": "earthquake-magnitude#17",
+   "v": "SUPPORTED",
+   "src": "usgs-seismogenic-zone-moment",
+   "quote": "? = shear modulus = 32 GPa in crust, 75 GPa in mantle"
+  },
+  {
+   "sid": "earthquake-magnitude#18",
+   "v": "SUPPORTED",
+   "src": "usgs-magnitude-energy-intensity",
+   "quote": "area is the area of the fault that slipped"
+  },
+  {
+   "sid": "earthquake-magnitude#19",
+   "v": "SUPPORTED",
+   "src": "usgs-seismogenic-zone-moment",
+   "quote": "D = average displacement during rupture"
+  },
+  {
+   "sid": "earthquake-magnitude#20",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "earthquake-magnitude#21",
+   "v": "FIX",
+   "new": "The scale is logarithmic: each whole step is about 32 times more energy released, so the difference is enormous.",
+   "src": "usgs-magnitude-energy-intensity",
+   "quote": "it represents an 32 times more energy release",
+   "why": "32x is stated for energy, not seismic moment"
+  },
+  {
+   "sid": "earthquake-magnitude#22",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "earthquake-magnitude#23",
+   "v": "FIX",
+   "new": "Richter’s 1935 local magnitude is now used mainly for small local quakes; for others, moment magnitude is the more accurate measure.",
+   "src": "usgs-magnitude-energy-intensity",
+   "quote": "For all other earthquakes, the moment magnitude (Mw) scale is a more accurate measure of the earthquake size.",
+   "why": "page describes USGS practice, not 'agencies usually'"
+  },
+  {
+   "sid": "geologic-time-scale#1",
+   "v": "SUPPORTED",
+   "src": "nps-geologic-time-scale",
+   "quote": "Geologic time scale showing the geologic eons, eras, periods, epochs, and associated dates in millions of years ago (MYA)."
+  },
+  {
+   "sid": "geologic-time-scale#2",
+   "v": "SUPPORTED",
+   "src": "usgs-age-earth",
+   "quote": "These calculations result in an age for the Earth and meteorites, and hence the Solar System, of 4.54 billion years"
+  },
+  {
+   "sid": "geologic-time-scale#3",
+   "v": "FIX",
+   "new": "To make sense of such a long span, geologists divide it into named chunks (eons, eras, periods, epochs), much as we divide a calendar year into months, weeks and days.",
+   "src": "nps-geologic-time-scale",
+   "quote": "Humans subdivide time into useable units such as our calendar year, months, weeks, and days; geologists also subdivide time.",
+   "why": "page uses a calendar comparison, not a book"
+  },
+  {
+   "sid": "geologic-time-scale#4",
+   "v": "SUPPORTED",
+   "src": "nps-geologic-time-scale",
+   "quote": "One way to distinguish and define each segment of time is by the occurrence of major geologic events and the appearance (and disappearance) of significant life-forms"
+  },
+  {
+   "sid": "geologic-time-scale#5",
+   "v": "SUPPORTED",
+   "src": "usgs-geologic-age-radioactive-decay",
+   "quote": "coupled with studies of rock layering (stratigraphy) and the evolution of life (paleontology), today geologists reconstruct the sequence of events that has shaped the Earth's surface"
+  },
+  {
+   "sid": "geologic-time-scale#6",
+   "v": "SUPPORTED",
+   "src": "nps-radiometric-age-dating",
+   "quote": "determine the ratio between original and decayed material, and then calculate the sample’s age"
+  },
+  {
+   "sid": "geologic-time-scale#7",
+   "v": "FIX",
+   "new": "The formal divisions are set by international committees, including the International Commission on Stratigraphy, and are refined as dating improves.",
+   "src": "nps-geologic-time-scale",
+   "quote": "as the International Commission on Stratigraphy evaluates and accepts the best worldwide examples of geologic events preserved in sections of rocks, the geologic time scale will be updated and refined",
+   "why": "page says committees refine the scale; 'keeps boundary ages' not stated"
+  },
+  {
+   "sid": "geologic-time-scale#8",
+   "v": "SUPPORTED",
+   "src": "ucl-vermeesch-geochronology-ch2",
+   "quote": "bearing in mind that P∘ = P + D"
+  },
+  {
+   "sid": "geologic-time-scale#9",
+   "v": "FIX",
+   "new": "Validity: an age dates the last time the rock was melted or strongly disturbed; where feasible, two or more methods are used on the same rock to confirm the result.",
+   "src": "usgs-geotime-radiometric",
+   "quote": "Where feasible, two or more methods of analysis are used on the same specimen of rock to confirm the results.",
+   "why": "closed-system and age-range wording not stated as such"
+  },
+  {
+   "sid": "geologic-time-scale#10",
+   "v": "SUPPORTED",
+   "src": "usgs-geologic-age-radioactive-decay",
+   "quote": "t=1/delta ln(1 + D/P)"
+  },
+  {
+   "sid": "geologic-time-scale#11",
+   "v": "FIX",
+   "new": "Assumes the parent atoms at the start equal P + D (no initial daughter), and a known λ.",
+   "src": "ucl-vermeesch-geochronology-ch2",
+   "quote": "bearing in mind that P∘ = P + D",
+   "why": "closed-system and correction wording not on page"
+  },
+  {
+   "sid": "geologic-time-scale#12",
+   "v": "FIX",
+   "new": "t = age of the rock or mineral specimen [usually quoted in years]",
+   "src": "usgs-geologic-age-radioactive-decay",
+   "quote": "t is the age of a rock or mineral specimen",
+   "why": "page defines t as the specimen's age"
+  },
+  {
+   "sid": "geologic-time-scale#13",
+   "v": "SUPPORTED",
+   "src": "usgs-geologic-age-radioactive-decay",
+   "quote": "t 1/2 = ln2/delta"
+  },
+  {
+   "sid": "geologic-time-scale#14",
+   "v": "SUPPORTED",
+   "src": "usgs-geologic-age-radioactive-decay",
+   "quote": "D is the number of atoms of a daughter product today"
+  },
+  {
+   "sid": "geologic-time-scale#15",
+   "v": "SUPPORTED",
+   "src": "usgs-geologic-age-radioactive-decay",
+   "quote": "P is the number of atoms of the parent product today"
+  },
+  {
+   "sid": "geologic-time-scale#16",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "geologic-time-scale#17",
+   "v": "FIX",
+   "new": "Ancient rocks dated by several independent methods give consistent results, so their ages are considered correct to within a few percent.",
+   "src": "usgs-age-earth",
+   "quote": "the consistency of the results give scientists confidence that the ages are correct to within a few percent",
+   "why": "laboratory measurement of decay rates not stated"
+  },
+  {
+   "sid": "geologic-time-scale#18",
+   "v": "SUPPORTED",
+   "src": "usgs-age-earth",
+   "quote": "of 4.54 billion years with an uncertainty of less than 1 percent"
+  },
+  {
+   "sid": "derivative#1",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-definition",
+   "quote": "the computation of the slope of a tangent line, the instantaneous rate of change of a function, and the instantaneous velocity of an object"
+  },
+  {
+   "sid": "derivative#2",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-interpretation",
+   "quote": "The first interpretation of a derivative is rate of change."
+  },
+  {
+   "sid": "derivative#3",
+   "v": "FRAMING",
+   "why": "speedometer analogy (pedagogical)"
+  },
+  {
+   "sid": "derivative#4",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-interpretation",
+   "quote": "The slope of the tangent line to \\(f\\left( x \\right)\\) at \\(x = a\\) is \\(f'\\left( a \\right)\\)."
+  },
+  {
+   "sid": "derivative#5",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-interpretation",
+   "quote": "This means that the slope of the tangent line must be zero."
+  },
+  {
+   "sid": "derivative#6",
+   "v": "SUPPORTED",
+   "src": "lamar-tangents-rates",
+   "quote": "as an estimate of the slope of the tangent line we can use the slope of the secant line"
+  },
+  {
+   "sid": "derivative#7",
+   "v": "SUPPORTED",
+   "src": "lamar-tangents-rates",
+   "quote": "the slope of the secant line connecting \\(Q\\) and \\(P\\) should be getting closer and closer to the slope of the tangent line"
+  },
+  {
+   "sid": "derivative#8",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-definition",
+   "quote": "A function \\(f\\left( x \\right)\\) is called differentiable at \\(x = a\\) if \\(f'\\left( a \\right)\\) exists"
+  },
+  {
+   "sid": "derivative#9",
+   "v": "SUPPORTED",
+   "src": "lamar-higher-order-derivatives",
+   "quote": "The acceleration of the object is the first derivative of the velocity"
+  },
+  {
+   "sid": "derivative#10",
+   "v": "SUPPORTED",
+   "src": "lamar-tangents-rates",
+   "quote": "all we need to do is to choose values of \\(x\\) getting closer and closer to \\(x = a\\)"
+  },
+  {
+   "sid": "derivative#11",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-definition",
+   "quote": "\\mathop {\\lim }\\limits_{h \\to 0} \\frac{{f\\left( {a + h} \\right) - f\\left( a \\right)}}{h}"
+  },
+  {
+   "sid": "derivative#12",
+   "v": "SUPPORTED",
+   "src": "lamar-tangents-rates",
+   "quote": "we can estimate that the instantaneous rate of change is 15 at this point"
+  },
+  {
+   "sid": "derivative#13",
+   "v": "FRAMING",
+   "why": "transition sentence"
+  },
+  {
+   "sid": "derivative#14",
+   "v": "FIX",
+   "new": "It exists only where the limit exists: at a corner, such as |x| at 0, the function is not differentiable.",
+   "src": "lamar-derivative-definition",
+   "quote": "the derivative of the absolute value function exists at every point except the one we just looked at",
+   "why": "jump and vertical-tangent cases not on page"
+  },
+  {
+   "sid": "derivative#15",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-definition",
+   "quote": "Note that this theorem does not work in reverse."
+  },
+  {
+   "sid": "derivative#16",
+   "v": "DROP",
+   "why": "no readable page found on finite differences amplifying measurement noise"
+  },
+  {
+   "sid": "derivative#17",
+   "v": "SUPPORTED",
+   "src": "d2l-gradient-descent",
+   "quote": "all standard deep learning optimizers iterate the same fundamental operation: evaluate the gradient of the loss and step in the opposite direction"
+  },
+  {
+   "sid": "derivative#18",
+   "v": "FRAMING",
+   "why": "speedometer analogy (pedagogical)"
+  },
+  {
+   "sid": "derivative#19",
+   "v": "FIX",
+   "new": "The mathematical derivative is an exact instantaneous rate of change, found as a limit, not an average over a short interval.",
+   "src": "lamar-tangents-rates",
+   "quote": "This is called the instantaneous rate of change or sometimes just rate of change",
+   "why": "speedometer averaging and response delay not on any readable page"
+  },
+  {
+   "sid": "derivative#20",
+   "v": "SUPPORTED",
+   "src": "lamar-higher-order-derivatives",
+   "quote": "The acceleration of the object is the first derivative of the velocity"
+  },
+  {
+   "sid": "derivative#21",
+   "v": "FIX",
+   "new": "The current into a capacitor is the derivative of its charge: how fast the charge changes.",
+   "src": "hyperphysics-capacitor-discharge",
+   "quote": "For continuously varying charge the current is defined by a derivative",
+   "why": "page gives current as derivative of charge, not voltage"
+  },
+  {
+   "sid": "derivative#22",
+   "v": "SUPPORTED",
+   "src": "d2l-gradient-descent",
+   "quote": "evaluate the gradient of the loss and step in the opposite direction"
+  },
+  {
+   "sid": "derivative#23",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-definition",
+   "quote": "\\mathop {\\lim }\\limits_{h \\to 0} \\frac{{f\\left( {a + h} \\right) - f\\left( a \\right)}}{h}"
+  },
+  {
+   "sid": "derivative#24",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-definition",
+   "quote": "If the limit doesn’t exist then the derivative doesn’t exist either."
+  },
+  {
+   "sid": "derivative#25",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-definition",
+   "quote": "The derivative of \\(f\\left( x \\right)\\) with respect to x is the function \\(f'\\left( x \\right)\\)"
+  },
+  {
+   "sid": "derivative#26",
+   "v": "SUPPORTED",
+   "src": "lamar-tangents-rates",
+   "quote": "What we want to do here is determine just how fast \\(f\\left( x \\right)\\) is changing at some point, say \\(x = a\\)."
+  },
+  {
+   "sid": "derivative#27",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-definition",
+   "quote": "\\mathop {\\lim }\\limits_{h \\to 0} \\frac{{f\\left( {a + h} \\right) - f\\left( a \\right)}}{h}"
+  },
+  {
+   "sid": "derivative#28",
+   "v": "SUPPORTED",
+   "src": "lamar-tangents-rates",
+   "quote": "The units on the rate of change (both average and instantaneous) are then cm3/hr."
+  },
+  {
+   "sid": "derivative#29",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "derivative#30",
+   "v": "SUPPORTED",
+   "src": "lamar-tangents-rates",
+   "quote": "the approximate slopes (i.e. the slopes of the secant lines) are getting closer and closer to the exact slope"
+  },
+  {
+   "sid": "derivative#31",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "derivative#32",
+   "v": "SUPPORTED",
+   "src": "lamar-derivative-definition",
+   "quote": "is not differentiable at \\(x = 0\\)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#1",
+   "v": "SUPPORTED",
+   "src": "lamar-computing-definite-integrals",
+   "quote": "suppose that \\(F\\left( x \\right)\\) is any anti-derivative for \\(f\\left( x \\right)\\)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#2",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "it also tells us about the very close relationship between integrals and derivatives"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#3",
+   "v": "FRAMING",
+   "why": "walking forward/back analogy (pedagogical)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#4",
+   "v": "FIX",
+   "new": "Example: if you know your position at every moment, its derivative gives your velocity; the theorem lets you go back from velocity to position.",
+   "src": "lamar-derivative-interpretation",
+   "quote": "the velocity of the object at \\(t = a\\) is given by \\(f'\\left( a \\right)\\)",
+   "why": "page gives velocity from position; recovering position from speed and start not stated"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#5",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "\\frac{d}{{dx}}\\int_{{\\,a}}^{{\\,x}}{{f\\left( t \\right)\\,dt}} = f\\left( x \\right)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#6",
+   "v": "SUPPORTED",
+   "src": "lamar-computing-definite-integrals",
+   "quote": "In this section we are going to concentrate on how we actually evaluate definite integrals in practice. To do this we will need the Fundamental Theorem of Calculus, Part II."
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#7",
+   "v": "SUPPORTED",
+   "src": "lamar-computing-definite-integrals",
+   "quote": "= F\\left( b \\right) - F\\left( a \\right)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#8",
+   "v": "SUPPORTED",
+   "src": "lamar-computing-definite-integrals",
+   "quote": "Also notice that we require the function to be continuous in the interval of integration."
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#9",
+   "v": "FIX",
+   "new": "Part 2 turns the limit of a sum into a subtraction, but not every integral can be computed this way (for example ∫₀² e^(x²) dx); such integrals are estimated numerically.",
+   "src": "lamar-approximating-integrals",
+   "quote": "However, not all integrals can be computed.",
+   "why": "page gives e^(x²) and numerical estimation; error-function route not on the same page"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#10",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "\\frac{d}{{dx}}\\int_{{\\,a}}^{{\\,x}}{{f\\left( t \\right)\\,dt}} = f\\left( x \\right)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#11",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "If \\(f\\left( x \\right)\\) is continuous on \\(\\left[ {a,b} \\right]\\) then,"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#12",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "If \\(f\\left( x \\right)\\) is continuous on \\(\\left[ {a,b} \\right]\\) then,"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#13",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "as long as the function and limits are the same the variable of integration that we use in the definite integral won’t affect the answer"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#14",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "is continuous on \\(\\left[ {a,b} \\right]\\) and it is differentiable on \\(\\left( {a,b} \\right)\\) and,"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#15",
+   "v": "SUPPORTED",
+   "src": "lamar-computing-definite-integrals",
+   "quote": "= F\\left( b \\right) - F\\left( a \\right)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#16",
+   "v": "SUPPORTED",
+   "src": "lamar-computing-definite-integrals",
+   "quote": "Suppose \\(f\\left( x \\right)\\) is a continuous function on \\(\\left[ {a,b} \\right]\\)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#17",
+   "v": "SUPPORTED",
+   "src": "lamar-computing-definite-integrals",
+   "quote": "suppose that \\(F\\left( x \\right)\\) is any anti-derivative for \\(f\\left( x \\right)\\)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#18",
+   "v": "SUPPORTED",
+   "src": "lamar-computing-definite-integrals",
+   "quote": "suppose that \\(F\\left( x \\right)\\) is any anti-derivative for \\(f\\left( x \\right)\\)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#19",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "The number “\\(a\\)” that is at the bottom of the integral sign is called the lower limit of the integral"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#20",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#21",
+   "v": "SUPPORTED",
+   "src": "lamar-computing-definite-integrals",
+   "quote": "The constant that we tacked onto the second anti-derivative canceled in the evaluation step."
+  },
+  {
+   "sid": "differential-equations#1",
+   "v": "SUPPORTED",
+   "src": "lamar-de-definitions",
+   "quote": "A differential equation is any equation which contains derivatives, either ordinary derivatives or partial derivatives."
+  },
+  {
+   "sid": "differential-equations#2",
+   "v": "SUPPORTED",
+   "src": "lamar-de-definitions",
+   "quote": "A differential equation is any equation which contains derivatives"
+  },
+  {
+   "sid": "differential-equations#3",
+   "v": "FIX",
+   "new": "Instead of saying what a quantity is, it says how fast it changes — for example, “a population grows at a rate proportional to its current size.”",
+   "src": "lamar-de-modeling",
+   "quote": "A population of insects in a region will grow at a rate that is proportional to their current population.",
+   "why": "hot-drink cooling example not on a readable cited page"
+  },
+  {
+   "sid": "differential-equations#4",
+   "v": "FIX",
+   "new": "For “nice enough” equations, the rule plus a starting value picks out a single solution: the whole future of the quantity.",
+   "src": "lamar-de-definitions",
+   "quote": "solutions to “nice enough” differential equations are unique and hence only one solution will meet the given initial conditions",
+   "why": "page limits uniqueness to nice enough equations"
+  },
+  {
+   "sid": "differential-equations#5",
+   "v": "FIX",
+   "new": "Almost every physical situation in nature can be described by a differential equation.",
+   "src": "lamar-de-direction-fields",
+   "quote": "Almost every physical situation that occurs in nature can be described with an appropriate differential equation.",
+   "why": "page makes a general claim, not one about physics, engineering and biology"
+  },
+  {
+   "sid": "differential-equations#6",
+   "v": "SUPPORTED",
+   "src": "lamar-de-definitions",
+   "quote": "A differential equation is any equation which contains derivatives"
+  },
+  {
+   "sid": "differential-equations#7",
+   "v": "SUPPORTED",
+   "src": "lamar-de-definitions",
+   "quote": "The order of a differential equation is the largest derivative present in the differential equation."
+  },
+  {
+   "sid": "differential-equations#8",
+   "v": "SUPPORTED",
+   "src": "lamar-de-definitions",
+   "quote": "which satisfies the differential equation in question"
+  },
+  {
+   "sid": "differential-equations#9",
+   "v": "SUPPORTED",
+   "src": "lamar-de-definitions",
+   "quote": "An Initial Value Problem (or IVP) is a differential equation along with an appropriate number of initial conditions."
+  },
+  {
+   "sid": "differential-equations#10",
+   "v": "FIX",
+   "new": "The number of initial values needed depends on the order; a second-order equation (like Newton’s second law for position) is given two, such as initial position and velocity.",
+   "src": "lamar-de-definitions",
+   "quote": "The number of initial conditions that are required for a given differential equation will depend upon the order of the differential equation",
+   "why": "page says the number depends on order; one-per-order not stated"
+  },
+  {
+   "sid": "differential-equations#11",
+   "v": "FIX",
+   "new": "Some equations can be solved exactly, but the vast majority cannot; these are approximated numerically by stepping forward in small steps, as in Euler’s method.",
+   "src": "lamar-de-eulers-method",
+   "quote": "The vast majority of first order differential equations can’t be solved.",
+   "why": "constant-coefficient forms, N-body, Runge–Kutta and symplectic methods not on page"
+  },
+  {
+   "sid": "differential-equations#12",
+   "v": "FIX",
+   "new": "Numerical error depends on step size: in one Euler example, a step ten times smaller gave about ten times less error.",
+   "src": "lamar-de-eulers-method",
+   "quote": "decreasing the step size, \\(h\\), by a factor of 10 also decreased the error by about a factor of 10 as well",
+   "why": "method dependence and chaotic systems not on page"
+  },
+  {
+   "sid": "differential-equations#13",
+   "v": "SUPPORTED",
+   "src": "lamar-de-modeling",
+   "quote": "Modeling is the process of writing a differential equation to describe a physical situation."
+  },
+  {
+   "sid": "differential-equations#14",
+   "v": "FIX",
+   "new": "Supply initial conditions (how many depends on the order).",
+   "src": "lamar-de-definitions",
+   "quote": "The number of initial conditions that are required for a given differential equation will depend upon the order of the differential equation",
+   "why": "one-per-order not stated"
+  },
+  {
+   "sid": "differential-equations#15",
+   "v": "FIX",
+   "new": "Solve analytically if possible; otherwise approximate numerically, using smaller steps for better accuracy.",
+   "src": "lamar-de-eulers-method",
+   "quote": "decreasing \\(h\\) does in fact improve the accuracy of the approximation as we expected",
+   "why": "step-halving convergence check not on page"
+  },
+  {
+   "sid": "differential-equations#16",
+   "v": "SUPPORTED",
+   "src": "lamar-exp-log-applications",
+   "quote": "If \\(k\\) is positive then the equation will grow without bound and is called the exponential growth equation."
+  },
+  {
+   "sid": "differential-equations#17",
+   "v": "FIX",
+   "new": "A capacitor charging through a resistor: a differential equation built from Ohm’s law, the voltage law and the definition of capacitance.",
+   "src": "hyperphysics-capacitor-discharge",
+   "quote": "The transient behavior of a circuit with a battery, a resistor and a capacitor is governed by Ohm's law, the voltage law and the definition of capacitance.",
+   "why": "the explicit equation is only in an image"
+  },
+  {
+   "sid": "differential-equations#18",
+   "v": "SUPPORTED",
+   "src": "lamar-de-definitions",
+   "quote": "Newton’s Second Law can now be written as a differential equation in terms of either the velocity, \\(v\\), or the position, \\(u\\), of the object"
+  },
+  {
+   "sid": "differential-equations#19",
+   "v": "SUPPORTED",
+   "src": "chasnov-malthusian-growth",
+   "quote": "\\dfrac{d N}{d t}=(b-d) N"
+  },
+  {
+   "sid": "differential-equations#20",
+   "v": "SUPPORTED",
+   "src": "lamar-de-modeling",
+   "quote": "will grow at a rate that is proportional to their current population"
+  },
+  {
+   "sid": "differential-equations#21",
+   "v": "SUPPORTED",
+   "src": "lamar-de-modeling",
+   "quote": "if \\(P(t)\\) represents a population in a given region at any time \\(t\\)"
+  },
+  {
+   "sid": "differential-equations#22",
+   "v": "SUPPORTED",
+   "src": "lamar-de-modeling",
+   "quote": "if \\(P(t)\\) represents a population in a given region at any time \\(t\\)"
+  },
+  {
+   "sid": "differential-equations#23",
+   "v": "SUPPORTED",
+   "src": "lamar-exp-log-applications",
+   "quote": "if \\(k\\) is negative the equation will die down to zero and is called the exponential decay equation"
+  },
+  {
+   "sid": "differential-equations#24",
+   "v": "SUPPORTED",
+   "src": "lamar-exp-log-applications",
+   "quote": "is the amount initially present at \\(t = 0\\)"
+  },
+  {
+   "sid": "differential-equations#25",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "differential-equations#26",
+   "v": "SUPPORTED",
+   "src": "lamar-de-definitions",
+   "quote": "Initial Condition(s) are a condition, or set of conditions, on the solution that will allow us to determine which solution that we are after."
+  },
+  {
+   "sid": "probability-basics#1",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "If a particular outcome happens over a large number of events then the percentage of that outcome is close to the true probability."
+  },
+  {
+   "sid": "probability-basics#2",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "Probabilities will always be between (and including) 0 and 1."
+  },
+  {
+   "sid": "probability-basics#3",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "Probability of getting a tail on any flip is \\(\\frac{1}{2}\\)."
+  },
+  {
+   "sid": "probability-basics#4",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson02",
+   "quote": "the relative frequency approach yields a pretty good approximation to the 0.50 probability that we would all expect of a fair coin"
+  },
+  {
+   "sid": "probability-basics#5",
+   "v": "FIX",
+   "new": "An experiment’s set of all possible outcomes is the sample space S; an event is a subset of the sample space.",
+   "src": "psu-stat414-lesson02",
+   "quote": "the outcome space (or sample space) \\(\\mathbf{S}\\) is the collection of all possible outcomes of the random experiment",
+   "why": "'repeatable procedure' definition only in the unreadable MIT PDF"
+  },
+  {
+   "sid": "probability-basics#6",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson02",
+   "quote": "As long as the outcomes in the sample space are equally likely (!!!), the probability of event \\(A\\) is:"
+  },
+  {
+   "sid": "probability-basics#7",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "If A and B are mutually exclusive, then \\(P(AUB)=P(A)+P(B)\\)."
+  },
+  {
+   "sid": "probability-basics#8",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "Two events, A and B, are considered independent events if the probability of A occurring is not changed based on any knowledge of the outcome of B."
+  },
+  {
+   "sid": "probability-basics#9",
+   "v": "SUPPORTED",
+   "src": "probabilitycourse-lln",
+   "quote": "It states that if you repeat an experiment independently a large number of times and average the result, what you obtain should be close to the expected value."
+  },
+  {
+   "sid": "probability-basics#10",
+   "v": "FIX",
+   "new": "It is a statement about probability, not a guarantee: a large gap between the average and μ becomes ever less likely as n grows, but is not impossible.",
+   "src": "probabilitycourse-lln",
+   "quote": "\\lim_{n \\rightarrow \\infty} P(|\\overline{X}-\\mu| \\geq \\epsilon)=0.",
+   "why": "1000-heads example only in the unreadable MIT PDF"
+  },
+  {
+   "sid": "probability-basics#11",
+   "v": "SUPPORTED",
+   "src": "lamar-probability",
+   "quote": "Every continuous random variable, \\(X\\), has a probability density function, \\(f\\left( x \\right)\\)."
+  },
+  {
+   "sid": "probability-basics#12",
+   "v": "FIX",
+   "new": "In polling, the standard error of a sample proportion is √(p(1−p)/n), so it shrinks as the sample size n grows.",
+   "src": "psu-stat500-lesson04",
+   "quote": "The standard error of \\(\\hat{p}\\) is \\(\\sqrt{\\dfrac{p(1-p)}{n}}\\)",
+   "why": "±1/√n rule of thumb only in the unreadable MIT PDF"
+  },
+  {
+   "sid": "probability-basics#13",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson02",
+   "quote": "P(A)=\\dfrac{N(A)}{N(\\mathbf{S})}"
+  },
+  {
+   "sid": "probability-basics#14",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson02",
+   "quote": "As long as the outcomes in the sample space are equally likely (!!!), the probability of event \\(A\\) is:"
+  },
+  {
+   "sid": "probability-basics#15",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "We denote the probability of event A as P(A)."
+  },
+  {
+   "sid": "probability-basics#16",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson02",
+   "quote": "where \\(N(A)\\) is the number of elements in the event \\(A\\)"
+  },
+  {
+   "sid": "probability-basics#17",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson02",
+   "quote": "\\(N(\\mathbf{S})\\) is the number of elements in the sample space \\(\\mathbf{S}\\)"
+  },
+  {
+   "sid": "probability-basics#18",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "\\(P(A \\cap B)=P(A)\\cdot P(B)\\)"
+  },
+  {
+   "sid": "probability-basics#19",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "For any given probabilities for events A and B, the events are independent if:"
+  },
+  {
+   "sid": "probability-basics#20",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "For any given probabilities for events A and B, the events are independent if:"
+  },
+  {
+   "sid": "probability-basics#21",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "probability-basics#22",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson02",
+   "quote": "the probability a tail comes up on the first flip of a coin does not change the probability that a tail comes up on the second"
+  },
+  {
+   "sid": "central-limit-theorem#1",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-normal",
+   "quote": "The sampling distribution of the mean becomes approximately normal regardless of the distribution of the original variable."
+  },
+  {
+   "sid": "central-limit-theorem#2",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson27",
+   "quote": "the sampling distribution of the sample mean is, at least approximately, normally distributed, regardless of the distribution of the underlying random sample"
+  },
+  {
+   "sid": "central-limit-theorem#3",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson27",
+   "quote": "The larger the sample size \\(n\\), the smaller the variance of the sample mean."
+  },
+  {
+   "sid": "central-limit-theorem#4",
+   "v": "FIX",
+   "new": "Averaging repeated measurements likewise makes a result more precise, because the standard deviation of the average shrinks as 1/√n.",
+   "src": "nist-ehandbook-gauge-remedies",
+   "quote": "the uncertainty can be reduced by making repeated measurements and taking advantage of the standard deviation of the average",
+   "why": "page ties precision to 1/√n, not to the CLT itself"
+  },
+  {
+   "sid": "central-limit-theorem#5",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson27",
+   "quote": "the probability distribution (“sampling distribution”) of the sample mean"
+  },
+  {
+   "sid": "central-limit-theorem#6",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson04",
+   "quote": "the mean of the sample mean is close to the population mean and the standard error of the sample mean is close to"
+  },
+  {
+   "sid": "central-limit-theorem#7",
+   "v": "FIX",
+   "new": "Because the standard error goes as 1/√n, it shrinks as the sample size grows.",
+   "src": "psu-stat414-lesson27",
+   "quote": "The larger the sample size \\(n\\), the smaller the variance of the sample mean.",
+   "why": "'quadrupling halves it' is derived arithmetic, not stated"
+  },
+  {
+   "sid": "central-limit-theorem#8",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson03",
+   "quote": "99.7% of the observations lie within three standard deviations to either side of the mean."
+  },
+  {
+   "sid": "central-limit-theorem#9",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson27",
+   "quote": "be a random sample from a distribution (any distribution!) with (finite) mean \\(\\mu\\) and (finite) variance \\(\\sigma^2\\)"
+  },
+  {
+   "sid": "central-limit-theorem#10",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson27",
+   "quote": "If the distribution of the \\(X_i\\) is skewed, then a sample size \\(n\\) of at least 25 or 30 yields an adequate approximation."
+  },
+  {
+   "sid": "central-limit-theorem#11",
+   "v": "FIX",
+   "new": "It does not remove systematic error: even the mean of infinitely many repeated measurements differs from the true value by the systematic error.",
+   "src": "nist-tn1297-appendix-d",
+   "quote": "mean that would result from an infinite number of measurements of the same measurand carried out under repeatability conditions minus the value of the measurand",
+   "why": "defective-device wording only in the unreadable MIT PDF"
+  },
+  {
+   "sid": "central-limit-theorem#12",
+   "v": "FIX",
+   "new": "That difference between the average and the true value is called bias, and it is reduced by calibrating standards or instruments.",
+   "src": "nist-ehandbook-bias",
+   "quote": "Bias can be eliminated or reduced by calibration of standards and/or instruments.",
+   "why": "'not by more averaging' not on the bias page"
+  },
+  {
+   "sid": "central-limit-theorem#13",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson04",
+   "quote": "Standard deviation [standard error] of \\(\\dfrac{\\sigma}{\\sqrt{n}}\\)."
+  },
+  {
+   "sid": "central-limit-theorem#14",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson27",
+   "quote": "be a random sample from a distribution (any distribution!) with (finite) mean \\(\\mu\\) and (finite) variance \\(\\sigma^2\\)"
+  },
+  {
+   "sid": "central-limit-theorem#15",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson04",
+   "quote": "Standard Deviation of \\(\\bar{x}\\) [Standard Error]"
+  },
+  {
+   "sid": "central-limit-theorem#16",
+   "v": "SUPPORTED",
+   "src": "psu-stat500-lesson04",
+   "quote": "If the population is normally distributed with mean \\(\\mu\\) and standard deviation \\(\\sigma\\)"
+  },
+  {
+   "sid": "central-limit-theorem#17",
+   "v": "SUPPORTED",
+   "src": "psu-stat414-lesson27",
+   "quote": "If the sample size \\(n\\) is “sufficiently large,” then:"
+  },
+  {
+   "sid": "central-limit-theorem#18",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "central-limit-theorem#19",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-normal",
+   "quote": "The sampling distribution of the mean becomes approximately normal regardless of the distribution of the original variable."
+  },
+  {
+   "sid": "central-limit-theorem#20",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "central-limit-theorem#21",
+   "v": "FIX",
+   "new": "Averaging reduces random error only; systematic error remains even in the mean of infinitely many measurements.",
+   "src": "nist-tn1297-appendix-d",
+   "quote": "mean that would result from an infinite number of measurements of the same measurand carried out under repeatability conditions minus the value of the measurand",
+   "why": "defective-instrument wording only in the unreadable MIT PDF"
+  }
+ ]
+}

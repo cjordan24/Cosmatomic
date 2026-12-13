@@ -1,0 +1,2887 @@
+{
+ "group": "H3-em-circuits",
+ "pages": [
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node12.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node13.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node16.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node17.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node23.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node24.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node33.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node34.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node44.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node45.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node54.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node58.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node59.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node60.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node69.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node70.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node71.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node74.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node75.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node76.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node78.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node85.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node86.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node87.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node105.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node106.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node116.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/lectures.html",
+   "status": "read",
+   "note": "index only, used to find pages"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/em/lectures/node39.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Charge.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Electricfield.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Potential.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Kirchoff.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Capacitors.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/ACcircuits.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Resistance.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/py106/InducedEMF.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/py106/Electricgenerators.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/py106/MagField.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/semester2/c18_generators.html",
+   "status": "read",
+   "note": "read, not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elefor.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elefie.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elelin.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/gaulaw.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/efromv.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elevol.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capdis.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capchg.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capeng.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capac.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/dielec.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/pplate.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/powerac.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/acres.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/dcex3.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb2.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/farlaw.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/transf.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/Biosav.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/magcur.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/magfie.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/amplaw.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/curloo.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/solenoid.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/elemag.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/fluxmg.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/genwir.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/solids/ferro.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/solids/hyst.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elecha.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/rmscon.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/acvol.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/lenz.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/charge/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/coulomb/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/electric-field/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/electric-potential/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/kirchhoff/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/circuits-rc/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/circuits-r/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/circuits-c/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/capacitors/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/dielectrics/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/magnetism/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/electromagnetism/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/induction/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/lenz/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/maxwell/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/impedance/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/inductance/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/conductors/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/electric-current/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/electric-power/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/resistance/",
+   "status": "read",
+   "note": "read; many physics.info E&M pages are draft notes, only circuits-rc cited"
+  },
+  {
+   "url": "https://physics.info/coulombs-law/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/electrostatics/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/circuits-dc/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/circuits/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/capacitance/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/electricity-ac/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/ac/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/magnetic-field/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/biot-savart/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/ampere/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/amperes-law/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/em-induction/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/gauss/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/gauss-law/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/faraday/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.info/alternating-current/",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/RC.html",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Faraday.html",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Bfield.html",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/MagFields.html",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Generators.html",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Transformers.html",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "http://physics.bu.edu/~duffy/PY106/Circuits.html",
+   "status": "failed",
+   "note": "404 (guessed URL)"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ep0",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mu0",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?e",
+   "status": "read",
+   "note": "read, not cited"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360079/",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+   "status": "failed",
+   "note": "pdf; no readable HTML version of 6.002 lecture notes found (only PDFs and video transcripts)"
+  },
+  {
+   "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+   "status": "failed",
+   "note": "pdf"
+  },
+  {
+   "url": "https://archive.org/details/gesammelteabhan00unkngoog",
+   "status": "failed",
+   "note": "catalogue record (W6); not re-read"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "utexas-fitzpatrick-charge-history",
+   "title": "Historical Introduction (Electricity)",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node12.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "like charges repel and opposite charges attract; rubbing transfers charge from one body to the other but the total charge stays constant (charge conservation)",
+    "rubbing amber with fur moves electrons from the fur to the amber, leaving the amber negative and the fur equally positive"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-coulomb",
+   "title": "Coulomb's Law",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node16.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "Coulomb (1788) made the first precise measurement: the force between two charges at rest is proportional to the product of the charges and inversely proportional to the distance squared",
+    "f = qq′/(4πε₀r²), repulsive if f > 0, attractive if f < 0; ε₀ = 8.854 × 10⁻¹² is the permittivity of free space; forces from several charges superpose"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-dielectrics",
+   "title": "Dielectrics",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node45.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "a dielectric raises capacitance by its dielectric constant K (water 80, air 1.00059); in a dielectric medium ε₀ in Coulomb’s law is replaced by ε = Kε₀, reducing fields and forces"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-electric-field",
+   "title": "Electric Fields",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node17.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "the field is the force on a small positive test charge divided by that charge, in newtons per coulomb; point-charge field E = q/(4πε₀r²), radially outward for q > 0; fields superpose as vector sums"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-potential",
+   "title": "Electric Potential",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node33.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "the potential difference between two points is the work done moving a charge between them divided by the charge; units joules per coulomb, i.e. volts"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-potential-field",
+   "title": "Electric Potential and Electric Field",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node34.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "E_x = −dV/dx; field units volts per metre are equivalent to newtons per coulomb; in a uniform field between parallel plates the potential varies linearly with distance"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-maxwell",
+   "title": "Maxwell's Equations",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node116.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "states Gauss’s law, Gauss’s law for magnetism, Faraday’s law (changing magnetic fields generate electric fields) and Ampère’s circuital law; Maxwell added the displacement current: a changing electric field acts as an effective current"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-circuits",
+   "title": "Electric Circuits",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node54.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "in a steady state the current out of the battery’s positive terminal equals the current back into its negative terminal; DC current always flows one way, AC current periodically switches direction"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-series-parallel",
+   "title": "Resistors in Series and in Parallel",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node58.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "the same current flows through series resistors (else charge would build up) and R_eq = R₁ + R₂; parallel resistors share the same potential drop and 1/R_eq = 1/R₁ + 1/R₂"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-kirchhoff",
+   "title": "Kirchhoff's Rules",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node59.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "Kirchhoff proposed the junction and loop rules for DC circuits in 1845; junction rule follows from no charge build-up, loop rule from zero net work round a closed loop in an electrostatic field; sign rules; solving simultaneous equations"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-rc-circuit",
+   "title": "The RC Circuit",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node105.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "charging: q(t) = Q(1 − e^(−t/RC)), Q = CV, about 63 % at τ = RC; current falls to 37 % after one RC time; discharging q(t) = Q e^(−t/RC); charge accumulates on the plates"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-ampere-experiments",
+   "title": "Ampère's Experiments",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node70.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "Ørsted (1820) saw a compass needle deflected near a current-carrying wire; compass needles map concentric circles round the wire, right-hand rule; B = μ₀I/(2πr), proportional to I and inversely to the perpendicular distance"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-hall-effect",
+   "title": "The Hall Effect",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node74.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "the Hall voltage reveals the sign of the charge carriers and is exploited in Hall probes, instruments used to measure magnetic field-strength"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-gauss-magnetic",
+   "title": "Gauss' Law for Magnetic Fields",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node78.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "magnetic flux through any closed surface is zero since magnetic monopoles do not exist; magnetic field-lines form closed loops which never begin or end"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-solenoid",
+   "title": "Magnetic Field of a Solenoid",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node76.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "a solenoid is a tightly wound coil, diameter small compared to length; core field essentially uniform and axial, far weaker outside; Ampère’s law on a rectangular loop gives B = μ₀nI, exact when length ≫ diameter"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-faraday",
+   "title": "Faraday's Law",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node85.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "induction underlies generators, motors and transformers; flux Φ_B = AB cos θ (surface integral in general), unit weber; the emf is proportional to the rate of change of flux linking the circuit"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-induction",
+   "title": "Magnetic Induction",
+   "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node87.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "The University of Texas at Austin (Electromagnetism and Optics: an introductory course)",
+   "usedFor": [
+    "∮E·dr = −dΦ_B/dt holds for any closed loop: a time-varying magnetic field generates an electric field whose field-lines form loops; such a field can do net work round a closed loop, so electric potential breaks down"
+   ]
+  },
+  {
+   "id": "utexas-fitzpatrick-em-biot-savart",
+   "title": "The Biot-Savart law",
+   "url": "https://farside.ph.utexas.edu/teaching/em/lectures/node39.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2006",
+   "institution": "The University of Texas at Austin (Classical Electromagnetism lecture notes)",
+   "usedFor": [
+    "Biot–Savart law B = (μ₀/4π)∫I × (r − r′)/|r − r′|³ dl for a steady current, dl an element of length along the wire; it reproduces B = μ₀I/(2πρ) for a long straight wire"
+   ]
+  },
+  {
+   "id": "bu-duffy-charge",
+   "title": "Electric charge and Coulomb's law",
+   "url": "http://physics.bu.edu/~duffy/PY106/Charge.html",
+   "kind": "book",
+   "authors": "Andrew Duffy",
+   "year": "1999",
+   "institution": "Boston University, Physics Department (PY106 course notes)",
+   "usedFor": [
+    "proton +e, electron −e; charge is quantized in integer multiples of e and conserved; metals conduct while plastics, wood and rubber are insulators; a rubbed object attracts a thin stream of water"
+   ]
+  },
+  {
+   "id": "bu-duffy-electric-field",
+   "title": "Electric field",
+   "url": "http://physics.bu.edu/~duffy/PY106/Electricfield.html",
+   "kind": "book",
+   "authors": "Andrew Duffy",
+   "year": "1999",
+   "institution": "Boston University, Physics Department (PY106 course notes)",
+   "usedFor": [
+    "field lines start on positive charges and end on negative ones; field strongest where lines are close; a positive charge feels a force along the field; a charge thrown into a uniform field follows a parabolic path; Gauss’s law"
+   ]
+  },
+  {
+   "id": "bu-duffy-capacitors",
+   "title": "Capacitors and batteries",
+   "url": "http://physics.bu.edu/~duffy/PY106/Capacitors.html",
+   "kind": "book",
+   "authors": "Andrew Duffy",
+   "year": "1999",
+   "institution": "Boston University, Physics Department (PY106 course notes)",
+   "usedFor": [
+    "a capacitor stores charge on two plates separated by a thin insulating dielectric; Q = CV; E = V/d for parallel plates; U = ½CV²; batteries give direct current (one direction), wall sockets alternating current (continually reversing)"
+   ]
+  },
+  {
+   "id": "bu-duffy-kirchhoff",
+   "title": "Multi-loop Circuits and Kirchoff's Rules",
+   "url": "http://physics.bu.edu/~duffy/PY106/Kirchoff.html",
+   "kind": "book",
+   "authors": "Andrew Duffy",
+   "year": "1999",
+   "institution": "Boston University, Physics Department (PY106 course notes)",
+   "usedFor": [
+    "junction rule (conservation of charge) and loop rule (conservation of energy); branch-current method steps; a negative current means the guessed direction was wrong; in an RC series circuit the current decays exponentially and RC is the time constant"
+   ]
+  },
+  {
+   "id": "bu-duffy-ac-circuits",
+   "title": "AC Circuits",
+   "url": "http://physics.bu.edu/~duffy/PY106/ACcircuits.html",
+   "kind": "book",
+   "authors": "Andrew Duffy",
+   "year": "1999",
+   "institution": "Boston University, Physics Department (PY106 course notes)",
+   "usedFor": [
+    "AC voltage oscillates as a sine wave; household 60 Hz, peak about 170 V, quoted as 120 V rms; rms = 0.707 × peak for a sine wave; reactances depend on frequency and add to resistance as vectors"
+   ]
+  },
+  {
+   "id": "bu-duffy-induced-emf",
+   "title": "Induced EMF",
+   "url": "http://physics.bu.edu/~duffy/py106/InducedEMF.html",
+   "kind": "book",
+   "authors": "Andrew Duffy",
+   "year": "1999",
+   "institution": "Boston University, Physics Department (PY106 course notes)",
+   "usedFor": [
+    "a stationary magnet induces no current, a moving one does; only a changing flux induces an emf; Faraday’s law and Lenz’s law (minus sign: emf opposes the change in flux); motional emf and the opposing force on the moving rod"
+   ]
+  },
+  {
+   "id": "bu-duffy-induction-applications",
+   "title": "Applications of electromagnetic induction",
+   "url": "http://physics.bu.edu/~duffy/py106/Electricgenerators.html",
+   "kind": "book",
+   "authors": "Andrew Duffy",
+   "year": "1999",
+   "institution": "Boston University, Physics Department (PY106 course notes)",
+   "usedFor": [
+    "eddy-current train brakes; AC generators; hydro-electric plants spin magnets round fixed coils; transformers need a varying flux, so work for AC but not DC, a large part of why power companies distribute AC"
+   ]
+  },
+  {
+   "id": "bu-duffy-magnetic-fields",
+   "title": "Magnetic fields and how to make them",
+   "url": "http://physics.bu.edu/~duffy/py106/MagField.html",
+   "kind": "book",
+   "authors": "Andrew Duffy",
+   "year": "1999",
+   "institution": "Boston University, Physics Department (PY106 course notes)",
+   "usedFor": [
+    "magnetic fields come from moving charges (currents); symbol B, unit tesla; a magnetic field exerts a force on a charge only if it is moving; field round a straight wire circles it"
+   ]
+  },
+  {
+   "id": "hyperphysics-coulomb",
+   "title": "Electric forces (Coulomb’s Law)",
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elefor.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "Georgia State University, HyperPhysics",
+   "usedFor": [
+    "like charges repel, unlike charges attract; Coulomb’s law describes a force of infinite range obeying the inverse square law, acting along the line joining the charges"
+   ]
+  },
+  {
+   "id": "hyperphysics-ac-resistor",
+   "title": "Resistor AC Behavior",
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/acres.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "Georgia State University, HyperPhysics",
+   "usedFor": [
+    "AC currents and voltages are generally stated as rms values (square, average, square root); rms values put average AC power in the same form as DC power in a resistor; the average of sine squared over a period is 1/2"
+   ]
+  },
+  {
+   "id": "hyperphysics-current-loop",
+   "title": "Magnetic Field of a Current Loop",
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/curloo.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "Georgia State University, HyperPhysics",
+   "usedFor": [
+    "all parts of a current loop contribute field in the same direction inside the loop, so the field is more concentrated at the centre; stacking loops gives a solenoid"
+   ]
+  },
+  {
+   "id": "hyperphysics-electromagnets",
+   "title": "Magnets and Electromagnets",
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/elemag.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "Georgia State University, HyperPhysics",
+   "usedFor": [
+    "a solenoid’s field is similar to a bar magnet’s; electromagnets are usually iron-core solenoids; the iron’s domains line up with the driving field, multiplying the field by factors of tens to thousands"
+   ]
+  },
+  {
+   "id": "hyperphysics-ferromagnetism",
+   "title": "Ferromagnetism",
+   "url": "https://hyperphysics.gsu.edu/hbase/solids/ferro.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "Georgia State University, HyperPhysics",
+   "usedFor": [
+    "an iron core multiplies a solenoid’s field (relative permeability about 200 for ordinary iron) but the core reaches saturation magnetization quickly; ferromagnets show hysteresis"
+   ]
+  },
+  {
+   "id": "nist-codata-epsilon0",
+   "title": "CODATA Value: vacuum electric permittivity",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ep0",
+   "kind": "database",
+   "authors": "National Institute of Standards and Technology",
+   "year": "2022",
+   "institution": "NIST Reference on Constants, Units and Uncertainty",
+   "usedFor": [
+    "2022 CODATA recommended value ε₀ = 8.854 187 8188(14) × 10⁻¹² F m⁻¹"
+   ]
+  },
+  {
+   "id": "nist-codata-mu0",
+   "title": "CODATA Value: vacuum magnetic permeability",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?mu0",
+   "kind": "database",
+   "authors": "National Institute of Standards and Technology",
+   "year": "2022",
+   "institution": "NIST Reference on Constants, Units and Uncertainty",
+   "usedFor": [
+    "2022 CODATA recommended value μ₀ = 1.256 637 061 27(20) × 10⁻⁶ N A⁻²"
+   ]
+  },
+  {
+   "id": "alkhalili-2015-faraday-induction",
+   "title": "The birth of the electric machines: a commentary on Faraday (1832) 'Experimental researches in electricity'",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360079/",
+   "kind": "journal-article",
+   "authors": "Jim Al-Khalili",
+   "year": "2015",
+   "institution": "Philosophical Transactions of the Royal Society A (via PubMed Central, NIH)",
+   "usedFor": [
+    "Faraday’s 1832 paper on electromagnetic induction was the first of thirty Experimental Researches in Electricity published in the Royal Society’s Philosophical Transactions between 1832 and 1856"
+   ]
+  },
+  {
+   "id": "physics-info-rc-circuits",
+   "title": "RC Circuits – The Physics Hypertextbook",
+   "url": "https://physics.info/circuits-rc/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook",
+   "usedFor": [
+    "starts from Kirchhoff’s circuit law V = IR + q/C (charging) and 0 = IR + q/C (discharging), turns it into a first-order differential equation and solves q = CV(1 − e^(−t/RC)), q = Q₀e^(−t/RC)"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "electric-charge-and-coulombs-law",
+   "add_sources": [
+    "utexas-fitzpatrick-charge-history",
+    "utexas-fitzpatrick-coulomb",
+    "utexas-fitzpatrick-dielectrics",
+    "bu-duffy-charge",
+    "hyperphysics-coulomb",
+    "nist-codata-epsilon0"
+   ],
+   "remove_sources": [],
+   "note": "Only a repository record and NIST landing page were cited; added UT Austin, BU and HyperPhysics HTML notes plus the NIST ε₀ value page."
+  },
+  {
+   "slug": "electric-field",
+   "add_sources": [
+    "utexas-fitzpatrick-electric-field",
+    "utexas-fitzpatrick-potential",
+    "utexas-fitzpatrick-potential-field",
+    "utexas-fitzpatrick-maxwell",
+    "bu-duffy-electric-field",
+    "bu-duffy-capacitors",
+    "bu-duffy-charge"
+   ],
+   "remove_sources": [],
+   "note": "HyperPhysics page had only the definition and formulas were images; UT Austin and BU notes give units, field lines, potential, Gauss and Maxwell in text."
+  },
+  {
+   "slug": "kirchhoffs-circuit-rules",
+   "add_sources": [
+    "utexas-fitzpatrick-kirchhoff",
+    "utexas-fitzpatrick-series-parallel",
+    "bu-duffy-kirchhoff",
+    "utexas-fitzpatrick-induction"
+   ],
+   "remove_sources": [],
+   "note": "Rule derivations, steps and 1845 date sat in PDFs/catalogue record; UT Austin and BU HTML notes now carry them. Lumped-matter and node-method claims remain PDF-only and drop."
+  },
+  {
+   "slug": "kirchhoff-circuit-laws",
+   "add_sources": [
+    "hyperphysics-ohm",
+    "utexas-fitzpatrick-kirchhoff",
+    "bu-duffy-kirchhoff",
+    "utexas-fitzpatrick-induction",
+    "utexas-fitzpatrick-circuits"
+   ],
+   "remove_sources": [],
+   "note": "All cited pages were PDFs or a catalogue record; hyperphysics-ohm, UT Austin and BU HTML notes now back the laws, steps and 1845 date."
+  },
+  {
+   "slug": "rc-circuit-time-constant",
+   "add_sources": [
+    "utexas-fitzpatrick-rc-circuit",
+    "bu-duffy-capacitors",
+    "bu-duffy-kirchhoff",
+    "physics-info-rc-circuits"
+   ],
+   "remove_sources": [],
+   "note": "HyperPhysics formulas were images; UT Austin RC notes give the charging/discharging laws in text, BU notes the plates, Q = CV and energy. MOSFET and general step-form claims stay PDF-only."
+  },
+  {
+   "slug": "rc-time-constant",
+   "add_sources": [
+    "utexas-fitzpatrick-rc-circuit",
+    "bu-duffy-capacitors",
+    "bu-duffy-kirchhoff",
+    "hyperphysics-capacitor-charging",
+    "hyperphysics-capacitor-discharge",
+    "physics-info-rc-circuits"
+   ],
+   "remove_sources": [],
+   "note": "Both cited pages were PDFs; UT Austin RC notes, BU notes and HyperPhysics now back charging, τ and the 63 %/37 % figures. MIT-only engineering claims drop."
+  },
+  {
+   "slug": "alternating-and-direct-current",
+   "add_sources": [
+    "utexas-fitzpatrick-circuits",
+    "bu-duffy-capacitors",
+    "bu-duffy-ac-circuits",
+    "bu-duffy-induction-applications",
+    "hyperphysics-ac-resistor"
+   ],
+   "remove_sources": [],
+   "note": "Only the AC-power page was cited; BU and UT Austin notes now give DC/AC definitions, rms, 0.707 × peak, household values and why transformers need AC."
+  },
+  {
+   "slug": "magnetic-field-of-a-current",
+   "add_sources": [
+    "utexas-fitzpatrick-ampere-experiments",
+    "utexas-fitzpatrick-gauss-magnetic",
+    "utexas-fitzpatrick-em-biot-savart",
+    "utexas-fitzpatrick-hall-effect",
+    "utexas-fitzpatrick-maxwell",
+    "hyperphysics-current-loop",
+    "bu-duffy-magnetic-fields",
+    "nist-codata-mu0"
+   ],
+   "remove_sources": [],
+   "note": "HyperPhysics formulas were images, NIST a landing page; UT Austin notes give B = μ₀I/(2πr), Biot–Savart, closed field lines, Hall probes; NIST μ₀ page added."
+  },
+  {
+   "slug": "solenoid-magnetic-field",
+   "add_sources": [
+    "utexas-fitzpatrick-solenoid",
+    "hyperphysics-electromagnets",
+    "hyperphysics-ferromagnetism"
+   ],
+   "remove_sources": [],
+   "note": "HyperPhysics solenoid formula was an image; UT Austin solenoid notes and HyperPhysics electromagnet/ferromagnetism pages add uniform core field, weak outside field, iron-core gain and saturation."
+  },
+  {
+   "slug": "faradays-law-of-induction",
+   "add_sources": [
+    "bu-duffy-induced-emf",
+    "bu-duffy-induction-applications",
+    "utexas-fitzpatrick-faraday",
+    "utexas-fitzpatrick-induction",
+    "alkhalili-2015-faraday-induction"
+   ],
+   "remove_sources": [],
+   "note": "History sat on catalogue records only; BU and UT Austin notes give flux BA cos θ, Lenz, integral form, applications; a Royal Society commentary (PMC) dates the 1832 paper."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "electric-charge-and-coulombs-law#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-coulomb",
+   "quote": "Like charges repel and unlike charges attract. Coulomb's law describes a force of infinite range which obeys the inverse square law"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#2",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-charge",
+   "quote": "A proton has a charge of +e, while an electron has a charge of -e."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#3",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-charge-history",
+   "quote": "Like charges repel one another, whilst opposite charges attract."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#4",
+   "v": "FIX",
+   "new": "Rub amber with fur and electrons move from the fur onto the amber.",
+   "src": "utexas-fitzpatrick-charge-history",
+   "quote": "when amber is rubbed with fur, electrons are transferred from the fur to the amber",
+   "why": "Balloon example is on no readable page; the page uses amber and fur."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#5",
+   "v": "FIX",
+   "new": "Now the amber is negatively charged and the fur has an equal positive charge.",
+   "src": "utexas-fitzpatrick-charge-history",
+   "quote": "the amber acquires a negative charge, and the fur an equal positive charge",
+   "why": "Wall and hair-repulsion details not on any readable page."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#6",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-charge",
+   "quote": "charge is quantized, meaning that charge comes in integer multiples of the elementary charge e"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#7",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-charge",
+   "quote": "Metals are good conductors of electric charge, while plastics, wood, and rubber are not"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#8",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-coulomb",
+   "quote": "directly proportional to the product of the charges, and inversely proportional to the square of the distance between the charges"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#9",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-coulomb",
+   "quote": "f = \\frac{q\\,q'}{4\\pi\\epsilon_0\\,r^2}"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#10",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-dielectrics",
+   "quote": "in a dielectric medium, the laws of electrostatics take exactly the same form as in a vacuum, except that the permittivity of free space"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#11",
+   "v": "FIX",
+   "new": "Validity: Coulomb’s law is stated for charges at rest.",
+   "src": "utexas-fitzpatrick-coulomb",
+   "quote": "The electrical force between two charges at rest",
+   "why": "\"Exact\" and the magnetic-force clause are not on the cited pages."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#12",
+   "v": "FIX",
+   "new": "Coulomb made the first precise measurement of the force between two charges in 1788.",
+   "src": "utexas-fitzpatrick-coulomb",
+   "quote": "The first precise measurement of the force between two electric charges was performed by the French scientist Charles-Augustin de Coulomb in 1788",
+   "why": "Torsion balance and ε₀ status not on a readable page; page gives Coulomb 1788."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#13",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-coulomb",
+   "quote": "f = \\frac{q\\,q'}{4\\pi\\epsilon_0\\,r^2}"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#14",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-dielectrics",
+   "quote": "if space is filled with a dielectric medium then Coulomb's law is rewritten as"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#15",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-coulomb",
+   "quote": "The force is repulsive if [img: $f>0$]"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#16",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-coulomb",
+   "quote": "are the magnitudes of the two charges (with the appropriate signs)"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#17",
+   "v": "FIX",
+   "new": "ε₀ = vacuum permittivity, 8.854 187 8188 × 10⁻¹² F/m [F/m]",
+   "src": "nist-codata-epsilon0",
+   "quote": "8.854 187 8188 x 10-12 F m-1",
+   "why": "NIST page gives the 2022 CODATA value; last digits differ."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#18",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-coulomb",
+   "quote": "is the distance between the two charges"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#19",
+   "v": "FRAMING",
+   "why": "States the misconception being corrected."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#20",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-charge-history",
+   "quote": "When two bodies are rubbed together, charge can be transfered from one to the other, but the total charge remains constant."
+  },
+  {
+   "sid": "electric-field#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-field",
+   "quote": "Electric field is defined as the electric force per unit charge."
+  },
+  {
+   "sid": "electric-field#2",
+   "v": "FIX",
+   "new": "An electric field describes how a charge influences the region around it, where other charges feel a push or pull.",
+   "src": "bu-duffy-electric-field",
+   "quote": "To help visualize how a charge, or a collection of charges, influences the region around it, the concept of an electric field is used",
+   "why": "Page frames the field as describing the charge’s influence on its surroundings, not as the region."
+  },
+  {
+   "sid": "electric-field#3",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-electric-field",
+   "quote": "If the charge is positive, it will experience a force in the same direction as the field"
+  },
+  {
+   "sid": "electric-field#4",
+   "v": "FIX",
+   "new": "A charged object can pull a thin stream of water towards it without touching it.",
+   "src": "bu-duffy-charge",
+   "quote": "if the object attracts the stream when it's brought close, you know it's charged",
+   "why": "Comb-and-paper example not on any readable page; page uses a water stream."
+  },
+  {
+   "sid": "electric-field#5",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-potential-field",
+   "quote": "these new units are entirely equivalent to newtons per coulomb"
+  },
+  {
+   "sid": "electric-field#6",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-electric-field",
+   "quote": "Field lines start on positive charges and end on negative charges"
+  },
+  {
+   "sid": "electric-field#7",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-potential",
+   "quote": "in an electric field is simply the work done in moving some charge between the two points divided by the magnitude of the charge"
+  },
+  {
+   "sid": "electric-field#8",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-electric-field",
+   "quote": "Since electrostatic forces are superposable, it follows that electric fields are also superposable."
+  },
+  {
+   "sid": "electric-field#9",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-electric-field",
+   "quote": "E= \\frac{q}{4\\pi\\epsilon_0\\,r^2}"
+  },
+  {
+   "sid": "electric-field#10",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-electric-field",
+   "quote": "the sum of the electric flux through a surface is equal to the charge enclosed by a surface divided by a constant"
+  },
+  {
+   "sid": "electric-field#11",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-maxwell",
+   "quote": "This equation describes how changing magnetic fields generate electric fields."
+  },
+  {
+   "sid": "electric-field#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-field",
+   "quote": "Electric field is defined as the electric force per unit charge."
+  },
+  {
+   "sid": "electric-field#13",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-potential-field",
+   "quote": "these new units are entirely equivalent to newtons per coulomb"
+  },
+  {
+   "sid": "electric-field#14",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-electric-field",
+   "quote": "is the electrostatic force experienced by some small positive test charge"
+  },
+  {
+   "sid": "electric-field#15",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-electric-field",
+   "quote": "the reason that we specify a small, rather than a large, test charge is to avoid disturbing any of the fixed charges"
+  },
+  {
+   "sid": "electric-field#16",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-capacitors",
+   "quote": "for a parallel-plate capacitor: E = V / d"
+  },
+  {
+   "sid": "electric-field#17",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-capacitors",
+   "quote": "Note that for a set of parallel plates, the electric field between the plates is related to the potential difference by the equation"
+  },
+  {
+   "sid": "electric-field#18",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-potential",
+   "quote": "The difference in electric potential between two points in an electric field is usually referred to as the potential difference"
+  },
+  {
+   "sid": "electric-field#19",
+   "v": "FIX",
+   "new": "d = separation of the plates [m]",
+   "src": "bu-duffy-capacitors",
+   "quote": "two plates of area A and separated by a distance d",
+   "why": "Page defines d as the plate separation."
+  },
+  {
+   "sid": "electric-field#20",
+   "v": "FRAMING",
+   "why": "States the misconception being corrected."
+  },
+  {
+   "sid": "electric-field#21",
+   "v": "FIX",
+   "new": "They are a drawing aid for the force direction; a charge thrown into a uniform field follows a curved, parabolic path, not a field line.",
+   "src": "bu-duffy-electric-field",
+   "quote": "If you throw a charge into a uniform electric field (same magnitude and direction everywhere), it would also follow a parabolic path",
+   "why": "Inertia wording not on page; page gives the parabolic-path example."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#1",
+   "v": "FIX",
+   "new": "Charge is conserved at every junction and energy around every loop; these two rules are the main tools for analysing circuits.",
+   "src": "hyperphysics-ohm",
+   "quote": "The voltage law is one of the main tools for the analysis of electric circuits",
+   "why": "\"Explain series and parallel circuits\" not stated as such."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#2",
+   "v": "FIX",
+   "new": "In a series circuit components are connected one after another, so the same current passes through each.",
+   "src": "utexas-fitzpatrick-series-parallel",
+   "quote": "Consider two resistors connected in series, as shown in Fig. 18. It is clear that the same current",
+   "why": "\"Single loop\" wording not on page."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-dc-series-parallel",
+   "quote": "For the parallel circuit the entire battery voltage is applied to each resistor."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#4",
+   "v": "DROP",
+   "why": "Bulb-string example and \"open circuit carries no current\" only in unreadable MIT PDF; no readable page found."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#5",
+   "v": "FIX",
+   "new": "Home sockets are wired in parallel, so each appliance gets the same voltage and can be used independently.",
+   "src": "hyperphysics-household-wiring",
+   "quote": "Parallel wiring is the standard for 120 volt circuits in the entire house, making possible the independent use of all appliances, supplied by the same voltage.",
+   "why": "Lamp-switching example not on page; page says independent use."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The electric current in amperes that flows into any junction in an electric circuit is equal to the current which flows out."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#7",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "Add these voltage gains and losses up and set them equal to zero."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#8",
+   "v": "FIX",
+   "new": "Series resistances add: R = R₁ + R₂ + … Parallel resistances combine as 1/R = 1/R₁ + 1/R₂ + ….",
+   "src": "utexas-fitzpatrick-series-parallel",
+   "quote": "The reciprocal of the equivalent resistance of two resistances connected in parallel is the sum of the reciprocals of the individual resistances.",
+   "why": "Effect of an extra branch on total current not stated on a readable page."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#9",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "Label the current and the current direction in each branch."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#10",
+   "v": "FIX",
+   "new": "Write the junction rule at the junctions that give new equations; you never need one for every junction.",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "In some cases you will need to get equations from more than one junction, but you'll never need to get an equation for every junction.",
+   "why": "Exact \"all but one\" rule not stated on a readable page."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#11",
+   "v": "FIX",
+   "new": "Write the loop rule for enough loops to include every branch at least once.",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "write down loop equations for as many loops as it takes to include each branch at least once",
+   "why": "Page states loop count by branch coverage, not \"independent loops\"."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#12",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "the negative sign means that the current direction is opposite to the way you guessed"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#13",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "if this rule were not satisfied then charge would build up at the junction points"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#14",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#15",
+   "v": "FIX",
+   "new": "Validity: the rules as given are for steady (DC) circuits, where no charge builds up anywhere.",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "violating our fundamental steady-state assumption",
+   "why": "\"Lumped circuits\" wording only in unreadable MIT PDF."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#16",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#17",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The electric current in amperes that flows into any junction in an electric circuit is equal to the current which flows out."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#19",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "The sum of all the currents entering any junction point is equal to the sum of all the currents leaving that junction point."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The voltage changes around any closed loop must sum to zero."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#21",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-induction",
+   "quote": "In fact, the whole idea of electric potential breaks down in a such a field"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#22",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "The algebraic sum of the changes in electric potential encountered in a complete traversal of any closed circuit is equal to zero."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#23",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-series-parallel",
+   "quote": "The equivalent resistance of two resistors connected in series is the sum of the individual resistances."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#24",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-series-parallel",
+   "quote": "is the sum of the reciprocals of the individual resistances"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#25",
+   "v": "FRAMING",
+   "why": "States the misconception being corrected."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#26",
+   "v": "FIX",
+   "new": "With an ideal supply each parallel bulb gets the full voltage, so removing one does not change the other’s brightness.",
+   "src": "hyperphysics-batteries-bulbs",
+   "quote": "For an ideal voltage source, one bulb could be unscrewed without affecting the brightness of the other.",
+   "why": "\"Supply delivers more total current\" not on page."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#27",
+   "v": "FIX",
+   "new": "A real battery has internal resistance, so in practice the bulbs dim noticeably as more are added in parallel.",
+   "src": "hyperphysics-batteries-bulbs",
+   "quote": "in practice it is found that the single bulb is noticeably brighter than the two bulbs when they are supplied with voltage in parallel by the batteries",
+   "why": "Page says noticeably, not a little."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#28",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "the German physicist Gustav Kirchhoff did in 1845 when he proposed two simple rules for dealing with DC circuits"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#29",
+   "v": "FIX",
+   "new": "In engineering the same two rules are the current law and the voltage law, and they are main tools of circuit analysis.",
+   "src": "hyperphysics-ohm",
+   "quote": "The current law is one of the main tools for the analysis of electric circuits, along with Ohm's Law, the voltage law",
+   "why": "KCL/KVL names and Σ forms only in unreadable MIT PDF."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#30",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#31",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#32",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#33",
+   "v": "FRAMING",
+   "why": "Pointer to other pages."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The voltage changes around any closed loop must sum to zero."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#2",
+   "v": "FIX",
+   "new": "Together they let you find the currents in any DC circuit.",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "This procedure works no matter how complicated the circuit in question is",
+   "why": "Page limits the claim to DC circuits."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#3",
+   "v": "FIX",
+   "new": "Two simple rules let you work out the currents in any DC circuit.",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "The currents flowing around a general DC circuit can always be found by applying Kirchhoff's first rule to all junction points",
+   "why": "Page limits the claim to DC circuits."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The electric current in amperes that flows into any junction in an electric circuit is equal to the current which flows out."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#5",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "Add these voltage gains and losses up and set them equal to zero."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#6",
+   "v": "FRAMING",
+   "why": "Pedagogical analogy."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "This can be seen to be just a statement of conservation of charge."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "if you return to your starting point you must measure the same voltage, constraining the net change around the loop to be zero"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#9",
+   "v": "FIX",
+   "new": "To analyse a circuit, label a current and direction in each branch, write junction equations that each give something new, write loop equations until every branch is used, and solve.",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "Use Kirchoff's first rule to write down current equations for each junction that gives you a different equation.",
+   "why": "Page counts equations by new information and branch coverage, not \"independent\" nodes and loops."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#10",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "the negative sign means that the current direction is opposite to the way you guessed"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#11",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "Label the current and the current direction in each branch."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#12",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "The sum of all the currents entering any junction point is equal to the sum of all the currents leaving that junction point."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#13",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "The algebraic sum of the changes in electric potential encountered in a complete traversal of any closed circuit is equal to zero."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#14",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "and then solving the simultaneous algebraic equations thus obtained"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#15",
+   "v": "DROP",
+   "why": "Nodal-analysis matrix and simulators only in unreadable MIT PDF; no readable page found."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#16",
+   "v": "FIX",
+   "new": "The loop law fails when changing magnetic flux threads a loop: then the loop integral of E equals minus the rate of change of flux, not zero.",
+   "src": "utexas-fitzpatrick-induction",
+   "quote": "Faraday's law implies that the line integral of the electric field around circuit",
+   "why": "Wavelength/lumped-element condition only in unreadable PDF."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The electric current in amperes that flows into any junction in an electric circuit is equal to the current which flows out."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#18",
+   "v": "FIX",
+   "new": "Steady currents; no charge accumulates at the node.",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "if this rule were not satisfied then charge would build up at the junction points, violating our fundamental steady-state assumption",
+   "why": "\"Slowly varying\" not on page."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#19",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "The sum of all the currents entering any junction point is equal to the sum of all the currents leaving that junction point."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The voltage changes around any closed loop must sum to zero."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#21",
+   "v": "FIX",
+   "new": "No significant changing magnetic flux through the loop.",
+   "src": "utexas-fitzpatrick-induction",
+   "quote": "In fact, the whole idea of electric potential breaks down in a such a field",
+   "why": "\"Lumped circuits\" only in unreadable PDF."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#22",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "The algebraic sum of the changes in electric potential encountered in a complete traversal of any closed circuit is equal to zero."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#23",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#24",
+   "v": "FIX",
+   "new": "Charge is not used up: in a steady circuit as much current flows back into the battery as flows out; what the circuit uses is energy.",
+   "src": "utexas-fitzpatrick-circuits",
+   "quote": "the rate at which electric charge flows out of the positive terminal of the battery into the external circuit must match the rate at which charge flows from the circuit",
+   "why": "Page states equal currents at the battery terminals, not at a bulb."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#25",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "the German physicist Gustav Kirchhoff did in 1845 when he proposed two simple rules for dealing with DC circuits"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#26",
+   "v": "FRAMING",
+   "why": "Describes sibling page, not a world claim."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#27",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-kirchhoff",
+   "quote": "if this rule were not satisfied then charge would build up at the junction points"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#28",
+   "v": "FRAMING",
+   "why": "Describes sibling page, not a world claim."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#29",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#30",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "rc-circuit-time-constant#1",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "RC, in the circuit is known as the time constant. This is a measure of how fast the capacitor will charge or discharge."
+  },
+  {
+   "sid": "rc-circuit-time-constant#2",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-capacitors",
+   "quote": "It is usually made up of two plates separated by a thin insulating material known as the dielectric."
+  },
+  {
+   "sid": "rc-circuit-time-constant#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitance",
+   "quote": "A battery will transport charge from one plate to the other until the voltage produced by the charge buildup is equal to the battery voltage."
+  },
+  {
+   "sid": "rc-circuit-time-constant#4",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "rc-circuit-time-constant#5",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "is a good measure of how long after the switch is closed it takes for the capacitor to fully charge up"
+  },
+  {
+   "sid": "rc-circuit-time-constant#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-parallel-plate",
+   "quote": "The Farad, F, is the SI unit for capacitance, and from the definition of capacitance is seen to be equal to a Coulomb/Volt."
+  },
+  {
+   "sid": "rc-circuit-time-constant#7",
+   "v": "FIX",
+   "new": "When a charged capacitor discharges through a resistor R, it first drives a current like a battery, then its charge dies away over a few RC times.",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "It can be seen that it takes a few [img: $RC$] times for the capacitor to fully discharge",
+   "why": "\"Current proportional to remaining voltage\" not stated."
+  },
+  {
+   "sid": "rc-circuit-time-constant#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitor-discharge",
+   "quote": "RC = s = time constant"
+  },
+  {
+   "sid": "rc-circuit-time-constant#9",
+   "v": "FIX",
+   "new": "After one τ the current has fallen to 37 % of its starting value, and after five τ to less than 1 %.",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "time, the current has decayed to 37% of its initial value",
+   "why": "Page gives 37 % and 1 % for current; per-τ factor e and \"never reaches zero\" not stated."
+  },
+  {
+   "sid": "rc-circuit-time-constant#10",
+   "v": "FIX",
+   "new": "Kirchhoff’s loop rule gives 0 = IR + q/C for discharge, so q(t) = Q₀e^(−t/RC).",
+   "src": "physics-info-rc-circuits",
+   "quote": "Start with Kirchhoff's circuit law.",
+   "why": "Page derives the charge form, not RC·dV/dt + V = 0."
+  },
+  {
+   "sid": "rc-circuit-time-constant#11",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "q(t) = Q\\,(1- {\\rm e}^{-t/R\\,C})"
+  },
+  {
+   "sid": "rc-circuit-time-constant#12",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-capacitors",
+   "quote": "The energy stored in a capacitor is: U = 1/2 C V2"
+  },
+  {
+   "sid": "rc-circuit-time-constant#13",
+   "v": "FIX",
+   "new": "Validity: a real capacitor can pass a small leakage current through its dielectric, which must be a good insulator to keep it small.",
+   "src": "hyperphysics-dielectric",
+   "quote": "The dielectric must be a good electric insulator so as to minimize any DC leakage current through a capacitor.",
+   "why": "\"Ideal, constant R and C\" not stated on a page."
+  },
+  {
+   "sid": "rc-circuit-time-constant#14",
+   "v": "DROP",
+   "why": "Log-plot method for reading τ not on any readable page found."
+  },
+  {
+   "sid": "rc-circuit-time-constant#15",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-capacitors",
+   "quote": "If C is the capacitance, Q = CV"
+  },
+  {
+   "sid": "rc-circuit-time-constant#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitance",
+   "quote": "Q = magnitude of charge stored on each plate."
+  },
+  {
+   "sid": "rc-circuit-time-constant#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-parallel-plate",
+   "quote": "The Farad, F, is the SI unit for capacitance"
+  },
+  {
+   "sid": "rc-circuit-time-constant#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitance",
+   "quote": "V = voltage applied to the plates."
+  },
+  {
+   "sid": "rc-circuit-time-constant#19",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "q(t) = Q\\,{\\rm e}^{-t/R\\,C}"
+  },
+  {
+   "sid": "rc-circuit-time-constant#20",
+   "v": "DROP",
+   "why": "No readable page states an ideal-components condition."
+  },
+  {
+   "sid": "rc-circuit-time-constant#21",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "is the initial charge on the positive plate"
+  },
+  {
+   "sid": "rc-circuit-time-constant#22",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "and discharge it by connecting a resistor of resistance"
+  },
+  {
+   "sid": "rc-circuit-time-constant#23",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "is termed the time-constant, or the [img: $RC$] time, of the circuit"
+  },
+  {
+   "sid": "rc-circuit-time-constant#24",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "and discharge it by connecting a resistor of resistance"
+  },
+  {
+   "sid": "rc-circuit-time-constant#25",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "q(t) = Q\\,(1- {\\rm e}^{-t/R\\,C})"
+  },
+  {
+   "sid": "rc-circuit-time-constant#26",
+   "v": "FIX",
+   "new": "Capacitor uncharged at t = 0.",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "It is assumed that the capacitor plates are uncharged when the switch is thrown.",
+   "why": "\"Ideal components\" not stated."
+  },
+  {
+   "sid": "rc-circuit-time-constant#27",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "rc-circuit-time-constant#28",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "Consider a circuit in which a battery of emf"
+  },
+  {
+   "sid": "rc-circuit-time-constant#29",
+   "v": "FRAMING",
+   "why": "States the misconception being corrected."
+  },
+  {
+   "sid": "rc-circuit-time-constant#30",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "since all of the charge which flows around the circuit must accumulate on the plates of the capacitor"
+  },
+  {
+   "sid": "rc-circuit-time-constant#31",
+   "v": "FRAMING",
+   "why": "Label for the engineering page."
+  },
+  {
+   "sid": "rc-circuit-time-constant#32",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "rc-circuit-time-constant#33",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "rc-circuit-time-constant#34",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "rc-circuit-time-constant#35",
+   "v": "FRAMING",
+   "why": "Pointer to the engineering page."
+  },
+  {
+   "sid": "rc-time-constant#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitor-charging",
+   "quote": "The rate of charging is typically described in terms of a time constant RC."
+  },
+  {
+   "sid": "rc-time-constant#2",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-capacitors",
+   "quote": "A capacitor is a device for storing charge."
+  },
+  {
+   "sid": "rc-time-constant#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitor-charging",
+   "quote": "The charging current asymptotically approaches zero as the capacitor becomes charged up to the battery voltage."
+  },
+  {
+   "sid": "rc-time-constant#4",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-kirchhoff",
+   "quote": "This causes a potential difference to build up across the capacitor, which opposes the potential difference of the battery. As this potential difference builds, the current in the circuit decreases."
+  },
+  {
+   "sid": "rc-time-constant#5",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "the potential difference between the plates is the emf of the battery minus the potential drop across the resistor"
+  },
+  {
+   "sid": "rc-time-constant#6",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "the charge increases smoothly from zero, and gradually asymptotes to its final value"
+  },
+  {
+   "sid": "rc-time-constant#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitor-discharge",
+   "quote": "RC = s = time constant"
+  },
+  {
+   "sid": "rc-time-constant#8",
+   "v": "FIX",
+   "new": "After one τ the charge has reached about 63 % of its final value, and the charging current has fallen to 37 % of its starting value.",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "time, the current has decayed to 37% of its initial value",
+   "why": "e⁻¹ factors and the discharging-voltage claim not stated on page."
+  },
+  {
+   "sid": "rc-time-constant#9",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "is a good measure of how long after the switch is closed it takes for the capacitor to fully charge up"
+  },
+  {
+   "sid": "rc-time-constant#10",
+   "v": "FIX",
+   "new": "A capacitor holds charge q = C·v, and the current is the rate at which that charge changes, i = dq/dt.",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "the instantaneous current flowing around the circuit is numerically equal to the rate at which the charge accumulated on the positive plate of the capacitor increases with time",
+   "why": "\"Ideal lumped element\" framing only in unreadable MIT PDF."
+  },
+  {
+   "sid": "rc-time-constant#11",
+   "v": "FIX",
+   "new": "It stores energy ½C·v².",
+   "src": "bu-duffy-capacitors",
+   "quote": "The energy stored in a capacitor is: U = 1/2 C V2",
+   "why": "\"Memory\" claim only in unreadable MIT PDF."
+  },
+  {
+   "sid": "rc-time-constant#12",
+   "v": "FIX",
+   "new": "Kirchhoff’s loop rule for a source V driving R and C in series gives V = R·dq/dt + q/C.",
+   "src": "physics-info-rc-circuits",
+   "quote": "Start with Kirchhoff's circuit law. V = IR + q C",
+   "why": "Node-method form RC·dv_C/dt + v_C = v_I only in unreadable PDF."
+  },
+  {
+   "sid": "rc-time-constant#13",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "rc-time-constant#14",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "rc-time-constant#15",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "q(t) = Q\\,(1- {\\rm e}^{-t/R\\,C})"
+  },
+  {
+   "sid": "rc-time-constant#16",
+   "v": "FIX",
+   "new": "Constant battery voltage; capacitor uncharged when the switch closes.",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "It is assumed that the capacitor plates are uncharged when the switch is thrown.",
+   "why": "\"Ideal capacitor and resistor\" not stated."
+  },
+  {
+   "sid": "rc-time-constant#17",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "The above expression specifies the charge"
+  },
+  {
+   "sid": "rc-time-constant#18",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "is the final charge"
+  },
+  {
+   "sid": "rc-time-constant#19",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "after the switch is closed (at time"
+  },
+  {
+   "sid": "rc-time-constant#20",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "is termed the time-constant, or the [img: $RC$] time, of the circuit"
+  },
+  {
+   "sid": "rc-time-constant#21",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "is connected in series with a capacitor of capacitance"
+  },
+  {
+   "sid": "rc-time-constant#22",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-capacitors",
+   "quote": "If C is the capacitance, Q = CV"
+  },
+  {
+   "sid": "rc-time-constant#23",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "q(t) = Q\\,{\\rm e}^{-t/R\\,C}"
+  },
+  {
+   "sid": "rc-time-constant#24",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "is the initial charge on the positive plate"
+  },
+  {
+   "sid": "rc-time-constant#25",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "rc-time-constant#26",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "The charge has risen to approximately [img: $63\\%$] of its final value"
+  },
+  {
+   "sid": "rc-time-constant#27",
+   "v": "SUPPORTED",
+   "src": "physics-info-rc-circuits",
+   "quote": "Start with Kirchhoff's circuit law."
+  },
+  {
+   "sid": "rc-time-constant#28",
+   "v": "FIX",
+   "new": "τ = RC sets the time scale: after one τ the charging current has fallen to 37 % of its starting value.",
+   "src": "utexas-fitzpatrick-rc-circuit",
+   "quote": "time, the current has decayed to 37% of its initial value",
+   "why": "Page states the 37 % figure for current; seconds and per-τ factor not stated there."
+  },
+  {
+   "sid": "rc-time-constant#29",
+   "v": "FIX",
+   "new": "This page uses the same first-order differential equation as a working tool.",
+   "src": "physics-info-rc-circuits",
+   "quote": "Turn it into a first order differential equation.",
+   "why": "The engineering form RC·dv/dt + v = v_I is only in unreadable PDF."
+  },
+  {
+   "sid": "rc-time-constant#30",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+  },
+  {
+   "sid": "alternating-and-direct-current#1",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-circuits",
+   "quote": "We call this type of circuit a direct current (DC) circuit because the current always flows in the same direction."
+  },
+  {
+   "sid": "alternating-and-direct-current#2",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-capacitors",
+   "quote": "Batteries put out direct current, as opposed to alternating current, which is what comes out of a wall socket. With direct current, the charge flows only in one direction."
+  },
+  {
+   "sid": "alternating-and-direct-current#3",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-capacitors",
+   "quote": "With alternating current, the charges slosh back and forth, continually reversing direction."
+  },
+  {
+   "sid": "alternating-and-direct-current#4",
+   "v": "FIX",
+   "new": "Mains electricity from a wall socket is AC, largely because transformers can easily change AC voltages.",
+   "src": "bu-duffy-induction-applications",
+   "quote": "The ease with which voltage and current can be tranformed in an AC circuit is a large part of the reason AC power, rather than DC, is distributed",
+   "why": "\"Generators naturally produce it\" as the reason is not stated."
+  },
+  {
+   "sid": "alternating-and-direct-current#5",
+   "v": "DROP",
+   "why": "Chargers converting AC to DC are not on any readable page found."
+  },
+  {
+   "sid": "alternating-and-direct-current#6",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "Vo represents the maximum voltage, which in a household circuit in North America is about 170 volts."
+  },
+  {
+   "sid": "alternating-and-direct-current#7",
+   "v": "FIX",
+   "new": "Its effective or rms (root-mean-square) value puts the average AC power in a resistor in the same form as DC power.",
+   "src": "hyperphysics-ac-resistor",
+   "quote": "These rms values are just the effective value needed in the expression for average power to put the AC power in the same form as the expression for DC power",
+   "why": "\"Heats a resistor equally\" paraphrase not stated."
+  },
+  {
+   "sid": "alternating-and-direct-current#8",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "We talk of a household voltage of 120 volts, though; this number is a kind of average value of the voltage."
+  },
+  {
+   "sid": "alternating-and-direct-current#9",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-induction-applications",
+   "quote": "Transformers require a varying flux to work. They are therefore perfect for AC power, but do not work at all for DC power"
+  },
+  {
+   "sid": "alternating-and-direct-current#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-resistor",
+   "quote": "the average of a sine or cosine squared over a whole period is = 1/2"
+  },
+  {
+   "sid": "alternating-and-direct-current#11",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "where φ is the phase angle between the current and the voltage and where V and I are understood to be the effective or rms values"
+  },
+  {
+   "sid": "alternating-and-direct-current#12",
+   "v": "FIX",
+   "new": "Capacitors and inductors have frequency-dependent reactance, so in AC circuits resistance and reactance add as vectors.",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "A capacitor in an AC circuit exhibits a kind of resistance called capacitive reactance, measured in ohms. This depends on the frequency of the AC voltage",
+   "why": "\"Phasors\" and \"impedance\" claim not stated in those words."
+  },
+  {
+   "sid": "alternating-and-direct-current#13",
+   "v": "FIX",
+   "new": "Validity: rms = 0.707 × peak is the relation for a sine wave.",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "For a sine wave, the relationship between the peak and the rms average is",
+   "why": "\"Only\" not stated on page."
+  },
+  {
+   "sid": "alternating-and-direct-current#14",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "the voltage oscillates in a sine wave pattern, varying with time as"
+  },
+  {
+   "sid": "alternating-and-direct-current#15",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "Vo represents the maximum voltage"
+  },
+  {
+   "sid": "alternating-and-direct-current#16",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "The angular frequency is related to the frequency, f, by"
+  },
+  {
+   "sid": "alternating-and-direct-current#17",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "the voltage oscillates in a sine wave pattern, varying with time as"
+  },
+  {
+   "sid": "alternating-and-direct-current#18",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "rms value = 0.707 peak value"
+  },
+  {
+   "sid": "alternating-and-direct-current#19",
+   "v": "FIX",
+   "new": "Sinusoidal voltage.",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "For a sine wave, the relationship between the peak and the rms average is",
+   "why": "\"Only\" not stated on page."
+  },
+  {
+   "sid": "alternating-and-direct-current#20",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-ac-circuits",
+   "quote": "square the voltage to make everything positive, find the average, take the square root"
+  },
+  {
+   "sid": "alternating-and-direct-current#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "Pavg = VI cosφ"
+  },
+  {
+   "sid": "alternating-and-direct-current#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "V and I are understood to be the effective or rms values of the voltage and current"
+  },
+  {
+   "sid": "alternating-and-direct-current#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "where φ is the phase angle between the current and the voltage"
+  },
+  {
+   "sid": "alternating-and-direct-current#24",
+   "v": "FRAMING",
+   "why": "States the misconception being corrected."
+  },
+  {
+   "sid": "alternating-and-direct-current#25",
+   "v": "FIX",
+   "new": "Power in a resistor depends on the square of the current, and the average of a sine squared over a cycle is ½, not zero.",
+   "src": "hyperphysics-ac-resistor",
+   "quote": "the average of a sine or cosine squared over a whole period is = 1/2",
+   "why": "\"Current averages to zero\" not stated in words."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#1",
+   "v": "FIX",
+   "new": "Electric currents make magnetic fields, which circle a straight wire; Biot–Savart gives each current element’s contribution.",
+   "src": "hyperphysics-biot-savart",
+   "quote": "Each infinitesmal current element makes a contribution to the magnetic field at point P",
+   "why": "\"Every current ... circles it\" overgeneralises the straight-wire case."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#2",
+   "v": "FIX",
+   "new": "A magnetic field exerts forces on magnets and on moving charges.",
+   "src": "bu-duffy-magnetic-fields",
+   "quote": "A magnetic field B will also exert a force on a charge q, but only if the charge is moving",
+   "why": "\"Region\" definition not on page."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#3",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-magnetic-fields",
+   "quote": "So do magnetic fields, but from moving charges, or currents, which are simply a whole bunch of moving charges."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#4",
+   "v": "FIX",
+   "new": "Hold a compass near a wire carrying a current and the needle is deflected.",
+   "src": "utexas-fitzpatrick-ampere-experiments",
+   "quote": "the needle of a compass he was holding was deflected when he moved it close to a current carrying wire",
+   "why": "Battery set-up and \"field pushes it\" wording not on page."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#5",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wire-field",
+   "quote": "The magnetic field lines around a long wire which carries an electric current form concentric circles around the wire."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wire-field",
+   "quote": "in the direction the fingers of your right hand would curl if you wrapped them around the wire with your thumb in the direction of the current"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#7",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-ampere-experiments",
+   "quote": "Its magnitude is proportional to the central current, and inversely proportional to the perpendicular distance from the wire."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-current-loop",
+   "quote": "all parts of the loop contribute magnetic field in the same direction inside the loop"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-biot-savart",
+   "quote": "perpendicular to the current element, and perpendicular to the radius vector from the current element to the field point P"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wire-field",
+   "quote": "The magnetic field of an infinitely long straight wire can be obtained by applying Ampere's law."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#11",
+   "v": "FIX",
+   "new": "μ₀ ≈ 1.2566 × 10⁻⁶ N/A² (CODATA 2022 value).",
+   "src": "nist-codata-mu0",
+   "quote": "1.256 637 061 27 x 10-6 N A-2",
+   "why": "Relation to ε₀ and c not on the NIST value page."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#12",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-maxwell",
+   "quote": "Maxwell argued that a changing electric field constitutes an effective current"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#13",
+   "v": "FIX",
+   "new": "Measurement: Hall probes, which use the Hall effect, measure magnetic field-strength.",
+   "src": "utexas-fitzpatrick-hall-effect",
+   "quote": "which are used to measure magnetic field-strength",
+   "why": "Search coils and fluxgates not on any readable page found."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#14",
+   "v": "FRAMING",
+   "why": "Pedagogical analogy."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#15",
+   "v": "FIX",
+   "new": "Only the shape carries over: the field is what exerts forces on moving charges and magnets.",
+   "src": "bu-duffy-magnetic-fields",
+   "quote": "A magnetic field B will also exert a force on a charge q, but only if the charge is moving",
+   "why": "\"Nothing flows\" and \"property of space\" not stated on page."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#16",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-em-biot-savart",
+   "quote": "{\\bf B} ({\\bf r}) = \\frac{\\mu_0}{4\\pi} \\int \\frac{{\\bf I}({\\"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#17",
+   "v": "FIX",
+   "new": "Steady currents.",
+   "src": "utexas-fitzpatrick-em-biot-savart",
+   "quote": "it completely specifies the magnetic field generated by a steady (but otherwise quite general) distributed current",
+   "why": "Non-magnetic surroundings condition not stated on page."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-biot-savart",
+   "quote": "Each infinitesmal current element makes a contribution to the magnetic field at point P"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wire-field",
+   "quote": "The constant μ0 is the permeability of free space."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#20",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-em-biot-savart",
+   "quote": "is the vector current (i.e., its direction and magnitude specify the direction and magnitude of the current)"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#21",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-em-biot-savart",
+   "quote": "is an element of length along the wire"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-biot-savart",
+   "quote": "the radius vector from the current element to the field point P"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-biot-savart",
+   "quote": "when the distance from the current to the field point is continuously changing"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#24",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-ampere-experiments",
+   "quote": "B = \\frac{\\mu_0\\,I} {2 \\pi\\, r}"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#25",
+   "v": "FIX",
+   "new": "Long straight wire (the formula is for an infinitely long wire).",
+   "src": "hyperphysics-wire-field",
+   "quote": "The magnetic field of an infinitely long straight wire can be obtained by applying Ampere's law.",
+   "why": "Page states infinitely long wire, not \"much longer than r\"."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#26",
+   "v": "FIX",
+   "new": "B = magnetic field [T]",
+   "src": "bu-duffy-magnetic-fields",
+   "quote": "The symbol for magnetic field is the letter B. The unit is the tesla (T).",
+   "why": "\"Flux density\" name not on the cited pages."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#27",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-ampere-experiments",
+   "quote": "inversely proportional to the perpendicular distance from the wire"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#28",
+   "v": "FRAMING",
+   "why": "States the misconception being corrected."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#29",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-gauss-magnetic",
+   "quote": "Magnetic field-lines form closed loops which never begin or end."
+  },
+  {
+   "sid": "solenoid-magnetic-field#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "A long straight coil of wire can be used to generate a nearly uniform magnetic field similar to that of a bar magnet."
+  },
+  {
+   "sid": "solenoid-magnetic-field#2",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-solenoid",
+   "quote": "A solenoid is a tightly wound helical coil of wire whose diameter is small compared to its length."
+  },
+  {
+   "sid": "solenoid-magnetic-field#3",
+   "v": "FIX",
+   "new": "When current flows, the coil makes a strong, nearly uniform field along its inside.",
+   "src": "utexas-fitzpatrick-solenoid",
+   "quote": "The magnetic field generated in the centre, or core, of a current carrying solenoid is essentially uniform, and is directed along the axis of the solenoid.",
+   "why": "Adding of the turns’ fields not stated on cited pages."
+  },
+  {
+   "sid": "solenoid-magnetic-field#4",
+   "v": "FIX",
+   "new": "Put an iron core inside the coil and you have an electromagnet with a much stronger field.",
+   "src": "hyperphysics-electromagnets",
+   "quote": "Electromagnets are usually in the form of iron core solenoids.",
+   "why": "Nail, switching, cranes and door locks not on page."
+  },
+  {
+   "sid": "solenoid-magnetic-field#5",
+   "v": "FIX",
+   "new": "Inside a long solenoid the field depends on the current and on how tightly the turns are packed (turns per metre).",
+   "src": "utexas-fitzpatrick-solenoid",
+   "quote": "the magnetic field in the core of a solenoid is directly proportional to the product of the current flowing around the solenoid and the number of turns per unit length",
+   "why": "Independence of coil width not stated."
+  },
+  {
+   "sid": "solenoid-magnetic-field#6",
+   "v": "FIX",
+   "new": "Outside, the field is far weaker, and overall it looks like that of a bar magnet.",
+   "src": "utexas-fitzpatrick-solenoid",
+   "quote": "Outside the solenoid, the magnetic field is far weaker.",
+   "why": "North and south ends not stated on cited pages."
+  },
+  {
+   "sid": "solenoid-magnetic-field#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electromagnets",
+   "quote": "causes the internal magnetic domains of the iron to line up with the smaller driving magnetic field produced by the current in the solenoid"
+  },
+  {
+   "sid": "solenoid-magnetic-field#8",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-solenoid",
+   "quote": "let us apply Ampère's circuital law to the rectangular loop"
+  },
+  {
+   "sid": "solenoid-magnetic-field#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ferromagnetism",
+   "quote": "This statement has exceptions and limits, since you do reach a saturation magnetization of the iron core quickly"
+  },
+  {
+   "sid": "solenoid-magnetic-field#10",
+   "v": "FIX",
+   "new": "Validity: a good approximation at the centre of a coil much longer than its diameter.",
+   "src": "utexas-fitzpatrick-solenoid",
+   "quote": "This, result is exact in the limit in which the length of the solenoid is very much greater than its diameter.",
+   "why": "Half-field near the ends not on page."
+  },
+  {
+   "sid": "solenoid-magnetic-field#11",
+   "v": "FIX",
+   "new": "Iron cores saturate and show hysteresis.",
+   "src": "hyperphysics-ferromagnetism",
+   "quote": "This tendency to \"remember their magnetic history\" is called hysteresis.",
+   "why": "\"Non-linear\" not stated in words."
+  },
+  {
+   "sid": "solenoid-magnetic-field#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "Magnetic field = permeability x turn density x current"
+  },
+  {
+   "sid": "solenoid-magnetic-field#13",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "provides a good approximation to the field of a long solenoid"
+  },
+  {
+   "sid": "solenoid-magnetic-field#14",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "then the magnetic field at the center of the solenoid is"
+  },
+  {
+   "sid": "solenoid-magnetic-field#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "Magnetic field = permeability x turn density x current"
+  },
+  {
+   "sid": "solenoid-magnetic-field#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "n = N/L is the number of turns per unit length"
+  },
+  {
+   "sid": "solenoid-magnetic-field#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "The magnetic field B is proportional to the current I in the coil."
+  },
+  {
+   "sid": "solenoid-magnetic-field#18",
+   "v": "FRAMING",
+   "why": "States the misconception being corrected."
+  },
+  {
+   "sid": "solenoid-magnetic-field#19",
+   "v": "FIX",
+   "new": "For a long solenoid the inside field is set by the turns per metre and the current.",
+   "src": "utexas-fitzpatrick-solenoid",
+   "quote": "the magnetic field in the core of a solenoid is directly proportional to the product of the current flowing around the solenoid and the number of turns per unit length",
+   "why": "Diameter independence not stated in words."
+  },
+  {
+   "sid": "faradays-law-of-induction#1",
+   "v": "FIX",
+   "new": "A changing magnetic field through a coil induces a voltage; this is the key to generators, motors and transformers.",
+   "src": "utexas-fitzpatrick-faraday",
+   "quote": "The phenomenon of magnetic induction plays a crucial role in three very useful electrical devices: the electric generator, the electric motor, and the transformer.",
+   "why": "\"Every generator and transformer\" overclaims."
+  },
+  {
+   "sid": "faradays-law-of-induction#2",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-induced-emf",
+   "quote": "If the magnet is held stationary near, or even inside, the coil, no current will flow through the coil."
+  },
+  {
+   "sid": "faradays-law-of-induction#3",
+   "v": "FRAMING",
+   "why": "Name label."
+  },
+  {
+   "sid": "faradays-law-of-induction#4",
+   "v": "FIX",
+   "new": "Power stations use it: at a hydro-electric plant, falling water spins magnets around fixed coils to generate electricity.",
+   "src": "bu-duffy-induction-applications",
+   "quote": "The energy of falling water is used to spin permanent magnets around a fixed loop, producing AC power.",
+   "why": "Turbines in general not on page; page gives hydro-electric example."
+  },
+  {
+   "sid": "faradays-law-of-induction#5",
+   "v": "DROP",
+   "why": "Bicycle dynamo not on any readable page found."
+  },
+  {
+   "sid": "faradays-law-of-induction#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "The induced emf in a coil is equal to the negative of the rate of change of magnetic flux times the number of turns in the coil."
+  },
+  {
+   "sid": "faradays-law-of-induction#7",
+   "v": "FIX",
+   "new": "Flux is the loop area times the part of the field perpendicular to the loop.",
+   "src": "utexas-fitzpatrick-faraday",
+   "quote": "is defined as the product of the area of the loop and the component of the magnetic field perpendicular to the loop",
+   "why": "Page uses the perpendicular component of the field."
+  },
+  {
+   "sid": "faradays-law-of-induction#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "the polarity of the induced emf is such that it produces a current whose magnetic field opposes the change which produces it"
+  },
+  {
+   "sid": "faradays-law-of-induction#9",
+   "v": "FIX",
+   "new": "That is why a metal rod that drives an induced current feels a force opposing its motion.",
+   "src": "bu-duffy-induced-emf",
+   "quote": "This force always acts to oppose the motion of the rod.",
+   "why": "Generator-effort example not on page; page gives the moving-rod case."
+  },
+  {
+   "sid": "faradays-law-of-induction#10",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-faraday",
+   "quote": "then we must evaluate the magnetic flux as a surface integral"
+  },
+  {
+   "sid": "faradays-law-of-induction#11",
+   "v": "FIX",
+   "new": "The minus sign expresses Lenz’s law: the induced emf opposes the change in flux.",
+   "src": "bu-duffy-induced-emf",
+   "quote": "The negative sign in Faraday's law comes from the fact that the emf induced in the coil acts to oppose any change in the magnetic flux.",
+   "why": "Energy conservation link not stated on page."
+  },
+  {
+   "sid": "faradays-law-of-induction#12",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-induction",
+   "quote": "describes how a time-varying magnetic field generates an electric field which fills space"
+  },
+  {
+   "sid": "faradays-law-of-induction#13",
+   "v": "FIX",
+   "new": "Validity: the law holds for any closed loop in space, not just conducting circuits.",
+   "src": "utexas-fitzpatrick-induction",
+   "quote": "is valid for any closed loop in space, and not just for conducting circuits",
+   "why": "\"Exact\" not stated on page."
+  },
+  {
+   "sid": "faradays-law-of-induction#14",
+   "v": "FIX",
+   "new": "Applications: transformers, whose voltages follow the turns ratio, and eddy-current brakes on some trains.",
+   "src": "bu-duffy-induction-applications",
+   "quote": "During braking, the metal wheels are exposed to a magnetic field from an electromagnet, generating eddy currents in the wheels.",
+   "why": "Induction cooktops not on page; transformer formula there is an image."
+  },
+  {
+   "sid": "faradays-law-of-induction#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "The induced emf in a coil is equal to the negative of the rate of change of magnetic flux times the number of turns in the coil."
+  },
+  {
+   "sid": "faradays-law-of-induction#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "The induced emf in a coil is equal to"
+  },
+  {
+   "sid": "faradays-law-of-induction#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "times the number of turns in the coil"
+  },
+  {
+   "sid": "faradays-law-of-induction#18",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-faraday",
+   "quote": "The SI unit of magnetic flux is the weber (Wb)."
+  },
+  {
+   "sid": "faradays-law-of-induction#19",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-faraday",
+   "quote": "The emf induced in a circuit is proportional to the time rate of change of the magnetic flux linking that circuit."
+  },
+  {
+   "sid": "faradays-law-of-induction#20",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-faraday",
+   "quote": "{\\mit\\Phi}_B = A\\,B_\\perp= A\\, B\\, \\cos\\theta"
+  },
+  {
+   "sid": "faradays-law-of-induction#21",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-faraday",
+   "quote": "of conducting wire of cross-sectional area"
+  },
+  {
+   "sid": "faradays-law-of-induction#22",
+   "v": "SUPPORTED",
+   "src": "utexas-fitzpatrick-faraday",
+   "quote": "with the normal direction to the loop"
+  },
+  {
+   "sid": "faradays-law-of-induction#23",
+   "v": "FRAMING",
+   "why": "States the misconception being corrected."
+  },
+  {
+   "sid": "faradays-law-of-induction#24",
+   "v": "SUPPORTED",
+   "src": "bu-duffy-induced-emf",
+   "quote": "There is only an induced emf when the magnetic flux changes, and while the change is taking place."
+  },
+  {
+   "sid": "faradays-law-of-induction#25",
+   "v": "SUPPORTED",
+   "src": "alkhalili-2015-faraday-induction",
+   "quote": "Michael Faraday's 1832 paper on electromagnetic induction sits proudly among these works"
+  }
+ ]
+}

@@ -1,0 +1,2725 @@
+[
+ {
+  "slug": "atmosphere-layers",
+  "title": "Layers of the atmosphere",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "ussa-1976",
+    "title": "U.S. Standard Atmosphere, 1976",
+    "url": "https://ntrs.nasa.gov/citations/19770009539",
+    "usedFor": [
+     "layer table, sea-level constants, composition, equations (1), (4), (5), (33a/b), (44)"
+    ]
+   },
+   {
+    "id": "nws-glossary",
+    "title": "National Weather Service Glossary",
+    "url": "https://forecast.weather.gov/glossary.php",
+    "usedFor": [
+     "layers, lapse rates, stability classes, dew point, relative humidity, LCL"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "atmosphere-layers#1",
+    "field": "summary",
+    "text": "The atmosphere is divided by how temperature changes with height: troposphere, stratosphere, mesosphere and thermosphere.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#2",
+    "field": "foundational.body",
+    "text": "The air around Earth is sorted into layers according to whether it gets colder or warmer as you go up.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#3",
+    "field": "foundational.body",
+    "text": "We live in the lowest layer, the troposphere, where almost all weather happens and the air usually gets colder with height (which is why mountain tops are cold).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#4",
+    "field": "foundational.body",
+    "text": "Above it the stratosphere warms with height because its ozone absorbs sunlight.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#5",
+    "field": "foundational.body",
+    "text": "Higher still come the mesosphere and the thermosphere.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#6",
+    "field": "intermediate.body",
+    "text": "The boundaries (“pauses”) are where the temperature trend reverses: tropopause, stratopause, mesopause.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entries not readable"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#7",
+    "field": "intermediate.body",
+    "text": "In the U.S.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here; fragment of #8"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#8",
+    "field": "intermediate.body",
+    "text": "Standard Atmosphere 1976, temperature in the troposphere falls by 6.5 K per kilometre on average.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#9",
+    "field": "intermediate.body",
+    "text": "The warm stratosphere above a cooling troposphere acts as a lid on rising air, which is why thunderstorm tops spread out at the tropopause.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says the stratosphere acts as a lid or that storm tops spread at the tropopause"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#10",
+    "field": "advanced.body",
+    "text": "The layered temperature profile is set by where energy is absorbed: the ground heats the troposphere from below, ozone absorbs ultraviolet in the stratosphere, and the thinnest outer gas absorbs the most energetic solar radiation in the thermosphere.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#11",
+    "field": "advanced.body",
+    "text": "Standard atmospheres such as USSA 1976 are idealised mid-latitude, annual-mean profiles; the real tropopause height varies with latitude, season and weather.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#12",
+    "field": "misconceptions.claim",
+    "text": "It gets colder all the way up because you move away from the warm ground.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected, not asserted"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#13",
+    "field": "misconceptions.correction",
+    "text": "Only in the troposphere and mesosphere.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "atmosphere-layers#14",
+    "field": "misconceptions.correction",
+    "text": "The stratosphere and thermosphere warm with height because they absorb sunlight directly.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; the data is in the PDF, which cannot be read here"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "air-pressure",
+  "title": "Air pressure",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "noaa-jetstream-air-pressure",
+    "title": "Air Pressure (JetStream online school)",
+    "url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+    "usedFor": [
+     "standard sea-level pressure 1013.25 hPa = 29.92 inHg; reduction of station pressure to sea level; half the air below about 18,000 ft (5.6 km)"
+    ]
+   },
+   {
+    "id": "ussa-1976",
+    "title": "U.S. Standard Atmosphere, 1976",
+    "url": "https://ntrs.nasa.gov/citations/19770009539",
+    "usedFor": [
+     "layer table, sea-level constants, composition, equations (1), (4), (5), (33a/b), (44)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "air-pressure#1",
+    "field": "summary",
+    "text": "Air pressure is the weight of the air above pressing on each unit area; standard sea-level pressure is 1013.25 hPa and it falls with height.",
+    "w6": {
+     "v": "FIX",
+     "why": "page defines pressure by molecular collisions, not 'weight of air above'"
+    }
+   },
+   {
+    "sid": "air-pressure#2",
+    "field": "foundational.body",
+    "text": "Air has weight.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Air has weight' is not stated on the page"
+    }
+   },
+   {
+    "sid": "air-pressure#3",
+    "field": "foundational.body",
+    "text": "Air pressure is the push of all the air above you pressing down (and in every direction) on each square metre.",
+    "w6": {
+     "v": "FIX",
+     "why": "page does not frame pressure as weight above per square metre"
+    }
+   },
+   {
+    "sid": "air-pressure#4",
+    "field": "foundational.body",
+    "text": "It is highest at sea level and drops as you climb, because there is less air above you; a sealed snack bag puffs up on a mountain road for this reason.",
+    "w6": {
+     "v": "FIX",
+     "why": "snack-bag example and 'highest at sea level' wording not on page"
+    }
+   },
+   {
+    "sid": "air-pressure#5",
+    "field": "foundational.body",
+    "text": "Standard pressure at sea level is 1013.25 hectopascals (hPa, the same as millibars), or 29.92 inches of mercury.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "air-pressure#6",
+    "field": "intermediate.body",
+    "text": "Air is compressible, so it is densest near the ground: half of the atmosphere’s molecules lie below about 5.6 km.",
+    "w6": {
+     "v": "FIX",
+     "why": "'compressible' not on page"
+    }
+   },
+   {
+    "sid": "air-pressure#7",
+    "field": "intermediate.body",
+    "text": "Weather stations at different heights reduce their readings to the value they would have at sea level, so that maps compare weather, not altitude.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "air-pressure#8",
+    "field": "intermediate.body",
+    "text": "Lines of equal sea-level pressure (isobars) then reveal highs and lows.",
+    "w6": {
+     "v": "FIX",
+     "why": "isobars not mentioned on page"
+    }
+   },
+   {
+    "sid": "air-pressure#9",
+    "field": "advanced.body",
+    "text": "In a resting atmosphere the pressure at any level supports the weight of the air above it (hydrostatic balance).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; hydrostatic relation is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "air-pressure#10",
+    "field": "advanced.body",
+    "text": "Combined with the ideal-gas law this gives a roughly exponential fall of pressure with height.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; hydrostatic relation is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "air-pressure#11",
+    "field": "equations.expr",
+    "text": "Hydrostatic balance: dp/dz = −ρ·g",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; hydrostatic relation is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "air-pressure#12",
+    "field": "equations.validity",
+    "text": "Holds very well for large-scale motions; breaks down in strong vertical accelerations such as inside thunderstorm updrafts.",
+    "w6": {
+     "v": "DROP",
+     "why": "thunderstorm-updraft validity limit appears on no cited page"
+    }
+   },
+   {
+    "sid": "air-pressure#13",
+    "field": "equations.variable",
+    "text": "p = air pressure [Pa]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; hydrostatic relation is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "air-pressure#14",
+    "field": "equations.variable",
+    "text": "z = height [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; hydrostatic relation is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "air-pressure#15",
+    "field": "equations.variable",
+    "text": "ρ = air density [kg m⁻³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; hydrostatic relation is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "air-pressure#16",
+    "field": "equations.variable",
+    "text": "g = gravitational acceleration [m s⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "page is abstract only; hydrostatic relation is in the PDF, which cannot be read here"
+    }
+   },
+   {
+    "sid": "air-pressure#17",
+    "field": "misconceptions.claim",
+    "text": "Air pressure only pushes downward.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "air-pressure#18",
+    "field": "misconceptions.correction",
+    "text": "At any point pressure acts equally in all directions; that is why your ears feel it from the side and why a can crushes from all sides when evacuated.",
+    "w6": {
+     "v": "FIX",
+     "why": "'equally', ears and evacuated-can examples not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "pressure-gradient-force",
+  "title": "Pressure-gradient force",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "nws-zhu-winds",
+    "title": "Prevailing Winds / Flight Environment",
+    "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/winds/Wx_Terms/Flight_Environment.htm",
+    "usedFor": [
+     "geostrophic balance, the three circulation cells, jet streams, friction"
+    ]
+   },
+   {
+    "id": "nws-glossary",
+    "title": "National Weather Service Glossary",
+    "url": "https://forecast.weather.gov/glossary.php",
+    "usedFor": [
+     "layers, lapse rates, stability classes, dew point, relative humidity, LCL"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "pressure-gradient-force#1",
+    "field": "summary",
+    "text": "Differences in air pressure push air from high toward low pressure; the closer the isobars, the stronger the push.",
+    "w6": {
+     "v": "FIX",
+     "why": "page says winds are strongest where isobars are close, not that the push is"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#2",
+    "field": "foundational.body",
+    "text": "Wind starts because air pressure is not the same everywhere.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#3",
+    "field": "foundational.body",
+    "text": "Air is pushed from where pressure is higher toward where it is lower, like air rushing out of a punctured tyre.",
+    "w6": {
+     "v": "FIX",
+     "why": "tyre comparison not on page"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#4",
+    "field": "foundational.body",
+    "text": "On a weather map, where the lines of equal pressure (isobars) are packed close together, the push is strong and winds are strong.",
+    "w6": {
+     "v": "FIX",
+     "why": "'push is strong' and definition of isobars not on page"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#5",
+    "field": "intermediate.body",
+    "text": "The pressure-gradient force acts at right angles to the isobars, from high to low.",
+    "w6": {
+     "v": "FIX",
+     "why": "'right angles to the isobars' not stated"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#6",
+    "field": "intermediate.body",
+    "text": "Its strength depends on how quickly pressure changes with distance (the gradient), not on the pressure value itself.",
+    "w6": {
+     "v": "FIX",
+     "why": "'not on the pressure value itself' not on page"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#7",
+    "field": "intermediate.body",
+    "text": "On its own it would drive air straight across the isobars, but on a rotating Earth the Coriolis effect turns moving air, and away from the ground the wind ends up blowing nearly along the isobars.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#8",
+    "field": "advanced.body",
+    "text": "Per unit mass the force is −(1/ρ)∇p.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#9",
+    "field": "advanced.body",
+    "text": "Horizontal pressure gradients are tiny compared with the vertical one (which is balanced by gravity), yet they drive all horizontal winds.",
+    "w6": {
+     "v": "DROP",
+     "why": "vertical-versus-horizontal gradient comparison and 'all horizontal winds' appear on no cited page"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#10",
+    "field": "equations.expr",
+    "text": "Pressure-gradient acceleration: a = −(1/ρ)·∇p",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#11",
+    "field": "equations.validity",
+    "text": "General (a term of the momentum equation); the minus sign means the push is toward lower pressure.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#12",
+    "field": "equations.variable",
+    "text": "a = acceleration of an air parcel due to pressure differences [m s⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#13",
+    "field": "equations.variable",
+    "text": "ρ = air density [kg m⁻³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#14",
+    "field": "equations.variable",
+    "text": "∇p = pressure gradient (change of pressure per unit distance, pointing toward higher pressure) [Pa m⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#15",
+    "field": "misconceptions.claim",
+    "text": "Wind blows straight from high to low pressure.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#16",
+    "field": "misconceptions.correction",
+    "text": "Only at the very start or near the equator.",
+    "w6": {
+     "v": "DROP",
+     "why": "'only at the very start or near the equator' is not on any cited page"
+    }
+   },
+   {
+    "sid": "pressure-gradient-force#17",
+    "field": "misconceptions.correction",
+    "text": "Earth’s rotation turns the flow until, above the friction layer, it runs nearly parallel to the isobars.",
+    "w6": {
+     "v": "FIX",
+     "why": "page gives a height of about 3000 ft; 'Earth's rotation' and 'friction layer' wording not stated"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "coriolis-effect",
+  "title": "Coriolis effect",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "noaa-nos-coriolis",
+    "title": "The Coriolis Effect",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html",
+    "usedFor": [
+     "deflection to the right in the Northern Hemisphere, left in the Southern"
+    ]
+   },
+   {
+    "id": "humphreys-1920",
+    "title": "Physics of the Air",
+    "url": "https://archive.org/details/cu31924000079552",
+    "usedFor": [
+     "dry adiabatic rate 1 °C per 102.93 m and the stability criterion; homogeneous atmosphere 7991 m"
+    ]
+   },
+   {
+    "id": "nws-glossary",
+    "title": "National Weather Service Glossary",
+    "url": "https://forecast.weather.gov/glossary.php",
+    "usedFor": [
+     "layers, lapse rates, stability classes, dew point, relative humidity, LCL"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "coriolis-effect#1",
+    "field": "summary",
+    "text": "Seen from the rotating Earth, moving air and water are deflected to the right in the Northern Hemisphere and to the left in the Southern.",
+    "w6": {
+     "v": "FIX",
+     "why": "page says this for circulating air only, not water"
+    }
+   },
+   {
+    "sid": "coriolis-effect#2",
+    "field": "foundational.body",
+    "text": "Earth spins, and we spin with it.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "coriolis-effect#3",
+    "field": "foundational.body",
+    "text": "Something moving over long distances, like wind or an ocean current, appears to curve when watched from the spinning ground, even though nothing pushes it sideways.",
+    "w6": {
+     "v": "FIX",
+     "why": "'nothing pushes it sideways', ocean currents and 'long distances' not on page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#4",
+    "field": "foundational.body",
+    "text": "Try rolling a ball across a turning playground roundabout: it goes straight, but to the people riding it the path looks curved.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "playground-roundabout analogy, pedagogical"
+    }
+   },
+   {
+    "sid": "coriolis-effect#5",
+    "field": "foundational.body",
+    "text": "On Earth the curve is to the right in the Northern Hemisphere and to the left in the Southern.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "coriolis-effect#6",
+    "field": "intermediate.body",
+    "text": "The Coriolis effect is an apparent force that appears because we describe motion relative to a rotating Earth.",
+    "w6": {
+     "v": "FIX",
+     "why": "'apparent force' and reference-frame wording not on page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#7",
+    "field": "intermediate.body",
+    "text": "It acts at right angles to the motion, so it changes direction but not speed.",
+    "w6": {
+     "v": "DROP",
+     "why": "right-angle and speed-unchanged statements are on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#8",
+    "field": "intermediate.body",
+    "text": "It is zero at the equator, strongest at the poles, and grows with speed, which is why it matters for winds and currents travelling hundreds of kilometres over hours or days but not for small, short motions.",
+    "w6": {
+     "v": "DROP",
+     "why": "latitude, speed and scale dependence are on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#9",
+    "field": "advanced.body",
+    "text": "For horizontal motion the deflecting acceleration is 2Ωv·sin φ, written using the Coriolis parameter f = 2Ω sin φ.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "coriolis-effect#10",
+    "field": "advanced.body",
+    "text": "A parcel acted on only by this force moves in an “inertial circle” of radius v/f.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "coriolis-effect#11",
+    "field": "advanced.body",
+    "text": "The effect matters when the Rossby number Ro = U/(fL) is small, i.e. for large, slow motions.",
+    "w6": {
+     "v": "DROP",
+     "why": "Rossby number is on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#12",
+    "field": "analogy.text",
+    "text": "A ball rolled across a turning roundabout looks curved to riders.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "analogy"
+    }
+   },
+   {
+    "sid": "coriolis-effect#13",
+    "field": "analogy.limits",
+    "text": "A roundabout is flat and rotates about a vertical axis everywhere; on a sphere the effect depends on latitude (the sin φ factor) and vanishes for horizontal motion at the equator.",
+    "w6": {
+     "v": "DROP",
+     "why": "limits of the roundabout analogy not on any cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#14",
+    "field": "equations.expr",
+    "text": "Coriolis acceleration (horizontal): a = 2Ω·v·sin φ = f·v",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "coriolis-effect#15",
+    "field": "equations.validity",
+    "text": "Horizontal component for horizontal motion; vertical-motion terms are neglected.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "coriolis-effect#16",
+    "field": "equations.variable",
+    "text": "a = sideways (Coriolis) acceleration [m s⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "coriolis-effect#17",
+    "field": "equations.variable",
+    "text": "Ω = Earth’s rotation rate [rad s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "coriolis-effect#18",
+    "field": "equations.variable",
+    "text": "v = horizontal speed relative to the ground [m s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "coriolis-effect#19",
+    "field": "equations.variable",
+    "text": "φ = latitude",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "coriolis-effect#20",
+    "field": "equations.variable",
+    "text": "f = Coriolis parameter 2Ω sin φ [s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "coriolis-effect#21",
+    "field": "equations.expr",
+    "text": "Rossby number: Ro = U / (f·L)",
+    "w6": {
+     "v": "DROP",
+     "why": "Rossby number is on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#22",
+    "field": "equations.validity",
+    "text": "Ro ≪ 1: rotation dominates (weather systems).",
+    "w6": {
+     "v": "DROP",
+     "why": "Rossby number is on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#23",
+    "field": "equations.validity",
+    "text": "Ro ≫ 1: rotation negligible (a sink, a bathtub).",
+    "w6": {
+     "v": "DROP",
+     "why": "Rossby number is on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#24",
+    "field": "equations.variable",
+    "text": "U = typical speed [m s⁻¹]",
+    "w6": {
+     "v": "DROP",
+     "why": "Rossby number is on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#25",
+    "field": "equations.variable",
+    "text": "f = Coriolis parameter [s⁻¹]",
+    "w6": {
+     "v": "DROP",
+     "why": "Rossby number is on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#26",
+    "field": "equations.variable",
+    "text": "L = typical horizontal length scale [m]",
+    "w6": {
+     "v": "DROP",
+     "why": "Rossby number is on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#27",
+    "field": "misconceptions.claim",
+    "text": "The Coriolis effect decides which way a sink or toilet drains.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "coriolis-effect#28",
+    "field": "misconceptions.correction",
+    "text": "For a sink the Rossby number is very large; the basin shape and leftover motion of the water dominate.",
+    "w6": {
+     "v": "DROP",
+     "why": "sink/Rossby number explanation on no cited page"
+    }
+   },
+   {
+    "sid": "coriolis-effect#29",
+    "field": "misconceptions.claim",
+    "text": "Coriolis is a real push that speeds air up.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "coriolis-effect#30",
+    "field": "misconceptions.correction",
+    "text": "It acts at right angles to the motion, so it only turns the air; it does no work.",
+    "w6": {
+     "v": "DROP",
+     "why": "right-angle, no-work statement on no cited page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "geostrophic-wind",
+  "title": "Geostrophic wind",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "nws-zhu-winds",
+    "title": "Prevailing Winds / Flight Environment",
+    "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/winds/Wx_Terms/Flight_Environment.htm",
+    "usedFor": [
+     "geostrophic balance, the three circulation cells, jet streams, friction"
+    ]
+   },
+   {
+    "id": "nws-glossary",
+    "title": "National Weather Service Glossary",
+    "url": "https://forecast.weather.gov/glossary.php",
+    "usedFor": [
+     "layers, lapse rates, stability classes, dew point, relative humidity, LCL"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "geostrophic-wind#1",
+    "field": "summary",
+    "text": "Above the friction layer, the pressure-gradient force and the Coriolis effect balance, so the wind blows parallel to the isobars.",
+    "w6": {
+     "v": "FIX",
+     "why": "page does not describe a force 'balance'"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#2",
+    "field": "foundational.body",
+    "text": "High above the ground, wind does not blow straight from high to low pressure.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#3",
+    "field": "foundational.body",
+    "text": "The push toward low pressure is balanced by Earth’s turning effect, so the air ends up flowing along the lines of equal pressure, like a skier traversing a slope instead of going straight down.",
+    "w6": {
+     "v": "FIX",
+     "why": "'balanced' and skier comparison not on page"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#4",
+    "field": "foundational.body",
+    "text": "In the Northern Hemisphere, with your back to the wind, low pressure is on your left.",
+    "w6": {
+     "v": "FIX",
+     "why": "'low pressure on your left' not stated"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#5",
+    "field": "intermediate.body",
+    "text": "Geostrophic balance means two forces cancel: the pressure-gradient force (toward low pressure) and the Coriolis force (at right angles to the motion).",
+    "w6": {
+     "v": "FIX",
+     "why": "'two forces cancel' and 'right angles to motion' not on page"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#6",
+    "field": "intermediate.body",
+    "text": "The resulting wind runs parallel to the isobars, faster where they are closer together.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#7",
+    "field": "intermediate.body",
+    "text": "Near the surface, friction slows the wind, which weakens the Coriolis force, so the flow crosses the isobars at an angle toward low pressure.",
+    "w6": {
+     "v": "FIX",
+     "why": "'weakens the Coriolis force' and 'at an angle' not on page"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#8",
+    "field": "intermediate.steps",
+    "text": "Air starts moving toward low pressure.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#9",
+    "field": "intermediate.steps",
+    "text": "Coriolis turns it (right in the Northern Hemisphere) more as it speeds up.",
+    "w6": {
+     "v": "FIX",
+     "why": "'more as it speeds up' not on page"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#10",
+    "field": "intermediate.steps",
+    "text": "It settles where the Coriolis force exactly opposes the pressure-gradient force: flow along the isobars.",
+    "w6": {
+     "v": "FIX",
+     "why": "'exactly opposes' not on page"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#11",
+    "field": "intermediate.steps",
+    "text": "Near the ground, friction slows it and tips it back across the isobars toward low pressure.",
+    "w6": {
+     "v": "FIX",
+     "why": "'tips it back' wording not on page"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#12",
+    "field": "advanced.body",
+    "text": "The geostrophic speed is the pressure gradient divided by ρf.",
+    "w6": {
+     "v": "FIX",
+     "why": "page gives proportionality only, not the 1/(rho f) form"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#13",
+    "field": "advanced.body",
+    "text": "It is an excellent approximation for large-scale flow in the middle and upper troposphere at mid-latitudes (small Rossby number), poor near the equator where f → 0, in strongly curved flow (where the gradient wind adds a centripetal term), and in the friction layer.",
+    "w6": {
+     "v": "DROP",
+     "why": "Rossby number, gradient wind and equatorial limit are on no cited page"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#14",
+    "field": "analogy.text",
+    "text": "A skier traversing across a slope rather than heading straight downhill.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "skier analogy"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#15",
+    "field": "analogy.limits",
+    "text": "The skier chooses the path and friction holds them; the wind is held on its path by a force balance, and with friction it does drift “downhill” toward low pressure.",
+    "w6": {
+     "v": "FIX",
+     "why": "comparison to skier kept minimal; friction part supported"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#16",
+    "field": "equations.expr",
+    "text": "Geostrophic wind speed: V_g = (1/(ρ·f))·|∂p/∂n|",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#17",
+    "field": "equations.validity",
+    "text": "Straight, steady, frictionless flow away from the equator.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#18",
+    "field": "equations.variable",
+    "text": "V_g = geostrophic wind speed [m s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#19",
+    "field": "equations.variable",
+    "text": "ρ = air density [kg m⁻³]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#20",
+    "field": "equations.variable",
+    "text": "f = Coriolis parameter 2Ω sin φ [s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#21",
+    "field": "equations.variable",
+    "text": "∂p/∂n = pressure change per distance perpendicular to the isobars [Pa m⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#22",
+    "field": "misconceptions.claim",
+    "text": "Winds blow directly into low-pressure centres.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "geostrophic-wind#23",
+    "field": "misconceptions.correction",
+    "text": "Aloft they circle the low along the isobars; only near the surface does friction let them spiral inward at an angle.",
+    "w6": {
+     "v": "FIX",
+     "why": "'spiral' wording not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "global-circulation-cells",
+  "title": "Global circulation: Hadley, Ferrel and polar cells",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "nws-zhu-winds",
+    "title": "Prevailing Winds / Flight Environment",
+    "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/winds/Wx_Terms/Flight_Environment.htm",
+    "usedFor": [
+     "geostrophic balance, the three circulation cells, jet streams, friction"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "global-circulation-cells#1",
+    "field": "summary",
+    "text": "Uneven heating plus Earth’s rotation organise the planet’s winds into three circulation cells per hemisphere, giving trade winds and westerlies.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#2",
+    "field": "foundational.body",
+    "text": "The tropics get more sunshine than the poles.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#3",
+    "field": "foundational.body",
+    "text": "Warm air rises near the equator, spreads toward the poles high up, sinks again in the subtropics, and flows back toward the equator near the ground.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#4",
+    "field": "foundational.body",
+    "text": "Earth’s spin turns these flows into the steady trade winds of the tropics and the westerly winds that carry weather across the mid-latitudes.",
+    "w6": {
+     "v": "FIX",
+     "why": "'carry weather' and 'steady' wording not on page"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#5",
+    "field": "foundational.body",
+    "text": "Deserts cluster where the air sinks.",
+    "w6": {
+     "v": "DROP",
+     "why": "deserts and sinking air are not linked on any cited page"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#6",
+    "field": "intermediate.body",
+    "text": "The textbook three-cell model has, in each hemisphere, a Hadley cell (tropics), a Ferrel cell (mid-latitudes) and a polar cell.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#7",
+    "field": "intermediate.body",
+    "text": "Rising branches bring cloud and rain (the equatorial rain belt); sinking branches bring dry, high-pressure belts (the subtropical highs).",
+    "w6": {
+     "v": "FIX",
+     "why": "cloud, rain and dryness not stated on page"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#8",
+    "field": "intermediate.body",
+    "text": "Coriolis turns the equatorward surface flow of the Hadley cell into the north-east and south-east trades, and the poleward surface flow of the Ferrel cell into the westerlies.",
+    "w6": {
+     "v": "FIX",
+     "why": "south-east trades and Ferrel surface-flow detail not on page"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#9",
+    "field": "advanced.body",
+    "text": "The model is a zonal-average simplification: the Hadley cells are real overturning circulations, but the Ferrel cell is largely the averaged effect of mid-latitude storms carrying heat poleward.",
+    "w6": {
+     "v": "FIX",
+     "why": "zonal-average and storm-driven Ferrel cell claims not on page"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#10",
+    "field": "advanced.body",
+    "text": "The cells shift with the seasons following the Sun, and continents and oceans break the belts into separate high- and low-pressure centres.",
+    "w6": {
+     "v": "FIX",
+     "why": "seasonal shift of cells and pressure centres not on page"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#11",
+    "field": "misconceptions.claim",
+    "text": "Air just flows from the hot equator straight to the cold poles at the surface.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "global-circulation-cells#12",
+    "field": "misconceptions.correction",
+    "text": "Rotation prevents a single equator-to-pole cell; the flow breaks into three cells, and at the surface the mid-latitudes have westerlies, not poleward winds.",
+    "w6": {
+     "v": "FIX",
+     "why": "'prevents' causal phrasing and surface-winds claim softened"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "jet-stream",
+  "title": "Jet streams",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "noaa-jetstream-jet-stream",
+    "title": "The Jet Stream (JetStream online school)",
+    "url": "https://www.noaa.gov/jetstream/global/jet-stream",
+    "usedFor": [
+     "narrow bands of strong upper-level westerlies; typically about 30,000 ft (9,100 m); polar jet 50–60°, subtropical jet near 30°; strongest in winter; follow the Sun seasonally"
+    ]
+   },
+   {
+    "id": "nws-zhu-winds",
+    "title": "Prevailing Winds / Flight Environment",
+    "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/winds/Wx_Terms/Flight_Environment.htm",
+    "usedFor": [
+     "geostrophic balance, the three circulation cells, jet streams, friction"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "jet-stream#1",
+    "field": "summary",
+    "text": "Jet streams are narrow bands of strong westerly wind near the top of the troposphere, along boundaries between warm and cold air.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "jet-stream#2",
+    "field": "foundational.body",
+    "text": "Jet streams are fast “rivers” of wind high up, typically around 9,100 m (30,000 ft), near where airliners cruise.",
+    "w6": {
+     "v": "FIX",
+     "why": "airliner-cruise comparison not on page"
+    }
+   },
+   {
+    "sid": "jet-stream#3",
+    "field": "foundational.body",
+    "text": "They mostly blow from west to east and snake north and south along the boundary between cold polar air and warmer air.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "jet-stream#4",
+    "field": "foundational.body",
+    "text": "Flights from North America to Europe are often quicker than the return trip because they ride the jet stream.",
+    "w6": {
+     "v": "DROP",
+     "why": "transatlantic flight times are on no cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#5",
+    "field": "intermediate.body",
+    "text": "Each hemisphere has a polar jet, roughly between 50° and 60° latitude, and a subtropical jet near 30°.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "jet-stream#6",
+    "field": "intermediate.body",
+    "text": "Jets are strongest in winter, when the temperature contrast between equator and pole is largest, and they “follow the Sun”, moving poleward in spring and summer and equatorward in autumn.",
+    "w6": {
+     "v": "FIX",
+     "why": "page ties winter strength to hot-cold boundaries, not equator-pole contrast"
+    }
+   },
+   {
+    "sid": "jet-stream#7",
+    "field": "intermediate.body",
+    "text": "Their meanders steer storms and separate cold and warm air at the surface.",
+    "w6": {
+     "v": "DROP",
+     "why": "steering of storms and separation of surface air is on no cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#8",
+    "field": "intermediate.body",
+    "text": "Why they are westerly: air moving poleward keeps its eastward momentum while the ground under it moves more slowly, so relative to the ground it races eastward (a Coriolis effect).",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "jet-stream#9",
+    "field": "advanced.body",
+    "text": "In geostrophic balance, the wind increases with height where there is a horizontal temperature gradient (thermal wind).",
+    "w6": {
+     "v": "FIX",
+     "why": "thermal-wind and geostrophic-balance wording not on cited pages"
+    }
+   },
+   {
+    "sid": "jet-stream#10",
+    "field": "advanced.body",
+    "text": "Strong gradients at fronts therefore produce strong winds near the tropopause, where the jet core sits.",
+    "w6": {
+     "v": "FIX",
+     "why": "'fronts', 'tropopause' and 'jet core' linkage not on page"
+    }
+   },
+   {
+    "sid": "jet-stream#11",
+    "field": "advanced.body",
+    "text": "Simplification: the thermal-wind relation is a balance statement; it does not by itself explain the jet’s meanders, which involve Rossby waves.",
+    "w6": {
+     "v": "DROP",
+     "why": "thermal-wind simplification and Rossby waves are on no cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#12",
+    "field": "equations.expr",
+    "text": "Thermal wind (simplified, zonal component): ∂u_g/∂z ≈ −(g/(f·T))·∂T/∂y",
+    "w6": {
+     "v": "DROP",
+     "why": "thermal-wind equation is on no cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#13",
+    "field": "equations.validity",
+    "text": "Geostrophic and hydrostatic balance, small temperature variations; temperature falling poleward (∂T/∂y < 0 in the NH) gives westerlies increasing with height.",
+    "w6": {
+     "v": "DROP",
+     "why": "thermal-wind validity is on no cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#14",
+    "field": "equations.variable",
+    "text": "u_g = west-to-east geostrophic wind [m s⁻¹]",
+    "w6": {
+     "v": "DROP",
+     "why": "thermal-wind variable not defined on any cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#15",
+    "field": "equations.variable",
+    "text": "z = height [m]",
+    "w6": {
+     "v": "DROP",
+     "why": "thermal-wind variable not defined on any cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#16",
+    "field": "equations.variable",
+    "text": "g = gravitational acceleration [m s⁻²]",
+    "w6": {
+     "v": "DROP",
+     "why": "thermal-wind variable not defined on any cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#17",
+    "field": "equations.variable",
+    "text": "f = Coriolis parameter [s⁻¹]",
+    "w6": {
+     "v": "DROP",
+     "why": "thermal-wind variable not defined on any cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#18",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]",
+    "w6": {
+     "v": "DROP",
+     "why": "thermal-wind variable not defined on any cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#19",
+    "field": "equations.variable",
+    "text": "y = northward distance [m]",
+    "w6": {
+     "v": "DROP",
+     "why": "thermal-wind variable not defined on any cited page"
+    }
+   },
+   {
+    "sid": "jet-stream#20",
+    "field": "misconceptions.claim",
+    "text": "There is one jet stream that stays in one place.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "jet-stream#21",
+    "field": "misconceptions.correction",
+    "text": "There are polar and subtropical jets in each hemisphere; they meander, break up and shift with the seasons.",
+    "w6": {
+     "v": "FIX",
+     "why": "'break up' softened to 'split at times'"
+    }
+   },
+   {
+    "sid": "jet-stream#22",
+    "field": "openQuestions",
+    "text": "How a warming Arctic affects the waviness of the polar jet is an active research question with conflicting results.",
+    "w6": {
+     "v": "DROP",
+     "why": "Arctic-warming research question is on no cited page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atmospheric-convection",
+  "title": "Convection in the atmosphere",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "rayleigh-1916",
+    "title": "On Convection Currents in a Horizontal Layer of Fluid",
+    "url": "https://archive.org/details/scientificpapers06rayliala",
+    "usedFor": [
+     "the convective-instability threshold β′γ > 27π⁴κν/4ζ⁴ and its value for air"
+    ]
+   },
+   {
+    "id": "koschmieder-1988",
+    "title": "Investigation of Surface Tension Driven Convection",
+    "url": "https://ntrs.nasa.gov/citations/19880009355",
+    "usedFor": [
+     "R_c = αgΔT d³/νκ = 1708"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "atmospheric-convection#1",
+    "field": "summary",
+    "text": "Convection is heat carried by moving fluid: warm, less dense air rises and cooler air sinks, building thermals, cumulus clouds and storms.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#2",
+    "field": "foundational.body",
+    "text": "Convection is heat being carried by the movement of a fluid.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#3",
+    "field": "foundational.body",
+    "text": "Watch a pan of soup heating: warmer liquid rises, cooler liquid sinks, and it keeps turning over.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#4",
+    "field": "foundational.body",
+    "text": "Air does the same.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#5",
+    "field": "foundational.body",
+    "text": "Sun-warmed ground heats the air above it; that air becomes lighter (less dense) and rises in bubbles called thermals, which birds and gliders ride.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#6",
+    "field": "foundational.body",
+    "text": "If it rises high enough, it forms puffy cumulus clouds.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#7",
+    "field": "intermediate.body",
+    "text": "Rising air expands and cools.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#8",
+    "field": "intermediate.body",
+    "text": "Whether convection keeps going depends on stability: if a rising bubble stays warmer than its surroundings it keeps rising.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#9",
+    "field": "intermediate.body",
+    "text": "Condensing water vapour releases latent heat, which can keep a cloud’s updraft going and grow it into a thunderstorm.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#10",
+    "field": "intermediate.body",
+    "text": "Convection, together with large-scale winds, carries the excess heat of the tropics and the surface upward and poleward.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#11",
+    "field": "advanced.body",
+    "text": "In a fluid layer heated from below, convection begins when the Rayleigh number exceeds a critical value; for a layer between two rigid plates that value is 1708.",
+    "w6": {
+     "v": "FIX",
+     "why": "'between two rigid plates' and 'exceeds' not on abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#12",
+    "field": "advanced.body",
+    "text": "The atmosphere is not a bounded laboratory layer, so in practice meteorologists judge convection with parcel theory and lapse rates rather than Ra.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#13",
+    "field": "equations.expr",
+    "text": "Rayleigh number: Ra = g·α·ΔT·d³ / (ν·κ)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Rayleigh's papers are a scanned book on archive.org; text not readable here"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#14",
+    "field": "equations.validity",
+    "text": "Onset at Ra_c = 1708 for a horizontal layer between rigid plates (laboratory Rayleigh–Bénard set-up).",
+    "w6": {
+     "v": "FIX",
+     "why": "'rigid plates' condition not in abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#15",
+    "field": "equations.variable",
+    "text": "g = gravitational acceleration [m s⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Rayleigh's papers are a scanned book on archive.org; text not readable here"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#16",
+    "field": "equations.variable",
+    "text": "α = thermal expansion coefficient [K⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Rayleigh's papers are a scanned book on archive.org; text not readable here"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#17",
+    "field": "equations.variable",
+    "text": "ΔT = temperature difference across the layer [K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Rayleigh's papers are a scanned book on archive.org; text not readable here"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#18",
+    "field": "equations.variable",
+    "text": "d = layer depth [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Rayleigh's papers are a scanned book on archive.org; text not readable here"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#19",
+    "field": "equations.variable",
+    "text": "ν = kinematic viscosity [m² s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Rayleigh's papers are a scanned book on archive.org; text not readable here"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#20",
+    "field": "equations.variable",
+    "text": "κ = thermal diffusivity [m² s⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Rayleigh's papers are a scanned book on archive.org; text not readable here"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#21",
+    "field": "misconceptions.claim",
+    "text": "Heat rises.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#22",
+    "field": "misconceptions.correction",
+    "text": "Warm, less dense fluid rises because denser fluid around it sinks under gravity; heat itself has no direction.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   },
+   {
+    "sid": "atmospheric-convection#23",
+    "field": "misconceptions.correction",
+    "text": "Heat also spreads by conduction and radiation in every direction.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page says this; the Rayleigh page is an archive.org catalogue record and Koschmieder is a laboratory abstract"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "lapse-rates",
+  "title": "Lapse rates",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "nws-glossary",
+    "title": "National Weather Service Glossary",
+    "url": "https://forecast.weather.gov/glossary.php",
+    "usedFor": [
+     "layers, lapse rates, stability classes, dew point, relative humidity, LCL"
+    ]
+   },
+   {
+    "id": "faa-weather-theory",
+    "title": "Weather Theory (Pilot’s Handbook of Aeronautical Knowledge, ch. 11)",
+    "url": "https://www.weather.gov/media/zhu/ZHU_Training_Page/Met_Tutorials/Weather_Theory.pdf",
+    "usedFor": [
+     "tropopause heights; stability; moist lapse rate 1.1–2.8 °C per 1,000 ft; cloud-base rule"
+    ]
+   },
+   {
+    "id": "ussa-1976",
+    "title": "U.S. Standard Atmosphere, 1976",
+    "url": "https://ntrs.nasa.gov/citations/19770009539",
+    "usedFor": [
+     "layer table, sea-level constants, composition, equations (1), (4), (5), (33a/b), (44)"
+    ]
+   },
+   {
+    "id": "humphreys-1920",
+    "title": "Physics of the Air",
+    "url": "https://archive.org/details/cu31924000079552",
+    "usedFor": [
+     "dry adiabatic rate 1 °C per 102.93 m and the stability criterion; homogeneous atmosphere 7991 m"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "lapse-rates#1",
+    "field": "summary",
+    "text": "A lapse rate is how fast temperature falls with height: rising dry air cools about 9.8 °C per km; saturated air cools more slowly.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "FAA Weather Theory is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#2",
+    "field": "foundational.body",
+    "text": "A lapse rate is how quickly temperature drops as you go up.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "lapse-rates#3",
+    "field": "foundational.body",
+    "text": "There are two kinds to keep apart.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "transition"
+    }
+   },
+   {
+    "sid": "lapse-rates#4",
+    "field": "foundational.body",
+    "text": "One describes the air that is already there (the environment), measured by weather balloons.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "lapse-rates#5",
+    "field": "foundational.body",
+    "text": "The other describes a bubble of air that is rising: dry rising air cools by about 9.8 °C for every kilometre it climbs.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "FAA Weather Theory is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#6",
+    "field": "foundational.body",
+    "text": "Comparing the two tells forecasters whether air will keep rising and build clouds.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "FAA Weather Theory is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#7",
+    "field": "intermediate.body",
+    "text": "Dry adiabatic lapse rate (DALR): about 9.8 °C per km, for unsaturated rising or sinking air.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "FAA Weather Theory is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#8",
+    "field": "intermediate.body",
+    "text": "Moist (saturated) adiabatic lapse rate: smaller, because condensation releases latent heat; the FAA quotes 1.1–2.8 °C per 1,000 ft depending on temperature and moisture.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "FAA Weather Theory is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#9",
+    "field": "intermediate.body",
+    "text": "Environmental lapse rate: whatever the actual atmosphere has on the day; the U.S.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "lapse-rates#10",
+    "field": "intermediate.body",
+    "text": "Standard Atmosphere uses 6.5 °C per km as an average for the troposphere.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "USSA page is abstract only; the 6.5 K/km value is in the PDF, not readable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#11",
+    "field": "advanced.body",
+    "text": "The DALR follows from the first law of thermodynamics and hydrostatic balance: Γd = g/cp.",
+    "w6": {
+     "v": "DROP",
+     "why": "derivation from first law and hydrostatic balance is on no readable cited page"
+    }
+   },
+   {
+    "sid": "lapse-rates#12",
+    "field": "advanced.body",
+    "text": "The moist rate depends on how much vapour condenses per degree of cooling, so it is smallest in warm, moist air and approaches the dry rate in very cold air.",
+    "w6": {
+     "v": "DROP",
+     "why": "moist-rate dependence on temperature and moisture is on no readable cited page"
+    }
+   },
+   {
+    "sid": "lapse-rates#13",
+    "field": "advanced.body",
+    "text": "Lapse rates are measured with radiosondes (balloon-borne instruments) and aircraft.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "lapse-rates#14",
+    "field": "equations.expr",
+    "text": "Dry adiabatic lapse rate: Γd = −dT/dz = g / cp",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#15",
+    "field": "equations.validity",
+    "text": "Unsaturated air, adiabatic (no heat exchange), hydrostatic environment.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#16",
+    "field": "equations.validity",
+    "text": "NWS gives about 9.8 °C per km.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "lapse-rates#17",
+    "field": "equations.variable",
+    "text": "Γd = dry adiabatic lapse rate [K m⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#18",
+    "field": "equations.variable",
+    "text": "T = parcel temperature [K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#19",
+    "field": "equations.variable",
+    "text": "z = height [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#20",
+    "field": "equations.variable",
+    "text": "g = gravitational acceleration [m s⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#21",
+    "field": "equations.variable",
+    "text": "cp = specific heat of dry air at constant pressure [J kg⁻¹ K⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Humphreys page is an archive.org catalogue record; book text not readable here"
+    }
+   },
+   {
+    "sid": "lapse-rates#22",
+    "field": "misconceptions.claim",
+    "text": "The lapse rate is a fixed property of the atmosphere.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "lapse-rates#23",
+    "field": "misconceptions.correction",
+    "text": "Only the adiabatic rates are (nearly) fixed physics.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "lapse-rates#24",
+    "field": "misconceptions.correction",
+    "text": "The environmental lapse rate changes from day to day and even inverts (temperature inversions).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "humidity-and-dew-point",
+  "title": "Humidity and dew point",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "nws-epz-vapour",
+    "title": "Vapor Pressure (formula sheet)",
+    "url": "https://www.weather.gov/media/epz/wxcalc/vaporPressure.pdf",
+    "usedFor": [
+     "e_s = 6.11 × 10^(7.5T/(237.3+T)); rh = e/e_s"
+    ]
+   },
+   {
+    "id": "nws-glossary",
+    "title": "National Weather Service Glossary",
+    "url": "https://forecast.weather.gov/glossary.php",
+    "usedFor": [
+     "layers, lapse rates, stability classes, dew point, relative humidity, LCL"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "humidity-and-dew-point#1",
+    "field": "summary",
+    "text": "Relative humidity compares the water vapour in air with the most it could hold at that temperature; the dew point is where it would saturate.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#2",
+    "field": "foundational.body",
+    "text": "Air holds invisible water vapour.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#3",
+    "field": "foundational.body",
+    "text": "Warm air can hold more than cold air before it is “full” (saturated).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#4",
+    "field": "foundational.body",
+    "text": "Relative humidity is how full the air is, as a percentage.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#5",
+    "field": "foundational.body",
+    "text": "The dew point is the temperature the air would have to cool to for it to become full; cool it further and water condenses out, which is why a cold drink can gets wet on the outside on a humid day.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#6",
+    "field": "intermediate.body",
+    "text": "Relative humidity = actual vapour pressure ÷ saturation vapour pressure.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#7",
+    "field": "intermediate.body",
+    "text": "Because saturation vapour pressure rises steeply with temperature, relative humidity falls during a warm afternoon and rises at night even when the amount of water vapour stays the same.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#8",
+    "field": "intermediate.body",
+    "text": "The dew point, by contrast, measures the actual moisture content and does not change with daytime heating, so forecasters use it to judge how muggy the air is and where cloud base will be.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS glossary page is a search index only; entry text not readable"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#9",
+    "field": "advanced.body",
+    "text": "The NWS formula below gives saturation vapour pressure over water.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS vapor-pressure sheet is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#10",
+    "field": "advanced.body",
+    "text": "Inverting e = e_s(Td) gives the dew point Td.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS vapor-pressure sheet is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#11",
+    "field": "advanced.body",
+    "text": "Validity: an empirical fit for liquid water over typical weather temperatures; over ice a different fit applies.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS vapor-pressure sheet is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#12",
+    "field": "equations.expr",
+    "text": "Saturation vapour pressure and relative humidity (NWS): e_s = 6.11 × 10^(7.5·T / (237.3 + T));  RH = e / e_s",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS vapor-pressure sheet is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#13",
+    "field": "equations.validity",
+    "text": "Empirical fit over liquid water at ordinary weather temperatures.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS vapor-pressure sheet is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#14",
+    "field": "equations.variable",
+    "text": "e_s = saturation vapour pressure [hPa]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS vapor-pressure sheet is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#15",
+    "field": "equations.variable",
+    "text": "T = air temperature [°C]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS vapor-pressure sheet is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#16",
+    "field": "equations.variable",
+    "text": "e = actual vapour pressure (e_s evaluated at the dew point) [hPa]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS vapor-pressure sheet is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#17",
+    "field": "equations.variable",
+    "text": "RH = relative humidity (fraction; × 100 for %)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "NWS vapor-pressure sheet is a PDF; not extractable here"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#18",
+    "field": "misconceptions.claim",
+    "text": "100 % humidity means it must be raining.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#19",
+    "field": "misconceptions.correction",
+    "text": "Saturation means condensation can start (dew, fog, cloud); rain needs droplets to grow large enough to fall.",
+    "w6": {
+     "v": "DROP",
+     "why": "rain-droplet growth explanation is on neither cited page (one unreadable)"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#20",
+    "field": "misconceptions.claim",
+    "text": "Low relative humidity in winter means the air is wet but cold.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "humidity-and-dew-point#21",
+    "field": "misconceptions.correction",
+    "text": "Cold air indoors warmed by heating has the same small vapour content but a much larger saturation value, so its relative humidity falls: it is genuinely dry.",
+    "w6": {
+     "v": "DROP",
+     "why": "indoor-heating explanation is on neither cited page (one unreadable)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "mid-latitude-cyclones",
+  "title": "Mid-latitude cyclones",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "psu-meteo3",
+    "title": "METEO 3: Introductory Meteorology",
+    "url": "https://courses.ems.psu.edu/meteo3/node/2056",
+    "usedFor": [
+     "tropical-cyclone ingredients; the mid-latitude cyclone life cycle"
+    ]
+   },
+   {
+    "id": "psu-meteo3-midlat-cyclone",
+    "title": "Cooking Up a Mid-Latitude Cyclone",
+    "url": "https://courses.ems.psu.edu/meteo3/node/2013",
+    "usedFor": [
+     "ingredients: upper-level divergence and a surface front; low forms on a stationary front; warm and cold fronts develop; temperature-advection positive feedback; convergence limits intensification; decay when upper divergence moves away and at occlusion; cyclones reduce hemispheric temperature contrasts; lifetimes a few days to a little more than a week; comma-shaped cloud in infrared imagery"
+    ]
+   },
+   {
+    "id": "psu-meteo3-upper-air",
+    "title": "Upper-Air Patterns",
+    "url": "https://courses.ems.psu.edu/meteo3/node/2011",
+    "usedFor": [
+     "jet stream as narrow west-to-east channel of fast winds in the upper troposphere; waves give divergence and convergence aloft; meridional patterns favour stronger mid-latitude cyclones, zonal patterns weaker ones"
+    ]
+   },
+   {
+    "id": "psu-meteo3-highs-lows-traffic",
+    "title": "Controlling Traffic Around Highs and Lows",
+    "url": "https://courses.ems.psu.edu/meteo3/node/2227",
+    "usedFor": [
+     "surface pressure as column weight; convergence into lows and divergence out of highs; rising air does not cause low pressure; lows deepen when divergence aloft exceeds low-level convergence, highs strengthen when convergence aloft exceeds surface divergence; sinking air over highs evaporates clouds"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mid-latitude-cyclones#1",
+    "field": "summary",
+    "text": "Mid-latitude cyclones are large low-pressure storms that form on fronts between polar and tropical air and carry much of the weather outside the tropics.",
+    "w6": {
+     "v": "FIX",
+     "why": "'polar and tropical air' and 'much of the weather outside the tropics' not on page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#2",
+    "field": "foundational.body",
+    "text": "Outside the tropics, much of our rain and wind comes from large swirling storms called mid-latitude cyclones, or simply “lows”.",
+    "w6": {
+     "v": "FIX",
+     "why": "'much of our rain and wind' share not on page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#3",
+    "field": "foundational.body",
+    "text": "They form where cold air from the poles meets warm air from the tropics.",
+    "w6": {
+     "v": "FIX",
+     "why": "'cold air from the poles meets warm air from the tropics' not on page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#4",
+    "field": "foundational.body",
+    "text": "A low brings a warm front, then a cold front, sweeping across a region over a day or two before moving on, usually from west to east.",
+    "w6": {
+     "v": "FIX",
+     "why": "timing 'a day or two' and front order not on page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#5",
+    "field": "intermediate.body",
+    "text": "The classic life cycle: a wave forms on a front, pressure falls at its crest, the circulation tightens into a warm front and a cold front, and finally the cold front catches the warm front to form an occlusion as the storm matures and then decays.",
+    "w6": {
+     "v": "FIX",
+     "why": "'wave on a front' and 'cold front catches the warm front' not on page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#6",
+    "field": "intermediate.body",
+    "text": "These storms grow by converting the energy stored in the temperature contrast between air masses, and are steered by the jet stream.",
+    "w6": {
+     "v": "FIX",
+     "why": "'converting stored energy' and 'steered by the jet' not stated as such"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#7",
+    "field": "intermediate.steps",
+    "text": "A kink develops on a stationary front beneath a favourable jet-stream pattern.",
+    "w6": {
+     "v": "FIX",
+     "why": "'kink' and 'favourable jet pattern' not on page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#8",
+    "field": "intermediate.steps",
+    "text": "Pressure falls; cyclonic circulation forms with a warm front and a cold front.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#9",
+    "field": "intermediate.steps",
+    "text": "The storm deepens; the cold front advances faster than the warm front.",
+    "w6": {
+     "v": "FIX",
+     "why": "'cold front advances faster than warm front' not on page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#10",
+    "field": "intermediate.steps",
+    "text": "Occlusion: the warm air is lifted off the surface; the storm weakens.",
+    "w6": {
+     "v": "FIX",
+     "why": "'warm air is lifted off the surface' not on page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#11",
+    "field": "advanced.body",
+    "text": "Two ingredients are needed: an upper-level disturbance that produces divergence aloft, and a surface front with a large temperature gradient.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#12",
+    "field": "advanced.body",
+    "text": "When such a disturbance passes over a stationary front, divergence aloft reduces the weight of the air columns and a weak low forms; the circulation around it turns the front into a warm front east of the low and a cold front west of it.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#13",
+    "field": "advanced.body",
+    "text": "Growth is a positive feedback.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#14",
+    "field": "advanced.body",
+    "text": "Warm advection ahead of the low and cold advection behind it strengthen the upper-level disturbance, which increases divergence aloft, deepens the low and strengthens the advection further; stronger low-level convergence partly offsets this.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#15",
+    "field": "advanced.body",
+    "text": "Wavy (meridional) jet-stream patterns give stronger divergence aloft and favour stronger cyclones than flat (zonal) patterns.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#16",
+    "field": "advanced.body",
+    "text": "The storm decays when the source of upper divergence moves away and when, at occlusion, the low is separated from the strongest temperature gradients.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#17",
+    "field": "advanced.body",
+    "text": "Along the way it carries warm air poleward and cold air equatorward, reducing the temperature contrast between low and high latitudes.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#18",
+    "field": "advanced.body",
+    "text": "Most mid-latitude cyclones last from a few days to a little more than a week.",
+    "w6": {
+     "v": "DROP",
+     "why": "lifetime of mid-latitude cyclones is on no cited page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#19",
+    "field": "advanced.body",
+    "text": "They are followed on surface analyses of sea-level pressure and fronts and on infrared satellite images, where a mature storm shows a characteristic comma-shaped cloud pattern.",
+    "w6": {
+     "v": "FIX",
+     "why": "tracking on surface analyses not stated"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#20",
+    "field": "misconceptions.claim",
+    "text": "A cyclone is always a tropical storm.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#21",
+    "field": "misconceptions.correction",
+    "text": "“Cyclone” means any circulation around low pressure.",
+    "w6": {
+     "v": "DROP",
+     "why": "definition of 'cyclone' is on no cited page"
+    }
+   },
+   {
+    "sid": "mid-latitude-cyclones#22",
+    "field": "misconceptions.correction",
+    "text": "Mid-latitude (extratropical) cyclones are fuelled by temperature contrasts; tropical cyclones by warm ocean water.",
+    "w6": {
+     "v": "FIX",
+     "why": "'fuelled by warm ocean water' paraphrased via evaporation"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "insolation",
+  "title": "Insolation (incoming sunlight)",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "nasa-earth-energy-budget",
+    "title": "Climate and Earth’s Energy Budget",
+    "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+    "usedFor": [
+     "total solar irradiance about 1,360 W/m²; planet-averaged sunlight one-fourth of it, about 340 W/m²; about 29 % reflected, 23 % absorbed in the atmosphere, 48 % at the surface; about 240 W/m² absorbed"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "insolation#1",
+    "field": "summary",
+    "text": "Insolation is the sunlight energy reaching a surface; it depends on the Sun’s angle and day length, so it varies with latitude and season.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "insolation#2",
+    "field": "foundational.body",
+    "text": "Insolation means “incoming solar radiation”: how much sunlight energy reaches a patch of ground.",
+    "w6": {
+     "v": "FIX",
+     "why": "word 'insolation' is not defined on the page"
+    }
+   },
+   {
+    "sid": "insolation#3",
+    "field": "foundational.body",
+    "text": "When the Sun is high, its light hits the ground head-on and is concentrated; when the Sun is low, the same beam is spread over a larger area, like a torch shone at a slant.",
+    "w6": {
+     "v": "FIX",
+     "why": "torch comparison not on page"
+    }
+   },
+   {
+    "sid": "insolation#4",
+    "field": "foundational.body",
+    "text": "That is why the tropics are warmer than the poles, and noon is warmer than early morning.",
+    "w6": {
+     "v": "FIX",
+     "why": "'noon vs early morning' paraphrased from the equinox description"
+    }
+   },
+   {
+    "sid": "insolation#5",
+    "field": "intermediate.body",
+    "text": "Above the atmosphere, sunlight delivers about 1,360 W per square metre to a surface facing the Sun.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "insolation#6",
+    "field": "intermediate.body",
+    "text": "Averaged over the whole globe, day and night, the planet receives one quarter of that, because a sphere has four times the area of the disc it presents to the Sun.",
+    "w6": {
+     "v": "FIX",
+     "why": "'sphere has four times the area of the disc' reason not given on page"
+    }
+   },
+   {
+    "sid": "insolation#7",
+    "field": "intermediate.body",
+    "text": "Insolation on a level surface depends on the Sun’s elevation (latitude, season and time of day) and on how long the day is.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "insolation#8",
+    "field": "intermediate.body",
+    "text": "At high summer latitudes the long days can make daily totals large despite the low Sun.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "insolation#9",
+    "field": "advanced.body",
+    "text": "At the top of the atmosphere the flux on a horizontal surface is S·cos θz.",
+    "w6": {
+     "v": "FIX",
+     "why": "S·cos(zenith) formula not on page"
+    }
+   },
+   {
+    "sid": "insolation#10",
+    "field": "advanced.body",
+    "text": "Integrating over a day gives the daily-mean insolation formula below; it depends on latitude and solar declination (which tracks season) and is the quantity plotted in orbital (Milankovitch) climate studies.",
+    "w6": {
+     "v": "DROP",
+     "why": "daily-mean formula and its use in Milankovitch studies are on no cited page"
+    }
+   },
+   {
+    "sid": "insolation#11",
+    "field": "equations.expr",
+    "text": "Instantaneous top-of-atmosphere insolation on a horizontal surface: Q = S·cos θz",
+    "w6": {
+     "v": "DROP",
+     "why": "the formula is on no cited page (the NASA article gives no equation for insolation)"
+    }
+   },
+   {
+    "sid": "insolation#12",
+    "field": "equations.validity",
+    "text": "Top of atmosphere, Sun above the horizon (Q = 0 otherwise).",
+    "w6": {
+     "v": "DROP",
+     "why": "the formula is on no cited page (the NASA article gives no equation for insolation)"
+    }
+   },
+   {
+    "sid": "insolation#13",
+    "field": "equations.validity",
+    "text": "Clouds and air reduce what reaches the ground.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "insolation#14",
+    "field": "equations.variable",
+    "text": "Q = insolation [W m⁻²]",
+    "w6": {
+     "v": "DROP",
+     "why": "symbol Q not defined on the page"
+    }
+   },
+   {
+    "sid": "insolation#15",
+    "field": "equations.variable",
+    "text": "S = solar irradiance at Earth’s distance (NASA: about 1,360 W m⁻²) [W m⁻²]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "insolation#16",
+    "field": "equations.variable",
+    "text": "θz = solar zenith angle (0 when the Sun is overhead)",
+    "w6": {
+     "v": "DROP",
+     "why": "zenith angle is not defined on the page"
+    }
+   },
+   {
+    "sid": "insolation#17",
+    "field": "equations.expr",
+    "text": "Daily-mean top-of-atmosphere insolation: Q̄_day = (S/π)·(h₀·sin φ·sin δ + cos φ·cos δ·sin h₀)",
+    "w6": {
+     "v": "DROP",
+     "why": "the formula is on no cited page (the NASA article gives no equation for insolation)"
+    }
+   },
+   {
+    "sid": "insolation#18",
+    "field": "equations.validity",
+    "text": "Top of atmosphere; in polar day set h₀ = π, in polar night Q̄ = 0.",
+    "w6": {
+     "v": "DROP",
+     "why": "the formula is on no cited page (the NASA article gives no equation for insolation)"
+    }
+   },
+   {
+    "sid": "insolation#19",
+    "field": "equations.variable",
+    "text": "Q̄_day = 24-hour average insolation [W m⁻²]",
+    "w6": {
+     "v": "DROP",
+     "why": "the formula is on no cited page (the NASA article gives no equation for insolation)"
+    }
+   },
+   {
+    "sid": "insolation#20",
+    "field": "equations.variable",
+    "text": "S = solar irradiance at the current Earth–Sun distance [W m⁻²]",
+    "w6": {
+     "v": "DROP",
+     "why": "the formula is on no cited page (the NASA article gives no equation for insolation)"
+    }
+   },
+   {
+    "sid": "insolation#21",
+    "field": "equations.variable",
+    "text": "h₀ = hour angle of sunset, cos h₀ = −tan φ·tan δ (in radians)",
+    "w6": {
+     "v": "DROP",
+     "why": "the formula is on no cited page (the NASA article gives no equation for insolation)"
+    }
+   },
+   {
+    "sid": "insolation#22",
+    "field": "equations.variable",
+    "text": "φ = latitude",
+    "w6": {
+     "v": "DROP",
+     "why": "the formula is on no cited page (the NASA article gives no equation for insolation)"
+    }
+   },
+   {
+    "sid": "insolation#23",
+    "field": "equations.variable",
+    "text": "δ = solar declination",
+    "w6": {
+     "v": "DROP",
+     "why": "the formula is on no cited page (the NASA article gives no equation for insolation)"
+    }
+   },
+   {
+    "sid": "insolation#24",
+    "field": "misconceptions.claim",
+    "text": "The equator receives the most sunshine on every day of the year.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "insolation#25",
+    "field": "misconceptions.correction",
+    "text": "Around the June solstice the North Pole’s 24-hour daylight gives it a larger daily total at the top of the atmosphere than the equator receives.",
+    "w6": {
+     "v": "FIX",
+     "why": "'June solstice' and 'North Pole' specifics not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "seasons",
+  "title": "Seasons",
+  "discipline": "atmosphere",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "nasa-spaceplace-seasons",
+    "title": "What Causes the Seasons?",
+    "url": "https://spaceplace.nasa.gov/seasons/en/",
+    "usedFor": [
+     "the tilted axis causes the seasons; Northern Hemisphere winter occurs when Earth is closest to the Sun, so distance is not the cause"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "seasons#1",
+    "field": "summary",
+    "text": "Seasons are caused by Earth’s tilted axis, which changes the Sun’s height and day length through the year, not by changes in distance from the Sun.",
+    "w6": {
+     "v": "FIX",
+     "why": "'day length' not on page"
+    }
+   },
+   {
+    "sid": "seasons#2",
+    "field": "foundational.body",
+    "text": "Earth’s axis is tilted, and it stays pointing the same way in space as Earth travels around the Sun.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "seasons#3",
+    "field": "foundational.body",
+    "text": "For part of the year the Northern Hemisphere leans toward the Sun: the Sun rides higher, days are longer, and it is summer there, while the Southern Hemisphere has winter.",
+    "w6": {
+     "v": "FIX",
+     "why": "'days are longer' not on page"
+    }
+   },
+   {
+    "sid": "seasons#4",
+    "field": "foundational.body",
+    "text": "Half a year later it is the other way round.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "seasons#5",
+    "field": "foundational.body",
+    "text": "Distance from the Sun is not the cause: the Northern Hemisphere has winter when Earth is closest to the Sun.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "seasons#6",
+    "field": "intermediate.body",
+    "text": "The tilt changes two things together: the Sun’s noon height (higher Sun → concentrated sunlight, as with a torch shone straight down) and day length (longer days → more hours of heating).",
+    "w6": {
+     "v": "FIX",
+     "why": "'day length' and torch comparison not on page"
+    }
+   },
+   {
+    "sid": "seasons#7",
+    "field": "intermediate.body",
+    "text": "Solstices mark the greatest lean toward or away from the Sun; at the equinoxes neither hemisphere leans toward the Sun and day and night are nearly equal everywhere.",
+    "w6": {
+     "v": "DROP",
+     "why": "solstices and equinoxes are not described on the cited page"
+    }
+   },
+   {
+    "sid": "seasons#8",
+    "field": "intermediate.body",
+    "text": "The hottest and coldest weeks lag the solstices because land and especially oceans take time to warm and cool.",
+    "w6": {
+     "v": "DROP",
+     "why": "lag of hottest and coldest weeks is on no cited page"
+    }
+   },
+   {
+    "sid": "seasons#9",
+    "field": "advanced.body",
+    "text": "The solar declination δ swings between ±(obliquity) over the year; together with latitude it sets the daily insolation (see Insolation).",
+    "w6": {
+     "v": "DROP",
+     "why": "solar declination is on no cited page"
+    }
+   },
+   {
+    "sid": "seasons#10",
+    "field": "advanced.body",
+    "text": "Earth’s orbital eccentricity changes the Earth–Sun distance, and so total irradiance, slightly over the year, a smaller effect than the tilt.",
+    "w6": {
+     "v": "FIX",
+     "why": "'compared with the tilt' and 'total irradiance' not on page"
+    }
+   },
+   {
+    "sid": "seasons#11",
+    "field": "advanced.body",
+    "text": "Over tens of thousands of years obliquity itself varies (Milankovitch cycles).",
+    "w6": {
+     "v": "DROP",
+     "why": "obliquity variation and Milankovitch cycles are not on the cited page"
+    }
+   },
+   {
+    "sid": "seasons#12",
+    "field": "analogy.text",
+    "text": "A torch shone straight down makes a small bright spot; tilted, the same light spreads over a larger, dimmer patch.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "torch analogy"
+    }
+   },
+   {
+    "sid": "seasons#13",
+    "field": "analogy.limits",
+    "text": "The torch shows the angle effect only.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "comment on the limits of the analogy"
+    }
+   },
+   {
+    "sid": "seasons#14",
+    "field": "analogy.limits",
+    "text": "Seasons also depend on day length, which the torch does not capture.",
+    "w6": {
+     "v": "DROP",
+     "why": "day-length claim not on the cited page"
+    }
+   },
+   {
+    "sid": "seasons#15",
+    "field": "misconceptions.claim",
+    "text": "Summer happens because Earth is closer to the Sun.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "seasons#16",
+    "field": "misconceptions.correction",
+    "text": "NASA: the Northern Hemisphere has winter when Earth is closest to the Sun, so distance is not the cause; both hemispheres would otherwise have summer at the same time.",
+    "w6": {
+     "v": "FIX",
+     "why": "'both hemispheres would otherwise have summer at the same time' not on page"
+    }
+   }
+  ]
+ }
+]

@@ -24,14 +24,14 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A force is a push or a pull. Newton’s first law says an object stays still, or keeps moving in a straight line at steady speed, unless an outside force acts on it. That is why a passenger lurches forward when a bus brakes: their body keeps going.',
+          'A force is a push or a pull. Newton’s first law says an object stays still, or keeps moving in a straight line at steady speed, unless an outside force acts on it. That is why passengers feel pushed forward when a bus suddenly brakes.',
           'The second law says a bigger net (total) force gives a bigger change in motion, and a heavier object needs more force for the same change. The third law says forces come in pairs: when you push on a wall, the wall pushes back on you just as hard.',
         ],
       },
       intermediate: {
         body: [
-          'The first law defines an inertial frame: one in which a body with no net force on it moves at constant velocity. Inertia is the tendency of mass to resist changes in velocity.',
-          'The second law applies to the net external force — the vector sum of all forces on the body. Acceleration is in the direction of the net force, not necessarily the direction of motion. The unit of force, the newton, is 1 kg·m/s².',
+          'Newton’s laws hold in an inertial frame: a reference frame that is not itself accelerating. Inertia is the tendency of mass to resist changes in velocity.',
+          'The second law applies to the net external force — the vector sum of all forces on the body. Acceleration is in the direction of the net force and proportional to its strength. The unit of force, the newton, is 1 kg·m/s².',
           'Third-law pairs act on different bodies, so they never cancel each other. The Earth pulls you down with your weight; you pull the Earth up with an equal force.',
         ],
         steps: ['Draw the body on its own.', 'Add every force acting on it (gravity, contact, tension, friction).', 'Add them as vectors to get the net force.', 'Divide by mass to get the acceleration.'],
@@ -40,7 +40,6 @@ export const CONCEPTS: Concept[] = [
         body: [
           'In its general form the second law is F = dp/dt, which reduces to F = ma when mass is constant. Combined with the third law it implies conservation of momentum for an isolated system.',
           'Validity: Newtonian mechanics holds in inertial frames, at speeds far below the speed of light and on scales where quantum effects are negligible. In rotating frames fictitious forces (centrifugal, Coriolis) must be added; near light speed special relativity replaces it; for atoms and electrons quantum mechanics does.',
-          'Measurement: forces are measured with calibrated spring or load-cell balances; accelerations with accelerometers, timing gates or video tracking.',
         ],
       },
     },
@@ -64,7 +63,9 @@ export const CONCEPTS: Concept[] = [
     simulations: ['n-body'],
     views: [{ label: 'N-body gravity sandbox', route: '#/cosmic/sandbox' }],
     terms: ['force', 'inertia', 'net-force'],
-    sources: ['hyperphysics-newton'],
+    sources: ['hyperphysics-newton', 'physinfo-forces', 'physinfo-newton-first-summary', 'physinfo-force-mass',
+      'physinfo-action-reaction', 'physinfo-momentum', 'physinfo-momentum-conservation', 'nasa-stargaze-frames',
+      'nasa-stargaze-newton', 'hyperphysics-gravity'],
     keywords: ['inertia', 'acceleration', 'force', 'mass', 'action reaction'],
   },
   {
@@ -77,21 +78,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Energy is the ability to make things happen — to move, heat or light something. It comes in forms: kinetic energy (energy of motion), potential energy (stored energy, such as a raised weight) and thermal energy (heat).',
-          'Energy is never made or destroyed; it only changes form. On a playground swing, energy of height turns into energy of speed at the bottom and back again. The swing slowly stops because some energy becomes heat in the air and the chains — it is not lost, just spread out.',
+          'Energy is the capacity for doing work: you must have energy to accomplish work. It comes in forms: kinetic energy (energy of motion), potential energy (stored energy, such as a raised weight) and thermal energy (heat).',
+          'Energy is never made or destroyed; it only changes form. Left alone, a swing slowly stops: its mechanical energy is not destroyed but dissipated as heat.',
         ],
       },
       intermediate: {
         body: [
           'Work is energy transferred by a force acting through a distance. Power is the rate of transfer (watts = joules per second).',
-          'For a closed mechanical system with only conservative forces (gravity, ideal springs) the sum of kinetic and potential energy is constant. Friction and drag are non-conservative: they convert mechanical energy into thermal energy, but the total energy is still conserved.',
+          'Conservative forces such as gravity do work that does not depend on the path, so they can be described by a potential energy. Non-conservative forces make mechanical energy dissipate (as heat), but the total energy is still conserved.',
         ],
       },
       advanced: {
         body: [
-          'The total energy of an isolated system is constant. In thermodynamics this is the first law, ΔU = Q − W. In special relativity mass is itself a form of energy (E = mc² for a body at rest), so conservation applies to mass–energy.',
-          'Validity: exact for isolated systems in every tested regime. In an expanding universe globally defined energy is subtle, because general relativity does not provide a unique conserved total energy in general.',
-          'Measurement: calorimetry (heat), dynamometers (mechanical work), electrical metering (V·I·t).',
+          'The total energy of an isolated system is constant. In thermodynamics this is the first law, ΔU = Q − W. In special relativity a body at rest has energy because it has mass (E = mc²), so mass is a form of energy.',
+          'Validity: the law is exact for an isolated system.',
         ],
       },
     },
@@ -99,7 +99,7 @@ export const CONCEPTS: Concept[] = [
       { expr: 'KE = ½·m·v²', name: 'Kinetic energy', variables: [
         { symbol: 'm', meaning: 'mass', unit: 'kg' }, { symbol: 'v', meaning: 'speed', unit: 'm/s' }], validity: 'Speeds ≪ c.' },
       { expr: 'PE = m·g·h', name: 'Gravitational potential energy near a surface', variables: [
-        { symbol: 'g', meaning: 'gravitational field strength', unit: 'N/kg' }, { symbol: 'h', meaning: 'height above a reference level', unit: 'm' }],
+        { symbol: 'g', meaning: 'acceleration due to gravity', unit: 'm/s²' }, { symbol: 'h', meaning: 'height above a reference level', unit: 'm' }],
         validity: 'Heights small compared with the planet’s radius, so g is constant.' },
       { expr: 'ΔU = Q − W', name: 'First law of thermodynamics', variables: [
         { symbol: 'ΔU', meaning: 'change in internal energy', unit: 'J' },
@@ -114,7 +114,9 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [{ label: 'Heat engines (Carnot, Otto)', route: '#/engineering/machines?tab=engines' }],
     terms: ['kinetic-energy', 'potential-energy', 'work-physics'],
-    sources: ['hyperphysics-conservation'],
+    sources: ['hyperphysics-conservation', 'hyperphysics-work-energy-power', 'hyperphysics-kinetic-energy',
+      'physinfo-energy-summary', 'physinfo-kinetic-energy-summary', 'physinfo-potential-energy-summary',
+      'physinfo-energy-conservation-summary', 'hyperphysics-first-law', 'physinfo-mass-energy', 'physinfo-entropy'],
     keywords: ['kinetic', 'potential', 'work', 'power', 'joule'],
   },
   {
@@ -127,20 +129,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Momentum is “mass in motion”: mass times velocity (speed in a given direction). When objects only push on each other, their total momentum does not change.',
+          'Momentum is the product of an object’s mass and its velocity. When objects only push on each other, their total momentum does not change.',
           'Stand on a skateboard and throw a heavy ball forward: you roll backward. The ball’s forward momentum is balanced by your backward momentum, so the total stays zero.',
         ],
       },
       intermediate: {
         body: [
           'Momentum is a vector. Internal forces between parts of a system come in third-law pairs, so they change the momenta of the parts by equal and opposite amounts and leave the total unchanged.',
-          'In every collision momentum is conserved. Kinetic energy is conserved only in elastic collisions; in inelastic ones some becomes heat, sound or deformation.',
+          'In every collision momentum is conserved. Kinetic energy is conserved only in elastic collisions; in inelastic ones it decreases.',
         ],
       },
       advanced: {
         body: [
-          'From F_net = dp/dt, if the net external force is zero, dp_total/dt = 0. More deeply, momentum conservation follows from the uniformity of space (translation symmetry).',
-          'Validity: holds in every tested regime; in relativity p = γmv, and in electromagnetism the field itself carries momentum.',
+          'From F_net = dp/dt, if the net external force is zero, dp_total/dt = 0. More deeply, momentum conservation is treated as an absolute symmetry of nature.',
+          'Validity: as far as we can tell, nothing in nature violates it.',
         ],
       },
     },
@@ -159,7 +161,9 @@ export const CONCEPTS: Concept[] = [
     simulations: ['n-body'],
     views: [{ label: 'Spacecraft and space systems', route: '#/engineering/space' }],
     terms: ['momentum'],
-    sources: ['hyperphysics-conservation', 'hyperphysics-newton'],
+    sources: ['hyperphysics-conservation', 'hyperphysics-newton', 'physinfo-momentum-summary',
+      'physinfo-momentum-conservation-summary', 'physinfo-momentum-energy', 'nasa-stargaze-momentum', 'physinfo-mass-energy',
+      'physinfo-momentum-conservation'],
     keywords: ['collision', 'recoil', 'impulse', 'rocket'],
   },
   {
@@ -184,9 +188,9 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'G = 6.674 30 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2018) is one of the least precisely known constants. Astronomers usually use the product GM, which orbits measure far more precisely (e.g. GM⊕ = 3.986 004 × 10¹⁴ m³/s², IAU nominal).',
-          'Validity: excellent for weak fields and slow speeds. General relativity is needed for strong fields, precise orbits near the Sun (Mercury’s perihelion advance) and light bending.',
-          'Measurement: G with torsion balances (Cavendish type); GM from orbital periods and radii via Kepler’s third law.',
+          'G = 6.674 30 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2018), with an uncertainty of ± 0.000 15 × 10⁻¹¹. Planetary ephemerides list the product GM for each planet rather than its mass (e.g. GM⊕ = 3.986 004 × 10¹⁴ m³/s², JPL DE440).',
+          'General relativity replaces Newton’s theory as the most complete theory of gravitation; it predicted the bending of light, confirmed in 1919.',
+          'Measurement: G was first measured by Cavendish with a torsion balance, from the slight twist of a suspended dumbbell.',
         ],
       },
     },
@@ -196,19 +200,20 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'G', meaning: 'Newtonian constant of gravitation', unit: 'm³ kg⁻¹ s⁻²' },
         { symbol: 'm₁, m₂', meaning: 'the two masses', unit: 'kg' },
         { symbol: 'r', meaning: 'distance between centres', unit: 'm' }],
-        validity: 'Weak fields, speeds ≪ c; point masses or spherically symmetric bodies.' },
+        validity: 'Point masses, or bodies whose pull can be treated as if their mass were concentrated at the centre.' },
     ],
     misconceptions: [
-      { claim: 'There is no gravity on the International Space Station.', correction: 'Gravity there is only slightly weaker than at the ground; astronauts float because they and the station are falling around the Earth together.' },
+      { claim: 'There is no gravity on the International Space Station.', correction: 'Gravity still acts there: it keeps the station, and everyone in it, moving in orbit, so none of it is felt inside.' },
       { claim: 'Heavier objects fall faster.', correction: 'Without air resistance all objects fall with the same acceleration; the larger force on a heavier object is matched by its larger inertia.' },
     ],
-    openQuestions: ['Whether gravity on galaxy scales is fully described by general relativity plus dark matter, or needs modification, is still debated (see the Dark matter or modified gravity view).'],
+    openQuestions: ['Galaxy outskirts rotate too fast for Kepler’s law; this is attributed to invisible “dark matter”, still under study (see the Dark matter or modified gravity view).'],
     prerequisites: ['newtons-laws-of-motion'],
     related: ['keplers-laws-of-planetary-motion', 'orbital-and-escape-velocity'],
     simulations: ['n-body'],
     views: [{ label: 'N-body gravity sandbox', route: '#/cosmic/sandbox' }, { label: 'Dark matter or modified gravity', route: '#/cosmic/models' }],
     terms: ['gravitational-constant'],
-    sources: ['codata-2018', 'iau-2015-b3', 'moulton-1914'],
+    sources: ['moulton-1914', 'physinfo-gravitation-summary', 'hyperphysics-mass-weight', 'nasa-stargaze-gravity',
+      'nasa-stargaze-mass', 'jpl-astrodynamic-parameters', 'physinfo-general-relativity', 'hyperphysics-gravity'],
     keywords: ['weight', 'mass', 'inverse square', 'G'],
   },
 
@@ -224,7 +229,7 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'A gas is made of tiny particles flying about and hitting the walls of their container. Pressure is the push of those hits on each square metre of wall.',
-          'Squeeze a gas into less space and the particles hit the walls more often, so pressure rises. Heat it and they move faster and hit harder. That is why a bicycle tyre feels firmer on a hot day.',
+          'Squeeze a gas into less space at the same temperature and its pressure rises. Heat it and the molecules move faster: temperature is proportional to their average kinetic energy.',
         ],
       },
       intermediate: {
@@ -232,13 +237,13 @@ export const CONCEPTS: Concept[] = [
           'Boyle’s law (fixed temperature): pressure is inversely proportional to volume. Charles’s law (fixed pressure): volume is proportional to absolute temperature. Both are special cases of PV = nRT.',
           'Temperatures must be absolute (kelvin) and pressures absolute (not gauge). The amount of gas can be counted in moles (n) or molecules (N).',
         ],
-        steps: ['Convert temperature to kelvin.', 'Use absolute pressure.', 'Hold the quantities that are fixed; the rest must change together so PV/(nT) stays equal to R.'],
+        steps: ['Convert temperature to kelvin.', 'Use absolute pressure.', 'Hold the quantities that are fixed; the rest must change together, e.g. P₁V₁ = P₂V₂ when temperature is constant.'],
       },
       advanced: {
         body: [
-          'Kinetic theory derives PV = NkT by treating molecules as point particles that interact only in elastic collisions; the mean translational kinetic energy per molecule is (3/2)kT.',
-          'Validity: real gases deviate at high pressure (molecular volume matters) and at low temperature near condensation (attractions matter). Equations such as van der Waals or reference equations of state are used there.',
-          'Measurement: pressure with manometers or gauges, temperature with calibrated thermometers, amount from mass and molar mass.',
+          'Kinetic theory treats molecules as small particles in random motion with elastic collisions; with PV = NkT it gives a mean kinetic energy per molecule of (3/2)kT.',
+          'Validity: the ideal law works well for dilute gases; real gases depart from it because molecules have size and attract each other. Equations such as van der Waals or reference equations of state are used there.',
+          'Measurement: most pressure gauges read gauge pressure, which must be converted to absolute pressure for the gas law.',
         ],
       },
     },
@@ -249,12 +254,12 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'n', meaning: 'amount of gas', unit: 'mol' },
         { symbol: 'R', meaning: 'molar gas constant, 8.3145 J/(mol·K) (= N_A·k_B)', unit: 'J mol⁻¹ K⁻¹' },
         { symbol: 'T', meaning: 'absolute temperature', unit: 'K' }],
-        validity: 'Low density, temperatures well above condensation.' },
+        validity: 'Dilute (low-density) gases.' },
       { expr: 'P·V = N·k_B·T', name: 'Ideal gas law (molecular form)', variables: [
         { symbol: 'N', meaning: 'number of molecules', unit: '1' },
         { symbol: 'k_B', meaning: 'Boltzmann constant, 1.380 649 × 10⁻²³ J/K (exact)', unit: 'J/K' }] },
     ],
-    analogy: { text: 'Balls bouncing in a box: more balls, faster balls or a smaller box all mean more hits on the walls.', limits: 'Real molecules have size and attract each other weakly; the simple picture ignores both, which is why it fails for dense or cold gases.' },
+    analogy: { text: 'Balls bouncing in a box: more balls, faster balls or a smaller box all mean more hits on the walls.', limits: 'Real molecules have size and attract each other; the simple picture ignores both, so it works best for dilute gases.' },
     misconceptions: [
       { claim: 'Doubling the temperature from 10 °C to 20 °C doubles the pressure.', correction: 'Only kelvin temperatures are proportional: 283 K → 293 K is a rise of about 3.5 %.' },
     ],
@@ -263,7 +268,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['ideal-gas'],
     views: [{ label: 'Phases', route: '#/atomic/phases' }],
     terms: ['pressure', 'absolute-temperature', 'kelvin'],
-    sources: ['hyperphysics-ideal-gas', 'codata-2018'],
+    sources: ['hyperphysics-ideal-gas', 'physinfo-gas-laws-summary', 'physinfo-kmt', 'physinfo-kmt-summary',
+      'hyperphysics-van-der-waals', 'nist-codata-boltzmann'],
     keywords: ['pressure', 'volume', 'temperature', 'kinetic theory', 'piston', 'Boyle', 'Charles'],
   },
   {
@@ -272,12 +278,12 @@ export const CONCEPTS: Concept[] = [
     aliases: ['entropy', 'second law', 'arrow of time'],
     discipline: 'physics',
     taxonomy: [...THERMO, 'laws-of-thermodynamics'],
-    summary: 'Heat flows on its own only from hot to cold, no engine turns all heat into work, and total entropy never decreases.',
+    summary: 'Heat flows on its own only from hot to cold, no engine turns all heat into work, and an isolated system moves toward higher entropy.',
     levels: {
       foundational: {
         body: [
-          'Heat (energy moving because of a temperature difference) flows by itself only from hot things to cold things. A hot drink cools to room temperature; a cold room never warms the drink up.',
-          'A fridge can move heat from cold to hot, but only by using energy from the plug. Entropy is a measure of how spread out energy is, and in a closed system it never goes down.',
+          'Heat (energy moving because of a temperature difference) flows by itself only from hot things to cold things.',
+          'A fridge can move heat from cold to hot, but only if work is done to drive that flow. Entropy is linked to how disordered a system is, and an isolated system moves toward higher entropy.',
         ],
       },
       intermediate: {
@@ -288,7 +294,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'For a reversible transfer dS = δQ/T. For an isolated system ΔS ≥ 0, with equality only for reversible processes. Statistically, S = k_B ln Ω, where Ω is the number of microscopic arrangements consistent with the macroscopic state.',
+          'For a reversible transfer dS = δQ/T. Reversible processes involve no change in entropy, and all real physical processes involve some increase in entropy. Statistically, S = k_B ln Ω, where Ω is the number of microscopic arrangements consistent with the macroscopic state.',
           'Validity: a statistical law; for macroscopic systems violations are so improbable they are never seen, but for very small systems over short times fluctuations can briefly lower entropy.',
         ],
       },
@@ -303,16 +309,16 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'Ω', meaning: 'number of microstates', unit: '1' }] },
     ],
     misconceptions: [
-      { claim: 'Living things break the second law by creating order.', correction: 'They are open systems; they lower their own entropy by raising the entropy of their surroundings more (e.g. by releasing heat).' },
-      { claim: 'Entropy simply means disorder.', correction: '“Disorder” is a loose picture. Entropy counts the microscopic arrangements available to a system; sometimes the higher-entropy state looks more ordered (e.g. some crystallisations).' },
+      { claim: 'Entropy simply means disorder.', correction: '“Disorder” is only one of several descriptions of entropy. Entropy counts the microscopic states that correspond to a system’s macroscopic state.' },
     ],
-    openQuestions: ['Why the early universe had such low entropy — the origin of the thermodynamic arrow of time — is an open question in cosmology.'],
+    openQuestions: [],
     prerequisites: ['conservation-of-energy'],
     related: ['ideal-gas-law', 'blackbody-radiation', 'heat-engine-efficiency'],
     simulations: [],
     views: [{ label: 'Heat engines (Carnot, Otto)', route: '#/engineering/machines?tab=engines' }],
     terms: ['entropy', 'heat'],
-    sources: ['hyperphysics-second-law', 'carnot-1824'],
+    sources: ['hyperphysics-second-law', 'carnot-1824', 'physinfo-entropy', 'hyperphysics-carnot-cycle', 'physinfo-engines',
+      'nist-codata-boltzmann'],
     keywords: ['heat engine', 'refrigerator', 'Carnot', 'Clausius', 'Kelvin'],
   },
   {
@@ -321,25 +327,25 @@ export const CONCEPTS: Concept[] = [
     aliases: ['thermal radiation', 'Planck’s law', 'Wien’s law', 'Stefan–Boltzmann law', 'blackbody'],
     discipline: 'physics',
     taxonomy: [...THERMO, 'heat-temperature'],
-    summary: 'Every object glows with light whose colour and brightness depend on its temperature; hotter means brighter and bluer.',
+    summary: 'A black body’s glow depends on its temperature: hotter means more energy radiated and a peak at shorter, bluer wavelengths.',
     levels: {
       foundational: {
         body: [
-          'Everything warmer than absolute zero gives off light (electromagnetic radiation). Cool objects such as people glow in infrared, which our eyes cannot see. A stove ring heated enough glows red, then orange.',
-          'A black body is an ideal object that absorbs all light falling on it. It is also the best possible emitter at each temperature.',
+          'Warm objects give off thermal radiation: electromagnetic waves that carry energy away. Cool objects such as people glow in infrared, which our eyes cannot see. Heated to about 900–1000 K, an object starts to glow a dull red.',
+          'A black body is an ideal object that absorbs all light falling on it. It is also a perfect emitter.',
         ],
       },
       intermediate: {
         body: [
           'Wien’s displacement law: the wavelength of peak emission is inversely proportional to temperature. Stefan–Boltzmann law: the total power radiated per square metre grows as T⁴.',
-          'Kirchhoff’s law: a good absorber at a wavelength is an equally good emitter at that wavelength.',
+          'A good absorber of radiation is also a good emitter; the same emissivity describes both.',
         ],
       },
       advanced: {
         body: [
-          'Planck’s law gives the spectral radiance of a black body; it required the assumption that energy is exchanged in quanta hν, the start of quantum physics.',
-          'Validity: real surfaces emit a fraction ε (emissivity) of the black-body value, often wavelength-dependent. The cosmic microwave background is the most perfect black body measured.',
-          'Measurement: radiometers and spectrometers compare an object’s spectrum with Planck curves; this is how star and planet temperatures are found.',
+          'Planck’s law gives the spectrum of a black body; Planck derived it by assuming the radiation’s energy comes in quanta hν.',
+          'Validity: real surfaces emit a fraction ε (emissivity, between 0 and 1) of the black-body value. The cosmic microwave background has a perfect black-body spectrum, at about 2.725 K.',
+          'Measurement: the wavelength where an object’s spectrum peaks gives its temperature through Wien’s law; this is how star temperatures are found.',
         ],
       },
     },
@@ -350,17 +356,18 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'b', meaning: 'Wien’s displacement constant', unit: 'm·K' }] },
       { expr: 'j = σ · T⁴', name: 'Stefan–Boltzmann law', variables: [
         { symbol: 'j', meaning: 'power radiated per unit area', unit: 'W/m²' },
-        { symbol: 'σ', meaning: 'Stefan–Boltzmann constant', unit: 'W m⁻² K⁻⁴' }], validity: 'Ideal black body; multiply by emissivity ε for real surfaces.' },
+        { symbol: 'σ', meaning: 'Stefan–Boltzmann constant', unit: 'W m⁻² K⁻⁴' }], validity: 'Ideal black body; real surfaces need the emissivity ε (ε = 1 for an ideal radiator).' },
     ],
     misconceptions: [
-      { claim: 'Black bodies look black.', correction: 'Only when cold. A hot black body glows; the Sun is close to a black body.' },
+      { claim: 'Black bodies look black.', correction: 'Only when cool: from about 900–1000 K it glows a visible dull red. A hot black body glows; the Sun is close to a black body.' },
     ],
     prerequisites: ['electromagnetic-spectrum'],
     related: ['photoelectric-effect', 'stellar-spectral-classification'],
     simulations: [],
     views: [{ label: 'Thermal radiation', route: '#/spectral/thermal' }, { label: 'CMB', route: '#/cosmic/cmb' }],
     terms: ['black-body', 'emissivity'],
-    sources: ['planck-1914', 'nasa-glossary', 'fixsen-2009'],
+    sources: ['planck-1914', 'nasa-glossary', 'fixsen-2009', 'hyperphysics-blackbody', 'hyperphysics-wien',
+      'hyperphysics-stefan', 'hyperphysics-good-absorber', 'hyperphysics-radiation-curves', 'nasa-ems-infrared'],
     keywords: ['Planck', 'Wien', 'Stefan', 'Boltzmann', 'infrared', 'glow', 'colour temperature'],
   },
 
@@ -381,15 +388,15 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'Transverse waves (light, waves on a string) vibrate across the direction of travel; longitudinal waves (sound in air) vibrate along it.',
-          'The speed is set by the medium. When a wave enters a new medium its frequency stays the same and its wavelength changes. Amplitude (the size of the vibration) sets the energy carried, not the speed.',
+          'Transverse waves (ripples, waves on a string) vibrate across the direction of travel; longitudinal waves (sound in air) vibrate along it.',
+          'The speed is set by the medium. When light enters a new medium its frequency stays the same and its wavelength changes. Amplitude (the size of the vibration) sets the energy carried, not the speed.',
           'Waves add where they overlap (superposition), producing interference, standing waves and beats.',
         ],
       },
       advanced: {
         body: [
-          'A sinusoidal travelling wave is y(x,t) = A sin(kx − ωt) with k = 2π/λ and ω = 2πf, so v = ω/k = fλ. It solves the wave equation ∂²y/∂t² = v² ∂²y/∂x².',
-          'For a string, v = √(T/μ) (tension over linear density). In dispersive media v depends on frequency, and the group velocity (speed of energy) differs from the phase velocity.',
+          'A sinusoidal travelling wave has wave number k = 2π/λ and angular frequency ω = 2πf, and v = fλ. It solves the wave equation, in which v is the phase velocity.',
+          'For a string, v = √(T/μ) (tension over linear density). In dispersive media the speed depends on wavelength: long ocean waves, for example, travel faster than shorter ones.',
         ],
       },
     },
@@ -401,7 +408,7 @@ export const CONCEPTS: Concept[] = [
       { expr: 'v = √(T_s / μ)', name: 'Waves on a string', variables: [
         { symbol: 'T_s', meaning: 'string tension', unit: 'N' }, { symbol: 'μ', meaning: 'mass per unit length', unit: 'kg/m' }], validity: 'Ideal flexible string, small amplitudes.' },
     ],
-    analogy: { text: 'A stadium “Mexican wave”: the wave goes round the stadium, but each person only stands up and sits down.', limits: 'People react to neighbours by choice and delay; physical waves follow from forces in the medium and obey superposition.' },
+    analogy: { text: 'A stadium “Mexican wave”: the wave goes round the stadium, but each person only stands up and sits down.', limits: 'People react to neighbours by choice; a wave on a string follows from Newton’s second law applied to each bit of string.' },
     misconceptions: [
       { claim: 'Higher-frequency sound travels faster.', correction: 'In air all audible frequencies travel at essentially the same speed; higher frequency means shorter wavelength.' },
     ],
@@ -410,7 +417,10 @@ export const CONCEPTS: Concept[] = [
     simulations: ['wave-lab'],
     views: [{ label: 'Wave laboratory', route: '#/spectral/lab' }, { label: 'Acoustics', route: '#/spectral/acoustics' }],
     terms: ['wavelength', 'frequency', 'amplitude'],
-    sources: ['hyperphysics-wave-relation', 'rayleigh-1894-vol1'],
+    sources: ['hyperphysics-wave-relation', 'rayleigh-1894-vol1', 'nasa-ems-anatomy', 'hyperphysics-wave-motion',
+      'hyperphysics-transverse-longitudinal', 'hyperphysics-wave-equation', 'hyperphysics-string-waves',
+      'hyperphysics-sound-speed', 'hyperphysics-sound-interference', 'hyperphysics-sound-intensity', 'hyperphysics-ocean-waves',
+      'hyperphysics-refraction'],
     keywords: ['hertz', 'crest', 'trough', 'interference', 'superposition', 'standing wave'],
   },
   {
@@ -430,14 +440,14 @@ export const CONCEPTS: Concept[] = [
       intermediate: {
         body: [
           'The refractive index n of a material is the speed of light in vacuum divided by its speed in the material: n = c/v. Sample values: vacuum 1.000, water 4/3, diamond 2.417.',
-          'Entering a higher-index material, the refracted angle is smaller than the incident angle. Leaving a dense material at a steep enough angle, light cannot get out at all — total internal reflection, used in optical fibres.',
+          'Entering a slower (higher-index) material, light bends toward the normal. Leaving a dense material at a steep enough angle, light cannot get out at all — total internal reflection, used in optical fibres.',
           'Because n depends slightly on wavelength (dispersion), prisms split white light into colours.',
         ],
       },
       advanced: {
         body: [
-          'Snell’s law n₁ sin θ₁ = n₂ sin θ₂ follows from Fermat’s principle of least time or from the boundary conditions on electromagnetic fields. The critical angle is θ_c = arcsin(n₂/n₁) for n₁ > n₂.',
-          'Validity: geometric optics applies when features are much larger than the wavelength; otherwise diffraction must be included. Indices are measured with refractometers or minimum-deviation prisms.',
+          'Snell’s law n₁ sin θ₁ = n₂ sin θ₂ can be derived from Fermat’s principle of least time or from the Fresnel equations. The critical angle is θ_c = arcsin(n₂/n₁) for n₁ > n₂.',
+          'Validity: diffraction must be included when features are comparable in size to the wavelength. An index can be measured from the critical angle for total internal reflection.',
         ],
       },
     },
@@ -447,17 +457,19 @@ export const CONCEPTS: Concept[] = [
       { expr: 'n₁ · sin θ₁ = n₂ · sin θ₂', name: 'Snell’s law', variables: [
         { symbol: 'n₁, n₂', meaning: 'indices of the first and second media', unit: '1' },
         { symbol: 'θ₁, θ₂', meaning: 'angles from the normal, incident and refracted', unit: 'rad' }],
-        validity: 'Smooth, isotropic interfaces; geometric-optics scale.' },
+        validity: 'Isotropic materials; in birefringent crystals one of the two refracted rays does not obey Snell’s law.' },
     ],
     misconceptions: [
-      { claim: 'Light bends because it hits the surface at an angle and “slips”.', correction: 'Bending follows from the change of speed; at normal incidence the light slows but does not bend.' },
+      { claim: 'Light bends because it hits the surface at an angle and “slips”.', correction: 'Bending follows from the change of speed as light enters the new medium.' },
     ],
     prerequisites: ['wave-speed-frequency-wavelength'],
     related: ['electromagnetic-spectrum'],
     simulations: ['geometric-optics'],
     views: [{ label: 'Ray optics', route: '#/spectral/optics' }, { label: 'Wave optics', route: '#/spectral/waveoptics' }],
     terms: ['refractive-index', 'total-internal-reflection'],
-    sources: ['hyperphysics-refraction', 'southall-1910', 'huygens-1912'],
+    sources: ['hyperphysics-refraction', 'southall-1910', 'huygens-1912', 'hyperphysics-refraction-water',
+      'hyperphysics-total-internal-reflection', 'hyperphysics-dispersion', 'hyperphysics-fermat', 'physics-info-refraction',
+      'nasa-ems-behaviors', 'nasa-glossary'],
     keywords: ['lens', 'prism', 'dispersion', 'optical fibre', 'critical angle'],
   },
   {
@@ -470,20 +482,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Light is one member of a family of electromagnetic waves — waves of electric and magnetic fields that can travel through empty space. The family runs from long radio waves through microwaves, infrared, visible light and ultraviolet to X-rays and gamma rays.',
-          'They differ only in wavelength. Your phone uses radio waves, a microwave oven uses microwaves, and a hospital uses X-rays, but all travel at the speed of light.',
+          'Visible light is one member of a family of electromagnetic waves — waves of electric and magnetic fields that can travel through the vacuum of space. The family runs from long radio waves through microwaves, infrared, visible light and ultraviolet to X-rays and gamma rays.',
+          'They are one phenomenon, described by wavelength, frequency or energy. A radio, a microwave oven and an X-ray machine each use a different portion of the same electromagnetic spectrum.',
         ],
       },
       intermediate: {
         body: [
-          'Shorter wavelength means higher frequency and more energy per photon. That is why ultraviolet can damage skin cells and X-rays can pass through soft tissue, while radio waves carry too little energy per photon to break chemical bonds.',
+          'Shorter wavelength means higher frequency and more energy per photon. That is why gamma rays, X-rays and some ultraviolet are “ionizing”: they can knock electrons out of atoms and damage cells.',
           'Earth’s atmosphere blocks much of the spectrum, which is why X-ray and much infrared astronomy is done from space.',
         ],
       },
       advanced: {
         body: [
           'In vacuum all electromagnetic waves travel at c = 299 792 458 m/s (exact by definition of the metre). Each photon carries E = hf.',
-          'Band boundaries (e.g. where ultraviolet ends and X-rays begin) are conventions set by standards bodies rather than physical edges.',
+          'Band boundaries are conventions: gamma rays, for example, are usually taken as light above about 500 keV.',
         ],
       },
     },
@@ -495,14 +507,15 @@ export const CONCEPTS: Concept[] = [
     ],
     misconceptions: [
       { claim: 'Radio waves and light are different things.', correction: 'They are the same phenomenon at different wavelengths.' },
-      { claim: 'All “radiation” is radioactive and dangerous.', correction: 'Radiation just means energy travelling outward. Only short-wavelength (ionising) radiation can knock electrons off atoms.' },
+      { claim: 'All “radiation” is radioactive and dangerous.', correction: 'Radiation just means energy moving through space as electromagnetic waves or moving particles. Only high-energy radiation (gamma rays, X-rays, some ultraviolet) is ionizing and can knock electrons out of atoms.' },
     ],
     prerequisites: ['wave-speed-frequency-wavelength'],
     related: ['blackbody-radiation', 'photoelectric-effect', 'refraction-and-snells-law'],
     simulations: ['wave-lab'],
     views: [{ label: 'Spectrum atlas', route: '#/spectral' }, { label: 'Light and atmosphere', route: '#/spectral/atmosphere' }],
     terms: ['photon', 'ionising-radiation'],
-    sources: ['nasa-tour-ems', 'codata-2018'],
+    sources: ['nasa-tour-ems', 'nasa-ems-intro', 'nasa-ems-anatomy', 'nasa-ems-xrays', 'nasa-glossary', 'nist-codata-c',
+      'nist-codata-h', 'hyperphysics-traveling-wave', 'physics-info-space-time'],
     keywords: ['radio', 'microwave', 'infrared', 'visible', 'ultraviolet', 'x-ray', 'gamma'],
   },
 
@@ -518,7 +531,7 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Electric charge is a property of particles: protons are positive, electrons negative. Like charges push apart; opposite charges pull together.',
-          'Rub a balloon on your hair and electrons move onto the balloon. Now it is negatively charged and sticks to a wall, and your hair stands up because each hair has the same charge and they repel.',
+          'Rub amber with fur and electrons move from the fur onto the amber. Now the amber is negatively charged and the fur has an equal positive charge.',
         ],
       },
       intermediate: {
@@ -530,7 +543,7 @@ export const CONCEPTS: Concept[] = [
       advanced: {
         body: [
           'In vacuum F = q₁q₂/(4πε₀r²). In a material, ε₀ is replaced by the permittivity ε, which weakens the force (water strongly so).',
-          'Validity: exact for stationary point charges; moving charges also feel magnetic forces. Measured historically with torsion balances; today ε₀ is fixed by measured constants (CODATA).',
+          'Validity: Coulomb’s law is stated for charges at rest. Coulomb made the first precise measurement of the force between two charges in 1788.',
         ],
       },
     },
@@ -538,7 +551,7 @@ export const CONCEPTS: Concept[] = [
       { expr: 'F = q₁·q₂ / (4π·ε₀·r²)', name: 'Coulomb’s law', variables: [
         { symbol: 'F', meaning: 'force (positive = repulsive)', unit: 'N' },
         { symbol: 'q₁, q₂', meaning: 'charges', unit: 'C' },
-        { symbol: 'ε₀', meaning: 'vacuum permittivity, 8.854 187 8128 × 10⁻¹² F/m', unit: 'F/m' },
+        { symbol: 'ε₀', meaning: 'vacuum permittivity, 8.854 187 8188 × 10⁻¹² F/m', unit: 'F/m' },
         { symbol: 'r', meaning: 'separation', unit: 'm' }], validity: 'Point charges at rest; replace ε₀ by ε in a uniform medium.' },
     ],
     misconceptions: [
@@ -549,7 +562,8 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [{ label: 'Electric fields', route: '#/spectral/fields' }],
     terms: ['electric-charge', 'elementary-charge', 'conductor-insulator'],
-    sources: ['ellingson-2018-vol1', 'codata-2018'],
+    sources: ['ellingson-2018-vol1', 'codata-2018', 'utexas-fitzpatrick-charge-history', 'utexas-fitzpatrick-coulomb',
+      'utexas-fitzpatrick-dielectrics', 'hyperphysics-coulomb', 'nist-codata-epsilon0'],
     keywords: ['static', 'electron', 'proton', 'repel', 'attract', 'permittivity'],
   },
   {
@@ -593,7 +607,8 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [{ label: 'Electric fields', route: '#/spectral/fields' }],
     terms: ['electric-field-strength', 'voltage'],
-    sources: ['hyperphysics-electric-field', 'ellingson-2018-vol1'],
+    sources: ['hyperphysics-electric-field', 'ellingson-2018-vol1', 'utexas-fitzpatrick-electric-field',
+      'utexas-fitzpatrick-potential', 'utexas-fitzpatrick-potential-field', 'utexas-fitzpatrick-maxwell'],
     keywords: ['field lines', 'Gauss', 'potential', 'volt per metre'],
   },
   {
@@ -670,25 +685,25 @@ export const CONCEPTS: Concept[] = [
     aliases: ['Kirchhoff’s laws', 'junction rule', 'loop rule', 'series circuit', 'parallel circuit', 'KCL', 'KVL'],
     discipline: 'physics',
     taxonomy: [...EM, 'electric-circuits'],
-    summary: 'Charge is conserved at every junction and energy around every loop; these two rules explain series and parallel circuits.',
+    summary: 'Charge is conserved at every junction and energy around every loop; these two rules are the main tools for analysing circuits.',
     levels: {
       foundational: {
         body: [
-          'In a series circuit components sit one after another in a single loop, so the same current passes through each. In a parallel circuit each component has its own branch, so each gets the full battery voltage.',
-          'In a string of bulbs wired in series, one broken bulb opens the loop; an open circuit carries no current, so they all go out. Home sockets are wired in parallel, so switching off one lamp leaves the others on.',
+          'In a series circuit components are connected one after another, so the same current passes through each. In a parallel circuit each component has its own branch, so each gets the full battery voltage.',
+          'Home sockets are wired in parallel, so each appliance gets the same voltage and can be used independently.',
         ],
       },
       intermediate: {
         body: [
           'Junction rule: the current flowing into any junction equals the current flowing out (charge is not created or lost). Loop rule: around any closed loop, the voltage rises from sources equal the voltage drops across components (energy per charge is conserved).',
-          'Series resistances add: R = R₁ + R₂ + … Parallel resistances combine as 1/R = 1/R₁ + 1/R₂ + …, so adding a branch lowers the total resistance and raises the current drawn from the supply.',
+          'Series resistances add: R = R₁ + R₂ + … Parallel resistances combine as 1/R = 1/R₁ + 1/R₂ + ….',
         ],
         steps: ['Label a current in every branch.', 'Write the junction rule at every junction but one (the last one gives no new equation).', 'Write the loop rule for independent loops.', 'Solve the simultaneous equations (a negative answer just means the current runs the other way).'],
       },
       advanced: {
         body: [
-          'Kirchhoff’s current law is charge conservation; the voltage law follows from the electrostatic field being conservative. Nodal analysis picks a ground (reference) node, writes the current law at every other node in terms of the unknown node voltages, and solves the linear system G·e = S (conductance matrix times node voltages equals the source terms).',
-          'Validity: the rules hold for lumped circuits. MIT’s 6.002 course states the conditions (the lumped matter discipline): no changing magnetic flux outside the circuit elements and no net charge building up inside them. Under these constraints Maxwell’s equations reduce to the two algebraic rules.',
+          'Kirchhoff’s current law is charge conservation; the voltage law follows from the electrostatic field being conservative.',
+          'Validity: the rules as given are for steady (DC) circuits, where no charge builds up anywhere.',
         ],
       },
     },
@@ -699,23 +714,23 @@ export const CONCEPTS: Concept[] = [
       { expr: 'R_series = R₁ + R₂ + …;  1/R_parallel = 1/R₁ + 1/R₂ + …', name: 'Combining resistors', variables: [{ symbol: 'R₁, R₂', meaning: 'individual resistances', unit: 'Ω' }] },
     ],
     misconceptions: [
-      { claim: 'Adding more bulbs in parallel makes each one dimmer.', correction: 'With an ideal supply each parallel bulb still gets the full voltage and keeps its brightness; the supply simply delivers more total current. A real battery has internal resistance, so in practice the bulbs do dim a little as more are added.' },
+      { claim: 'Adding more bulbs in parallel makes each one dimmer.', correction: 'With an ideal supply each parallel bulb gets the full voltage, so removing one does not change the other’s brightness. A real battery has internal resistance, so in practice the bulbs dim noticeably as more are added in parallel.' },
     ],
-    history: [{ text: 'Gustav Kirchhoff stated the junction and loop laws in 1845.', source: 'kirchhoff-1845' }],
+    history: [{ text: 'Gustav Kirchhoff stated the junction and loop laws in 1845.', source: 'utexas-fitzpatrick-kirchhoff' }],
     prerequisites: ['current-voltage-resistance'],
     related: ['rc-circuit-time-constant', 'alternating-and-direct-current', 'kirchhoff-circuit-laws', 'series-parallel-resistors', 'voltage-divider'],
     simulations: ['circuit-builder'],
     views: [{ label: 'Circuits', route: '#/engineering/machines?tab=circuits' }],
     terms: ['series-circuit', 'parallel-circuit'],
     sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-6002-l3-thevenin', 'mit-802-ch7-dc-circuits', 'hyperphysics-ohm',
-      'hyperphysics-dc-series-parallel', 'hyperphysics-household-wiring', 'hyperphysics-batteries-bulbs'],
+      'hyperphysics-dc-series-parallel', 'hyperphysics-household-wiring', 'hyperphysics-batteries-bulbs',
+      'utexas-fitzpatrick-kirchhoff', 'utexas-fitzpatrick-series-parallel', 'utexas-fitzpatrick-induction'],
     crossField: [
       {
         discipline: 'engineering',
         concept: 'kirchhoff-circuit-laws',
         text: [
-          'In engineering the same two rules are called KCL and KVL — Σi = 0 at every node, Σv = 0 round every loop — and are the starting point of systematic circuit analysis. MIT’s 6.002 course presents them as what Maxwell’s equations reduce to under the lumped matter discipline: no changing magnetic flux outside the circuit elements and no net charge building up inside them.',
-          'Instead of labelling a current in every branch, engineers usually use the node method: pick a ground node, take the other node voltages as the unknowns, write KCL at every node except ground, and solve the linear system G·e = S (conductance matrix times node voltages equals the sources). Each element’s voltage and current are labelled so that current enters the + terminal, which makes v·i the power the element consumes.',
+          'In engineering the same two rules are the current law and the voltage law, and they are main tools of circuit analysis.',
           'The engineering page focuses on this method; series and parallel combinations and the voltage divider have their own engineering pages.',
         ],
       },
@@ -733,19 +748,19 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'A typical capacitor is two conducting plates separated by an insulating layer. When a voltage is applied, charge is moved from one plate to the other until the plates reach the supply voltage; the capacitor then holds equal and opposite charges and stores energy in the electric field between its plates.',
-          'In a computer chip, each transistor’s gate behaves like a small capacitor, so a logic signal cannot switch instantly: it rises and falls gradually as the gate charges and discharges through the circuit’s resistance, delaying each stage. More resistance, or more capacitance, slows the charging and discharging down.',
+          'More resistance, or more capacitance, slows the charging and discharging down.',
         ],
       },
       intermediate: {
         body: [
-          'Capacitance C = Q/V: the charge stored per volt, in farads. When a charged capacitor discharges through a resistor R, the voltage falls quickly at first and then more slowly, because the current is proportional to the remaining voltage.',
-          'The product R·C has units of seconds and is called the time constant τ. After one τ the voltage has fallen to 1/e (about 37 %) of its starting value, and each further τ divides it by e again, so it approaches zero without ever quite reaching it.',
+          'Capacitance C = Q/V: the charge stored per volt, in farads. When a charged capacitor discharges through a resistor R, it first drives a current like a battery, then its charge dies away over a few RC times.',
+          'The product R·C has units of seconds and is called the time constant τ. After one τ the current has fallen to 37 % of its starting value, and after five τ to less than 1 %.',
         ],
       },
       advanced: {
         body: [
-          'The loop rule gives RC·dV/dt + V = 0 for discharge, so V(t) = V₀e^(−t/RC). Charging an initially uncharged capacitor from a source V_s: V(t) = V_s(1 − e^(−t/RC)). Stored energy is ½CV².',
-          'Validity: ideal capacitor and resistor with constant R and C; a real capacitor passes a small leakage current through its dielectric. Because ln(V/V₀) = −t/RC during discharge, a plot of ln V against t is a straight line of slope −1/RC, so τ can be read from that slope or from the time the voltage takes to fall to V₀/e.',
+          'Kirchhoff’s loop rule gives 0 = IR + q/C for discharge, so q(t) = Q₀e^(−t/RC). Charging an initially uncharged capacitor from a source V_s: V(t) = V_s(1 − e^(−t/RC)). Stored energy is ½CV².',
+          'Validity: a real capacitor can pass a small leakage current through its dielectric, which must be a good insulator to keep it small.',
         ],
       },
     },
@@ -754,9 +769,9 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'Q', meaning: 'charge on one plate', unit: 'C' }, { symbol: 'C', meaning: 'capacitance', unit: 'F' }, { symbol: 'V', meaning: 'voltage across the capacitor', unit: 'V' }] },
       { expr: 'V(t) = V₀ · e^(−t/τ),  τ = R·C', name: 'Discharge', variables: [
         { symbol: 'V₀', meaning: 'initial voltage', unit: 'V' }, { symbol: 't', meaning: 'time since discharge began', unit: 's' },
-        { symbol: 'τ', meaning: 'time constant', unit: 's' }, { symbol: 'R', meaning: 'resistance in the loop', unit: 'Ω' }], validity: 'Ideal components, constant R and C.' },
+        { symbol: 'τ', meaning: 'time constant', unit: 's' }, { symbol: 'R', meaning: 'resistance in the loop', unit: 'Ω' }] },
       { expr: 'V(t) = V_s · (1 − e^(−t/τ))', name: 'Charging from a constant source', variables: [{ symbol: 'V_s', meaning: 'source voltage', unit: 'V' }],
-        validity: 'Capacitor uncharged at t = 0; ideal components. From a starting voltage V₀ the general form is V(t) = V_s + (V₀ − V_s)·e^(−t/τ).' },
+        validity: 'Capacitor uncharged at t = 0.' },
     ],
     misconceptions: [
       { claim: 'Current flows through the insulator inside a capacitor.', correction: 'Charge builds up on the plates; current flows in the external circuit while the charge changes.' },
@@ -767,14 +782,15 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Circuits', route: '#/engineering/machines?tab=circuits' }],
     terms: ['capacitor', 'time-constant'],
     sources: ['hyperphysics-capacitor-discharge', 'mit-6002-l12-rc', 'mit-6002-l3-thevenin', 'mit-802-ch7-dc-circuits',
-      'hyperphysics-capacitance', 'hyperphysics-parallel-plate', 'hyperphysics-dielectric', 'hyperphysics-capacitor-charging', 'hyperphysics-capacitor-energy'],
+      'hyperphysics-capacitance', 'hyperphysics-parallel-plate', 'hyperphysics-dielectric', 'hyperphysics-capacitor-charging',
+      'hyperphysics-capacitor-energy', 'utexas-fitzpatrick-rc-circuit', 'physics-info-rc-circuits'],
     crossField: [
       {
         discipline: 'engineering',
         concept: 'rc-time-constant',
         text: [
-          'In engineering the RC time constant is a timing quantity. MIT’s 6.002 course introduces capacitors through a practical problem: the gate of a MOSFET behaves as a capacitor, so a chain of logic gates cannot switch instantly and each stage adds a delay set by RC charging.',
-          'Engineers treat the capacitor as an ideal lumped element, i = C·dv/dt, and replace the rest of the circuit by its Thévenin equivalent — one source behind one resistance. Every such circuit then obeys RC·dv_C/dt + v_C = v_I, with the general step response v_C = V_I + (V₀ − V_I)·e^(−t/RC) covering charging and discharging alike. The engineering page works from this form.',
+          'In engineering the RC time constant is a timing quantity.',
+          'The engineering page works from this form.',
         ],
       },
     ],
@@ -791,12 +807,12 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Direct current (DC) flows in one direction only, like the current from a battery. Alternating current (AC) keeps reversing direction, many times every second.',
-          'Mains electricity from a wall socket is AC because generators naturally produce it and transformers can easily change its voltage. Phones and laptops convert it to DC in their chargers.',
+          'Mains electricity from a wall socket is AC because generators naturally produce it and transformers can easily change its voltage.',
         ],
       },
       intermediate: {
         body: [
-          'A sinusoidal AC voltage swings between +V_peak and −V_peak. Its effective or rms (root-mean-square) value is the steady DC voltage that would heat a resistor equally. Household voltages are quoted as rms values.',
+          'A sinusoidal AC voltage swings between +V_peak and −V_peak. Its effective or rms (root-mean-square) value puts the average AC power in a resistor in the same form as DC power. Household voltages are quoted as rms values.',
           'Transformers work only with changing current (they rely on induction), which is why AC dominates power grids: high voltage for transmission, low voltage for use.',
         ],
       },
@@ -815,14 +831,14 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'I_rms', meaning: 'rms current', unit: 'A' }, { symbol: 'φ', meaning: 'phase angle between V and I', unit: 'rad' }] },
     ],
     misconceptions: [
-      { claim: 'AC delivers no energy on average because it averages to zero.', correction: 'The current averages to zero but power depends on current squared, which is always positive.' },
+      { claim: 'AC delivers no energy on average because it averages to zero.', correction: 'Power in a resistor depends on the square of the current, and the average of a sine squared over a cycle is ½, not zero.' },
     ],
     prerequisites: ['current-voltage-resistance'],
     related: ['faradays-law-of-induction', 'rc-circuit-time-constant', 'electrical-power-dissipation'],
     simulations: ['ac-dc'],
     views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }],
     terms: ['rms-value', 'alternating-current', 'direct-current'],
-    sources: ['hyperphysics-ac-power'],
+    sources: ['hyperphysics-ac-power', 'utexas-fitzpatrick-circuits', 'hyperphysics-ac-resistor'],
     keywords: ['mains', 'transformer', 'sine wave', 'power factor', 'rectifier'],
   },
   {
@@ -831,12 +847,12 @@ export const CONCEPTS: Concept[] = [
     aliases: ['Biot–Savart law', 'Biot-Savart', 'field around a wire', 'right-hand grip rule', 'Ampère’s law', 'electromagnetism'],
     discipline: 'physics',
     taxonomy: [...EM, 'magnetism'],
-    summary: 'Every electric current makes a magnetic field that circles it; Biot–Savart gives each bit of current’s contribution.',
+    summary: 'Electric currents make magnetic fields, which circle a straight wire; Biot–Savart gives each current element’s contribution.',
     levels: {
       foundational: {
         body: [
           'A magnetic field is the region where magnets and moving charges feel a magnetic force. Moving electric charge — a current — always makes one.',
-          'Hold a compass near a wire connected to a battery and the needle swings: the current’s field pushes it. Around a straight wire the field lines are circles centred on the wire.',
+          'Hold a compass near a wire carrying a current and the needle is deflected. Around a straight wire the field lines are circles centred on the wire.',
         ],
       },
       intermediate: {
@@ -848,8 +864,8 @@ export const CONCEPTS: Concept[] = [
       advanced: {
         body: [
           'Biot–Savart law: each current element I·dl contributes dB = (μ₀/4π) I dl × r̂ / r², perpendicular to both dl and r̂. Integrating over a long straight wire gives B = μ₀I/(2πr); Ampère’s law ∮B·dl = μ₀I_enc gives the same result directly for symmetric cases.',
-          'μ₀ = 1/(ε₀c²) ≈ 1.2566 × 10⁻⁶ N/A² (from the CODATA ε₀ and the exact c). Validity: steady currents (magnetostatics); for changing fields Maxwell’s displacement current must be added.',
-          'Measurement: Hall-effect probes, search coils (via induction) or fluxgate magnetometers.',
+          'μ₀ ≈ 1.2566 × 10⁻⁶ N/A² (CODATA 2022 value). Validity: steady currents (magnetostatics); for changing fields Maxwell’s displacement current must be added.',
+          'Measurement: Hall probes, which use the Hall effect, measure magnetic field-strength.',
         ],
       },
     },
@@ -860,10 +876,10 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'I', meaning: 'current', unit: 'A' },
         { symbol: 'dl', meaning: 'element of wire, in the direction of current', unit: 'm' },
         { symbol: 'r̂', meaning: 'unit vector from the element to the field point', unit: '1' },
-        { symbol: 'r', meaning: 'distance from the element to the field point', unit: 'm' }], validity: 'Steady currents; vacuum or non-magnetic surroundings.' },
+        { symbol: 'r', meaning: 'distance from the element to the field point', unit: 'm' }], validity: 'Steady currents.' },
       { expr: 'B = μ₀ · I / (2π r)', name: 'Long straight wire', variables: [
         { symbol: 'B', meaning: 'magnetic flux density', unit: 'T' }, { symbol: 'r', meaning: 'perpendicular distance from the wire', unit: 'm' }],
-        validity: 'Wire much longer than r.' },
+        validity: 'Long straight wire (the formula is for an infinitely long wire).' },
     ],
     analogy: { text: 'Like a whirlpool around a drain: the field swirls around the current.', limits: 'Nothing flows around the wire; the field is a property of space that exerts forces on moving charges and magnets.' },
     misconceptions: [
@@ -874,7 +890,9 @@ export const CONCEPTS: Concept[] = [
     simulations: ['magnetic-field'],
     views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }],
     terms: ['magnetic-field', 'tesla', 'right-hand-rule'],
-    sources: ['hyperphysics-biot-savart', 'hyperphysics-wire-field', 'codata-2018'],
+    sources: ['hyperphysics-biot-savart', 'hyperphysics-wire-field', 'codata-2018', 'utexas-fitzpatrick-ampere-experiments',
+      'utexas-fitzpatrick-gauss-magnetic', 'utexas-fitzpatrick-em-biot-savart', 'utexas-fitzpatrick-hall-effect',
+      'utexas-fitzpatrick-maxwell', 'hyperphysics-current-loop', 'nist-codata-mu0'],
     keywords: ['compass', 'Oersted', 'Ampere', 'permeability', 'Hall probe'],
   },
   {
@@ -887,20 +905,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A solenoid is a wire wound into a long coil. When current flows, the small fields of all the turns add together into a strong, even field along the inside of the coil.',
-          'Wrap the coil round an iron nail and you have an electromagnet: a magnet you can switch on and off, as in scrapyard cranes and door locks.',
+          'A solenoid is a wire wound into a long coil. When current flows, the coil makes a strong, nearly uniform field along its inside.',
+          'Put an iron core inside the coil and you have an electromagnet with a much stronger field.',
         ],
       },
       intermediate: {
         body: [
-          'Inside a long solenoid the field depends on the current and on how tightly the turns are packed (turns per metre), not on the coil’s width. Outside, the field is weak and looks like that of a bar magnet, with a north end and a south end.',
+          'Inside a long solenoid the field depends on the current and on how tightly the turns are packed (turns per metre). Outside, the field is far weaker, and overall it looks like that of a bar magnet.',
           'An iron core multiplies the field because the iron itself becomes magnetised.',
         ],
       },
       advanced: {
         body: [
           'From Ampère’s law on a rectangular path, B = μ₀nI inside an ideal (infinitely long) solenoid, with n = N/L. With a core of relative permeability μ_r, B ≈ μ_r μ₀ n I until the core saturates.',
-          'Validity: a good approximation at the centre of a coil much longer than its diameter; near the ends the field falls to about half. Iron is non-linear (saturation, hysteresis).',
+          'Validity: a good approximation at the centre of a coil much longer than its diameter. Iron cores saturate and show hysteresis.',
         ],
       },
     },
@@ -912,14 +930,14 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'I', meaning: 'current', unit: 'A' }], validity: 'Long coil, field near the centre, field outside negligible.' },
     ],
     misconceptions: [
-      { claim: 'A wider coil gives a stronger field.', correction: 'For a long solenoid the inside field depends on turns per metre and current, not on the diameter.' },
+      { claim: 'A wider coil gives a stronger field.', correction: 'For a long solenoid the inside field is set by the turns per metre and the current.' },
     ],
     prerequisites: ['magnetic-field-of-a-current'],
     related: ['faradays-law-of-induction'],
     simulations: ['magnetic-field'],
     views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }],
     terms: ['solenoid', 'electromagnet'],
-    sources: ['hyperphysics-solenoid'],
+    sources: ['hyperphysics-solenoid', 'utexas-fitzpatrick-solenoid', 'hyperphysics-electromagnets', 'hyperphysics-ferromagnetism'],
     keywords: ['coil', 'iron core', 'relay', 'MRI magnet', 'Ampère'],
   },
   {
@@ -928,24 +946,24 @@ export const CONCEPTS: Concept[] = [
     aliases: ['electromagnetic induction', 'Lenz’s law', 'induced EMF', 'generator principle'],
     discipline: 'physics',
     taxonomy: [...EM, 'electromagnetic-induction'],
-    summary: 'A changing magnetic field through a coil induces a voltage; this runs every generator and transformer.',
+    summary: 'A changing magnetic field through a coil induces a voltage; this is the key to generators, motors and transformers.',
     levels: {
       foundational: {
         body: [
           'Move a magnet in and out of a coil of wire and a current flows in the coil — but only while the magnet is moving. This is electromagnetic induction.',
-          'Power stations use it: turbines spin magnets past coils (or coils past magnets) to generate electricity. A bicycle dynamo does the same on a small scale.',
+          'Power stations use it: turbines spin magnets past coils (or coils past magnets) to generate electricity.',
         ],
       },
       intermediate: {
         body: [
-          'The induced voltage (EMF) depends on how fast the magnetic flux through the coil changes and on the number of turns. Flux is the field strength times the area it passes through.',
+          'The induced voltage (EMF) depends on how fast the magnetic flux through the coil changes and on the number of turns. Flux is the loop area times the part of the field perpendicular to the loop.',
           'Lenz’s law: the induced current flows so that its own magnetic field opposes the change that caused it. That is why it takes effort to turn a generator that is supplying current.',
         ],
       },
       advanced: {
         body: [
           'EMF = −N dΦ_B/dt with Φ_B = ∫B·dA. The minus sign expresses Lenz’s law and energy conservation. In Maxwell’s form, ∮E·dl = −dΦ_B/dt: a changing magnetic field creates a circulating electric field.',
-          'Validity: classical electrodynamics, exact. Applications: transformers (V_s/V_p = N_s/N_p for ideal ones), induction cooktops, eddy-current brakes.',
+          'Validity: the law holds for any closed loop in space, not just conducting circuits. Applications: transformers (V_s/V_p = N_s/N_p for ideal ones), induction cooktops, eddy-current brakes.',
         ],
       },
     },
@@ -959,13 +977,14 @@ export const CONCEPTS: Concept[] = [
     misconceptions: [
       { claim: 'A strong stationary magnet inside a coil makes a current.', correction: 'Only a changing flux induces an EMF.' },
     ],
-    history: [{ text: 'Michael Faraday reported his induction experiments in the Philosophical Transactions in 1832.', source: 'faraday-1832' }],
+    history: [{ text: 'Michael Faraday reported his induction experiments in the Philosophical Transactions in 1832.', source: 'alkhalili-2015-faraday-induction' }],
     prerequisites: ['magnetic-field-of-a-current'],
     related: ['solenoid-magnetic-field', 'alternating-and-direct-current'],
     simulations: ['induction'],
     views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }],
     terms: ['magnetic-flux', 'emf'],
-    sources: ['hyperphysics-faraday', 'faraday-1832', 'faraday-1852'],
+    sources: ['hyperphysics-faraday', 'faraday-1832', 'faraday-1852', 'utexas-fitzpatrick-faraday',
+      'utexas-fitzpatrick-induction', 'alkhalili-2015-faraday-induction'],
     keywords: ['generator', 'dynamo', 'transformer', 'flux', 'Lenz'],
   },
 
@@ -980,8 +999,8 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Shine light on a metal and electrons can be knocked out. Surprisingly, dim blue or ultraviolet light can do it while bright red light cannot.',
-          'The explanation is that light arrives in tiny packets of energy called photons. Each electron absorbs one photon, and a red photon simply does not carry enough energy. Solar panels and camera sensors rely on light being absorbed photon by photon.',
+          'Shine light on a metal and electrons can be knocked out. Surprisingly, dim violet light can do it while bright red light cannot.',
+          'The explanation is that light arrives in tiny packets of energy called photons. Each photon gives all of its energy to an electron, and a red photon does not carry enough. Digital camera detectors rely on individual photons freeing electrons.',
         ],
       },
       intermediate: {
@@ -992,8 +1011,8 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'K_max = hf − φ. K_max is measured with the stopping voltage V_s, where eV_s = K_max; plotting V_s against f gives a straight line of slope h/e.',
-          'Light shows wave behaviour (interference) and particle behaviour (photon counting); quantum mechanics describes both with one theory. Validity: this simple model ignores multi-photon absorption at very high intensities.',
+          'K_max = hf − φ. K_max is measured with the stopping voltage V_s, where eV_s = K_max; plotting K_max against f gives a straight line of slope h.',
+          'Light shows both wave-like and particle-like properties; which one is seen depends on how the instrument senses it.',
         ],
       },
     },
@@ -1002,19 +1021,20 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'K_max', meaning: 'maximum kinetic energy of emitted electrons', unit: 'J' },
         { symbol: 'h', meaning: 'Planck constant', unit: 'J·s' },
         { symbol: 'f', meaning: 'light frequency', unit: 'Hz' },
-        { symbol: 'φ', meaning: 'work function of the surface', unit: 'J' }], validity: 'One photon per electron (ordinary intensities).' },
+        { symbol: 'φ', meaning: 'work function of the surface', unit: 'J' }], validity: 'Each photon gives all its energy to one electron.' },
       { expr: 'e · V_s = K_max', name: 'Stopping voltage', variables: [
         { symbol: 'e', meaning: 'elementary charge', unit: 'C' }, { symbol: 'V_s', meaning: 'stopping voltage', unit: 'V' }] },
     ],
     misconceptions: [
-      { claim: 'Brighter light gives the electrons more energy.', correction: 'Brightness changes the number of electrons; frequency sets their maximum energy.' },
+      { claim: 'Brighter light gives the electrons more energy.', correction: 'Brightness changes the number of electrons; frequency and the surface material set their maximum energy.' },
     ],
     prerequisites: ['electromagnetic-spectrum'],
     related: ['atomic-energy-levels', 'blackbody-radiation', 'heisenberg-uncertainty-principle'],
     simulations: [],
     views: [{ label: 'Semiconductors', route: '#/engineering/semiconductors' }, { label: 'Quantum laboratory', route: '#/atomic/quantum' }],
     terms: ['photon', 'work-function'],
-    sources: ['hyperphysics-photoelectric', 'codata-2018'],
+    sources: ['hyperphysics-photoelectric', 'hyperphysics-photoelectric-observations', 'physics-info-photoelectric',
+      'nasa-ems-anatomy', 'nist-codata-e'],
     keywords: ['Einstein', 'quantum', 'threshold frequency', 'solar cell'],
   },
   {
@@ -1033,14 +1053,14 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'Momentum is mass times velocity. For an electron confined inside an atom, the uncertainty in momentum is large, which is why electrons cannot sit still at the nucleus and atoms have a size.',
+          'Momentum is mass times velocity. A confined particle, such as an electron in an atom, can never rest at the bottom of its potential, since then both its position and momentum would be fixed.',
           'A similar relation links energy and time: short-lived states have a spread of energies, which broadens spectral lines.',
         ],
       },
       advanced: {
         body: [
           'Δx·Δp ≥ ħ/2, where Δ denotes the standard deviation of repeated measurements on identically prepared systems. It follows from the non-commutation [x, p] = iħ.',
-          'Validity: exact within quantum mechanics. The energy–time relation is of a different character, because time is not an operator; it is usually stated for lifetimes and line widths.',
+          'The energy–time relation is of a different character, because time is not an operator; it is usually stated for lifetimes and line widths.',
         ],
       },
     },
@@ -1051,15 +1071,16 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'ħ', meaning: 'reduced Planck constant h/2π', unit: 'J·s' }] },
     ],
     misconceptions: [
-      { claim: 'The uncertainty comes from the measurement disturbing the particle.', correction: 'Disturbance happens, but the principle is more basic: a quantum state does not have sharp values of both quantities at once.' },
+      { claim: 'The uncertainty comes from the measurement disturbing the particle.', correction: 'The principle is more basic than disturbance: position and momentum cannot both be fixed at the same time.' },
     ],
-    openQuestions: ['How to interpret the quantum state (what “really” happens in a measurement) remains debated; the predictions themselves are not in dispute.'],
+    openQuestions: [],
     prerequisites: ['photoelectric-effect'],
     related: ['particle-in-a-box', 'quantum-tunnelling'],
     simulations: ['quantum-wells'],
     views: [{ label: 'Quantum laboratory', route: '#/atomic/quantum' }],
     terms: ['wavefunction'],
-    sources: ['hyperphysics-uncertainty'],
+    sources: ['hyperphysics-uncertainty', 'lancaster-phys223-waves-particles', 'lancaster-phys223-uncertainty',
+      'lancaster-phys223-measurement', 'hyperphysics-momentum'],
     keywords: ['Heisenberg', 'quantum', 'momentum', 'position', 'wave packet'],
   },
   {
@@ -1073,19 +1094,19 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'In quantum physics, particles such as electrons behave like waves. Trap one in a tiny box and its wave must fit neatly between the walls, like a guitar string that can only vibrate at certain notes.',
-          'So the trapped particle can only have certain energies — its energy is quantised (comes in steps). This is why atoms give out light of particular colours.',
+          'So the trapped particle can only have certain energies — its energy is quantised (comes in steps). The wave nature of electrons is also why atoms have discrete energy levels.',
         ],
       },
       intermediate: {
         body: [
           'Allowed waves have a whole number n of half-wavelengths across the box. Shorter wavelengths mean higher momentum (de Broglie: λ = h/p), so energy rises as n².',
-          'The lowest energy is not zero: a confined particle always jiggles (zero-point energy). Smaller boxes give bigger gaps between levels — used in quantum-dot displays, where dot size sets the colour.',
+          'The lowest energy is not zero: a confined particle always jiggles (zero-point energy). Smaller boxes give bigger gaps between levels — which is why smaller quantum dots glow at shorter wavelengths.',
         ],
       },
       advanced: {
         body: [
-          'Solving the time-independent Schrödinger equation with ψ = 0 at the walls gives Eₙ = n²h²/(8mL²), n = 1, 2, 3 … with ψₙ = √(2/L) sin(nπx/L).',
-          'Validity: idealised infinitely high walls; real (finite) wells have a finite number of bound states and waves that leak into the walls (see tunnelling).',
+          'Solving the time-independent Schrödinger equation with ψ = 0 at the walls allows only kₙ = nπ/L (n a positive integer), giving Eₙ = n²h²/(8mL²).',
+          'Validity: idealised infinitely high walls; in real (finite) wells the wave leaks into the walls and the levels are lower (see tunnelling).',
         ],
       },
     },
@@ -1093,19 +1114,21 @@ export const CONCEPTS: Concept[] = [
       { expr: 'Eₙ = n² · h² / (8 m L²)', name: 'Infinite square well levels', variables: [
         { symbol: 'Eₙ', meaning: 'energy of level n', unit: 'J' }, { symbol: 'n', meaning: 'quantum number 1, 2, 3 …', unit: '1' },
         { symbol: 'h', meaning: 'Planck constant', unit: 'J·s' }, { symbol: 'm', meaning: 'particle mass', unit: 'kg' }, { symbol: 'L', meaning: 'box width', unit: 'm' }],
-        validity: 'Infinitely high walls, one dimension, non-relativistic.' },
+        validity: 'Infinitely high walls, one dimension.' },
       { expr: 'λ = h / p', name: 'de Broglie wavelength', variables: [{ symbol: 'p', meaning: 'momentum', unit: 'kg·m/s' }] },
     ],
-    analogy: { text: 'A guitar string fixed at both ends can only play its fundamental note and the harmonics.', limits: 'The string’s wave is a physical displacement; the quantum wavefunction is a probability amplitude, and its square gives where the particle is likely to be found.' },
+    analogy: { text: 'A guitar string fixed at both ends can only play its fundamental note and the harmonics.', limits: 'The string’s wave is a physical displacement; for the quantum wave function, |ψ|² gives the probability density of finding the particle.' },
     misconceptions: [
-      { claim: 'The particle bounces back and forth inside the box like a ball.', correction: 'In a stationary state the probability distribution does not move; the particle has no definite path.' },
+      { claim: 'The particle bounces back and forth inside the box like a ball.', correction: 'The particle has no definite position: measurements find it at random places, with probability density |ψ|².' },
     ],
     prerequisites: ['wave-speed-frequency-wavelength', 'heisenberg-uncertainty-principle'],
     related: ['quantum-tunnelling', 'atomic-energy-levels'],
     simulations: ['quantum-wells'],
     views: [{ label: 'Quantum laboratory', route: '#/atomic/quantum' }],
     terms: ['wavefunction', 'quantisation'],
-    sources: ['mott-1930', 'schrodinger-1928', 'debroglie-1930'],
+    sources: ['mott-1930', 'schrodinger-1928', 'debroglie-1930', 'lancaster-phys223-square-well',
+      'lancaster-phys223-schrodinger', 'lancaster-phys223-waves-particles', 'lancaster-phys223-uncertainty',
+      'hyperphysics-particle-in-box', 'hyperphysics-debroglie', 'hyperphysics-momentum', 'cu-boulder-quantum-dots'],
     keywords: ['Schrödinger', 'quantum dot', 'energy levels', 'zero-point'],
   },
   {
@@ -1119,7 +1142,7 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'A ball rolled at a hill too high for it always rolls back. A quantum particle, such as an electron, sometimes appears on the other side instead — it “tunnels” through.',
-          'This is not common sense, but it is real and useful: it explains how some radioactive nuclei emit alpha particles, and it is how scanning tunnelling microscopes see individual atoms.',
+          'This is not common sense, but it is real: it explains how some radioactive nuclei emit alpha particles.',
         ],
       },
       intermediate: {
@@ -1142,17 +1165,19 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'm', meaning: 'particle mass', unit: 'kg' }, { symbol: 'ħ', meaning: 'reduced Planck constant', unit: 'J·s' }],
         validity: 'One dimension, E < V₀, κa ≫ 1.' },
     ],
-    analogy: { text: 'Gurney and Condon compared it to a ball slipping through a mountain rather than over it.', limits: 'Nothing digs a hole; the particle is never “caught” inside the barrier with negative kinetic energy in any measurable way.' },
+    analogy: { text: 'Gurney and Condon said the tunnelling alpha particle “slips away almost unnoticed”.', limits: 'A figure of speech from the original paper, not a mechanism.' },
     misconceptions: [
       { claim: 'Tunnelling lets particles gain energy for free.', correction: 'Energy is conserved; the particle leaves the barrier with the same energy it came in with.' },
     ],
-    history: [{ text: 'Gurney and Condon proposed in 1928 that alpha decay happens by tunnelling.', source: 'gurney-condon-1928' }],
+    history: [{ text: 'Gurney and Condon proposed in 1928 that alpha decay happens by tunnelling.', source: 'nature-gurney-condon-1928-page' }],
     prerequisites: ['particle-in-a-box'],
     related: ['radioactive-decay-and-half-life'],
     simulations: ['quantum-wells'],
     views: [{ label: 'Quantum laboratory', route: '#/atomic/quantum' }],
     terms: ['wavefunction'],
-    sources: ['condon-morse-1929', 'gurney-condon-1928'],
+    sources: ['condon-morse-1929', 'gurney-condon-1928', 'lancaster-phys223-tunnelling', 'hyperphysics-barrier-penetration',
+      'hyperphysics-alpha-tunneling', 'nature-gurney-condon-1928-page', 'lancaster-phys223-schrodinger',
+      'lancaster-phys223-waves-particles'],
     keywords: ['barrier', 'alpha decay', 'STM', 'scanning tunnelling microscope'],
   },
   {
@@ -1172,28 +1197,28 @@ export const CONCEPTS: Concept[] = [
       intermediate: {
         body: [
           'Each nucleus has the same chance per second of decaying (the decay constant λ), regardless of its age. That is why the number remaining falls exponentially: after one half-life ½ remain, after two ¼, after three ⅛.',
-          'Main decay types: alpha (a helium-4 nucleus), beta (an electron or positron) and gamma (a high-energy photon, often following alpha or beta).',
-          'For example, plutonium-238, used to power deep-space probes, has a half-life of 87.7 years.',
+          'Main decay types: alpha (a helium nucleus), beta (an electron) and gamma (an electromagnetic ray).',
+          'For example, plutonium-238, used to power space missions, has a half-life of about 88 years.',
         ],
       },
       advanced: {
         body: [
           'N(t) = N₀e^(−λt); mean lifetime τ = 1/λ; half-life t½ = ln 2/λ ≈ 0.693τ. Activity A = λN (becquerels).',
-          'For small samples the number decaying in a fixed interval follows a binomial (≈ Poisson) distribution, so counts fluctuate by about √N; the smooth exponential is the average.',
-          'Validity: decay constants are essentially independent of temperature, pressure and chemistry (tiny exceptions exist for electron capture in some ions). Measured by counting decays (Geiger–Müller, scintillation detectors) or, for very long half-lives, by measuring activity and the number of atoms.',
+          'Decay is made of discrete random events; only because their number is so large can it be treated as a smooth exponential.',
+          'Validity: half-lives are independent of temperature, pressure and chemistry; only direct nuclear interactions with outside particles change them. Measured by counting decays, for example with Geiger counters, which give a pulse for each ionizing event.',
         ],
       },
     },
     equations: [
       { expr: 'N(t) = N₀ · e^(−λ t)', name: 'Exponential decay', variables: [
         { symbol: 'N(t)', meaning: 'nuclei remaining at time t', unit: '1' }, { symbol: 'N₀', meaning: 'initial number', unit: '1' },
-        { symbol: 'λ', meaning: 'decay constant (probability per unit time)', unit: 's⁻¹' }, { symbol: 't', meaning: 'time', unit: 's' }],
-        validity: 'Large N (the expected value); single isotope without in-growth.' },
+        { symbol: 'λ', meaning: 'decay constant', unit: 's⁻¹' }, { symbol: 't', meaning: 'time', unit: 's' }],
+        validity: 'Large N (many decays, treated as a continuum).' },
       { expr: 't½ = ln 2 / λ = 0.693 τ', name: 'Half-life', variables: [
         { symbol: 't½', meaning: 'half-life', unit: 's' }, { symbol: 'τ', meaning: 'mean lifetime 1/λ', unit: 's' }] },
       { expr: 'A = λ · N', name: 'Activity', variables: [{ symbol: 'A', meaning: 'decays per second', unit: 'Bq' }] },
     ],
-    analogy: { text: 'Popcorn in a pan, or a crowd each flipping a coin every minute and leaving on heads.', limits: 'Popcorn pops more as it heats; nuclei have a fixed chance per unit time that does not depend on age or surroundings.' },
+    analogy: { text: 'Popcorn in a pan, or a crowd each flipping a coin every minute and leaving on heads.', limits: 'Popcorn pops more as it heats; a nucleus is almost totally unaffected by its surroundings.' },
     misconceptions: [
       { claim: 'After two half-lives the material is all gone.', correction: 'After two half-lives a quarter remains; the amount halves again in each half-life.' },
       { claim: 'An old nucleus is “due” to decay.', correction: 'The decay probability per second is the same for every nucleus of a kind, whatever its age.' },
@@ -1203,7 +1228,9 @@ export const CONCEPTS: Concept[] = [
     simulations: ['radioactive-decay'],
     views: [{ label: 'Nuclei', route: '#/atomic/nuclei' }],
     terms: ['half-life', 'decay-constant', 'isotope'],
-    sources: ['hyperphysics-half-life', 'nubase2020', 'doe-std-1128'],
+    sources: ['hyperphysics-half-life', 'nubase2020', 'doe-std-1128', 'hyperphysics-half-life-basics',
+      'hyperphysics-radioactivity', 'hyperphysics-radiation-risk', 'hyperphysics-geiger', 'nasa-rps-faq',
+      'nature-gurney-condon-1928-page'],
     keywords: ['alpha', 'beta', 'gamma', 'becquerel', 'Geiger', 'carbon dating', 'nuclide'],
   },
   {
@@ -1217,19 +1244,19 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Einstein’s special relativity starts from one surprising fact: everyone measures the same speed for light, however fast they are moving.',
-          'A consequence is that a moving clock runs slow compared with yours — time dilation. At everyday speeds the effect is tiny, but precise atomic clocks carried on fast aircraft and satellites detect it.',
+          'A consequence is that a moving clock runs slow compared with yours — time dilation. At everyday speeds the effect is tiny, but atomic clocks flown around the world on airliners detect it.',
         ],
       },
       intermediate: {
         body: [
           'The two postulates: the laws of physics are the same in every inertial frame, and the speed of light in vacuum is the same for all observers. Together they force time and space measurements to depend on relative motion.',
-          'Effects grow with speed: time dilation, length contraction along the direction of motion, and the relativity of simultaneity. Nothing with mass can reach light speed.',
+          'Consequences include time dilation, the relativity of simultaneity and length contraction along the motion, which grows with speed. Nothing with mass can reach light speed.',
         ],
       },
       advanced: {
         body: [
           'A clock moving at speed v records proper time τ = t√(1 − v²/c²) = t/γ. Momentum becomes p = γmv and energy E = γmc², reducing to E = mc² at rest.',
-          'Validity: inertial frames without significant gravity; general relativity adds gravitational time dilation. Tested with particle lifetimes in accelerators, atomic clocks flown on aircraft and satellites.',
+          'Validity: inertial frames without significant gravity; general relativity adds gravitational time dilation. Tested with fast muons, which survive long enough to reach the ground, and with atomic clocks flown on aircraft.',
         ],
       },
     },
@@ -1238,18 +1265,20 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'τ', meaning: 'time on the moving clock (proper time)', unit: 's' },
         { symbol: 't', meaning: 'time in the observer’s frame', unit: 's' },
         { symbol: 'v', meaning: 'relative speed', unit: 'm/s' }, { symbol: 'c', meaning: 'speed of light', unit: 'm/s' },
-        { symbol: 'γ', meaning: 'Lorentz factor 1/√(1 − v²/c²)', unit: '1' }], validity: 'Inertial frames, flat spacetime.' },
+        { symbol: 'γ', meaning: 'Lorentz factor 1/√(1 − v²/c²)', unit: '1' }], validity: 'Inertial frames; gravity adds its own time dilation.' },
       { expr: 'E = γ · m · c²', name: 'Total energy', variables: [{ symbol: 'm', meaning: 'rest mass', unit: 'kg' }, { symbol: 'E', meaning: 'total energy', unit: 'J' }] },
     ],
     misconceptions: [
-      { claim: 'Time dilation is just an illusion of signal delay.', correction: 'It remains after correcting for light travel time, and moving clocks really do record less elapsed time.' },
+      { claim: 'Time dilation is just an illusion of signal delay.', correction: 'Moving clocks really do record less elapsed time: a clock carried from A to B lags behind one that stayed at B.' },
     ],
     prerequisites: ['electromagnetic-spectrum'],
     related: ['universal-gravitation'],
     simulations: [],
     views: [{ label: 'Relativity', route: '#/cosmic/relativity' }, { label: 'Tests of general relativity', route: '#/cosmic/grtests' }],
     terms: ['lorentz-factor'],
-    sources: ['einstein-1905', 'einstein-1916', 'codata-2018'],
+    sources: ['einstein-1905', 'einstein-1916', 'physics-info-space-time', 'physics-info-mass-energy',
+      'hyperphysics-time-dilation', 'hyperphysics-hafele-keating', 'hyperphysics-muon-experiment',
+      'hyperphysics-relativistic-energy', 'nasa-glossary'],
     keywords: ['Einstein', 'E = mc²', 'length contraction', 'spacetime'],
   },
 ];
