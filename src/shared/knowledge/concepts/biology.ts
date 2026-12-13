@@ -100,6 +100,11 @@ export const CONCEPTS: Concept[] = [
         'The nucleus holds chromosomes and its nucleolus assembles ribosomal subunits. Rough ER (studded with ribosomes) makes proteins destined for membranes or export; the Golgi modifies and sorts them into vesicles. Smooth ER makes lipids. Peroxisomes break down fatty acids and neutralise hydrogen peroxide. Lysosomes digest macromolecules and worn-out organelles.',
         'Mitochondria have a folded inner membrane (cristae) where aerobic respiration makes most ATP. Plant cells add chloroplasts, a cellulose wall and a central vacuole, and generally lack centrosomes and lysosomes.',
       ] },
+      advanced: { body: [
+        'Traffic between compartments is controlled. The nuclear envelope is two membranes whose lumen is continuous with that of the ER, so the “rooms” are not fully separate. Thousands of nuclear pore complexes, built from proteins called nucleoporins, perforate it. Transport through them needs energy and cargo-specific carriers: proteins bound for the nucleus carry a nuclear localization sequence, and molecules leaving carry a nuclear export sequence.',
+        'Free ribosomes make proteins used in the cytosol. Ribosomes on the rough ER make proteins for secretion, the plasma membrane and lysosomes, pushing them into the ER as they are made. There the proteins are extensively glycosylated (mainly N-linked) before processing in the Golgi. The smooth ER lacks ribosomes; its major job is making lipids, including steroids.',
+        'Ribosomes, about 20 nm across, can be resolved only with an electron microscope. They are classed by how fast they sediment in an ultracentrifuge, by their S value (sedimentation coefficient): 80S in the eukaryotic cytosol (60S + 40S subunits), 70S in bacteria and 55S in mitochondria. S values are not additive, which is why the subunits do not sum to the whole. Electron micrographs also show chromatin as nucleosome “beads on a string”, and chromosome-specific fluorescent stains show each chromosome occupying its own territory in the nucleus.',
+      ] },
     },
     analogy: { text: 'Organelles are departments of a factory: archive (nucleus), assembly lines (ribosomes, ER), shipping (Golgi), power plant (mitochondria), recycling (lysosomes).', limits: 'Organelles constantly exchange membrane and material, change number and shape, and are not fixed rooms; there is no central manager.' },
     misconceptions: [
@@ -110,7 +115,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [V.cells],
     terms: ['organelle', 'cell-nucleus', 'mitochondrion', 'chloroplast', 'ribosome'],
-    sources: ['seer-cell-structure', 'nigms-biobeat-organelles-2021', 'nhgri-glossary', 'nigms-glossary'],
+    sources: ['seer-cell-structure', 'nigms-biobeat-organelles-2021', 'nhgri-glossary', 'nigms-glossary', 'kimball-bio-nucleus', 'kimball-bio-ribosomes', 'kimball-bio-endoplasmic-reticulum'],
     keywords: ['golgi', 'endoplasmic reticulum', 'lysosome', 'vacuole', 'peroxisome', 'cell wall'],
   },
   {
@@ -192,6 +197,11 @@ export const CONCEPTS: Concept[] = [
         'The fluid mosaic model describes the membrane as phospholipids, cholesterol, proteins and carbohydrates behaving as a fluid. Phospholipids are amphiphilic: hydrophilic heads face the water inside and outside the cell, hydrophobic tails face each other.',
         'Integral proteins span or sit within the bilayer; peripheral proteins attach to its surfaces. Cholesterol buffers fluidity across temperatures. Glycoproteins and glycolipids form an outer sugar coat (glycocalyx) used in cell recognition.',
       ] },
+      advanced: { body: [
+        'Membrane lipids are mainly phospholipids, such as phosphatidyl ethanolamine, with substantial cholesterol tucked among the tails. A transmembrane protein’s chain crosses the bilayer once or several times; G-protein-coupled receptors, such as many peptide-hormone and odour receptors, cross it seven times. The segment inside the bilayer is mostly hydrophobic amino acids, usually coiled into an α-helix so that the polar C=O and N–H groups of the peptide bonds bond to each other instead of facing the oily core. Parts outside the bilayer are hydrophilic, and outward-facing parts are usually glycoproteins. Peripheral proteins attach noncovalently to the exposed parts of integral proteins.',
+        '“Fluid” is a simplification. Some membrane proteins drift freely, but others are tethered to the cytoskeleton (for example actin filaments) on the inner face or to extracellular matrix such as collagen on the outer face, and integral proteins cannot pass the tight junctions between epithelial cells.',
+        'The bare bilayer lets water and a few small uncharged molecules such as O₂ and CO₂ through, but not ions such as Na⁺, K⁺ and Ca²⁺, or glucose; selective channel proteins provide their paths. The patch-clamp technique presses a pipette with an opening of about 0.5 µm against the membrane and measures the current through a single channel, showing that each channel is either fully open or fully closed; Erwin Neher and Bert Sakmann received the 1991 Nobel Prize for it.',
+      ] },
     },
     misconceptions: [
       { claim: 'The membrane is a rigid wall.', correction: 'It is a fluid layer; plants and bacteria have a separate rigid cell wall outside it.' },
@@ -201,7 +211,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [V.bilayer, V.membranes],
     terms: ['phospholipid-bilayer', 'fluid-mosaic-model'],
-    sources: ['nhgri-gg-cell-membrane', 'nigms-biobeat-membranes-2021'],
+    sources: ['nhgri-gg-cell-membrane', 'nigms-biobeat-membranes-2021', 'kimball-bio-cell-membranes', 'kimball-bio-membrane-transport'],
     keywords: ['phospholipid', 'cholesterol', 'glycocalyx', 'integral protein'],
   },
   {
@@ -461,7 +471,23 @@ export const CONCEPTS: Concept[] = [
         'Glycolysis needs NAD⁺. Without oxygen the electron transport chain cannot reoxidise NADH, so fermentation uses an organic molecule as the electron acceptor. Lactic acid fermentation reduces pyruvate to lactate (skeletal muscle under low O₂, red blood cells, yogurt bacteria). Alcohol fermentation removes CO₂ from pyruvate to give acetaldehyde, then reduces it to ethanol (yeast).',
         'Anaerobic respiration is different: it keeps an electron transport chain but uses an inorganic final acceptor — sulfate-reducing bacteria make hydrogen sulfide; methanogens reduce CO₂ to methane.',
       ] },
+      advanced: { body: [
+        'The bookkeeping shows why fermentation works. Glycolysis turns one glucose into two pyruvic acid and reduces two NAD⁺ to NADH, capturing two ATP. Both lactic acid fermentation (red blood cells, active muscle) and alcoholic fermentation (yeast) then use that NADH to reduce pyruvic acid, so NAD⁺ reappears on the product side of each equation, ready to be used by glycolysis again.',
+        'Limits: fermentation is energetically wasteful. About 95 % of glucose’s free energy is still in the ethanol, and much remains in lactic acid, whereas complete oxidation of pyruvic acid in mitochondria puts about 40 % of glucose’s energy into ATP. The equations below are written per pyruvic acid, in the acid form the source uses.',
+        'The products are what we observe: carbon dioxide bubbles and alcohol in beer and champagne, and lactic acid from overworked muscle that is carried into the blood, where it can lower blood pH.',
+      ] },
     },
+    equations: [
+      { expr: 'C₆H₁₂O₆ + 2 NAD⁺ → 2 C₃H₄O₃ + 2 NADH + 2 H⁺', name: 'Glycolysis (carbon and electron balance)',
+        variables: [{ symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'NAD⁺', meaning: 'oxidised nicotinamide adenine dinucleotide (electron carrier)' }, { symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'reduced nicotinamide adenine dinucleotide' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }],
+        validity: 'Net reaction; the ATP and ADP of glycolysis (two ATP captured per glucose) are not written in.' },
+      { expr: 'C₃H₄O₃ + NADH + H⁺ → C₃H₆O₃ + NAD⁺', name: 'Lactic acid fermentation',
+        variables: [{ symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'reduced nicotinamide adenine dinucleotide' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }, { symbol: 'C₃H₆O₃', meaning: 'lactic acid' }, { symbol: 'NAD⁺', meaning: 'oxidised nicotinamide adenine dinucleotide' }],
+        validity: 'Per pyruvic acid; regenerates the NAD⁺ used in glycolysis.' },
+      { expr: 'C₃H₄O₃ + NADH + H⁺ → CO₂ + C₂H₅OH + NAD⁺', name: 'Alcoholic fermentation',
+        variables: [{ symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'reduced nicotinamide adenine dinucleotide' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }, { symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'C₂H₅OH', meaning: 'ethanol' }, { symbol: 'NAD⁺', meaning: 'oxidised nicotinamide adenine dinucleotide' }],
+        validity: 'Per pyruvic acid; net of the decarboxylation and reduction steps.' },
+    ],
     misconceptions: [
       { claim: 'Fermentation and anaerobic respiration are the same thing.', correction: 'Fermentation has no electron transport chain; anaerobic respiration does, with a non-oxygen final acceptor.' },
     ],
@@ -470,7 +496,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [V.microbes],
     terms: ['nadh'],
-    sources: ['berg-biochemistry-2019'],
+    sources: ['berg-biochemistry-2019', 'kimball-bio-glycolysis'],
     keywords: ['yeast', 'lactate', 'ethanol', 'methanogen'],
   },
   {
@@ -490,11 +516,22 @@ export const CONCEPTS: Concept[] = [
         'Light-dependent reactions (thylakoid membranes): chlorophyll absorbs light; water is split and O₂ released; energy is stored in carrier molecules (ATP and NADPH).',
         'Calvin cycle (stroma): the carriers’ energy is used to fix CO₂ into sugar. It does not use light directly, though some of its enzymes are light-activated.',
       ] },
+      advanced: { body: [
+        'Light reactions (thylakoid membrane): antenna pigments pass absorbed energy to the reaction-centre chlorophylls P680 in photosystem II and P700 in photosystem I. Each photon absorbed removes one electron from P680, which can then take an electron from water; four such events release one O₂ and four H⁺ from two water molecules. The electrons pass through plastoquinone to the cytochrome b6/f complex, which pumps H⁺ into the thylakoid interior, then through plastocyanin to P700 and on through ferredoxin to reduce NADP⁺ to NADPH (the “Z-scheme”). The protons can leave only through ATP synthase, which uses their flow to make ATP (chemiosmosis).',
+        'Calvin cycle (stroma): the enzyme RuBisCO adds CO₂ to ribulose bisphosphate. The six-carbon product splits into two molecules of 3-phosphoglyceric acid (PGA), which ATP phosphorylates and NADPH reduces to phosphoglyceraldehyde (PGAL), the starting material for glucose and fructose. Each CO₂ fixed needs 2 NADPH and 3 ATP. Linear electron flow appears to pump slightly too few protons for that much ATP; cyclic photophosphorylation, in which electrons from photosystem I return through cytochrome b6/f, is the proposed way the shortfall is made up, so this part of the accounting is a model rather than a settled tally.',
+        'How it was worked out: Melvin Calvin’s group gave the green alga Scenedesmus radioactive ¹⁴CO₂ for different lengths of time, separated the cell extracts by paper chromatography and found the labelled compounds by autoradiography. After 10 seconds most of the label was in 3-phosphoglyceric acid, and ¹⁴C reached glucose within 30 seconds.',
+      ] },
     },
     equations: [
       { expr: '6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂', name: 'Net equation of oxygenic photosynthesis',
         variables: [{ symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'H₂O', meaning: 'water' }, { symbol: 'C₆H₁₂O₆', meaning: 'a hexose sugar' }, { symbol: 'O₂', meaning: 'oxygen' }],
         validity: 'Net stoichiometry; the O₂ released comes from water, not from CO₂.' },
+      { expr: '6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 H₂O + 6 O₂', name: 'Overall equation with water on both sides',
+        variables: [{ symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'H₂O', meaning: 'water' }, { symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'O₂', meaning: 'oxygen' }],
+        validity: 'Same net change as the six-water form; writing 12 H₂O in and 6 H₂O out leaves enough water to supply all six O₂ by water splitting (2 H₂O per O₂).' },
+      { expr: '2 H₂O → 4 e⁻ + 4 H⁺ + O₂', name: 'Water splitting at photosystem II',
+        variables: [{ symbol: 'H₂O', meaning: 'water' }, { symbol: 'e⁻', meaning: 'electron' }, { symbol: 'H⁺', meaning: 'hydrogen ion (proton)' }, { symbol: 'O₂', meaning: 'oxygen' }],
+        validity: 'Needs four photon-driven oxidations of P680 per O₂ released.' },
     ],
     misconceptions: [
       { claim: 'Plants get their mass from the soil.', correction: 'Most of a plant’s dry mass is carbon fixed from atmospheric CO₂; soil supplies water and minerals.' },
@@ -505,7 +542,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [V.photosynthesis],
     terms: ['chloroplast', 'calvin-cycle'],
-    sources: ['berg-biochemistry-2019', 'nasa-carbon-cycle-2011', 'nigms-glossary'],
+    sources: ['berg-biochemistry-2019', 'nasa-carbon-cycle-2011', 'nigms-glossary', 'kimball-bio-light-reactions', 'kimball-bio-calvin-cycle'],
     keywords: ['chlorophyll', 'thylakoid', 'stroma', 'NADPH'],
   },
 
@@ -662,17 +699,25 @@ export const CONCEPTS: Concept[] = [
         'Two defining properties: self-renewal (a division can give two stem cells, one stem and one specialised cell, or two specialised cells) and differentiation. Potency is the range of cell types a stem cell can form.',
         'Embryonic stem cells (from the inner cell mass of early embryos) are pluripotent: they can form all adult cell types. Adult (tissue) stem cells generally form the cell types of their own tissue. Induced pluripotent stem cells (iPSCs) are adult cells reprogrammed to pluripotency by forcing expression of pluripotency genes. Differentiation is triggered by signals from neighbouring cells, direct contact and molecules in the environment.',
       ] },
+      advanced: { body: [
+        'Potency is graded. In mammals only the fertilised egg and roughly the first four cells produced by cleavage are totipotent: they can form any adult cell type and also the extraembryonic membranes such as the placenta. Because they do not renew themselves, “totipotent stem cell” is a misnomer. Pluripotent stem cells can form any cell of the body but probably not the placenta, which comes from the trophoblast; multipotent stem cells, such as those in bone marrow that make only blood cells, form a few types.',
+        'Reprogramming: in 2007 extra copies of four genes (c-Myc, Sox2, Oct3/4 and Klf4) turned adult mouse fibroblasts into cells resembling embryonic stem cells. The same year human cells were reprogrammed with those four genes by the Yamanaka lab, and with SOX2, OCT4, NANOG and LIN28 by the Thomson lab. The copy is imperfect: human iPSCs carry mutations and epigenetic differences, such as in DNA methylation, that embryonic stem cells lack, and some of those mutations are also found in cancer cells.',
+        'Pluripotency is tested by what the cells can build. Mouse and rat embryonic stem cells injected into a blastocyst form chimeric adults and can enter the germ line, and injected into immunodeficient (SCID) mice they form teratomas, tumours containing tissues from all three germ layers.',
+      ] },
     },
     misconceptions: [
       { claim: 'Differentiated cells have lost the genes they do not use.', correction: 'Most specialised cells keep the full genome; they differ in which genes are expressed — which is why reprogramming to iPSCs is possible.' },
     ],
-    openQuestions: ['Safe and reliable use of stem cells and iPSCs in therapy is still under active research.'],
+    openQuestions: [
+      'Safe and reliable use of stem cells and iPSCs in therapy is still under active research.',
+      'What decides whether a stem-cell division gives two stem cells or one stem cell and one daughter that differentiates is not yet known.',
+    ],
     prerequisites: ['cell-cycle', 'gene-expression-central-dogma'],
     related: ['mitosis', 'cell-cycle-control'],
     simulations: [],
     views: [V.body],
     terms: ['stem-cell'],
-    sources: ['nih-stem-cell-basics'],
+    sources: ['nih-stem-cell-basics', 'kimball-bio-stem-cells'],
   },
 
   // ═══════════════════════════ DNA, GENES ═══════════════════════════
@@ -762,6 +807,11 @@ export const CONCEPTS: Concept[] = [
         'There are 64 codons: 61 specify amino acids and 3 are stop codons; AUG is the start codon and also codes for methionine. The code is degenerate (most amino acids have several codons, often differing only in the third base), which softens the effect of many point mutations.',
         'The code is nearly universal: almost all species use the same table, with a few minor exceptions catalogued by NCBI. This shared code is strong evidence for a common origin of life.',
       ] },
+      advanced: { body: [
+        'Transcription: transcription factors bind promoter sites, usually on the 5′ side of a gene, and recruit RNA polymerase, which reads the template strand 3′→5′ and builds RNA 5′→3′ from ribonucleoside triphosphates, putting U opposite A. Eukaryotes use three polymerases: Pol I for the 28S, 18S and 5.8S rRNA precursor, Pol II for protein-coding genes (mRNA) and snRNAs, and Pol III for 5S rRNA and all tRNAs. Pre-mRNA gets a modified-guanine cap at its 5′ end and a poly(A) tail, and spliceosomes cut out introns and join exons. About 92–94 % of human genes give alternatively spliced pre-mRNAs, so one gene can yield several proteins.',
+        'Translation: each amino acid is attached to its own tRNA by one of 20 aminoacyl-tRNA synthetases, and the tRNA’s three-base anticodon pairs, antiparallel, with an mRNA codon; non-standard “wobble” pairing at the third position lets one tRNA read more than one synonymous codon. The small ribosomal subunit scans from the 5′ end to AUG, the initiator tRNA (methionine in eukaryotes, fMet in bacteria) sits in the P site, and each new aminoacyl-tRNA enters the A site with an elongation factor and GTP. No tRNA reads a stop codon; release factors recognise it instead. Many ribosomes read one mRNA at once, forming a polysome.',
+        '“DNA → RNA → protein” is a simplification: non-coding RNAs such as rRNA, tRNA, microRNAs and long non-coding RNAs are never translated, and are estimated to make up about three-quarters of nuclear transcription. Which genes a tissue is expressing can be read from its mRNA: reverse transcriptase copies the mRNA into intron-free complementary DNA (cDNA), and short sequences from its ends, expressed sequence tags (ESTs), are matched to the genome.',
+      ] },
     },
     misconceptions: [
       { claim: 'Each gene codes for a trait directly.', correction: 'Genes code for RNA and proteins; traits arise from how many gene products interact with each other and the environment.' },
@@ -771,7 +821,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [V.code, V.proteins],
     terms: ['codon', 'transcription-dna-rna', 'mrna-translation', 'ribosome'],
-    sources: ['nhgri-gg-genetic-code', 'ncbi-genetic-codes', 'nhgri-glossary'],
+    sources: ['nhgri-gg-genetic-code', 'ncbi-genetic-codes', 'nhgri-glossary', 'kimball-bio-transcription', 'kimball-bio-translation', 'kimball-bio-ests'],
     keywords: ['mRNA', 'tRNA', 'codon', 'anticodon', 'start codon', 'stop codon', 'AUG'],
   },
 
@@ -791,7 +841,17 @@ export const CONCEPTS: Concept[] = [
         'Law of segregation: the two copies of a gene separate into different gametes with equal probability, so a cross of two heterozygotes is predicted to give dominant and recessive phenotypes in a 3:1 ratio (¾ vs ¼). Law of independent assortment: genes on different chromosomes sort independently, so for two such genes the predicted ratio is 9:3:3:1 (the product of two 3:1 ratios). Law of dominance: in a heterozygote the dominant allele’s trait shows.',
         'Physically, segregation is the separation of homologues in meiosis I, and independent assortment is their random orientation at metaphase I. Dominance does not always hold (incomplete dominance, codominance).',
       ] },
+      advanced: { body: [
+        'The structural basis of Mendel’s rules is chromosome behaviour: meiosis halves the chromosome set (2n → n) and fertilisation restores it (n + n → 2n). Crossing two heterozygotes (Rr × Rr) therefore predicts F2 genotypes of 25% RR, 50% Rr and 25% rr. Mendel tested this by growing round F2 seeds on: about one-third (193 of 565) bred true and two-thirds (372 of 565) did not, as the 1 RR : 2 Rr split among round seeds predicts.',
+        'A testcross shows the genotype of an individual with the dominant phenotype, because RR and Rr look alike. The individual is crossed with a homozygous recessive (rr). If it is Rr, half the offspring are predicted to show the recessive trait; Mendel’s testcross gave 106 round and 101 wrinkled peas.',
+        'Validity limits: the ratios are probabilities. Mendel’s individual plants deviated widely from 3:1, and the observed ratios approach the prediction only as the sample grows. The model also assumes full dominance and one gene per trait. In many allele pairs neither allele is fully dominant, several gene pairs can affect one phenotype additively, and many loci are linked rather than assorting independently.',
+      ] },
     },
+    equations: [
+      { expr: '(½R + ½r) × (½R + ½r) = ¼ RR + ½ Rr + ¼ rr', name: 'Monohybrid (Rr × Rr) genotype proportions',
+        variables: [{ symbol: 'R, r', meaning: 'dominant and recessive alleles, each carried by half of a heterozygote’s gametes' }, { symbol: '¼ RR, ½ Rr, ¼ rr', meaning: 'expected fractions of offspring with each genotype' }],
+        validity: 'Expected values for large numbers of offspring; one gene, equal segregation and random fertilisation. With full dominance RR and Rr share a phenotype, giving 3:1.' },
+    ],
     misconceptions: [
       { claim: 'Dominant alleles are more common.', correction: 'Dominance describes how alleles show in a heterozygote, not how frequent they are in a population.' },
     ],
@@ -800,7 +860,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [],
     terms: ['allele', 'genotype-phenotype', 'dominant-recessive'],
-    sources: ['nhgri-gg-mendelian-inheritance'],
+    sources: ['nhgri-gg-mendelian-inheritance', 'kimball-mendel-monohybrid'],
     keywords: ['Mendel', 'monohybrid', 'dihybrid', 'heterozygous', 'homozygous', 'Punnett'],
   },
   {
@@ -817,13 +877,23 @@ export const CONCEPTS: Concept[] = [
       intermediate: { body: [
         'Linked genes break Mendel’s law of independent assortment and do not give 9:3:3:1 ratios. The farther apart two genes are, the more often crossing over separates them, so the fraction of recombinant offspring increases with distance; this was used to build the first genetic maps.',
       ] },
+      advanced: { body: [
+        'Linkage is measured with a test cross: the heterozygote is mated with a strain homozygous recessive at every locus studied, so each offspring’s phenotype shows which alleles were in the gamete it got from the heterozygote. Offspring are sorted into parental classes (the allele combinations the heterozygote inherited) and recombinant classes (new combinations made by crossing over).',
+        'The recombination frequency is the number of recombinant offspring divided by the total, and map distance in centimorgans (cM) is read from it, 1% to 1 cM. In a three-point cross in corn, 28 single and 2 double recombinants between the loci C and Sh among 1000 offspring gave (28 + 2)/1000 = 3.0%, or 3.0 cM. In a three-point cross the rarest classes are the double recombinants, and they identify which locus lies in the middle.',
+        'Validity limits: a second crossover between two loci restores the parental combination, so the recombinant percentage understates the true distance more as distance grows. In the corn example, counting C and Bz alone gave 4.6%, against 5.0 cM from adding the two shorter intervals. Recombinants can never exceed 50%, the same value as for genes that assort independently, so counting recombinants alone cannot tell widely separated linked genes from unlinked ones.',
+      ] },
     },
+    equations: [
+      { expr: 'RF = (recombinant offspring ÷ total offspring) × 100%;   d ≈ RF (1% ≈ 1 cM)', name: 'Recombination frequency and map distance',
+        variables: [{ symbol: 'RF', meaning: 'recombination frequency between two loci', unit: '%' }, { symbol: 'recombinant offspring', meaning: 'test-cross offspring showing a non-parental allele combination' }, { symbol: 'total offspring', meaning: 'all test-cross offspring scored' }, { symbol: 'd', meaning: 'map distance between the loci', unit: 'cM' }],
+        validity: 'Close loci only: undetected double crossovers make RF underestimate longer distances, and RF cannot exceed 50%.' },
+    ],
     prerequisites: ['mendelian-inheritance', 'meiosis'],
     related: ['sources-of-genetic-variation'],
     simulations: ['meiosis'],
     views: [],
     terms: ['crossing-over'],
-    sources: ['nhgri-gg-mendelian-inheritance', 'nhgri-gg-linkage', 'nhgri-gg-meiosis', 'nhgri-gg-crossing-over'],
+    sources: ['nhgri-gg-mendelian-inheritance', 'nhgri-gg-linkage', 'nhgri-gg-meiosis', 'nhgri-gg-crossing-over', 'kimball-linkage-maps', 'kimball-three-point-cross'],
   },
   {
     slug: 'hardy-weinberg',
@@ -913,6 +983,11 @@ export const CONCEPTS: Concept[] = [
         'New mutations are the most common source of novel genotypic and phenotypic variation; harmful ones are usually removed by selection and beneficial ones can spread. Gene flow (migration of individuals or gametes) makes populations more similar to each other. Nonrandom mating — mate choice, assortative mating (preferring similar partners) or geographic separation — alters genotype frequencies away from Hardy–Weinberg proportions.',
         'In sexual organisms, meiosis (crossing over and independent assortment) and fertilisation reshuffle existing alleles into new combinations each generation.',
       ] },
+      advanced: { body: [
+        'Mutation is the only way new alleles and new regulatory regions are created. Most copying errors are repaired, so a mutation is in effect a failure of DNA repair. Single-base substitutions can be missense (one amino acid changed), nonsense (a STOP codon created) or silent (no change in the product); small insertions or deletions can shift the reading frame, and translocations move chromosome pieces. Most mutations that are observed are harmful or, at best, neutral. Only germline mutations reach the next generation; a somatic mutation disappears with the individual.',
+        'Mutation rates are measured by sequencing. Comparing the complete genome sequences of two children and their parents gave about 70 new mutations in each child. Sequencing 198 laboratory lines of the nematode C. elegans gave 2.1 × 10⁻⁸ mutations per base pair per generation. Because such rates are low, recurrent mutation of one allele into another probably plays only a minor role in evolution by itself; its importance lies in supplying the new alleles.',
+        'Gene flow, by immigrants from an adjacent population, can introduce new alleles or shift existing frequencies, and it increases the variability of the gene pool; comparison of human and Neanderthal genomes suggests that 1–3% of our genes were acquired this way. Nonrandom mating acts on genotypes: inbreeding predisposes to homozygosity, which exposes recessive alleles to selection.',
+      ] },
     },
     misconceptions: [
       { claim: 'Organisms mutate in order to adapt to their environment.', correction: 'Mutations arise without regard to need; selection then acts on the variation that already exists.' },
@@ -922,7 +997,7 @@ export const CONCEPTS: Concept[] = [
     simulations: ['natural-selection'],
     views: [],
     terms: ['allele', 'gene-pool'],
-    sources: ['nhgri-gg-genetic-drift', 'nhgri-gg-mutation', 'nhgri-gg-evolution'],
+    sources: ['nhgri-gg-genetic-drift', 'nhgri-gg-mutation', 'nhgri-gg-evolution', 'kimball-mutation-evolution', 'kimball-mutation-causes', 'kimball-hardy-weinberg'],
   },
 
   // ═══════════════════════════ EVOLUTION ═══════════════════════════
@@ -977,13 +1052,18 @@ export const CONCEPTS: Concept[] = [
       intermediate: { body: [
         'Fossils show how organisms have changed through time. Homologous structures (same underlying structure, different use) and vestigial structures point to shared ancestry, as do early embryonic features shared by related groups. Biogeography — the distribution of species, shaped also by plate movements — matches descent and dispersal; isolated islands often host unique species. Molecular evidence: the near-universal genetic code and graded DNA similarity among groups.',
       ] },
+      advanced: { body: [
+        'Fossil ages come from radiometric dating. A radioactive isotope decays to its product at a fixed rate, described by its half-life: the time for one-half of the original atoms to decay. Each isotope system suits different materials and time spans. Uranium-238 → lead-206 (half-life 4.5 billion years) dates zircon crystals; potassium-40 → argon-40 (1.25 billion years) dates volcanic rock, including lava flows and ash; carbon-14 → nitrogen-14 (5,730 years) dates previously living material, but only over about 100 to 50,000 years.',
+        'Validity limits: fossils are often found in rock types that cannot be dated directly, and fossilisation replaces the original organic matter with minerals, so most fossils are dated by bracketing. Volcanic ash beds are dated (for example by the argon-40/argon-39 method), and a fossil found above a dated bed is younger and one below it is older. At Hagerman Fossil Beds National Monument, a fossil dog jaw lies below an ash bed dated to 3.84 million years and above a bed put at at least 3.9 million years, so its age is a range, not a single date.',
+        'Evolution can also be measured directly in living populations. On Daphne Major in the Galápagos, a 1976–77 drought cut a population of the finch Geospiza fortis from 1400 to 200; survivors had larger beaks, and their offspring’s average beak depth was 4–5% greater than before. Near Manchester, a black form of the peppered moth first found in 1849 made up 90% of the local population within a century.',
+      ] },
     },
     prerequisites: ['natural-selection'],
     related: ['speciation', 'gene-expression-central-dogma'],
     simulations: [],
     views: [{ label: 'Climate through geological time', route: '#/meteorology/deeptime' }],
     terms: ['homologous-structure'],
-    sources: ['nhgri-gg-evolution', 'ncbi-genetic-codes'],
+    sources: ['nhgri-gg-evolution', 'ncbi-genetic-codes', 'nps-radiometric-age-dating', 'nps-old-dog-in-the-sand-2022', 'kimball-evolution-adaptation'],
     keywords: ['fossils', 'biogeography', 'embryology', 'vestigial'],
   },
   {
@@ -1215,13 +1295,18 @@ export const CONCEPTS: Concept[] = [
         'Nitrification: bacteria oxidise NH₄⁺ to nitrite (NO₂⁻), and others oxidise nitrite to nitrate (NO₃⁻).',
         'Denitrification: bacteria convert nitrate back to N₂ gas.',
       ] },
+      advanced: { body: [
+        'Nitrogen: breaking the N₂ molecule takes a great deal of energy. Biological fixation needs a complex set of enzymes and a huge expenditure of ATP, and only certain bacteria and archaea can do it. Lightning and industrial fixation (nitrogen and hydrogen combined at high pressure, about 600 °C, with a catalyst) also fix nitrogen; atmospheric fixation probably supplies some 5–8% of the total, and agriculture may now be responsible for one-half of the nitrogen fixed on Earth. In nitrification, Nitrosomonas oxidises ammonia to nitrite and Nitrobacter oxidises nitrite to nitrate. The four-step list is a simplification: some Nitrospira bacteria (reported in 2015) carry out both nitrification steps, some archaea also oxidise ammonia, and in anaerobic sediments anammox bacteria turn ammonium and nitrite directly into N₂ (NH₄⁺ + NO₂⁻ → N₂ + 2H₂O), perhaps as much as half of the ocean’s denitrification. Denitrification can also release nitrous oxide, a greenhouse gas about 300 times as potent as CO₂.',
+        'Carbon moves on two timescales. In the slow cycle, carbon takes 100–200 million years to move between rocks, soil, ocean and atmosphere, and 10¹³–10¹⁴ grams move through it each year; 10¹⁵–10¹⁷ grams a year move through the fast, biological cycle, whose timescale is a lifespan. Human emissions are on the order of 10¹⁵ grams of carbon a year.',
+        'How it is measured: atmospheric CO₂ measured at Mauna Loa, Hawaii, has risen steadily since 1957, and on top of the rise it oscillates each year: concentrations rise in the Northern Hemisphere winter and fall when plants regrow in spring, with about 2 parts per million drawn out of the atmosphere at the August peak. Satellite instruments (MODIS) measure how much carbon plants and phytoplankton turn into new matter as they grow.',
+      ] },
     },
     prerequisites: ['photosynthesis', 'cellular-respiration'],
     related: ['trophic-levels-energy-flow'],
     simulations: [],
     views: [V.photosynthesis, V.microbes],
     terms: ['nitrogen-fixation'],
-    sources: ['nasa-carbon-cycle-2011'],
+    sources: ['nasa-carbon-cycle-2011', 'kimball-nitrogen-cycle'],
     keywords: ['nitrification', 'denitrification', 'decomposition'],
   },
 
@@ -1360,6 +1445,11 @@ export const CONCEPTS: Concept[] = [
         'Neurotransmitter binds receptors on the postsynaptic membrane, opening ion channels.',
         'The signal ends when the transmitter is taken back up, broken down by enzymes, or diffuses away.',
       ] },
+      advanced: { body: [
+        'At a chemical synapse the cleft is about 20 nm wide. Fast responses use ligand-gated channels: acetylcholine opens sodium channels, and the Na⁺ influx depolarises the cell (an excitatory postsynaptic potential, EPSP); GABA binding to the GABA_A receptor, itself a chloride channel, lets Cl⁻ in and inhibits, in about 1 ms. Slow responses go through G proteins: GABA at GABA_B receptors activates a G protein that opens nearby K⁺ channels, taking as long as about 1 s. Acetylcholine is removed by the enzyme acetylcholinesterase; other transmitters are taken back into the presynaptic terminal by active transport.',
+        'The postsynaptic neuron integrates its inputs. EPSPs arriving in quick succession, or from separate synapses, add together, while inhibitory potentials (IPSPs, which can drive the membrane to about −80 mV) oppose them. The axon initial segment, which has a lower threshold than the rest of the cell, sums them all, and an action potential starts only if the net depolarisation reaches threshold (about −50 mV in mammalian neurons). The step list above is a simplification: electrical synapses instead join cells through gap junctions (a gap of about 2 nm) and transmit up to ten times faster than chemical ones.',
+        'How it is measured: classic recordings use an electrode inside the cell, with voltage changes traced on an oscilloscope. In patch clamp, a glass or quartz micropipette forms a gigaohm seal with the membrane. Current clamp then measures the membrane potential, and voltage clamp lets the experimenter control it. A cell-attached patch can record single-channel currents and synaptic potentials on millisecond timescales. Each configuration has limits: whole-cell recording can wash out intracellular second messengers, and an excised patch loses the intracellular signalling that acts on its channels.',
+      ] },
     },
     examples: ['Acetylcholine (nerve–muscle junctions), dopamine and serotonin (biogenic amines), glutamate and GABA (amino acids), endorphins (neuropeptides).'],
     misconceptions: [
@@ -1370,7 +1460,7 @@ export const CONCEPTS: Concept[] = [
     simulations: [],
     views: [V.nerves],
     terms: ['synapse', 'neurotransmitter'],
-    sources: ['nigms-biobeat-nerve-2022', 'azevedo-2009'],
+    sources: ['nigms-biobeat-nerve-2022', 'azevedo-2009', 'kimball-synapses', 'kimball-neurons', 'ju-patch-clamp'],
     keywords: ['vesicle', 'acetylcholine', 'dopamine', 'serotonin', 'GABA', 'glutamate', 'receptor'],
   },
 ];

@@ -20,6 +20,7 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       'active transport moves molecules or ions against their concentration gradient, needs a transporter and energy, usually ATP; direct vs indirect active transport',
       'Na⁺/K⁺ ATPase pumps 3 Na⁺ out for 2 K⁺ in; cytosolic K⁺ up to 20× ECF, ECF Na⁺ up to 10× cytosol; helps make the interior negative; almost one-third of mitochondrial energy in animal cells runs this pump',
       'symport (Na⁺/glucose transporter in intestine and kidney) and antiport pumps driven by the Na⁺ gradient',
+      'W5: lipid bilayer permeable to water and a few small uncharged molecules (O₂, CO₂) but not to ions or small hydrophilic molecules like glucose; patch clamp with a ~0.5 µm pipette shows channels open and close all-or-none; Neher and Sakmann, Nobel Prize 1991',
     ],
   },
   {

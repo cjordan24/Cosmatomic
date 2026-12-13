@@ -606,21 +606,21 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Electric current is a flow of charge, measured in amperes (amps). Voltage is the “push” that drives it, measured in volts. Resistance, in ohms, is how hard it is for current to flow.',
-          'A torch battery provides voltage; current flows through the bulb’s thin wire, whose resistance makes it hot enough to glow. More voltage across the same bulb means more current.',
+          'Electric current is the rate at which charge flows past a point, measured in amperes (amps). Voltage is the “push” that drives it, measured in volts. Resistance, in ohms, is how hard it is for current to flow.',
+          'A torch battery provides voltage; current flows through the bulb’s filament, and the energy given up in its resistance heats the filament until it glows. For an ordinary (ohmic) resistor, more voltage across it means proportionally more current.',
         ],
       },
       intermediate: {
         body: [
-          'Ohm’s law: for many conductors the current is proportional to the applied voltage, I = V/R. Materials for which V/I stays constant over a wide voltage range are called ohmic; diodes and filament lamps at changing temperature are not.',
+          'Ohm’s law: for many conductors the current is proportional to the applied voltage, I = V/R. Materials for which V/I stays constant over a wide voltage range are called ohmic. A diode, which conducts current in one direction but not the other, is not ohmic; nor is a lamp filament, whose resistance rises as it heats up.',
           'Power delivered to a component is P = V·I. In a resistor it becomes heat.',
-          'Current needs a complete loop (circuit). In a metal wire the moving charges are electrons; by convention current is drawn flowing from + to −, opposite to the electrons.',
+          'Current needs a complete loop (circuit). In a metal wire the moving charges are electrons; by convention current is drawn as if positive charges moved, from high voltage to low (from + to − through the external circuit), opposite to the electrons.',
         ],
       },
       advanced: {
         body: [
-          'Microscopically J = σE: current density is proportional to field, with conductivity σ. Resistance of a uniform wire is R = ρL/A. Electron drift speeds in wires are small; the signal travels at a large fraction of light speed because the field is established along the whole wire almost at once.',
-          'Validity: Ohm’s law is an empirical material property, not a law of nature; it fails in semiconductors, gases and superconductors and when temperature changes R. Measurement: ammeter in series, voltmeter in parallel, or a four-wire resistance meter.',
+          'Microscopically J = σE: current density is proportional to field, with conductivity σ = 1/ρ. Resistance of a uniform wire carrying direct current is R = ρL/A. Electron drift speeds in wires are small, of the order of millimetres per second, while the electrical signal travels along the wire at a speed of the order of the speed of light.',
+          'Validity: Ohm’s law is not a universal law but a property that many materials show: a material is ohmic only if V/I stays constant over a wide range of voltage. Resistance also depends on temperature (a copper wire’s resistance rises as it warms), so V = IR with a fixed R holds only at constant temperature. Measurement: an ammeter goes in series with the branch, a voltmeter in parallel with the element; every meter disturbs the circuit a little, so an ideal ammeter would have zero resistance and an ideal voltmeter infinite resistance.',
         ],
       },
     },
@@ -629,15 +629,17 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'V', meaning: 'potential difference across the component', unit: 'V' },
         { symbol: 'I', meaning: 'current', unit: 'A' },
         { symbol: 'R', meaning: 'resistance', unit: 'Ω' }], validity: 'Ohmic conductors at constant temperature.' },
-      { expr: 'P = V · I = I²R', name: 'Electrical power', variables: [{ symbol: 'P', meaning: 'power', unit: 'W' }] },
+      { expr: 'P = V · I = I²R', name: 'Electrical power', variables: [
+        { symbol: 'P', meaning: 'power', unit: 'W' }, { symbol: 'V', meaning: 'potential difference across the component', unit: 'V' },
+        { symbol: 'I', meaning: 'current', unit: 'A' }, { symbol: 'R', meaning: 'resistance (I²R form: resistors only)', unit: 'Ω' }] },
       { expr: 'R = ρ · L / A', name: 'Resistance of a uniform conductor', variables: [
         { symbol: 'ρ', meaning: 'resistivity', unit: 'Ω·m' }, { symbol: 'L', meaning: 'length', unit: 'm' }, { symbol: 'A', meaning: 'cross-sectional area', unit: 'm²' }] },
     ],
-    analogy: { text: 'Water in pipes: voltage is like pressure difference, current like flow rate, resistance like a narrow section of pipe.', limits: 'Electric current needs a closed loop and is carried by charges already present throughout the wire; charge does not “pile up” or leak out of an open wire as water would from an open pipe, and the analogy says nothing about magnetic effects.' },
+    analogy: { text: 'Water in pipes: voltage is like pressure difference, current like flow rate, resistance like a narrow section of pipe.', limits: 'Water flow in a pipe and electric current in a wire are physically very different, so the analogy breaks down at some point. It leaves out the magnetic field around every current-carrying wire and the energy that field holds. And the charges that move are the free electrons already present throughout the metal (about one per atom in copper), not something poured in from the battery.' },
     misconceptions: [
       { claim: 'Current is used up as it goes round a circuit.', correction: 'Current is the same all the way round a single loop; it is energy that is transferred to components.' },
-      { claim: 'Electrons rush from the battery to the bulb at the speed of light.', correction: 'Electrons drift slowly; the energy is carried by the electromagnetic field, which is set up almost instantly.' },
-      { claim: 'Conventional current is “wrong”.', correction: 'It is a consistent convention: positive charge moving one way is equivalent to negative charge moving the other way for all circuit calculations.' },
+      { claim: 'Electrons rush from the battery to the bulb at the speed of light.', correction: 'Electrons drift slowly, millimetres per second for ordinary currents. What travels at about the speed of light is the electrical signal, which is why a lamp lights as soon as the switch is flipped.' },
+      { claim: 'Conventional current is “wrong”.', correction: 'It is a consistent convention that most references follow: in common applications, treating current as positive charge moving one way or negative charge moving the other gives identical results. (The Hall effect is an exception: its voltage has opposite polarity for positive and negative carriers.)' },
     ],
     history: [{ text: 'Georg Simon Ohm published his mathematical treatment of the galvanic circuit in 1827.', source: 'ohm-1827' }],
     prerequisites: ['electric-charge-and-coulombs-law'],
@@ -645,7 +647,10 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [{ label: 'Circuits', route: '#/engineering/machines?tab=circuits' }],
     terms: ['electric-current', 'voltage', 'resistance', 'conventional-current'],
-    sources: ['hyperphysics-ohm', 'ohm-1827', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits'],
+    sources: ['hyperphysics-ohm', 'ohm-1827', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits',
+      'hyperphysics-electric-current', 'hyperphysics-voltage', 'hyperphysics-resistance', 'hyperphysics-ohm-microscopic',
+      'hyperphysics-charge-carriers', 'hyperphysics-electric-power', 'hyperphysics-water-analogy', 'hyperphysics-water-analogy-limits',
+      'hyperphysics-resistance-temperature', 'hyperphysics-meters', 'hyperphysics-diode', 'hyperphysics-bulbs-series-parallel'],
     crossField: [
       {
         discipline: 'engineering',
@@ -670,7 +675,7 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'In a series circuit components sit one after another in a single loop, so the same current passes through each. In a parallel circuit each component has its own branch, so each gets the full battery voltage.',
-          'Old strings of fairy lights were wired in series: one broken bulb broke the loop and they all went out. Your home sockets are wired in parallel, so switching off one lamp leaves the others on.',
+          'In a string of bulbs wired in series, one broken bulb opens the loop; an open circuit carries no current, so they all go out. Home sockets are wired in parallel, so switching off one lamp leaves the others on.',
         ],
       },
       intermediate: {
@@ -678,12 +683,12 @@ export const CONCEPTS: Concept[] = [
           'Junction rule: the current flowing into any junction equals the current flowing out (charge is not created or lost). Loop rule: around any closed loop, the voltage rises from sources equal the voltage drops across components (energy per charge is conserved).',
           'Series resistances add: R = R₁ + R₂ + … Parallel resistances combine as 1/R = 1/R₁ + 1/R₂ + …, so adding a branch lowers the total resistance and raises the current drawn from the supply.',
         ],
-        steps: ['Label a current in every branch.', 'Write the junction rule at each node.', 'Write the loop rule for independent loops.', 'Solve the simultaneous equations (a negative answer just means the current runs the other way).'],
+        steps: ['Label a current in every branch.', 'Write the junction rule at every junction but one (the last one gives no new equation).', 'Write the loop rule for independent loops.', 'Solve the simultaneous equations (a negative answer just means the current runs the other way).'],
       },
       advanced: {
         body: [
-          'Kirchhoff’s current law is charge conservation; the voltage law follows from the electrostatic field being conservative. Nodal analysis writes the current law at each node in terms of unknown node voltages and solves the linear system G·V = I.',
-          'Validity: lumped circuits whose size is much smaller than the wavelength of the signals and with negligible changing magnetic flux through the loops; at high frequency transmission-line effects and induced EMFs must be included.',
+          'Kirchhoff’s current law is charge conservation; the voltage law follows from the electrostatic field being conservative. Nodal analysis picks a ground (reference) node, writes the current law at every other node in terms of the unknown node voltages, and solves the linear system G·e = S (conductance matrix times node voltages equals the source terms).',
+          'Validity: the rules hold for lumped circuits. MIT’s 6.002 course states the conditions (the lumped matter discipline): no changing magnetic flux outside the circuit elements and no net charge building up inside them. Under these constraints Maxwell’s equations reduce to the two algebraic rules.',
         ],
       },
     },
@@ -694,7 +699,7 @@ export const CONCEPTS: Concept[] = [
       { expr: 'R_series = R₁ + R₂ + …;  1/R_parallel = 1/R₁ + 1/R₂ + …', name: 'Combining resistors', variables: [{ symbol: 'R₁, R₂', meaning: 'individual resistances', unit: 'Ω' }] },
     ],
     misconceptions: [
-      { claim: 'Adding more bulbs in parallel makes each one dimmer.', correction: 'With an ideal supply each parallel bulb still gets the full voltage; the supply simply delivers more total current.' },
+      { claim: 'Adding more bulbs in parallel makes each one dimmer.', correction: 'With an ideal supply each parallel bulb still gets the full voltage and keeps its brightness; the supply simply delivers more total current. A real battery has internal resistance, so in practice the bulbs do dim a little as more are added.' },
     ],
     history: [{ text: 'Gustav Kirchhoff stated the junction and loop laws in 1845.', source: 'kirchhoff-1845' }],
     prerequisites: ['current-voltage-resistance'],
@@ -702,7 +707,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['circuit-builder'],
     views: [{ label: 'Circuits', route: '#/engineering/machines?tab=circuits' }],
     terms: ['series-circuit', 'parallel-circuit'],
-    sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-6002-l3-thevenin'],
+    sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-6002-l3-thevenin', 'mit-802-ch7-dc-circuits', 'hyperphysics-ohm',
+      'hyperphysics-dc-series-parallel', 'hyperphysics-household-wiring', 'hyperphysics-batteries-bulbs'],
     crossField: [
       {
         discipline: 'engineering',
@@ -726,20 +732,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A capacitor is two conducting plates separated by an insulator. It stores electric charge — and energy — when a voltage is applied, a bit like a tiny, very fast rechargeable battery.',
-          'A camera flash charges a capacitor slowly from the battery, then dumps it into the flash tube in an instant. Adding a resistor slows the charging and discharging down.',
+          'A typical capacitor is two conducting plates separated by an insulating layer. When a voltage is applied, charge is moved from one plate to the other until the plates reach the supply voltage; the capacitor then holds equal and opposite charges and stores energy in the electric field between its plates.',
+          'In a computer chip, each transistor’s gate behaves like a small capacitor, so a logic signal cannot switch instantly: it rises and falls gradually as the gate charges and discharges through the circuit’s resistance, delaying each stage. More resistance, or more capacitance, slows the charging and discharging down.',
         ],
       },
       intermediate: {
         body: [
           'Capacitance C = Q/V: the charge stored per volt, in farads. When a charged capacitor discharges through a resistor R, the voltage falls quickly at first and then more slowly, because the current is proportional to the remaining voltage.',
-          'The product R·C has units of seconds and is called the time constant τ. After one τ the voltage has fallen to 1/e (about 37 %) of its starting value; after about five τ it is essentially gone.',
+          'The product R·C has units of seconds and is called the time constant τ. After one τ the voltage has fallen to 1/e (about 37 %) of its starting value, and each further τ divides it by e again, so it approaches zero without ever quite reaching it.',
         ],
       },
       advanced: {
         body: [
-          'The loop rule gives RC·dV/dt + V = 0 for discharge, so V(t) = V₀e^(−t/RC). Charging from a source V_s: V(t) = V_s(1 − e^(−t/RC)). Stored energy is ½CV².',
-          'Validity: ideal capacitor and resistor; real capacitors leak and have series resistance and inductance. τ is measured from the time to reach 1/e, or from the slope of ln V against t.',
+          'The loop rule gives RC·dV/dt + V = 0 for discharge, so V(t) = V₀e^(−t/RC). Charging an initially uncharged capacitor from a source V_s: V(t) = V_s(1 − e^(−t/RC)). Stored energy is ½CV².',
+          'Validity: ideal capacitor and resistor with constant R and C; a real capacitor passes a small leakage current through its dielectric. Because ln(V/V₀) = −t/RC during discharge, a plot of ln V against t is a straight line of slope −1/RC, so τ can be read from that slope or from the time the voltage takes to fall to V₀/e.',
         ],
       },
     },
@@ -749,7 +755,8 @@ export const CONCEPTS: Concept[] = [
       { expr: 'V(t) = V₀ · e^(−t/τ),  τ = R·C', name: 'Discharge', variables: [
         { symbol: 'V₀', meaning: 'initial voltage', unit: 'V' }, { symbol: 't', meaning: 'time since discharge began', unit: 's' },
         { symbol: 'τ', meaning: 'time constant', unit: 's' }, { symbol: 'R', meaning: 'resistance in the loop', unit: 'Ω' }], validity: 'Ideal components, constant R and C.' },
-      { expr: 'V(t) = V_s · (1 − e^(−t/τ))', name: 'Charging from a constant source', variables: [{ symbol: 'V_s', meaning: 'source voltage', unit: 'V' }] },
+      { expr: 'V(t) = V_s · (1 − e^(−t/τ))', name: 'Charging from a constant source', variables: [{ symbol: 'V_s', meaning: 'source voltage', unit: 'V' }],
+        validity: 'Capacitor uncharged at t = 0; ideal components. From a starting voltage V₀ the general form is V(t) = V_s + (V₀ − V_s)·e^(−t/τ).' },
     ],
     misconceptions: [
       { claim: 'Current flows through the insulator inside a capacitor.', correction: 'Charge builds up on the plates; current flows in the external circuit while the charge changes.' },
@@ -759,7 +766,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['rc-capacitor'],
     views: [{ label: 'Circuits', route: '#/engineering/machines?tab=circuits' }],
     terms: ['capacitor', 'time-constant'],
-    sources: ['hyperphysics-capacitor-discharge', 'mit-6002-l12-rc', 'mit-6002-l3-thevenin'],
+    sources: ['hyperphysics-capacitor-discharge', 'mit-6002-l12-rc', 'mit-6002-l3-thevenin', 'mit-802-ch7-dc-circuits',
+      'hyperphysics-capacitance', 'hyperphysics-parallel-plate', 'hyperphysics-dielectric', 'hyperphysics-capacitor-charging', 'hyperphysics-capacitor-energy'],
     crossField: [
       {
         discipline: 'engineering',
@@ -770,7 +778,7 @@ export const CONCEPTS: Concept[] = [
         ],
       },
     ],
-    keywords: ['capacitance', 'farad', 'exponential', 'flash', 'filter'],
+    keywords: ['capacitance', 'farad', 'exponential', 'filter'],
   },
   {
     slug: 'alternating-and-direct-current',

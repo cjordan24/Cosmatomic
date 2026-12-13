@@ -25,7 +25,7 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     citation: 'U.S. Geological Survey, Volcano Hazards Program. About Volcanoes.',
     title: 'About Volcanoes', authors: 'U.S. Geological Survey', year: 'n.d.', institution: 'USGS',
     url: 'https://www.usgs.gov/programs/VHP/about-volcanoes', license: US_GOV, authorBio: null,
-    usedFor: ['volcanoes as vents for lava, tephra and steam; magma buoyancy and gas pressure; Ring of Fire; Hawaii and Yellowstone hot spots; effusive vs explosive'],
+    usedFor: ['volcanoes as vents for lava, tephra and steam; magma buoyancy and gas pressure; Ring of Fire; Hawaii and Yellowstone hot spots; effusive vs explosive', 'W5 (re-fetched by the orchestrator): about 1,350 potentially active volcanoes worldwide, not counting those under the oceans'],
   },
   {
     id: 'nps-plate-tectonics', kind: 'report', verifiedOn: V,

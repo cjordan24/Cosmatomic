@@ -34,6 +34,7 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     'Hardy-Weinberg law: in a randomly breeding population, gene and genotype frequencies stay constant if conditions are met; recessive alleles are not lost however rare',
     'law named for the two men who first saw the significance of the binomial expansion to population genetics; a population in HW equilibrium shows no change',
     'the law fails under five conditions: mutation, gene flow, genetic drift, nonrandom mating, natural selection',
+    'W5: by itself, mutation of one allele to another probably plays only a minor role (rates too low); gene flow can introduce new genes or alter frequencies; 1–3% of human genes acquired by introgression from Neanderthals; inbreeding predisposes to homozygosity',
   ]),
   KIMBALL('kimball-speciation', '18.2: Speciation', '18%3A_Evolution/18.02%3A_Speciation', [
     'Ernst Mayr’s species definition (interbreeding populations); horse × donkey gives a sterile mule',

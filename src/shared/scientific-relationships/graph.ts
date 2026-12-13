@@ -8,7 +8,7 @@
 import { allEntities, allRelationships, getEntity, type Entity, type Relationship, type RelationshipType } from './registry';
 import { getSource } from '@/shared/sources/sources';
 
-export type EntityMode = 'atomic' | 'cosmic' | 'spectral' | 'biologic' | 'engineering' | 'meteorology' | 'planned';
+export type EntityMode = 'atomic' | 'cosmic' | 'spectral' | 'biologic' | 'engineering' | 'meteorology' | 'index' | 'planned';
 
 /** The environment that opens an entity, read from its route; entities without a route are planned. */
 export function entityMode(e: Entity): EntityMode {
@@ -18,6 +18,8 @@ export function entityMode(e: Entity): EntityMode {
   if (e.route.startsWith('#/biologic')) return 'biologic';
   if (e.route.startsWith('#/engineering')) return 'engineering';
   if (e.route.startsWith('#/meteorology')) return 'meteorology';
+  // Expansion W5: knowledge concepts (#/index/concept/…) and simulations (#/sim/…) are not spectral views.
+  if (e.route.startsWith('#/index') || e.route.startsWith('#/sim')) return 'index';
   return 'spectral';
 }
 

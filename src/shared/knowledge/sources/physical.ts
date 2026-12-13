@@ -53,7 +53,7 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
   hp('hyperphysics-wave-relation', 'Wave Equation, Wave Packet Solution', 'Waves/wavsol.html',
     ['v = fλ; T = 1/f; k = 2π/λ; ω = 2πf; wave velocity set by the medium']),
   hp('hyperphysics-ohm', 'Ohm’s Law', 'electric/ohmlaw.html',
-    ['for many conductors current is proportional to applied voltage; holds for “ohmic” materials whose V/I ratio is constant over a wide voltage range']),
+    ['for many conductors current is proportional to applied voltage; holds for “ohmic” materials whose V/I ratio is constant over a wide voltage range', 'W5: the same page states the voltage law (voltage changes around any closed loop sum to zero, a consequence of energy conservation) and the current law (current into a junction equals current out)']),
   hp('hyperphysics-second-law', 'Second Law of Thermodynamics', 'thermo/seclaw.html',
     ['Kelvin–Planck (heat-engine) and Clausius (refrigerator) statements; in any cyclic process the entropy will either increase or remain the same']),
   hp('hyperphysics-conservation', 'Conservation Laws', 'conser.html',

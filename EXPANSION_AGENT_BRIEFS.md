@@ -24,7 +24,7 @@ You are a specialist agent on COSMOMATIC / Voyager Ventures. It is a React 19 + 
 5. Reuse UI from `src/ui/components.tsx`, `src/ui/plots.tsx` and the CSS classes in manifest §2. Add no new npm dependencies.
 6. Respect reduced motion through `useVoyager((s) => s.settings.reducedMotion)`. Every canvas/SVG needs `role="img"` and an aria-label describing its state.
 7. Verify your own files:
-   - Run `npx tsc -b` and `npx vitest run <your test file>`.
+   - Run `npx tsc -p tsconfig.app.json --noEmit --incremental false` and `npx vitest run <your test file>`. Never `tsc -b`: node_modules is a symlink, so it writes the main tree's build cache (fixed in W5).
    - Other agents are editing other files at the same time. A type error in a file you don't own is NOT yours to fix; list it in your report.
 
 **Report format** (≤ 300 words, no narrative)

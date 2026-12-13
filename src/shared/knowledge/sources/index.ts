@@ -14,6 +14,11 @@ import { SOURCES as w4EarthChem } from './w4-earth-chem';
 import { SOURCES as w4Math } from './w4-math';
 import { SOURCES as w4Eng } from './w4-eng';
 import { SOURCES as w4Orch, USED_FOR_EXTENSIONS } from './w4-orchestrator';
+import { SOURCES as w5BioCell } from './w5-bio-cell';
+import { SOURCES as w5BioGen } from './w5-bio-gen';
+import { SOURCES as w5Earth } from './w5-earth';
+import { SOURCES as w5Atmos } from './w5-atmos';
+import { SOURCES as w5Physics } from './w5-physics';
 
 export { USED_FOR_EXTENSIONS };
 
@@ -22,4 +27,5 @@ export type KnowledgeSource = Source & { verifiedOn: string };
 export const KNOWLEDGE_SOURCES: KnowledgeSource[] = [
   ...physical, ...biology, ...earth, ...applied,
   ...w4Orch, ...w4BioCell, ...w4BioEvo, ...w4EarthChem, ...w4Math, ...w4Eng,
+  ...w5BioCell, ...w5BioGen, ...w5Earth, ...w5Atmos, ...w5Physics,
 ];
