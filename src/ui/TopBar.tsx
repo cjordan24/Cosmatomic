@@ -263,6 +263,7 @@ export function TopBar() {
             <ChipMenu label="Matter" items={[
               { label: 'Materials', to: '/atomic/materials', active: path[1] === 'materials' },
               { label: 'Phases', to: '/atomic/phases', active: path[1] === 'phases' },
+              { label: 'Atom to object', to: '/atomic/scale', active: path[1] === 'scale' },
             ]} />
             <button className={`chip ${path[1] === 'lab' ? 'active' : ''}`} onClick={() => navigate('/atomic/lab')}>Laboratory</button>
             <ChipMenu label="Subatomic" items={[

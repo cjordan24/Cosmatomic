@@ -1,0 +1,181 @@
+{
+ "sources": [
+  {
+   "id": "nws-radiosonde-factsheet",
+   "kind": "report",
+   "citation": "National Weather Service, NOAA (2025). Radiosonde Observation. https://www.weather.gov/upperair/factsheet",
+   "title": "Radiosonde Observation",
+   "authors": "National Weather Service, NOAA",
+   "year": 2025,
+   "institution": "NOAA National Weather Service",
+   "url": "https://www.weather.gov/upperair/factsheet",
+   "license": "U.S. Government work, public domain",
+   "authorBio": null,
+   "usedFor": [
+    "weather balloon size"
+   ]
+  },
+  {
+   "id": "doe-microhydropower-handbook-vol1-pt2",
+   "kind": "report",
+   "citation": "U.S. Department of Energy (Idaho National Engineering Laboratory) (1995). Microhydropower Handbook, Volume 1, Part 2. https://www1.eere.energy.gov/wind/pdfs/doewater-10107-vol.1-pt2.pdf",
+   "title": "Microhydropower Handbook, Volume 1, Part 2",
+   "authors": "U.S. Department of Energy (Idaho National Engineering Laboratory)",
+   "year": 1995,
+   "institution": "U.S. Department of Energy",
+   "url": "https://www1.eere.energy.gov/wind/pdfs/doewater-10107-vol.1-pt2.pdf",
+   "license": "U.S. Government work, public domain",
+   "authorBio": null,
+   "usedFor": [
+    "ASTM reinforcing bar diameters"
+   ]
+  },
+  {
+   "id": "ntp-roc-glass-wool-fibers-15th",
+   "kind": "report",
+   "citation": "National Toxicology Program, NIEHS (2021). Report on Carcinogens, 15th Edition: Certain Glass Wool Fibers (Inhalable). https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/glasswoolfibers.pdf",
+   "title": "Report on Carcinogens, 15th Edition: Certain Glass Wool Fibers (Inhalable)",
+   "authors": "National Toxicology Program, NIEHS",
+   "year": 2021,
+   "institution": "U.S. Department of Health and Human Services",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/glasswoolfibers.pdf",
+   "license": "U.S. Government work, public domain",
+   "authorBio": null,
+   "usedFor": [
+    "glass wool fiber diameter"
+   ]
+  },
+  {
+   "id": "nrcs-nh-645-subpart-l",
+   "kind": "report",
+   "citation": "USDA Natural Resources Conservation Service (2025). National Engineering Handbook 210-645, Subpart L: Concrete. https://directives.nrcs.usda.gov/sites/default/files2/1741014580/Subpart%20L%20%E2%80%93%20Concrete.pdf",
+   "title": "National Engineering Handbook 210-645, Subpart L: Concrete",
+   "authors": "USDA Natural Resources Conservation Service",
+   "year": 2025,
+   "institution": "USDA NRCS",
+   "url": "https://directives.nrcs.usda.gov/sites/default/files2/1741014580/Subpart%20L%20%E2%80%93%20Concrete.pdf",
+   "license": "U.S. Government work, public domain",
+   "authorBio": null,
+   "usedFor": [
+    "rebar bar-number designation"
+   ]
+  }
+ ],
+ "entries": [],
+ "facts": [
+  {
+   "id": "z2-object-radiosonde-weather-balloon-release",
+   "item": "Z2",
+   "level": "object",
+   "structure": "radiosonde-weather-balloon",
+   "parent": "Z2",
+   "quantity": "diameter",
+   "value": 1.5,
+   "range": null,
+   "unit": "m",
+   "uncertainty": null,
+   "quote": "When released, the balloon is about 1.5 meters (about 5 feet) in diameter and gradually expands in size as it rises owing to the decrease in air pressure.",
+   "where": "Text, paragraph on balloon flight",
+   "source": "nws-radiosonde-factsheet",
+   "specimen": null,
+   "basis": "dominant-end-use",
+   "note": "Replaces the wave-1 helium-filled-balloon (no sourced size) with the NWS weather balloon, which the source says is inflated with 'hydrogen or helium'. Embodies a helium lifting-gas use, not the analytical/lab-gas use quoted as dominant; the quote is the release size. Different object chosen because wave-1 balloon has no sourced size."
+  },
+  {
+   "id": "z2-object-radiosonde-weather-balloon-burst",
+   "item": "Z2",
+   "level": "object",
+   "structure": "radiosonde-weather-balloon",
+   "parent": "Z2",
+   "quantity": "diameter",
+   "value": null,
+   "range": [
+    6,
+    8
+   ],
+   "unit": "m",
+   "uncertainty": null,
+   "quote": "When the balloon reaches a diameter of 6 to 8 meters (20 to 25 feet) in diameter, it bursts.",
+   "where": "Text, paragraph on balloon flight",
+   "source": "nws-radiosonde-factsheet",
+   "specimen": null,
+   "basis": "dominant-end-use",
+   "note": "Burst size, same object; for context only."
+  },
+  {
+   "id": "z8-object-steel-reinforcing-bar-no4-no4",
+   "item": "Z8",
+   "level": "object",
+   "structure": "steel-reinforcing-bar-no4",
+   "parent": "Z8",
+   "quantity": "diameter",
+   "value": 0.5,
+   "range": null,
+   "unit": "in",
+   "uncertainty": null,
+   "quote": "#4 0.20 0.668 0.500",
+   "where": "Table 5-1, ASTM Standard Reinforcing Bars, row #4 (columns: designation, area in^2, weight lb/ft, diameter in)",
+   "source": "doe-microhydropower-handbook-vol1-pt2",
+   "specimen": null,
+   "basis": "dominant-end-use",
+   "note": "Wave-1 object 'steel' had no size. Steel reinforcing bar (No. 4) embodies the steel use. Diameter column header is 'Diameter' (inches; e.g. #9 row reads 1.128). The NRCS handbook states 'The number designates the approximate diameter in one-eighth inch increments' (consistent with 1/2 in for No. 4). Same object used for Z8, Z14 and Z20 (steel); the use itself (oxygen, ferrosilicon, lime in steelmaking) is a process input, not the bar."
+  },
+  {
+   "id": "z14-object-steel-reinforcing-bar-no4-no4",
+   "item": "Z14",
+   "level": "object",
+   "structure": "steel-reinforcing-bar-no4",
+   "parent": "Z14",
+   "quantity": "diameter",
+   "value": 0.5,
+   "range": null,
+   "unit": "in",
+   "uncertainty": null,
+   "quote": "#4 0.20 0.668 0.500",
+   "where": "Table 5-1, ASTM Standard Reinforcing Bars, row #4 (columns: designation, area in^2, weight lb/ft, diameter in)",
+   "source": "doe-microhydropower-handbook-vol1-pt2",
+   "specimen": null,
+   "basis": "best-sourced-use",
+   "note": "Wave-1 object 'steel' had no size. Steel reinforcing bar (No. 4) embodies the steel use. Diameter column header is 'Diameter' (inches; e.g. #9 row reads 1.128). The NRCS handbook states 'The number designates the approximate diameter in one-eighth inch increments' (consistent with 1/2 in for No. 4). Same object used for Z8, Z14 and Z20 (steel); the use itself (oxygen, ferrosilicon, lime in steelmaking) is a process input, not the bar."
+  },
+  {
+   "id": "z20-object-steel-reinforcing-bar-no4-no4",
+   "item": "Z20",
+   "level": "object",
+   "structure": "steel-reinforcing-bar-no4",
+   "parent": "Z20",
+   "quantity": "diameter",
+   "value": 0.5,
+   "range": null,
+   "unit": "in",
+   "uncertainty": null,
+   "quote": "#4 0.20 0.668 0.500",
+   "where": "Table 5-1, ASTM Standard Reinforcing Bars, row #4 (columns: designation, area in^2, weight lb/ft, diameter in)",
+   "source": "doe-microhydropower-handbook-vol1-pt2",
+   "specimen": null,
+   "basis": "best-sourced-use",
+   "note": "Wave-1 object 'steel' had no size. Steel reinforcing bar (No. 4) embodies the steel use. Diameter column header is 'Diameter' (inches; e.g. #9 row reads 1.128). The NRCS handbook states 'The number designates the approximate diameter in one-eighth inch increments' (consistent with 1/2 in for No. 4). Same object used for Z8, Z14 and Z20 (steel); the use itself (oxygen, ferrosilicon, lime in steelmaking) is a process input, not the bar."
+  },
+  {
+   "id": "z5-object-glass-wool-insulation-fiber-fiber",
+   "item": "Z5",
+   "level": "object",
+   "structure": "glass-wool-insulation-fiber",
+   "parent": "Z5",
+   "quantity": "diameter",
+   "value": null,
+   "range": [
+    1,
+    10
+   ],
+   "unit": "um",
+   "uncertainty": null,
+   "quote": "Insulation glass fibers typically have nominal diameters of 1 to 10 μm",
+   "where": "Properties, fiber dimensions paragraph",
+   "source": "ntp-roc-glass-wool-fibers-15th",
+   "specimen": null,
+   "basis": "dominant-end-use",
+   "note": "Wave-1 object 'specialty-glass-and-ceramics' had no size. Glass-wool insulation fibre is a borosilicate glass product (boron use in glass). The source does not itself link boron to this product; this is an object-level suggestion."
+  }
+ ]
+}

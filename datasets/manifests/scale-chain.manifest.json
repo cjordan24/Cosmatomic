@@ -1,0 +1,694 @@
+{
+  "dataset": "scale-chain",
+  "version": "1.0.0",
+  "records": 145,
+  "sources": [
+    {
+      "institution": "Institute of Experimental Physics, University of Debrecen",
+      "url": "https://doi.org/10.1016/j.adt.2004.04.002",
+      "license": "Copyright Elsevier; numeric values with one table row quoted only",
+      "notes": "angeli-2004-rms-charge-radii"
+    },
+    {
+      "institution": "see Source index",
+      "url": "#/sources/pubchem",
+      "license": "see Source index",
+      "notes": "pubchem"
+    },
+    {
+      "institution": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=61763",
+      "license": "U.S. Government work, public domain",
+      "notes": "eia-tie-61763-hydrogen"
+    },
+    {
+      "institution": "NOAA National Weather Service",
+      "url": "https://www.weather.gov/upperair/factsheet",
+      "license": "U.S. Government work, public domain",
+      "notes": "nws-radiosonde-factsheet"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-helium"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "license": "U.S. Government work, public domain",
+      "notes": "nasa-smallsat-soa-power"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-lithium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-beryllium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-beryllium"
+    },
+    {
+      "institution": "U.S. Department of Health and Human Services",
+      "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/glasswoolfibers.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "ntp-roc-glass-wool-fibers-15th"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-boron.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-boron"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-graphite"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-nitrogen"
+    },
+    {
+      "institution": "U.S. Department of Energy",
+      "url": "https://www1.eere.energy.gov/wind/pdfs/doewater-10107-vol.1-pt2.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "doe-microhydropower-handbook-vol1-pt2"
+    },
+    {
+      "institution": "U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/system/files/documents/2023-03/Oxygen%20Supply%20Chain%20Profile.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "epa-oxygen-supply-chain-2023"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-fluorspar.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-fluorspar"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-soda-ash"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-metal.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-magnesium-metal"
+    },
+    {
+      "institution": "Sandia National Laboratories (U.S. DOE)",
+      "url": "https://www.osti.gov/servlets/purl/1887000",
+      "license": "U.S. Government work (DOE/Sandia, OSTI)",
+      "notes": "osti-1887000-beverage-can-fea"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-aluminum"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-silicon"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-phosphate-rock"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-sulfur.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-sulfur"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-salt.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-salt"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-potash"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lime.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-lime"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-scandium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-scandium"
+    },
+    {
+      "institution": "National Bureau of Standards",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience7.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "nbs-bss-7-organic-coatings"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-titanium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-titanium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-vanadium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-vanadium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-chromium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-chromium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-manganese"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-iron-ore"
+    },
+    {
+      "institution": "NASA Glenn Research Center",
+      "url": "https://ntrs.nasa.gov/api/citations/20120007098/downloads/20120007098.pdf",
+      "license": "NASA technical report on NTRS; one coauthor from United Airlines, check reuse terms",
+      "notes": "nasa-zaretsky-hpt-blade-2012"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-cobalt"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-nickel"
+    },
+    {
+      "institution": "National Bureau of Standards",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/hb/nbshandbook100.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "nbs-handbook-100-copper-wire"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-copper"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zinc.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-zinc"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-gallium"
+    },
+    {
+      "institution": "NIST",
+      "url": "https://nvlpubs.nist.gov/nistpubs/jres/098/2/V98-2.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "nist-jres-98-2-1993"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-germanium"
+    },
+    {
+      "institution": "NIST",
+      "url": "https://www.nist.gov/system/files/documents/2019/12/11/PS%2020-20%20final%20WERB%20approved.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "nist-ps-20-20"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-arsenic.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-arsenic"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-selenium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-selenium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bromine.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-bromine"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rubidium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-rubidium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-strontium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-strontium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-yttrium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-yttrium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zirconium-hafnium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-zirconium-hafnium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-niobium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-niobium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-molybdenum.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-molybdenum"
+    },
+    {
+      "institution": "IAEA",
+      "url": "https://www.iaea.org/sites/default/files/gc/gc54inf-3-att7_en.pdf",
+      "license": "as stated: not stated on document; quote limited to one sentence",
+      "notes": "iaea-gc54-inf3-att7-mo99"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-platinum-group"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-silver"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cadmium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-cadmium"
+    },
+    {
+      "institution": "MDPI Materials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5456444/",
+      "license": "Creative Commons Attribution license (CC BY 4.0), as stated on the page",
+      "notes": "choi-2014-ito-tft-lcd-recovery"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-indium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tin.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-tin"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-antimony"
+    },
+    {
+      "institution": "Colorado State University / IEEE",
+      "url": "https://www.osti.gov/biblio/1721472",
+      "license": "no open licence stated; numeric value with one short quote only",
+      "notes": "bothwell-2019-cdte-thin"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-tellurium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iodine.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-iodine"
+    },
+    {
+      "institution": "NASA/JPL",
+      "url": "https://www.jpl.nasa.gov/news/press_kits/ds1asteroid.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "jpl-ds1-asteroid-press-kit"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/",
+      "license": "NASA content, generally not copyrighted",
+      "notes": "nasa-dawn-ion-propulsion"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cesium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-cesium"
+    },
+    {
+      "institution": "see Source index",
+      "url": "#/sources/usgs-mcs-2026-barite",
+      "license": "see Source index",
+      "notes": "usgs-mcs-2026-barite"
+    },
+    {
+      "institution": "Nature Communications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634498/",
+      "license": "Creative Commons Attribution 4.0 (CC BY 4.0), as stated on the page",
+      "notes": "ihli-2017-fcc-3d-deactivation"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2026-rare-earths"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/fs/2002/fs087-02/",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-fs087-02"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-zirconium-hafnium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs2025-zr-hf"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-tantalum.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs2025-tantalum"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-tungsten.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs2025-tungsten"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-rhenium.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs2025-rhenium"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-platinum-group.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs2025-pgm"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-gold.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs2025-gold"
+    },
+    {
+      "institution": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-mercury.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs2025-mercury"
+    },
+    {
+      "institution": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-thallium.pdf",
+      "license": "U.S. Government work, public domain (as stated by USGS: no copyright restriction on USGS publications)",
+      "notes": "usgs-mcs2025-thallium"
+    },
+    {
+      "institution": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lead.pdf",
+      "license": "U.S. Government work, public domain (as stated by USGS: no copyright restriction on USGS publications)",
+      "notes": "usgs-mcs2025-lead"
+    },
+    {
+      "institution": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bismuth.pdf",
+      "license": "U.S. Government work, public domain (as stated by USGS: no copyright restriction on USGS publications)",
+      "notes": "usgs-mcs2025-bismuth"
+    },
+    {
+      "institution": "Sahlgrenska University Hospital; University of Gothenburg",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9859440/",
+      "license": "Creative Commons Attribution License (CC BY)",
+      "notes": "albertsson-2022-at211-trials"
+    },
+    {
+      "institution": "EPA",
+      "url": "https://19january2021snapshot.epa.gov/radiation/radionuclide-basics-radium_.html",
+      "license": "U.S. Government work, public domain (no licence statement on page)",
+      "notes": "epa-rn-basics-radium"
+    },
+    {
+      "institution": "ORNL / U.S. Department of Energy",
+      "url": "https://www.ornl.gov/news/ornl-meets-key-fda-milestone-cancer-fighting-ac-225-isotope",
+      "license": "DOE national laboratory web page; no licence statement found",
+      "notes": "ornl-ac225-fda-dmf"
+    },
+    {
+      "institution": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-thorium.pdf",
+      "license": "U.S. Government work, public domain (as stated by USGS: no copyright restriction on USGS publications)",
+      "notes": "usgs-mcs2025-thorium"
+    },
+    {
+      "institution": "EPA",
+      "url": "https://19january2021snapshot.epa.gov/radiation/radionuclide-basics-thorium_.html",
+      "license": "U.S. Government work, public domain (no licence statement on page)",
+      "notes": "epa-rn-basics-thorium"
+    },
+    {
+      "institution": "EIA",
+      "url": "https://www.eia.gov/energyexplained/nuclear/nuclear-power-plants.php",
+      "license": "U.S. Government work, public domain (no licence statement on page)",
+      "notes": "eia-nuclear-explained-power-plants"
+    },
+    {
+      "institution": "EIA",
+      "url": "https://www.eia.gov/energyexplained/nuclear/",
+      "license": "U.S. Government work, public domain (no licence statement on page)",
+      "notes": "eia-nuclear-explained"
+    },
+    {
+      "institution": "EPA",
+      "url": "https://19january2021snapshot.epa.gov/radiation/radionuclide-basics-uranium_.html",
+      "license": "U.S. Government work, public domain (no licence statement on page)",
+      "notes": "epa-rn-basics-uranium"
+    },
+    {
+      "institution": "EIA",
+      "url": "https://www.eia.gov/energyexplained/nuclear/the-nuclear-fuel-cycle.php",
+      "license": "U.S. Government work, public domain (no licence statement on page)",
+      "notes": "eia-nuclear-explained-fuel-cycle"
+    },
+    {
+      "institution": "ORNL / U.S. Department of Energy",
+      "url": "https://www.ornl.gov/news/making-fuel-exploring-space",
+      "license": "DOE national laboratory web page; no licence statement found",
+      "notes": "ornl-making-fuel-exploring-space"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/video-detail/gphs-animation-2013-labes/",
+      "license": "U.S. Government work, public domain (NASA content generally not copyrighted)",
+      "notes": "nasa-gphs-animation"
+    },
+    {
+      "institution": "EPA",
+      "url": "https://19january2021snapshot.epa.gov/radiation/radionuclide-basics-plutonium_.html",
+      "license": "U.S. Government work, public domain (no licence statement on page)",
+      "notes": "epa-rn-basics-plutonium"
+    },
+    {
+      "institution": "EPA",
+      "url": "https://www.epa.gov/radtown/americium-ionization-smoke-detectors",
+      "license": "U.S. Government work, public domain (no licence statement on page)",
+      "notes": "epa-radtown-americium-smoke"
+    },
+    {
+      "institution": "NASA PDS",
+      "url": "https://pds.nasa.gov/data/mpfr-m-apxs-2-edr-v1.0/mprv_0001/document/apxsinst.htm",
+      "license": "U.S. Government work, public domain (no licence statement on page)",
+      "notes": "nasa-pds-apxs-pathfinder"
+    },
+    {
+      "institution": "ORNL / U.S. Department of Energy",
+      "url": "https://wwwplatform.ornl.gov/news/tiny-amounts-rare-radioisotopes-recovered-during-californium-252-production-high-demand/",
+      "license": "DOE national laboratory web page; no licence statement found",
+      "notes": "ornl-berkelium-einsteinium-recovery"
+    },
+    {
+      "institution": "ORNL / U.S. Department of Energy",
+      "url": "https://www.ornl.gov/news/ornl-begins-implementation-new-californium-252-production-contract/",
+      "license": "DOE national laboratory web page; no licence statement found",
+      "notes": "ornl-cf252-contract"
+    },
+    {
+      "institution": "ORNL / U.S. Department of Energy",
+      "url": "https://www.ornl.gov/news/ornls-californium-252-will-play-pivotal-role-new-reactor-startups",
+      "license": "DOE national laboratory web page; no licence statement found",
+      "notes": "ornl-cf252-reactor-startups"
+    },
+    {
+      "institution": "Oak Ridge National Laboratory (U.S. DOE)",
+      "url": "https://www.osti.gov/servlets/purl/5813519",
+      "license": "U.S. Government work (DOE-sponsored report on OSTI)",
+      "notes": "ornl-bigelow-1985-es254"
+    },
+    {
+      "institution": "Lawrence Berkeley Laboratory (U.S. DOE)",
+      "url": "https://www.osti.gov/servlets/purl/6468225",
+      "license": "U.S. Government work (DOE-supported report on OSTI)",
+      "notes": "lbl-seaborg-1980-md-symposium"
+    },
+    {
+      "institution": "FRIB / NNDC (Brookhaven National Laboratory), U.S. Department of Energy supported",
+      "url": "https://www.nndc.bnl.gov/discovery/",
+      "license": "No licence stated on the abstract PDFs; numeric values with short quotes only",
+      "notes": "nndc-discovery-of-nuclides"
+    },
+    {
+      "institution": "National Institute of Standards and Technology",
+      "url": "https://cccbdb.nist.gov/expgeom2x.asp",
+      "license": "U.S. Government work, public domain (NIST SRD 101)",
+      "notes": "nist-cccbdb-22"
+    },
+    {
+      "institution": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-salt.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2025-salt"
+    },
+    {
+      "institution": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-nitrogen.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2025-nitrogen"
+    },
+    {
+      "institution": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-crushed.pdf",
+      "license": "U.S. Government work, public domain",
+      "notes": "usgs-mcs-2025-stone-crushed"
+    },
+    {
+      "institution": "EIA",
+      "url": "https://www.eia.gov/energyexplained/natural-gas/use-of-natural-gas.php",
+      "license": "U.S. Government work, public domain",
+      "notes": "eia-use-of-natural-gas"
+    },
+    {
+      "institution": "DOE",
+      "url": "https://www.energy.gov/eere/fuelcells/hydrogen-production",
+      "license": "U.S. Government work, public domain",
+      "notes": "doe-hydrogen-production"
+    },
+    {
+      "institution": "EIA",
+      "url": "https://www.eia.gov/energyexplained/hydrocarbon-gas-liquids/uses-of-hydrocarbon-gas-liquids.php",
+      "license": "U.S. Government work, public domain",
+      "notes": "eia-uses-of-hgl"
+    },
+    {
+      "institution": "EIA",
+      "url": "https://www.eia.gov/energyexplained/biofuels/ethanol.php",
+      "license": "U.S. Government work, public domain",
+      "notes": "eia-ethanol-basics"
+    },
+    {
+      "institution": "see Source index",
+      "url": "#/sources/usgs-cir1441",
+      "license": "see Source index",
+      "notes": "usgs-cir1441"
+    },
+    {
+      "institution": "FDA",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "license": "U.S. Government work, public domain",
+      "notes": "fda-caffeine"
+    },
+    {
+      "institution": "U.S. National Library of Medicine",
+      "url": "https://medlineplus.gov/druginfo/meds/a682878.html",
+      "license": "U.S. Government work, public domain",
+      "notes": "medlineplus-aspirin"
+    },
+    {
+      "institution": "National Institutes of Health",
+      "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol",
+      "license": "U.S. Government work, public domain (page carries a third-party video credit not used)",
+      "notes": "nhlbi-blood-cholesterol"
+    },
+    {
+      "institution": "National Institutes of Health",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes",
+      "license": "U.S. Government work, public domain",
+      "notes": "niddk-what-is-diabetes"
+    }
+  ],
+  "adapter": "scripts/ingestion/curated-scale.ts",
+  "warnings": [
+    "Object = dominant end use (USGS and other U.S. Government sources); where no end-use split exists the use is flagged best-sourced-use.",
+    "Object sizes exist only where an allowed source states one; the rest are listed with the use and drawn without an object.",
+    "Nucleus and atom rungs are derived (2 × radius).",
+    "Superheavy elements (Z ≥ 99) have discovery counts only; nothing is drawn.",
+    "Excluded: unreviewed arXiv bonding radii.",
+    "molecule sodium-chloride not matched to molecules.json (name taken from the id)",
+    "molecule calcium-carbonate not matched to molecules.json (name taken from the id)",
+    "molecule hydrogen not matched to molecules.json (name taken from the id)"
+  ],
+  "output": "datasets/atomic/scale-chain.json",
+  "retrievedAt": "2026-12-13T21:49:55.071Z",
+  "bytes": 311254,
+  "sha256": "4d0c5d10bab737038f882e2d6735285e0630664bf5ace9a11cdc34324a23371c"
+}
