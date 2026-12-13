@@ -1,0 +1,4369 @@
+[
+ {
+  "slug": "newtons-laws-of-motion",
+  "title": "Newton’s laws of motion",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-newton",
+    "title": "Newton’s Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/Newt.html",
+    "usedFor": [
+     "first law (rest or uniform straight-line motion unless acted on by an external force); second law uses the net external force, N = kg·m/s²; third law (forces occur in equal and opposite pairs)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "newtons-laws-of-motion#1",
+    "field": "summary",
+    "text": "Three rules linking force and motion: objects keep their motion unless pushed, F = ma, and forces come in equal and opposite pairs."
+   },
+   {
+    "sid": "newtons-laws-of-motion#2",
+    "field": "foundational.body",
+    "text": "A force is a push or a pull."
+   },
+   {
+    "sid": "newtons-laws-of-motion#3",
+    "field": "foundational.body",
+    "text": "Newton’s first law says an object stays still, or keeps moving in a straight line at steady speed, unless an outside force acts on it."
+   },
+   {
+    "sid": "newtons-laws-of-motion#4",
+    "field": "foundational.body",
+    "text": "That is why a passenger lurches forward when a bus brakes: their body keeps going."
+   },
+   {
+    "sid": "newtons-laws-of-motion#5",
+    "field": "foundational.body",
+    "text": "The second law says a bigger net (total) force gives a bigger change in motion, and a heavier object needs more force for the same change."
+   },
+   {
+    "sid": "newtons-laws-of-motion#6",
+    "field": "foundational.body",
+    "text": "The third law says forces come in pairs: when you push on a wall, the wall pushes back on you just as hard."
+   },
+   {
+    "sid": "newtons-laws-of-motion#7",
+    "field": "intermediate.body",
+    "text": "The first law defines an inertial frame: one in which a body with no net force on it moves at constant velocity."
+   },
+   {
+    "sid": "newtons-laws-of-motion#8",
+    "field": "intermediate.body",
+    "text": "Inertia is the tendency of mass to resist changes in velocity."
+   },
+   {
+    "sid": "newtons-laws-of-motion#9",
+    "field": "intermediate.body",
+    "text": "The second law applies to the net external force — the vector sum of all forces on the body."
+   },
+   {
+    "sid": "newtons-laws-of-motion#10",
+    "field": "intermediate.body",
+    "text": "Acceleration is in the direction of the net force, not necessarily the direction of motion."
+   },
+   {
+    "sid": "newtons-laws-of-motion#11",
+    "field": "intermediate.body",
+    "text": "The unit of force, the newton, is 1 kg·m/s²."
+   },
+   {
+    "sid": "newtons-laws-of-motion#12",
+    "field": "intermediate.body",
+    "text": "Third-law pairs act on different bodies, so they never cancel each other."
+   },
+   {
+    "sid": "newtons-laws-of-motion#13",
+    "field": "intermediate.body",
+    "text": "The Earth pulls you down with your weight; you pull the Earth up with an equal force."
+   },
+   {
+    "sid": "newtons-laws-of-motion#14",
+    "field": "intermediate.steps",
+    "text": "Draw the body on its own."
+   },
+   {
+    "sid": "newtons-laws-of-motion#15",
+    "field": "intermediate.steps",
+    "text": "Add every force acting on it (gravity, contact, tension, friction)."
+   },
+   {
+    "sid": "newtons-laws-of-motion#16",
+    "field": "intermediate.steps",
+    "text": "Add them as vectors to get the net force."
+   },
+   {
+    "sid": "newtons-laws-of-motion#17",
+    "field": "intermediate.steps",
+    "text": "Divide by mass to get the acceleration."
+   },
+   {
+    "sid": "newtons-laws-of-motion#18",
+    "field": "advanced.body",
+    "text": "In its general form the second law is F = dp/dt, which reduces to F = ma when mass is constant."
+   },
+   {
+    "sid": "newtons-laws-of-motion#19",
+    "field": "advanced.body",
+    "text": "Combined with the third law it implies conservation of momentum for an isolated system."
+   },
+   {
+    "sid": "newtons-laws-of-motion#20",
+    "field": "advanced.body",
+    "text": "Validity: Newtonian mechanics holds in inertial frames, at speeds far below the speed of light and on scales where quantum effects are negligible."
+   },
+   {
+    "sid": "newtons-laws-of-motion#21",
+    "field": "advanced.body",
+    "text": "In rotating frames fictitious forces (centrifugal, Coriolis) must be added; near light speed special relativity replaces it; for atoms and electrons quantum mechanics does."
+   },
+   {
+    "sid": "newtons-laws-of-motion#22",
+    "field": "advanced.body",
+    "text": "Measurement: forces are measured with calibrated spring or load-cell balances; accelerations with accelerometers, timing gates or video tracking."
+   },
+   {
+    "sid": "newtons-laws-of-motion#23",
+    "field": "analogy.text",
+    "text": "A shopping trolley: a full one is harder to start and stop than an empty one (more mass, more inertia)."
+   },
+   {
+    "sid": "newtons-laws-of-motion#24",
+    "field": "analogy.limits",
+    "text": "Wheel friction hides the first law in daily life; real trolleys slow down because of friction, not because motion “runs out”."
+   },
+   {
+    "sid": "newtons-laws-of-motion#25",
+    "field": "equations.expr",
+    "text": "Second law (constant mass): F_net = m·a"
+   },
+   {
+    "sid": "newtons-laws-of-motion#26",
+    "field": "equations.validity",
+    "text": "Inertial frame, speeds ≪ c, constant mass."
+   },
+   {
+    "sid": "newtons-laws-of-motion#27",
+    "field": "equations.variable",
+    "text": "F_net = net external force (vector sum) [N]"
+   },
+   {
+    "sid": "newtons-laws-of-motion#28",
+    "field": "equations.variable",
+    "text": "m = mass [kg]"
+   },
+   {
+    "sid": "newtons-laws-of-motion#29",
+    "field": "equations.variable",
+    "text": "a = acceleration [m/s²]"
+   },
+   {
+    "sid": "newtons-laws-of-motion#30",
+    "field": "equations.expr",
+    "text": "Second law (general): F_net = dp/dt"
+   },
+   {
+    "sid": "newtons-laws-of-motion#31",
+    "field": "equations.variable",
+    "text": "p = momentum m·v [kg·m/s]"
+   },
+   {
+    "sid": "newtons-laws-of-motion#32",
+    "field": "equations.variable",
+    "text": "t = time [s]"
+   },
+   {
+    "sid": "newtons-laws-of-motion#33",
+    "field": "misconceptions.claim",
+    "text": "A moving object needs a force to keep moving."
+   },
+   {
+    "sid": "newtons-laws-of-motion#34",
+    "field": "misconceptions.correction",
+    "text": "It needs a force only to change its velocity."
+   },
+   {
+    "sid": "newtons-laws-of-motion#35",
+    "field": "misconceptions.correction",
+    "text": "Things slow down in daily life because friction and drag are forces."
+   },
+   {
+    "sid": "newtons-laws-of-motion#36",
+    "field": "misconceptions.claim",
+    "text": "Action and reaction cancel, so nothing can move."
+   },
+   {
+    "sid": "newtons-laws-of-motion#37",
+    "field": "misconceptions.correction",
+    "text": "The two forces act on different objects, so they do not cancel on either one."
+   }
+  ]
+ },
+ {
+  "slug": "conservation-of-energy",
+  "title": "Conservation of energy",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-conservation",
+    "title": "Conservation Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/conser.html",
+    "usedFor": [
+     "energy can neither be created nor destroyed; total energy of an isolated system is constant; momentum of an isolated system is constant"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "conservation-of-energy#1",
+    "field": "summary",
+    "text": "Energy is never created or destroyed; it only changes form or moves between objects."
+   },
+   {
+    "sid": "conservation-of-energy#2",
+    "field": "summary",
+    "text": "The total in an isolated system stays the same."
+   },
+   {
+    "sid": "conservation-of-energy#3",
+    "field": "foundational.body",
+    "text": "Energy is the ability to make things happen — to move, heat or light something."
+   },
+   {
+    "sid": "conservation-of-energy#4",
+    "field": "foundational.body",
+    "text": "It comes in forms: kinetic energy (energy of motion), potential energy (stored energy, such as a raised weight) and thermal energy (heat)."
+   },
+   {
+    "sid": "conservation-of-energy#5",
+    "field": "foundational.body",
+    "text": "Energy is never made or destroyed; it only changes form."
+   },
+   {
+    "sid": "conservation-of-energy#6",
+    "field": "foundational.body",
+    "text": "On a playground swing, energy of height turns into energy of speed at the bottom and back again."
+   },
+   {
+    "sid": "conservation-of-energy#7",
+    "field": "foundational.body",
+    "text": "The swing slowly stops because some energy becomes heat in the air and the chains — it is not lost, just spread out."
+   },
+   {
+    "sid": "conservation-of-energy#8",
+    "field": "intermediate.body",
+    "text": "Work is energy transferred by a force acting through a distance."
+   },
+   {
+    "sid": "conservation-of-energy#9",
+    "field": "intermediate.body",
+    "text": "Power is the rate of transfer (watts = joules per second)."
+   },
+   {
+    "sid": "conservation-of-energy#10",
+    "field": "intermediate.body",
+    "text": "For a closed mechanical system with only conservative forces (gravity, ideal springs) the sum of kinetic and potential energy is constant."
+   },
+   {
+    "sid": "conservation-of-energy#11",
+    "field": "intermediate.body",
+    "text": "Friction and drag are non-conservative: they convert mechanical energy into thermal energy, but the total energy is still conserved."
+   },
+   {
+    "sid": "conservation-of-energy#12",
+    "field": "advanced.body",
+    "text": "The total energy of an isolated system is constant."
+   },
+   {
+    "sid": "conservation-of-energy#13",
+    "field": "advanced.body",
+    "text": "In thermodynamics this is the first law, ΔU = Q − W."
+   },
+   {
+    "sid": "conservation-of-energy#14",
+    "field": "advanced.body",
+    "text": "In special relativity mass is itself a form of energy (E = mc² for a body at rest), so conservation applies to mass–energy."
+   },
+   {
+    "sid": "conservation-of-energy#15",
+    "field": "advanced.body",
+    "text": "Validity: exact for isolated systems in every tested regime."
+   },
+   {
+    "sid": "conservation-of-energy#16",
+    "field": "advanced.body",
+    "text": "In an expanding universe globally defined energy is subtle, because general relativity does not provide a unique conserved total energy in general."
+   },
+   {
+    "sid": "conservation-of-energy#17",
+    "field": "advanced.body",
+    "text": "Measurement: calorimetry (heat), dynamometers (mechanical work), electrical metering (V·I·t)."
+   },
+   {
+    "sid": "conservation-of-energy#18",
+    "field": "equations.expr",
+    "text": "Kinetic energy: KE = ½·m·v²"
+   },
+   {
+    "sid": "conservation-of-energy#19",
+    "field": "equations.validity",
+    "text": "Speeds ≪ c."
+   },
+   {
+    "sid": "conservation-of-energy#20",
+    "field": "equations.variable",
+    "text": "m = mass [kg]"
+   },
+   {
+    "sid": "conservation-of-energy#21",
+    "field": "equations.variable",
+    "text": "v = speed [m/s]"
+   },
+   {
+    "sid": "conservation-of-energy#22",
+    "field": "equations.expr",
+    "text": "Gravitational potential energy near a surface: PE = m·g·h"
+   },
+   {
+    "sid": "conservation-of-energy#23",
+    "field": "equations.validity",
+    "text": "Heights small compared with the planet’s radius, so g is constant."
+   },
+   {
+    "sid": "conservation-of-energy#24",
+    "field": "equations.variable",
+    "text": "g = gravitational field strength [N/kg]"
+   },
+   {
+    "sid": "conservation-of-energy#25",
+    "field": "equations.variable",
+    "text": "h = height above a reference level [m]"
+   },
+   {
+    "sid": "conservation-of-energy#26",
+    "field": "equations.expr",
+    "text": "First law of thermodynamics: ΔU = Q − W"
+   },
+   {
+    "sid": "conservation-of-energy#27",
+    "field": "equations.variable",
+    "text": "ΔU = change in internal energy [J]"
+   },
+   {
+    "sid": "conservation-of-energy#28",
+    "field": "equations.variable",
+    "text": "Q = heat added to the system [J]"
+   },
+   {
+    "sid": "conservation-of-energy#29",
+    "field": "equations.variable",
+    "text": "W = work done by the system [J]"
+   },
+   {
+    "sid": "conservation-of-energy#30",
+    "field": "misconceptions.claim",
+    "text": "Energy gets used up."
+   },
+   {
+    "sid": "conservation-of-energy#31",
+    "field": "misconceptions.correction",
+    "text": "It is converted, usually into thermal energy spread so thinly that it is hard to use again."
+   },
+   {
+    "sid": "conservation-of-energy#32",
+    "field": "misconceptions.correction",
+    "text": "The amount is unchanged."
+   }
+  ]
+ },
+ {
+  "slug": "conservation-of-momentum",
+  "title": "Conservation of momentum",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-conservation",
+    "title": "Conservation Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/conser.html",
+    "usedFor": [
+     "energy can neither be created nor destroyed; total energy of an isolated system is constant; momentum of an isolated system is constant"
+    ]
+   },
+   {
+    "id": "hyperphysics-newton",
+    "title": "Newton’s Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/Newt.html",
+    "usedFor": [
+     "first law (rest or uniform straight-line motion unless acted on by an external force); second law uses the net external force, N = kg·m/s²; third law (forces occur in equal and opposite pairs)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "conservation-of-momentum#1",
+    "field": "summary",
+    "text": "Momentum (mass × velocity) of an isolated system stays constant, which explains recoil, collisions and rockets."
+   },
+   {
+    "sid": "conservation-of-momentum#2",
+    "field": "foundational.body",
+    "text": "Momentum is “mass in motion”: mass times velocity (speed in a given direction)."
+   },
+   {
+    "sid": "conservation-of-momentum#3",
+    "field": "foundational.body",
+    "text": "When objects only push on each other, their total momentum does not change."
+   },
+   {
+    "sid": "conservation-of-momentum#4",
+    "field": "foundational.body",
+    "text": "Stand on a skateboard and throw a heavy ball forward: you roll backward."
+   },
+   {
+    "sid": "conservation-of-momentum#5",
+    "field": "foundational.body",
+    "text": "The ball’s forward momentum is balanced by your backward momentum, so the total stays zero."
+   },
+   {
+    "sid": "conservation-of-momentum#6",
+    "field": "intermediate.body",
+    "text": "Momentum is a vector."
+   },
+   {
+    "sid": "conservation-of-momentum#7",
+    "field": "intermediate.body",
+    "text": "Internal forces between parts of a system come in third-law pairs, so they change the momenta of the parts by equal and opposite amounts and leave the total unchanged."
+   },
+   {
+    "sid": "conservation-of-momentum#8",
+    "field": "intermediate.body",
+    "text": "In every collision momentum is conserved."
+   },
+   {
+    "sid": "conservation-of-momentum#9",
+    "field": "intermediate.body",
+    "text": "Kinetic energy is conserved only in elastic collisions; in inelastic ones some becomes heat, sound or deformation."
+   },
+   {
+    "sid": "conservation-of-momentum#10",
+    "field": "advanced.body",
+    "text": "From F_net = dp/dt, if the net external force is zero, dp_total/dt = 0."
+   },
+   {
+    "sid": "conservation-of-momentum#11",
+    "field": "advanced.body",
+    "text": "More deeply, momentum conservation follows from the uniformity of space (translation symmetry)."
+   },
+   {
+    "sid": "conservation-of-momentum#12",
+    "field": "advanced.body",
+    "text": "Validity: holds in every tested regime; in relativity p = γmv, and in electromagnetism the field itself carries momentum."
+   },
+   {
+    "sid": "conservation-of-momentum#13",
+    "field": "equations.expr",
+    "text": "Momentum: p = m·v"
+   },
+   {
+    "sid": "conservation-of-momentum#14",
+    "field": "equations.validity",
+    "text": "Speeds ≪ c (otherwise p = γmv)."
+   },
+   {
+    "sid": "conservation-of-momentum#15",
+    "field": "equations.variable",
+    "text": "p = momentum [kg·m/s]"
+   },
+   {
+    "sid": "conservation-of-momentum#16",
+    "field": "equations.variable",
+    "text": "m = mass [kg]"
+   },
+   {
+    "sid": "conservation-of-momentum#17",
+    "field": "equations.variable",
+    "text": "v = velocity [m/s]"
+   },
+   {
+    "sid": "conservation-of-momentum#18",
+    "field": "equations.expr",
+    "text": "Conservation: Σ p_before = Σ p_after"
+   },
+   {
+    "sid": "conservation-of-momentum#19",
+    "field": "equations.validity",
+    "text": "No net external force on the system."
+   },
+   {
+    "sid": "conservation-of-momentum#20",
+    "field": "equations.variable",
+    "text": "Σ p = vector sum of momenta of all parts [kg·m/s]"
+   },
+   {
+    "sid": "conservation-of-momentum#21",
+    "field": "misconceptions.claim",
+    "text": "A rocket needs air to push against."
+   },
+   {
+    "sid": "conservation-of-momentum#22",
+    "field": "misconceptions.correction",
+    "text": "It pushes exhaust backward; the exhaust pushes the rocket forward."
+   },
+   {
+    "sid": "conservation-of-momentum#23",
+    "field": "misconceptions.correction",
+    "text": "Momentum conservation works in vacuum."
+   }
+  ]
+ },
+ {
+  "slug": "universal-gravitation",
+  "title": "Newton’s law of universal gravitation",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   },
+   {
+    "id": "iau-2015-b3",
+    "title": "IAU 2015 Resolution B3",
+    "url": "https://www.iau.org/Iau/Publications/List-of-Resolutions",
+    "usedFor": [
+     "nominal solar radius, luminosity, GM☉, effective temperature 5772 K; GM⊕",
+     "nominal jovian GM and equatorial radii of Jupiter and Earth (exoplanet unit conversions)",
+     "parsec definition (B2)"
+    ]
+   },
+   {
+    "id": "moulton-1914",
+    "title": "An Introduction to Celestial Mechanics",
+    "url": "https://archive.org/details/cu31924072676756",
+    "usedFor": [
+     "escape speed V² = 2gR (11,180 m/s); vis-viva; V_p : V_c = √2 : 1; Kepler’s third law"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "universal-gravitation#1",
+    "field": "summary",
+    "text": "Every two masses attract with a force proportional to both masses and to one over the square of their distance."
+   },
+   {
+    "sid": "universal-gravitation#2",
+    "field": "foundational.body",
+    "text": "Gravity is the attraction between any two objects that have mass (amount of matter)."
+   },
+   {
+    "sid": "universal-gravitation#3",
+    "field": "foundational.body",
+    "text": "It is weak between everyday objects but huge for planets and stars."
+   },
+   {
+    "sid": "universal-gravitation#4",
+    "field": "foundational.body",
+    "text": "The same pull that makes an apple fall keeps the Moon circling the Earth."
+   },
+   {
+    "sid": "universal-gravitation#5",
+    "field": "foundational.body",
+    "text": "Twice the distance gives one quarter of the pull."
+   },
+   {
+    "sid": "universal-gravitation#6",
+    "field": "intermediate.body",
+    "text": "The force is always attractive and acts along the line joining the two centres."
+   },
+   {
+    "sid": "universal-gravitation#7",
+    "field": "intermediate.body",
+    "text": "Outside a spherical body, it acts as if all the mass were at the centre."
+   },
+   {
+    "sid": "universal-gravitation#8",
+    "field": "intermediate.body",
+    "text": "Weight is the gravitational force on you; mass is how much matter you have."
+   },
+   {
+    "sid": "universal-gravitation#9",
+    "field": "intermediate.body",
+    "text": "Your mass is the same on the Moon; your weight is less."
+   },
+   {
+    "sid": "universal-gravitation#10",
+    "field": "advanced.body",
+    "text": "G = 6.674 30 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2018) is one of the least precisely known constants."
+   },
+   {
+    "sid": "universal-gravitation#11",
+    "field": "advanced.body",
+    "text": "Astronomers usually use the product GM, which orbits measure far more precisely (e.g."
+   },
+   {
+    "sid": "universal-gravitation#12",
+    "field": "advanced.body",
+    "text": "GM⊕ = 3.986 004 × 10¹⁴ m³/s², IAU nominal)."
+   },
+   {
+    "sid": "universal-gravitation#13",
+    "field": "advanced.body",
+    "text": "Validity: excellent for weak fields and slow speeds."
+   },
+   {
+    "sid": "universal-gravitation#14",
+    "field": "advanced.body",
+    "text": "General relativity is needed for strong fields, precise orbits near the Sun (Mercury’s perihelion advance) and light bending."
+   },
+   {
+    "sid": "universal-gravitation#15",
+    "field": "advanced.body",
+    "text": "Measurement: G with torsion balances (Cavendish type); GM from orbital periods and radii via Kepler’s third law."
+   },
+   {
+    "sid": "universal-gravitation#16",
+    "field": "equations.expr",
+    "text": "Newton’s law of gravitation: F = G·m₁·m₂ / r²"
+   },
+   {
+    "sid": "universal-gravitation#17",
+    "field": "equations.validity",
+    "text": "Weak fields, speeds ≪ c; point masses or spherically symmetric bodies."
+   },
+   {
+    "sid": "universal-gravitation#18",
+    "field": "equations.variable",
+    "text": "F = magnitude of the attractive force [N]"
+   },
+   {
+    "sid": "universal-gravitation#19",
+    "field": "equations.variable",
+    "text": "G = Newtonian constant of gravitation [m³ kg⁻¹ s⁻²]"
+   },
+   {
+    "sid": "universal-gravitation#20",
+    "field": "equations.variable",
+    "text": "m₁, m₂ = the two masses [kg]"
+   },
+   {
+    "sid": "universal-gravitation#21",
+    "field": "equations.variable",
+    "text": "r = distance between centres [m]"
+   },
+   {
+    "sid": "universal-gravitation#22",
+    "field": "misconceptions.claim",
+    "text": "There is no gravity on the International Space Station."
+   },
+   {
+    "sid": "universal-gravitation#23",
+    "field": "misconceptions.correction",
+    "text": "Gravity there is only slightly weaker than at the ground; astronauts float because they and the station are falling around the Earth together."
+   },
+   {
+    "sid": "universal-gravitation#24",
+    "field": "misconceptions.claim",
+    "text": "Heavier objects fall faster."
+   },
+   {
+    "sid": "universal-gravitation#25",
+    "field": "misconceptions.correction",
+    "text": "Without air resistance all objects fall with the same acceleration; the larger force on a heavier object is matched by its larger inertia."
+   },
+   {
+    "sid": "universal-gravitation#26",
+    "field": "openQuestions",
+    "text": "Whether gravity on galaxy scales is fully described by general relativity plus dark matter, or needs modification, is still debated (see the Dark matter or modified gravity view)."
+   }
+  ]
+ },
+ {
+  "slug": "ideal-gas-law",
+  "title": "Ideal gas law",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-ideal-gas",
+    "title": "Ideal Gas Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/idegas.html",
+    "usedFor": [
+     "PV = nRT and PV = NkT with absolute pressure and temperature; R = 8.3145 J/(mol·K); k = R/N_A; Boyle’s and Charles’ laws as special cases"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "ideal-gas-law#1",
+    "field": "summary",
+    "text": "For many gases, pressure × volume is proportional to the amount of gas × absolute temperature: PV = nRT."
+   },
+   {
+    "sid": "ideal-gas-law#2",
+    "field": "foundational.body",
+    "text": "A gas is made of tiny particles flying about and hitting the walls of their container."
+   },
+   {
+    "sid": "ideal-gas-law#3",
+    "field": "foundational.body",
+    "text": "Pressure is the push of those hits on each square metre of wall."
+   },
+   {
+    "sid": "ideal-gas-law#4",
+    "field": "foundational.body",
+    "text": "Squeeze a gas into less space and the particles hit the walls more often, so pressure rises."
+   },
+   {
+    "sid": "ideal-gas-law#5",
+    "field": "foundational.body",
+    "text": "Heat it and they move faster and hit harder."
+   },
+   {
+    "sid": "ideal-gas-law#6",
+    "field": "foundational.body",
+    "text": "That is why a bicycle tyre feels firmer on a hot day."
+   },
+   {
+    "sid": "ideal-gas-law#7",
+    "field": "intermediate.body",
+    "text": "Boyle’s law (fixed temperature): pressure is inversely proportional to volume."
+   },
+   {
+    "sid": "ideal-gas-law#8",
+    "field": "intermediate.body",
+    "text": "Charles’s law (fixed pressure): volume is proportional to absolute temperature."
+   },
+   {
+    "sid": "ideal-gas-law#9",
+    "field": "intermediate.body",
+    "text": "Both are special cases of PV = nRT."
+   },
+   {
+    "sid": "ideal-gas-law#10",
+    "field": "intermediate.body",
+    "text": "Temperatures must be absolute (kelvin) and pressures absolute (not gauge)."
+   },
+   {
+    "sid": "ideal-gas-law#11",
+    "field": "intermediate.body",
+    "text": "The amount of gas can be counted in moles (n) or molecules (N)."
+   },
+   {
+    "sid": "ideal-gas-law#12",
+    "field": "intermediate.steps",
+    "text": "Convert temperature to kelvin."
+   },
+   {
+    "sid": "ideal-gas-law#13",
+    "field": "intermediate.steps",
+    "text": "Use absolute pressure."
+   },
+   {
+    "sid": "ideal-gas-law#14",
+    "field": "intermediate.steps",
+    "text": "Hold the quantities that are fixed; the rest must change together so PV/(nT) stays equal to R."
+   },
+   {
+    "sid": "ideal-gas-law#15",
+    "field": "advanced.body",
+    "text": "Kinetic theory derives PV = NkT by treating molecules as point particles that interact only in elastic collisions; the mean translational kinetic energy per molecule is (3/2)kT."
+   },
+   {
+    "sid": "ideal-gas-law#16",
+    "field": "advanced.body",
+    "text": "Validity: real gases deviate at high pressure (molecular volume matters) and at low temperature near condensation (attractions matter)."
+   },
+   {
+    "sid": "ideal-gas-law#17",
+    "field": "advanced.body",
+    "text": "Equations such as van der Waals or reference equations of state are used there."
+   },
+   {
+    "sid": "ideal-gas-law#18",
+    "field": "advanced.body",
+    "text": "Measurement: pressure with manometers or gauges, temperature with calibrated thermometers, amount from mass and molar mass."
+   },
+   {
+    "sid": "ideal-gas-law#19",
+    "field": "analogy.text",
+    "text": "Balls bouncing in a box: more balls, faster balls or a smaller box all mean more hits on the walls."
+   },
+   {
+    "sid": "ideal-gas-law#20",
+    "field": "analogy.limits",
+    "text": "Real molecules have size and attract each other weakly; the simple picture ignores both, which is why it fails for dense or cold gases."
+   },
+   {
+    "sid": "ideal-gas-law#21",
+    "field": "equations.expr",
+    "text": "Ideal gas law (molar form): P·V = n·R·T"
+   },
+   {
+    "sid": "ideal-gas-law#22",
+    "field": "equations.validity",
+    "text": "Low density, temperatures well above condensation."
+   },
+   {
+    "sid": "ideal-gas-law#23",
+    "field": "equations.variable",
+    "text": "P = absolute pressure [Pa]"
+   },
+   {
+    "sid": "ideal-gas-law#24",
+    "field": "equations.variable",
+    "text": "V = volume [m³]"
+   },
+   {
+    "sid": "ideal-gas-law#25",
+    "field": "equations.variable",
+    "text": "n = amount of gas [mol]"
+   },
+   {
+    "sid": "ideal-gas-law#26",
+    "field": "equations.variable",
+    "text": "R = molar gas constant, 8.3145 J/(mol·K) (= N_A·k_B) [J mol⁻¹ K⁻¹]"
+   },
+   {
+    "sid": "ideal-gas-law#27",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]"
+   },
+   {
+    "sid": "ideal-gas-law#28",
+    "field": "equations.expr",
+    "text": "Ideal gas law (molecular form): P·V = N·k_B·T"
+   },
+   {
+    "sid": "ideal-gas-law#29",
+    "field": "equations.variable",
+    "text": "N = number of molecules [1]"
+   },
+   {
+    "sid": "ideal-gas-law#30",
+    "field": "equations.variable",
+    "text": "k_B = Boltzmann constant, 1.380 649 × 10⁻²³ J/K (exact) [J/K]"
+   },
+   {
+    "sid": "ideal-gas-law#31",
+    "field": "misconceptions.claim",
+    "text": "Doubling the temperature from 10 °C to 20 °C doubles the pressure."
+   },
+   {
+    "sid": "ideal-gas-law#32",
+    "field": "misconceptions.correction",
+    "text": "Only kelvin temperatures are proportional: 283 K → 293 K is a rise of about 3.5 %."
+   }
+  ]
+ },
+ {
+  "slug": "second-law-of-thermodynamics",
+  "title": "Second law of thermodynamics and entropy",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-second-law",
+    "title": "Second Law of Thermodynamics",
+    "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw.html",
+    "usedFor": [
+     "Kelvin–Planck (heat-engine) and Clausius (refrigerator) statements; in any cyclic process the entropy will either increase or remain the same"
+    ]
+   },
+   {
+    "id": "carnot-1824",
+    "title": "Réflexions sur la puissance motrice du feu",
+    "url": "https://archive.org/details/bub_gb_QX9iIWF3yOMC",
+    "usedFor": [
+     "the motive power of heat fixed only by the temperatures (p. 38)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "second-law-of-thermodynamics#1",
+    "field": "summary",
+    "text": "Heat flows on its own only from hot to cold, no engine turns all heat into work, and total entropy never decreases."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#2",
+    "field": "foundational.body",
+    "text": "Heat (energy moving because of a temperature difference) flows by itself only from hot things to cold things."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#3",
+    "field": "foundational.body",
+    "text": "A hot drink cools to room temperature; a cold room never warms the drink up."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#4",
+    "field": "foundational.body",
+    "text": "A fridge can move heat from cold to hot, but only by using energy from the plug."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#5",
+    "field": "foundational.body",
+    "text": "Entropy is a measure of how spread out energy is, and in a closed system it never goes down."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#6",
+    "field": "intermediate.body",
+    "text": "Kelvin–Planck statement: no cyclic engine can take heat from a hot reservoir and turn all of it into work."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#7",
+    "field": "intermediate.body",
+    "text": "Clausius statement: heat cannot flow from a colder body to a warmer one without work being done."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#8",
+    "field": "intermediate.body",
+    "text": "The two statements are equivalent."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#9",
+    "field": "intermediate.body",
+    "text": "They limit the efficiency of every heat engine to the Carnot value, which depends only on the hot and cold temperatures."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#10",
+    "field": "advanced.body",
+    "text": "For a reversible transfer dS = δQ/T."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#11",
+    "field": "advanced.body",
+    "text": "For an isolated system ΔS ≥ 0, with equality only for reversible processes."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#12",
+    "field": "advanced.body",
+    "text": "Statistically, S = k_B ln Ω, where Ω is the number of microscopic arrangements consistent with the macroscopic state."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#13",
+    "field": "advanced.body",
+    "text": "Validity: a statistical law; for macroscopic systems violations are so improbable they are never seen, but for very small systems over short times fluctuations can briefly lower entropy."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#14",
+    "field": "equations.expr",
+    "text": "Carnot efficiency: η_max = 1 − T_c / T_h"
+   },
+   {
+    "sid": "second-law-of-thermodynamics#15",
+    "field": "equations.validity",
+    "text": "Reversible engine between two reservoirs."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#16",
+    "field": "equations.variable",
+    "text": "η_max = maximum fraction of heat convertible to work [1]"
+   },
+   {
+    "sid": "second-law-of-thermodynamics#17",
+    "field": "equations.variable",
+    "text": "T_c = cold reservoir temperature [K]"
+   },
+   {
+    "sid": "second-law-of-thermodynamics#18",
+    "field": "equations.variable",
+    "text": "T_h = hot reservoir temperature [K]"
+   },
+   {
+    "sid": "second-law-of-thermodynamics#19",
+    "field": "equations.expr",
+    "text": "Boltzmann entropy: S = k_B · ln Ω"
+   },
+   {
+    "sid": "second-law-of-thermodynamics#20",
+    "field": "equations.variable",
+    "text": "S = entropy [J/K]"
+   },
+   {
+    "sid": "second-law-of-thermodynamics#21",
+    "field": "equations.variable",
+    "text": "k_B = Boltzmann constant [J/K]"
+   },
+   {
+    "sid": "second-law-of-thermodynamics#22",
+    "field": "equations.variable",
+    "text": "Ω = number of microstates [1]"
+   },
+   {
+    "sid": "second-law-of-thermodynamics#23",
+    "field": "misconceptions.claim",
+    "text": "Living things break the second law by creating order."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#24",
+    "field": "misconceptions.correction",
+    "text": "They are open systems; they lower their own entropy by raising the entropy of their surroundings more (e.g. by releasing heat)."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#25",
+    "field": "misconceptions.claim",
+    "text": "Entropy simply means disorder."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#26",
+    "field": "misconceptions.correction",
+    "text": "“Disorder” is a loose picture."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#27",
+    "field": "misconceptions.correction",
+    "text": "Entropy counts the microscopic arrangements available to a system; sometimes the higher-entropy state looks more ordered (e.g. some crystallisations)."
+   },
+   {
+    "sid": "second-law-of-thermodynamics#28",
+    "field": "openQuestions",
+    "text": "Why the early universe had such low entropy — the origin of the thermodynamic arrow of time — is an open question in cosmology."
+   }
+  ]
+ },
+ {
+  "slug": "blackbody-radiation",
+  "title": "Black-body (thermal) radiation",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "planck-1914",
+    "title": "The Theory of Heat Radiation",
+    "url": "https://archive.org/details/theoryofheatradi00planrich",
+    "usedFor": [
+     "Kirchhoff’s law: the ratio of emissive to absorbing power is independent of the body; a black body has A = 1 (Pt I ch. II §§44–45, eq. 48, pp. 39–40)",
+     "Stefan–Boltzmann u = aT⁴, K = (ac/4π)T⁴ (Pt II ch. II §63, eqs. 75–76, p. 63)",
+     "Wien’s displacement λ_m T = b and Lummer and Pringsheim’s b = 0.294 cm·degree; E_max ∝ T⁵ (Pt II ch. III §§89–90, eqs. 109–111, p. 86)",
+     "Planck’s law E_λ = (c²h/λ⁵)/(e^{ch/kλT} − 1) (Pt IV ch. IV §156, eq. 276, p. 168)"
+    ]
+   },
+   {
+    "id": "nasa-glossary",
+    "title": "NASA Science Universe Glossary",
+    "url": "https://science.nasa.gov/universe/glossary/",
+    "usedFor": [
+     "Stefan–Boltzmann law and σ"
+    ]
+   },
+   {
+    "id": "fixsen-2009",
+    "title": "The Temperature of the Cosmic Microwave Background",
+    "url": "https://doi.org/10.1088/0004-637X/707/2/916",
+    "usedFor": [
+     "CMB temperature 2.72548 ± 0.00057 K (blackbody example; T₀ of the CMB view)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "blackbody-radiation#1",
+    "field": "summary",
+    "text": "Every object glows with light whose colour and brightness depend on its temperature; hotter means brighter and bluer."
+   },
+   {
+    "sid": "blackbody-radiation#2",
+    "field": "foundational.body",
+    "text": "Everything warmer than absolute zero gives off light (electromagnetic radiation)."
+   },
+   {
+    "sid": "blackbody-radiation#3",
+    "field": "foundational.body",
+    "text": "Cool objects such as people glow in infrared, which our eyes cannot see."
+   },
+   {
+    "sid": "blackbody-radiation#4",
+    "field": "foundational.body",
+    "text": "A stove ring heated enough glows red, then orange."
+   },
+   {
+    "sid": "blackbody-radiation#5",
+    "field": "foundational.body",
+    "text": "A black body is an ideal object that absorbs all light falling on it."
+   },
+   {
+    "sid": "blackbody-radiation#6",
+    "field": "foundational.body",
+    "text": "It is also the best possible emitter at each temperature."
+   },
+   {
+    "sid": "blackbody-radiation#7",
+    "field": "intermediate.body",
+    "text": "Wien’s displacement law: the wavelength of peak emission is inversely proportional to temperature."
+   },
+   {
+    "sid": "blackbody-radiation#8",
+    "field": "intermediate.body",
+    "text": "Stefan–Boltzmann law: the total power radiated per square metre grows as T⁴."
+   },
+   {
+    "sid": "blackbody-radiation#9",
+    "field": "intermediate.body",
+    "text": "Kirchhoff’s law: a good absorber at a wavelength is an equally good emitter at that wavelength."
+   },
+   {
+    "sid": "blackbody-radiation#10",
+    "field": "advanced.body",
+    "text": "Planck’s law gives the spectral radiance of a black body; it required the assumption that energy is exchanged in quanta hν, the start of quantum physics."
+   },
+   {
+    "sid": "blackbody-radiation#11",
+    "field": "advanced.body",
+    "text": "Validity: real surfaces emit a fraction ε (emissivity) of the black-body value, often wavelength-dependent."
+   },
+   {
+    "sid": "blackbody-radiation#12",
+    "field": "advanced.body",
+    "text": "The cosmic microwave background is the most perfect black body measured."
+   },
+   {
+    "sid": "blackbody-radiation#13",
+    "field": "advanced.body",
+    "text": "Measurement: radiometers and spectrometers compare an object’s spectrum with Planck curves; this is how star and planet temperatures are found."
+   },
+   {
+    "sid": "blackbody-radiation#14",
+    "field": "equations.expr",
+    "text": "Wien’s displacement law: λ_max · T = b"
+   },
+   {
+    "sid": "blackbody-radiation#15",
+    "field": "equations.variable",
+    "text": "λ_max = wavelength of peak spectral radiance [m]"
+   },
+   {
+    "sid": "blackbody-radiation#16",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]"
+   },
+   {
+    "sid": "blackbody-radiation#17",
+    "field": "equations.variable",
+    "text": "b = Wien’s displacement constant [m·K]"
+   },
+   {
+    "sid": "blackbody-radiation#18",
+    "field": "equations.expr",
+    "text": "Stefan–Boltzmann law: j = σ · T⁴"
+   },
+   {
+    "sid": "blackbody-radiation#19",
+    "field": "equations.validity",
+    "text": "Ideal black body; multiply by emissivity ε for real surfaces."
+   },
+   {
+    "sid": "blackbody-radiation#20",
+    "field": "equations.variable",
+    "text": "j = power radiated per unit area [W/m²]"
+   },
+   {
+    "sid": "blackbody-radiation#21",
+    "field": "equations.variable",
+    "text": "σ = Stefan–Boltzmann constant [W m⁻² K⁻⁴]"
+   },
+   {
+    "sid": "blackbody-radiation#22",
+    "field": "misconceptions.claim",
+    "text": "Black bodies look black."
+   },
+   {
+    "sid": "blackbody-radiation#23",
+    "field": "misconceptions.correction",
+    "text": "Only when cold."
+   },
+   {
+    "sid": "blackbody-radiation#24",
+    "field": "misconceptions.correction",
+    "text": "A hot black body glows; the Sun is close to a black body."
+   }
+  ]
+ },
+ {
+  "slug": "wave-speed-frequency-wavelength",
+  "title": "Waves: speed, frequency and wavelength",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-wave-relation",
+    "title": "Wave Equation, Wave Packet Solution",
+    "url": "https://hyperphysics.gsu.edu/hbase/Waves/wavsol.html",
+    "usedFor": [
+     "v = fλ; T = 1/f; k = 2π/λ; ω = 2πf; wave velocity set by the medium"
+    ]
+   },
+   {
+    "id": "rayleigh-1894-vol1",
+    "title": "The Theory of Sound, Volume I",
+    "url": "https://archive.org/details/in.ernet.dli.2015.162701",
+    "usedFor": [
+     "string wave speed: T₁/ρ = a² with ρ the linear density and T₁ the tension (§§122–123, eq. 1, checked on the page image); the ideal string (§118)",
+     "sound needs a medium: “A bell rung in vacuo … remains inaudible” (§2)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "wave-speed-frequency-wavelength#1",
+    "field": "summary",
+    "text": "A wave carries energy without carrying matter along; its speed equals frequency × wavelength."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#2",
+    "field": "foundational.body",
+    "text": "A wave is a travelling disturbance that carries energy from place to place without carrying the material with it."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#3",
+    "field": "foundational.body",
+    "text": "Drop a stone in a pond: the ripples spread out, but a floating leaf only bobs up and down."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#4",
+    "field": "foundational.body",
+    "text": "Wavelength is the distance from one crest to the next."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#5",
+    "field": "foundational.body",
+    "text": "Frequency is how many crests pass each second (hertz)."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#6",
+    "field": "foundational.body",
+    "text": "Multiply them and you get the wave’s speed."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#7",
+    "field": "intermediate.body",
+    "text": "Transverse waves (light, waves on a string) vibrate across the direction of travel; longitudinal waves (sound in air) vibrate along it."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#8",
+    "field": "intermediate.body",
+    "text": "The speed is set by the medium."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#9",
+    "field": "intermediate.body",
+    "text": "When a wave enters a new medium its frequency stays the same and its wavelength changes."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#10",
+    "field": "intermediate.body",
+    "text": "Amplitude (the size of the vibration) sets the energy carried, not the speed."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#11",
+    "field": "intermediate.body",
+    "text": "Waves add where they overlap (superposition), producing interference, standing waves and beats."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#12",
+    "field": "advanced.body",
+    "text": "A sinusoidal travelling wave is y(x,t) = A sin(kx − ωt) with k = 2π/λ and ω = 2πf, so v = ω/k = fλ."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#13",
+    "field": "advanced.body",
+    "text": "It solves the wave equation ∂²y/∂t² = v² ∂²y/∂x²."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#14",
+    "field": "advanced.body",
+    "text": "For a string, v = √(T/μ) (tension over linear density)."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#15",
+    "field": "advanced.body",
+    "text": "In dispersive media v depends on frequency, and the group velocity (speed of energy) differs from the phase velocity."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#16",
+    "field": "analogy.text",
+    "text": "A stadium “Mexican wave”: the wave goes round the stadium, but each person only stands up and sits down."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#17",
+    "field": "analogy.limits",
+    "text": "People react to neighbours by choice and delay; physical waves follow from forces in the medium and obey superposition."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#18",
+    "field": "equations.expr",
+    "text": "Wave relation: v = f · λ"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#19",
+    "field": "equations.variable",
+    "text": "v = wave (phase) speed [m/s]"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#20",
+    "field": "equations.variable",
+    "text": "f = frequency [Hz]"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#21",
+    "field": "equations.variable",
+    "text": "λ = wavelength [m]"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#22",
+    "field": "equations.expr",
+    "text": "Related quantities: T = 1/f, k = 2π/λ, ω = 2πf"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#23",
+    "field": "equations.variable",
+    "text": "T = period [s]"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#24",
+    "field": "equations.variable",
+    "text": "k = wave number [rad/m]"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#25",
+    "field": "equations.variable",
+    "text": "ω = angular frequency [rad/s]"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#26",
+    "field": "equations.expr",
+    "text": "Waves on a string: v = √(T_s / μ)"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#27",
+    "field": "equations.validity",
+    "text": "Ideal flexible string, small amplitudes."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#28",
+    "field": "equations.variable",
+    "text": "T_s = string tension [N]"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#29",
+    "field": "equations.variable",
+    "text": "μ = mass per unit length [kg/m]"
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#30",
+    "field": "misconceptions.claim",
+    "text": "Higher-frequency sound travels faster."
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#31",
+    "field": "misconceptions.correction",
+    "text": "In air all audible frequencies travel at essentially the same speed; higher frequency means shorter wavelength."
+   }
+  ]
+ },
+ {
+  "slug": "refraction-and-snells-law",
+  "title": "Refraction and Snell’s law",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-refraction",
+    "title": "Refraction of Light",
+    "url": "https://hyperphysics.gsu.edu/hbase/geoopt/refr.html",
+    "usedFor": [
+     "refraction is bending of a wave entering a medium where its speed differs; n = c/v; sample indices 1.000 (vacuum), 4/3 (water), 2.417 (diamond); Snell’s law relates the indices and the angles from the normal"
+    ]
+   },
+   {
+    "id": "southall-1910",
+    "title": "The Principles and Methods of Geometrical Optics",
+    "url": "https://archive.org/details/principlesmethod00soutuoft",
+    "usedFor": [
+     "prism deviation ε = α₁ − α′₂ − β (ch. IV §70, eq. 25, p. 80) and minimum deviation n = sin((β + ε₀)/2)/sin(β/2) (§71, eq. 27, p. 83)"
+    ]
+   },
+   {
+    "id": "huygens-1912",
+    "title": "Treatise on Light",
+    "url": "https://archive.org/details/treatiseonlight031310mbp",
+    "usedFor": [
+     "Huygens’ principle: “around each particle there is made a wave of which that particle is the centre” (ch. I, p. 19)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "refraction-and-snells-law#1",
+    "field": "summary",
+    "text": "Light bends when it crosses into a material where it travels at a different speed; Snell’s law gives the angle."
+   },
+   {
+    "sid": "refraction-and-snells-law#2",
+    "field": "foundational.body",
+    "text": "Refraction is the bending of light as it passes from one material into another, because light travels at different speeds in them."
+   },
+   {
+    "sid": "refraction-and-snells-law#3",
+    "field": "foundational.body",
+    "text": "A straw in a glass of water looks broken at the surface for this reason."
+   },
+   {
+    "sid": "refraction-and-snells-law#4",
+    "field": "foundational.body",
+    "text": "Light slows down in water and glass."
+   },
+   {
+    "sid": "refraction-and-snells-law#5",
+    "field": "foundational.body",
+    "text": "Going from air into water it bends toward the normal (an imaginary line at right angles to the surface)."
+   },
+   {
+    "sid": "refraction-and-snells-law#6",
+    "field": "intermediate.body",
+    "text": "The refractive index n of a material is the speed of light in vacuum divided by its speed in the material: n = c/v."
+   },
+   {
+    "sid": "refraction-and-snells-law#7",
+    "field": "intermediate.body",
+    "text": "Sample values: vacuum 1.000, water 4/3, diamond 2.417."
+   },
+   {
+    "sid": "refraction-and-snells-law#8",
+    "field": "intermediate.body",
+    "text": "Entering a higher-index material, the refracted angle is smaller than the incident angle."
+   },
+   {
+    "sid": "refraction-and-snells-law#9",
+    "field": "intermediate.body",
+    "text": "Leaving a dense material at a steep enough angle, light cannot get out at all — total internal reflection, used in optical fibres."
+   },
+   {
+    "sid": "refraction-and-snells-law#10",
+    "field": "intermediate.body",
+    "text": "Because n depends slightly on wavelength (dispersion), prisms split white light into colours."
+   },
+   {
+    "sid": "refraction-and-snells-law#11",
+    "field": "advanced.body",
+    "text": "Snell’s law n₁ sin θ₁ = n₂ sin θ₂ follows from Fermat’s principle of least time or from the boundary conditions on electromagnetic fields."
+   },
+   {
+    "sid": "refraction-and-snells-law#12",
+    "field": "advanced.body",
+    "text": "The critical angle is θ_c = arcsin(n₂/n₁) for n₁ > n₂."
+   },
+   {
+    "sid": "refraction-and-snells-law#13",
+    "field": "advanced.body",
+    "text": "Validity: geometric optics applies when features are much larger than the wavelength; otherwise diffraction must be included."
+   },
+   {
+    "sid": "refraction-and-snells-law#14",
+    "field": "advanced.body",
+    "text": "Indices are measured with refractometers or minimum-deviation prisms."
+   },
+   {
+    "sid": "refraction-and-snells-law#15",
+    "field": "equations.expr",
+    "text": "Refractive index: n = c / v"
+   },
+   {
+    "sid": "refraction-and-snells-law#16",
+    "field": "equations.variable",
+    "text": "n = refractive index [1]"
+   },
+   {
+    "sid": "refraction-and-snells-law#17",
+    "field": "equations.variable",
+    "text": "c = speed of light in vacuum, 299 792 458 m/s (exact) [m/s]"
+   },
+   {
+    "sid": "refraction-and-snells-law#18",
+    "field": "equations.variable",
+    "text": "v = speed of light in the medium [m/s]"
+   },
+   {
+    "sid": "refraction-and-snells-law#19",
+    "field": "equations.expr",
+    "text": "Snell’s law: n₁ · sin θ₁ = n₂ · sin θ₂"
+   },
+   {
+    "sid": "refraction-and-snells-law#20",
+    "field": "equations.validity",
+    "text": "Smooth, isotropic interfaces; geometric-optics scale."
+   },
+   {
+    "sid": "refraction-and-snells-law#21",
+    "field": "equations.variable",
+    "text": "n₁, n₂ = indices of the first and second media [1]"
+   },
+   {
+    "sid": "refraction-and-snells-law#22",
+    "field": "equations.variable",
+    "text": "θ₁, θ₂ = angles from the normal, incident and refracted [rad]"
+   },
+   {
+    "sid": "refraction-and-snells-law#23",
+    "field": "misconceptions.claim",
+    "text": "Light bends because it hits the surface at an angle and “slips”."
+   },
+   {
+    "sid": "refraction-and-snells-law#24",
+    "field": "misconceptions.correction",
+    "text": "Bending follows from the change of speed; at normal incidence the light slows but does not bend."
+   }
+  ]
+ },
+ {
+  "slug": "electromagnetic-spectrum",
+  "title": "The electromagnetic spectrum",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "nasa-tour-ems",
+    "title": "Tour of the Electromagnetic Spectrum",
+    "url": "https://science.nasa.gov/ems/",
+    "usedFor": [
+     "encyclopedia entries (verbatim excerpts) for the electromagnetic spectrum, radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electromagnetic-spectrum#1",
+    "field": "summary",
+    "text": "Radio, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays are all the same kind of wave at different wavelengths."
+   },
+   {
+    "sid": "electromagnetic-spectrum#2",
+    "field": "foundational.body",
+    "text": "Light is one member of a family of electromagnetic waves — waves of electric and magnetic fields that can travel through empty space."
+   },
+   {
+    "sid": "electromagnetic-spectrum#3",
+    "field": "foundational.body",
+    "text": "The family runs from long radio waves through microwaves, infrared, visible light and ultraviolet to X-rays and gamma rays."
+   },
+   {
+    "sid": "electromagnetic-spectrum#4",
+    "field": "foundational.body",
+    "text": "They differ only in wavelength."
+   },
+   {
+    "sid": "electromagnetic-spectrum#5",
+    "field": "foundational.body",
+    "text": "Your phone uses radio waves, a microwave oven uses microwaves, and a hospital uses X-rays, but all travel at the speed of light."
+   },
+   {
+    "sid": "electromagnetic-spectrum#6",
+    "field": "intermediate.body",
+    "text": "Shorter wavelength means higher frequency and more energy per photon."
+   },
+   {
+    "sid": "electromagnetic-spectrum#7",
+    "field": "intermediate.body",
+    "text": "That is why ultraviolet can damage skin cells and X-rays can pass through soft tissue, while radio waves carry too little energy per photon to break chemical bonds."
+   },
+   {
+    "sid": "electromagnetic-spectrum#8",
+    "field": "intermediate.body",
+    "text": "Earth’s atmosphere blocks much of the spectrum, which is why X-ray and much infrared astronomy is done from space."
+   },
+   {
+    "sid": "electromagnetic-spectrum#9",
+    "field": "advanced.body",
+    "text": "In vacuum all electromagnetic waves travel at c = 299 792 458 m/s (exact by definition of the metre)."
+   },
+   {
+    "sid": "electromagnetic-spectrum#10",
+    "field": "advanced.body",
+    "text": "Each photon carries E = hf."
+   },
+   {
+    "sid": "electromagnetic-spectrum#11",
+    "field": "advanced.body",
+    "text": "Band boundaries (e.g. where ultraviolet ends and X-rays begin) are conventions set by standards bodies rather than physical edges."
+   },
+   {
+    "sid": "electromagnetic-spectrum#12",
+    "field": "equations.expr",
+    "text": "Waves in vacuum: c = f · λ"
+   },
+   {
+    "sid": "electromagnetic-spectrum#13",
+    "field": "equations.variable",
+    "text": "c = speed of light in vacuum [m/s]"
+   },
+   {
+    "sid": "electromagnetic-spectrum#14",
+    "field": "equations.variable",
+    "text": "f = frequency [Hz]"
+   },
+   {
+    "sid": "electromagnetic-spectrum#15",
+    "field": "equations.variable",
+    "text": "λ = wavelength [m]"
+   },
+   {
+    "sid": "electromagnetic-spectrum#16",
+    "field": "equations.expr",
+    "text": "Photon energy: E = h · f"
+   },
+   {
+    "sid": "electromagnetic-spectrum#17",
+    "field": "equations.variable",
+    "text": "E = energy of one photon [J]"
+   },
+   {
+    "sid": "electromagnetic-spectrum#18",
+    "field": "equations.variable",
+    "text": "h = Planck constant, 6.626 070 15 × 10⁻³⁴ J·s (exact) [J·s]"
+   },
+   {
+    "sid": "electromagnetic-spectrum#19",
+    "field": "misconceptions.claim",
+    "text": "Radio waves and light are different things."
+   },
+   {
+    "sid": "electromagnetic-spectrum#20",
+    "field": "misconceptions.correction",
+    "text": "They are the same phenomenon at different wavelengths."
+   },
+   {
+    "sid": "electromagnetic-spectrum#21",
+    "field": "misconceptions.claim",
+    "text": "All “radiation” is radioactive and dangerous."
+   },
+   {
+    "sid": "electromagnetic-spectrum#22",
+    "field": "misconceptions.correction",
+    "text": "Radiation just means energy travelling outward."
+   },
+   {
+    "sid": "electromagnetic-spectrum#23",
+    "field": "misconceptions.correction",
+    "text": "Only short-wavelength (ionising) radiation can knock electrons off atoms."
+   }
+  ]
+ },
+ {
+  "slug": "electric-charge-and-coulombs-law",
+  "title": "Electric charge and Coulomb’s law",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "ellingson-2018-vol1",
+    "title": "Electromagnetics, Volume 1",
+    "url": "https://vtechworks.lib.vt.edu/handle/10919/84164",
+    "usedFor": [
+     "Coulomb’s law F = R̂ q₁q₂/(4πεR²) and the field of a point charge E = r̂ q/(4πεr²), with ε = ε₀ in free space (replaced OpenStax University Physics Vol. 2 on 2026-11-27)",
+     "§7.5 (LibreTexts edition): field of an infinitely long straight wire H = φ̂ I/(2πρ) for ρ ≥ a, H = φ̂ Iρ/(2πa²) inside",
+     "§7.6 (LibreTexts edition): deep inside a long, closely wound straight coil (l ≫ a, away from the ends) H ≈ ẑ NI/l"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electric-charge-and-coulombs-law#1",
+    "field": "summary",
+    "text": "Like charges repel, unlike charges attract, with a force that falls off as one over distance squared."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#2",
+    "field": "foundational.body",
+    "text": "Electric charge is a property of particles: protons are positive, electrons negative."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#3",
+    "field": "foundational.body",
+    "text": "Like charges push apart; opposite charges pull together."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#4",
+    "field": "foundational.body",
+    "text": "Rub a balloon on your hair and electrons move onto the balloon."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#5",
+    "field": "foundational.body",
+    "text": "Now it is negatively charged and sticks to a wall, and your hair stands up because each hair has the same charge and they repel."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#6",
+    "field": "intermediate.body",
+    "text": "Charge is conserved and comes in whole multiples of the elementary charge e."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#7",
+    "field": "intermediate.body",
+    "text": "Conductors (metals) let charges move freely; insulators (plastic, rubber) do not."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#8",
+    "field": "intermediate.body",
+    "text": "The force between two point charges is proportional to the product of the charges and inversely proportional to the square of their separation."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#9",
+    "field": "advanced.body",
+    "text": "In vacuum F = q₁q₂/(4πε₀r²)."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#10",
+    "field": "advanced.body",
+    "text": "In a material, ε₀ is replaced by the permittivity ε, which weakens the force (water strongly so)."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#11",
+    "field": "advanced.body",
+    "text": "Validity: exact for stationary point charges; moving charges also feel magnetic forces."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#12",
+    "field": "advanced.body",
+    "text": "Measured historically with torsion balances; today ε₀ is fixed by measured constants (CODATA)."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#13",
+    "field": "equations.expr",
+    "text": "Coulomb’s law: F = q₁·q₂ / (4π·ε₀·r²)"
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#14",
+    "field": "equations.validity",
+    "text": "Point charges at rest; replace ε₀ by ε in a uniform medium."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#15",
+    "field": "equations.variable",
+    "text": "F = force (positive = repulsive) [N]"
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#16",
+    "field": "equations.variable",
+    "text": "q₁, q₂ = charges [C]"
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#17",
+    "field": "equations.variable",
+    "text": "ε₀ = vacuum permittivity, 8.854 187 8128 × 10⁻¹² F/m [F/m]"
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#18",
+    "field": "equations.variable",
+    "text": "r = separation [m]"
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#19",
+    "field": "misconceptions.claim",
+    "text": "Rubbing creates charge."
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#20",
+    "field": "misconceptions.correction",
+    "text": "It moves existing charge (electrons) from one object to the other; the total stays the same."
+   }
+  ]
+ },
+ {
+  "slug": "electric-field",
+  "title": "Electric field",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-electric-field",
+    "title": "Electric Field",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/elefie.html",
+    "usedFor": [
+     "electric field is electric force per unit charge; direction is that of the force on a positive test charge"
+    ]
+   },
+   {
+    "id": "ellingson-2018-vol1",
+    "title": "Electromagnetics, Volume 1",
+    "url": "https://vtechworks.lib.vt.edu/handle/10919/84164",
+    "usedFor": [
+     "Coulomb’s law F = R̂ q₁q₂/(4πεR²) and the field of a point charge E = r̂ q/(4πεr²), with ε = ε₀ in free space (replaced OpenStax University Physics Vol. 2 on 2026-11-27)",
+     "§7.5 (LibreTexts edition): field of an infinitely long straight wire H = φ̂ I/(2πρ) for ρ ≥ a, H = φ̂ Iρ/(2πa²) inside",
+     "§7.6 (LibreTexts edition): deep inside a long, closely wound straight coil (l ≫ a, away from the ends) H ≈ ẑ NI/l"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electric-field#1",
+    "field": "summary",
+    "text": "The electric field at a point is the force a small positive test charge would feel there, per unit charge."
+   },
+   {
+    "sid": "electric-field#2",
+    "field": "foundational.body",
+    "text": "An electric field is the region around a charge where other charges feel a push or pull."
+   },
+   {
+    "sid": "electric-field#3",
+    "field": "foundational.body",
+    "text": "We draw it with field lines that point the way a positive charge would be pushed."
+   },
+   {
+    "sid": "electric-field#4",
+    "field": "foundational.body",
+    "text": "A charged comb can lift scraps of paper without touching them: its field reaches out through the air."
+   },
+   {
+    "sid": "electric-field#5",
+    "field": "intermediate.body",
+    "text": "Field strength E = F/q (newtons per coulomb, the same as volts per metre)."
+   },
+   {
+    "sid": "electric-field#6",
+    "field": "intermediate.body",
+    "text": "Field lines leave positive charges and end on negative ones; they are closer together where the field is stronger."
+   },
+   {
+    "sid": "electric-field#7",
+    "field": "intermediate.body",
+    "text": "The voltage (potential difference) between two points equals the work per unit charge to move a charge between them; in a uniform field V = E·d."
+   },
+   {
+    "sid": "electric-field#8",
+    "field": "advanced.body",
+    "text": "Fields add as vectors (superposition)."
+   },
+   {
+    "sid": "electric-field#9",
+    "field": "advanced.body",
+    "text": "For a point charge E = q/(4πε₀r²), radially outward for q > 0."
+   },
+   {
+    "sid": "electric-field#10",
+    "field": "advanced.body",
+    "text": "Gauss’s law ∮E·dA = Q_enc/ε₀ relates the flux through a closed surface to the enclosed charge."
+   },
+   {
+    "sid": "electric-field#11",
+    "field": "advanced.body",
+    "text": "Validity: electrostatics; when fields change in time they are coupled to magnetic fields (Maxwell’s equations)."
+   },
+   {
+    "sid": "electric-field#12",
+    "field": "equations.expr",
+    "text": "Definition: E = F / q"
+   },
+   {
+    "sid": "electric-field#13",
+    "field": "equations.variable",
+    "text": "E = electric field [N/C = V/m]"
+   },
+   {
+    "sid": "electric-field#14",
+    "field": "equations.variable",
+    "text": "F = force on the test charge [N]"
+   },
+   {
+    "sid": "electric-field#15",
+    "field": "equations.variable",
+    "text": "q = small positive test charge [C]"
+   },
+   {
+    "sid": "electric-field#16",
+    "field": "equations.expr",
+    "text": "Uniform field: V = E · d"
+   },
+   {
+    "sid": "electric-field#17",
+    "field": "equations.validity",
+    "text": "Uniform field only (e.g. between large parallel plates)."
+   },
+   {
+    "sid": "electric-field#18",
+    "field": "equations.variable",
+    "text": "V = potential difference [V]"
+   },
+   {
+    "sid": "electric-field#19",
+    "field": "equations.variable",
+    "text": "d = distance along the field [m]"
+   },
+   {
+    "sid": "electric-field#20",
+    "field": "misconceptions.claim",
+    "text": "Field lines are real strings or paths that charges follow."
+   },
+   {
+    "sid": "electric-field#21",
+    "field": "misconceptions.correction",
+    "text": "They are a drawing aid for the force direction; a moving charge can cross field lines because it has inertia."
+   }
+  ]
+ },
+ {
+  "slug": "current-voltage-resistance",
+  "title": "Current, voltage, resistance and Ohm’s law",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-ohm",
+    "title": "Ohm’s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+    "usedFor": [
+     "for many conductors current is proportional to applied voltage; holds for “ohmic” materials whose V/I ratio is constant over a wide voltage range",
+     "W5: the same page states the voltage law (voltage changes around any closed loop sum to zero, a consequence of energy conservation) and the current law (current into a junction equals current out)"
+    ]
+   },
+   {
+    "id": "ohm-1827",
+    "title": "Die galvanische Kette, mathematisch bearbeitet",
+    "url": "https://archive.org/details/diegalvanischeke00ohmg",
+    "usedFor": [
+     "S = A/L and its statement in words (p. 36)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-electric-current",
+    "title": "Electric current",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/elecur.html",
+    "usedFor": [
+     "electric current is the rate of charge flow past a given point, measured in coulombs per second (amperes), 1 A = 1 C/s",
+     "conventional current: electrons are the mobile carriers in wires, but current direction is taken as if positive charges moved, from high voltage to low; in common applications treating current as positive or negative charge motion gives identical results"
+    ]
+   },
+   {
+    "id": "hyperphysics-voltage",
+    "title": "Electric voltage",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/elevol.html",
+    "usedFor": [
+     "voltage is electric potential energy per unit charge, joules per coulomb (volts); only differences in voltage are physically meaningful"
+    ]
+   },
+   {
+    "id": "hyperphysics-resistance",
+    "title": "Resistance and Resistivity",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/resis.html",
+    "usedFor": [
+     "resistance is the ratio of applied voltage to current; if it is constant over a considerable range of voltage, Ohm’s law I = V/R predicts the behaviour",
+     "resistivity, and so resistance, is temperature dependent",
+     "resistance = resistivity × length / area (ohm metres), presuming current uniform across the cross-section, true only for DC (skin effect in AC); conductivity σ = 1/ρ"
+    ]
+   },
+   {
+    "id": "hyperphysics-ohm-microscopic",
+    "title": "Ohm’s Law, Microscopic View",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmmic.html",
+    "usedFor": [
+     "an applied field superimposes a small drift velocity on the free electrons; for ordinary currents of the order of millimetres per second, while an electrical signal travels down a wire at the order of the speed of light",
+     "J = I/A; from I = V/R and R = ρL/A, J = E/ρ = σE (formula image)"
+    ]
+   },
+   {
+    "id": "hyperphysics-charge-carriers",
+    "title": "Microscopic View of Electric current",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/miccur.html",
+    "usedFor": [
+     "in a copper wire the carriers are mobile electrons; the positive copper ions are essentially stationary; circuit treatments usually use conventional current",
+     "Hall-effect voltage has opposite polarity for positive and negative carriers",
+     "the drift velocity of electrons in copper is very slow; the light turns on quickly because the change, or signal, propagates along the wire at essentially the speed of light",
+     "copper provides about one free electron per atom"
+    ]
+   },
+   {
+    "id": "hyperphysics-electric-power",
+    "title": "Electric Power",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/elepow.html",
+    "usedFor": [
+     "electric power (watts) is the rate at which electrical energy of the moving charges is converted to other forms, e.g. heat; for a resistor in a DC circuit P = VI, watts = volts × amperes",
+     "power dissipated in a resistor obtained with Ohm’s law; depends on the square of the current"
+    ]
+   },
+   {
+    "id": "hyperphysics-water-analogy",
+    "title": "Water circuit analogy to electric circuit",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/watcir.html",
+    "usedFor": [
+     "voltage is the available energy per unit charge that drives current round a closed circuit; increasing resistance proportionately decreases the current",
+     "water circuit: pressure drives water round a closed loop at a volume flowrate; a battery is like a pump; a resistor is like a severe constriction in the pipe"
+    ]
+   },
+   {
+    "id": "hyperphysics-water-analogy-limits",
+    "title": "What’s Wrong with the Water Circuit Analogy?",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/watcir3.html",
+    "usedFor": [
+     "water flow in a pipe and electric current in a wire are profoundly different physical phenomena, so the analogy must break down at some point",
+     "quoted criticism: the analogy fails to take into account the magnetic field energy produced around all current-bearing wires"
+    ]
+   },
+   {
+    "id": "hyperphysics-resistance-temperature",
+    "title": "Temperature Coefficient of Resistance",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/restmp.html",
+    "usedFor": [
+     "the resistance of a conductor such as copper wire increases with temperature (more collisions), borne out by experiment"
+    ]
+   },
+   {
+    "id": "hyperphysics-meters",
+    "title": "Moving Coil Meters",
+    "url": "https://hyperphysics.gsu.edu/hbase/magnetic/movcoil.html",
+    "usedFor": [
+     "a voltmeter must be connected in parallel and have a very high resistance; an ammeter must be placed in series with the measured branch and have very low resistance"
+    ]
+   },
+   {
+    "id": "hyperphysics-diode",
+    "title": "Diodes",
+    "url": "https://hyperphysics.gsu.edu/hbase/solids/diod.html",
+    "usedFor": [
+     "a p-n junction conducts current in the forward direction but not in the reverse direction"
+    ]
+   },
+   {
+    "id": "hyperphysics-bulbs-series-parallel",
+    "title": "Batteries and Bulbs as DC Circuit Example (bulbs in series and parallel)",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb2.html",
+    "usedFor": [
+     "measured lamp resistance 9.3 Ω when brightly lit and 3.58 Ω when dimly lit; the hotter filament has the higher resistance"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "current-voltage-resistance#1",
+    "field": "summary",
+    "text": "Voltage pushes charge around a circuit, current is the flow rate of charge, and resistance limits it: V = I·R for ohmic conductors."
+   },
+   {
+    "sid": "current-voltage-resistance#2",
+    "field": "foundational.body",
+    "text": "Electric current is the rate at which charge flows past a point, measured in amperes (amps)."
+   },
+   {
+    "sid": "current-voltage-resistance#3",
+    "field": "foundational.body",
+    "text": "Voltage is the “push” that drives it, measured in volts."
+   },
+   {
+    "sid": "current-voltage-resistance#4",
+    "field": "foundational.body",
+    "text": "Resistance, in ohms, is how hard it is for current to flow."
+   },
+   {
+    "sid": "current-voltage-resistance#5",
+    "field": "foundational.body",
+    "text": "A torch battery provides voltage; current flows through the bulb’s filament, and the energy given up in its resistance heats the filament until it glows."
+   },
+   {
+    "sid": "current-voltage-resistance#6",
+    "field": "foundational.body",
+    "text": "For an ordinary (ohmic) resistor, more voltage across it means proportionally more current."
+   },
+   {
+    "sid": "current-voltage-resistance#7",
+    "field": "intermediate.body",
+    "text": "Ohm’s law: for many conductors the current is proportional to the applied voltage, I = V/R."
+   },
+   {
+    "sid": "current-voltage-resistance#8",
+    "field": "intermediate.body",
+    "text": "Materials for which V/I stays constant over a wide voltage range are called ohmic."
+   },
+   {
+    "sid": "current-voltage-resistance#9",
+    "field": "intermediate.body",
+    "text": "A diode, which conducts current in one direction but not the other, is not ohmic; nor is a lamp filament, whose resistance rises as it heats up."
+   },
+   {
+    "sid": "current-voltage-resistance#10",
+    "field": "intermediate.body",
+    "text": "Power delivered to a component is P = V·I."
+   },
+   {
+    "sid": "current-voltage-resistance#11",
+    "field": "intermediate.body",
+    "text": "In a resistor it becomes heat."
+   },
+   {
+    "sid": "current-voltage-resistance#12",
+    "field": "intermediate.body",
+    "text": "Current needs a complete loop (circuit)."
+   },
+   {
+    "sid": "current-voltage-resistance#13",
+    "field": "intermediate.body",
+    "text": "In a metal wire the moving charges are electrons; by convention current is drawn as if positive charges moved, from high voltage to low (from + to − through the external circuit), opposite to the electrons."
+   },
+   {
+    "sid": "current-voltage-resistance#14",
+    "field": "advanced.body",
+    "text": "Microscopically J = σE: current density is proportional to field, with conductivity σ = 1/ρ."
+   },
+   {
+    "sid": "current-voltage-resistance#15",
+    "field": "advanced.body",
+    "text": "Resistance of a uniform wire carrying direct current is R = ρL/A."
+   },
+   {
+    "sid": "current-voltage-resistance#16",
+    "field": "advanced.body",
+    "text": "Electron drift speeds in wires are small, of the order of millimetres per second, while the electrical signal travels along the wire at a speed of the order of the speed of light."
+   },
+   {
+    "sid": "current-voltage-resistance#17",
+    "field": "advanced.body",
+    "text": "Validity: Ohm’s law is not a universal law but a property that many materials show: a material is ohmic only if V/I stays constant over a wide range of voltage."
+   },
+   {
+    "sid": "current-voltage-resistance#18",
+    "field": "advanced.body",
+    "text": "Resistance also depends on temperature (a copper wire’s resistance rises as it warms), so V = IR with a fixed R holds only at constant temperature."
+   },
+   {
+    "sid": "current-voltage-resistance#19",
+    "field": "advanced.body",
+    "text": "Measurement: an ammeter goes in series with the branch, a voltmeter in parallel with the element; every meter disturbs the circuit a little, so an ideal ammeter would have zero resistance and an ideal voltmeter infinite resistance."
+   },
+   {
+    "sid": "current-voltage-resistance#20",
+    "field": "analogy.text",
+    "text": "Water in pipes: voltage is like pressure difference, current like flow rate, resistance like a narrow section of pipe."
+   },
+   {
+    "sid": "current-voltage-resistance#21",
+    "field": "analogy.limits",
+    "text": "Water flow in a pipe and electric current in a wire are physically very different, so the analogy breaks down at some point."
+   },
+   {
+    "sid": "current-voltage-resistance#22",
+    "field": "analogy.limits",
+    "text": "It leaves out the magnetic field around every current-carrying wire and the energy that field holds."
+   },
+   {
+    "sid": "current-voltage-resistance#23",
+    "field": "analogy.limits",
+    "text": "And the charges that move are the free electrons already present throughout the metal (about one per atom in copper), not something poured in from the battery."
+   },
+   {
+    "sid": "current-voltage-resistance#24",
+    "field": "equations.expr",
+    "text": "Ohm’s law: V = I · R"
+   },
+   {
+    "sid": "current-voltage-resistance#25",
+    "field": "equations.validity",
+    "text": "Ohmic conductors at constant temperature."
+   },
+   {
+    "sid": "current-voltage-resistance#26",
+    "field": "equations.variable",
+    "text": "V = potential difference across the component [V]"
+   },
+   {
+    "sid": "current-voltage-resistance#27",
+    "field": "equations.variable",
+    "text": "I = current [A]"
+   },
+   {
+    "sid": "current-voltage-resistance#28",
+    "field": "equations.variable",
+    "text": "R = resistance [Ω]"
+   },
+   {
+    "sid": "current-voltage-resistance#29",
+    "field": "equations.expr",
+    "text": "Electrical power: P = V · I = I²R"
+   },
+   {
+    "sid": "current-voltage-resistance#30",
+    "field": "equations.variable",
+    "text": "P = power [W]"
+   },
+   {
+    "sid": "current-voltage-resistance#31",
+    "field": "equations.variable",
+    "text": "V = potential difference across the component [V]"
+   },
+   {
+    "sid": "current-voltage-resistance#32",
+    "field": "equations.variable",
+    "text": "I = current [A]"
+   },
+   {
+    "sid": "current-voltage-resistance#33",
+    "field": "equations.variable",
+    "text": "R = resistance (I²R form: resistors only) [Ω]"
+   },
+   {
+    "sid": "current-voltage-resistance#34",
+    "field": "equations.expr",
+    "text": "Resistance of a uniform conductor: R = ρ · L / A"
+   },
+   {
+    "sid": "current-voltage-resistance#35",
+    "field": "equations.variable",
+    "text": "ρ = resistivity [Ω·m]"
+   },
+   {
+    "sid": "current-voltage-resistance#36",
+    "field": "equations.variable",
+    "text": "L = length [m]"
+   },
+   {
+    "sid": "current-voltage-resistance#37",
+    "field": "equations.variable",
+    "text": "A = cross-sectional area [m²]"
+   },
+   {
+    "sid": "current-voltage-resistance#38",
+    "field": "misconceptions.claim",
+    "text": "Current is used up as it goes round a circuit."
+   },
+   {
+    "sid": "current-voltage-resistance#39",
+    "field": "misconceptions.correction",
+    "text": "Current is the same all the way round a single loop; it is energy that is transferred to components."
+   },
+   {
+    "sid": "current-voltage-resistance#40",
+    "field": "misconceptions.claim",
+    "text": "Electrons rush from the battery to the bulb at the speed of light."
+   },
+   {
+    "sid": "current-voltage-resistance#41",
+    "field": "misconceptions.correction",
+    "text": "Electrons drift slowly, millimetres per second for ordinary currents."
+   },
+   {
+    "sid": "current-voltage-resistance#42",
+    "field": "misconceptions.correction",
+    "text": "What travels at about the speed of light is the electrical signal, which is why a lamp lights as soon as the switch is flipped."
+   },
+   {
+    "sid": "current-voltage-resistance#43",
+    "field": "misconceptions.claim",
+    "text": "Conventional current is “wrong”."
+   },
+   {
+    "sid": "current-voltage-resistance#44",
+    "field": "misconceptions.correction",
+    "text": "It is a consistent convention that most references follow: in common applications, treating current as positive charge moving one way or negative charge moving the other gives identical results."
+   },
+   {
+    "sid": "current-voltage-resistance#45",
+    "field": "misconceptions.correction",
+    "text": "(The Hall effect is an exception: its voltage has opposite polarity for positive and negative carriers.)"
+   },
+   {
+    "sid": "current-voltage-resistance#46",
+    "field": "history (cites ohm-1827)",
+    "text": "Georg Simon Ohm published his mathematical treatment of the galvanic circuit in 1827."
+   },
+   {
+    "sid": "current-voltage-resistance#47",
+    "field": "crossField.engineering",
+    "text": "Physics asks why charge flows and when V = IR holds at all; the engineering page uses the same relation as a design tool — to find the current a load draws or to choose a resistor that limits current."
+   },
+   {
+    "sid": "current-voltage-resistance#48",
+    "field": "crossField.engineering",
+    "text": "Engineers model each part as an ideal lumped element with its own law: resistor V = IR, ideal voltage source V = V₀, ideal current source I = I₀."
+   },
+   {
+    "sid": "current-voltage-resistance#49",
+    "field": "crossField.engineering",
+    "text": "They count current as positive flowing into an element’s + terminal, so the power v·i the element consumes is positive (MIT 6.002 calls this the associated variables discipline)."
+   },
+   {
+    "sid": "current-voltage-resistance#50",
+    "field": "crossField.engineering",
+    "text": "Real parts are then allowed for: a real battery has internal resistance r, so its terminal voltage is ε − Ir, and resistors are made to a stated tolerance — 5 % for a gold band, 10 % for silver."
+   }
+  ]
+ },
+ {
+  "slug": "kirchhoffs-circuit-rules",
+  "title": "Kirchhoff’s rules: series and parallel circuits",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "kirchhoff-1845",
+    "title": "Ueber den Durchgang eines elektrischen Stromes durch eine Ebene",
+    "url": "https://archive.org/details/gesammelteabhan00unkngoog",
+    "usedFor": [
+     "the junction and loop laws; the bridge balance (AC):(BC) = (AD):(BD)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-6002-l3-thevenin",
+    "title": "Lecture 3: Superposition, Thévenin and Norton",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+    "usedFor": [
+     "node equations of a linear network written as G·e = S (conductance matrix × node voltages = linear sum of sources)",
+     "example: source V through R₁ to a node with R₂ to ground and current I injected gives e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂); with I = 0, e_V = V·R₂/(R₁ + R₂)",
+     "Thévenin equivalent v = v_TH + R_TH·i: v_TH is the open-circuit voltage at the port, R_TH the resistance seen from the port with sources set to zero",
+     "summary slide: lumped matter discipline → lumped circuit abstraction, “Physics → EE”"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-ohm",
+    "title": "Ohm’s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+    "usedFor": [
+     "for many conductors current is proportional to applied voltage; holds for “ohmic” materials whose V/I ratio is constant over a wide voltage range",
+     "W5: the same page states the voltage law (voltage changes around any closed loop sum to zero, a consequence of energy conservation) and the current law (current into a junction equals current out)"
+    ]
+   },
+   {
+    "id": "hyperphysics-dc-series-parallel",
+    "title": "DC Circuit Examples (DC parallel circuit)",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/dcex3.html",
+    "usedFor": [
+     "in a parallel circuit the entire battery voltage is applied to each resistor; in a series circuit the entire current flows through each resistor and the voltage is divided"
+    ]
+   },
+   {
+    "id": "hyperphysics-household-wiring",
+    "title": "Household Electric Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html",
+    "usedFor": [
+     "US household 120 V circuits are wired in parallel, so appliances get the same voltage, draw different currents and can be used independently"
+    ]
+   },
+   {
+    "id": "hyperphysics-batteries-bulbs",
+    "title": "Batteries and Bulbs as DC Circuit Example",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb.html",
+    "usedFor": [
+     "with an ideal voltage source, one of two parallel bulbs could be unscrewed without affecting the other; in practice the single bulb is noticeably brighter because a real battery has internal resistance"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "kirchhoffs-circuit-rules#1",
+    "field": "summary",
+    "text": "Charge is conserved at every junction and energy around every loop; these two rules explain series and parallel circuits."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#2",
+    "field": "foundational.body",
+    "text": "In a series circuit components sit one after another in a single loop, so the same current passes through each."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#3",
+    "field": "foundational.body",
+    "text": "In a parallel circuit each component has its own branch, so each gets the full battery voltage."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#4",
+    "field": "foundational.body",
+    "text": "In a string of bulbs wired in series, one broken bulb opens the loop; an open circuit carries no current, so they all go out."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#5",
+    "field": "foundational.body",
+    "text": "Home sockets are wired in parallel, so switching off one lamp leaves the others on."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#6",
+    "field": "intermediate.body",
+    "text": "Junction rule: the current flowing into any junction equals the current flowing out (charge is not created or lost)."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#7",
+    "field": "intermediate.body",
+    "text": "Loop rule: around any closed loop, the voltage rises from sources equal the voltage drops across components (energy per charge is conserved)."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#8",
+    "field": "intermediate.body",
+    "text": "Series resistances add: R = R₁ + R₂ + … Parallel resistances combine as 1/R = 1/R₁ + 1/R₂ + …, so adding a branch lowers the total resistance and raises the current drawn from the supply."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#9",
+    "field": "intermediate.steps",
+    "text": "Label a current in every branch."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#10",
+    "field": "intermediate.steps",
+    "text": "Write the junction rule at every junction but one (the last one gives no new equation)."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#11",
+    "field": "intermediate.steps",
+    "text": "Write the loop rule for independent loops."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#12",
+    "field": "intermediate.steps",
+    "text": "Solve the simultaneous equations (a negative answer just means the current runs the other way)."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#13",
+    "field": "advanced.body",
+    "text": "Kirchhoff’s current law is charge conservation; the voltage law follows from the electrostatic field being conservative."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#14",
+    "field": "advanced.body",
+    "text": "Nodal analysis picks a ground (reference) node, writes the current law at every other node in terms of the unknown node voltages, and solves the linear system G·e = S (conductance matrix times node voltages equals the source terms)."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#15",
+    "field": "advanced.body",
+    "text": "Validity: the rules hold for lumped circuits."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#16",
+    "field": "advanced.body",
+    "text": "MIT’s 6.002 course states the conditions (the lumped matter discipline): no changing magnetic flux outside the circuit elements and no net charge building up inside them."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#17",
+    "field": "advanced.body",
+    "text": "Under these constraints Maxwell’s equations reduce to the two algebraic rules."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#18",
+    "field": "equations.expr",
+    "text": "Junction (current) rule: Σ I_in = Σ I_out"
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#19",
+    "field": "equations.variable",
+    "text": "I = branch currents at one node [A]"
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#20",
+    "field": "equations.expr",
+    "text": "Loop (voltage) rule: Σ ΔV around a loop = 0"
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#21",
+    "field": "equations.validity",
+    "text": "No significant changing magnetic flux through the loop."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#22",
+    "field": "equations.variable",
+    "text": "ΔV = signed potential changes across each element [V]"
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#23",
+    "field": "equations.expr",
+    "text": "Combining resistors: R_series = R₁ + R₂ + …;  1/R_parallel = 1/R₁ + 1/R₂ + …"
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#24",
+    "field": "equations.variable",
+    "text": "R₁, R₂ = individual resistances [Ω]"
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#25",
+    "field": "misconceptions.claim",
+    "text": "Adding more bulbs in parallel makes each one dimmer."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#26",
+    "field": "misconceptions.correction",
+    "text": "With an ideal supply each parallel bulb still gets the full voltage and keeps its brightness; the supply simply delivers more total current."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#27",
+    "field": "misconceptions.correction",
+    "text": "A real battery has internal resistance, so in practice the bulbs do dim a little as more are added."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#28",
+    "field": "history (cites kirchhoff-1845)",
+    "text": "Gustav Kirchhoff stated the junction and loop laws in 1845."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#29",
+    "field": "crossField.engineering",
+    "text": "In engineering the same two rules are called KCL and KVL — Σi = 0 at every node, Σv = 0 round every loop — and are the starting point of systematic circuit analysis."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#30",
+    "field": "crossField.engineering",
+    "text": "MIT’s 6.002 course presents them as what Maxwell’s equations reduce to under the lumped matter discipline: no changing magnetic flux outside the circuit elements and no net charge building up inside them."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#31",
+    "field": "crossField.engineering",
+    "text": "Instead of labelling a current in every branch, engineers usually use the node method: pick a ground node, take the other node voltages as the unknowns, write KCL at every node except ground, and solve the linear system G·e = S (conductance matrix times node voltages equals the sources)."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#32",
+    "field": "crossField.engineering",
+    "text": "Each element’s voltage and current are labelled so that current enters the + terminal, which makes v·i the power the element consumes."
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#33",
+    "field": "crossField.engineering",
+    "text": "The engineering page focuses on this method; series and parallel combinations and the voltage divider have their own engineering pages."
+   }
+  ]
+ },
+ {
+  "slug": "rc-circuit-time-constant",
+  "title": "Capacitors and the RC time constant",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-capacitor-discharge",
+    "title": "Capacitor Discharging",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capdis.html",
+    "usedFor": [
+     "the time constant of an RC circuit is the product RC (seconds)"
+    ]
+   },
+   {
+    "id": "mit-6002-l12-rc",
+    "title": "Lecture 12: Capacitors and First-Order Systems",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/84f4b553fc6a1ddd7007465041c4e213_6002_l12.pdf",
+    "usedFor": [
+     "motivation: the gate–source capacitance of a MOSFET makes the output of a chain of gates rise and fall gradually, causing delay",
+     "ideal linear capacitor q = Cv, i = C·dv/dt, energy ½Cv²; a capacitor is an energy-storage, hence memory, device (“history matters”)",
+     "node method on a Thévenin source v_I, R and C gives RC·dv_C/dt + v_C = v_I; RC has units of time and is called the time constant τ",
+     "solution by particular + homogeneous parts: v_C = V_I + (V₀ − V_I)e^(−t/RC); i_C = −((V₀ − V_I)/R)e^(−t/RC)"
+    ]
+   },
+   {
+    "id": "mit-6002-l3-thevenin",
+    "title": "Lecture 3: Superposition, Thévenin and Norton",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+    "usedFor": [
+     "node equations of a linear network written as G·e = S (conductance matrix × node voltages = linear sum of sources)",
+     "example: source V through R₁ to a node with R₂ to ground and current I injected gives e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂); with I = 0, e_V = V·R₂/(R₁ + R₂)",
+     "Thévenin equivalent v = v_TH + R_TH·i: v_TH is the open-circuit voltage at the port, R_TH the resistance seen from the port with sources set to zero",
+     "summary slide: lumped matter discipline → lumped circuit abstraction, “Physics → EE”"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitance",
+    "title": "Capacitance",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capac.html",
+    "usedFor": [
+     "capacitance is typified by a parallel-plate arrangement and defined by charge storage, C = Q/V with Q the magnitude of charge on each plate; a battery transports charge from one plate to the other until the plates’ voltage equals the battery voltage"
+    ]
+   },
+   {
+    "id": "hyperphysics-parallel-plate",
+    "title": "Parallel Plate Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/pplate.html",
+    "usedFor": [
+     "the farad, the SI unit of capacitance, equals a coulomb per volt"
+    ]
+   },
+   {
+    "id": "hyperphysics-dielectric",
+    "title": "Dielectrics",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/dielec.html",
+    "usedFor": [
+     "the dielectric between capacitor plates must be a good electric insulator so as to minimise DC leakage current; a dielectric raises the capacitance by the factor k"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitor-charging",
+    "title": "Charging a Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capchg.html",
+    "usedFor": [
+     "with a battery, series resistor and capacitor the initial current is high and asymptotically approaches zero as the capacitor charges to the battery voltage; charging stores energy in the electric field between the plates; rate described by the time constant RC"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitor-energy",
+    "title": "Energy Stored on a Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capeng.html",
+    "usedFor": [
+     "the energy stored on a capacitor is stored in its electric field; only half of the work QV appears as stored energy, and when charging through a finite resistance half the battery’s energy is dissipated as heat in the resistor"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "rc-circuit-time-constant#1",
+    "field": "summary",
+    "text": "A capacitor stores charge; through a resistor it charges and discharges exponentially with time constant τ = R·C."
+   },
+   {
+    "sid": "rc-circuit-time-constant#2",
+    "field": "foundational.body",
+    "text": "A typical capacitor is two conducting plates separated by an insulating layer."
+   },
+   {
+    "sid": "rc-circuit-time-constant#3",
+    "field": "foundational.body",
+    "text": "When a voltage is applied, charge is moved from one plate to the other until the plates reach the supply voltage; the capacitor then holds equal and opposite charges and stores energy in the electric field between its plates."
+   },
+   {
+    "sid": "rc-circuit-time-constant#4",
+    "field": "foundational.body",
+    "text": "In a computer chip, each transistor’s gate behaves like a small capacitor, so a logic signal cannot switch instantly: it rises and falls gradually as the gate charges and discharges through the circuit’s resistance, delaying each stage."
+   },
+   {
+    "sid": "rc-circuit-time-constant#5",
+    "field": "foundational.body",
+    "text": "More resistance, or more capacitance, slows the charging and discharging down."
+   },
+   {
+    "sid": "rc-circuit-time-constant#6",
+    "field": "intermediate.body",
+    "text": "Capacitance C = Q/V: the charge stored per volt, in farads."
+   },
+   {
+    "sid": "rc-circuit-time-constant#7",
+    "field": "intermediate.body",
+    "text": "When a charged capacitor discharges through a resistor R, the voltage falls quickly at first and then more slowly, because the current is proportional to the remaining voltage."
+   },
+   {
+    "sid": "rc-circuit-time-constant#8",
+    "field": "intermediate.body",
+    "text": "The product R·C has units of seconds and is called the time constant τ."
+   },
+   {
+    "sid": "rc-circuit-time-constant#9",
+    "field": "intermediate.body",
+    "text": "After one τ the voltage has fallen to 1/e (about 37 %) of its starting value, and each further τ divides it by e again, so it approaches zero without ever quite reaching it."
+   },
+   {
+    "sid": "rc-circuit-time-constant#10",
+    "field": "advanced.body",
+    "text": "The loop rule gives RC·dV/dt + V = 0 for discharge, so V(t) = V₀e^(−t/RC)."
+   },
+   {
+    "sid": "rc-circuit-time-constant#11",
+    "field": "advanced.body",
+    "text": "Charging an initially uncharged capacitor from a source V_s: V(t) = V_s(1 − e^(−t/RC))."
+   },
+   {
+    "sid": "rc-circuit-time-constant#12",
+    "field": "advanced.body",
+    "text": "Stored energy is ½CV²."
+   },
+   {
+    "sid": "rc-circuit-time-constant#13",
+    "field": "advanced.body",
+    "text": "Validity: ideal capacitor and resistor with constant R and C; a real capacitor passes a small leakage current through its dielectric."
+   },
+   {
+    "sid": "rc-circuit-time-constant#14",
+    "field": "advanced.body",
+    "text": "Because ln(V/V₀) = −t/RC during discharge, a plot of ln V against t is a straight line of slope −1/RC, so τ can be read from that slope or from the time the voltage takes to fall to V₀/e."
+   },
+   {
+    "sid": "rc-circuit-time-constant#15",
+    "field": "equations.expr",
+    "text": "Capacitance: Q = C · V"
+   },
+   {
+    "sid": "rc-circuit-time-constant#16",
+    "field": "equations.variable",
+    "text": "Q = charge on one plate [C]"
+   },
+   {
+    "sid": "rc-circuit-time-constant#17",
+    "field": "equations.variable",
+    "text": "C = capacitance [F]"
+   },
+   {
+    "sid": "rc-circuit-time-constant#18",
+    "field": "equations.variable",
+    "text": "V = voltage across the capacitor [V]"
+   },
+   {
+    "sid": "rc-circuit-time-constant#19",
+    "field": "equations.expr",
+    "text": "Discharge: V(t) = V₀ · e^(−t/τ),  τ = R·C"
+   },
+   {
+    "sid": "rc-circuit-time-constant#20",
+    "field": "equations.validity",
+    "text": "Ideal components, constant R and C."
+   },
+   {
+    "sid": "rc-circuit-time-constant#21",
+    "field": "equations.variable",
+    "text": "V₀ = initial voltage [V]"
+   },
+   {
+    "sid": "rc-circuit-time-constant#22",
+    "field": "equations.variable",
+    "text": "t = time since discharge began [s]"
+   },
+   {
+    "sid": "rc-circuit-time-constant#23",
+    "field": "equations.variable",
+    "text": "τ = time constant [s]"
+   },
+   {
+    "sid": "rc-circuit-time-constant#24",
+    "field": "equations.variable",
+    "text": "R = resistance in the loop [Ω]"
+   },
+   {
+    "sid": "rc-circuit-time-constant#25",
+    "field": "equations.expr",
+    "text": "Charging from a constant source: V(t) = V_s · (1 − e^(−t/τ))"
+   },
+   {
+    "sid": "rc-circuit-time-constant#26",
+    "field": "equations.validity",
+    "text": "Capacitor uncharged at t = 0; ideal components."
+   },
+   {
+    "sid": "rc-circuit-time-constant#27",
+    "field": "equations.validity",
+    "text": "From a starting voltage V₀ the general form is V(t) = V_s + (V₀ − V_s)·e^(−t/τ)."
+   },
+   {
+    "sid": "rc-circuit-time-constant#28",
+    "field": "equations.variable",
+    "text": "V_s = source voltage [V]"
+   },
+   {
+    "sid": "rc-circuit-time-constant#29",
+    "field": "misconceptions.claim",
+    "text": "Current flows through the insulator inside a capacitor."
+   },
+   {
+    "sid": "rc-circuit-time-constant#30",
+    "field": "misconceptions.correction",
+    "text": "Charge builds up on the plates; current flows in the external circuit while the charge changes."
+   },
+   {
+    "sid": "rc-circuit-time-constant#31",
+    "field": "crossField.engineering",
+    "text": "In engineering the RC time constant is a timing quantity."
+   },
+   {
+    "sid": "rc-circuit-time-constant#32",
+    "field": "crossField.engineering",
+    "text": "MIT’s 6.002 course introduces capacitors through a practical problem: the gate of a MOSFET behaves as a capacitor, so a chain of logic gates cannot switch instantly and each stage adds a delay set by RC charging."
+   },
+   {
+    "sid": "rc-circuit-time-constant#33",
+    "field": "crossField.engineering",
+    "text": "Engineers treat the capacitor as an ideal lumped element, i = C·dv/dt, and replace the rest of the circuit by its Thévenin equivalent — one source behind one resistance."
+   },
+   {
+    "sid": "rc-circuit-time-constant#34",
+    "field": "crossField.engineering",
+    "text": "Every such circuit then obeys RC·dv_C/dt + v_C = v_I, with the general step response v_C = V_I + (V₀ − V_I)·e^(−t/RC) covering charging and discharging alike."
+   },
+   {
+    "sid": "rc-circuit-time-constant#35",
+    "field": "crossField.engineering",
+    "text": "The engineering page works from this form."
+   }
+  ]
+ },
+ {
+  "slug": "alternating-and-direct-current",
+  "title": "Alternating and direct current (AC and DC)",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-ac-power",
+    "title": "Power in AC Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/powerac.html",
+    "usedFor": [
+     "AC voltages and currents quoted as effective (rms) values; instantaneous power P = VI as for DC; average power reduced by the power factor relative to a DC circuit"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "alternating-and-direct-current#1",
+    "field": "summary",
+    "text": "DC flows one way at a steady value; AC reverses direction many times a second, and is quoted by its rms value."
+   },
+   {
+    "sid": "alternating-and-direct-current#2",
+    "field": "foundational.body",
+    "text": "Direct current (DC) flows in one direction only, like the current from a battery."
+   },
+   {
+    "sid": "alternating-and-direct-current#3",
+    "field": "foundational.body",
+    "text": "Alternating current (AC) keeps reversing direction, many times every second."
+   },
+   {
+    "sid": "alternating-and-direct-current#4",
+    "field": "foundational.body",
+    "text": "Mains electricity from a wall socket is AC because generators naturally produce it and transformers can easily change its voltage."
+   },
+   {
+    "sid": "alternating-and-direct-current#5",
+    "field": "foundational.body",
+    "text": "Phones and laptops convert it to DC in their chargers."
+   },
+   {
+    "sid": "alternating-and-direct-current#6",
+    "field": "intermediate.body",
+    "text": "A sinusoidal AC voltage swings between +V_peak and −V_peak."
+   },
+   {
+    "sid": "alternating-and-direct-current#7",
+    "field": "intermediate.body",
+    "text": "Its effective or rms (root-mean-square) value is the steady DC voltage that would heat a resistor equally."
+   },
+   {
+    "sid": "alternating-and-direct-current#8",
+    "field": "intermediate.body",
+    "text": "Household voltages are quoted as rms values."
+   },
+   {
+    "sid": "alternating-and-direct-current#9",
+    "field": "intermediate.body",
+    "text": "Transformers work only with changing current (they rely on induction), which is why AC dominates power grids: high voltage for transmission, low voltage for use."
+   },
+   {
+    "sid": "alternating-and-direct-current#10",
+    "field": "advanced.body",
+    "text": "For V(t) = V_peak sin(ωt), the mean of sin² over a cycle is ½, so V_rms = V_peak/√2."
+   },
+   {
+    "sid": "alternating-and-direct-current#11",
+    "field": "advanced.body",
+    "text": "Average power is P = V_rms·I_rms·cos φ, where φ is the phase difference between voltage and current (cos φ is the power factor)."
+   },
+   {
+    "sid": "alternating-and-direct-current#12",
+    "field": "advanced.body",
+    "text": "Capacitors and inductors have frequency-dependent impedance, so AC circuits need phasors."
+   },
+   {
+    "sid": "alternating-and-direct-current#13",
+    "field": "advanced.body",
+    "text": "Validity: rms = peak/√2 holds only for pure sine waves."
+   },
+   {
+    "sid": "alternating-and-direct-current#14",
+    "field": "equations.expr",
+    "text": "Sinusoidal AC: V(t) = V_peak · sin(2π f t)"
+   },
+   {
+    "sid": "alternating-and-direct-current#15",
+    "field": "equations.variable",
+    "text": "V_peak = peak voltage [V]"
+   },
+   {
+    "sid": "alternating-and-direct-current#16",
+    "field": "equations.variable",
+    "text": "f = frequency [Hz]"
+   },
+   {
+    "sid": "alternating-and-direct-current#17",
+    "field": "equations.variable",
+    "text": "t = time [s]"
+   },
+   {
+    "sid": "alternating-and-direct-current#18",
+    "field": "equations.expr",
+    "text": "rms value of a sine wave: V_rms = V_peak / √2"
+   },
+   {
+    "sid": "alternating-and-direct-current#19",
+    "field": "equations.validity",
+    "text": "Pure sinusoid only."
+   },
+   {
+    "sid": "alternating-and-direct-current#20",
+    "field": "equations.variable",
+    "text": "V_rms = root-mean-square voltage [V]"
+   },
+   {
+    "sid": "alternating-and-direct-current#21",
+    "field": "equations.expr",
+    "text": "Average AC power: P_avg = V_rms · I_rms · cos φ"
+   },
+   {
+    "sid": "alternating-and-direct-current#22",
+    "field": "equations.variable",
+    "text": "I_rms = rms current [A]"
+   },
+   {
+    "sid": "alternating-and-direct-current#23",
+    "field": "equations.variable",
+    "text": "φ = phase angle between V and I [rad]"
+   },
+   {
+    "sid": "alternating-and-direct-current#24",
+    "field": "misconceptions.claim",
+    "text": "AC delivers no energy on average because it averages to zero."
+   },
+   {
+    "sid": "alternating-and-direct-current#25",
+    "field": "misconceptions.correction",
+    "text": "The current averages to zero but power depends on current squared, which is always positive."
+   }
+  ]
+ },
+ {
+  "slug": "magnetic-field-of-a-current",
+  "title": "Magnetic field of a current (Biot–Savart law)",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-biot-savart",
+    "title": "Biot-Savart Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/magnetic/Biosav.html",
+    "usedFor": [
+     "each current element contributes a field perpendicular to both the element and the radius vector; direction by the right-hand rule"
+    ]
+   },
+   {
+    "id": "hyperphysics-wire-field",
+    "title": "Magnetic Field of Current",
+    "url": "https://hyperphysics.gsu.edu/hbase/magnetic/magcur.html",
+    "usedFor": [
+     "field lines around a long straight wire are concentric circles; B = μ₀I/(2πr) from Ampère’s law; right-hand rule for direction"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "magnetic-field-of-a-current#1",
+    "field": "summary",
+    "text": "Every electric current makes a magnetic field that circles it; Biot–Savart gives each bit of current’s contribution."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#2",
+    "field": "foundational.body",
+    "text": "A magnetic field is the region where magnets and moving charges feel a magnetic force."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#3",
+    "field": "foundational.body",
+    "text": "Moving electric charge — a current — always makes one."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#4",
+    "field": "foundational.body",
+    "text": "Hold a compass near a wire connected to a battery and the needle swings: the current’s field pushes it."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#5",
+    "field": "foundational.body",
+    "text": "Around a straight wire the field lines are circles centred on the wire."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#6",
+    "field": "intermediate.body",
+    "text": "Right-hand rule: point your thumb along the (conventional) current; your curled fingers show the direction of the field circling the wire."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#7",
+    "field": "intermediate.body",
+    "text": "The field of a long straight wire is proportional to the current and falls off as 1/r with distance from the wire."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#8",
+    "field": "intermediate.body",
+    "text": "Bend the wire into a loop and the fields from every part add up through the middle, making a stronger field there."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#9",
+    "field": "advanced.body",
+    "text": "Biot–Savart law: each current element I·dl contributes dB = (μ₀/4π) I dl × r̂ / r², perpendicular to both dl and r̂."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#10",
+    "field": "advanced.body",
+    "text": "Integrating over a long straight wire gives B = μ₀I/(2πr); Ampère’s law ∮B·dl = μ₀I_enc gives the same result directly for symmetric cases."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#11",
+    "field": "advanced.body",
+    "text": "μ₀ = 1/(ε₀c²) ≈ 1.2566 × 10⁻⁶ N/A² (from the CODATA ε₀ and the exact c)."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#12",
+    "field": "advanced.body",
+    "text": "Validity: steady currents (magnetostatics); for changing fields Maxwell’s displacement current must be added."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#13",
+    "field": "advanced.body",
+    "text": "Measurement: Hall-effect probes, search coils (via induction) or fluxgate magnetometers."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#14",
+    "field": "analogy.text",
+    "text": "Like a whirlpool around a drain: the field swirls around the current."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#15",
+    "field": "analogy.limits",
+    "text": "Nothing flows around the wire; the field is a property of space that exerts forces on moving charges and magnets."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#16",
+    "field": "equations.expr",
+    "text": "Biot–Savart law: dB = (μ₀/4π) · I · dl × r̂ / r²"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#17",
+    "field": "equations.validity",
+    "text": "Steady currents; vacuum or non-magnetic surroundings."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#18",
+    "field": "equations.variable",
+    "text": "dB = field contribution from one current element [T]"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#19",
+    "field": "equations.variable",
+    "text": "μ₀ = vacuum permeability [N/A²]"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#20",
+    "field": "equations.variable",
+    "text": "I = current [A]"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#21",
+    "field": "equations.variable",
+    "text": "dl = element of wire, in the direction of current [m]"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#22",
+    "field": "equations.variable",
+    "text": "r̂ = unit vector from the element to the field point [1]"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#23",
+    "field": "equations.variable",
+    "text": "r = distance from the element to the field point [m]"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#24",
+    "field": "equations.expr",
+    "text": "Long straight wire: B = μ₀ · I / (2π r)"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#25",
+    "field": "equations.validity",
+    "text": "Wire much longer than r."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#26",
+    "field": "equations.variable",
+    "text": "B = magnetic flux density [T]"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#27",
+    "field": "equations.variable",
+    "text": "r = perpendicular distance from the wire [m]"
+   },
+   {
+    "sid": "magnetic-field-of-a-current#28",
+    "field": "misconceptions.claim",
+    "text": "Magnetic field lines start at north and end at south poles."
+   },
+   {
+    "sid": "magnetic-field-of-a-current#29",
+    "field": "misconceptions.correction",
+    "text": "Magnetic field lines never end; they form closed loops (there are no isolated magnetic poles)."
+   }
+  ]
+ },
+ {
+  "slug": "solenoid-magnetic-field",
+  "title": "Solenoids and electromagnets",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-solenoid",
+    "title": "Solenoids as Magnetic Field Sources",
+    "url": "https://hyperphysics.gsu.edu/hbase/magnetic/solenoid.html",
+    "usedFor": [
+     "B = μnI at the centre of a long solenoid, n = N/L turns per metre; idealisation of an infinitely long coil, good for a long one; field outside taken as negligible (Ampère’s-law derivation)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "solenoid-magnetic-field#1",
+    "field": "summary",
+    "text": "A long coil of wire makes a nearly uniform magnetic field inside, B = μ₀nI, much like a bar magnet outside."
+   },
+   {
+    "sid": "solenoid-magnetic-field#2",
+    "field": "foundational.body",
+    "text": "A solenoid is a wire wound into a long coil."
+   },
+   {
+    "sid": "solenoid-magnetic-field#3",
+    "field": "foundational.body",
+    "text": "When current flows, the small fields of all the turns add together into a strong, even field along the inside of the coil."
+   },
+   {
+    "sid": "solenoid-magnetic-field#4",
+    "field": "foundational.body",
+    "text": "Wrap the coil round an iron nail and you have an electromagnet: a magnet you can switch on and off, as in scrapyard cranes and door locks."
+   },
+   {
+    "sid": "solenoid-magnetic-field#5",
+    "field": "intermediate.body",
+    "text": "Inside a long solenoid the field depends on the current and on how tightly the turns are packed (turns per metre), not on the coil’s width."
+   },
+   {
+    "sid": "solenoid-magnetic-field#6",
+    "field": "intermediate.body",
+    "text": "Outside, the field is weak and looks like that of a bar magnet, with a north end and a south end."
+   },
+   {
+    "sid": "solenoid-magnetic-field#7",
+    "field": "intermediate.body",
+    "text": "An iron core multiplies the field because the iron itself becomes magnetised."
+   },
+   {
+    "sid": "solenoid-magnetic-field#8",
+    "field": "advanced.body",
+    "text": "From Ampère’s law on a rectangular path, B = μ₀nI inside an ideal (infinitely long) solenoid, with n = N/L."
+   },
+   {
+    "sid": "solenoid-magnetic-field#9",
+    "field": "advanced.body",
+    "text": "With a core of relative permeability μ_r, B ≈ μ_r μ₀ n I until the core saturates."
+   },
+   {
+    "sid": "solenoid-magnetic-field#10",
+    "field": "advanced.body",
+    "text": "Validity: a good approximation at the centre of a coil much longer than its diameter; near the ends the field falls to about half."
+   },
+   {
+    "sid": "solenoid-magnetic-field#11",
+    "field": "advanced.body",
+    "text": "Iron is non-linear (saturation, hysteresis)."
+   },
+   {
+    "sid": "solenoid-magnetic-field#12",
+    "field": "equations.expr",
+    "text": "Long solenoid (air core): B = μ₀ · n · I"
+   },
+   {
+    "sid": "solenoid-magnetic-field#13",
+    "field": "equations.validity",
+    "text": "Long coil, field near the centre, field outside negligible."
+   },
+   {
+    "sid": "solenoid-magnetic-field#14",
+    "field": "equations.variable",
+    "text": "B = magnetic flux density inside [T]"
+   },
+   {
+    "sid": "solenoid-magnetic-field#15",
+    "field": "equations.variable",
+    "text": "μ₀ = vacuum permeability [N/A²]"
+   },
+   {
+    "sid": "solenoid-magnetic-field#16",
+    "field": "equations.variable",
+    "text": "n = turns per unit length N/L [m⁻¹]"
+   },
+   {
+    "sid": "solenoid-magnetic-field#17",
+    "field": "equations.variable",
+    "text": "I = current [A]"
+   },
+   {
+    "sid": "solenoid-magnetic-field#18",
+    "field": "misconceptions.claim",
+    "text": "A wider coil gives a stronger field."
+   },
+   {
+    "sid": "solenoid-magnetic-field#19",
+    "field": "misconceptions.correction",
+    "text": "For a long solenoid the inside field depends on turns per metre and current, not on the diameter."
+   }
+  ]
+ },
+ {
+  "slug": "faradays-law-of-induction",
+  "title": "Faraday’s law and electromagnetic induction",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-faraday",
+    "title": "Faraday’s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/farlaw.html",
+    "usedFor": [
+     "induced emf = −(number of turns) × rate of change of magnetic flux; Lenz’s law: the induced current’s field opposes the change"
+    ]
+   },
+   {
+    "id": "faraday-1832",
+    "title": "Experimental Researches in Electricity",
+    "url": "https://archive.org/details/philtrans01461252",
+    "usedFor": [
+     "what Faraday meant by magnetic curves"
+    ]
+   },
+   {
+    "id": "faraday-1852",
+    "title": "Experimental Researches in Electricity — Twenty-Eighth Series",
+    "url": "https://archive.org/details/philtrans00549808",
+    "usedFor": [
+     "current “directly as the amount of curves intersected” (§3115)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "faradays-law-of-induction#1",
+    "field": "summary",
+    "text": "A changing magnetic field through a coil induces a voltage; this runs every generator and transformer."
+   },
+   {
+    "sid": "faradays-law-of-induction#2",
+    "field": "foundational.body",
+    "text": "Move a magnet in and out of a coil of wire and a current flows in the coil — but only while the magnet is moving."
+   },
+   {
+    "sid": "faradays-law-of-induction#3",
+    "field": "foundational.body",
+    "text": "This is electromagnetic induction."
+   },
+   {
+    "sid": "faradays-law-of-induction#4",
+    "field": "foundational.body",
+    "text": "Power stations use it: turbines spin magnets past coils (or coils past magnets) to generate electricity."
+   },
+   {
+    "sid": "faradays-law-of-induction#5",
+    "field": "foundational.body",
+    "text": "A bicycle dynamo does the same on a small scale."
+   },
+   {
+    "sid": "faradays-law-of-induction#6",
+    "field": "intermediate.body",
+    "text": "The induced voltage (EMF) depends on how fast the magnetic flux through the coil changes and on the number of turns."
+   },
+   {
+    "sid": "faradays-law-of-induction#7",
+    "field": "intermediate.body",
+    "text": "Flux is the field strength times the area it passes through."
+   },
+   {
+    "sid": "faradays-law-of-induction#8",
+    "field": "intermediate.body",
+    "text": "Lenz’s law: the induced current flows so that its own magnetic field opposes the change that caused it."
+   },
+   {
+    "sid": "faradays-law-of-induction#9",
+    "field": "intermediate.body",
+    "text": "That is why it takes effort to turn a generator that is supplying current."
+   },
+   {
+    "sid": "faradays-law-of-induction#10",
+    "field": "advanced.body",
+    "text": "EMF = −N dΦ_B/dt with Φ_B = ∫B·dA."
+   },
+   {
+    "sid": "faradays-law-of-induction#11",
+    "field": "advanced.body",
+    "text": "The minus sign expresses Lenz’s law and energy conservation."
+   },
+   {
+    "sid": "faradays-law-of-induction#12",
+    "field": "advanced.body",
+    "text": "In Maxwell’s form, ∮E·dl = −dΦ_B/dt: a changing magnetic field creates a circulating electric field."
+   },
+   {
+    "sid": "faradays-law-of-induction#13",
+    "field": "advanced.body",
+    "text": "Validity: classical electrodynamics, exact."
+   },
+   {
+    "sid": "faradays-law-of-induction#14",
+    "field": "advanced.body",
+    "text": "Applications: transformers (V_s/V_p = N_s/N_p for ideal ones), induction cooktops, eddy-current brakes."
+   },
+   {
+    "sid": "faradays-law-of-induction#15",
+    "field": "equations.expr",
+    "text": "Faraday’s law: ε = −N · dΦ_B/dt"
+   },
+   {
+    "sid": "faradays-law-of-induction#16",
+    "field": "equations.variable",
+    "text": "ε = induced EMF [V]"
+   },
+   {
+    "sid": "faradays-law-of-induction#17",
+    "field": "equations.variable",
+    "text": "N = number of turns [1]"
+   },
+   {
+    "sid": "faradays-law-of-induction#18",
+    "field": "equations.variable",
+    "text": "Φ_B = magnetic flux through one turn [Wb = T·m²]"
+   },
+   {
+    "sid": "faradays-law-of-induction#19",
+    "field": "equations.variable",
+    "text": "t = time [s]"
+   },
+   {
+    "sid": "faradays-law-of-induction#20",
+    "field": "equations.expr",
+    "text": "Flux through a flat loop in a uniform field: Φ_B = B · A · cos θ"
+   },
+   {
+    "sid": "faradays-law-of-induction#21",
+    "field": "equations.variable",
+    "text": "A = loop area [m²]"
+   },
+   {
+    "sid": "faradays-law-of-induction#22",
+    "field": "equations.variable",
+    "text": "θ = angle between B and the loop normal [rad]"
+   },
+   {
+    "sid": "faradays-law-of-induction#23",
+    "field": "misconceptions.claim",
+    "text": "A strong stationary magnet inside a coil makes a current."
+   },
+   {
+    "sid": "faradays-law-of-induction#24",
+    "field": "misconceptions.correction",
+    "text": "Only a changing flux induces an EMF."
+   },
+   {
+    "sid": "faradays-law-of-induction#25",
+    "field": "history (cites faraday-1832)",
+    "text": "Michael Faraday reported his induction experiments in the Philosophical Transactions in 1832."
+   }
+  ]
+ },
+ {
+  "slug": "photoelectric-effect",
+  "title": "Photons and the photoelectric effect",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-photoelectric",
+    "title": "Photoelectric Effect",
+    "url": "https://hyperphysics.gsu.edu/hbase/mod2.html",
+    "usedFor": [
+     "the photoelectric work function is the minimum energy to eject an electron from a surface; the photon quantum is h times the frequency; maximum electron kinetic energy measured by the stopping voltage"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "photoelectric-effect#1",
+    "field": "summary",
+    "text": "Light delivers energy in packets (photons) of size h·f; only photons above a threshold frequency can knock electrons out of a metal."
+   },
+   {
+    "sid": "photoelectric-effect#2",
+    "field": "foundational.body",
+    "text": "Shine light on a metal and electrons can be knocked out."
+   },
+   {
+    "sid": "photoelectric-effect#3",
+    "field": "foundational.body",
+    "text": "Surprisingly, dim blue or ultraviolet light can do it while bright red light cannot."
+   },
+   {
+    "sid": "photoelectric-effect#4",
+    "field": "foundational.body",
+    "text": "The explanation is that light arrives in tiny packets of energy called photons."
+   },
+   {
+    "sid": "photoelectric-effect#5",
+    "field": "foundational.body",
+    "text": "Each electron absorbs one photon, and a red photon simply does not carry enough energy."
+   },
+   {
+    "sid": "photoelectric-effect#6",
+    "field": "foundational.body",
+    "text": "Solar panels and camera sensors rely on light being absorbed photon by photon."
+   },
+   {
+    "sid": "photoelectric-effect#7",
+    "field": "intermediate.body",
+    "text": "The photon energy is E = hf, so it depends on frequency, not brightness."
+   },
+   {
+    "sid": "photoelectric-effect#8",
+    "field": "intermediate.body",
+    "text": "Brighter light means more photons, which ejects more electrons — but each with the same maximum energy."
+   },
+   {
+    "sid": "photoelectric-effect#9",
+    "field": "intermediate.body",
+    "text": "The minimum energy needed to free an electron from the surface is the work function φ."
+   },
+   {
+    "sid": "photoelectric-effect#10",
+    "field": "intermediate.body",
+    "text": "Below the threshold frequency f₀ = φ/h, no electrons are emitted however bright the light."
+   },
+   {
+    "sid": "photoelectric-effect#11",
+    "field": "advanced.body",
+    "text": "K_max = hf − φ."
+   },
+   {
+    "sid": "photoelectric-effect#12",
+    "field": "advanced.body",
+    "text": "K_max is measured with the stopping voltage V_s, where eV_s = K_max; plotting V_s against f gives a straight line of slope h/e."
+   },
+   {
+    "sid": "photoelectric-effect#13",
+    "field": "advanced.body",
+    "text": "Light shows wave behaviour (interference) and particle behaviour (photon counting); quantum mechanics describes both with one theory."
+   },
+   {
+    "sid": "photoelectric-effect#14",
+    "field": "advanced.body",
+    "text": "Validity: this simple model ignores multi-photon absorption at very high intensities."
+   },
+   {
+    "sid": "photoelectric-effect#15",
+    "field": "equations.expr",
+    "text": "Einstein’s photoelectric equation: K_max = h·f − φ"
+   },
+   {
+    "sid": "photoelectric-effect#16",
+    "field": "equations.validity",
+    "text": "One photon per electron (ordinary intensities)."
+   },
+   {
+    "sid": "photoelectric-effect#17",
+    "field": "equations.variable",
+    "text": "K_max = maximum kinetic energy of emitted electrons [J]"
+   },
+   {
+    "sid": "photoelectric-effect#18",
+    "field": "equations.variable",
+    "text": "h = Planck constant [J·s]"
+   },
+   {
+    "sid": "photoelectric-effect#19",
+    "field": "equations.variable",
+    "text": "f = light frequency [Hz]"
+   },
+   {
+    "sid": "photoelectric-effect#20",
+    "field": "equations.variable",
+    "text": "φ = work function of the surface [J]"
+   },
+   {
+    "sid": "photoelectric-effect#21",
+    "field": "equations.expr",
+    "text": "Stopping voltage: e · V_s = K_max"
+   },
+   {
+    "sid": "photoelectric-effect#22",
+    "field": "equations.variable",
+    "text": "e = elementary charge [C]"
+   },
+   {
+    "sid": "photoelectric-effect#23",
+    "field": "equations.variable",
+    "text": "V_s = stopping voltage [V]"
+   },
+   {
+    "sid": "photoelectric-effect#24",
+    "field": "misconceptions.claim",
+    "text": "Brighter light gives the electrons more energy."
+   },
+   {
+    "sid": "photoelectric-effect#25",
+    "field": "misconceptions.correction",
+    "text": "Brightness changes the number of electrons; frequency sets their maximum energy."
+   }
+  ]
+ },
+ {
+  "slug": "heisenberg-uncertainty-principle",
+  "title": "Heisenberg uncertainty principle",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-uncertainty",
+    "title": "Uncertainty Principle",
+    "url": "https://hyperphysics.gsu.edu/hbase/uncer.html",
+    "usedFor": [
+     "position and momentum cannot be simultaneously measured with arbitrarily high precision; similar limit for energy and time; the limit comes from the wave nature of the quantum description, not instrument quality"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "heisenberg-uncertainty-principle#1",
+    "field": "summary",
+    "text": "A particle’s position and momentum cannot both be known with unlimited precision — a property of nature, not of instruments."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#2",
+    "field": "foundational.body",
+    "text": "In the quantum world — the world of atoms and electrons — you cannot know exactly where a particle is and exactly how fast it is moving at the same time."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#3",
+    "field": "foundational.body",
+    "text": "The more precisely one is fixed, the fuzzier the other becomes."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#4",
+    "field": "foundational.body",
+    "text": "This is not about clumsy measuring tools."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#5",
+    "field": "foundational.body",
+    "text": "It comes from particles behaving like waves: a wave squeezed into a small space must be made of many wavelengths, so its momentum is spread out."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#6",
+    "field": "intermediate.body",
+    "text": "Momentum is mass times velocity."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#7",
+    "field": "intermediate.body",
+    "text": "For an electron confined inside an atom, the uncertainty in momentum is large, which is why electrons cannot sit still at the nucleus and atoms have a size."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#8",
+    "field": "intermediate.body",
+    "text": "A similar relation links energy and time: short-lived states have a spread of energies, which broadens spectral lines."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#9",
+    "field": "advanced.body",
+    "text": "Δx·Δp ≥ ħ/2, where Δ denotes the standard deviation of repeated measurements on identically prepared systems."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#10",
+    "field": "advanced.body",
+    "text": "It follows from the non-commutation [x, p] = iħ."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#11",
+    "field": "advanced.body",
+    "text": "Validity: exact within quantum mechanics."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#12",
+    "field": "advanced.body",
+    "text": "The energy–time relation is of a different character, because time is not an operator; it is usually stated for lifetimes and line widths."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#13",
+    "field": "equations.expr",
+    "text": "Position–momentum uncertainty: Δx · Δp ≥ ħ / 2"
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#14",
+    "field": "equations.variable",
+    "text": "Δx = standard deviation of position [m]"
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#15",
+    "field": "equations.variable",
+    "text": "Δp = standard deviation of momentum [kg·m/s]"
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#16",
+    "field": "equations.variable",
+    "text": "ħ = reduced Planck constant h/2π [J·s]"
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#17",
+    "field": "misconceptions.claim",
+    "text": "The uncertainty comes from the measurement disturbing the particle."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#18",
+    "field": "misconceptions.correction",
+    "text": "Disturbance happens, but the principle is more basic: a quantum state does not have sharp values of both quantities at once."
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#19",
+    "field": "openQuestions",
+    "text": "How to interpret the quantum state (what “really” happens in a measurement) remains debated; the predictions themselves are not in dispute."
+   }
+  ]
+ },
+ {
+  "slug": "particle-in-a-box",
+  "title": "Quantised energy: the particle in a box",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "mott-1930",
+    "title": "An Outline of Wave Mechanics",
+    "url": "https://archive.org/details/outlineofwavemec0000nfmo",
+    "usedFor": [
+     "the electron in a box: νₙ = hn²/8ml² (eq. 4) and energy hν; his 1-cm example"
+    ]
+   },
+   {
+    "id": "schrodinger-1928",
+    "title": "Collected Papers on Wave Mechanics",
+    "url": "https://archive.org/details/in.ernet.dli.2015.220691",
+    "usedFor": [
+     "the wave equation (18″); the oscillator levels Eₙ = ((2n + 1)/2)hν₀, (25′)"
+    ]
+   },
+   {
+    "id": "debroglie-1930",
+    "title": "An Introduction to the Study of Wave Mechanics",
+    "url": "https://archive.org/details/introductiontoth032904mbp",
+    "usedFor": [
+     "electron wavelength λ = h/√(2meP(1 + eP/2mc²)), eq. (24), and its approximation (25)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "particle-in-a-box#1",
+    "field": "summary",
+    "text": "A particle trapped in a small space can only have certain energies, because its matter wave must fit the space."
+   },
+   {
+    "sid": "particle-in-a-box#2",
+    "field": "foundational.body",
+    "text": "In quantum physics, particles such as electrons behave like waves."
+   },
+   {
+    "sid": "particle-in-a-box#3",
+    "field": "foundational.body",
+    "text": "Trap one in a tiny box and its wave must fit neatly between the walls, like a guitar string that can only vibrate at certain notes."
+   },
+   {
+    "sid": "particle-in-a-box#4",
+    "field": "foundational.body",
+    "text": "So the trapped particle can only have certain energies — its energy is quantised (comes in steps)."
+   },
+   {
+    "sid": "particle-in-a-box#5",
+    "field": "foundational.body",
+    "text": "This is why atoms give out light of particular colours."
+   },
+   {
+    "sid": "particle-in-a-box#6",
+    "field": "intermediate.body",
+    "text": "Allowed waves have a whole number n of half-wavelengths across the box."
+   },
+   {
+    "sid": "particle-in-a-box#7",
+    "field": "intermediate.body",
+    "text": "Shorter wavelengths mean higher momentum (de Broglie: λ = h/p), so energy rises as n²."
+   },
+   {
+    "sid": "particle-in-a-box#8",
+    "field": "intermediate.body",
+    "text": "The lowest energy is not zero: a confined particle always jiggles (zero-point energy)."
+   },
+   {
+    "sid": "particle-in-a-box#9",
+    "field": "intermediate.body",
+    "text": "Smaller boxes give bigger gaps between levels — used in quantum-dot displays, where dot size sets the colour."
+   },
+   {
+    "sid": "particle-in-a-box#10",
+    "field": "advanced.body",
+    "text": "Solving the time-independent Schrödinger equation with ψ = 0 at the walls gives Eₙ = n²h²/(8mL²), n = 1, 2, 3 … with ψₙ = √(2/L) sin(nπx/L)."
+   },
+   {
+    "sid": "particle-in-a-box#11",
+    "field": "advanced.body",
+    "text": "Validity: idealised infinitely high walls; real (finite) wells have a finite number of bound states and waves that leak into the walls (see tunnelling)."
+   },
+   {
+    "sid": "particle-in-a-box#12",
+    "field": "analogy.text",
+    "text": "A guitar string fixed at both ends can only play its fundamental note and the harmonics."
+   },
+   {
+    "sid": "particle-in-a-box#13",
+    "field": "analogy.limits",
+    "text": "The string’s wave is a physical displacement; the quantum wavefunction is a probability amplitude, and its square gives where the particle is likely to be found."
+   },
+   {
+    "sid": "particle-in-a-box#14",
+    "field": "equations.expr",
+    "text": "Infinite square well levels: Eₙ = n² · h² / (8 m L²)"
+   },
+   {
+    "sid": "particle-in-a-box#15",
+    "field": "equations.validity",
+    "text": "Infinitely high walls, one dimension, non-relativistic."
+   },
+   {
+    "sid": "particle-in-a-box#16",
+    "field": "equations.variable",
+    "text": "Eₙ = energy of level n [J]"
+   },
+   {
+    "sid": "particle-in-a-box#17",
+    "field": "equations.variable",
+    "text": "n = quantum number 1, 2, 3 … [1]"
+   },
+   {
+    "sid": "particle-in-a-box#18",
+    "field": "equations.variable",
+    "text": "h = Planck constant [J·s]"
+   },
+   {
+    "sid": "particle-in-a-box#19",
+    "field": "equations.variable",
+    "text": "m = particle mass [kg]"
+   },
+   {
+    "sid": "particle-in-a-box#20",
+    "field": "equations.variable",
+    "text": "L = box width [m]"
+   },
+   {
+    "sid": "particle-in-a-box#21",
+    "field": "equations.expr",
+    "text": "de Broglie wavelength: λ = h / p"
+   },
+   {
+    "sid": "particle-in-a-box#22",
+    "field": "equations.variable",
+    "text": "p = momentum [kg·m/s]"
+   },
+   {
+    "sid": "particle-in-a-box#23",
+    "field": "misconceptions.claim",
+    "text": "The particle bounces back and forth inside the box like a ball."
+   },
+   {
+    "sid": "particle-in-a-box#24",
+    "field": "misconceptions.correction",
+    "text": "In a stationary state the probability distribution does not move; the particle has no definite path."
+   }
+  ]
+ },
+ {
+  "slug": "quantum-tunnelling",
+  "title": "Quantum tunnelling",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "condon-morse-1929",
+    "title": "Quantum Mechanics",
+    "url": "https://archive.org/details/quantummechanics00cond",
+    "usedFor": [
+     "the one-dimensional equation and the rectangular barrier, eqs. (68.1)–(68.5); a sign misprint in (68.5)"
+    ]
+   },
+   {
+    "id": "gurney-condon-1928",
+    "title": "Wave mechanics and radioactive disintegration",
+    "url": "https://archive.org/details/sim_nature-uk_1928-09-22_122_3073",
+    "usedFor": [
+     "tunnelling explained as a ball slipping through a mountain; alpha decay periods from a fraction of a second to 10⁹ years"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "quantum-tunnelling#1",
+    "field": "summary",
+    "text": "A quantum particle can pass through an energy barrier it classically could not climb, with a probability that drops steeply with barrier width."
+   },
+   {
+    "sid": "quantum-tunnelling#2",
+    "field": "foundational.body",
+    "text": "A ball rolled at a hill too high for it always rolls back."
+   },
+   {
+    "sid": "quantum-tunnelling#3",
+    "field": "foundational.body",
+    "text": "A quantum particle, such as an electron, sometimes appears on the other side instead — it “tunnels” through."
+   },
+   {
+    "sid": "quantum-tunnelling#4",
+    "field": "foundational.body",
+    "text": "This is not common sense, but it is real and useful: it explains how some radioactive nuclei emit alpha particles, and it is how scanning tunnelling microscopes see individual atoms."
+   },
+   {
+    "sid": "quantum-tunnelling#5",
+    "field": "intermediate.body",
+    "text": "Because the particle is described by a wave, the wave does not stop dead at a barrier; it decays inside it."
+   },
+   {
+    "sid": "quantum-tunnelling#6",
+    "field": "intermediate.body",
+    "text": "If the barrier is thin enough, a little of the wave survives on the far side, giving a chance of passing through."
+   },
+   {
+    "sid": "quantum-tunnelling#7",
+    "field": "intermediate.body",
+    "text": "The chance falls roughly exponentially with barrier width and with the square root of how far the barrier exceeds the particle’s energy."
+   },
+   {
+    "sid": "quantum-tunnelling#8",
+    "field": "advanced.body",
+    "text": "For a rectangular barrier of height V₀ > E and width a, inside the barrier ψ ∝ e^(−κx) with κ = √(2m(V₀ − E))/ħ; for κa ≫ 1 the transmission T ≈ 16(E/V₀)(1 − E/V₀)e^(−2κa)."
+   },
+   {
+    "sid": "quantum-tunnelling#9",
+    "field": "advanced.body",
+    "text": "Gurney and Condon (1928) explained alpha decay as tunnelling, accounting for half-lives that range over many orders of magnitude."
+   },
+   {
+    "sid": "quantum-tunnelling#10",
+    "field": "analogy.text",
+    "text": "Gurney and Condon compared it to a ball slipping through a mountain rather than over it."
+   },
+   {
+    "sid": "quantum-tunnelling#11",
+    "field": "analogy.limits",
+    "text": "Nothing digs a hole; the particle is never “caught” inside the barrier with negative kinetic energy in any measurable way."
+   },
+   {
+    "sid": "quantum-tunnelling#12",
+    "field": "equations.expr",
+    "text": "Thick rectangular barrier: T ≈ 16 (E/V₀)(1 − E/V₀) · e^(−2κa),  κ = √(2m(V₀ − E)) / ħ"
+   },
+   {
+    "sid": "quantum-tunnelling#13",
+    "field": "equations.validity",
+    "text": "One dimension, E < V₀, κa ≫ 1."
+   },
+   {
+    "sid": "quantum-tunnelling#14",
+    "field": "equations.variable",
+    "text": "T = transmission probability [1]"
+   },
+   {
+    "sid": "quantum-tunnelling#15",
+    "field": "equations.variable",
+    "text": "E = particle energy [J]"
+   },
+   {
+    "sid": "quantum-tunnelling#16",
+    "field": "equations.variable",
+    "text": "V₀ = barrier height [J]"
+   },
+   {
+    "sid": "quantum-tunnelling#17",
+    "field": "equations.variable",
+    "text": "a = barrier width [m]"
+   },
+   {
+    "sid": "quantum-tunnelling#18",
+    "field": "equations.variable",
+    "text": "m = particle mass [kg]"
+   },
+   {
+    "sid": "quantum-tunnelling#19",
+    "field": "equations.variable",
+    "text": "ħ = reduced Planck constant [J·s]"
+   },
+   {
+    "sid": "quantum-tunnelling#20",
+    "field": "misconceptions.claim",
+    "text": "Tunnelling lets particles gain energy for free."
+   },
+   {
+    "sid": "quantum-tunnelling#21",
+    "field": "misconceptions.correction",
+    "text": "Energy is conserved; the particle leaves the barrier with the same energy it came in with."
+   },
+   {
+    "sid": "quantum-tunnelling#22",
+    "field": "history (cites gurney-condon-1928)",
+    "text": "Gurney and Condon proposed in 1928 that alpha decay happens by tunnelling."
+   }
+  ]
+ },
+ {
+  "slug": "radioactive-decay-and-half-life",
+  "title": "Radioactive decay and half-life",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-half-life",
+    "title": "Radioactive Half-Life",
+    "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/halfli2.html",
+    "usedFor": [
+     "radioactive decay is a statistical process; the decay of any given nucleus is completely unpredictable; random decays lead to exponential decay; half-life = 0.693 × mean lifetime; mean lifetime = 1/λ"
+    ]
+   },
+   {
+    "id": "nubase2020",
+    "title": "NUBASE2020",
+    "url": "https://www-nds.iaea.org/amdc/",
+    "usedFor": [
+     "nuclide masses, half-lives, decay modes"
+    ]
+   },
+   {
+    "id": "doe-std-1128",
+    "title": "DOE-STD-1128-2008",
+    "url": "https://www.energy.gov/sites/default/files/2026-05/DOE-STD-1128-2008.pdf",
+    "usedFor": [
+     "Pu-238 half-life 87.7 years; decay heat 0.567 W/g"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "radioactive-decay-and-half-life#1",
+    "field": "summary",
+    "text": "Unstable nuclei decay at random; for a large sample half of them decay in each half-life, giving exponential decay."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#2",
+    "field": "foundational.body",
+    "text": "Some atoms have unstable nuclei (cores)."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#3",
+    "field": "foundational.body",
+    "text": "Sooner or later each one changes into a different nucleus, giving out radiation."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#4",
+    "field": "foundational.body",
+    "text": "When any single nucleus will decay is completely unpredictable."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#5",
+    "field": "foundational.body",
+    "text": "With huge numbers of nuclei, though, a fixed fraction decays in each interval."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#6",
+    "field": "foundational.body",
+    "text": "The half-life is the time for half of them to decay."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#7",
+    "field": "foundational.body",
+    "text": "It is like popcorn: you cannot say which kernel pops next, but you can say how fast the bag pops overall."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#8",
+    "field": "intermediate.body",
+    "text": "Each nucleus has the same chance per second of decaying (the decay constant λ), regardless of its age."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#9",
+    "field": "intermediate.body",
+    "text": "That is why the number remaining falls exponentially: after one half-life ½ remain, after two ¼, after three ⅛."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#10",
+    "field": "intermediate.body",
+    "text": "Main decay types: alpha (a helium-4 nucleus), beta (an electron or positron) and gamma (a high-energy photon, often following alpha or beta)."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#11",
+    "field": "intermediate.body",
+    "text": "For example, plutonium-238, used to power deep-space probes, has a half-life of 87.7 years."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#12",
+    "field": "advanced.body",
+    "text": "N(t) = N₀e^(−λt); mean lifetime τ = 1/λ; half-life t½ = ln 2/λ ≈ 0.693τ."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#13",
+    "field": "advanced.body",
+    "text": "Activity A = λN (becquerels)."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#14",
+    "field": "advanced.body",
+    "text": "For small samples the number decaying in a fixed interval follows a binomial (≈ Poisson) distribution, so counts fluctuate by about √N; the smooth exponential is the average."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#15",
+    "field": "advanced.body",
+    "text": "Validity: decay constants are essentially independent of temperature, pressure and chemistry (tiny exceptions exist for electron capture in some ions)."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#16",
+    "field": "advanced.body",
+    "text": "Measured by counting decays (Geiger–Müller, scintillation detectors) or, for very long half-lives, by measuring activity and the number of atoms."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#17",
+    "field": "analogy.text",
+    "text": "Popcorn in a pan, or a crowd each flipping a coin every minute and leaving on heads."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#18",
+    "field": "analogy.limits",
+    "text": "Popcorn pops more as it heats; nuclei have a fixed chance per unit time that does not depend on age or surroundings."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#19",
+    "field": "equations.expr",
+    "text": "Exponential decay: N(t) = N₀ · e^(−λ t)"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#20",
+    "field": "equations.validity",
+    "text": "Large N (the expected value); single isotope without in-growth."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#21",
+    "field": "equations.variable",
+    "text": "N(t) = nuclei remaining at time t [1]"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#22",
+    "field": "equations.variable",
+    "text": "N₀ = initial number [1]"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#23",
+    "field": "equations.variable",
+    "text": "λ = decay constant (probability per unit time) [s⁻¹]"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#24",
+    "field": "equations.variable",
+    "text": "t = time [s]"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#25",
+    "field": "equations.expr",
+    "text": "Half-life: t½ = ln 2 / λ = 0.693 τ"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#26",
+    "field": "equations.variable",
+    "text": "t½ = half-life [s]"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#27",
+    "field": "equations.variable",
+    "text": "τ = mean lifetime 1/λ [s]"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#28",
+    "field": "equations.expr",
+    "text": "Activity: A = λ · N"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#29",
+    "field": "equations.variable",
+    "text": "A = decays per second [Bq]"
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#30",
+    "field": "misconceptions.claim",
+    "text": "After two half-lives the material is all gone."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#31",
+    "field": "misconceptions.correction",
+    "text": "After two half-lives a quarter remains; the amount halves again in each half-life."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#32",
+    "field": "misconceptions.claim",
+    "text": "An old nucleus is “due” to decay."
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#33",
+    "field": "misconceptions.correction",
+    "text": "The decay probability per second is the same for every nucleus of a kind, whatever its age."
+   }
+  ]
+ },
+ {
+  "slug": "special-relativity-time-dilation",
+  "title": "Special relativity and time dilation",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "einstein-1905",
+    "title": "On the Electrodynamics of Moving Bodies",
+    "url": "https://www.fourmilab.ch/etexts/einstein/specrel/www/",
+    "usedFor": [
+     "time dilation: a clock moving with speed v marks τ = t√(1 − v²/c²), “slow by 1 − √(1 − v²/c²) seconds per second” (§4) (replaced OpenStax University Physics Vol. 3 on 2026-11-27)"
+    ]
+   },
+   {
+    "id": "einstein-1916",
+    "title": "Die Grundlage der allgemeinen Relativitätstheorie",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1916_49_7",
+    "usedFor": [
+     "light bending, eq. (74), 1.7″ at the Sun; perihelion advance, eq. (75), 43″ per century for Mercury"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "special-relativity-time-dilation#1",
+    "field": "summary",
+    "text": "The speed of light is the same for every observer, so moving clocks tick slowly and lengths contract along the motion."
+   },
+   {
+    "sid": "special-relativity-time-dilation#2",
+    "field": "foundational.body",
+    "text": "Einstein’s special relativity starts from one surprising fact: everyone measures the same speed for light, however fast they are moving."
+   },
+   {
+    "sid": "special-relativity-time-dilation#3",
+    "field": "foundational.body",
+    "text": "A consequence is that a moving clock runs slow compared with yours — time dilation."
+   },
+   {
+    "sid": "special-relativity-time-dilation#4",
+    "field": "foundational.body",
+    "text": "At everyday speeds the effect is tiny, but precise atomic clocks carried on fast aircraft and satellites detect it."
+   },
+   {
+    "sid": "special-relativity-time-dilation#5",
+    "field": "intermediate.body",
+    "text": "The two postulates: the laws of physics are the same in every inertial frame, and the speed of light in vacuum is the same for all observers."
+   },
+   {
+    "sid": "special-relativity-time-dilation#6",
+    "field": "intermediate.body",
+    "text": "Together they force time and space measurements to depend on relative motion."
+   },
+   {
+    "sid": "special-relativity-time-dilation#7",
+    "field": "intermediate.body",
+    "text": "Effects grow with speed: time dilation, length contraction along the direction of motion, and the relativity of simultaneity."
+   },
+   {
+    "sid": "special-relativity-time-dilation#8",
+    "field": "intermediate.body",
+    "text": "Nothing with mass can reach light speed."
+   },
+   {
+    "sid": "special-relativity-time-dilation#9",
+    "field": "advanced.body",
+    "text": "A clock moving at speed v records proper time τ = t√(1 − v²/c²) = t/γ."
+   },
+   {
+    "sid": "special-relativity-time-dilation#10",
+    "field": "advanced.body",
+    "text": "Momentum becomes p = γmv and energy E = γmc², reducing to E = mc² at rest."
+   },
+   {
+    "sid": "special-relativity-time-dilation#11",
+    "field": "advanced.body",
+    "text": "Validity: inertial frames without significant gravity; general relativity adds gravitational time dilation."
+   },
+   {
+    "sid": "special-relativity-time-dilation#12",
+    "field": "advanced.body",
+    "text": "Tested with particle lifetimes in accelerators, atomic clocks flown on aircraft and satellites."
+   },
+   {
+    "sid": "special-relativity-time-dilation#13",
+    "field": "equations.expr",
+    "text": "Time dilation: τ = t · √(1 − v²/c²) = t / γ"
+   },
+   {
+    "sid": "special-relativity-time-dilation#14",
+    "field": "equations.validity",
+    "text": "Inertial frames, flat spacetime."
+   },
+   {
+    "sid": "special-relativity-time-dilation#15",
+    "field": "equations.variable",
+    "text": "τ = time on the moving clock (proper time) [s]"
+   },
+   {
+    "sid": "special-relativity-time-dilation#16",
+    "field": "equations.variable",
+    "text": "t = time in the observer’s frame [s]"
+   },
+   {
+    "sid": "special-relativity-time-dilation#17",
+    "field": "equations.variable",
+    "text": "v = relative speed [m/s]"
+   },
+   {
+    "sid": "special-relativity-time-dilation#18",
+    "field": "equations.variable",
+    "text": "c = speed of light [m/s]"
+   },
+   {
+    "sid": "special-relativity-time-dilation#19",
+    "field": "equations.variable",
+    "text": "γ = Lorentz factor 1/√(1 − v²/c²) [1]"
+   },
+   {
+    "sid": "special-relativity-time-dilation#20",
+    "field": "equations.expr",
+    "text": "Total energy: E = γ · m · c²"
+   },
+   {
+    "sid": "special-relativity-time-dilation#21",
+    "field": "equations.variable",
+    "text": "m = rest mass [kg]"
+   },
+   {
+    "sid": "special-relativity-time-dilation#22",
+    "field": "equations.variable",
+    "text": "E = total energy [J]"
+   },
+   {
+    "sid": "special-relativity-time-dilation#23",
+    "field": "misconceptions.claim",
+    "text": "Time dilation is just an illusion of signal delay."
+   },
+   {
+    "sid": "special-relativity-time-dilation#24",
+    "field": "misconceptions.correction",
+    "text": "It remains after correcting for light travel time, and moving clocks really do record less elapsed time."
+   }
+  ]
+ }
+]

@@ -1,0 +1,2231 @@
+{
+ "group": "H4-electronics",
+ "pages": [
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/resis.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elepow.html",
+   "status": "read",
+   "note": "formulas for I²R, V²/R are images"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/solids/diod.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/dcex3.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/voldiv.html",
+   "status": "read",
+   "note": "divider formula is an image"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/watcir.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/watcir3.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/restmp.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/movcoil.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/powerac.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.info/circuits-r/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.info/electric-power/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.info/resistance/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.info/semiconductors/",
+   "status": "read",
+   "note": "informal 'disorganized notes' page; used only for the definition and MOSFET line"
+  },
+  {
+   "url": "https://physics.info/circuits-v/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/gate.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/nand.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/nor.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/and.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/or.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/xor.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/truth.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/fulladd.html",
+   "status": "read",
+   "note": "logic expressions are images"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/trangate.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/transwitch.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/diglog.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/DeMorgan.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/simplog.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/dope.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/pnjun.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/pnjun2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/diod.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/trans.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/trans2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/band.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/intrin.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/sili.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Tables/semgap.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://plato.stanford.edu/entries/boole/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://plato.stanford.edu/entries/boolalg-math/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://historyofinformation.com/detail.php?entryid=745",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://computationstructures.org/notes/combinational_logic/notes.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://computationstructures.org/notes/digitalabstraction/notes.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://computationstructures.org/notes/cmos/notes.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_7.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_7.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_9.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.pveducation.org/pvcdrom/pn-junctions/diode-equation",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.pveducation.org/pvcdrom/pn-junctions/doping",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.pveducation.org/pvcdrom/pn-junctions/band-gap",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.pveducation.org/pvcdrom/pn-junctions/formation-of-a-pn-junction",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.pveducation.org/pvcdrom/pn-junctions/semiconductor-structure",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.pveducation.org/pvcdrom/materials/general-properties-of-silicon",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ohm/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.computerhistory.org/semiconductor/timeline/1948-conception.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.computerhistory.org/semiconductor/timeline/1958-Miniaturized.html",
+   "status": "read",
+   "note": "no patent wording; not cited"
+  },
+  {
+   "url": "https://history.computer.org/pioneers/kilby.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://patents.google.com/patent/US3138743A/en",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.eia.gov/tools/faqs/faq.php?id=105&t=3",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/semcn.html",
+   "status": "read",
+   "note": "image-only concept map, no usable text"
+  },
+  {
+   "url": "https://ocw.tudelft.nl/courses/solar-energy/",
+   "status": "read",
+   "note": "course landing page; no band-gap text"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/resser.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/respar.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.info/circuits/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/boolean.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/halfadd.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://bentley.umich.edu/news-events/magazine/the-elegant-philosophy-of-ones-and-zeros",
+   "status": "failed",
+   "note": "403"
+  },
+  {
+   "url": "https://ece-research.unm.edu/jimp/vlsiII/slides/html/diode1.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://ecee.colorado.edu/~bart/book/book/chapter4/ch4_4.htm",
+   "status": "failed",
+   "note": "DNS: host not found"
+  },
+  {
+   "url": "https://computationstructures.org/notes/combinational/notes.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.computerhistory.org/semiconductor/timeline/1951-first.html",
+   "status": "failed",
+   "note": "404"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "kuphaldt-lec-dc-ch2-ohms-law",
+   "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 2",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "voltage, current and resistance defined with units (volts, amps, ohms); resistance is the opposition to electron flow; Ohm's law E = IR, I = E/R, R = E/I; any two quantities give the third",
+    "power P = IE in watts; Joule's law P = I²R = E²/R; doubling voltage and current on a 3 Ω lamp quadruples power; resistors have power ratings and overheat and fail beyond them",
+    "Ohm's law has limitations: resistance of metals changes with temperature; lamp filaments, ionised gases and varistors are nonlinear; the water-pipe relationship is more complex than Ohm's law"
+   ]
+  },
+  {
+   "id": "kuphaldt-lec-dc-ch5-series-parallel",
+   "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 5",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "series circuit has one path: same current through all parts, resistances add, voltage drops add to the supply voltage; an open in series stops all current",
+    "parallel circuit: all parts across the same points share the same voltage, branch currents add, total resistance is less than any branch; conductance G = 1/R and parallel conductances add",
+    "household lamps are wired in parallel; a short draws in theory infinite current; real sources have internal resistance that is usually ignorable but matters at high currents"
+   ]
+  },
+  {
+   "id": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 6",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "in a series voltage divider each resistor's drop is proportional to its resistance; the ratio of individual to total resistance equals the ratio of individual drop to supply voltage, fixed by resistance values alone"
+   ]
+  },
+  {
+   "id": "kuphaldt-lec-dc-ch7-series-parallel-combination",
+   "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 7",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_7.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "series-parallel networks are analysed by reducing simple series and parallel groups step by step to one equivalent resistor, then working back"
+   ]
+  },
+  {
+   "id": "kuphaldt-lec-dc-ch8-dc-metering",
+   "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 8",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "an ideal voltmeter has infinite resistance and an ideal ammeter zero resistance; meter loading makes a voltmeter read less than the unloaded voltage",
+    "an ohmmeter uses an internal battery to drive current through the resistance; the Kelvin (4-wire) method avoids errors from wire resistance"
+   ]
+  },
+  {
+   "id": "kuphaldt-lec-dc-ch10-network-analysis",
+   "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 10",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "some networks, such as an unbalanced bridge, cannot be solved by series/parallel reduction and need branch-current, mesh or node methods using Kirchhoff's and Ohm's laws",
+    "Thevenin's theorem: any linear circuit seen from a load reduces to a single voltage source in series with a resistance"
+   ]
+  },
+  {
+   "id": "kuphaldt-lec-semi-ch3-diodes",
+   "title": "Lessons In Electric Circuits -- Volume III (Semiconductors) - Chapter 3",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "a diode is a one-way valve for current; forward bias thins the depletion region, reverse bias widens it; a small leakage current flows in reverse and too large a reverse voltage causes breakdown",
+    "diode voltage drop is not like a resistor's; the P-N junction has an exponential current/voltage relationship described by the diode equation"
+   ]
+  },
+  {
+   "id": "kuphaldt-lec-semi-ch4-bjt",
+   "title": "Lessons In Electric Circuits -- Volume III (Semiconductors) - Chapter 4",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "bipolar transistor modes: cutoff (fully off), saturation (fully on) used for switching, and active mode in between used for amplifying; a low-power signal controls a larger power drawn from the supply",
+    "beta = collector current / base current, unitless, varies between transistors and with current and temperature; emitter resistor negative feedback opposes current changes from temperature and beta variation"
+   ]
+  },
+  {
+   "id": "kuphaldt-lec-digital-ch7-boolean-algebra",
+   "title": "Lessons In Electric Circuits -- Volume IV (Digital) - Chapter 7",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_7.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "Boolean variables take only the values 1 or 0; Boolean addition is OR (parallel switch contacts) and multiplication is AND (series switch contacts); 1 + 1 = 1",
+    "Boole's 1854 Laws of Thought; Shannon applied Boolean algebra to on-off circuits, giving a tool for designing digital circuits; De Morgan's theorems"
+   ]
+  },
+  {
+   "id": "kuphaldt-lec-digital-ch9-combinational-functions",
+   "title": "Lessons In Electric Circuits -- Volume IV (Digital) - Chapter 9",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_9.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio.org (University of North Carolina at Chapel Hill), Lessons In Electric Circuits",
+   "usedFor": [
+    "half-adder adds two binary digits: 1 + 1 = 10 in binary; the sum output is an XOR gate and the carry output an AND gate; full adders allow chaining for larger sums"
+   ]
+  },
+  {
+   "id": "physics-info-electric-power",
+   "title": "Electric Power – The Physics Hypertextbook",
+   "url": "https://physics.info/electric-power/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "derives P = VI from the definition of power and, by substituting Ohm's law, P = I²R = V²/R; Joule found heat proportional to resistance times the square of current"
+   ]
+  },
+  {
+   "id": "physics-info-batteries-in-circuits",
+   "title": "Batteries in Circuits – The Physics Hypertextbook",
+   "url": "https://physics.info/circuits-v/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "terminal voltage V = ℰ − Ir: a battery has internal resistance r, so the voltage at its terminals under load is less than its emf"
+   ]
+  },
+  {
+   "id": "physics-info-semiconductors",
+   "title": "Semiconductors – The Physics Hypertextbook",
+   "url": "https://physics.info/semiconductors/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "n.d.",
+   "institution": "The Physics Hypertextbook (physics.info)",
+   "usedFor": [
+    "a semiconductor's conductivity is between a conductor's and an insulator's; silicon and germanium most used; FET current controlled by gate voltage; most of today's transistors are MOSFETs"
+   ]
+  },
+  {
+   "id": "mactutor-ohm-biography",
+   "title": "Georg Ohm - Biography",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ohm/",
+   "kind": "book",
+   "authors": "J J O'Connor and E F Robertson",
+   "year": "n.d.",
+   "institution": "MacTutor History of Mathematics, University of St Andrews",
+   "usedFor": [
+    "Ohm's law appears in Ohm's 1827 book Die galvanische Kette, mathematisch bearbeitet, which begins with mathematical background and gives his complete theory of electricity"
+   ]
+  },
+  {
+   "id": "pveducation-diode-equation",
+   "title": "Diode Equation | PVEducation",
+   "url": "https://www.pveducation.org/pvcdrom/pn-junctions/diode-equation",
+   "kind": "book",
+   "authors": "Christiana Honsberg and Stuart Bowden",
+   "year": "n.d.",
+   "institution": "PVEducation (pveducation.org)",
+   "usedFor": [
+    "ideal diode law I = I0(exp(qV/kT) − 1) with I net current, I0 dark saturation current, V applied voltage, q electron charge, k Boltzmann's constant, T absolute temperature; non-ideal diodes add an ideality factor n of 1 to 2"
+   ]
+  },
+  {
+   "id": "pveducation-doping",
+   "title": "Doping | PVEducation",
+   "url": "https://www.pveducation.org/pvcdrom/pn-junctions/doping",
+   "kind": "book",
+   "authors": "Christiana Honsberg and Stuart Bowden",
+   "year": "n.d.",
+   "institution": "PVEducation (pveducation.org)",
+   "usedFor": [
+    "doping varies the numbers of electrons and holes; group V atoms (one more valence electron than silicon) make n-type, group III make p-type; majority and minority carriers"
+   ]
+  },
+  {
+   "id": "pveducation-band-gap",
+   "title": "Band Gap | PVEducation",
+   "url": "https://www.pveducation.org/pvcdrom/pn-junctions/band-gap",
+   "kind": "book",
+   "authors": "Christiana Honsberg and Stuart Bowden",
+   "year": "n.d.",
+   "institution": "PVEducation (pveducation.org)",
+   "usedFor": [
+    "band gap is the energy between valence and conduction bands; an excited electron leaves a hole in the valence band, which moves like a positively charged particle as neighbouring electrons fill it"
+   ]
+  },
+  {
+   "id": "pveducation-pn-junction-formation",
+   "title": "Formation of a PN-Junction | PVEducation",
+   "url": "https://www.pveducation.org/pvcdrom/pn-junctions/formation-of-a-pn-junction",
+   "kind": "book",
+   "authors": "Christiana Honsberg and Stuart Bowden",
+   "year": "n.d.",
+   "institution": "PVEducation (pveducation.org)",
+   "usedFor": [
+    "joining n- and p-type material: electrons and holes diffuse across, exposing fixed positive and negative ion cores whose electric field forms the depletion region"
+   ]
+  },
+  {
+   "id": "hyperphysics-doped-semiconductors",
+   "title": "Doped Semiconductors",
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/dope.html",
+   "kind": "book",
+   "authors": "R Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "small amounts of foreign atoms change silicon's electrical properties; pentavalent (antimony, arsenic, phosphorus) give n-type, trivalent (boron, aluminium, gallium) give p-type holes; donor levels near top of gap easily excited"
+   ]
+  },
+  {
+   "id": "hyperphysics-band-theory",
+   "title": "Band Theory for Solids",
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/band.html",
+   "kind": "book",
+   "authors": "R Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "semiconductors have a small gap between valence and conduction bands that thermal excitation can bridge; small doping raises conductivity dramatically and is the basis of solid-state electronics; intrinsic current small compared with doped"
+   ]
+  },
+  {
+   "id": "hyperphysics-silicon-germanium",
+   "title": "Silicon and Germanium",
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/sili.html",
+   "kind": "book",
+   "authors": "R Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "silicon and germanium each have four valence electrons; intrinsic silicon crystal conducts a small amount of current"
+   ]
+  },
+  {
+   "id": "hyperphysics-pn-junction",
+   "title": "The P-N Junction",
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/pnjun.html",
+   "kind": "book",
+   "authors": "R Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "p-n junction conducts readily in one direction only; electrons diffuse across to fill holes, forming a depletion region of ions whose space charge inhibits further transfer; donor sites left as positive ions"
+   ]
+  },
+  {
+   "id": "hyperphysics-bjt",
+   "title": "Transistors",
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/trans.html",
+   "kind": "book",
+   "authors": "R Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "a bipolar junction transistor has three doped regions; a small base current controls a larger emitter-collector current, IC = βIB; used for amplification and switching"
+   ]
+  },
+  {
+   "id": "hyperphysics-transistor-operation",
+   "title": "Transistor Operating Details",
+   "url": "https://hyperphysics.gsu.edu/hbase/Solids/trans2.html",
+   "kind": "book",
+   "authors": "R Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "a transistor is cut off, active (for amplifiers) or saturated (for switch-on); β, the current gain, depends on collector current and temperature"
+   ]
+  },
+  {
+   "id": "hyperphysics-transistor-gates",
+   "title": "Transistor Gates",
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/trangate.html",
+   "kind": "book",
+   "authors": "R Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "logic gates are built from transistors used as fast switches driven into saturation; AND uses transistors in series, OR in parallel"
+   ]
+  },
+  {
+   "id": "hyperphysics-xor-gate",
+   "title": "Exclusive OR Gate",
+   "url": "https://hyperphysics.gsu.edu/hbase/Electronic/xor.html",
+   "kind": "book",
+   "authors": "R Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "XOR output is high when either input is high but not when both are; it can be built from NAND gates only"
+   ]
+  },
+  {
+   "id": "mit-6004-combinational-logic",
+   "title": "Combinational Logic (Computation Structures notes, ch. 7)",
+   "url": "https://computationstructures.org/notes/combinational_logic/notes.html",
+   "kind": "book",
+   "authors": "Steve Ward",
+   "year": "n.d.",
+   "institution": "MIT 6.004 Computation Structures (computationstructures.org)",
+   "usedFor": [
+    "Boolean expressions on truth values 0 and 1 with AND, OR, NOT; identities incl. distributivity and DeMorgan's law; truth tables of 2^k rows; XOR and XNOR",
+    "AND, OR, NOT is a universal set and NAND or NOR alone is universal; sum-of-products from a truth table, then simplification; propagation delay bounded by the longest path"
+   ]
+  },
+  {
+   "id": "mit-6004-digital-abstraction",
+   "title": "The Digital Abstraction (Computation Structures notes, ch. 5)",
+   "url": "https://computationstructures.org/notes/digitalabstraction/notes.html",
+   "kind": "book",
+   "authors": "Steve Ward",
+   "year": "n.d.",
+   "institution": "MIT 6.004 Computation Structures (computationstructures.org)",
+   "usedFor": [
+    "voltage ranges represent 0 and 1 with a forbidden zone; combinational devices have a propagation delay; noise margins: devices accept sloppy inputs but must produce clean outputs"
+   ]
+  },
+  {
+   "id": "mit-6004-cmos",
+   "title": "CMOS (Computation Structures notes, ch. 6)",
+   "url": "https://computationstructures.org/notes/cmos/notes.html",
+   "kind": "book",
+   "authors": "Steve Ward",
+   "year": "n.d.",
+   "institution": "MIT 6.004 Computation Structures (computationstructures.org)",
+   "usedFor": [
+    "integrated circuits hold billions of transistors on a small silicon chip; in CMOS logic MOSFETs act as voltage-controlled switches"
+   ]
+  },
+  {
+   "id": "sep-boole",
+   "title": "George Boole (Stanford Encyclopedia of Philosophy)",
+   "url": "https://plato.stanford.edu/entries/boole/",
+   "kind": "book",
+   "authors": "Stanford Encyclopedia of Philosophy (entry authors as listed on the page)",
+   "year": "n.d.",
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "usedFor": [
+    "Boole's Laws of Thought (1854) uses the idempotent law x² = x (in LT the 'law of duality'); his algebra restricts variables to 0 and 1; x² = x gives x = 0 or 1 in common algebra"
+   ]
+  },
+  {
+   "id": "norman-hoi-shannon-thesis",
+   "title": "Shannon's \"Symbolic Analysis of Relay and Switching Circuits,\" \"The Most Significant Master's Thesis of the 20th Century\"",
+   "url": "https://historyofinformation.com/detail.php?entryid=745",
+   "kind": "database",
+   "authors": "Jeremy M. Norman",
+   "year": "n.d.",
+   "institution": "HistoryofInformation.com",
+   "usedFor": [
+    "Shannon's 1937 MIT thesis showed Boole's two-valued algebra could be the basis for designing electrical circuits; published in revised form in Trans. AIEE 57 (1938) 713-23"
+   ]
+  },
+  {
+   "id": "chm-1948-junction-transistor",
+   "title": "1948: Conception of the Junction Transistor | The Silicon Engine | Computer History Museum",
+   "url": "https://www.computerhistory.org/semiconductor/timeline/1948-conception.html",
+   "kind": "report",
+   "authors": "Computer History Museum",
+   "year": "n.d.",
+   "institution": "Computer History Museum",
+   "usedFor": [
+    "Shockley conceived the junction transistor in 1948, a three-layer n/p sandwich, and published his detailed theory in 1949 (BSTJ 28, 'The Theory of P-N Junctions in Semiconductors and P-N Junction Transistors')"
+   ]
+  },
+  {
+   "id": "google-patents-us3138743-kilby",
+   "title": "US3138743A - Miniaturized electronic circuits - Google Patents",
+   "url": "https://patents.google.com/patent/US3138743A/en",
+   "kind": "database",
+   "authors": "Jack S. Kilby (inventor); Google Patents",
+   "year": "1964",
+   "institution": "Google Patents (full text of US Patent 3,138,743)",
+   "usedFor": [
+    "Kilby's patent text: all components of the circuit are integrated into the body of semiconductor material and constitute portions thereof"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "ohms-law-engineering",
+   "add_sources": [
+    "kuphaldt-lec-dc-ch2-ohms-law",
+    "kuphaldt-lec-dc-ch5-series-parallel",
+    "kuphaldt-lec-dc-ch8-dc-metering",
+    "kuphaldt-lec-semi-ch3-diodes",
+    "hyperphysics-water-analogy",
+    "mactutor-ohm-biography",
+    "physics-info-batteries-in-circuits"
+   ],
+   "remove_sources": [],
+   "note": "Cited pages were PDFs and a catalogue record; Kuphaldt's Ohm's-law, series/parallel and metering chapters, MacTutor and HyperPhysics now carry the text."
+  },
+  {
+   "slug": "series-parallel-resistors",
+   "add_sources": [
+    "kuphaldt-lec-dc-ch5-series-parallel",
+    "kuphaldt-lec-dc-ch7-series-parallel-combination",
+    "kuphaldt-lec-dc-ch8-dc-metering",
+    "kuphaldt-lec-dc-ch10-network-analysis"
+   ],
+   "remove_sources": [],
+   "note": "Both cited pages were unreadable PDFs; Kuphaldt's DC chapters on series/parallel, combination circuits, metering and network analysis now back nearly every sentence."
+  },
+  {
+   "slug": "voltage-divider",
+   "add_sources": [
+    "kuphaldt-lec-dc-ch6-divider-circuits",
+    "kuphaldt-lec-dc-ch8-dc-metering",
+    "kuphaldt-lec-dc-ch10-network-analysis"
+   ],
+   "remove_sources": [],
+   "note": "MIT PDFs unreadable and HyperPhysics formula is an image; Kuphaldt's divider, metering and Thevenin chapters state the ratio, loading and equivalent-circuit points in text."
+  },
+  {
+   "slug": "electrical-power-dissipation",
+   "add_sources": [
+    "hyperphysics-electric-power",
+    "hyperphysics-ac-power",
+    "hyperphysics-bulbs-series-parallel",
+    "physics-info-electric-power",
+    "kuphaldt-lec-dc-ch2-ohms-law"
+   ],
+   "remove_sources": [],
+   "note": "Only an EIA loss figure was cited; HyperPhysics power pages, physics.info and Kuphaldt's Ohm's-law chapter now cover P = IV, I²R, rms/cos φ and ratings."
+  },
+  {
+   "slug": "logic-gates",
+   "add_sources": [
+    "mit-6004-combinational-logic",
+    "mit-6004-digital-abstraction",
+    "kuphaldt-lec-digital-ch7-boolean-algebra",
+    "kuphaldt-lec-digital-ch9-combinational-functions",
+    "hyperphysics-transistor-gates",
+    "hyperphysics-xor-gate"
+   ],
+   "remove_sources": [],
+   "note": "Only archive.org catalogue records were cited; MIT 6.004 notes, Kuphaldt's digital chapters and HyperPhysics gate pages now back the gate, adder and timing text."
+  },
+  {
+   "slug": "semiconductor-doping",
+   "add_sources": [
+    "hyperphysics-doped-semiconductors",
+    "hyperphysics-band-theory",
+    "hyperphysics-silicon-germanium",
+    "hyperphysics-pn-junction",
+    "pveducation-doping",
+    "pveducation-band-gap",
+    "physics-info-semiconductors"
+   ],
+   "remove_sources": [
+    {
+     "id": "tudelft-ocw-solar",
+     "why": "course landing page; no band-gap or doping text, content only in downloads"
+    }
+   ],
+   "note": "Catalogue record and a course landing page; HyperPhysics doping/band pages and PVEducation now carry doping, holes and bands. Silicon's 1.12 eV figure dropped (no matching page)."
+  },
+  {
+   "slug": "pn-junction-diode",
+   "add_sources": [
+    "hyperphysics-pn-junction",
+    "hyperphysics-diode",
+    "kuphaldt-lec-semi-ch3-diodes",
+    "pveducation-diode-equation",
+    "pveducation-pn-junction-formation",
+    "chm-1948-junction-transistor"
+   ],
+   "remove_sources": [],
+   "note": "Shockley catalogue record was unreadable; HyperPhysics, Kuphaldt, PVEducation (diode law in text) and the Computer History Museum now support junction, bias, equation and history."
+  },
+  {
+   "slug": "transistor-switch",
+   "add_sources": [
+    "hyperphysics-bjt",
+    "hyperphysics-transistor-operation",
+    "hyperphysics-transistor-gates",
+    "kuphaldt-lec-semi-ch4-bjt",
+    "mit-6004-cmos",
+    "physics-info-semiconductors",
+    "google-patents-us3138743-kilby"
+   ],
+   "remove_sources": [],
+   "note": "Catalogue record and patent PDF were unreadable; HyperPhysics transistor pages, Kuphaldt BJT chapter, MIT CMOS notes and Google Patents full text now back it."
+  },
+  {
+   "slug": "boolean-algebra",
+   "add_sources": [
+    "mit-6004-combinational-logic",
+    "kuphaldt-lec-digital-ch7-boolean-algebra",
+    "kuphaldt-lec-digital-ch9-combinational-functions",
+    "sep-boole",
+    "norman-hoi-shannon-thesis"
+   ],
+   "remove_sources": [],
+   "note": "Only archive.org records were cited; MIT 6.004 notes, Kuphaldt's Boolean chapter, the SEP Boole entry and Norman's Shannon entry now back the text."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "ohms-law-engineering#1",
+   "v": "FIX",
+   "new": "For an ohmic component, voltage equals current times resistance — a simple, useful tool for analysing circuits.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Ohm's Law is a very simple and useful tool for analyzing electric circuits.",
+   "why": "'first tool for sizing any circuit' not on page; page calls it a simple, useful tool"
+  },
+  {
+   "sid": "ohms-law-engineering#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-water-analogy",
+   "quote": "the voltage (V in volts) is an expression of the available energy per unit charge which drives the electric current (I in amperes) around a closed circuit"
+  },
+  {
+   "sid": "ohms-law-engineering#3",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Free electrons tend to move through conductors with some degree of friction, or opposition to motion. This opposition to motion is more properly called resistance."
+  },
+  {
+   "sid": "ohms-law-engineering#4",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "In this algebraic expression, voltage (E) is equal to current (I) multiplied by resistance (R)."
+  },
+  {
+   "sid": "ohms-law-engineering#5",
+   "v": "FIX",
+   "new": "A lamp connected to a higher-voltage battery draws more current through the same resistance, so it dissipates more power.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Intuition should tell us that the circuit current will increase as the voltage increases and the lamp resistance stays the same. Likewise, the power will increase as well",
+   "why": "page gives lamp current and power rising with battery voltage, not brightness of a torch bulb"
+  },
+  {
+   "sid": "ohms-law-engineering#6",
+   "v": "FIX",
+   "new": "Knowing any two of voltage, current and resistance, engineers use Ohm's law to find the third: the current a load draws, the resistance needed, or the voltage across a part.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "If we know the values of any two of the three quantities (voltage, current, and resistance) in this circuit, we can use Ohm's Law to determine the third.",
+   "why": "LED current-limiting example not on page"
+  },
+  {
+   "sid": "ohms-law-engineering#7",
+   "v": "FIX",
+   "new": "Example arithmetic: 18 V across 3 Ω gives 6 A.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "the 3 Ω lamp, we calculated current through the circuit by dividing voltage by resistance (I=E/R). With an 18 volt battery, our circuit current was 6 amps",
+   "why": "12 V / 4 Ω example on no page; page's worked example uses 18 V, 3 Ω, 6 A"
+  },
+  {
+   "sid": "ohms-law-engineering#8",
+   "v": "FIX",
+   "new": "Components that obey this straight-line relation are called ohmic; those whose resistance changes with voltage or current are nonlinear.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "In circuits where resistance varies with changes in either voltage or current, the plot of current over voltage will be nonlinear (not a straight line).",
+   "why": "page names nonlinear parts generally; diodes not named there"
+  },
+  {
+   "sid": "ohms-law-engineering#9",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "If we know the values of any two of the three quantities (voltage, current, and resistance) in this circuit, we can use Ohm's Law to determine the third."
+  },
+  {
+   "sid": "ohms-law-engineering#10",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Ohm's Law: E = IR ; I = E/R ; R = E/I"
+  },
+  {
+   "sid": "ohms-law-engineering#11",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Voltage measured in volts, symbolized by the letters \"E\" or \"V\". Current measured in amps, symbolized by the letter \"I\". Resistance measured in ohms"
+  },
+  {
+   "sid": "ohms-law-engineering#12",
+   "v": "FIX",
+   "new": "Ohm's law has limits: the resistance of most metals changes with temperature, and some parts, such as lamp filaments and ionised gases, have nonlinear current–voltage curves.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "The phenomenon of resistance changing with variations in temperature is one shared by almost all metals, of which most wires are made.",
+   "why": "'empirical' and diodes/transistors not on page; page gives filaments, gases, temperature"
+  },
+  {
+   "sid": "ohms-law-engineering#13",
+   "v": "DROP",
+   "why": "small-signal resistance dV/dI and linearisation not found on any readable page"
+  },
+  {
+   "sid": "ohms-law-engineering#14",
+   "v": "FIX",
+   "new": "Resistance is measured with an ohmmeter, which uses an internal battery to drive current through it, or, for low values, a four-wire (Kelvin) measurement that avoids errors from wire resistance.",
+   "src": "kuphaldt-lec-dc-ch8-dc-metering",
+   "quote": "This method of measurement which avoids errors caused by wire resistance is called the Kelvin, or 4-wire method.",
+   "why": "page: ohmmeter's internal voltage source drives current, not a 'known current'"
+  },
+  {
+   "sid": "ohms-law-engineering#15",
+   "v": "FRAMING",
+   "why": "pedagogical water analogy"
+  },
+  {
+   "sid": "ohms-law-engineering#16",
+   "v": "FIX",
+   "new": "For water the relationship between pressure, flow and resistance is more complex than Ohm's law is for electric current.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "the actual mathematical relationship between pressure, flow, and resistance is actually more complex for fluids like water than it is for electrons",
+   "why": "turbulence and 'filling up' claims not on page; page says water relation is more complex"
+  },
+  {
+   "sid": "ohms-law-engineering#17",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "In this algebraic expression, voltage (E) is equal to current (I) multiplied by resistance (R)."
+  },
+  {
+   "sid": "ohms-law-engineering#18",
+   "v": "FIX",
+   "new": "Conductors at a given temperature whose resistance stays constant; not nonlinear devices.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "directly proportional to the voltage impressed across it, for any given temperature",
+   "why": "page states proportionality at a given temperature; diode/transistor exclusions not named"
+  },
+  {
+   "sid": "ohms-law-engineering#19",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Voltage measured in volts, symbolized by the letters \"E\" or \"V\"."
+  },
+  {
+   "sid": "ohms-law-engineering#20",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Current measured in amps, symbolized by the letter \"I\"."
+  },
+  {
+   "sid": "ohms-law-engineering#21",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Resistance measured in ohms, symbolized by the letter \"R\"."
+  },
+  {
+   "sid": "ohms-law-engineering#22",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "ohms-law-engineering#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "If the material can be characterized by such a resistance, then the current can be predicted from the relationship"
+  },
+  {
+   "sid": "ohms-law-engineering#24",
+   "v": "FIX",
+   "new": "A diode's current and voltage follow an exponential relationship, so it does not behave like a resistor.",
+   "src": "kuphaldt-lec-semi-ch3-diodes",
+   "quote": "some circuits intentionally make use of the P-N junction's inherent exponential current/voltage relationship",
+   "why": "page gives exponential I–V relation; 'no single resistance' phrasing adjusted to page"
+  },
+  {
+   "sid": "ohms-law-engineering#25",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "ohms-law-engineering#26",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "Since the voltage output by the battery is a constant (at least in our ideal simulation here), a decrease in total circuit resistance means that total circuit current must increase"
+  },
+  {
+   "sid": "ohms-law-engineering#27",
+   "v": "SUPPORTED",
+   "src": "mactutor-ohm-biography",
+   "quote": "What is now known as Ohm's law appears in this famous book Die galvanische Kette, mathematisch bearbeitet"
+  },
+  {
+   "sid": "ohms-law-engineering#28",
+   "v": "FIX",
+   "new": "Treated as a property of materials, a material is called ohmic when the ratio of voltage to current stays constant over a wide range of voltages.",
+   "src": "hyperphysics-ohm",
+   "quote": "if the ratio is constant over a wide range of voltages, the material is said to be an \"ohmic\" material",
+   "why": "claims about sibling page's contents not checkable; kept the supported material property"
+  },
+  {
+   "sid": "ohms-law-engineering#29",
+   "v": "FIX",
+   "new": "At the microscopic level, Ohm's law rests on the drift velocity of charges being proportional to the electric field in the conductor.",
+   "src": "hyperphysics-ohm",
+   "quote": "it is found to depend upon the fact that the drift velocity of charges through the material is proportional to the electric field in the conductor",
+   "why": "original described the sibling page; page gives the microscopic basis"
+  },
+  {
+   "sid": "ohms-law-engineering#30",
+   "v": "FRAMING",
+   "why": "transition sentence"
+  },
+  {
+   "sid": "ohms-law-engineering#31",
+   "v": "DROP",
+   "why": "only unreadable source (MIT 6.002 lecture PDF); associated variables discipline not found on a readable page"
+  },
+  {
+   "sid": "ohms-law-engineering#32",
+   "v": "FIX",
+   "new": "Engineers also allow for parts that are not ideal: a real battery has internal resistance, so its terminal voltage under load is less than its emf.",
+   "src": "physics-info-batteries-in-circuits",
+   "quote": "internal resistance, every part in a circuit has some resistance — even batteries, which are normally thought of as pure voltage elements",
+   "why": "colour-band tolerance clause only on an unreadable PDF; kept battery part backed by V = ℰ − Ir"
+  },
+  {
+   "sid": "series-parallel-resistors#1",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "three rules of series circuits follow: all components share the same current; resistances add to equal a larger, total resistance"
+  },
+  {
+   "sid": "series-parallel-resistors#2",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "the amount of current is the same through any component in the circuit. This is because there is only one path for electrons to flow in a series circuit"
+  },
+  {
+   "sid": "series-parallel-resistors#3",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "With R2 at infinite resistance and total resistance being the sum of all individual resistances in a series circuit, the total current decreases to zero."
+  },
+  {
+   "sid": "series-parallel-resistors#4",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "Components in a parallel circuit share the same voltage"
+  },
+  {
+   "sid": "series-parallel-resistors#5",
+   "v": "FIX",
+   "new": "Loads such as household lamps are connected in parallel across the power wiring.",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "This is what happens in a household lamp circuit: all lamps get their operating voltage from power wiring arranged in a parallel fashion.",
+   "why": "page names lamps only; heaters and 'generally' not stated"
+  },
+  {
+   "sid": "series-parallel-resistors#6",
+   "v": "FIX",
+   "new": "Series: with only one path, the current is the same in each resistor; the voltage drops add up to the supply voltage, and the equivalent resistance is the sum R₁ + R₂ + …",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "all components share the same current; resistances add to equal a larger, total resistance; and voltage drops add to equal a larger, total voltage",
+   "why": "page reasons from one path, not charge conservation; dominance of largest resistor not stated"
+  },
+  {
+   "sid": "series-parallel-resistors#7",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "three rules of parallel circuits follow: all components share the same voltage; resistances diminish to equal a smaller, total resistance; and branch currents add to equal a larger, total current"
+  },
+  {
+   "sid": "series-parallel-resistors#8",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "In terms of resistance, additional branches result in a lesser total (current meets with less opposition)."
+  },
+  {
+   "sid": "series-parallel-resistors#9",
+   "v": "FIX",
+   "new": "A branch with zero resistance — a short circuit — would in theory draw unlimited current from the source.",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "A shorted resistor (resistance of 0 Ω) would theoretically draw infinite current from any finite source of voltage (I=E/0).",
+   "why": "'almost all current takes the smallest branch' not stated; page gives the short-circuit case"
+  },
+  {
+   "sid": "series-parallel-resistors#10",
+   "v": "FIX",
+   "new": "Conductance, G = 1/R, measures how easily current flows through a part.",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "Mathematically, conductance equals the reciprocal of resistance: G = 1/R",
+   "why": "page says conductance is seldom used as a practical measurement"
+  },
+  {
+   "sid": "series-parallel-resistors#11",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "the total conductance in a parallel circuit is equal to the sum of the individual conductances"
+  },
+  {
+   "sid": "series-parallel-resistors#12",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch7-series-parallel-combination",
+   "quote": "Reduce the original circuit to a single equivalent resistor, re-drawing the circuit in each step of reduction as simple series and simple parallel parts are reduced to single, equivalent resistors."
+  },
+  {
+   "sid": "series-parallel-resistors#13",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch10-network-analysis",
+   "quote": "Some circuit configurations (\"networks\") cannot be solved by reduction according to series/parallel circuit rules, due to multiple unknown values."
+  },
+  {
+   "sid": "series-parallel-resistors#14",
+   "v": "FIX",
+   "new": "Real power sources have resistance of their own.",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "This is primarily due to the internal resistance intrinsic to all electrical power sources",
+   "why": "meter resistance moved to the next sentence, which its page supports"
+  },
+  {
+   "sid": "series-parallel-resistors#15",
+   "v": "FIX",
+   "new": "An ideal ammeter would have zero resistance and an ideal voltmeter infinite resistance.",
+   "src": "kuphaldt-lec-dc-ch8-dc-metering",
+   "quote": "unlike the ideal voltmeter, the ideal ammeter has zero internal resistance",
+   "why": "battery clause needs a different page; covered by #14 and #16"
+  },
+  {
+   "sid": "series-parallel-resistors#16",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "the internal resistances of voltage sources are low enough that they can be safely ignored, but when high currents resulting from shorted components are encountered, their effects become very noticeable"
+  },
+  {
+   "sid": "series-parallel-resistors#17",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "Total resistance in a series circuit is equal to the sum of the individual resistances: RTotal = R1 + R2 + . . . Rn"
+  },
+  {
+   "sid": "series-parallel-resistors#18",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "we've calculated the equivalent resistance of R1, R2, and R3 combined"
+  },
+  {
+   "sid": "series-parallel-resistors#19",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "the total resistance of any series circuit is equal to the sum of the individual resistances"
+  },
+  {
+   "sid": "series-parallel-resistors#20",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "Total resistance in a parallel circuit is less than any of the individual resistances: RTotal = 1 / (1/R1 + 1/R2 + . . . 1/Rn)"
+  },
+  {
+   "sid": "series-parallel-resistors#21",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "In an ideal case (with perfect voltage sources and zero-resistance connecting wire)"
+  },
+  {
+   "sid": "series-parallel-resistors#22",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "Total parallel resistance is less than any one of the individual branch resistances"
+  },
+  {
+   "sid": "series-parallel-resistors#23",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "the relationship between total resistance and individual resistances in a parallel circuit looks like this"
+  },
+  {
+   "sid": "series-parallel-resistors#24",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "series-parallel-resistors#25",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "In the series circuit, where the total resistance was the sum of the individual resistances, the total was bound to be greater than any one of the resistors individually."
+  },
+  {
+   "sid": "series-parallel-resistors#26",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch5-series-parallel",
+   "quote": "multiple paths (branches) for current reduces total resistance for the whole circuit"
+  },
+  {
+   "sid": "voltage-divider#1",
+   "v": "FIX",
+   "new": "Two resistors in series split a voltage in proportion to their resistances — widely used in electric meter circuits.",
+   "src": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "quote": "Voltage dividers find wide application in electric meter circuits",
+   "why": "sensors/level shifting not on page; page names meter circuits"
+  },
+  {
+   "sid": "voltage-divider#2",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "quote": "a series circuit is often called a voltage divider for its ability to proportion -- or divide -- the total voltage into fractional portions of constant ratio"
+  },
+  {
+   "sid": "voltage-divider#3",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "quote": "the voltage drop across each resistor is proportional to its resistance, given that the current is the same through all resistors"
+  },
+  {
+   "sid": "voltage-divider#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "The two resistor voltage divider is used often to supply a voltage different from that of an available battery or power supply."
+  },
+  {
+   "sid": "voltage-divider#5",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "quote": "The ratio of individual resistance to total resistance is the same as the ratio of individual voltage drop to total supply voltage in a voltage divider circuit."
+  },
+  {
+   "sid": "voltage-divider#6",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "quote": "The proportionality of voltage drops (ratio of one to another) is strictly a function of resistance values."
+  },
+  {
+   "sid": "voltage-divider#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "a larger value of R2 compared to R1 will give you a larger output voltage"
+  },
+  {
+   "sid": "voltage-divider#8",
+   "v": "FIX",
+   "new": "The basic formula gives the open-circuit output, with no load connected.",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "the open circuit output voltage would be Vout",
+   "why": "page states the formula's output as the open-circuit voltage"
+  },
+  {
+   "sid": "voltage-divider#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "is the parallel resistance of R2 and the load resistor RL"
+  },
+  {
+   "sid": "voltage-divider#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "if your load resistance RL is smaller than R2, you will diminish the output voltage and require a larger current and total power from the power supply"
+  },
+  {
+   "sid": "voltage-divider#11",
+   "v": "FRAMING",
+   "why": "transition sentence"
+  },
+  {
+   "sid": "voltage-divider#12",
+   "v": "DROP",
+   "why": "only unreadable source (MIT 6.002 lecture 3 PDF) gives the injected-current node formula"
+  },
+  {
+   "sid": "voltage-divider#13",
+   "v": "FIX",
+   "new": "Seen from its output, the divider can be replaced by a single voltage source in series with one resistance — its Thévenin equivalent.",
+   "src": "kuphaldt-lec-dc-ch10-network-analysis",
+   "quote": "it is possible to simplify any linear circuit, no matter how complex, to an equivalent circuit with just a single voltage source and series resistance connected to a load",
+   "why": "page states Thevenin's theorem generally; divider-specific values only on an unreadable PDF"
+  },
+  {
+   "sid": "voltage-divider#14",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "quote": "The ratio of individual resistance to total resistance is the same as the ratio of individual voltage drop to total supply voltage in a voltage divider circuit."
+  },
+  {
+   "sid": "voltage-divider#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "the open circuit output voltage would be Vout"
+  },
+  {
+   "sid": "voltage-divider#16",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch8-dc-metering",
+   "quote": "there always will be some degree of loading, causing the meter to indicate less than the true voltage with no meter connected"
+  },
+  {
+   "sid": "voltage-divider#17",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "quote": "the ratio of individual voltage drop to total supply voltage in a voltage divider circuit"
+  },
+  {
+   "sid": "voltage-divider#18",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "quote": "the ratio of individual voltage drop to total supply voltage in a voltage divider circuit"
+  },
+  {
+   "sid": "voltage-divider#19",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch6-divider-circuits",
+   "quote": "the voltage drop across each resistor is proportional to its resistance, given that the current is the same through all resistors"
+  },
+  {
+   "sid": "electrical-power-dissipation#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "The fact that the power dissipated in a given resistance depends upon the square of the current"
+  },
+  {
+   "sid": "electrical-power-dissipation#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "The electric power in watts associated with a complete electric circuit or a circuit component represents the rate at which energy is converted"
+  },
+  {
+   "sid": "electrical-power-dissipation#3",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "power (P) is exactly equal to current (I) multiplied by voltage (E)"
+  },
+  {
+   "sid": "electrical-power-dissipation#4",
+   "v": "DROP",
+   "why": "kettle example not on any readable page"
+  },
+  {
+   "sid": "electrical-power-dissipation#5",
+   "v": "FIX",
+   "new": "Every resistor turns some electrical energy into heat as current overcomes its resistance.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "resistors dissipate heat energy as the electric currents through them overcome the \"friction\" of their resistance",
+   "why": "page states heating for resistors; 'every wire' not stated"
+  },
+  {
+   "sid": "electrical-power-dissipation#6",
+   "v": "FIX",
+   "new": "In power lines that heating is a loss: about 5% of U.S. electricity is lost in transmission and distribution.",
+   "src": "eia-td-losses",
+   "quote": "annual electricity transmission and distribution (T&D) losses averaged about 5% of the electricity transmitted and distributed in the United States",
+   "why": "toaster claim not on page; EIA page gives the line-loss figure"
+  },
+  {
+   "sid": "electrical-power-dissipation#7",
+   "v": "FIX",
+   "new": "P = IV gives the instantaneous power in both DC and AC circuits.",
+   "src": "hyperphysics-ac-power",
+   "quote": "As in the case with DC power, the instantaneous electric power in an AC circuit is given by P = VI",
+   "why": "'any device' broader than page; page states DC and instantaneous AC"
+  },
+  {
+   "sid": "electrical-power-dissipation#8",
+   "v": "SUPPORTED",
+   "src": "physics-info-electric-power",
+   "quote": "Power in terms of current. Remove the voltage by substituting from Ohm's law. P = VI = (IR)I = I2R"
+  },
+  {
+   "sid": "electrical-power-dissipation#9",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "both voltage and current doubled from their previous values, the power will increase by a factor of 2 x 2, or 4"
+  },
+  {
+   "sid": "electrical-power-dissipation#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "for high power applications you should minimize the current. This is the rationale for transforming up to very high voltages for cross-country electric power distribution"
+  },
+  {
+   "sid": "electrical-power-dissipation#11",
+   "v": "FIX",
+   "new": "Components carry a power rating; a part run beyond it overheats and can be damaged or fail.",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "resistors are also rated in terms of how much heat energy they can dissipate without overheating and sustaining damage",
+   "why": "design margin and heat-sinking not on page"
+  },
+  {
+   "sid": "electrical-power-dissipation#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "φ is the phase angle between the current and the voltage and where V and I are understood to be the effective or rms values of the voltage and current"
+  },
+  {
+   "sid": "electrical-power-dissipation#13",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "P = VI Power = Voltage x Current"
+  },
+  {
+   "sid": "electrical-power-dissipation#14",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "watts = volts x amperes"
+  },
+  {
+   "sid": "electrical-power-dissipation#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "watts = volts x amperes"
+  },
+  {
+   "sid": "electrical-power-dissipation#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "the power is given by the product of applied voltage and the electric current"
+  },
+  {
+   "sid": "electrical-power-dissipation#17",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Joule's Law: P = I2R ; P = IE ; P = E2/R"
+  },
+  {
+   "sid": "electrical-power-dissipation#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "These relationships are valid for AC applications also if the voltages and currents are rms or effective values. The resistor is a special case"
+  },
+  {
+   "sid": "electrical-power-dissipation#19",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-dc-ch2-ohms-law",
+   "quote": "Resistance measured in ohms, symbolized by the letter \"R\"."
+  },
+  {
+   "sid": "electrical-power-dissipation#20",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "electrical-power-dissipation#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bulbs-series-parallel",
+   "quote": "why is the left bulb brighter when in parallel but dimmer when in series with the right bulb?"
+  },
+  {
+   "sid": "electrical-power-dissipation#22",
+   "v": "FIX",
+   "new": "Applying Ohm's law and the power relationship to each circuit explains which bulb is brighter in parallel and which in series.",
+   "src": "hyperphysics-bulbs-series-parallel",
+   "quote": "The puzzling behavior can be explained by applying Ohm's law and the power relationship to the circuits.",
+   "why": "page does not state the V²/R versus I²R comparison"
+  },
+  {
+   "sid": "logic-gates#1",
+   "v": "FIX",
+   "new": "Small circuits that compute AND, OR, NOT and their combinations on 1/0 signals; together they can implement any logic function.",
+   "src": "mit-6004-combinational-logic",
+   "quote": "an unlimited supply of 2-input AND and OR devices, along with inverters, will allow us to synthesize any logic functions we might wish",
+   "why": "'every computer' not on page; page states AND/OR/NOT can build any logic function"
+  },
+  {
+   "sid": "logic-gates#2",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "the combinational device abstraction requires that the functional description specify a logical ($0$ or $1$) value for each combination of input values"
+  },
+  {
+   "sid": "logic-gates#3",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "$A \\cdot B$ or simply $A B$ represents the logical conjunction of the values $A$ and $B$: the result is $1$ only if $A$ and $B$ are both $1$."
+  },
+  {
+   "sid": "logic-gates#4",
+   "v": "DROP",
+   "why": "seat-belt example not on any readable page"
+  },
+  {
+   "sid": "logic-gates#5",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "The truth table for a $k$-input, single-output logic function has $2^k$ rows, listing the single-bit output for each of the $2^k$ potential combinations of input values."
+  },
+  {
+   "sid": "logic-gates#6",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "The more complex $XOR(A,B) = A \\cdot \\overline{B} + \\overline{A} \\cdot B$ requires several CMOS gates to implement, as does its inverse $XNOR(A,B)$."
+  },
+  {
+   "sid": "logic-gates#7",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch9-combinational-functions",
+   "quote": "The Σ column is our familiar XOR gate, while the Cout column is the AND gate. This device is called a half-adder"
+  },
+  {
+   "sid": "logic-gates#8",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "the 2-input NAND and NOR operations that are easily implemented as single CMOS gates are each, in isolation, universal"
+  },
+  {
+   "sid": "logic-gates#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-transistor-gates",
+   "quote": "The use of transistors for the construction of logic gates depends upon their utility as fast switches."
+  },
+  {
+   "sid": "logic-gates#10",
+   "v": "FIX",
+   "new": "Real gates take a finite time to produce a valid output (propagation delay), and they accept a range of voltages as 0 or 1, leaving noise margins.",
+   "src": "mit-6004-digital-abstraction",
+   "quote": "The noise margins represent voltage ranges that must be accepted as valid logic levels at device inputs, but which cannot be produced as valid outputs.",
+   "why": "'limits clock speed' not on page"
+  },
+  {
+   "sid": "logic-gates#11",
+   "v": "FIX",
+   "new": "Designers simplify gate circuits with Boolean identities, and bound a circuit's delay by its slowest input-to-output path.",
+   "src": "mit-6004-combinational-logic",
+   "quote": "We may bound the propagation delay by the longest cumulative $t_{PD}$ along any input-output path",
+   "why": "Karnaugh maps and gate-count minimisation not on this page"
+  },
+  {
+   "sid": "logic-gates#12",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch7-boolean-algebra",
+   "quote": "Boolean multiplication corresponds to the logical function of an \"AND\" gate, as well as to series switch contacts"
+  },
+  {
+   "sid": "logic-gates#13",
+   "v": "FIX",
+   "new": "A hand-operated switch just opens or closes; an electronic gate must accept slightly noisy inputs yet produce clean output levels.",
+   "src": "mit-6004-digital-abstraction",
+   "quote": "a combinational device must accept sloppy input representations but produce squeaky-clean representations at its output",
+   "why": "'billions of times a second' not on page"
+  },
+  {
+   "sid": "logic-gates#14",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch9-combinational-functions",
+   "quote": "The Σ column is our familiar XOR gate, while the Cout column is the AND gate."
+  },
+  {
+   "sid": "logic-gates#15",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch9-combinational-functions",
+   "quote": "So we well need two inputs (a and b) and two outputs."
+  },
+  {
+   "sid": "logic-gates#16",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch9-combinational-functions",
+   "quote": "The low order output will be called Σ because it represents the sum"
+  },
+  {
+   "sid": "logic-gates#17",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch9-combinational-functions",
+   "quote": "the high order output will be called Cout because it represents the carry out"
+  },
+  {
+   "sid": "logic-gates#18",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "logic-gates#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-xor-gate",
+   "quote": "The output is high when either of inputs A or B is high, but not if both A and B are high."
+  },
+  {
+   "sid": "logic-gates#20",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch7-boolean-algebra",
+   "quote": "Claude Shannon of MIT fame recognized how Boolean algebra could be applied to on-and-off circuits"
+  },
+  {
+   "sid": "semiconductor-doping#1",
+   "v": "SUPPORTED",
+   "src": "pveducation-doping",
+   "quote": "Doping is a technique used to vary the number of electrons and holes in semiconductors."
+  },
+  {
+   "sid": "semiconductor-doping#2",
+   "v": "FIX",
+   "new": "A semiconductor is a material, such as silicon, whose electrical conductivity lies between that of a conductor and an insulator.",
+   "src": "physics-info-semiconductors",
+   "quote": "a semiconductor is a material whose electrical conductivity is between that of a conductor and an insulator",
+   "why": "'much worse than a metal' not stated"
+  },
+  {
+   "sid": "semiconductor-doping#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-band-theory",
+   "quote": "the presence of a small percentage of a doping material can increase conductivity dramatically"
+  },
+  {
+   "sid": "semiconductor-doping#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-doped-semiconductors",
+   "quote": "The addition of a small percentage of foreign atoms in the regular crystal lattice of silicon or germanium produces dramatic changes in their electrical properties"
+  },
+  {
+   "sid": "semiconductor-doping#5",
+   "v": "SUPPORTED",
+   "src": "pveducation-doping",
+   "quote": "N-type materials increase the conductivity of a semiconductor by increasing the number of available electrons; P-type materials increase conductivity by increasing the number of holes present."
+  },
+  {
+   "sid": "semiconductor-doping#6",
+   "v": "FIX",
+   "new": "Doped semiconductors are the basis of solid-state electronics.",
+   "src": "hyperphysics-band-theory",
+   "quote": "the doping of semiconductors has a much more dramatic effect on their electrical conductivity and is the basis for solid state electronics",
+   "why": "'every computer chip' not on page"
+  },
+  {
+   "sid": "semiconductor-doping#7",
+   "v": "FIX",
+   "new": "In a semiconductor the valence and conduction bands are separated by a small energy gap, so heat or other excitation can lift some electrons across.",
+   "src": "hyperphysics-band-theory",
+   "quote": "in semiconductors there is a small enough gap between the valence and conduction bands that thermal or other excitations can bridge the gap",
+   "why": "full/empty bands and the 1.12 eV value not on this page; pages give 1.11 or 1.1242 eV"
+  },
+  {
+   "sid": "semiconductor-doping#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-silicon-germanium",
+   "quote": "silicon and germanium, each of which has four valence electrons"
+  },
+  {
+   "sid": "semiconductor-doping#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-doped-semiconductors",
+   "quote": "The addition of pentavalent impurities such as antimony, arsenic or phosphorus contributes free electrons, greatly increasing the conductivity of the intrinsic semiconductor."
+  },
+  {
+   "sid": "semiconductor-doping#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-doped-semiconductors",
+   "quote": "The addition of trivalent impurities such as boron, aluminum or gallium to an intrinsic semiconductor creates deficiencies of valence electrons, called \"holes\"."
+  },
+  {
+   "sid": "semiconductor-doping#11",
+   "v": "FIX",
+   "new": "Donor levels lie near the top of the band gap, so their electrons are easily excited into the conduction band; acceptor levels let valence electrons be excited, leaving mobile holes.",
+   "src": "hyperphysics-doped-semiconductors",
+   "quote": "In n-type material there are electron energy levels near the top of the band gap so that they can be easily excited into the conduction band.",
+   "why": "'room-temperature thermal energy ionises them' not stated"
+  },
+  {
+   "sid": "semiconductor-doping#12",
+   "v": "FIX",
+   "new": "The current carried by pure silicon is small compared with that in doped silicon at the same temperature.",
+   "src": "hyperphysics-band-theory",
+   "quote": "That current is small compared to that in doped semiconductors under the same conditions.",
+   "why": "temperature-independence over a range not on page"
+  },
+  {
+   "sid": "semiconductor-doping#13",
+   "v": "DROP",
+   "why": "Hall-effect measurement of doping not on any readable page"
+  },
+  {
+   "sid": "semiconductor-doping#14",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "semiconductor-doping#15",
+   "v": "SUPPORTED",
+   "src": "pveducation-band-gap",
+   "quote": "The continual movement of the space for an electron, called a \"hole\", can be illustrated as the movement of a positively charged particle through the crystal structure."
+  },
+  {
+   "sid": "semiconductor-doping#16",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "semiconductor-doping#17",
+   "v": "FIX",
+   "new": "When a donor's extra electron moves away, it leaves behind a fixed positive ion at the donor site.",
+   "src": "hyperphysics-pn-junction",
+   "quote": "In so doing they leave behind positive ions at the donor impurity sites.",
+   "why": "overall neutrality not stated; page states donor sites are left as positive ions"
+  },
+  {
+   "sid": "pn-junction-diode#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-pn-junction",
+   "quote": "current will flow readily in one direction (forward biased) but not in the other (reverse biased), creating the basic diode"
+  },
+  {
+   "sid": "pn-junction-diode#2",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-semi-ch3-diodes",
+   "quote": "A diode is an electrical component acting as a one-way valve for current."
+  },
+  {
+   "sid": "pn-junction-diode#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-diode",
+   "quote": "it will conduct current in the forward direction but not in the reverse direction"
+  },
+  {
+   "sid": "pn-junction-diode#4",
+   "v": "SUPPORTED",
+   "src": "pveducation-pn-junction-formation",
+   "quote": "P-n junctions are formed by joining n-type and p-type semiconductor materials"
+  },
+  {
+   "sid": "pn-junction-diode#5",
+   "v": "FIX",
+   "new": "Diodes are a basic tool for rectification in DC power supplies.",
+   "src": "hyperphysics-diode",
+   "quote": "It is therefore a basic tool for rectification in the building of DC power supplies.",
+   "why": "phone-charger example not on page"
+  },
+  {
+   "sid": "pn-junction-diode#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-pn-junction",
+   "quote": "Near the junction, electrons diffuse across to combine with holes, creating a \"depletion region\"."
+  },
+  {
+   "sid": "pn-junction-diode#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-pn-junction",
+   "quote": "A space charge builds up, creating a depletion region which inhibits any further electron transfer unless it is helped by putting a forward bias on the junction."
+  },
+  {
+   "sid": "pn-junction-diode#8",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-semi-ch3-diodes",
+   "quote": "if a forward-biasing voltage is applied across the P-N junction, the depletion region collapses becoming thinner"
+  },
+  {
+   "sid": "pn-junction-diode#9",
+   "v": "FIX",
+   "new": "Reverse bias (positive to the n-side) widens it and only a tiny leakage current flows — until, at too great a voltage, the diode breaks down.",
+   "src": "kuphaldt-lec-semi-ch3-diodes",
+   "quote": "If the applied reverse-bias voltage becomes too great, the diode will experience a condition known as breakdown",
+   "why": "'rises sharply' not stated in text"
+  },
+  {
+   "sid": "pn-junction-diode#10",
+   "v": "FIX",
+   "new": "The ideal-diode equation gives the current as a function of voltage, rising exponentially with the applied voltage.",
+   "src": "pveducation-diode-equation",
+   "quote": "The diode equation gives an expression for the current through a diode as a function of voltage.",
+   "why": "saturation at −I₀ not stated in words"
+  },
+  {
+   "sid": "pn-junction-diode#11",
+   "v": "FIX",
+   "new": "A diode's voltage drop does not behave like a resistor's, so it is described by its current–voltage curve.",
+   "src": "kuphaldt-lec-semi-ch3-diodes",
+   "quote": "meaning that diode voltage drop is not like that of a resistor",
+   "why": "'nonohmic' term not used on page"
+  },
+  {
+   "sid": "pn-junction-diode#12",
+   "v": "FIX",
+   "new": "Real diodes depart from the ideal law; an ideality factor n between 1 and 2 enters the exponent.",
+   "src": "pveducation-diode-equation",
+   "quote": "n = ideality factor, a number between 1 and 2 which typically increases as the current decreases.",
+   "why": "series resistance and recombination current not listed on page"
+  },
+  {
+   "sid": "pn-junction-diode#13",
+   "v": "SUPPORTED",
+   "src": "pveducation-diode-equation",
+   "quote": "$$I=I_{0}\\left(e^{\\frac{q V}{k T}}-1\\right)$$"
+  },
+  {
+   "sid": "pn-junction-diode#14",
+   "v": "FIX",
+   "new": "Ideal diode; real diodes need an ideality factor n in the exponent.",
+   "src": "pveducation-diode-equation",
+   "quote": "Non-ideal diodes include an \"n\" term in the denominator of the exponent.",
+   "why": "high injection and breakdown exclusions not on page"
+  },
+  {
+   "sid": "pn-junction-diode#15",
+   "v": "SUPPORTED",
+   "src": "pveducation-diode-equation",
+   "quote": "I = the net current flowing through the diode;"
+  },
+  {
+   "sid": "pn-junction-diode#16",
+   "v": "SUPPORTED",
+   "src": "pveducation-diode-equation",
+   "quote": "I0 = \"dark saturation current\", the diode leakage current density in the absence of light;"
+  },
+  {
+   "sid": "pn-junction-diode#17",
+   "v": "SUPPORTED",
+   "src": "pveducation-diode-equation",
+   "quote": "q = absolute value of electron charge;"
+  },
+  {
+   "sid": "pn-junction-diode#18",
+   "v": "FIX",
+   "new": "V = applied voltage across the diode [V]",
+   "src": "pveducation-diode-equation",
+   "quote": "V = applied voltage across the terminals of the diode;",
+   "why": "sign convention (positive = forward) not stated"
+  },
+  {
+   "sid": "pn-junction-diode#19",
+   "v": "SUPPORTED",
+   "src": "pveducation-diode-equation",
+   "quote": "k = Boltzmann's constant; and"
+  },
+  {
+   "sid": "pn-junction-diode#20",
+   "v": "SUPPORTED",
+   "src": "pveducation-diode-equation",
+   "quote": "T = absolute temperature (K)."
+  },
+  {
+   "sid": "pn-junction-diode#21",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "pn-junction-diode#22",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-semi-ch3-diodes",
+   "quote": "In actuality, a very small amount of current can and does go through a reverse-biased diode, called the leakage current"
+  },
+  {
+   "sid": "pn-junction-diode#23",
+   "v": "FIX",
+   "new": "Shockley published his theory of p-n junctions and junction transistors in 1949.",
+   "src": "chm-1948-junction-transistor",
+   "quote": "published his detailed theory of its operation in 1949",
+   "why": "page gives the 1949 theory; 'current equation' not stated"
+  },
+  {
+   "sid": "transistor-switch#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bjt",
+   "quote": "A small current in the center or base region can be used to control a larger current flowing between the end regions (emitter and collector)."
+  },
+  {
+   "sid": "transistor-switch#2",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "transistor-switch#3",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-semi-ch4-bjt",
+   "quote": "A transistor is said to be in its active mode if it is operating somewhere between fully on (saturated) and fully off (cutoff)."
+  },
+  {
+   "sid": "transistor-switch#4",
+   "v": "FIX",
+   "new": "Used partly open, it amplifies: a low-power signal controls a much larger amount of power.",
+   "src": "kuphaldt-lec-semi-ch4-bjt",
+   "quote": "using a relatively low-power signal to control a relatively large amount of power",
+   "why": "microphone-to-loudspeaker example not on page"
+  },
+  {
+   "sid": "transistor-switch#5",
+   "v": "SUPPORTED",
+   "src": "mit-6004-cmos",
+   "quote": "opened the way to incorporation of billions of active devices (transistors) on the surface of a small silicon chip"
+  },
+  {
+   "sid": "transistor-switch#6",
+   "v": "FIX",
+   "new": "A junction transistor has three doped regions: emitter, base (the centre) and collector.",
+   "src": "hyperphysics-bjt",
+   "quote": "A bipolar junction transistor consists of three regions of doped semiconductors.",
+   "why": "'thin' base not stated"
+  },
+  {
+   "sid": "transistor-switch#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bjt",
+   "quote": "The larger collector current IC is proportional to the base current IB according to the relationship IC =βIB"
+  },
+  {
+   "sid": "transistor-switch#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-transistor-gates",
+   "quote": "The use of transistors for the construction of logic gates depends upon their utility as fast switches. When the base-emitter diode is turned on enough to be driven into saturation"
+  },
+  {
+   "sid": "transistor-switch#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-transistor-gates",
+   "quote": "For the AND logic, the transistors are in series and both transistors must be in the conducting state to drive the output high."
+  },
+  {
+   "sid": "transistor-switch#10",
+   "v": "FIX",
+   "new": "β varies between devices and with temperature, so practical amplifiers use negative feedback to stabilise their operation.",
+   "src": "kuphaldt-lec-semi-ch4-bjt",
+   "quote": "This opposes a change in emitter current IE due to temperature changes, resistor tolerances, beta variation, or power supply tolerance.",
+   "why": "'gain set by resistor ratios' not stated"
+  },
+  {
+   "sid": "transistor-switch#11",
+   "v": "FIX",
+   "new": "Most of today's transistors are field-effect transistors (MOSFETs), controlled by gate voltage rather than base current.",
+   "src": "physics-info-semiconductors",
+   "quote": "Most of today's transistors are MOSFETs.",
+   "why": "'digital chips' narrowed; integrated-circuit clause covered by the history item"
+  },
+  {
+   "sid": "transistor-switch#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bjt",
+   "quote": "The larger collector current IC is proportional to the base current IB according to the relationship IC =βIB"
+  },
+  {
+   "sid": "transistor-switch#13",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-transistor-operation",
+   "quote": "In the active region (some collector current, more than a few tenths of a volt above the emitter), useful for amplifier applications"
+  },
+  {
+   "sid": "transistor-switch#14",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bjt",
+   "quote": "The larger collector current IC is proportional to the base current IB"
+  },
+  {
+   "sid": "transistor-switch#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bjt",
+   "quote": "proportional to the base current IB according to the relationship IC =βIB"
+  },
+  {
+   "sid": "transistor-switch#16",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-semi-ch4-bjt",
+   "quote": "The β ratio is unitless."
+  },
+  {
+   "sid": "transistor-switch#17",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "transistor-switch#18",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-semi-ch4-bjt",
+   "quote": "those small power sources are simply controlling the battery's power to light up the lamp"
+  },
+  {
+   "sid": "transistor-switch#19",
+   "v": "SUPPORTED",
+   "src": "google-patents-us3138743-kilby",
+   "quote": "It is to be noted that all components of the circuit are integrated into the body of semiconductor material and constitute portions thereof."
+  },
+  {
+   "sid": "boolean-algebra#1",
+   "v": "FIX",
+   "new": "An algebra of true/false (1/0) values with AND, OR and NOT; a powerful mathematical tool for designing and analysing digital circuits.",
+   "src": "kuphaldt-lec-digital-ch7-boolean-algebra",
+   "quote": "giving us a powerful mathematical tool for designing and analyzing digital circuits",
+   "why": "'behind every digital circuit' not on page"
+  },
+  {
+   "sid": "boolean-algebra#2",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "They constitute a simple algebra for functions defined on the domain of truth values ($0$ and $1$)"
+  },
+  {
+   "sid": "boolean-algebra#3",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "Boolean expressions are built using only three operations (AND, OR, and NOT)"
+  },
+  {
+   "sid": "boolean-algebra#4",
+   "v": "FRAMING",
+   "why": "illustrative alarm example (pedagogical)"
+  },
+  {
+   "sid": "boolean-algebra#5",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "Addition (logical OR): $A + B$ represents the logical disjunction of the values $A$ and $B$; the result is $1$ if $A=1$ or $B=1$ or both."
+  },
+  {
+   "sid": "boolean-algebra#6",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "listing the single-bit output for each of the $2^k$ potential combinations of input values"
+  },
+  {
+   "sid": "boolean-algebra#7",
+   "v": "SUPPORTED",
+   "src": "sep-boole",
+   "quote": "this led to his first law, \\(xy = yx\\), and then to the idempotent law \\(x^2 = x\\)"
+  },
+  {
+   "sid": "boolean-algebra#8",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch7-boolean-algebra",
+   "quote": "Claude Shannon of MIT fame recognized how Boolean algebra could be applied to on-and-off circuits"
+  },
+  {
+   "sid": "boolean-algebra#9",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "DeMorgan's Law: $\\overline a + \\overline b = \\overline{a \\cdot b}$ $\\overline a \\cdot \\overline b = \\overline{a+b}$"
+  },
+  {
+   "sid": "boolean-algebra#10",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "It is straightforward to convert a truth table to an equivalent Boolean expression in sum-of-products form."
+  },
+  {
+   "sid": "boolean-algebra#11",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "the 2-input NAND and NOR operations that are easily implemented as single CMOS gates are each, in isolation, universal"
+  },
+  {
+   "sid": "boolean-algebra#12",
+   "v": "SUPPORTED",
+   "src": "sep-boole",
+   "quote": "the idempotent law \\(x^2 = x\\)"
+  },
+  {
+   "sid": "boolean-algebra#13",
+   "v": "SUPPORTED",
+   "src": "sep-boole",
+   "quote": "the argument “\\(x^2 = x \\therefore x = 1\\) or \\(x = 0\\)” is valid in Common Algebra"
+  },
+  {
+   "sid": "boolean-algebra#14",
+   "v": "SUPPORTED",
+   "src": "sep-boole",
+   "quote": "admit indifferently of the values 0 and 1, and of these values alone"
+  },
+  {
+   "sid": "boolean-algebra#15",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "DeMorgan's Law: $\\overline a + \\overline b = \\overline{a \\cdot b}$ $\\overline a \\cdot \\overline b = \\overline{a+b}$"
+  },
+  {
+   "sid": "boolean-algebra#16",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch7-boolean-algebra",
+   "quote": "Like \"normal\" algebra, Boolean algebra uses alphabetical letters to denote variables."
+  },
+  {
+   "sid": "boolean-algebra#17",
+   "v": "SUPPORTED",
+   "src": "mit-6004-combinational-logic",
+   "quote": "Boolean expressions are built using only three operations (AND, OR, and NOT)"
+  },
+  {
+   "sid": "boolean-algebra#18",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "boolean-algebra#19",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch7-boolean-algebra",
+   "quote": "the \"Laws\" of Boolean algebra often differ from the \"Laws\" of real-number algebra, making possible such statements as 1 + 1 = 1"
+  },
+  {
+   "sid": "boolean-algebra#20",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-lec-digital-ch9-combinational-functions",
+   "quote": "0 + 0 = 0 0 + 1 = 1 1 + 0 = 1 1 + 1 = 102"
+  },
+  {
+   "sid": "boolean-algebra#21",
+   "v": "FIX",
+   "new": "In his 1854 Laws of Thought, Boole stated the law x² = x, which he called the law of duality.",
+   "src": "sep-boole",
+   "quote": "in LT the latter would be replaced by the law of duality \\(x^2 = x\\)",
+   "why": "SEP: in Laws of Thought it is the 'law of duality'"
+  },
+  {
+   "sid": "boolean-algebra#22",
+   "v": "SUPPORTED",
+   "src": "norman-hoi-shannon-thesis",
+   "quote": "showed that the two-valued algebra developed by George Boole could be used as a basis for the design of electrical circuits"
+  }
+ ]
+}

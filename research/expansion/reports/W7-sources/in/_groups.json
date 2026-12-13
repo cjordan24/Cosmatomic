@@ -1,0 +1,102 @@
+{
+ "H1-mechanics-thermo": [
+  "newtons-laws-of-motion",
+  "conservation-of-energy",
+  "conservation-of-momentum",
+  "universal-gravitation",
+  "ideal-gas-law",
+  "second-law-of-thermodynamics",
+  "orbital-and-escape-velocity",
+  "bernoulli-and-continuity",
+  "buoyancy-flotation",
+  "heat-engine-efficiency"
+ ],
+ "H2-waves-quantum": [
+  "blackbody-radiation",
+  "wave-speed-frequency-wavelength",
+  "refraction-and-snells-law",
+  "electromagnetic-spectrum",
+  "photoelectric-effect",
+  "heisenberg-uncertainty-principle",
+  "particle-in-a-box",
+  "quantum-tunnelling",
+  "radioactive-decay-and-half-life",
+  "special-relativity-time-dilation"
+ ],
+ "H3-em-circuits": [
+  "electric-charge-and-coulombs-law",
+  "electric-field",
+  "kirchhoffs-circuit-rules",
+  "kirchhoff-circuit-laws",
+  "rc-circuit-time-constant",
+  "rc-time-constant",
+  "alternating-and-direct-current",
+  "magnetic-field-of-a-current",
+  "solenoid-magnetic-field",
+  "faradays-law-of-induction"
+ ],
+ "H4-electronics": [
+  "ohms-law-engineering",
+  "series-parallel-resistors",
+  "voltage-divider",
+  "electrical-power-dissipation",
+  "logic-gates",
+  "semiconductor-doping",
+  "pn-junction-diode",
+  "transistor-switch",
+  "boolean-algebra"
+ ],
+ "H5-astro-chem": [
+  "stellar-spectral-classification",
+  "hertzsprung-russell-diagram",
+  "stellar-nuclear-fusion",
+  "expanding-universe-hubble-law",
+  "atomic-energy-levels",
+  "periodic-table-organisation",
+  "mole-and-avogadro-constant",
+  "le-chatelier-principle",
+  "ph-acids-and-bases"
+ ],
+ "H6-biology": [
+  "cell-types-prokaryote-eukaryote",
+  "membrane-diffusion-osmosis",
+  "enzyme-function",
+  "cellular-respiration",
+  "cell-cycle",
+  "mitosis",
+  "meiosis",
+  "dna-replication",
+  "genetic-drift",
+  "natural-selection",
+  "evidence-for-evolution",
+  "resting-membrane-potential",
+  "action-potential"
+ ],
+ "H7-atmosphere": [
+  "atmosphere-layers",
+  "air-pressure",
+  "pressure-gradient-force",
+  "coriolis-effect",
+  "geostrophic-wind",
+  "global-circulation-cells",
+  "jet-stream",
+  "atmospheric-convection",
+  "lapse-rates",
+  "humidity-and-dew-point",
+  "mid-latitude-cyclones",
+  "insolation",
+  "seasons"
+ ],
+ "H8-earth-math": [
+  "earth-layers",
+  "plate-tectonics",
+  "seismic-waves",
+  "earthquake-magnitude",
+  "geologic-time-scale",
+  "derivative",
+  "fundamental-theorem-of-calculus",
+  "differential-equations",
+  "probability-basics",
+  "central-limit-theorem"
+ ]
+}

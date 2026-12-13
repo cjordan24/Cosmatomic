@@ -4,7 +4,7 @@
  */
 import { describe, expect, it } from 'vitest';
 import { allEntities, allRelationships, getEntity } from '@/shared/scientific-relationships/registry';
-import { ALL_TYPES, VERBS, components, degree, edgeSource, edgesWithin, entityMode, neighbourhood, shortestPath, stepVerb } from '@/shared/scientific-relationships/graph';
+import { ALL_TYPES, VERBS, isEditorial, components, degree, edgeSource, edgesWithin, entityMode, neighbourhood, shortestPath, stepVerb } from '@/shared/scientific-relationships/graph';
 import { getSource } from '@/shared/sources/sources';
 
 const isEdge = (s: { edge: { from: string; to: string; type: string } }) => allRelationships().some((r) => r === s.edge);
@@ -91,7 +91,7 @@ describe('the registry as a whole', () => {
       expect(ALL_TYPES).toContain(r.type);
       const s = edgeSource(r);
       if (s.id) expect(getSource(s.id)).toBeDefined();
-      else expect(r.from.startsWith('reaction:'), `${r.from} → ${r.to}`).toBe(true); // only reaction edges cite their own record
+      else expect(r.from.startsWith('reaction:') || isEditorial(r), `${r.from} → ${r.to}`).toBe(true); // only reaction edges cite their own record; editorial index links cite none
     }
   });
 

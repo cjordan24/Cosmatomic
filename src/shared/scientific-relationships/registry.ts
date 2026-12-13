@@ -19,7 +19,7 @@ import curated from '@datasets/curated/curated-reference.json';
 import compactData from '@datasets/astronomical/compact-objects.json';
 import nebulaData from '@datasets/astronomical/nebulae.json';
 
-export type EntityKind = 'element' | 'molecule' | 'reaction' | 'material' | 'body' | 'wave' | 'process' | 'context' | 'structure' | 'instrument' | 'spectrum' | 'field' | 'star' | 'stellar-class' | 'compact-object' | 'galaxy' | 'nebula';
+export type EntityKind = 'element' | 'molecule' | 'reaction' | 'material' | 'body' | 'wave' | 'process' | 'context' | 'structure' | 'instrument' | 'spectrum' | 'field' | 'star' | 'stellar-class' | 'compact-object' | 'galaxy' | 'nebula' | 'concept' | 'simulation';
 
 export interface Entity {
   id: string; // "kind:local-id"
@@ -36,7 +36,8 @@ export type RelationshipType =
   | 'produces' | 'consumes'
   | 'emits' | 'absorbs'  // matter ↔ radiation
   | 'has-spectrum' | 'has-property'
-  | 'observed-with' | 'located-in' | 'part-of' | 'drives' | 'explains';
+  | 'observed-with' | 'located-in' | 'part-of' | 'drives' | 'explains'
+  | 'builds-on' | 'related-to';  // editorial concept→concept links from the knowledge index (no external source)
 
 export interface Relationship { from: string; to: string; type: RelationshipType; context?: string; source: string }
 

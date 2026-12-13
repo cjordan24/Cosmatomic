@@ -1,0 +1,2177 @@
+[
+ {
+  "slug": "stellar-spectral-classification",
+  "title": "Star colours and spectral classes",
+  "discipline": "astronomy",
+  "file": "src/shared/knowledge/concepts/astronomy.ts",
+  "sources": [
+   {
+    "id": "iau-oae-glossary",
+    "title": "IAU OAE Astronomy Multilingual Glossary",
+    "url": "https://www.astro4edu.org/resources/glossary/",
+    "usedFor": [
+     "spectral classes O–M identified by their lines (ionized helium, neutral helium, hydrogen, ionized calcium, iron and manganese atoms, titanium-oxide bands) and ordered from hottest to coldest, extended to L, T and Y",
+     "the Sun is spectral type G2",
+     "the H–R diagram (luminosity against effective temperature or spectral type; main-sequence band)",
+     "stars show continuous spectra with absorption lines",
+     "H II regions glow with reddish light"
+    ]
+   },
+   {
+    "id": "pecaut-mamajek-2013",
+    "title": "A Modern Mean Dwarf Stellar Color and Effective Temperature Sequence",
+    "url": "https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt",
+    "usedFor": [
+     "mean effective temperature, luminosity, radius, mass, M_G and Gaia colours per dwarf (class V) spectral subtype"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "stellar-spectral-classification#1",
+    "field": "summary",
+    "text": "Stars are sorted into classes O, B, A, F, G, K, M from hottest to coolest by the lines in their spectra; the Sun is G2.",
+    "w6": {
+     "v": "FIX",
+     "why": "Table orders O to M by falling Teff; lines and 'Sun is G2' are not readable on cited pages."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#2",
+    "field": "foundational.body",
+    "text": "Stars come in colours: blue-white stars are the hottest, yellow ones like the Sun are in between, and red stars are the coolest.",
+    "w6": {
+     "v": "DROP",
+     "why": "Colour names (blue-white, yellow, red) are not on a readable page; glossary text is not in the fetched page."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#3",
+    "field": "foundational.body",
+    "text": "Colour is a thermometer for stars.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page tabulates colours with Teff; no 'thermometer' claim."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#4",
+    "field": "foundational.body",
+    "text": "Astronomers split starlight into a spectrum (a rainbow) and find dark lines where particular atoms absorb light.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Glossary page fetched is only a term index; definitions not in text."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#5",
+    "field": "foundational.body",
+    "text": "The pattern of lines sorts stars into classes O, B, A, F, G, K and M.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Sorting by line pattern would be a glossary definition; not readable. Table lists classes but not how they are assigned."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#6",
+    "field": "foundational.body",
+    "text": "The Sun is class G2.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Sun's type not stated on readable page; table has G2V (5770 K) but never names the Sun."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#7",
+    "field": "intermediate.body",
+    "text": "Stars show continuous spectra crossed by absorption lines.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Glossary definitions not in fetched text."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#8",
+    "field": "intermediate.body",
+    "text": "The classes are defined by which lines are strong — ionised helium in O stars, neutral helium in B, hydrogen strongest in A, ionised calcium in cooler F and G stars, and titanium-oxide molecular bands in M stars — and they run from hottest to coolest.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Line-strength definitions of classes not in fetched text."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#9",
+    "field": "intermediate.body",
+    "text": "The sequence has been extended to cooler objects as L, T and Y (brown dwarfs).",
+    "w6": {
+     "v": "FIX",
+     "why": "Page lists L, T, Y dwarf types with lower Teff; 'brown dwarfs' not stated."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#10",
+    "field": "intermediate.body",
+    "text": "Each class is subdivided 0–9.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#11",
+    "field": "advanced.body",
+    "text": "Line strengths depend mainly on temperature through excitation and ionisation balance (Boltzmann and Saha equations), not on large differences in composition.",
+    "w6": {
+     "v": "DROP",
+     "why": "Boltzmann/Saha and composition claims are on no readable cited page."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#12",
+    "field": "advanced.body",
+    "text": "A luminosity class (I–V) added to the type separates giants from dwarfs at the same temperature.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Luminosity class definition would be in glossary; not in fetched text."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#13",
+    "field": "advanced.body",
+    "text": "Measurement: spectra are compared with standard stars; effective temperatures are calibrated against spectral type and colour indices (e.g.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page tabulates Teff and colours per type with standard stars; 'calibrated against' wording is stronger."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#14",
+    "field": "advanced.body",
+    "text": "Pecaut & Mamajek).",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#15",
+    "field": "misconceptions.claim",
+    "text": "Red stars are hotter because red means hot.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "stellar-spectral-classification#16",
+    "field": "misconceptions.correction",
+    "text": "In stars, red means relatively cool and blue means hot — the opposite of tap labels.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page gives B-V by Teff; words 'red' and 'blue' and tap comparison are not on page."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "hertzsprung-russell-diagram",
+  "title": "The Hertzsprung–Russell diagram",
+  "discipline": "astronomy",
+  "file": "src/shared/knowledge/concepts/astronomy.ts",
+  "sources": [
+   {
+    "id": "iau-oae-glossary",
+    "title": "IAU OAE Astronomy Multilingual Glossary",
+    "url": "https://www.astro4edu.org/resources/glossary/",
+    "usedFor": [
+     "spectral classes O–M identified by their lines (ionized helium, neutral helium, hydrogen, ionized calcium, iron and manganese atoms, titanium-oxide bands) and ordered from hottest to coldest, extended to L, T and Y",
+     "the Sun is spectral type G2",
+     "the H–R diagram (luminosity against effective temperature or spectral type; main-sequence band)",
+     "stars show continuous spectra with absorption lines",
+     "H II regions glow with reddish light"
+    ]
+   },
+   {
+    "id": "esa-gaia-hrd-2018",
+    "title": "Gaia’s Hertzsprung–Russell diagram",
+    "url": "https://sci.esa.int/web/gaia/-/60198-gaia-hertzsprung-russell-diagram",
+    "usedFor": [
+     "along the main sequence massive stars lie at the upper left, Sun-like stars mid-way and low-mass stars at the lower right"
+    ]
+   },
+   {
+    "id": "iau-2015-b3",
+    "title": "IAU 2015 Resolution B3",
+    "url": "https://www.iau.org/Iau/Publications/List-of-Resolutions",
+    "usedFor": [
+     "nominal solar radius, luminosity, GM☉, effective temperature 5772 K; GM⊕",
+     "nominal jovian GM and equatorial radii of Jupiter and Earth (exoplanet unit conversions)",
+     "parsec definition (B2)"
+    ]
+   },
+   {
+    "id": "gaia-edr3",
+    "title": "Gaia Early Data Release 3",
+    "url": "https://doi.org/10.1051/0004-6361/202039657",
+    "usedFor": [
+     "most parallaxes, proper motions and G/BP/RP photometry in both nearby-star catalogues (as credited per value by Reylé et al. and Golovin et al.)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "hertzsprung-russell-diagram#1",
+    "field": "summary",
+    "text": "A chart of star brightness against temperature; most stars lie on a diagonal band called the main sequence.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page plots colour not temperature directly; 'most stars' not stated."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#2",
+    "field": "foundational.body",
+    "text": "The Hertzsprung–Russell (H–R) diagram plots how bright stars really are (luminosity — power given out) against how hot their surfaces are.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page uses colour and brightness axes; luminosity as 'power' and surface-temperature axis not stated."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#3",
+    "field": "foundational.body",
+    "text": "By tradition, hotter stars are drawn on the left.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#4",
+    "field": "foundational.body",
+    "text": "Most stars, including the Sun, fall along a diagonal band called the main sequence.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Most stars' is not stated; Sun mid-way on main sequence is."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#5",
+    "field": "foundational.body",
+    "text": "Others gather in groups: big, bright, cool giants at the top right, and small, dim, hot white dwarfs at the bottom left.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Cool, big, bright' giants at top right and 'small dim' white dwarfs not stated."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#6",
+    "field": "intermediate.body",
+    "text": "Main-sequence stars are fusing hydrogen in their cores.",
+    "w6": {
+     "v": "FIX",
+     "why": "'In their cores' is not on the page."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#7",
+    "field": "intermediate.body",
+    "text": "Along it, mass sets the position: massive stars sit at the upper left, Sun-like stars midway and low-mass stars at the lower right.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#8",
+    "field": "intermediate.body",
+    "text": "As stars use up core hydrogen they leave the main sequence, so the diagram is also a map of stellar life stages.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Use up core hydrogen' cause not stated; page calls diagram a tool for stellar evolution."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#9",
+    "field": "advanced.body",
+    "text": "Luminosity, radius and effective temperature are linked by L = 4πR²σT_eff⁴, so lines of constant radius run diagonally across the diagram.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Stefan-Boltzmann luminosity relation not on ESA page; IAU page is only an index of PDFs."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#10",
+    "field": "advanced.body",
+    "text": "Star clusters, whose stars share an age, show a main-sequence turn-off that is used to date the cluster.",
+    "w6": {
+     "v": "DROP",
+     "why": "Cluster turn-off dating is not on any readable cited page."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#11",
+    "field": "advanced.body",
+    "text": "Measurement: luminosity needs distance (e.g.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#12",
+    "field": "advanced.body",
+    "text": "Gaia parallaxes) plus apparent brightness; temperature from colour or spectral type.",
+    "w6": {
+     "v": "FIX",
+     "why": "Parallaxes and spectral-type temperature are not mentioned."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#13",
+    "field": "equations.expr",
+    "text": "Luminosity of a star: L = 4π R² σ T_eff⁴",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "L=4piR^2 sigma T^4 only in IAU PDF resolution, not readable; not on ESA page."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#14",
+    "field": "equations.validity",
+    "text": "Defines T_eff; treats the star as a spherical black-body emitter.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Definition of Teff is in the IAU PDF; not readable."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#15",
+    "field": "equations.variable",
+    "text": "L = luminosity (Sun: 3.828 × 10²⁶ W, IAU nominal) [W]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Nominal solar luminosity is in the IAU PDF; page fetched is only an index."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#16",
+    "field": "equations.variable",
+    "text": "R = stellar radius [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Variable definition would be in IAU PDF; not readable."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#17",
+    "field": "equations.variable",
+    "text": "σ = Stefan–Boltzmann constant [W m⁻² K⁻⁴]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Stefan-Boltzmann constant not on readable page."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#18",
+    "field": "equations.variable",
+    "text": "T_eff = effective temperature [K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Teff definition in IAU PDF; not readable."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#19",
+    "field": "misconceptions.claim",
+    "text": "Stars move along the main sequence as they age.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "hertzsprung-russell-diagram#20",
+    "field": "misconceptions.correction",
+    "text": "A star stays at roughly one point while fusing core hydrogen, then leaves the main sequence.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Stays at roughly one point' is not stated."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "stellar-nuclear-fusion",
+  "title": "Nuclear fusion in stars",
+  "discipline": "astronomy",
+  "file": "src/shared/knowledge/concepts/astronomy.ts",
+  "sources": [
+   {
+    "id": "nasa-msfc-solar-interior",
+    "title": "The Solar Interior",
+    "url": "https://solarscience.msfc.nasa.gov/interior.shtml",
+    "usedFor": [
+     "the three steps of the proton–proton chain"
+    ]
+   },
+   {
+    "id": "pdg-2025",
+    "title": "Review of Particle Physics (2024) and 2025 update",
+    "url": "https://pdg.lbl.gov/2025/",
+    "usedFor": [
+     "masses, widths, charges and spins of the quarks, leptons, gauge bosons and Higgs; quark-mass schemes; neutrino limits and the number of neutrino types",
+     "the pp chain and Q ∼ 26 MeV (neutrino review)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "stellar-nuclear-fusion#1",
+    "field": "summary",
+    "text": "Stars shine by fusing light nuclei into heavier ones in their hot cores; the Sun turns hydrogen into helium.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page covers the Sun only, not stars in general."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#2",
+    "field": "foundational.body",
+    "text": "Fusion is the joining of small atomic nuclei (cores of atoms) into bigger ones, releasing energy.",
+    "w6": {
+     "v": "FIX",
+     "why": "General definition of fusion of small nuclei into bigger ones is not on page."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#3",
+    "field": "foundational.body",
+    "text": "Deep in the Sun’s core it is hot and dense enough for hydrogen nuclei to fuse into helium.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page gives core conditions and sensitivity, not 'hot and dense enough' as such."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#4",
+    "field": "foundational.body",
+    "text": "The energy released slowly works its way out and leaves the surface as sunlight.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#5",
+    "field": "foundational.body",
+    "text": "Every sunbeam you feel started as fusion in the core.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Sunbeam you feel' (heat) not on page; visible light is."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#6",
+    "field": "intermediate.body",
+    "text": "In Sun-like stars the main route is the proton–proton chain, which proceeds in three steps: two protons fuse to deuterium (with a positron and a neutrino), deuterium captures a proton to make helium-3, and two helium-3 nuclei make helium-4 and release two protons.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#7",
+    "field": "intermediate.body",
+    "text": "The helium-4 nucleus has slightly less mass than the four protons that made it; the missing mass becomes energy (E = mc²).",
+    "w6": {
+     "v": "DROP",
+     "why": "Mass-defect and E=mc^2 claim is not on any readable cited page."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#8",
+    "field": "intermediate.body",
+    "text": "The PDG neutrino review quotes about 26 MeV released per chain.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDG fetched page is only a contents index; the neutrino review with Q~26 MeV is a separate unfetched page."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#9",
+    "field": "advanced.body",
+    "text": "Net reaction: 4 ¹H → ⁴He + 2e⁺ + 2ν_e.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Net reaction is in the PDG neutrino review, not readable; NASA lists steps with gamma ray, no net equation."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#10",
+    "field": "advanced.body",
+    "text": "Protons are repelled by their charge, so fusion at core temperatures relies on quantum tunnelling through the Coulomb barrier.",
+    "w6": {
+     "v": "FIX",
+     "why": "Quantum tunnelling and Coulomb barrier are not on the page."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#11",
+    "field": "advanced.body",
+    "text": "More massive stars run hotter cores and fuse mainly via the CNO cycle.",
+    "w6": {
+     "v": "DROP",
+     "why": "CNO cycle and mass dependence are not on any readable cited page."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#12",
+    "field": "advanced.body",
+    "text": "Measurement: neutrino detectors observe solar neutrinos directly from the core; helioseismology probes the interior structure.",
+    "w6": {
+     "v": "FIX",
+     "why": "Helioseismology method not explained on page."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#13",
+    "field": "equations.expr",
+    "text": "Net proton–proton chain: 4 ¹H → ⁴He + 2 e⁺ + 2 ν_e",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Net equation would be in PDG neutrino review, not readable."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#14",
+    "field": "equations.variable",
+    "text": "¹H = hydrogen nucleus (proton)",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#15",
+    "field": "equations.variable",
+    "text": "⁴He = helium-4 nucleus",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#16",
+    "field": "equations.variable",
+    "text": "e⁺ = positron",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#17",
+    "field": "equations.variable",
+    "text": "ν_e = electron neutrino",
+    "w6": {
+     "v": "FIX",
+     "why": "Page says 'a neutrino', not 'electron neutrino'."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#18",
+    "field": "equations.expr",
+    "text": "Mass–energy: E = Δm · c²",
+    "w6": {
+     "v": "DROP",
+     "why": "Mass-energy relation is not on any readable cited page."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#19",
+    "field": "equations.variable",
+    "text": "Δm = mass lost in the reaction [kg]",
+    "w6": {
+     "v": "DROP",
+     "why": "Part of the unsupported mass-energy equation."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#20",
+    "field": "equations.variable",
+    "text": "c = speed of light [m/s]",
+    "w6": {
+     "v": "DROP",
+     "why": "Part of the unsupported mass-energy equation."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#21",
+    "field": "equations.variable",
+    "text": "E = energy released [J]",
+    "w6": {
+     "v": "DROP",
+     "why": "Part of the unsupported mass-energy equation."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#22",
+    "field": "misconceptions.claim",
+    "text": "The Sun is burning like a fire.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "stellar-nuclear-fusion#23",
+    "field": "misconceptions.correction",
+    "text": "Burning is chemical; the Sun is powered by nuclear fusion, which releases far more energy per kilogram of fuel than any chemical reaction.",
+    "w6": {
+     "v": "FIX",
+     "why": "Chemical-burning comparison and 'far more energy per kilogram' not on page."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "expanding-universe-hubble-law",
+  "title": "The expanding universe and Hubble’s law",
+  "discipline": "astronomy",
+  "file": "src/shared/knowledge/concepts/astronomy.ts",
+  "sources": [
+   {
+    "id": "hogg-1999",
+    "title": "Distance measures in cosmology",
+    "url": "https://arxiv.org/abs/astro-ph/9905116",
+    "usedFor": [
+     "E(z), comoving, transverse comoving, angular-diameter, luminosity distance and distance modulus (eqs. 14–21, 25)",
+     "angular-diameter distance between two redshifts for lensing (eq. 19, valid for Ω_k ≥ 0)",
+     "lookback time (eq. 30)",
+     "definitions of the distance measures used in the explanatory text"
+    ]
+   },
+   {
+    "id": "riess-2022",
+    "title": "A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team",
+    "url": "https://arxiv.org/abs/2112.04510",
+    "usedFor": [
+     "Cepheid Leavitt law in the Wesenheit H band (eq. 1; baseline b_W, Z_W, M_H,1^W from Table 5)",
+     "H₀ from the SN Ia absolute magnitude and Hubble-diagram intercept (eq. 5; M⁰_B, a_B)",
+     "42 calibrator SNe Ia with Cepheid distance moduli (Table 6)",
+     "H₀ = 73.04 ± 1.04 km/s/Mpc and the authors’ 5σ statement on the Planck comparison",
+     "LMC distance modulus adopted from Pietrzyński et al. (2019); mean parallax of the Milky Way Cepheids"
+    ]
+   },
+   {
+    "id": "freedman-2021",
+    "title": "Measurements of the Hubble Constant: Tensions in Perspective",
+    "url": "https://arxiv.org/abs/2106.15656",
+    "usedFor": [
+     "TRGB absolute magnitude in F814W from seven calibrations and the adopted value (Table 3)",
+     "H₀ = 69.8 ± 0.6 (stat) ± 1.6 (sys) km/s/Mpc and the author’s statement on the CMB comparison"
+    ]
+   },
+   {
+    "id": "planck-2018-vi",
+    "title": "Planck 2018 results. VI. Cosmological parameters",
+    "url": "https://arxiv.org/abs/1807.06209",
+    "usedFor": [
+     "base-ΛCDM parameters, Table 2 (TT,TE,EE+lowE+lensing+BAO, 68 % intervals): H₀, Ω_m, Ω_Λ, age, z∗, r∗, θ∗, z_eq, z_re and others",
+     "base-model assumptions: flat, N_eff = 3.046, one neutrino of 0.06 eV, T₀ = 2.7255 K"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "expanding-universe-hubble-law#1",
+    "field": "summary",
+    "text": "Distant galaxies recede faster the farther away they are, because space itself is expanding.",
+    "w6": {
+     "v": "DROP",
+     "why": "Recession-with-distance and expanding-space claim is in no readable page; these are abstract pages on H0 measurement and distance measures."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#2",
+    "field": "foundational.body",
+    "text": "Light from distant galaxies is stretched to longer, redder wavelengths — it is redshifted.",
+    "w6": {
+     "v": "DROP",
+     "why": "Redshift stretching of light is not stated in any cited abstract."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#3",
+    "field": "foundational.body",
+    "text": "The farther the galaxy, the bigger the stretch.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not stated in any cited abstract."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#4",
+    "field": "foundational.body",
+    "text": "This tells us the universe is expanding: galaxies are not flying through space away from us, but the space between galaxy groups is growing.",
+    "w6": {
+     "v": "DROP",
+     "why": "Expansion of space between galaxy groups is not stated in any cited abstract."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#5",
+    "field": "foundational.body",
+    "text": "Picture raisins in rising dough, each moving away from every other.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Raisin-dough picture is a pedagogical analogy."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#6",
+    "field": "intermediate.body",
+    "text": "Hubble’s law: recession speed is proportional to distance, v = H₀d.",
+    "w6": {
+     "v": "DROP",
+     "why": "v = H0 d is not stated in any readable cited abstract."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#7",
+    "field": "intermediate.body",
+    "text": "H₀ is the Hubble constant.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#8",
+    "field": "intermediate.body",
+    "text": "Distances come from the “distance ladder”: parallax for nearby stars, then Cepheid variables and other standard candles, then type Ia supernovae for distant galaxies.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page names Cepheids, Gaia parallaxes and SNe Ia, not 'standard candles' or the full ladder order."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#9",
+    "field": "advanced.body",
+    "text": "Redshift z is defined by 1 + z = λ_observed/λ_emitted.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Redshift definition would be in Hogg's full text; only the abstract page is readable."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#10",
+    "field": "advanced.body",
+    "text": "For an expanding universe 1 + z equals the ratio of the cosmic scale factor now to that at emission. v = H₀d holds for small z; at large z one must use the distance measures of a cosmological model (Hogg 1999).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Scale-factor relation and small-z validity would be in Hogg's full text; abstract only."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#11",
+    "field": "advanced.body",
+    "text": "Validity: on scales large enough that the universe is close to uniform; nearby galaxies also have their own motions, and gravitationally bound systems do not expand.",
+    "w6": {
+     "v": "DROP",
+     "why": "Validity claims about uniformity, peculiar motions and bound systems are not in any readable cited abstract."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#12",
+    "field": "analogy.text",
+    "text": "Raisins in a rising loaf: every raisin sees all others moving away, faster for those farther away.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Pedagogical analogy."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#13",
+    "field": "analogy.limits",
+    "text": "The loaf has an edge and a centre and expands into an oven; the universe as far as we know has no centre or edge and does not expand “into” anything.",
+    "w6": {
+     "v": "DROP",
+     "why": "Claim about the universe having no centre or edge is not in any readable cited abstract."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#14",
+    "field": "equations.expr",
+    "text": "Hubble’s law: v = H₀ · d",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Equation not in abstract page."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#15",
+    "field": "equations.validity",
+    "text": "Small redshift (z ≪ 1), beyond the local group.",
+    "w6": {
+     "v": "DROP",
+     "why": "Small-redshift validity not stated in any readable cited abstract."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#16",
+    "field": "equations.variable",
+    "text": "v = recession velocity [km/s]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Variable definition would be in Hogg's full text; abstract only."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#17",
+    "field": "equations.variable",
+    "text": "H₀ = Hubble constant [km s⁻¹ Mpc⁻¹]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#18",
+    "field": "equations.variable",
+    "text": "d = proper distance [Mpc]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Proper distance definition would be in Hogg's full text; abstract only."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#19",
+    "field": "equations.expr",
+    "text": "Redshift: 1 + z = λ_obs / λ_emit",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Equation not in abstract page."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#20",
+    "field": "equations.variable",
+    "text": "z = redshift [1]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Variable definition would be in Hogg's full text; abstract only."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#21",
+    "field": "equations.variable",
+    "text": "λ_obs = observed wavelength [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Variable definition would be in Hogg's full text; abstract only."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#22",
+    "field": "equations.variable",
+    "text": "λ_emit = emitted wavelength [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Variable definition would be in Hogg's full text; abstract only."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#23",
+    "field": "misconceptions.claim",
+    "text": "The Big Bang was an explosion at a point in space.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#24",
+    "field": "misconceptions.correction",
+    "text": "It describes the expansion of space everywhere at once, from a hot dense early state.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not stated in any readable cited abstract."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#25",
+    "field": "misconceptions.claim",
+    "text": "Galaxies, solar systems and atoms are all expanding.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#26",
+    "field": "misconceptions.correction",
+    "text": "Bound systems held by gravity or electromagnetism do not expand with the universe.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not stated in any readable cited abstract."
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#27",
+    "field": "openQuestions",
+    "text": "The “Hubble tension”: Riess et al.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#28",
+    "field": "openQuestions",
+    "text": "(2022) report H₀ = 73.04 ± 1.04 km/s/Mpc from Cepheid-calibrated supernovae, while Freedman (2021) finds 69.8 ± 0.6 (stat) ± 1.6 (sys) km/s/Mpc with the tip of the red giant branch, and the Planck CMB fit gives a lower value.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#29",
+    "field": "openQuestions",
+    "text": "Whether the difference is a measurement error or new physics is unresolved.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "expanding-universe-hubble-law#30",
+    "field": "openQuestions",
+    "text": "The nature of dark energy, which makes the expansion accelerate, is unknown.",
+    "w6": {
+     "v": "DROP",
+     "why": "Dark energy and accelerating expansion are not mentioned in any cited abstract."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atomic-energy-levels",
+  "title": "Atomic structure and energy levels",
+  "discipline": "chemistry",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "sources": [
+   {
+    "id": "bohr-1913",
+    "title": "On the Constitution of Atoms and Molecules",
+    "url": "https://archive.org/details/londonedinburg6261913lond",
+    "usedFor": [
+     "ν = (2π²me⁴/h³)(1/τ₂² − 1/τ₁²) (§2 eq. 4, p. 9): τ₂ = 2 gives the Balmer series, τ₂ = 3 Paschen’s; calculated factor 3·1 × 10¹⁵ against the observed 3·290 × 10¹⁵"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   },
+   {
+    "id": "nist-asd",
+    "title": "NIST Atomic Spectra Database",
+    "url": "https://physics.nist.gov/asd",
+    "usedFor": [
+     "measured atomic emission/absorption lines",
+     "energy levels and transition probabilities"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "atomic-energy-levels#1",
+    "field": "summary",
+    "text": "An atom is a tiny nucleus of protons and neutrons surrounded by electrons that can only have certain energies.",
+    "w6": {
+     "v": "DROP",
+     "why": "Atomic structure claim is not on any readable cited page (NIST ASD page covers data only)."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#2",
+    "field": "foundational.body",
+    "text": "An atom has a tiny, heavy centre called the nucleus, made of protons (positive charge) and neutrons (no charge), surrounded by much lighter electrons (negative charge).",
+    "w6": {
+     "v": "DROP",
+     "why": "Nucleus, protons, neutrons, electrons not described on any readable cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#3",
+    "field": "foundational.body",
+    "text": "Electrons can only have certain fixed energies, like the rungs of a ladder.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not stated on any readable cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#4",
+    "field": "foundational.body",
+    "text": "When an electron drops to a lower rung it gives out light of one exact colour.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not stated on any readable cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#5",
+    "field": "foundational.body",
+    "text": "That is why neon signs and sodium street lamps glow in their own particular colours.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neon and sodium lamps not on any cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#6",
+    "field": "intermediate.body",
+    "text": "The number of protons (atomic number Z) defines the element.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not stated on any readable cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#7",
+    "field": "intermediate.body",
+    "text": "Atoms of the same element with different numbers of neutrons are isotopes.",
+    "w6": {
+     "v": "DROP",
+     "why": "Isotope definition not on any readable cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#8",
+    "field": "intermediate.body",
+    "text": "Each element has its own set of energy levels and therefore its own pattern of spectral lines — a fingerprint used to identify elements in a lab sample or a distant star.",
+    "w6": {
+     "v": "FIX",
+     "why": "Fingerprint use for identifying elements and stars is not on the page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#9",
+    "field": "intermediate.body",
+    "text": "Electrons fill levels (shells and subshells) from the lowest energy upward; the outermost (valence) electrons control chemistry.",
+    "w6": {
+     "v": "DROP",
+     "why": "Shell filling and valence-chemistry claim not on any readable cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#10",
+    "field": "advanced.body",
+    "text": "Bohr’s 1913 model of hydrogen gave line frequencies ν = R∞c(1/n₂² − 1/n₁²); n₂ = 2 gives the Balmer series.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Archive.org item is a whole 1913 journal volume scan; fetched page has metadata only."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#11",
+    "field": "advanced.body",
+    "text": "Energy levels are Eₙ = −R∞hc/n², with R∞hc = 13.605 693 122 994 eV (CODATA).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Fetched CODATA page is a contents index (2022 values); the Rydberg energy value is not in the text."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#12",
+    "field": "advanced.body",
+    "text": "The Bohr model fails for atoms with more than one electron and for fine structure; quantum mechanics replaces orbits with orbitals (probability distributions) labelled by quantum numbers n, l, m_l, m_s.",
+    "w6": {
+     "v": "DROP",
+     "why": "Bohr-model failure and orbital quantum numbers not on any readable cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#13",
+    "field": "advanced.body",
+    "text": "Measurement: emission and absorption spectroscopy; reference wavelengths are compiled in the NIST Atomic Spectra Database.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page does not describe emission/absorption spectroscopy methods."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#14",
+    "field": "equations.expr",
+    "text": "Hydrogen energy levels (Bohr): Eₙ = −R∞hc / n²",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Bohr equation only in unreadable journal scan."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#15",
+    "field": "equations.validity",
+    "text": "Hydrogen-like (one-electron) atoms; ignores fine structure and the finite nuclear mass.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Validity of Bohr model only in unreadable scan."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#16",
+    "field": "equations.variable",
+    "text": "Eₙ = energy of level n [eV]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Variable defined only in unreadable scan."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#17",
+    "field": "equations.variable",
+    "text": "R∞hc = Rydberg energy [eV]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Rydberg energy not in fetched CODATA index text."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#18",
+    "field": "equations.variable",
+    "text": "n = principal quantum number 1, 2, 3 … [1]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Variable defined only in unreadable scan."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#19",
+    "field": "equations.expr",
+    "text": "Photon emitted in a transition: h·ν = E_upper − E_lower",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Equation only in unreadable scan."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#20",
+    "field": "equations.variable",
+    "text": "h = Planck constant [J·s]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Planck constant not named in fetched CODATA index text."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#21",
+    "field": "equations.variable",
+    "text": "ν = photon frequency [Hz]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Variable defined only in unreadable scan."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#22",
+    "field": "misconceptions.claim",
+    "text": "Electrons orbit the nucleus like planets.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#23",
+    "field": "misconceptions.correction",
+    "text": "That was Bohr’s early picture.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Bohr's orbit picture only in unreadable scan."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#24",
+    "field": "misconceptions.correction",
+    "text": "In quantum mechanics electrons occupy orbitals — clouds of probability — not paths.",
+    "w6": {
+     "v": "DROP",
+     "why": "Orbital/probability picture not on any readable cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#25",
+    "field": "misconceptions.claim",
+    "text": "Atoms are mostly solid.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#26",
+    "field": "misconceptions.correction",
+    "text": "Almost all of an atom’s mass is in the nucleus, which is tiny compared with the whole atom.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on any readable cited page."
+    }
+   },
+   {
+    "sid": "atomic-energy-levels#27",
+    "field": "history (cites bohr-1913)",
+    "text": "Niels Bohr published his model of the hydrogen atom in 1913, reproducing the Balmer series.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Page shows only the 1913 volume metadata; authorship and Balmer series not readable."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "periodic-table-organisation",
+  "title": "How the periodic table is organised",
+  "discipline": "chemistry",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "sources": [
+   {
+    "id": "lanl-periodic-table",
+    "title": "Periodic Table of Elements",
+    "url": "https://www.lanl.gov/science-engineering/periodic-table",
+    "usedFor": [
+     "encyclopedia entries (verbatim excerpts) for the chemical elements"
+    ]
+   },
+   {
+    "id": "slater-1930",
+    "title": "Atomic shielding constants",
+    "url": "https://doi.org/10.1103/PhysRev.36.57",
+    "usedFor": [
+     "effective nuclear charge (Slater’s rules)"
+    ]
+   },
+   {
+    "id": "iupac-ciaaw",
+    "title": "CIAAW isotopic compositions",
+    "url": "https://www.ciaaw.org/",
+    "usedFor": [
+     "natural isotopic abundances"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "periodic-table-organisation#1",
+    "field": "summary",
+    "text": "Elements are ordered by atomic number; rows (periods) fill electron shells and columns (groups) share outer-electron patterns and chemistry.",
+    "w6": {
+     "v": "FIX",
+     "why": "Shell-filling rows and shared outer-electron columns are not stated."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#2",
+    "field": "foundational.body",
+    "text": "The periodic table lists every chemical element (a substance made of one kind of atom) in order of its number of protons.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page orders by atomic number but does not define it as proton number."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#3",
+    "field": "foundational.body",
+    "text": "Elements in the same column, called a group, behave alike.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Behave alike' is not stated; the page names group categories."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#4",
+    "field": "foundational.body",
+    "text": "Sodium and potassium, in the first column, both react fiercely with water.",
+    "w6": {
+     "v": "DROP",
+     "why": "Reaction of sodium and potassium with water is not on any cited page."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#5",
+    "field": "foundational.body",
+    "text": "The far-right column holds the noble gases, such as neon, which hardly react at all.",
+    "w6": {
+     "v": "DROP",
+     "why": "Noble-gas position and low reactivity not stated on any cited page."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#6",
+    "field": "intermediate.body",
+    "text": "Rows (periods) correspond to filling successive electron shells.",
+    "w6": {
+     "v": "DROP",
+     "why": "Rows filling shells is not on any readable cited page."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#7",
+    "field": "intermediate.body",
+    "text": "Columns (groups) share the same number of valence electrons, which is why their chemistry is similar.",
+    "w6": {
+     "v": "DROP",
+     "why": "Valence-electron explanation is not on any readable cited page."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#8",
+    "field": "intermediate.body",
+    "text": "Metals lie to the left and centre, non-metals to the upper right, with semi-metals (metalloids) between.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page names the categories but not where they sit on the table."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#9",
+    "field": "intermediate.body",
+    "text": "The blocks (s, p, d, f) show which subshell is being filled.",
+    "w6": {
+     "v": "FIX",
+     "why": "Subshell-being-filled explanation is not on the page."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#10",
+    "field": "advanced.body",
+    "text": "Trends follow from effective nuclear charge and shell number: atomic radius decreases across a period and increases down a group; ionisation energy and electronegativity generally do the opposite.",
+    "w6": {
+     "v": "DROP",
+     "why": "Periodic trends are not on any readable cited page."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#11",
+    "field": "advanced.body",
+    "text": "Shielding is estimated by rules such as Slater’s.",
+    "w6": {
+     "v": "FIX",
+     "why": "Abstract names shielding constants and rules; does not say they estimate shielding in the table context."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#12",
+    "field": "advanced.body",
+    "text": "Exceptions occur where subshell energies are close (e.g. chromium and copper electron configurations) and for heavy elements where relativistic effects matter.",
+    "w6": {
+     "v": "DROP",
+     "why": "Exceptions and relativistic effects are not on any readable cited page."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#13",
+    "field": "misconceptions.claim",
+    "text": "The table is ordered by atomic mass.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "periodic-table-organisation#14",
+    "field": "misconceptions.correction",
+    "text": "It is ordered by atomic number (protons); a few neighbours are out of mass order, such as tellurium and iodine.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page lists the numbers and masses; 'protons' wording is not on the page."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "mole-and-avogadro-constant",
+  "title": "The mole and the Avogadro constant",
+  "discipline": "chemistry",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "sources": [
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   },
+   {
+    "id": "iupac-ciaaw",
+    "title": "CIAAW isotopic compositions",
+    "url": "https://www.ciaaw.org/",
+    "usedFor": [
+     "natural isotopic abundances"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mole-and-avogadro-constant#1",
+    "field": "summary",
+    "text": "A mole is exactly 6.022 140 76 × 10²³ particles — the chemist’s “dozen” for counting atoms by weighing.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Fetched CODATA page is a contents index (2022 values); the Avogadro value is not in the text."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#2",
+    "field": "foundational.body",
+    "text": "Atoms are far too small to count one by one, so chemists count them in huge batches called moles, just as eggs are counted in dozens.",
+    "w6": {
+     "v": "DROP",
+     "why": "Counting-by-batches claim is on no readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#3",
+    "field": "foundational.body",
+    "text": "One mole is 6.022 140 76 × 10²³ particles.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Avogadro value not in fetched CODATA index text."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#4",
+    "field": "foundational.body",
+    "text": "The handy part: a mole of any element weighs, in grams, about its atomic mass number shown on the periodic table — so weighing a sample tells you how many atoms it contains.",
+    "w6": {
+     "v": "DROP",
+     "why": "Molar-mass-equals-atomic-mass claim is not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#5",
+    "field": "intermediate.body",
+    "text": "Molar mass (g/mol) converts mass to amount: n = m/M.",
+    "w6": {
+     "v": "DROP",
+     "why": "n = m/M not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#6",
+    "field": "intermediate.body",
+    "text": "Balanced equations give the ratio of moles reacting, which is the basis of stoichiometry (calculating amounts in reactions).",
+    "w6": {
+     "v": "DROP",
+     "why": "Stoichiometry not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#7",
+    "field": "intermediate.body",
+    "text": "For gases, equal amounts occupy equal volumes at the same temperature and pressure, as the ideal gas law shows.",
+    "w6": {
+     "v": "DROP",
+     "why": "Equal volumes of gases not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#8",
+    "field": "intermediate.steps",
+    "text": "Balance the equation.",
+    "w6": {
+     "v": "DROP",
+     "why": "Stoichiometry step not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#9",
+    "field": "intermediate.steps",
+    "text": "Convert given masses to moles.",
+    "w6": {
+     "v": "DROP",
+     "why": "Stoichiometry step not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#10",
+    "field": "intermediate.steps",
+    "text": "Use the mole ratio from the equation.",
+    "w6": {
+     "v": "DROP",
+     "why": "Stoichiometry step not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#11",
+    "field": "intermediate.steps",
+    "text": "Convert back to the mass or volume asked for.",
+    "w6": {
+     "v": "DROP",
+     "why": "Stoichiometry step not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#12",
+    "field": "advanced.body",
+    "text": "Since the 2019 SI revision the Avogadro constant N_A = 6.022 140 76 × 10²³ mol⁻¹ is exact, and the mole is defined by it.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "2019 SI revision and exact N_A are on CODATA subpages, not the fetched index."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#13",
+    "field": "advanced.body",
+    "text": "The molar gas constant R = N_A·k_B is therefore exact too.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Molar gas constant not in fetched CODATA index text."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#14",
+    "field": "advanced.body",
+    "text": "Standard atomic weights (IUPAC CIAAW) account for natural isotopic mixtures and for some elements are given as intervals because isotope ratios vary in nature.",
+    "w6": {
+     "v": "FIX",
+     "why": "Isotopic mixtures and interval values are not stated on the fetched home page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#15",
+    "field": "equations.expr",
+    "text": "Amount of substance: n = m / M = N / N_A",
+    "w6": {
+     "v": "DROP",
+     "why": "Equation not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#16",
+    "field": "equations.variable",
+    "text": "n = amount [mol]",
+    "w6": {
+     "v": "DROP",
+     "why": "Variable definition not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#17",
+    "field": "equations.variable",
+    "text": "m = mass of sample [g]",
+    "w6": {
+     "v": "DROP",
+     "why": "Variable definition not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#18",
+    "field": "equations.variable",
+    "text": "M = molar mass [g/mol]",
+    "w6": {
+     "v": "DROP",
+     "why": "Variable definition not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#19",
+    "field": "equations.variable",
+    "text": "N = number of particles [1]",
+    "w6": {
+     "v": "DROP",
+     "why": "Variable definition not on any readable cited page."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#20",
+    "field": "equations.variable",
+    "text": "N_A = Avogadro constant, 6.022 140 76 × 10²³ mol⁻¹ (exact) [mol⁻¹]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Avogadro constant value and exactness not in fetched CODATA index text."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#21",
+    "field": "misconceptions.claim",
+    "text": "A mole of anything weighs the same.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#22",
+    "field": "misconceptions.correction",
+    "text": "A mole is a number of particles; its mass depends on what the particles are.",
+    "w6": {
+     "v": "DROP",
+     "why": "Not on any readable cited page."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "le-chatelier-principle",
+  "title": "Chemical equilibrium and Le Chatelier’s principle",
+  "discipline": "chemistry",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "sources": [
+   {
+    "id": "purdue-le-chatelier",
+    "title": "Le Chatelier’s Principle",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch16/lechat.php",
+    "usedFor": [
+     "statement of the principle (Le Chatelier, 1884); excess reactant shifts toward products; pressure increase shifts toward fewer gas particles; temperature changes the magnitude of the equilibrium constant (exothermic NO₂ dimerisation: K falls as T rises)"
+    ]
+   },
+   {
+    "id": "purdue-activation-energy",
+    "title": "Activation Energy",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch22/activate.php",
+    "usedFor": [
+     "Arrhenius equation k = Z e^(−Ea/RT) with its variables; ln k against 1/T gives a straight line of slope −Ea/R; Ea is the potential-energy change of a pair of molecules needed to begin the reaction; catalysts provide a mechanism with smaller Ea, speed forward and reverse reactions equally and leave K unchanged"
+    ]
+   },
+   {
+    "id": "greenwood-earnshaw-1997",
+    "title": "Chemistry of the Elements",
+    "url": "https://doi.org/10.1016/C2009-0-30414-6",
+    "usedFor": [
+     "industrial processes (Haber–Bosch, contact, Ostwald, reforming)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "le-chatelier-principle#1",
+    "field": "summary",
+    "text": "A reversible reaction settles where forward and reverse rates match; disturb it and the equilibrium shifts to counteract the change.",
+    "w6": {
+     "v": "FIX",
+     "why": "Rate-matching description of equilibrium is not on a cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#2",
+    "field": "foundational.body",
+    "text": "Many reactions can run both forwards and backwards.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Many reactions' not stated; page refers to forward and reverse reactions."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#3",
+    "field": "foundational.body",
+    "text": "When both directions run at the same speed, the amounts stop changing.",
+    "w6": {
+     "v": "DROP",
+     "why": "Equal-rate description of equilibrium is on no cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#4",
+    "field": "foundational.body",
+    "text": "This balance is called equilibrium — but reactions are still happening both ways.",
+    "w6": {
+     "v": "DROP",
+     "why": "Dynamic equilibrium statement is on no cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#5",
+    "field": "foundational.body",
+    "text": "Le Chatelier’s principle says that if you disturb a system at equilibrium, it shifts to partly undo the disturbance.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#6",
+    "field": "foundational.body",
+    "text": "Like a crowded room: open a new door and people spread out into the extra space until it evens out.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Pedagogical analogy."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#7",
+    "field": "intermediate.body",
+    "text": "Adding a reactant shifts the equilibrium toward products; adding a product shifts it toward reactants.",
+    "w6": {
+     "v": "SUPPORTED",
+     "why": "Adding reactant: 'shifting the equilibrium toward the products.'"
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#8",
+    "field": "intermediate.body",
+    "text": "Raising the pressure of a gas reaction shifts it toward the side with fewer gas molecules.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#9",
+    "field": "intermediate.body",
+    "text": "Temperature is different: it changes the value of the equilibrium constant K itself.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#10",
+    "field": "intermediate.body",
+    "text": "For an exothermic (heat-releasing) reaction, raising the temperature lowers K, shifting it toward reactants.",
+    "w6": {
+     "v": "SUPPORTED",
+     "why": "K falls with rising T for exothermic NO2 dimerisation, stated on the same page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#11",
+    "field": "intermediate.body",
+    "text": "Catalysts do not shift equilibrium; they only help it be reached faster.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Only help it be reached faster' is not stated."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#12",
+    "field": "advanced.body",
+    "text": "For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b) at equilibrium (strictly in activities).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "K expression is an image on the page; 'activities' not mentioned."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#13",
+    "field": "advanced.body",
+    "text": "The reaction quotient Q has the same form at any moment: if Q < K the reaction runs forward, if Q > K it runs backward.",
+    "w6": {
+     "v": "DROP",
+     "why": "Reaction quotient Q is not on any cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#14",
+    "field": "advanced.body",
+    "text": "K is related to the standard Gibbs energy change by ΔG° = −RT ln K, and its temperature dependence is given by the van ’t Hoff equation.",
+    "w6": {
+     "v": "DROP",
+     "why": "Delta G = -RT ln K and van 't Hoff equation are not on any cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#15",
+    "field": "advanced.body",
+    "text": "Le Chatelier’s principle is a qualitative guide; it does not explain the molecular mechanism, and quantitative predictions come from K.",
+    "w6": {
+     "v": "DROP",
+     "why": "Qualitative-guide statement is not on any cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#16",
+    "field": "equations.expr",
+    "text": "Equilibrium constant: K = [C]^c [D]^d / ([A]^a [B]^b)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "K expression is an image on the page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#17",
+    "field": "equations.validity",
+    "text": "Ideal (dilute) solutions or ideal gases; otherwise use activities.",
+    "w6": {
+     "v": "DROP",
+     "why": "Ideal-solution validity not on any cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#18",
+    "field": "equations.variable",
+    "text": "K = equilibrium constant (temperature-dependent) [1 (activities)]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#19",
+    "field": "equations.variable",
+    "text": "[X] = equilibrium concentration of species X [mol/L]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#20",
+    "field": "equations.variable",
+    "text": "a, b, c, d = stoichiometric coefficients [1]",
+    "w6": {
+     "v": "DROP",
+     "why": "Stoichiometric coefficient symbols not defined on any cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#21",
+    "field": "equations.expr",
+    "text": "Link to thermodynamics: ΔG° = −R·T·ln K",
+    "w6": {
+     "v": "DROP",
+     "why": "Delta G = -RT ln K is not on any cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#22",
+    "field": "equations.variable",
+    "text": "ΔG° = standard Gibbs energy change of reaction [J/mol]",
+    "w6": {
+     "v": "DROP",
+     "why": "Standard Gibbs energy of reaction not defined on any cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#23",
+    "field": "equations.variable",
+    "text": "R = molar gas constant [J mol⁻¹ K⁻¹]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#24",
+    "field": "equations.variable",
+    "text": "T = temperature [K]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#25",
+    "field": "misconceptions.claim",
+    "text": "At equilibrium the reaction has stopped.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#26",
+    "field": "misconceptions.correction",
+    "text": "Forward and reverse reactions continue at equal rates (dynamic equilibrium).",
+    "w6": {
+     "v": "DROP",
+     "why": "Dynamic equilibrium with equal forward and reverse rates is on no cited page."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#27",
+    "field": "misconceptions.claim",
+    "text": "At equilibrium there are equal amounts of reactants and products.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#28",
+    "field": "misconceptions.correction",
+    "text": "Only the rates are equal; the amounts can be very different, as set by K.",
+    "w6": {
+     "v": "FIX",
+     "why": "'Only the rates are equal' not stated; page gives this example."
+    }
+   },
+   {
+    "sid": "le-chatelier-principle#29",
+    "field": "history (cites purdue-le-chatelier)",
+    "text": "Henry-Louis Le Chatelier stated the principle in 1884.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "ph-acids-and-bases",
+  "title": "Acids, bases and pH",
+  "discipline": "chemistry",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "sources": [
+   {
+    "id": "noaa-pmel-ph",
+    "title": "A primer on pH",
+    "url": "https://www.pmel.noaa.gov/co2/story/A%2Bprimer%2Bon%2BpH",
+    "usedFor": [
+     "surface pH down 0.11 since the Industrial Revolution"
+    ]
+   },
+   {
+    "id": "bandura-lvov-2006",
+    "title": "The Ionization Constant of Water over Wide Ranges of Temperature and Density",
+    "url": "https://srd.nist.gov/JPCRD/jpcrd696.pdf",
+    "usedFor": [
+     "pK_w = 13.99 at 25 °C and 0.1 MPa (Table 4), used to derive K_b of ammonia"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "ph-acids-and-bases#1",
+    "field": "summary",
+    "text": "Acids donate hydrogen ions, bases accept them; pH is a logarithmic scale of hydrogen-ion concentration.",
+    "w6": {
+     "v": "FIX",
+     "why": "Brønsted-Lowry donor/acceptor definitions are not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#2",
+    "field": "foundational.body",
+    "text": "Acids taste sour, like lemon juice and vinegar.",
+    "w6": {
+     "v": "DROP",
+     "why": "Taste of acids is not on any cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#3",
+    "field": "foundational.body",
+    "text": "Bases (alkalis) feel slippery, like soap.",
+    "w6": {
+     "v": "DROP",
+     "why": "Feel of bases is not on any cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#4",
+    "field": "foundational.body",
+    "text": "When they meet, they cancel each other out — this is neutralisation.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neutralisation is not on any cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#5",
+    "field": "foundational.body",
+    "text": "The pH scale measures how acidic a solution is.",
+    "w6": {
+     "v": "FIX",
+     "why": "Page says acidity is hydrogen-ion concentration and pH expresses it."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#6",
+    "field": "foundational.body",
+    "text": "Low pH is acidic, high pH is basic, and pure water at 25 °C is close to the neutral middle, pH 7.",
+    "w6": {
+     "v": "FIX",
+     "why": "Pure water at 25 C being pH 7 and 'low pH is acidic' are not stated."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#7",
+    "field": "foundational.body",
+    "text": "Each step of one on the scale is a tenfold change.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#8",
+    "field": "intermediate.body",
+    "text": "In the Brønsted–Lowry picture an acid is a proton (H⁺) donor and a base is a proton acceptor.",
+    "w6": {
+     "v": "DROP",
+     "why": "Brønsted-Lowry definition is not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#9",
+    "field": "intermediate.body",
+    "text": "Strong acids give up their protons almost completely in water; weak acids only partly, setting up an equilibrium.",
+    "w6": {
+     "v": "DROP",
+     "why": "Strong and weak acids are not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#10",
+    "field": "intermediate.body",
+    "text": "pH = −log₁₀[H⁺].",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#11",
+    "field": "intermediate.body",
+    "text": "Because the scale is logarithmic, a solution at pH 4 has ten times the hydrogen-ion concentration of one at pH 5.",
+    "w6": {
+     "v": "SUPPORTED",
+     "why": "Direction: adding acid raises hydrogen-ion concentration and lowers pH."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#12",
+    "field": "intermediate.body",
+    "text": "Example: surface ocean pH has fallen by about 0.11 since the Industrial Revolution as the ocean absorbs CO₂ (NOAA PMEL) — a rise of roughly 30 % in hydrogen-ion concentration.",
+    "w6": {
+     "v": "SUPPORTED",
+     "why": "Page links ocean acidification to uptake of CO2 at the ocean surface."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#13",
+    "field": "advanced.body",
+    "text": "Water self-ionises: K_w = [H⁺][OH⁻]; pK_w = 13.99 at 25 °C and 0.1 MPa (Bandura & Lvov 2006), so neutral pH is temperature-dependent.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Bandura & Lvov is a PDF that could not be read; Kw and pKw = 13.99 not on the NOAA page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#14",
+    "field": "advanced.body",
+    "text": "For a weak acid, K_a = [H⁺][A⁻]/[HA]; buffers resist pH change near pH = pK_a (Henderson–Hasselbalch).",
+    "w6": {
+     "v": "DROP",
+     "why": "Ka, buffers and Henderson-Hasselbalch are not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#15",
+    "field": "advanced.body",
+    "text": "Validity: strictly, pH is defined by hydrogen-ion activity, not concentration; the two differ in concentrated solutions.",
+    "w6": {
+     "v": "DROP",
+     "why": "Hydrogen-ion activity is not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#16",
+    "field": "advanced.body",
+    "text": "Measurement: glass-electrode pH meters calibrated with standard buffers, or indicator dyes.",
+    "w6": {
+     "v": "DROP",
+     "why": "pH measurement methods are not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#17",
+    "field": "equations.expr",
+    "text": "pH: pH = −log₁₀ [H⁺]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#18",
+    "field": "equations.validity",
+    "text": "Dilute aqueous solutions.",
+    "w6": {
+     "v": "DROP",
+     "why": "Dilute-solution validity is not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#19",
+    "field": "equations.variable",
+    "text": "[H⁺] = hydrogen-ion concentration (strictly activity) [mol/L]",
+    "w6": {
+     "v": "FIX",
+     "why": "'Strictly activity' is not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#20",
+    "field": "equations.expr",
+    "text": "Ionic product of water: K_w = [H⁺][OH⁻]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Kw equation would be in the unreadable PDF."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#21",
+    "field": "equations.variable",
+    "text": "K_w = ion product of water (temperature-dependent) [mol² L⁻²]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Kw definition and temperature dependence would be in the unreadable PDF."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#22",
+    "field": "equations.expr",
+    "text": "Henderson–Hasselbalch: pH = pK_a + log₁₀([A⁻]/[HA])",
+    "w6": {
+     "v": "DROP",
+     "why": "Henderson-Hasselbalch is not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#23",
+    "field": "equations.validity",
+    "text": "Buffers with comparable [A⁻] and [HA].",
+    "w6": {
+     "v": "DROP",
+     "why": "Buffer validity is not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#24",
+    "field": "equations.variable",
+    "text": "pK_a = −log₁₀ of the acid dissociation constant [1]",
+    "w6": {
+     "v": "DROP",
+     "why": "pKa is not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#25",
+    "field": "equations.variable",
+    "text": "[A⁻], [HA] = concentrations of conjugate base and acid [mol/L]",
+    "w6": {
+     "v": "DROP",
+     "why": "Conjugate base and acid not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#26",
+    "field": "misconceptions.claim",
+    "text": "pH 7 is always neutral.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#27",
+    "field": "misconceptions.correction",
+    "text": "Neutral means [H⁺] = [OH⁻]; since K_w changes with temperature, neutral pH does too.",
+    "w6": {
+     "v": "DROP",
+     "why": "Neutral definition and Kw temperature dependence are not on a readable cited page."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#28",
+    "field": "misconceptions.claim",
+    "text": "Strong acid means concentrated acid.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "Misconception stated in order to be corrected."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#29",
+    "field": "misconceptions.correction",
+    "text": "“Strong” refers to how completely it ionises; a strong acid can be very dilute.",
+    "w6": {
+     "v": "DROP",
+     "why": "Strong versus dilute acid is not on a readable cited page."
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,1577 @@
+{
+ "group": "G7-mathematics",
+ "pages": [
+  {
+   "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0025",
+   "status": "read",
+   "note": "fetched, but item page holds metadata only; scanned text not available"
+  },
+  {
+   "url": "https://archive.org/details/aninvestigation00boolgoog",
+   "status": "read",
+   "note": "fetched, but item page holds metadata only; scanned text not available"
+  },
+  {
+   "url": "https://archive.org/details/per_transactions-american-institute-of-electrical_1938_57",
+   "status": "read",
+   "note": "fetched, but item page holds metadata only; scanned text not available"
+  },
+  {
+   "url": "https://archive.org/details/philtrans07756741",
+   "status": "read",
+   "note": "fetched, but item page holds metadata only; scanned text not available"
+  },
+  {
+   "url": "https://d2l.ai/",
+   "status": "read",
+   "note": "front page: table of contents only, no explanatory text"
+  },
+  {
+   "url": "https://dlmf.nist.gov/",
+   "status": "read",
+   "note": "front page: chapter list only"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/halfli2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/vect.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/vsca.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/vvec.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class06-prep-b.pdf",
+   "status": "failed",
+   "note": "PDF, not extractable"
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_lec02.pdf",
+   "status": "failed",
+   "note": "PDF, not extractable"
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_lec03.pdf",
+   "status": "failed",
+   "note": "PDF, not extractable"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/Alg/ExpLogApplications.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/AreaProblem.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDefiniteIntegral.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcI/Work.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/ApproximatingDefIntegrals.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/CrossProduct.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/DotProduct.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/Probability.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/VectorArithmetic.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/Vectors_Basics.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/EquilibriumSolutions.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/Modeling.aspx",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.itl.nist.gov/div898/handbook/mpc/section1/mpc113.htm",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc456.htm",
+   "status": "read",
+   "note": ""
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "derivative#1",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#2",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#4",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#5",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#6",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#7",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#8",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#9",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#10",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#11",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#12",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#14",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#15",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#16",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#17",
+   "v": "NO-PAGE",
+   "src": "d2l",
+   "why": "d2l.ai front page is only a table of contents (chapter titles incl. Gradient Descent); the claim is in a deeper chapter not listed"
+  },
+  {
+   "sid": "derivative#19",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#20",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#21",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#22",
+   "v": "NO-PAGE",
+   "src": "d2l",
+   "why": "d2l.ai front page is only a table of contents (chapter titles incl. Gradient Descent); the claim is in a deeper chapter not listed"
+  },
+  {
+   "sid": "derivative#23",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#24",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#25",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#26",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#27",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#28",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#30",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#32",
+   "v": "DROP",
+   "why": "Neither cited page states this: d2l.ai root is a table of contents; Cauchy 1847 item page is metadata only (scan not readable)"
+  },
+  {
+   "sid": "derivative#3",
+   "v": "FRAMING",
+   "why": "speedometer analogy (pedagogical)"
+  },
+  {
+   "sid": "derivative#18",
+   "v": "FRAMING",
+   "why": "speedometer analogy (pedagogical)"
+  },
+  {
+   "sid": "derivative#13",
+   "v": "FRAMING",
+   "why": "transition sentence"
+  },
+  {
+   "sid": "derivative#29",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "derivative#31",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "definite-integral#1",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "one possible interpretation of the definite integral is to give the net area between the graph of"
+  },
+  {
+   "sid": "definite-integral#2",
+   "v": "SUPPORTED",
+   "src": "lamar-area-problem",
+   "quote": "We can then find the area of each of these rectangles, add them up and this will be an estimate of the area."
+  },
+  {
+   "sid": "definite-integral#3",
+   "v": "SUPPORTED",
+   "src": "lamar-area-problem",
+   "quote": "The easiest way to get a better approximation is to take more rectangles (i.e. increase \\(n\\))."
+  },
+  {
+   "sid": "definite-integral#4",
+   "v": "SUPPORTED",
+   "src": "lamar-area-problem",
+   "quote": "with areas below the \\(x\\)-axis negative and areas above the \\(x\\)-axis positive"
+  },
+  {
+   "sid": "definite-integral#5",
+   "v": "SUPPORTED",
+   "src": "lamar-area-problem",
+   "quote": "The summation in the above equation is called a Riemann Sum."
+  },
+  {
+   "sid": "definite-integral#6",
+   "v": "SUPPORTED",
+   "src": "lamar-area-problem",
+   "quote": "In fact, if we let \\(n\\) go out to infinity we will get the exact area."
+  },
+  {
+   "sid": "definite-integral#7",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "We can interchange the limits on any definite integral, all that we need to do is tack a minus sign onto the integral"
+  },
+  {
+   "sid": "definite-integral#8",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "Given a function \\(f\\left( x \\right)\\) that is continuous on the interval \\(\\left[ {a,b} \\right]\\) we divide the interval into"
+  },
+  {
+   "sid": "definite-integral#9",
+   "v": "SUPPORTED",
+   "src": "lamar-approximating-integrals",
+   "quote": "\\left| {{E_T}} \\right| \\le \\frac{{K{{\\left( {b - a} \\right)}^3}}}{{12{n^2}}}"
+  },
+  {
+   "sid": "definite-integral#10",
+   "v": "SUPPORTED",
+   "src": "lamar-work",
+   "quote": "Then the work done by the force in moving an object from \\(x = a\\) to \\(x = b\\) is given by,"
+  },
+  {
+   "sid": "definite-integral#11",
+   "v": "FRAMING",
+   "why": "analogy (pedagogical)"
+  },
+  {
+   "sid": "definite-integral#12",
+   "v": "SUPPORTED",
+   "src": "lamar-area-problem",
+   "quote": "In fact, if we let \\(n\\) go out to infinity we will get the exact area."
+  },
+  {
+   "sid": "definite-integral#13",
+   "v": "SUPPORTED",
+   "src": "lamar-work",
+   "quote": "Then the work done by the force in moving an object from \\(x = a\\) to \\(x = b\\) is given by,"
+  },
+  {
+   "sid": "definite-integral#14",
+   "v": "SUPPORTED",
+   "src": "lamar-probability",
+   "quote": "Probability density functions can be used to determine the probability that a continuous random variable lies between two values, say \\(a\\) and \\(b\\)."
+  },
+  {
+   "sid": "definite-integral#15",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "\\mathop {\\lim }\\limits_{n \\to \\infty } \\sum\\limits_{i = 1}^n {f\\left( {x_i^*} \\right)\\Delta x}"
+  },
+  {
+   "sid": "definite-integral#16",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "Given a function \\(f\\left( x \\right)\\) that is continuous on the interval"
+  },
+  {
+   "sid": "definite-integral#17",
+   "v": "FIX",
+   "new": "f(x) = the function whose area is being found",
+   "src": "lamar-area-problem",
+   "quote": "What we want to do is determine the area of the region between the function and the",
+   "why": "page does not call f a rate; it is the function whose area is found"
+  },
+  {
+   "sid": "definite-integral#18",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "is called the lower limit of the integral and the number “\\(b\\)” at the top of the integral sign is called the upper limit"
+  },
+  {
+   "sid": "definite-integral#19",
+   "v": "SUPPORTED",
+   "src": "lamar-area-problem",
+   "quote": "We will estimate the area by dividing up the interval into \\(n\\) subintervals each of width,"
+  },
+  {
+   "sid": "definite-integral#20",
+   "v": "SUPPORTED",
+   "src": "lamar-area-problem",
+   "quote": "\\Delta x = \\frac{{b - a}}{n}"
+  },
+  {
+   "sid": "definite-integral#21",
+   "v": "SUPPORTED",
+   "src": "lamar-definite-integral",
+   "quote": "from each interval choose a point, \\(x_i^*\\)"
+  },
+  {
+   "sid": "definite-integral#22",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "definite-integral#23",
+   "v": "SUPPORTED",
+   "src": "lamar-area-problem",
+   "quote": "with areas below the \\(x\\)-axis negative and areas above the \\(x\\)-axis positive"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#1",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#2",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#3",
+   "v": "FRAMING",
+   "why": "walking forward/back analogy (pedagogical)"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#4",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#5",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#6",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#7",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#8",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#9",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#10",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#11",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#12",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#13",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#14",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#15",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#16",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#17",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#18",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#19",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#20",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "fundamental-theorem-of-calculus#21",
+   "v": "DROP",
+   "why": "Only cited page is the DLMF front page (contents list of special-function chapters); it says nothing about the fundamental theorem, antiderivatives or integration"
+  },
+  {
+   "sid": "differential-equations#1",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#2",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#3",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#4",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#5",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#6",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#7",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#8",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#9",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#10",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#11",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#12",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#13",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#14",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#15",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#16",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#17",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#18",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#19",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#20",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#21",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#22",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#23",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#24",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "differential-equations#25",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "differential-equations#26",
+   "v": "NO-PAGE",
+   "src": "maxwell-1868",
+   "why": "Only cited source is the archive.org item page for Maxwell, On Governors (1867): metadata only, scan text not readable; cannot be confirmed to state this generic DE content"
+  },
+  {
+   "sid": "exponential-growth-decay#1",
+   "v": "FIX",
+   "new": "When a quantity changes at a rate proportional to its size, the result is exponential growth or decay.",
+   "src": "hyperphysics-half-life",
+   "quote": "Without any further assumptions, this leads to the exponential radioactive decay result",
+   "why": "doubling/halving in equal time steps is not stated on any cited page"
+  },
+  {
+   "sid": "exponential-growth-decay#2",
+   "v": "DROP",
+   "why": "No cited page says the quantity is multiplied by the same factor in every equal time step"
+  },
+  {
+   "sid": "exponential-growth-decay#3",
+   "v": "SUPPORTED",
+   "src": "lamar-exp-log-applications",
+   "quote": "This first application is compounding interest and there are actually two separate formulas"
+  },
+  {
+   "sid": "exponential-growth-decay#4",
+   "v": "FIX",
+   "new": "Growth: with k > 0 the amount grows without bound. Decay: with k < 0 the amount dies down toward zero, and the time for half of it to decay is called the half-life.",
+   "src": "lamar-exp-log-applications",
+   "quote": "if \\(k\\) is negative the equation will die down to zero and is called the exponential decay equation",
+   "why": "doubling time not on any page; growth/decay and half-life are"
+  },
+  {
+   "sid": "exponential-growth-decay#5",
+   "v": "SUPPORTED",
+   "src": "lamar-de-modeling",
+   "quote": "\\[P\\left( t \\right) = c{{\\bf{e}}^{rt}}\\]"
+  },
+  {
+   "sid": "exponential-growth-decay#6",
+   "v": "SUPPORTED",
+   "src": "lamar-exp-log-applications",
+   "quote": "If \\(k\\) is positive then the equation will grow without bound and is called the exponential growth equation."
+  },
+  {
+   "sid": "exponential-growth-decay#7",
+   "v": "FIX",
+   "new": "In the carbon-14 example, asking when half remains gives 1/2 = e^(−0.000124t), which is solved with a natural logarithm.",
+   "src": "lamar-exp-log-applications",
+   "quote": "\\frac{1}{2} & = {{\\bf{e}}^{ - 0.000124\\,t}}",
+   "why": "general doubling-time derivation T = ln 2 / k not on any page; only the half-life case worked"
+  },
+  {
+   "sid": "exponential-growth-decay#8",
+   "v": "FIX",
+   "new": "For decay the half-life is about 0.693 times the average (mean) lifetime, and the average lifetime is the reciprocal of the decay constant, 1/λ.",
+   "src": "hyperphysics-half-life",
+   "quote": "the half-life being 0.693 times the average lifetime",
+   "why": "page gives 0.693 factor, not ln 2"
+  },
+  {
+   "sid": "exponential-growth-decay#9",
+   "v": "SUPPORTED",
+   "src": "lamar-exp-log-applications",
+   "quote": "So, it looks like it will take about 5589.897 years for half of the Carbon 14 to decay."
+  },
+  {
+   "sid": "exponential-growth-decay#10",
+   "v": "FIX",
+   "new": "Many quantities follow this equation, at least for a short time period.",
+   "src": "lamar-exp-log-applications",
+   "quote": "There are many quantities out there in the world that are governed (at least for a short time period) by the equation",
+   "why": "page says \"at least for a short time period\", not an exact-proportionality-only rule"
+  },
+  {
+   "sid": "exponential-growth-decay#11",
+   "v": "SUPPORTED",
+   "src": "lamar-equilibrium-solutions",
+   "quote": "The carrying capacity or saturation level of an area is the maximum sustainable population for that area."
+  },
+  {
+   "sid": "exponential-growth-decay#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "Radioactive decay is a statistical process which depends upon the instability of the particular radioisotope"
+  },
+  {
+   "sid": "exponential-growth-decay#13",
+   "v": "FIX",
+   "new": "Integrating the decay law gives ln N = −λt + C, where C is a constant of integration.",
+   "src": "hyperphysics-half-life",
+   "quote": "This can be integrated directly to give ln N = -λt + C where C is a constant of integration.",
+   "why": "straight-line-of-slope-−λ plot claim is not stated on the page"
+  },
+  {
+   "sid": "exponential-growth-decay#14",
+   "v": "FRAMING",
+   "why": "paper-folding analogy"
+  },
+  {
+   "sid": "exponential-growth-decay#15",
+   "v": "FRAMING",
+   "why": "analogy limitation (pedagogical)"
+  },
+  {
+   "sid": "exponential-growth-decay#16",
+   "v": "SUPPORTED",
+   "src": "lamar-exp-log-applications",
+   "quote": "\\[Q = {Q_0}{{\\bf{e}}^{k\\,t}}\\]"
+  },
+  {
+   "sid": "exponential-growth-decay#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "the number ΔN which would decay in any given time interval Δt would be proportional to N"
+  },
+  {
+   "sid": "exponential-growth-decay#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "If there are N radioactive nuclei at some time t"
+  },
+  {
+   "sid": "exponential-growth-decay#19",
+   "v": "SUPPORTED",
+   "src": "lamar-exp-log-applications",
+   "quote": "is the amount initially present at \\(t = 0\\)"
+  },
+  {
+   "sid": "exponential-growth-decay#20",
+   "v": "FIX",
+   "new": "k = a non-zero constant: growth for k > 0, decay for k < 0",
+   "src": "lamar-exp-log-applications",
+   "quote": "\\(k\\) is a non-zero constant. If \\(k\\) is positive then the equation will grow without bound",
+   "why": "\"per unit time\" not on page"
+  },
+  {
+   "sid": "exponential-growth-decay#21",
+   "v": "SUPPORTED",
+   "src": "lamar-exp-log-applications",
+   "quote": "where \\(t\\) is in years"
+  },
+  {
+   "sid": "exponential-growth-decay#22",
+   "v": "FIX",
+   "new": "Half-life of decay: T = ln(1/2) / k = ln 2 / |k| (k < 0)",
+   "src": "lamar-exp-log-applications",
+   "quote": "\\frac{{ - 0.69314718056}}{{ - 0.000124}} = 5589.89661742",
+   "why": "page only works the carbon-14 case numerically; no doubling-time formula"
+  },
+  {
+   "sid": "exponential-growth-decay#23",
+   "v": "FIX",
+   "new": "T = half-life (decay)",
+   "src": "lamar-exp-log-applications",
+   "quote": "This number is called the half-life of Carbon 14.",
+   "why": "doubling time is not on any cited page"
+  },
+  {
+   "sid": "exponential-growth-decay#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "where λ is a constant of proportionality (decay constant)"
+  },
+  {
+   "sid": "exponential-growth-decay#25",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "exponential-growth-decay#26",
+   "v": "FIX",
+   "new": "The half-life is the time it takes for half of the substance to decay.",
+   "src": "lamar-exp-log-applications",
+   "quote": "How long will it take for half of the Carbon 14 to decay?",
+   "why": "quarter/eighth after 2-3 half-lives not on any page"
+  },
+  {
+   "sid": "exponential-growth-decay#27",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "exponential-growth-decay#28",
+   "v": "SUPPORTED",
+   "src": "lamar-equilibrium-solutions",
+   "quote": "Clearly a population cannot be allowed to grow forever at the same rate."
+  },
+  {
+   "sid": "vectors#1",
+   "v": "SUPPORTED",
+   "src": "lamar-vectors-basics",
+   "quote": "Good examples of quantities that can be represented by vectors are force and velocity."
+  },
+  {
+   "sid": "vectors#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-vectors",
+   "quote": "Both a magnitude and a direction must be specified for a vector quantity"
+  },
+  {
+   "sid": "vectors#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-vectors",
+   "quote": "Both a magnitude and a direction must be specified for a vector quantity"
+  },
+  {
+   "sid": "vectors#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-vectors",
+   "quote": "in contrast to a scalar quantity which can be quantified with just a number"
+  },
+  {
+   "sid": "vectors#5",
+   "v": "SUPPORTED",
+   "src": "lamar-vectors-basics",
+   "quote": "The length of the line segment is the magnitude of the vector and the direction of the line segment is the direction of the vector."
+  },
+  {
+   "sid": "vectors#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-vectors",
+   "quote": "the beginning of vector B is placed at the end of vector A"
+  },
+  {
+   "sid": "vectors#7",
+   "v": "SUPPORTED",
+   "src": "lamar-vectors-basics",
+   "quote": "In each case the vector starts at a specific point then moves 2 units to the left and 5 units up."
+  },
+  {
+   "sid": "vectors#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-vectors",
+   "quote": "If the components of a vector are known, then its magnitude and direction can be calculated with the use of the Pythagorean relationship"
+  },
+  {
+   "sid": "vectors#9",
+   "v": "SUPPORTED",
+   "src": "lamar-vector-arithmetic",
+   "quote": "This is sometimes called the parallelogram law or triangle law."
+  },
+  {
+   "sid": "vectors#10",
+   "v": "SUPPORTED",
+   "src": "lamar-vector-arithmetic",
+   "quote": "if \\(c\\) is negative scalar multiplication will switch the direction so that the vector will point in exactly the opposite direction"
+  },
+  {
+   "sid": "vectors#11",
+   "v": "SUPPORTED",
+   "src": "lamar-vectors-basics",
+   "quote": "Any vector with magnitude of 1, i.e. \\(\\left\\| {\\vec u} \\right\\| = 1\\), is called a unit vector."
+  },
+  {
+   "sid": "vectors#12",
+   "v": "SUPPORTED",
+   "src": "lamar-vectors-basics",
+   "quote": "\\[\\left\\| {\\overline{v}} \\right\\| = \\sqrt {a_1^2 + a_2^2 + a_3^2} \\]"
+  },
+  {
+   "sid": "vectors#13",
+   "v": "SUPPORTED",
+   "src": "lamar-dot-product",
+   "quote": "this tells us that if two vectors are orthogonal then, \\[\\vec a\\centerdot \\vec b = 0\\]"
+  },
+  {
+   "sid": "vectors#14",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-vector-product",
+   "quote": "Physically, it appears in the calculation of torque and in the calculation of the magnetic force on a moving charge."
+  },
+  {
+   "sid": "vectors#15",
+   "v": "SUPPORTED",
+   "src": "lamar-vectors-basics",
+   "quote": "Vectors only impart magnitude and direction. They don’t impart any information about where the quantity is applied."
+  },
+  {
+   "sid": "vectors#16",
+   "v": "FRAMING",
+   "why": "city-block analogy (pedagogical)"
+  },
+  {
+   "sid": "vectors#17",
+   "v": "FRAMING",
+   "why": "analogy limitation (pedagogical)"
+  },
+  {
+   "sid": "vectors#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-vectors",
+   "quote": "If the components of a vector are known, then its magnitude and direction can be calculated with the use of the Pythagorean relationship"
+  },
+  {
+   "sid": "vectors#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-vectors",
+   "quote": "Finding the components of vectors for vector addition involves forming a right triangle from each vector"
+  },
+  {
+   "sid": "vectors#20",
+   "v": "SUPPORTED",
+   "src": "lamar-vectors-basics",
+   "quote": "A representation of the vector \\(\\vec v = \\left\\langle {{a_1},{a_2}} \\right\\rangle \\) in two dimensional space"
+  },
+  {
+   "sid": "vectors#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-vectors",
+   "quote": "Vectors are resolved into components by use of the triangle trig relationships."
+  },
+  {
+   "sid": "vectors#22",
+   "v": "FIX",
+   "new": "‖v‖ = magnitude (length) of the vector",
+   "src": "lamar-vectors-basics",
+   "quote": "The magnitude, or length, of the vector",
+   "why": "\"same unit as the components\" is not stated on any cited page"
+  },
+  {
+   "sid": "vectors#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "vectors#24",
+   "v": "DROP",
+   "why": "No cited page states when two vectors of lengths 3 and 4 sum to 7; it is an inference from the addition rule"
+  },
+  {
+   "sid": "vectors#25",
+   "v": "DROP",
+   "why": "No cited page states the 5 and 1 results; they are derived arithmetic not on the pages"
+  },
+  {
+   "sid": "probability-basics#1",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#2",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#3",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#4",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#5",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#6",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#7",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#8",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-independence",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#9",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#10",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#11",
+   "v": "SUPPORTED",
+   "src": "lamar-probability",
+   "quote": "Probability density functions can be used to determine the probability that a continuous random variable lies between two values, say \\(a\\) and \\(b\\)."
+  },
+  {
+   "sid": "probability-basics#12",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#13",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#14",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#15",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#16",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#17",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-probability-basics",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#18",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-independence",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#19",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-independence",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#20",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-independence",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "probability-basics#21",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "probability-basics#22",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-independence",
+   "why": "MIT 18.05 lecture PDF could not be read here (pdf not extractable); the other cited page (Lamar) does not cover this"
+  },
+  {
+   "sid": "mean-and-standard-deviation#1",
+   "v": "FIX",
+   "new": "The mean is a typical value of a data set; the standard deviation is the square root of the variance, a measure of its spread.",
+   "src": "nist-ehandbook-scale",
+   "quote": "the standard deviation is the square root of the variance",
+   "why": "\"how far values usually are\" is not the page wording; page speaks of spread and squared distance from the mean"
+  },
+  {
+   "sid": "mean-and-standard-deviation#2",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-location",
+   "quote": "the mean is the sum of the data points divided by the number of data points."
+  },
+  {
+   "sid": "mean-and-standard-deviation#3",
+   "v": "FIX",
+   "new": "The standard deviation measures the spread, or variability, of the values; it is the square root of the variance, which is roughly the average squared distance from the mean.",
+   "src": "nist-ehandbook-scale",
+   "quote": "The variance is roughly the arithmetic average of the squared distance from the mean.",
+   "why": "small = clustered / large = scattered reading is not stated on the page"
+  },
+  {
+   "sid": "mean-and-standard-deviation#4",
+   "v": "FRAMING",
+   "why": "hypothetical classroom illustration with invented scores"
+  },
+  {
+   "sid": "mean-and-standard-deviation#5",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-location",
+   "quote": "the mean is the sum of the data points divided by the number of data points."
+  },
+  {
+   "sid": "mean-and-standard-deviation#6",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "s^{2} = \\sum_{i=1}^{N}(Y_{i} - \\bar{Y})^{2}/(N - 1)"
+  },
+  {
+   "sid": "mean-and-standard-deviation#7",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "The standard deviation restores the units of the spread to the original data units"
+  },
+  {
+   "sid": "mean-and-standard-deviation#8",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "MIT 18.05 PDF could not be read here; NIST pages do not state the averaging-of-measurements claim"
+  },
+  {
+   "sid": "mean-and-standard-deviation#9",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "Extreme values in the tails can distort the standard deviation."
+  },
+  {
+   "sid": "mean-and-standard-deviation#10",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-location",
+   "quote": "for data with extreme values in the tails, the median provides a better estimate of location than does the mean"
+  },
+  {
+   "sid": "mean-and-standard-deviation#11",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-location",
+   "quote": "the mean is the sum of the data points divided by the number of data points."
+  },
+  {
+   "sid": "mean-and-standard-deviation#12",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "where \\(\\bar{Y}\\) is the mean of the data"
+  },
+  {
+   "sid": "mean-and-standard-deviation#13",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "s^{2} = \\sum_{i=1}^{N}(Y_{i} - \\bar{Y})^{2}/(N - 1)"
+  },
+  {
+   "sid": "mean-and-standard-deviation#14",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-location",
+   "quote": "the mean is the sum of the data points divided by the number of data points."
+  },
+  {
+   "sid": "mean-and-standard-deviation#15",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "s = \\sqrt{\\sum_{i=1}^{N}(Y_{i} - \\bar{Y})^{2}/(N - 1)}"
+  },
+  {
+   "sid": "mean-and-standard-deviation#16",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "Extreme values in the tails can distort the standard deviation."
+  },
+  {
+   "sid": "mean-and-standard-deviation#17",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "The standard deviation restores the units of the spread to the original data units"
+  },
+  {
+   "sid": "mean-and-standard-deviation#18",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "s^{2} = \\sum_{i=1}^{N}(Y_{i} - \\bar{Y})^{2}/(N - 1)"
+  },
+  {
+   "sid": "mean-and-standard-deviation#19",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-scale",
+   "quote": "where \\(\\bar{Y}\\) is the mean of the data"
+  },
+  {
+   "sid": "mean-and-standard-deviation#20",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-location",
+   "quote": "the mean is the sum of the data points divided by the number of data points."
+  },
+  {
+   "sid": "mean-and-standard-deviation#21",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "mean-and-standard-deviation#22",
+   "v": "DROP",
+   "why": "No cited page states this example; it is arithmetic not on any page"
+  },
+  {
+   "sid": "central-limit-theorem#1",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-normal",
+   "quote": "the standard deviation of the sampling distribution of the mean approaches \\( \\sigma / \\sqrt{N} \\)"
+  },
+  {
+   "sid": "central-limit-theorem#2",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-normal",
+   "quote": "The sampling distribution of the mean becomes approximately normal regardless of the distribution of the original variable."
+  },
+  {
+   "sid": "central-limit-theorem#3",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-gauge-remedies",
+   "quote": "the standard deviation of the average (which is reduced by a factor of \\( 1/\\!\\sqrt{n} \\) when \\( n \\) measurements are averaged)"
+  },
+  {
+   "sid": "central-limit-theorem#4",
+   "v": "FIX",
+   "new": "Averaging repeated measurements reduces the uncertainty, because the standard deviation of the average is reduced by a factor of 1/√n when n measurements are averaged.",
+   "src": "nist-ehandbook-gauge-remedies",
+   "quote": "the uncertainty can be reduced by making repeated measurements and taking advantage of the standard deviation of the average",
+   "why": "page does not tie this to the CLT"
+  },
+  {
+   "sid": "central-limit-theorem#5",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-normal",
+   "quote": "The sampling distribution of the mean becomes approximately normal"
+  },
+  {
+   "sid": "central-limit-theorem#6",
+   "v": "FIX",
+   "new": "As the sample size n increases, the sampling distribution of the mean becomes approximately normal, is centred at the population mean μ, and its standard deviation approaches σ/√n.",
+   "src": "nist-ehandbook-normal",
+   "quote": "The sampling distribution of the mean is centered at the population mean, μ, of the original variable.",
+   "why": "page does not call σ/√n the \"standard error\""
+  },
+  {
+   "sid": "central-limit-theorem#7",
+   "v": "FIX",
+   "new": "When n measurements are averaged, the standard deviation of the average is reduced by a factor of 1/√n.",
+   "src": "nist-ehandbook-gauge-remedies",
+   "quote": "which is reduced by a factor of \\( 1/\\!\\sqrt{n} \\) when \\( n \\) measurements are averaged",
+   "why": "\"quadrupling halves it\" is arithmetic not stated on any page"
+  },
+  {
+   "sid": "central-limit-theorem#8",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "68/95/99.7 rule is only in the MIT 18.05 PDF, which could not be read here"
+  },
+  {
+   "sid": "central-limit-theorem#9",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "conditions (independent, same distribution, mean and variance) only in the MIT PDF, not readable here"
+  },
+  {
+   "sid": "central-limit-theorem#10",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "symmetric vs lopsided convergence only in the MIT PDF, not readable here"
+  },
+  {
+   "sid": "central-limit-theorem#11",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "systematic-error/defective-device claim only in the MIT PDF, not readable here"
+  },
+  {
+   "sid": "central-limit-theorem#12",
+   "v": "FIX",
+   "new": "The difference between the average of measurements and the true value is called bias, and it can be eliminated or reduced by calibration of standards and/or instruments.",
+   "src": "nist-ehandbook-bias",
+   "quote": "Bias can be eliminated or reduced by calibration of standards and/or instruments.",
+   "why": "\"not by more averaging\" is not on the page"
+  },
+  {
+   "sid": "central-limit-theorem#13",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-normal",
+   "quote": "the standard deviation of the sampling distribution of the mean approaches \\( \\sigma / \\sqrt{N} \\)"
+  },
+  {
+   "sid": "central-limit-theorem#14",
+   "v": "FIX",
+   "new": "σ/√n is approached as the sample size becomes large.",
+   "src": "nist-ehandbook-normal",
+   "quote": "as the sample size (N) becomes large, the following occur",
+   "why": "independence / mean-and-variance conditions are only in the unreadable MIT PDF"
+  },
+  {
+   "sid": "central-limit-theorem#15",
+   "v": "FIX",
+   "new": "σ_x̄ = standard deviation of the sampling distribution of the mean",
+   "src": "nist-ehandbook-normal",
+   "quote": "the standard deviation of the sampling distribution of the mean approaches \\( \\sigma / \\sqrt{N} \\)",
+   "why": "\"standard error\" label is not on the cited pages"
+  },
+  {
+   "sid": "central-limit-theorem#16",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "sigma as the standard deviation of the individual samples is defined in the MIT PDF, not readable here; NIST page does not define it in the CLT context"
+  },
+  {
+   "sid": "central-limit-theorem#17",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-normal",
+   "quote": "as the sample size (N) becomes large"
+  },
+  {
+   "sid": "central-limit-theorem#18",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "central-limit-theorem#19",
+   "v": "SUPPORTED",
+   "src": "nist-ehandbook-normal",
+   "quote": "The sampling distribution of the mean becomes approximately normal regardless of the distribution of the original variable."
+  },
+  {
+   "sid": "central-limit-theorem#20",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "central-limit-theorem#21",
+   "v": "NO-PAGE",
+   "src": "mit-1805-s22-clt-lln",
+   "why": "systematic error not controlled by averaging is only in the MIT PDF, not readable here"
+  },
+  {
+   "sid": "boolean-algebra#1",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#2",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#3",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#4",
+   "v": "FRAMING",
+   "why": "illustrative alarm example (pedagogical)"
+  },
+  {
+   "sid": "boolean-algebra#5",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#6",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#7",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#8",
+   "v": "NO-PAGE",
+   "src": "shannon-1938",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#9",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#10",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#11",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#12",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#13",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#14",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#15",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#16",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#17",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#18",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "boolean-algebra#19",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#20",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#21",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  },
+  {
+   "sid": "boolean-algebra#22",
+   "v": "NO-PAGE",
+   "src": "shannon-1938",
+   "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+  }
+ ]
+}

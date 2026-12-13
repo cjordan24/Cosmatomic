@@ -1,0 +1,3237 @@
+[
+ {
+  "slug": "dna-replication",
+  "title": "DNA replication",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-dna-replication",
+    "title": "Talking Glossary: DNA Replication",
+    "url": "https://www.genome.gov/genetics-glossary/DNA-Replication",
+    "usedFor": [
+     "the genome is copied before division by DNA polymerases; takes several hours in a human cell"
+    ]
+   },
+   {
+    "id": "nhgri-gg-double-helix",
+    "title": "Talking Glossary: Double Helix",
+    "url": "https://www.genome.gov/genetics-glossary/Double-Helix",
+    "usedFor": [
+     "two strands with sugar–phosphate backbones; A pairs with T, C with G; each strand is a template for the other; structure discovered in the 1950s"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "dna-replication#1",
+    "field": "summary",
+    "text": "DNA is copied semiconservatively: helicase unzips it and polymerase builds new strands 5′→3′, continuously on one strand and in fragments on the other."
+   },
+   {
+    "sid": "dna-replication#2",
+    "field": "foundational.body",
+    "text": "Before a cell divides it copies all its DNA."
+   },
+   {
+    "sid": "dna-replication#3",
+    "field": "foundational.body",
+    "text": "The double helix is unzipped and each old strand is used as a template (a pattern) to build a new partner strand, following the pairing rule A–T and G–C."
+   },
+   {
+    "sid": "dna-replication#4",
+    "field": "foundational.body",
+    "text": "Each new DNA molecule ends up with one old strand and one new strand, like a zip where each half gets a fresh partner."
+   },
+   {
+    "sid": "dna-replication#5",
+    "field": "intermediate.body",
+    "text": "Replication is semiconservative: each daughter molecule keeps one parental strand."
+   },
+   {
+    "sid": "dna-replication#6",
+    "field": "intermediate.body",
+    "text": "Density-labelling experiments, growing bacteria on heavy nitrogen and then on normal nitrogen, confirmed this."
+   },
+   {
+    "sid": "dna-replication#7",
+    "field": "intermediate.body",
+    "text": "At the replication fork:"
+   },
+   {
+    "sid": "dna-replication#8",
+    "field": "intermediate.steps",
+    "text": "Helicase unwinds the helix (using ATP); single-strand binding proteins stop it re-pairing; topoisomerase relieves overwinding ahead of the fork."
+   },
+   {
+    "sid": "dna-replication#9",
+    "field": "intermediate.steps",
+    "text": "Primase lays down a short RNA primer, giving a free 3′-OH end."
+   },
+   {
+    "sid": "dna-replication#10",
+    "field": "intermediate.steps",
+    "text": "DNA polymerase III adds nucleotides 5′→3′: continuously on the leading strand, in short Okazaki fragments on the lagging strand."
+   },
+   {
+    "sid": "dna-replication#11",
+    "field": "intermediate.steps",
+    "text": "DNA polymerase I replaces RNA primers with DNA; DNA ligase seals the nicks."
+   },
+   {
+    "sid": "dna-replication#12",
+    "field": "advanced.body",
+    "text": "A bacterial chromosome is typically copied from a single origin by two forks moving in opposite directions, so the time needed is roughly the genome length divided by twice the fork speed."
+   },
+   {
+    "sid": "dna-replication#13",
+    "field": "advanced.body",
+    "text": "Copying all the DNA of a human cell takes several hours even though eukaryotic chromosomes use many origins at once."
+   },
+   {
+    "sid": "dna-replication#14",
+    "field": "advanced.body",
+    "text": "Fork speeds are measured by labelling newly made DNA for a set time and measuring the labelled stretches."
+   },
+   {
+    "sid": "dna-replication#15",
+    "field": "analogy.text",
+    "text": "Unzipping a zip and giving each half a new matching half."
+   },
+   {
+    "sid": "dna-replication#16",
+    "field": "analogy.limits",
+    "text": "The two new strands are built in opposite directions and one in pieces; a zip has no such asymmetry."
+   },
+   {
+    "sid": "dna-replication#17",
+    "field": "equations.expr",
+    "text": "Replication time for one origin with two forks: t ≈ L / (2·v)"
+   },
+   {
+    "sid": "dna-replication#18",
+    "field": "equations.validity",
+    "text": "Simplification: one origin, constant fork speed, no pauses; ignores multiple origins (eukaryotes) and overlapping rounds in fast-growing bacteria."
+   },
+   {
+    "sid": "dna-replication#19",
+    "field": "equations.variable",
+    "text": "t = time to replicate the chromosome [s]"
+   },
+   {
+    "sid": "dna-replication#20",
+    "field": "equations.variable",
+    "text": "L = genome length [base pairs]"
+   },
+   {
+    "sid": "dna-replication#21",
+    "field": "equations.variable",
+    "text": "v = speed of one fork [nucleotides s⁻¹]"
+   },
+   {
+    "sid": "dna-replication#22",
+    "field": "misconceptions.claim",
+    "text": "Both new strands are made the same way."
+   },
+   {
+    "sid": "dna-replication#23",
+    "field": "misconceptions.correction",
+    "text": "Polymerase works only 5′→3′, so one strand is made continuously and the other in Okazaki fragments."
+   },
+   {
+    "sid": "dna-replication#24",
+    "field": "misconceptions.claim",
+    "text": "The copy keeps both old strands together and makes an all-new molecule."
+   },
+   {
+    "sid": "dna-replication#25",
+    "field": "misconceptions.correction",
+    "text": "That is the conservative model, ruled out by density-labelling experiments; each daughter has one old and one new strand."
+   }
+  ]
+ },
+ {
+  "slug": "gene-expression-central-dogma",
+  "title": "Gene expression: transcription, translation and the genetic code",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-genetic-code",
+    "title": "Talking Glossary: Genetic Code",
+    "url": "https://www.genome.gov/genetics-glossary/Genetic-Code",
+    "usedFor": [
+     "three-letter codons of A, C, G, T specify amino acids"
+    ]
+   },
+   {
+    "id": "ncbi-genetic-codes",
+    "title": "The Genetic Codes",
+    "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+    "usedFor": [
+     "the Standard Code (transl_table=1) and the Vertebrate Mitochondrial Code (transl_table=2): codons, stops and initiation codons"
+    ]
+   },
+   {
+    "id": "nhgri-glossary",
+    "title": "Talking Glossary of Genomic and Genetic Terms",
+    "url": "https://www.genome.gov/genetics-glossary",
+    "usedFor": [
+     "quoted definitions of amino acids, base pairs, codons, the genetic code, nucleotides, proteins, translation and uracil",
+     "quoted definitions of the cell, nucleus, mitochondria, ribosome, cell membrane, organelle and cytoplasm"
+    ]
+   },
+   {
+    "id": "kimball-bio-transcription",
+    "title": "The Transcription of DNA into RNA (Biology, Kimball §6.2)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/06%3A_Gene_Expression/6.02%3A_The_Transcription_of_DNA_into_RNA",
+    "usedFor": [
+     "RNA polymerase reads the template 3′→5′ and synthesises RNA 5′→3′ from ribonucleoside triphosphates; U inserted opposite A",
+     "transcription factors bind promoter sites, usually on the 5′ side of the gene, and recruit RNA polymerase",
+     "Pol I: 28S/18S/5.8S rRNA precursor; Pol II: protein-coding genes (mRNA) and snRNA; Pol III: 5S rRNA and all tRNAs",
+     "pre-mRNA processing: modified-guanine 5′ cap, poly(A) tail, spliceosomes remove introns and join exons; 92–94 % of human genes give alternatively spliced pre-mRNAs",
+     "non-coding RNAs estimated at about three-quarters of nuclear transcription"
+    ]
+   },
+   {
+    "id": "kimball-bio-translation",
+    "title": "The Translation of RNA into Proteins (Biology, Kimball §6.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/06%3A_Gene_Expression/6.04%3A_The_Translation_of_RNA_into_Proteins",
+    "usedFor": [
+     "aminoacyl-tRNA synthetases (20) attach each amino acid to its tRNA; anticodon pairs antiparallel with codon; wobble at the third position",
+     "small subunit scans from the 5′ end to AUG; initiator tRNA (Met in eukaryotes, fMet in bacteria) in the P site; aminoacyl-tRNA enters the A site with an elongation factor and GTP; stop codons have no tRNA and are recognised by release factors; polysomes"
+    ]
+   },
+   {
+    "id": "kimball-bio-ests",
+    "title": "Expressed Sequence Tags (Biology, Kimball §6.6)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/06%3A_Gene_Expression/6.06%3A_Expressed_Sequence_Tags",
+    "usedFor": [
+     "mRNA from a tissue copied by reverse transcriptase into intron-free cDNA; 200–500 nucleotides at each end sequenced (ESTs) and matched to the genome, showing which genes are expressed"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "gene-expression-central-dogma#1",
+    "field": "summary",
+    "text": "Genetic information flows DNA → RNA → protein; mRNA is read in three-letter codons (64 codons: 61 amino acids, 3 stops)."
+   },
+   {
+    "sid": "gene-expression-central-dogma#2",
+    "field": "foundational.body",
+    "text": "A gene is a stretch of DNA that holds the recipe for a protein."
+   },
+   {
+    "sid": "gene-expression-central-dogma#3",
+    "field": "foundational.body",
+    "text": "The cell does not use the DNA directly: it first makes a working copy in RNA (transcription), then a ribosome reads the copy and strings amino acids together into a protein (translation)."
+   },
+   {
+    "sid": "gene-expression-central-dogma#4",
+    "field": "foundational.body",
+    "text": "The code is read three letters at a time; each three-letter “word” (a codon) means one amino acid or “stop”."
+   },
+   {
+    "sid": "gene-expression-central-dogma#5",
+    "field": "intermediate.body",
+    "text": "There are 64 codons: 61 specify amino acids and 3 are stop codons; AUG is the start codon and also codes for methionine."
+   },
+   {
+    "sid": "gene-expression-central-dogma#6",
+    "field": "intermediate.body",
+    "text": "The code is degenerate (most amino acids have several codons, often differing only in the third base), which softens the effect of many point mutations."
+   },
+   {
+    "sid": "gene-expression-central-dogma#7",
+    "field": "intermediate.body",
+    "text": "The code is nearly universal: almost all species use the same table, with a few minor exceptions catalogued by NCBI."
+   },
+   {
+    "sid": "gene-expression-central-dogma#8",
+    "field": "intermediate.body",
+    "text": "This shared code is strong evidence for a common origin of life."
+   },
+   {
+    "sid": "gene-expression-central-dogma#9",
+    "field": "advanced.body",
+    "text": "Transcription: transcription factors bind promoter sites, usually on the 5′ side of a gene, and recruit RNA polymerase, which reads the template strand 3′→5′ and builds RNA 5′→3′ from ribonucleoside triphosphates, putting U opposite A."
+   },
+   {
+    "sid": "gene-expression-central-dogma#10",
+    "field": "advanced.body",
+    "text": "Eukaryotes use three polymerases: Pol I for the 28S, 18S and 5.8S rRNA precursor, Pol II for protein-coding genes (mRNA) and snRNAs, and Pol III for 5S rRNA and all tRNAs."
+   },
+   {
+    "sid": "gene-expression-central-dogma#11",
+    "field": "advanced.body",
+    "text": "Pre-mRNA gets a modified-guanine cap at its 5′ end and a poly(A) tail, and spliceosomes cut out introns and join exons."
+   },
+   {
+    "sid": "gene-expression-central-dogma#12",
+    "field": "advanced.body",
+    "text": "About 92–94 % of human genes give alternatively spliced pre-mRNAs, so one gene can yield several proteins."
+   },
+   {
+    "sid": "gene-expression-central-dogma#13",
+    "field": "advanced.body",
+    "text": "Translation: each amino acid is attached to its own tRNA by one of 20 aminoacyl-tRNA synthetases, and the tRNA’s three-base anticodon pairs, antiparallel, with an mRNA codon; non-standard “wobble” pairing at the third position lets one tRNA read more than one synonymous codon."
+   },
+   {
+    "sid": "gene-expression-central-dogma#14",
+    "field": "advanced.body",
+    "text": "The small ribosomal subunit scans from the 5′ end to AUG, the initiator tRNA (methionine in eukaryotes, fMet in bacteria) sits in the P site, and each new aminoacyl-tRNA enters the A site with an elongation factor and GTP."
+   },
+   {
+    "sid": "gene-expression-central-dogma#15",
+    "field": "advanced.body",
+    "text": "No tRNA reads a stop codon; release factors recognise it instead."
+   },
+   {
+    "sid": "gene-expression-central-dogma#16",
+    "field": "advanced.body",
+    "text": "Many ribosomes read one mRNA at once, forming a polysome."
+   },
+   {
+    "sid": "gene-expression-central-dogma#17",
+    "field": "advanced.body",
+    "text": "“DNA → RNA → protein” is a simplification: non-coding RNAs such as rRNA, tRNA, microRNAs and long non-coding RNAs are never translated, and are estimated to make up about three-quarters of nuclear transcription."
+   },
+   {
+    "sid": "gene-expression-central-dogma#18",
+    "field": "advanced.body",
+    "text": "Which genes a tissue is expressing can be read from its mRNA: reverse transcriptase copies the mRNA into intron-free complementary DNA (cDNA), and short sequences from its ends, expressed sequence tags (ESTs), are matched to the genome."
+   },
+   {
+    "sid": "gene-expression-central-dogma#19",
+    "field": "misconceptions.claim",
+    "text": "Each gene codes for a trait directly."
+   },
+   {
+    "sid": "gene-expression-central-dogma#20",
+    "field": "misconceptions.correction",
+    "text": "Genes code for RNA and proteins; traits arise from how many gene products interact with each other and the environment."
+   }
+  ]
+ },
+ {
+  "slug": "mendelian-inheritance",
+  "title": "Mendelian inheritance",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-mendelian-inheritance",
+    "title": "Talking Glossary: Mendelian Inheritance",
+    "url": "https://www.genome.gov/genetics-glossary/Mendelian-Inheritance",
+    "usedFor": [
+     "Mendel’s pea experiments; dominant and recessive modes of inheritance"
+    ]
+   },
+   {
+    "id": "kimball-mendel-monohybrid",
+    "title": "Biology (Kimball): 8.1: Mendel’s Monohybrid Crosses",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/08%3A_The_Genetic_Consequences_of_Meiosis/8.01%3A_Mendel's_Monohybrid_Crosses",
+    "usedFor": [
+     "testcross (Rr × rr) “tests” the genotype when RR and Rr look alike; predicted one-half round, one-half wrinkled; Mendel harvested 106 round and 101 wrinkled",
+     "F2: 25% RR, 50% Rr, 25% rr; one-third (193/565) of round F2 seeds bred true, two-thirds (372/565) did not",
+     "individual plants deviated widely from 3:1; as sample size grows, chance deviations are minimised and ratios approach the prediction",
+     "chromosome behaviour in meiosis (2n → n) and fertilisation (n + n → 2n) is the structural basis of Mendel’s rules",
+     "limits: in many allele pairs neither is fully dominant; several gene pairs can affect a phenotype additively; many loci show linkage"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mendelian-inheritance#1",
+    "field": "summary",
+    "text": "Alleles separate into gametes (segregation) and unlinked genes sort independently, giving 3:1 and 9:3:3:1 ratios in classic crosses."
+   },
+   {
+    "sid": "mendelian-inheritance#2",
+    "field": "foundational.body",
+    "text": "You inherit two copies of most genes, one from each parent."
+   },
+   {
+    "sid": "mendelian-inheritance#3",
+    "field": "foundational.body",
+    "text": "Different versions of a gene are called alleles."
+   },
+   {
+    "sid": "mendelian-inheritance#4",
+    "field": "foundational.body",
+    "text": "Sometimes one version (dominant) hides the other (recessive), which only shows if you have two copies."
+   },
+   {
+    "sid": "mendelian-inheritance#5",
+    "field": "foundational.body",
+    "text": "This is how two brown-eyed parents can have a blue-eyed child — a simplified textbook example, since real eye colour involves several genes."
+   },
+   {
+    "sid": "mendelian-inheritance#6",
+    "field": "intermediate.body",
+    "text": "Law of segregation: the two copies of a gene separate into different gametes with equal probability, so a cross of two heterozygotes is predicted to give dominant and recessive phenotypes in a 3:1 ratio (¾ vs ¼)."
+   },
+   {
+    "sid": "mendelian-inheritance#7",
+    "field": "intermediate.body",
+    "text": "Law of independent assortment: genes on different chromosomes sort independently, so for two such genes the predicted ratio is 9:3:3:1 (the product of two 3:1 ratios)."
+   },
+   {
+    "sid": "mendelian-inheritance#8",
+    "field": "intermediate.body",
+    "text": "Law of dominance: in a heterozygote the dominant allele’s trait shows."
+   },
+   {
+    "sid": "mendelian-inheritance#9",
+    "field": "intermediate.body",
+    "text": "Physically, segregation is the separation of homologues in meiosis I, and independent assortment is their random orientation at metaphase I."
+   },
+   {
+    "sid": "mendelian-inheritance#10",
+    "field": "intermediate.body",
+    "text": "Dominance does not always hold (incomplete dominance, codominance)."
+   },
+   {
+    "sid": "mendelian-inheritance#11",
+    "field": "advanced.body",
+    "text": "The structural basis of Mendel’s rules is chromosome behaviour: meiosis halves the chromosome set (2n → n) and fertilisation restores it (n + n → 2n)."
+   },
+   {
+    "sid": "mendelian-inheritance#12",
+    "field": "advanced.body",
+    "text": "Crossing two heterozygotes (Rr × Rr) therefore predicts F2 genotypes of 25% RR, 50% Rr and 25% rr."
+   },
+   {
+    "sid": "mendelian-inheritance#13",
+    "field": "advanced.body",
+    "text": "Mendel tested this by growing round F2 seeds on: about one-third (193 of 565) bred true and two-thirds (372 of 565) did not, as the 1 RR : 2 Rr split among round seeds predicts."
+   },
+   {
+    "sid": "mendelian-inheritance#14",
+    "field": "advanced.body",
+    "text": "A testcross shows the genotype of an individual with the dominant phenotype, because RR and Rr look alike."
+   },
+   {
+    "sid": "mendelian-inheritance#15",
+    "field": "advanced.body",
+    "text": "The individual is crossed with a homozygous recessive (rr)."
+   },
+   {
+    "sid": "mendelian-inheritance#16",
+    "field": "advanced.body",
+    "text": "If it is Rr, half the offspring are predicted to show the recessive trait; Mendel’s testcross gave 106 round and 101 wrinkled peas."
+   },
+   {
+    "sid": "mendelian-inheritance#17",
+    "field": "advanced.body",
+    "text": "Validity limits: the ratios are probabilities."
+   },
+   {
+    "sid": "mendelian-inheritance#18",
+    "field": "advanced.body",
+    "text": "Mendel’s individual plants deviated widely from 3:1, and the observed ratios approach the prediction only as the sample grows."
+   },
+   {
+    "sid": "mendelian-inheritance#19",
+    "field": "advanced.body",
+    "text": "The model also assumes full dominance and one gene per trait."
+   },
+   {
+    "sid": "mendelian-inheritance#20",
+    "field": "advanced.body",
+    "text": "In many allele pairs neither allele is fully dominant, several gene pairs can affect one phenotype additively, and many loci are linked rather than assorting independently."
+   },
+   {
+    "sid": "mendelian-inheritance#21",
+    "field": "equations.expr",
+    "text": "Monohybrid (Rr × Rr) genotype proportions: (½R + ½r) × (½R + ½r) = ¼ RR + ½ Rr + ¼ rr"
+   },
+   {
+    "sid": "mendelian-inheritance#22",
+    "field": "equations.validity",
+    "text": "Expected values for large numbers of offspring; one gene, equal segregation and random fertilisation."
+   },
+   {
+    "sid": "mendelian-inheritance#23",
+    "field": "equations.validity",
+    "text": "With full dominance RR and Rr share a phenotype, giving 3:1."
+   },
+   {
+    "sid": "mendelian-inheritance#24",
+    "field": "equations.variable",
+    "text": "R, r = dominant and recessive alleles, each carried by half of a heterozygote’s gametes"
+   },
+   {
+    "sid": "mendelian-inheritance#25",
+    "field": "equations.variable",
+    "text": "¼ RR, ½ Rr, ¼ rr = expected fractions of offspring with each genotype"
+   },
+   {
+    "sid": "mendelian-inheritance#26",
+    "field": "misconceptions.claim",
+    "text": "Dominant alleles are more common."
+   },
+   {
+    "sid": "mendelian-inheritance#27",
+    "field": "misconceptions.correction",
+    "text": "Dominance describes how alleles show in a heterozygote, not how frequent they are in a population."
+   }
+  ]
+ },
+ {
+  "slug": "genetic-linkage",
+  "title": "Genetic linkage and recombination",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-mendelian-inheritance",
+    "title": "Talking Glossary: Mendelian Inheritance",
+    "url": "https://www.genome.gov/genetics-glossary/Mendelian-Inheritance",
+    "usedFor": [
+     "Mendel’s pea experiments; dominant and recessive modes of inheritance"
+    ]
+   },
+   {
+    "id": "nhgri-gg-linkage",
+    "title": "Talking Glossary: Linkage",
+    "url": "https://www.genome.gov/genetics-glossary/Linkage",
+    "usedFor": [
+     "genes close together on a chromosome are more likely to be inherited together; distance raises recombination"
+    ]
+   },
+   {
+    "id": "nhgri-gg-meiosis",
+    "title": "Talking Glossary: Meiosis",
+    "url": "https://www.genome.gov/genetics-glossary/Meiosis",
+    "usedFor": [
+     "meiosis: one diploid cell divides twice to give four haploid gametes; humans have 46 chromosomes, 23 from each parent"
+    ]
+   },
+   {
+    "id": "nhgri-gg-crossing-over",
+    "title": "Talking Glossary: Crossing Over",
+    "url": "https://www.genome.gov/genetics-glossary/Crossing-Over",
+    "usedFor": [
+     "exchange of DNA between paired homologous chromosomes in meiosis; new allele combinations"
+    ]
+   },
+   {
+    "id": "kimball-linkage-maps",
+    "title": "Biology (Kimball): 8.4: Genetic Linkage and Genetic Maps",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/08%3A_The_Genetic_Consequences_of_Meiosis/8.04%3A_Genetic_linkage_and_Genetic_Maps",
+    "usedFor": [
+     "test cross of the dihybrid with a homozygous recessive strain exposes the genotype of all its gametes; parental vs recombinant gamete classes (corn, c–sh–bz)",
+     "a second crossover restores the parental combination, so recombinant percentage understates the distance in centimorgans as distance grows",
+     "maximum frequency of recombinants is 50%, the same as for independently assorting genes, so distant linked loci cannot be told from unlinked ones by recombinant counts alone"
+    ]
+   },
+   {
+    "id": "kimball-three-point-cross",
+    "title": "Biology (Kimball): 8.5: Gene Mapping with Three-point Crosses",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/08%3A_The_Genetic_Consequences_of_Meiosis/8.05%3A_Gene_Mapping_with_Three-point_Crosses",
+    "usedFor": [
+     "one parent homozygous recessive for all three genes; recombination frequency = recombinant progeny / total (e.g. (28 + 2)/1000 = 3.0% = 3.0 cM for C–Sh)",
+     "double recombinants are the rarest classes and identify the middle locus; counting only two loci missed them (C–Bz 4.6% uncorrected vs 5.0 cM corrected)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "genetic-linkage#1",
+    "field": "summary",
+    "text": "Genes close together on one chromosome tend to be inherited together; crossing over separates them more often the farther apart they are."
+   },
+   {
+    "sid": "genetic-linkage#2",
+    "field": "foundational.body",
+    "text": "Genes that sit near each other on the same chromosome usually travel together into the same egg or sperm, like neighbouring words on the same page of a torn-out book."
+   },
+   {
+    "sid": "genetic-linkage#3",
+    "field": "foundational.body",
+    "text": "Crossing over during meiosis occasionally swaps pieces between partner chromosomes and splits them up."
+   },
+   {
+    "sid": "genetic-linkage#4",
+    "field": "intermediate.body",
+    "text": "Linked genes break Mendel’s law of independent assortment and do not give 9:3:3:1 ratios."
+   },
+   {
+    "sid": "genetic-linkage#5",
+    "field": "intermediate.body",
+    "text": "The farther apart two genes are, the more often crossing over separates them, so the fraction of recombinant offspring increases with distance; this was used to build the first genetic maps."
+   },
+   {
+    "sid": "genetic-linkage#6",
+    "field": "advanced.body",
+    "text": "Linkage is measured with a test cross: the heterozygote is mated with a strain homozygous recessive at every locus studied, so each offspring’s phenotype shows which alleles were in the gamete it got from the heterozygote."
+   },
+   {
+    "sid": "genetic-linkage#7",
+    "field": "advanced.body",
+    "text": "Offspring are sorted into parental classes (the allele combinations the heterozygote inherited) and recombinant classes (new combinations made by crossing over)."
+   },
+   {
+    "sid": "genetic-linkage#8",
+    "field": "advanced.body",
+    "text": "The recombination frequency is the number of recombinant offspring divided by the total, and map distance in centimorgans (cM) is read from it, 1% to 1 cM."
+   },
+   {
+    "sid": "genetic-linkage#9",
+    "field": "advanced.body",
+    "text": "In a three-point cross in corn, 28 single and 2 double recombinants between the loci C and Sh among 1000 offspring gave (28 + 2)/1000 = 3.0%, or 3.0 cM."
+   },
+   {
+    "sid": "genetic-linkage#10",
+    "field": "advanced.body",
+    "text": "In a three-point cross the rarest classes are the double recombinants, and they identify which locus lies in the middle."
+   },
+   {
+    "sid": "genetic-linkage#11",
+    "field": "advanced.body",
+    "text": "Validity limits: a second crossover between two loci restores the parental combination, so the recombinant percentage understates the true distance more as distance grows."
+   },
+   {
+    "sid": "genetic-linkage#12",
+    "field": "advanced.body",
+    "text": "In the corn example, counting C and Bz alone gave 4.6%, against 5.0 cM from adding the two shorter intervals."
+   },
+   {
+    "sid": "genetic-linkage#13",
+    "field": "advanced.body",
+    "text": "Recombinants can never exceed 50%, the same value as for genes that assort independently, so counting recombinants alone cannot tell widely separated linked genes from unlinked ones."
+   },
+   {
+    "sid": "genetic-linkage#14",
+    "field": "equations.expr",
+    "text": "Recombination frequency and map distance: RF = (recombinant offspring ÷ total offspring) × 100%;   d ≈ RF (1% ≈ 1 cM)"
+   },
+   {
+    "sid": "genetic-linkage#15",
+    "field": "equations.validity",
+    "text": "Close loci only: undetected double crossovers make RF underestimate longer distances, and RF cannot exceed 50%."
+   },
+   {
+    "sid": "genetic-linkage#16",
+    "field": "equations.variable",
+    "text": "RF = recombination frequency between two loci [%]"
+   },
+   {
+    "sid": "genetic-linkage#17",
+    "field": "equations.variable",
+    "text": "recombinant offspring = test-cross offspring showing a non-parental allele combination"
+   },
+   {
+    "sid": "genetic-linkage#18",
+    "field": "equations.variable",
+    "text": "total offspring = all test-cross offspring scored"
+   },
+   {
+    "sid": "genetic-linkage#19",
+    "field": "equations.variable",
+    "text": "d = map distance between the loci [cM]"
+   }
+  ]
+ },
+ {
+  "slug": "hardy-weinberg",
+  "title": "Hardy–Weinberg equilibrium",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-hardy-weinberg",
+    "title": "Biology (Kimball): 18.6: The Hardy-Weinberg Equilibrium",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.06%3A_The_Hardy-Weinberg_Equilibrium",
+    "usedFor": [
+     "p + q = 1 and (p+q)² = p² + 2pq + q²; p², q² homozygote and 2pq heterozygote fractions; gene pool = all genes in a population",
+     "hamster example: 80% B / 20% b gametes give 64% BB, 32% Bb, 4% bb, and the next generation’s gametes are again 80% / 20%",
+     "Hardy-Weinberg law: in a randomly breeding population, gene and genotype frequencies stay constant if conditions are met; recessive alleles are not lost however rare",
+     "law named for the two men who first saw the significance of the binomial expansion to population genetics; a population in HW equilibrium shows no change",
+     "the law fails under five conditions: mutation, gene flow, genetic drift, nonrandom mating, natural selection",
+     "W5: by itself, mutation of one allele to another probably plays only a minor role (rates too low); gene flow can introduce new genes or alter frequencies; 1–3% of human genes acquired by introgression from Neanderthals; inbreeding predisposes to homozygosity"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "hardy-weinberg#1",
+    "field": "summary",
+    "text": "With no evolutionary forces acting, allele frequencies stay constant and genotype frequencies are p², 2pq and q² — a null model for evolution."
+   },
+   {
+    "sid": "hardy-weinberg#2",
+    "field": "foundational.body",
+    "text": "A population’s gene pool is all the genes its members carry."
+   },
+   {
+    "sid": "hardy-weinberg#3",
+    "field": "foundational.body",
+    "text": "If mating is random and nothing else pushes on it — no mutation, no gene flow from other populations, no genetic drift and no natural selection — the share of each gene version (allele) stays the same generation after generation."
+   },
+   {
+    "sid": "hardy-weinberg#4",
+    "field": "foundational.body",
+    "text": "This is the Hardy–Weinberg law."
+   },
+   {
+    "sid": "hardy-weinberg#5",
+    "field": "foundational.body",
+    "text": "Evolution is change in the gene pool, so a population in Hardy–Weinberg equilibrium is not evolving."
+   },
+   {
+    "sid": "hardy-weinberg#6",
+    "field": "foundational.body",
+    "text": "Looking at how the law fails shows which forces cause evolution."
+   },
+   {
+    "sid": "hardy-weinberg#7",
+    "field": "intermediate.body",
+    "text": "For one gene with alleles A (frequency p) and a (frequency q), p + q = 1, and after one round of random mating the genotype frequencies are AA = p², Aa = 2pq, aa = q²."
+   },
+   {
+    "sid": "hardy-weinberg#8",
+    "field": "intermediate.body",
+    "text": "Example: if 80% of a hamster population’s gametes carry B (black coat) and 20% carry b (gray), random mating gives 64% BB, 32% Bb and 4% bb."
+   },
+   {
+    "sid": "hardy-weinberg#9",
+    "field": "intermediate.body",
+    "text": "Those hamsters again make 80% B and 20% b gametes, so the starting situation repeats exactly."
+   },
+   {
+    "sid": "hardy-weinberg#10",
+    "field": "intermediate.body",
+    "text": "The law fails in five situations: mutation, gene flow, genetic drift, nonrandom mating and natural selection."
+   },
+   {
+    "sid": "hardy-weinberg#11",
+    "field": "intermediate.body",
+    "text": "Each is a way the gene pool can change."
+   },
+   {
+    "sid": "hardy-weinberg#12",
+    "field": "advanced.body",
+    "text": "The algebra also works backwards."
+   },
+   {
+    "sid": "hardy-weinberg#13",
+    "field": "advanced.body",
+    "text": "When B is fully dominant, BB and Bb look alike, so the allele frequencies come from the recessive phenotype: 4% gray hamsters means q² = 0.04, so q = 0.2 and p = 0.8, and 2pq = 0.32 of the population are hidden heterozygous carriers."
+   },
+   {
+    "sid": "hardy-weinberg#14",
+    "field": "advanced.body",
+    "text": "Because heterozygotes keep passing on the recessive allele, a recessive allele is not lost from the population however rare it is."
+   },
+   {
+    "sid": "hardy-weinberg#15",
+    "field": "advanced.body",
+    "text": "Under Hardy–Weinberg conditions the population keeps a reservoir of variation, including genes with no present selective value, that selection can act on if conditions change."
+   },
+   {
+    "sid": "hardy-weinberg#16",
+    "field": "equations.expr",
+    "text": "Allele frequencies (two alleles): p + q = 1"
+   },
+   {
+    "sid": "hardy-weinberg#17",
+    "field": "equations.variable",
+    "text": "p = frequency of allele A"
+   },
+   {
+    "sid": "hardy-weinberg#18",
+    "field": "equations.variable",
+    "text": "q = frequency of allele a"
+   },
+   {
+    "sid": "hardy-weinberg#19",
+    "field": "equations.expr",
+    "text": "Hardy–Weinberg genotype frequencies: (p + q)² = p² + 2pq + q² = 1"
+   },
+   {
+    "sid": "hardy-weinberg#20",
+    "field": "equations.validity",
+    "text": "Random mating with no mutation, gene flow, genetic drift or natural selection; one gene with two alleles."
+   },
+   {
+    "sid": "hardy-weinberg#21",
+    "field": "equations.variable",
+    "text": "p² = frequency of AA homozygotes"
+   },
+   {
+    "sid": "hardy-weinberg#22",
+    "field": "equations.variable",
+    "text": "2pq = frequency of Aa heterozygotes"
+   },
+   {
+    "sid": "hardy-weinberg#23",
+    "field": "equations.variable",
+    "text": "q² = frequency of aa homozygotes"
+   },
+   {
+    "sid": "hardy-weinberg#24",
+    "field": "misconceptions.claim",
+    "text": "A rare recessive allele will gradually disappear from a population."
+   },
+   {
+    "sid": "hardy-weinberg#25",
+    "field": "misconceptions.correction",
+    "text": "Under Hardy–Weinberg conditions it does not: heterozygous carriers pass it on, so its frequency stays the same each generation."
+   }
+  ]
+ },
+ {
+  "slug": "genetic-drift",
+  "title": "Genetic drift, bottlenecks and founder effects",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-genetic-drift",
+    "title": "Talking Glossary: Genetic Drift",
+    "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+    "usedFor": [
+     "random fluctuations in allele frequency; strongest in small, isolated populations; can eliminate or fix alleles"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "genetic-drift#1",
+    "field": "summary",
+    "text": "Chance alone changes allele frequencies, strongly in small populations; bottlenecks and founder events are dramatic cases."
+   },
+   {
+    "sid": "genetic-drift#2",
+    "field": "foundational.body",
+    "text": "Genetic drift is change in a population’s genes caused purely by luck — who happens to survive and reproduce — not by any advantage."
+   },
+   {
+    "sid": "genetic-drift#3",
+    "field": "foundational.body",
+    "text": "Picture drawing 10 marbles from a bag that is half red and half blue: you might easily get 7 red."
+   },
+   {
+    "sid": "genetic-drift#4",
+    "field": "foundational.body",
+    "text": "In a small population, such accidents can wipe an allele out entirely."
+   },
+   {
+    "sid": "genetic-drift#5",
+    "field": "intermediate.body",
+    "text": "Drift is stronger in smaller populations."
+   },
+   {
+    "sid": "genetic-drift#6",
+    "field": "intermediate.body",
+    "text": "In a bottleneck, a catastrophe leaves a few survivors whose genes become the whole population’s gene pool."
+   },
+   {
+    "sid": "genetic-drift#7",
+    "field": "intermediate.body",
+    "text": "In a founder effect, a small group starting a new population carries only part of the original variation."
+   },
+   {
+    "sid": "genetic-drift#8",
+    "field": "intermediate.body",
+    "text": "Both can make an otherwise rare allele common in the new population."
+   },
+   {
+    "sid": "genetic-drift#9",
+    "field": "advanced.body",
+    "text": "In the idealised Wright–Fisher model, each generation’s 2N gene copies are a random binomial sample of the last."
+   },
+   {
+    "sid": "genetic-drift#10",
+    "field": "advanced.body",
+    "text": "Expected heterozygosity then decays as Hₜ = H₀(1 − 1/(2N))ᵗ, and a neutral allele eventually fixes with probability equal to its current frequency."
+   },
+   {
+    "sid": "genetic-drift#11",
+    "field": "advanced.body",
+    "text": "Real populations are summarised by an effective size Nₑ that is usually smaller than the census size."
+   },
+   {
+    "sid": "genetic-drift#12",
+    "field": "equations.expr",
+    "text": "Loss of heterozygosity under drift (Wright–Fisher): Hₜ = H₀ · (1 − 1/(2N))ᵗ"
+   },
+   {
+    "sid": "genetic-drift#13",
+    "field": "equations.validity",
+    "text": "Idealised: constant N, non-overlapping generations, random mating, no selection, mutation or migration."
+   },
+   {
+    "sid": "genetic-drift#14",
+    "field": "equations.variable",
+    "text": "Hₜ = expected heterozygosity after t generations"
+   },
+   {
+    "sid": "genetic-drift#15",
+    "field": "equations.variable",
+    "text": "H₀ = initial heterozygosity"
+   },
+   {
+    "sid": "genetic-drift#16",
+    "field": "equations.variable",
+    "text": "N = effective number of diploid individuals"
+   },
+   {
+    "sid": "genetic-drift#17",
+    "field": "equations.variable",
+    "text": "t = number of generations"
+   },
+   {
+    "sid": "genetic-drift#18",
+    "field": "misconceptions.claim",
+    "text": "Evolution always makes organisms better adapted."
+   },
+   {
+    "sid": "genetic-drift#19",
+    "field": "misconceptions.correction",
+    "text": "Drift changes allele frequencies at random and can remove beneficial alleles, especially in small populations."
+   }
+  ]
+ },
+ {
+  "slug": "sources-of-genetic-variation",
+  "title": "Mutation, gene flow and nonrandom mating",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-genetic-drift",
+    "title": "Talking Glossary: Genetic Drift",
+    "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+    "usedFor": [
+     "random fluctuations in allele frequency; strongest in small, isolated populations; can eliminate or fix alleles"
+    ]
+   },
+   {
+    "id": "nhgri-gg-mutation",
+    "title": "Talking Glossary: Mutation",
+    "url": "https://www.genome.gov/genetics-glossary/Mutation",
+    "usedFor": [
+     "mutation = change in DNA sequence; causes; germline mutations heritable, somatic not"
+    ]
+   },
+   {
+    "id": "nhgri-gg-evolution",
+    "title": "Talking Glossary: Evolution",
+    "url": "https://www.genome.gov/genetics-glossary/Evolution",
+    "usedFor": [
+     "evolution as change over time from genomic variation; better-suited individuals leave more offspring"
+    ]
+   },
+   {
+    "id": "kimball-mutation-evolution",
+    "title": "Biology (Kimball): 18.5: Mutation and Evolution",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.05%3A_Mutation_and_Evolution",
+    "usedFor": [
+     "mutation is the only way new alleles and new regulatory regions are created; most observed mutations are harmful or at best neutral (e.g. silent)"
+    ]
+   },
+   {
+    "id": "kimball-mutation-causes",
+    "title": "Biology (Kimball): 10.1: Mutations — Causes and Significance",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/10%3A_Mutation/10.01%3A_Mutations_-_Causes_and_Significance",
+    "usedFor": [
+     "point mutations (missense, nonsense, silent), indels/frameshifts, translocations; most replication errors are repaired, a mutation is a failure of repair",
+     "somatic mutations disappear with the individual; germline mutations are in every cell descended from the zygote",
+     "about 70 new mutations in each child, from comparing complete genome sequences of two children and their parents; C. elegans 2.1 × 10⁻⁸ per base pair per generation from 198 sequenced lines"
+    ]
+   },
+   {
+    "id": "kimball-hardy-weinberg",
+    "title": "Biology (Kimball): 18.6: The Hardy-Weinberg Equilibrium",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.06%3A_The_Hardy-Weinberg_Equilibrium",
+    "usedFor": [
+     "p + q = 1 and (p+q)² = p² + 2pq + q²; p², q² homozygote and 2pq heterozygote fractions; gene pool = all genes in a population",
+     "hamster example: 80% B / 20% b gametes give 64% BB, 32% Bb, 4% bb, and the next generation’s gametes are again 80% / 20%",
+     "Hardy-Weinberg law: in a randomly breeding population, gene and genotype frequencies stay constant if conditions are met; recessive alleles are not lost however rare",
+     "law named for the two men who first saw the significance of the binomial expansion to population genetics; a population in HW equilibrium shows no change",
+     "the law fails under five conditions: mutation, gene flow, genetic drift, nonrandom mating, natural selection",
+     "W5: by itself, mutation of one allele to another probably plays only a minor role (rates too low); gene flow can introduce new genes or alter frequencies; 1–3% of human genes acquired by introgression from Neanderthals; inbreeding predisposes to homozygosity"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "sources-of-genetic-variation#1",
+    "field": "summary",
+    "text": "Mutation creates new alleles, gene flow moves them between populations, and nonrandom mating changes genotype proportions."
+   },
+   {
+    "sid": "sources-of-genetic-variation#2",
+    "field": "foundational.body",
+    "text": "Evolution needs variety to work on."
+   },
+   {
+    "sid": "sources-of-genetic-variation#3",
+    "field": "foundational.body",
+    "text": "Mutations — changes in DNA — create brand-new versions of genes."
+   },
+   {
+    "sid": "sources-of-genetic-variation#4",
+    "field": "foundational.body",
+    "text": "Gene flow, when individuals or their pollen move between populations, carries gene versions from one place to another."
+   },
+   {
+    "sid": "sources-of-genetic-variation#5",
+    "field": "foundational.body",
+    "text": "Who mates with whom also matters: peahens, for instance, may prefer peacocks with bigger, brighter tails."
+   },
+   {
+    "sid": "sources-of-genetic-variation#6",
+    "field": "intermediate.body",
+    "text": "New mutations are the most common source of novel genotypic and phenotypic variation; harmful ones are usually removed by selection and beneficial ones can spread."
+   },
+   {
+    "sid": "sources-of-genetic-variation#7",
+    "field": "intermediate.body",
+    "text": "Gene flow (migration of individuals or gametes) makes populations more similar to each other."
+   },
+   {
+    "sid": "sources-of-genetic-variation#8",
+    "field": "intermediate.body",
+    "text": "Nonrandom mating — mate choice, assortative mating (preferring similar partners) or geographic separation — alters genotype frequencies away from Hardy–Weinberg proportions."
+   },
+   {
+    "sid": "sources-of-genetic-variation#9",
+    "field": "intermediate.body",
+    "text": "In sexual organisms, meiosis (crossing over and independent assortment) and fertilisation reshuffle existing alleles into new combinations each generation."
+   },
+   {
+    "sid": "sources-of-genetic-variation#10",
+    "field": "advanced.body",
+    "text": "Mutation is the only way new alleles and new regulatory regions are created."
+   },
+   {
+    "sid": "sources-of-genetic-variation#11",
+    "field": "advanced.body",
+    "text": "Most copying errors are repaired, so a mutation is in effect a failure of DNA repair."
+   },
+   {
+    "sid": "sources-of-genetic-variation#12",
+    "field": "advanced.body",
+    "text": "Single-base substitutions can be missense (one amino acid changed), nonsense (a STOP codon created) or silent (no change in the product); small insertions or deletions can shift the reading frame, and translocations move chromosome pieces."
+   },
+   {
+    "sid": "sources-of-genetic-variation#13",
+    "field": "advanced.body",
+    "text": "Most mutations that are observed are harmful or, at best, neutral."
+   },
+   {
+    "sid": "sources-of-genetic-variation#14",
+    "field": "advanced.body",
+    "text": "Only germline mutations reach the next generation; a somatic mutation disappears with the individual."
+   },
+   {
+    "sid": "sources-of-genetic-variation#15",
+    "field": "advanced.body",
+    "text": "Mutation rates are measured by sequencing."
+   },
+   {
+    "sid": "sources-of-genetic-variation#16",
+    "field": "advanced.body",
+    "text": "Comparing the complete genome sequences of two children and their parents gave about 70 new mutations in each child."
+   },
+   {
+    "sid": "sources-of-genetic-variation#17",
+    "field": "advanced.body",
+    "text": "Sequencing 198 laboratory lines of the nematode C. elegans gave 2.1 × 10⁻⁸ mutations per base pair per generation."
+   },
+   {
+    "sid": "sources-of-genetic-variation#18",
+    "field": "advanced.body",
+    "text": "Because such rates are low, recurrent mutation of one allele into another probably plays only a minor role in evolution by itself; its importance lies in supplying the new alleles."
+   },
+   {
+    "sid": "sources-of-genetic-variation#19",
+    "field": "advanced.body",
+    "text": "Gene flow, by immigrants from an adjacent population, can introduce new alleles or shift existing frequencies, and it increases the variability of the gene pool; comparison of human and Neanderthal genomes suggests that 1–3% of our genes were acquired this way."
+   },
+   {
+    "sid": "sources-of-genetic-variation#20",
+    "field": "advanced.body",
+    "text": "Nonrandom mating acts on genotypes: inbreeding predisposes to homozygosity, which exposes recessive alleles to selection."
+   },
+   {
+    "sid": "sources-of-genetic-variation#21",
+    "field": "misconceptions.claim",
+    "text": "Organisms mutate in order to adapt to their environment."
+   },
+   {
+    "sid": "sources-of-genetic-variation#22",
+    "field": "misconceptions.correction",
+    "text": "Mutations arise without regard to need; selection then acts on the variation that already exists."
+   }
+  ]
+ },
+ {
+  "slug": "natural-selection",
+  "title": "Evolution by natural selection",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-evolution",
+    "title": "Talking Glossary: Evolution",
+    "url": "https://www.genome.gov/genetics-glossary/Evolution",
+    "usedFor": [
+     "evolution as change over time from genomic variation; better-suited individuals leave more offspring"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "natural-selection#1",
+    "field": "summary",
+    "text": "Heritable variation plus overproduction and differential survival make advantageous traits more common over generations."
+   },
+   {
+    "sid": "natural-selection#2",
+    "field": "foundational.body",
+    "text": "In every generation more young are born than can survive."
+   },
+   {
+    "sid": "natural-selection#3",
+    "field": "foundational.body",
+    "text": "They vary, and much of that variation is inherited."
+   },
+   {
+    "sid": "natural-selection#4",
+    "field": "foundational.body",
+    "text": "Individuals with traits that help them survive and reproduce leave more offspring, so those traits become more common over many generations."
+   },
+   {
+    "sid": "natural-selection#5",
+    "field": "foundational.body",
+    "text": "Bacteria becoming resistant to an antibiotic is a fast, everyday example: the few that happen to resist survive the treatment and multiply."
+   },
+   {
+    "sid": "natural-selection#6",
+    "field": "intermediate.body",
+    "text": "Natural selection, the mechanism proposed by Darwin and Wallace, rests on: variation among individuals; inheritance of that variation; overproduction, so resources are limited and individuals compete; and differential survival and reproduction."
+   },
+   {
+    "sid": "natural-selection#7",
+    "field": "intermediate.body",
+    "text": "Darwin called the outcome descent with modification."
+   },
+   {
+    "sid": "natural-selection#8",
+    "field": "intermediate.body",
+    "text": "Populations evolve, not individuals."
+   },
+   {
+    "sid": "natural-selection#9",
+    "field": "intermediate.body",
+    "text": "Selection acts on phenotypes but changes allele frequencies, and it can only work on variation already present."
+   },
+   {
+    "sid": "natural-selection#10",
+    "field": "advanced.body",
+    "text": "One-locus viability selection: with relative fitnesses w_AA, w_Aa, w_aa and random mating, the next-generation allele frequency is p′ = (p²w_AA + pq·w_Aa)/w̄, where w̄ = p²w_AA + 2pq·w_Aa + q²w_aa."
+   },
+   {
+    "sid": "natural-selection#11",
+    "field": "advanced.body",
+    "text": "A rare recessive advantageous allele spreads slowly at first because it is mostly hidden in heterozygotes."
+   },
+   {
+    "sid": "natural-selection#12",
+    "field": "advanced.body",
+    "text": "Selection is measured by tracking allele or trait frequencies over generations, or by comparing survival and reproduction among genotypes."
+   },
+   {
+    "sid": "natural-selection#13",
+    "field": "analogy.text",
+    "text": "Like a sieve that, generation after generation, lets through more of the variants that fit the current environment."
+   },
+   {
+    "sid": "natural-selection#14",
+    "field": "analogy.limits",
+    "text": "A sieve is passive and fixed; environments change, the “holes” depend on other organisms, and selection works on reproduction, not just survival."
+   },
+   {
+    "sid": "natural-selection#15",
+    "field": "equations.expr",
+    "text": "One-locus viability selection: p′ = (p²·w_AA + p·q·w_Aa) / w̄,   w̄ = p²·w_AA + 2pq·w_Aa + q²·w_aa"
+   },
+   {
+    "sid": "natural-selection#16",
+    "field": "equations.validity",
+    "text": "Infinite population (no drift), random mating, constant fitnesses, discrete generations, no mutation or migration."
+   },
+   {
+    "sid": "natural-selection#17",
+    "field": "equations.variable",
+    "text": "p, q = frequencies of alleles A and a (p + q = 1)"
+   },
+   {
+    "sid": "natural-selection#18",
+    "field": "equations.variable",
+    "text": "p′ = frequency of A in the next generation"
+   },
+   {
+    "sid": "natural-selection#19",
+    "field": "equations.variable",
+    "text": "w_AA, w_Aa, w_aa = relative fitnesses of the three genotypes"
+   },
+   {
+    "sid": "natural-selection#20",
+    "field": "equations.variable",
+    "text": "w̄ = mean fitness of the population"
+   },
+   {
+    "sid": "natural-selection#21",
+    "field": "misconceptions.claim",
+    "text": "Individuals evolve during their lifetimes."
+   },
+   {
+    "sid": "natural-selection#22",
+    "field": "misconceptions.correction",
+    "text": "Individuals develop and change, but evolution is a change in a population across generations."
+   },
+   {
+    "sid": "natural-selection#23",
+    "field": "misconceptions.claim",
+    "text": "Organisms evolve on purpose, to meet a need."
+   },
+   {
+    "sid": "natural-selection#24",
+    "field": "misconceptions.correction",
+    "text": "Evolution is not goal-directed; selection sorts variation that already exists."
+   },
+   {
+    "sid": "natural-selection#25",
+    "field": "misconceptions.claim",
+    "text": "Evolution is “just a theory”."
+   },
+   {
+    "sid": "natural-selection#26",
+    "field": "misconceptions.correction",
+    "text": "In science a theory is a well-tested body of explanation supported by many lines of evidence."
+   }
+  ]
+ },
+ {
+  "slug": "evidence-for-evolution",
+  "title": "Evidence for evolution",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-evolution",
+    "title": "Talking Glossary: Evolution",
+    "url": "https://www.genome.gov/genetics-glossary/Evolution",
+    "usedFor": [
+     "evolution as change over time from genomic variation; better-suited individuals leave more offspring"
+    ]
+   },
+   {
+    "id": "ncbi-genetic-codes",
+    "title": "The Genetic Codes",
+    "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+    "usedFor": [
+     "the Standard Code (transl_table=1) and the Vertebrate Mitochondrial Code (transl_table=2): codons, stops and initiation codons"
+    ]
+   },
+   {
+    "id": "nps-radiometric-age-dating",
+    "title": "Radiometric Age Dating",
+    "url": "https://www.nps.gov/subjects/geology/radiometric-age-dating.htm",
+    "usedFor": [
+     "half-life = time for one-half of the original radioactive isotope to decay; decay occurs at a fixed rate",
+     "U-238→Pb-206 (4.5 billion yr) and U-235→Pb-207 (704 million yr) in zircon; K-40→Ar-40 (1.25 billion yr) in whole crushed volcanic rock incl. lava flows and ash; C-14→N-14 (5,730 yr) in previously living things, effective range 100–50,000 years"
+    ]
+   },
+   {
+    "id": "nps-old-dog-in-the-sand-2022",
+    "title": "The Curious Case of the Old Dog in the Sand",
+    "url": "https://www.nps.gov/articles/000/the-curious-case-of-the-old-dog-in-the-sand.htm",
+    "usedFor": [
+     "fossils are often in rock types that cannot be dated directly; radiocarbon unusable because fossilisation replaces organic matter and C-14 is gone after 50,000 years",
+     "volcanic ash dated by argon-40/argon-39; fossils dated as younger (above) or older (below) a dated ash bed; canid jaw between bed G ash (3.84 million yr) and bed F (at least 3.9 million yr)"
+    ]
+   },
+   {
+    "id": "kimball-evolution-adaptation",
+    "title": "Biology (Kimball): 18.1: Evolution and Adaptation",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.01%3A_Evolution_and_Adaptation",
+    "usedFor": [
+     "Grants’ Daphne Major study (from 1973): 1976–77 drought, Geospiza fortis fell from 1400 to 200; survivors had larger beaks; offspring beak depth up 4–5%",
+     "peppered moth: black form found near Manchester in 1849 reached 90% of the population there within a century"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "evidence-for-evolution#1",
+    "field": "summary",
+    "text": "Fossils, shared anatomy and embryology, the geography of species and DNA similarity all point to common descent."
+   },
+   {
+    "sid": "evidence-for-evolution#2",
+    "field": "foundational.body",
+    "text": "Many independent kinds of evidence show that living things share ancestors."
+   },
+   {
+    "sid": "evidence-for-evolution#3",
+    "field": "foundational.body",
+    "text": "Fossils record change over millions of years."
+   },
+   {
+    "sid": "evidence-for-evolution#4",
+    "field": "foundational.body",
+    "text": "The same set of bones shapes a human arm and a whale flipper."
+   },
+   {
+    "sid": "evidence-for-evolution#5",
+    "field": "foundational.body",
+    "text": "Islands have species found nowhere else."
+   },
+   {
+    "sid": "evidence-for-evolution#6",
+    "field": "foundational.body",
+    "text": "And related species have similar DNA."
+   },
+   {
+    "sid": "evidence-for-evolution#7",
+    "field": "intermediate.body",
+    "text": "Fossils show how organisms have changed through time."
+   },
+   {
+    "sid": "evidence-for-evolution#8",
+    "field": "intermediate.body",
+    "text": "Homologous structures (same underlying structure, different use) and vestigial structures point to shared ancestry, as do early embryonic features shared by related groups."
+   },
+   {
+    "sid": "evidence-for-evolution#9",
+    "field": "intermediate.body",
+    "text": "Biogeography — the distribution of species, shaped also by plate movements — matches descent and dispersal; isolated islands often host unique species."
+   },
+   {
+    "sid": "evidence-for-evolution#10",
+    "field": "intermediate.body",
+    "text": "Molecular evidence: the near-universal genetic code and graded DNA similarity among groups."
+   },
+   {
+    "sid": "evidence-for-evolution#11",
+    "field": "advanced.body",
+    "text": "Fossil ages come from radiometric dating."
+   },
+   {
+    "sid": "evidence-for-evolution#12",
+    "field": "advanced.body",
+    "text": "A radioactive isotope decays to its product at a fixed rate, described by its half-life: the time for one-half of the original atoms to decay."
+   },
+   {
+    "sid": "evidence-for-evolution#13",
+    "field": "advanced.body",
+    "text": "Each isotope system suits different materials and time spans."
+   },
+   {
+    "sid": "evidence-for-evolution#14",
+    "field": "advanced.body",
+    "text": "Uranium-238 → lead-206 (half-life 4.5 billion years) dates zircon crystals; potassium-40 → argon-40 (1.25 billion years) dates volcanic rock, including lava flows and ash; carbon-14 → nitrogen-14 (5,730 years) dates previously living material, but only over about 100 to 50,000 years."
+   },
+   {
+    "sid": "evidence-for-evolution#15",
+    "field": "advanced.body",
+    "text": "Validity limits: fossils are often found in rock types that cannot be dated directly, and fossilisation replaces the original organic matter with minerals, so most fossils are dated by bracketing."
+   },
+   {
+    "sid": "evidence-for-evolution#16",
+    "field": "advanced.body",
+    "text": "Volcanic ash beds are dated (for example by the argon-40/argon-39 method), and a fossil found above a dated bed is younger and one below it is older."
+   },
+   {
+    "sid": "evidence-for-evolution#17",
+    "field": "advanced.body",
+    "text": "At Hagerman Fossil Beds National Monument, a fossil dog jaw lies below an ash bed dated to 3.84 million years and above a bed put at at least 3.9 million years, so its age is a range, not a single date."
+   },
+   {
+    "sid": "evidence-for-evolution#18",
+    "field": "advanced.body",
+    "text": "Evolution can also be measured directly in living populations."
+   },
+   {
+    "sid": "evidence-for-evolution#19",
+    "field": "advanced.body",
+    "text": "On Daphne Major in the Galápagos, a 1976–77 drought cut a population of the finch Geospiza fortis from 1400 to 200; survivors had larger beaks, and their offspring’s average beak depth was 4–5% greater than before."
+   },
+   {
+    "sid": "evidence-for-evolution#20",
+    "field": "advanced.body",
+    "text": "Near Manchester, a black form of the peppered moth first found in 1849 made up 90% of the local population within a century."
+   }
+  ]
+ },
+ {
+  "slug": "speciation",
+  "title": "Speciation",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-speciation",
+    "title": "Biology (Kimball): 18.2: Speciation",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.02%3A_Speciation",
+    "usedFor": [
+     "Ernst Mayr’s species definition (interbreeding populations); horse × donkey gives a sterile mule",
+     "allopatric speciation: geographic isolation lets selection or drift produce distinct gene pools; Darwin’s finches (13, perhaps 17, species from one ancestor)",
+     "reunion test: subspecies that meet again and fail to interbreed have become species",
+     "prezygotic isolating mechanisms (mate choice, habitat, flowering time, structure) and postzygotic ones (hybrid inviability or sterility)",
+     "hybridization followed by chromosome doubling (polyploidy) a frequent mechanism of speciation in angiosperms",
+     "adaptive radiation = formation of diverse species from one ancestral species",
+     "sympatric speciation (some biologists doubt it occurs); three-spined sticklebacks; clines and ring species (parapatric speciation)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "speciation#1",
+    "field": "summary",
+    "text": "New species form when populations become reproductively isolated — usually after geographic separation (allopatric), sometimes without it (sympatric)."
+   },
+   {
+    "sid": "speciation#2",
+    "field": "foundational.body",
+    "text": "A species is, roughly, a group of populations whose members do or could interbreed, and that do not interbreed with other such groups when they have the chance."
+   },
+   {
+    "sid": "speciation#3",
+    "field": "foundational.body",
+    "text": "A horse and a donkey can mate, but their offspring, the mule, is sterile."
+   },
+   {
+    "sid": "speciation#4",
+    "field": "foundational.body",
+    "text": "New species usually form when part of a population is cut off, for example on a separate island."
+   },
+   {
+    "sid": "speciation#5",
+    "field": "foundational.body",
+    "text": "Each part changes in its own way."
+   },
+   {
+    "sid": "speciation#6",
+    "field": "foundational.body",
+    "text": "If they later meet again and no longer interbreed, they have become separate species."
+   },
+   {
+    "sid": "speciation#7",
+    "field": "intermediate.body",
+    "text": "Allopatric speciation: geographic isolation of subpopulations lets natural selection, genetic drift and founder effects build distinct gene pools."
+   },
+   {
+    "sid": "speciation#8",
+    "field": "intermediate.body",
+    "text": "Darwin’s finches are the classic case: one ancestral species reaching the Galápagos gave rise to at least 13 species."
+   },
+   {
+    "sid": "speciation#9",
+    "field": "intermediate.body",
+    "text": "Sympatric speciation happens without geographic separation; some biologists doubt it occurs, but three-spined sticklebacks in British Columbian lakes are best explained by it."
+   },
+   {
+    "sid": "speciation#10",
+    "field": "intermediate.body",
+    "text": "Isolating mechanisms may be prezygotic, acting before fertilization (mate choice, different habitats, different flowering times, differences in the sex organs, sperm failing to reach or fuse with the egg), or postzygotic, acting after it (hybrids less viable or less fertile, as with the mule)."
+   },
+   {
+    "sid": "speciation#11",
+    "field": "intermediate.body",
+    "text": "Adaptive radiation is the formation of many diverse species from a single ancestral one."
+   },
+   {
+    "sid": "speciation#12",
+    "field": "advanced.body",
+    "text": "In flowering plants, hybridization followed by a doubling of the chromosome number (polyploidy) has often produced new species: the polyploids are fertile with each other but cannot breed with either parent."
+   },
+   {
+    "sid": "speciation#13",
+    "field": "advanced.body",
+    "text": "Hybrids can also become new species without polyploidy, as in three sunflower species descended from ancient crosses of Helianthus annuus and H. petiolaris."
+   },
+   {
+    "sid": "speciation#14",
+    "field": "advanced.body",
+    "text": "When separated species meet again, natural selection can make their isolating mechanisms stricter, because individuals that avoid producing less-fit hybrids are favoured."
+   },
+   {
+    "sid": "speciation#15",
+    "field": "advanced.body",
+    "text": "This is called reinforcement."
+   },
+   {
+    "sid": "speciation#16",
+    "field": "advanced.body",
+    "text": "Speciation can also happen along a cline, a gradual change across a large range."
+   },
+   {
+    "sid": "speciation#17",
+    "field": "advanced.body",
+    "text": "If the range bends round so that its two ends meet and cannot interbreed, they form a ring species (parapatric speciation), as proposed for the Ensatina salamanders of California."
+   },
+   {
+    "sid": "speciation#18",
+    "field": "misconceptions.claim",
+    "text": "Animals that look alike are the same species."
+   },
+   {
+    "sid": "speciation#19",
+    "field": "misconceptions.correction",
+    "text": "What matters is whether they interbreed."
+   },
+   {
+    "sid": "speciation#20",
+    "field": "misconceptions.correction",
+    "text": "The medium and large tree finches would be counted as subspecies of one species, but on Floreana Island they live together and keep separate, so they are two species."
+   },
+   {
+    "sid": "speciation#21",
+    "field": "openQuestions",
+    "text": "Some biologists think that forming new species always requires geographic isolation, and some doubt that sympatric speciation ever occurs; indirect evidence such as the stickleback lakes suggests it can."
+   }
+  ]
+ },
+ {
+  "slug": "exponential-population-growth",
+  "title": "Exponential population growth",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-human-population",
+    "title": "Biology (Kimball): 17.3A: The Human Population",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.03%3A_The_Growth_of_Populations/17.3A%3A_The_Human_Population",
+    "usedFor": [
+     "r = birth rate − death rate; dN/dt = rN with solution N = N₀e^(rt)",
+     "growth as “compound interest”: as long as r is positive, the plot of population against time is an exponential curve",
+     "doubling time t = 0.69 / r (ln 2 ≈ 0.69); Sri Lanka, r = 1.2% per year, doubling time 57.5 years assuming constant r"
+    ]
+   },
+   {
+    "id": "chasnov-malthusian-growth",
+    "title": "Mathematical Biology (Chasnov): 1.1: The Malthusian Growth Model",
+    "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.01%3A_The_Malthusian_Growth_Model",
+    "usedFor": [
+     "dN/dt = (b − d)N with r = b − d; solution N(t) = N₀e^(rt); same law as continuously compounded interest"
+    ]
+   },
+   {
+    "id": "chasnov-logistic-equation",
+    "title": "Mathematical Biology (Chasnov): 1.2: The Logistic Equation",
+    "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.02%3A_The_Logistic_Equation",
+    "usedFor": [
+     "exponential growth unrealistic over long times; carrying capacity K; dN/dt = rN(1 − N/K)",
+     "fixed points N = 0 (unstable) and N = K (stable); solution N(t) = N₀ / (N₀/K + (1 − N₀/K)e^(−rt)); S-shaped curve"
+    ]
+   },
+   {
+    "id": "kimball-population-growth",
+    "title": "Biology (Kimball): 17.3B: Principles of Population Growth",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.03%3A_The_Growth_of_Populations/17.3B%3A_Principles_of_Population_Growth",
+    "usedFor": [
+     "density-independent checks (drought, freezes, floods, fires) vs density-dependent checks (competition, migration, predation, parasitism)",
+     "Gause’s Paramecium experiment: each species alone grew exponentially then levelled off; together P. caudatum declined to extinction; niche; character displacement",
+     "Crombie’s flour beetles: Tribolium predation drove Oryzaephilus extinct unless glass-tube refuges were present",
+     "Hudson Bay hare and lynx 10-year cycles (1850–1910): lynx numbers closely dependent on hares; causes of the hare cycle still debated, predation probably only one factor",
+     "lemming cycles in Greenland (4-year): stoat population follows lemmings with a 1-year lag; Finnish vole 3-year cycles ceased when predators were removed",
+     "Grants’ Daphne Major finches: after the 2003–2004 drought, G. fortis offspring born in 2005 had beaks averaging over 5% smaller (character displacement); in natural habitats the weaker competitor is usually not driven extinct",
+     "yeast culture: exponential growth then levelling off (sigmoid); causes running out of food and ethanol accumulation",
+     "carrying capacity K; logistic equation dN/dt = rN(K − N)/K; populations unlikely to follow the curve exactly; growth fastest at K/2 (maximum sustainable yield)",
+     "reindeer on St Paul and St George Islands boom-and-bust; r- and K-strategists"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "exponential-population-growth#1",
+    "field": "summary",
+    "text": "With unlimited resources a population grows by a constant proportion per unit time, giving a J-shaped curve."
+   },
+   {
+    "sid": "exponential-population-growth#2",
+    "field": "foundational.body",
+    "text": "A population grows like money earning compound interest: new individuals soon have offspring of their own, so the bigger the population, the faster it grows."
+   },
+   {
+    "sid": "exponential-population-growth#3",
+    "field": "foundational.body",
+    "text": "Plotted over time this gives a steeply rising exponential curve."
+   },
+   {
+    "sid": "exponential-population-growth#4",
+    "field": "foundational.body",
+    "text": "It cannot last."
+   },
+   {
+    "sid": "exponential-population-growth#5",
+    "field": "foundational.body",
+    "text": "Sooner or later resources such as food run short."
+   },
+   {
+    "sid": "exponential-population-growth#6",
+    "field": "foundational.body",
+    "text": "Paramecia or yeast in a culture grow exponentially at first, then level off."
+   },
+   {
+    "sid": "exponential-population-growth#7",
+    "field": "intermediate.body",
+    "text": "The growth rate is proportional to population size: dN/dt = rN."
+   },
+   {
+    "sid": "exponential-population-growth#8",
+    "field": "intermediate.body",
+    "text": "Here r is the rate of natural increase, the per-capita birth rate minus the per-capita death rate (r = b − d)."
+   },
+   {
+    "sid": "exponential-population-growth#9",
+    "field": "intermediate.body",
+    "text": "As long as r is positive, the population grows exponentially."
+   },
+   {
+    "sid": "exponential-population-growth#10",
+    "field": "intermediate.body",
+    "text": "For people, r is often given per year."
+   },
+   {
+    "sid": "exponential-population-growth#11",
+    "field": "intermediate.body",
+    "text": "Example: with 18 births and 6 deaths per 1000 people per year, Sri Lanka in 2012 had r = 12/1000 = 1.2% per year."
+   },
+   {
+    "sid": "exponential-population-growth#12",
+    "field": "advanced.body",
+    "text": "Solving gives N(t) = N₀·e^(rt)."
+   },
+   {
+    "sid": "exponential-population-growth#13",
+    "field": "advanced.body",
+    "text": "Setting N = 2N₀ gives the doubling time t = ln 2 / r ≈ 0.69 / r."
+   },
+   {
+    "sid": "exponential-population-growth#14",
+    "field": "advanced.body",
+    "text": "For Sri Lanka, 0.69 / 0.012 ≈ 57.5 years."
+   },
+   {
+    "sid": "exponential-population-growth#15",
+    "field": "advanced.body",
+    "text": "That forecast assumes r stays the same, which it almost certainly will not."
+   },
+   {
+    "sid": "exponential-population-growth#16",
+    "field": "equations.expr",
+    "text": "Exponential (Malthusian) growth: dN/dt = rN,  r = b − d   ⇒   N(t) = N₀·e^(rt)"
+   },
+   {
+    "sid": "exponential-population-growth#17",
+    "field": "equations.validity",
+    "text": "Constant per-capita birth and death rates; unrealistic over long times, because growth is eventually checked by running out of resources."
+   },
+   {
+    "sid": "exponential-population-growth#18",
+    "field": "equations.variable",
+    "text": "N = population size [individuals]"
+   },
+   {
+    "sid": "exponential-population-growth#19",
+    "field": "equations.variable",
+    "text": "N₀ = initial population size [individuals]"
+   },
+   {
+    "sid": "exponential-population-growth#20",
+    "field": "equations.variable",
+    "text": "r = rate of natural increase (per-capita birth rate b minus death rate d) [time⁻¹]"
+   },
+   {
+    "sid": "exponential-population-growth#21",
+    "field": "equations.variable",
+    "text": "t = time"
+   },
+   {
+    "sid": "exponential-population-growth#22",
+    "field": "equations.expr",
+    "text": "Doubling time: t_double = ln 2 / r ≈ 0.69 / r"
+   },
+   {
+    "sid": "exponential-population-growth#23",
+    "field": "equations.validity",
+    "text": "Only while r stays constant."
+   },
+   {
+    "sid": "exponential-population-growth#24",
+    "field": "equations.variable",
+    "text": "t_double = time for the population to double"
+   },
+   {
+    "sid": "exponential-population-growth#25",
+    "field": "equations.variable",
+    "text": "r = rate of natural increase [time⁻¹]"
+   },
+   {
+    "sid": "exponential-population-growth#26",
+    "field": "misconceptions.claim",
+    "text": "Exponential means simply “very fast”."
+   },
+   {
+    "sid": "exponential-population-growth#27",
+    "field": "misconceptions.correction",
+    "text": "Exponential means growth in proportion to current size, like compound interest."
+   },
+   {
+    "sid": "exponential-population-growth#28",
+    "field": "misconceptions.correction",
+    "text": "A small r can mean slow growth at first, but as long as r is positive the growth keeps speeding up."
+   }
+  ]
+ },
+ {
+  "slug": "logistic-growth",
+  "title": "Logistic growth and carrying capacity",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-population-growth",
+    "title": "Biology (Kimball): 17.3B: Principles of Population Growth",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.03%3A_The_Growth_of_Populations/17.3B%3A_Principles_of_Population_Growth",
+    "usedFor": [
+     "density-independent checks (drought, freezes, floods, fires) vs density-dependent checks (competition, migration, predation, parasitism)",
+     "Gause’s Paramecium experiment: each species alone grew exponentially then levelled off; together P. caudatum declined to extinction; niche; character displacement",
+     "Crombie’s flour beetles: Tribolium predation drove Oryzaephilus extinct unless glass-tube refuges were present",
+     "Hudson Bay hare and lynx 10-year cycles (1850–1910): lynx numbers closely dependent on hares; causes of the hare cycle still debated, predation probably only one factor",
+     "lemming cycles in Greenland (4-year): stoat population follows lemmings with a 1-year lag; Finnish vole 3-year cycles ceased when predators were removed",
+     "Grants’ Daphne Major finches: after the 2003–2004 drought, G. fortis offspring born in 2005 had beaks averaging over 5% smaller (character displacement); in natural habitats the weaker competitor is usually not driven extinct",
+     "yeast culture: exponential growth then levelling off (sigmoid); causes running out of food and ethanol accumulation",
+     "carrying capacity K; logistic equation dN/dt = rN(K − N)/K; populations unlikely to follow the curve exactly; growth fastest at K/2 (maximum sustainable yield)",
+     "reindeer on St Paul and St George Islands boom-and-bust; r- and K-strategists"
+    ]
+   },
+   {
+    "id": "chasnov-logistic-equation",
+    "title": "Mathematical Biology (Chasnov): 1.2: The Logistic Equation",
+    "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.02%3A_The_Logistic_Equation",
+    "usedFor": [
+     "exponential growth unrealistic over long times; carrying capacity K; dN/dt = rN(1 − N/K)",
+     "fixed points N = 0 (unstable) and N = K (stable); solution N(t) = N₀ / (N₀/K + (1 − N₀/K)e^(−rt)); S-shaped curve"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "logistic-growth#1",
+    "field": "summary",
+    "text": "As a population nears the environment’s carrying capacity K its growth slows, giving an S-shaped curve that levels off."
+   },
+   {
+    "sid": "logistic-growth#2",
+    "field": "foundational.body",
+    "text": "Real populations cannot grow forever: food, space and other resources run short."
+   },
+   {
+    "sid": "logistic-growth#3",
+    "field": "foundational.body",
+    "text": "Growth is fast at first, then slows, and the population levels off at the most the environment can support — the carrying capacity."
+   },
+   {
+    "sid": "logistic-growth#4",
+    "field": "foundational.body",
+    "text": "Yeast growing in a culture follows this S-shaped curve."
+   },
+   {
+    "sid": "logistic-growth#5",
+    "field": "foundational.body",
+    "text": "It levels off as the food runs out and the alcohol the yeast make builds up."
+   },
+   {
+    "sid": "logistic-growth#6",
+    "field": "intermediate.body",
+    "text": "The logistic model multiplies exponential growth by a “growth realization factor”, (K − N)/K: dN/dt = rN(K − N)/K."
+   },
+   {
+    "sid": "logistic-growth#7",
+    "field": "intermediate.body",
+    "text": "When N is far below K the factor is close to 1 and growth is nearly exponential; as N approaches K it falls to zero and growth stops."
+   },
+   {
+    "sid": "logistic-growth#8",
+    "field": "intermediate.body",
+    "text": "Growth is fastest at N = K/2, which fisheries managers call the maximum sustainable yield."
+   },
+   {
+    "sid": "logistic-growth#9",
+    "field": "intermediate.body",
+    "text": "Real populations are unlikely to follow the curve exactly."
+   },
+   {
+    "sid": "logistic-growth#10",
+    "field": "intermediate.body",
+    "text": "Reindeer on St Paul Island in the Bering Sea, for example, went through a severe boom-and-bust cycle."
+   },
+   {
+    "sid": "logistic-growth#11",
+    "field": "intermediate.body",
+    "text": "Population growth is held back by density-dependent checks (competition, predation, parasitism, emigration) and by density-independent ones such as droughts, floods and fires."
+   },
+   {
+    "sid": "logistic-growth#12",
+    "field": "advanced.body",
+    "text": "Solution: N(t) = N₀ / (N₀/K + (1 − N₀/K)·e^(−rt))."
+   },
+   {
+    "sid": "logistic-growth#13",
+    "field": "advanced.body",
+    "text": "It starts at N₀, tends to K as t grows, and becomes ordinary exponential growth if K is very large."
+   },
+   {
+    "sid": "logistic-growth#14",
+    "field": "advanced.body",
+    "text": "The fixed point N = 0 is unstable and N = K is stable."
+   },
+   {
+    "sid": "logistic-growth#15",
+    "field": "advanced.body",
+    "text": "K depends on the environment, not just the species."
+   },
+   {
+    "sid": "logistic-growth#16",
+    "field": "advanced.body",
+    "text": "Adding fresh medium to a yeast culture restarts exponential growth until a new, higher plateau is reached."
+   },
+   {
+    "sid": "logistic-growth#17",
+    "field": "advanced.body",
+    "text": "For the same reason, cutting off rats’ food lowers K and makes their population fall, and losing habitat lowers K for an endangered species."
+   },
+   {
+    "sid": "logistic-growth#18",
+    "field": "equations.expr",
+    "text": "Logistic growth: dN/dt = rN(K − N)/K"
+   },
+   {
+    "sid": "logistic-growth#19",
+    "field": "equations.validity",
+    "text": "Simplest model with a carrying capacity: per-capita growth falls in a straight line from r at N = 0 to zero at N = K; r and K constant."
+   },
+   {
+    "sid": "logistic-growth#20",
+    "field": "equations.validity",
+    "text": "Real populations are unlikely to follow it exactly."
+   },
+   {
+    "sid": "logistic-growth#21",
+    "field": "equations.variable",
+    "text": "N = population size [individuals]"
+   },
+   {
+    "sid": "logistic-growth#22",
+    "field": "equations.variable",
+    "text": "r = rate of natural increase (growth rate when N is small) [time⁻¹]"
+   },
+   {
+    "sid": "logistic-growth#23",
+    "field": "equations.variable",
+    "text": "K = carrying capacity [individuals]"
+   },
+   {
+    "sid": "logistic-growth#24",
+    "field": "equations.variable",
+    "text": "t = time"
+   },
+   {
+    "sid": "logistic-growth#25",
+    "field": "misconceptions.claim",
+    "text": "Populations sit exactly at carrying capacity."
+   },
+   {
+    "sid": "logistic-growth#26",
+    "field": "misconceptions.correction",
+    "text": "Real populations rarely follow the logistic curve exactly; some boom and crash."
+   },
+   {
+    "sid": "logistic-growth#27",
+    "field": "misconceptions.correction",
+    "text": "K itself changes when the environment changes, for example when food is added or habitat is lost."
+   }
+  ]
+ },
+ {
+  "slug": "predator-prey",
+  "title": "Predator–prey cycles (Lotka–Volterra)",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "chasnov-lotka-volterra",
+    "title": "Mathematical Biology (Chasnov): 1.4: The Lotka-Volterra Predator-Prey Model",
+    "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.04%3A_The_Lotka-Volterra_Predator-Prey_Model",
+    "usedFor": [
+     "Hudson Bay hare and lynx pelt records show near-periodic oscillations; Lotka and Volterra independently proposed the model in the 1920s",
+     "dU/dt = αU − γUV, dV/dt = eγUV − βV: prey grow exponentially without predators, predators decay without prey; γ capture rate, e conversion factor",
+     "non-trivial fixed point is a centre (oscillation period 2π/√(αβ)); long-time solution depends on initial conditions, usually considered a flaw; predator population lags prey"
+    ]
+   },
+   {
+    "id": "kimball-population-growth",
+    "title": "Biology (Kimball): 17.3B: Principles of Population Growth",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.03%3A_The_Growth_of_Populations/17.3B%3A_Principles_of_Population_Growth",
+    "usedFor": [
+     "density-independent checks (drought, freezes, floods, fires) vs density-dependent checks (competition, migration, predation, parasitism)",
+     "Gause’s Paramecium experiment: each species alone grew exponentially then levelled off; together P. caudatum declined to extinction; niche; character displacement",
+     "Crombie’s flour beetles: Tribolium predation drove Oryzaephilus extinct unless glass-tube refuges were present",
+     "Hudson Bay hare and lynx 10-year cycles (1850–1910): lynx numbers closely dependent on hares; causes of the hare cycle still debated, predation probably only one factor",
+     "lemming cycles in Greenland (4-year): stoat population follows lemmings with a 1-year lag; Finnish vole 3-year cycles ceased when predators were removed",
+     "Grants’ Daphne Major finches: after the 2003–2004 drought, G. fortis offspring born in 2005 had beaks averaging over 5% smaller (character displacement); in natural habitats the weaker competitor is usually not driven extinct",
+     "yeast culture: exponential growth then levelling off (sigmoid); causes running out of food and ethanol accumulation",
+     "carrying capacity K; logistic equation dN/dt = rN(K − N)/K; populations unlikely to follow the curve exactly; growth fastest at K/2 (maximum sustainable yield)",
+     "reindeer on St Paul and St George Islands boom-and-bust; r- and K-strategists"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "predator-prey#1",
+    "field": "summary",
+    "text": "Predator and prey numbers can rise and fall in linked cycles, with the predator peak lagging the prey peak."
+   },
+   {
+    "sid": "predator-prey#2",
+    "field": "foundational.body",
+    "text": "When prey are plentiful, predators catch more of them and raise more young."
+   },
+   {
+    "sid": "predator-prey#3",
+    "field": "foundational.body",
+    "text": "More predators then eat more prey, so the prey decline; with less to eat, the predators decline too, and the prey can recover."
+   },
+   {
+    "sid": "predator-prey#4",
+    "field": "foundational.body",
+    "text": "The cycle starts again."
+   },
+   {
+    "sid": "predator-prey#5",
+    "field": "foundational.body",
+    "text": "The classic example is the snowshoe hare and the lynx."
+   },
+   {
+    "sid": "predator-prey#6",
+    "field": "foundational.body",
+    "text": "Pelt records from Hudson Bay Company trading posts in Canada show both rising and falling in roughly 10-year cycles, with lynx numbers closely following hare numbers."
+   },
+   {
+    "sid": "predator-prey#7",
+    "field": "intermediate.body",
+    "text": "Predator numbers follow prey numbers with a delay, so the two curves are out of step."
+   },
+   {
+    "sid": "predator-prey#8",
+    "field": "intermediate.body",
+    "text": "In Greenland, lemmings cycle every 4 years and their main predator, the stoat, follows with a 1-year lag."
+   },
+   {
+    "sid": "predator-prey#9",
+    "field": "intermediate.body",
+    "text": "Predation is not always the cause of a cycle."
+   },
+   {
+    "sid": "predator-prey#10",
+    "field": "intermediate.body",
+    "text": "When all predators were removed from test areas in Finland, the 3-year vole cycles stopped, so predation was driving them."
+   },
+   {
+    "sid": "predator-prey#11",
+    "field": "intermediate.body",
+    "text": "For the snowshoe hare the causes are still debated, and lynx predation was probably only one factor."
+   },
+   {
+    "sid": "predator-prey#12",
+    "field": "advanced.body",
+    "text": "Lotka and Volterra independently proposed this model in the 1920s."
+   },
+   {
+    "sid": "predator-prey#13",
+    "field": "advanced.body",
+    "text": "Prey grow exponentially when there are no predators."
+   },
+   {
+    "sid": "predator-prey#14",
+    "field": "advanced.body",
+    "text": "Predators decline exponentially when there is no prey."
+   },
+   {
+    "sid": "predator-prey#15",
+    "field": "advanced.body",
+    "text": "Contact between the two removes prey and, through a conversion factor, adds new predators."
+   },
+   {
+    "sid": "predator-prey#16",
+    "field": "advanced.body",
+    "text": "Besides (0, 0), the only fixed point is U* = β/(eγ), V* = α/γ."
+   },
+   {
+    "sid": "predator-prey#17",
+    "field": "advanced.body",
+    "text": "Small disturbances around it neither grow nor fade but oscillate, with period 2π/√(αβ)."
+   },
+   {
+    "sid": "predator-prey#18",
+    "field": "advanced.body",
+    "text": "The long-term solution depends on the starting numbers, which is usually considered a flaw of the model."
+   },
+   {
+    "sid": "predator-prey#19",
+    "field": "advanced.body",
+    "text": "In the solutions, predator peaks lag prey peaks."
+   },
+   {
+    "sid": "predator-prey#20",
+    "field": "equations.expr",
+    "text": "Lotka–Volterra predator–prey equations: dU/dt = αU − γUV,   dV/dt = eγUV − βV"
+   },
+   {
+    "sid": "predator-prey#21",
+    "field": "equations.validity",
+    "text": "Simplification: prey have unlimited food, predators starve without prey, and contact between the two is the only coupling."
+   },
+   {
+    "sid": "predator-prey#22",
+    "field": "equations.validity",
+    "text": "Long-term behaviour depends on the starting numbers."
+   },
+   {
+    "sid": "predator-prey#23",
+    "field": "equations.variable",
+    "text": "U = prey population"
+   },
+   {
+    "sid": "predator-prey#24",
+    "field": "equations.variable",
+    "text": "V = predator population"
+   },
+   {
+    "sid": "predator-prey#25",
+    "field": "equations.variable",
+    "text": "α = prey per-capita birth rate without predators [time⁻¹]"
+   },
+   {
+    "sid": "predator-prey#26",
+    "field": "equations.variable",
+    "text": "γ = fraction of prey caught per predator per unit time [time⁻¹]"
+   },
+   {
+    "sid": "predator-prey#27",
+    "field": "equations.variable",
+    "text": "e = conversion factor from eaten prey to newborn predators"
+   },
+   {
+    "sid": "predator-prey#28",
+    "field": "equations.variable",
+    "text": "β = predator per-capita death rate without prey [time⁻¹]"
+   },
+   {
+    "sid": "predator-prey#29",
+    "field": "misconceptions.claim",
+    "text": "Predators simply wipe out their prey."
+   },
+   {
+    "sid": "predator-prey#30",
+    "field": "misconceptions.correction",
+    "text": "Sometimes they do: in flour-beetle cultures, Tribolium ate Oryzaephilus eggs and pupae until Oryzaephilus died out."
+   },
+   {
+    "sid": "predator-prey#31",
+    "field": "misconceptions.correction",
+    "text": "But when pieces of glass tubing gave the prey a refuge, the two species coexisted indefinitely."
+   },
+   {
+    "sid": "predator-prey#32",
+    "field": "misconceptions.correction",
+    "text": "Hare and lynx have cycled together for decades."
+   },
+   {
+    "sid": "predator-prey#33",
+    "field": "openQuestions",
+    "text": "What drives the snowshoe hare’s boom-and-bust cycle is still debated; lynx predation was probably only one factor."
+   }
+  ]
+ },
+ {
+  "slug": "species-interactions",
+  "title": "Species interactions: competition, symbiosis and keystone species",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-symbiosis",
+    "title": "Biology (Kimball): 17.4A: Symbiosis",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.04%3A_Interactions_between_Species/17.4A%3A_Symbiosis",
+    "usedFor": [
+     "most interactions between species involve food: competing for it, predation and avoiding predation",
+     "symbiosis: at least one partner benefits; the other may be harmed (parasitism), unaffected (commensalism) or also benefit (mutualism)",
+     "examples: mycorrhizae, pea aphid and Buchnera, legumes and nitrogen-fixing bacteria; remora and shark; tapeworm loses eyes and gut",
+     "myxoma virus and rabbits in Australia: rabbits became more resistant and the virus less virulent",
+     "parasitism can evolve towards mutualism (Jeon’s amoebas) and vice versa",
+     "chemoautotrophic bacteria make food from carbon dioxide using energy from oxidizing inorganic substances (H₂S, H₂)"
+    ]
+   },
+   {
+    "id": "kimball-population-growth",
+    "title": "Biology (Kimball): 17.3B: Principles of Population Growth",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.03%3A_The_Growth_of_Populations/17.3B%3A_Principles_of_Population_Growth",
+    "usedFor": [
+     "density-independent checks (drought, freezes, floods, fires) vs density-dependent checks (competition, migration, predation, parasitism)",
+     "Gause’s Paramecium experiment: each species alone grew exponentially then levelled off; together P. caudatum declined to extinction; niche; character displacement",
+     "Crombie’s flour beetles: Tribolium predation drove Oryzaephilus extinct unless glass-tube refuges were present",
+     "Hudson Bay hare and lynx 10-year cycles (1850–1910): lynx numbers closely dependent on hares; causes of the hare cycle still debated, predation probably only one factor",
+     "lemming cycles in Greenland (4-year): stoat population follows lemmings with a 1-year lag; Finnish vole 3-year cycles ceased when predators were removed",
+     "Grants’ Daphne Major finches: after the 2003–2004 drought, G. fortis offspring born in 2005 had beaks averaging over 5% smaller (character displacement); in natural habitats the weaker competitor is usually not driven extinct",
+     "yeast culture: exponential growth then levelling off (sigmoid); causes running out of food and ethanol accumulation",
+     "carrying capacity K; logistic equation dN/dt = rN(K − N)/K; populations unlikely to follow the curve exactly; growth fastest at K/2 (maximum sustainable yield)",
+     "reindeer on St Paul and St George Islands boom-and-bust; r- and K-strategists"
+    ]
+   },
+   {
+    "id": "chasnov-species-competition",
+    "title": "Mathematical Biology (Chasnov): 1.3: A Model of Species Competition",
+    "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.03%3A_A_Model_of_Species_Competition",
+    "usedFor": [
+     "coupled logistic competition model; species in the same niche consuming resources at the same rate cannot coexist; coexistence possible for some competition coefficients"
+    ]
+   },
+   {
+    "id": "nps-sean-sea-otters",
+    "title": "Sea Otters",
+    "url": "https://www.nps.gov/im/sean/seaotters.htm",
+    "usedFor": [
+     "sea otters a keystone species in nearshore marine environments; a keystone species dramatically affects the structure and complexity of its environment; otters eat urchins, lowering urchin grazing on kelp and giving a more diverse nearshore ecosystem"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "species-interactions#1",
+    "field": "summary",
+    "text": "Species compete, prey on, help or exploit each other; keystone species hold whole communities together."
+   },
+   {
+    "sid": "species-interactions#2",
+    "field": "foundational.body",
+    "text": "No species lives alone."
+   },
+   {
+    "sid": "species-interactions#3",
+    "field": "foundational.body",
+    "text": "Most interactions between species are about food: competing for it, eating others and avoiding being eaten."
+   },
+   {
+    "sid": "species-interactions#4",
+    "field": "foundational.body",
+    "text": "Some species live closely together for a long time: plant roots and fungi help each other, and a tapeworm lives inside a host and harms it."
+   },
+   {
+    "sid": "species-interactions#5",
+    "field": "foundational.body",
+    "text": "A keystone species dramatically affects the structure of its whole community."
+   },
+   {
+    "sid": "species-interactions#6",
+    "field": "foundational.body",
+    "text": "Sea otters eat sea urchins; with fewer urchins grazing the kelp, the coastal ecosystem is more diverse."
+   },
+   {
+    "sid": "species-interactions#7",
+    "field": "intermediate.body",
+    "text": "Competition: when two species’ niches overlap, they compete."
+   },
+   {
+    "sid": "species-interactions#8",
+    "field": "intermediate.body",
+    "text": "In G."
+   },
+   {
+    "sid": "species-interactions#9",
+    "field": "intermediate.body",
+    "text": "F."
+   },
+   {
+    "sid": "species-interactions#10",
+    "field": "intermediate.body",
+    "text": "Gause’s experiments, two Paramecium species each thrived alone, but grown together P. caudatum declined to extinction."
+   },
+   {
+    "sid": "species-interactions#11",
+    "field": "intermediate.body",
+    "text": "In more varied natural habitats the weaker competitor is usually not driven out, and competition can drive character displacement: the two species evolve apart in the trait they use to share a resource."
+   },
+   {
+    "sid": "species-interactions#12",
+    "field": "intermediate.body",
+    "text": "Symbiosis is a long, close association in which at least one partner benefits: mutualism (both benefit, e.g. mycorrhizal fungi helping plant roots absorb nitrogen and phosphorus), commensalism (one benefits, the other is unaffected, e.g. a remora picking up a shark’s scraps) and parasitism (the parasite feeds on the host and harms it)."
+   },
+   {
+    "sid": "species-interactions#13",
+    "field": "advanced.body",
+    "text": "A simple competition model couples two logistic equations: dN₁/dt = r₁N₁(1 − (N₁ + α₁₂N₂)/K₁), and likewise for N₂."
+   },
+   {
+    "sid": "species-interactions#14",
+    "field": "advanced.body",
+    "text": "If both species fill the same niche and use resources at the same rate, they cannot coexist and the one with the larger carrying capacity wins."
+   },
+   {
+    "sid": "species-interactions#15",
+    "field": "advanced.body",
+    "text": "Stable coexistence is possible only if α₁₂K₂ < K₁ and α₂₁K₁ < K₂."
+   },
+   {
+    "sid": "species-interactions#16",
+    "field": "advanced.body",
+    "text": "Character displacement has been watched happening."
+   },
+   {
+    "sid": "species-interactions#17",
+    "field": "advanced.body",
+    "text": "On Daphne Major in the Galápagos, the large ground finch competed with the larger-beaked medium ground finches for big seeds during the 2003–2004 drought."
+   },
+   {
+    "sid": "species-interactions#18",
+    "field": "advanced.body",
+    "text": "The medium ground finches born in 2005 had beaks on average over 5% smaller than their parents’ generation."
+   },
+   {
+    "sid": "species-interactions#19",
+    "field": "advanced.body",
+    "text": "Hosts and parasites evolve together."
+   },
+   {
+    "sid": "species-interactions#20",
+    "field": "advanced.body",
+    "text": "After myxoma virus was released against rabbits in Australia in 1950, the rabbits became more resistant and the virus became less virulent."
+   },
+   {
+    "sid": "species-interactions#21",
+    "field": "advanced.body",
+    "text": "Relationships can also shift over time: amoebas infected with bacteria in K."
+   },
+   {
+    "sid": "species-interactions#22",
+    "field": "advanced.body",
+    "text": "W."
+   },
+   {
+    "sid": "species-interactions#23",
+    "field": "advanced.body",
+    "text": "Jeon’s lab became dependent on them within five years, turning parasitism into mutualism."
+   },
+   {
+    "sid": "species-interactions#24",
+    "field": "analogy.text",
+    "text": "A keystone at the top of an arch: small, but it holds the structure in shape."
+   },
+   {
+    "sid": "species-interactions#25",
+    "field": "analogy.limits",
+    "text": "A community that loses a keystone species changes rather than falling down."
+   },
+   {
+    "sid": "species-interactions#26",
+    "field": "analogy.limits",
+    "text": "Without sea otters, urchins graze down the kelp and the nearshore ecosystem becomes less diverse."
+   }
+  ]
+ },
+ {
+  "slug": "trophic-levels-energy-flow",
+  "title": "Food webs, trophic levels and energy flow",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-food-chains",
+    "title": "Biology (Kimball): 17.1B: Food Chains and Food Webs",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.01%3A_Energy_Flow_through_the_Biosphere/17.1B%3A_Food_Chains_and_Food_Webs",
+    "usedFor": [
+     "producers (autotrophs), primary, secondary, tertiary consumers; each level of a food chain is a trophic level; grass → grasshopper → toad → snake → hawk",
+     "food chains interconnect into food webs",
+     "Silver Springs gross production all lost to respiration, decay and downstream export (mature ecosystem, no storage); young forests and peat bogs store energy",
+     "Odum’s Silver Springs: conversion efficiency 17% producers→primary consumers, 4.5% primary→secondary; ≈ 10% average for producers→herbivores, ≈ 1% herbivores→carnivores",
+     "gross–net difference greater for animals than producers (greater activity); energy dissipated, ultimately as heat, at each link; pyramids of energy, biomass and numbers"
+    ]
+   },
+   {
+    "id": "kimball-ecosystem-productivity",
+    "title": "Biology (Kimball): 17.1A: Ecosystem Productivity",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.01%3A_Energy_Flow_through_the_Biosphere/17.1A%3A_Ecosystem_Productivity",
+    "usedFor": [
+     "gross productivity = energy trapped in organic matter at a trophic level over an interval; net productivity = gross minus respiration at that level",
+     "cattail marsh: plants trap 2.2% of visible sunlight; at least half lost to the plants’ own respiration",
+     "net productivity about 500 kcal/m²/year (desert), 15,000 (tropical rain forest), 25,000 (sugar cane, Hawaii)",
+     "net productivity measured by harvesting and weighing plant material (≈ 4.25 kcal per gram); values vary with temperature, fertility and water",
+     "all light trapped in photosynthesis is ultimately released as heat"
+    ]
+   },
+   {
+    "id": "kimball-symbiosis",
+    "title": "Biology (Kimball): 17.4A: Symbiosis",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.04%3A_Interactions_between_Species/17.4A%3A_Symbiosis",
+    "usedFor": [
+     "most interactions between species involve food: competing for it, predation and avoiding predation",
+     "symbiosis: at least one partner benefits; the other may be harmed (parasitism), unaffected (commensalism) or also benefit (mutualism)",
+     "examples: mycorrhizae, pea aphid and Buchnera, legumes and nitrogen-fixing bacteria; remora and shark; tapeworm loses eyes and gut",
+     "myxoma virus and rabbits in Australia: rabbits became more resistant and the virus less virulent",
+     "parasitism can evolve towards mutualism (Jeon’s amoebas) and vice versa",
+     "chemoautotrophic bacteria make food from carbon dioxide using energy from oxidizing inorganic substances (H₂S, H₂)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "trophic-levels-energy-flow#1",
+    "field": "summary",
+    "text": "Energy enters ecosystems through producers and is mostly lost as heat at each feeding step, which limits food chains to a few links."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#2",
+    "field": "foundational.body",
+    "text": "Energy flows through living things along food chains: grass is eaten by a grasshopper, the grasshopper by a toad, the toad by a snake and the snake by a hawk."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#3",
+    "field": "foundational.body",
+    "text": "Each feeding step is a trophic level."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#4",
+    "field": "foundational.body",
+    "text": "At every step a large part of the energy is lost, ultimately as heat, so there is far less energy for the animals higher up."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#5",
+    "field": "foundational.body",
+    "text": "Predators are usually bigger than their prey and have less total biomass, so there are far fewer of them."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#6",
+    "field": "intermediate.body",
+    "text": "All food comes from producers (autotrophs), mainly plants doing photosynthesis."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#7",
+    "field": "intermediate.body",
+    "text": "Some bacteria, called chemoautotrophs, instead make food from carbon dioxide using energy from oxidizing inorganic substances such as hydrogen sulfide."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#8",
+    "field": "intermediate.body",
+    "text": "Herbivores are primary consumers; carnivores are secondary, tertiary or higher consumers."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#9",
+    "field": "intermediate.body",
+    "text": "Most food chains interconnect into food webs."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#10",
+    "field": "intermediate.body",
+    "text": "Gross productivity is the energy trapped in organic matter at a trophic level over a set time."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#11",
+    "field": "intermediate.body",
+    "text": "Net productivity is what remains after that level’s own respiration."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#12",
+    "field": "intermediate.body",
+    "text": "A cattail marsh traps only 2.2% of the visible sunlight falling on it, and at least half of that is used in the plants’ own respiration."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#13",
+    "field": "intermediate.body",
+    "text": "Conversion efficiency is the ratio of net production at one level to net production at the level below."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#14",
+    "field": "intermediate.body",
+    "text": "In H."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#15",
+    "field": "intermediate.body",
+    "text": "T."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#16",
+    "field": "intermediate.body",
+    "text": "Odum’s study of Silver Springs, Florida, it was 17% from producers to primary consumers and 4.5% from primary to secondary consumers."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#17",
+    "field": "advanced.body",
+    "text": "Across ecosystems, about 10% is a typical average conversion efficiency from producers to herbivores, and herbivores to carnivores averages about 1%."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#18",
+    "field": "advanced.body",
+    "text": "At Silver Springs the gap between gross and net production was larger for animals than for producers, reflecting the animals’ greater activity."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#19",
+    "field": "advanced.body",
+    "text": "The steady loss at each level gives the pyramids of energy, biomass and numbers."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#20",
+    "field": "advanced.body",
+    "text": "Net productivity can be measured by harvesting and weighing the plant material grown on 1 m² over a set time; a gram of plant material yields about 4.25 kcal when burned."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#21",
+    "field": "advanced.body",
+    "text": "Values vary widely: about 500 kcal/m²/year for desert, about 15,000 for tropical rain forest, and 25,000 for sugar cane in Hawaii."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#22",
+    "field": "advanced.body",
+    "text": "In a mature ecosystem little or no energy is stored from year to year."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#23",
+    "field": "advanced.body",
+    "text": "At Silver Springs, all of the producers’ gross production was eventually lost to respiration, decay and export downstream."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#24",
+    "field": "advanced.body",
+    "text": "Some ecosystems do store energy, such as a growing young forest, or a bog where slow decay lets peat build up."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#25",
+    "field": "misconceptions.claim",
+    "text": "Energy is recycled in an ecosystem."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#26",
+    "field": "misconceptions.correction",
+    "text": "Energy is not recycled."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#27",
+    "field": "misconceptions.correction",
+    "text": "At every link of a food chain a large part is dissipated, ultimately as heat, and all the light energy trapped by photosynthesis is eventually released as heat."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#28",
+    "field": "misconceptions.claim",
+    "text": "Exactly 10 % of energy passes to each level."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#29",
+    "field": "misconceptions.correction",
+    "text": "About 10% is only an average for producers to herbivores."
+   },
+   {
+    "sid": "trophic-levels-energy-flow#30",
+    "field": "misconceptions.correction",
+    "text": "At Silver Springs it was 17%, the next step was 4.5%, and herbivores to carnivores averages about 1%."
+   }
+  ]
+ },
+ {
+  "slug": "nutrient-cycles-ecology",
+  "title": "Nutrient cycles: carbon and nitrogen in ecosystems",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nasa-carbon-cycle-2011",
+    "title": "The Carbon Cycle",
+    "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+    "usedFor": [
+     "photosynthesis: CO2 + H2O + energy = CH2O + O2; respiration and decay: CH2O + O2 = CO2 + H2O + energy"
+    ]
+   },
+   {
+    "id": "kimball-nitrogen-cycle",
+    "title": "Biology (Kimball): 17.2B: Nitrogen Cycle",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.02%3A_Cycles_of_Matter_in_the_Biosphere/17.2B%3A_Nitrogen_Cycle",
+    "usedFor": [
+     "biological nitrogen fixation needs a complex set of enzymes and a huge expenditure of ATP; only certain bacteria and archaea fix nitrogen; lightning and industrial fixation (high pressure, 600 °C, catalyst)",
+     "decay organisms make ammonia; Nitrosomonas oxidises ammonia to nitrite, Nitrobacter nitrite to nitrate; Nitrospira (comammox, 2015) and Crenarchaeota also nitrify",
+     "denitrification in anaerobic soil and sediments returns N₂; anammox NH₄⁺ + NO₂⁻ → N₂ + 2H₂O may be up to 50% of ocean denitrification; N₂O 300 × as potent a greenhouse gas as CO₂",
+     "agriculture may be responsible for one-half of nitrogen fixation on Earth; fertiliser runoff causes algal blooms (eutrophication)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "nutrient-cycles-ecology#1",
+    "field": "summary",
+    "text": "Matter is recycled: photosynthesis and respiration move carbon; bacteria fix, convert and release nitrogen."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#2",
+    "field": "foundational.body",
+    "text": "While energy flows through an ecosystem and is lost, the atoms that make up living things are used again and again."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#3",
+    "field": "foundational.body",
+    "text": "The carbon in your body was once carbon dioxide in the air, captured by a plant."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#4",
+    "field": "foundational.body",
+    "text": "Nitrogen, needed for proteins and DNA, is abundant in air but unusable by most life until certain bacteria — some living in the root nodules of peas and beans — “fix” it into usable forms."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#5",
+    "field": "intermediate.body",
+    "text": "Carbon: autotrophs take up CO₂ by photosynthesis; respiration by all organisms (and decay) returns it."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#6",
+    "field": "intermediate.body",
+    "text": "Slow geological cycling stores carbon in rocks such as limestone and in fossil fuels; volcanoes and fossil-fuel burning release it."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#7",
+    "field": "intermediate.steps",
+    "text": "Nitrogen fixation: N₂ → usable forms, by free-living and symbiotic bacteria (some in legume root nodules)."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#8",
+    "field": "intermediate.steps",
+    "text": "Ammonification: bacteria and fungi turn wastes and dead matter into ammonium (NH₄⁺)."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#9",
+    "field": "intermediate.steps",
+    "text": "Nitrification: bacteria oxidise NH₄⁺ to nitrite (NO₂⁻), and others oxidise nitrite to nitrate (NO₃⁻)."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#10",
+    "field": "intermediate.steps",
+    "text": "Denitrification: bacteria convert nitrate back to N₂ gas."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#11",
+    "field": "advanced.body",
+    "text": "Nitrogen: breaking the N₂ molecule takes a great deal of energy."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#12",
+    "field": "advanced.body",
+    "text": "Biological fixation needs a complex set of enzymes and a huge expenditure of ATP, and only certain bacteria and archaea can do it."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#13",
+    "field": "advanced.body",
+    "text": "Lightning and industrial fixation (nitrogen and hydrogen combined at high pressure, about 600 °C, with a catalyst) also fix nitrogen; atmospheric fixation probably supplies some 5–8% of the total, and agriculture may now be responsible for one-half of the nitrogen fixed on Earth."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#14",
+    "field": "advanced.body",
+    "text": "In nitrification, Nitrosomonas oxidises ammonia to nitrite and Nitrobacter oxidises nitrite to nitrate."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#15",
+    "field": "advanced.body",
+    "text": "The four-step list is a simplification: some Nitrospira bacteria (reported in 2015) carry out both nitrification steps, some archaea also oxidise ammonia, and in anaerobic sediments anammox bacteria turn ammonium and nitrite directly into N₂ (NH₄⁺ + NO₂⁻ → N₂ + 2H₂O), perhaps as much as half of the ocean’s denitrification."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#16",
+    "field": "advanced.body",
+    "text": "Denitrification can also release nitrous oxide, a greenhouse gas about 300 times as potent as CO₂."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#17",
+    "field": "advanced.body",
+    "text": "Carbon moves on two timescales."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#18",
+    "field": "advanced.body",
+    "text": "In the slow cycle, carbon takes 100–200 million years to move between rocks, soil, ocean and atmosphere, and 10¹³–10¹⁴ grams move through it each year; 10¹⁵–10¹⁷ grams a year move through the fast, biological cycle, whose timescale is a lifespan."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#19",
+    "field": "advanced.body",
+    "text": "Human emissions are on the order of 10¹⁵ grams of carbon a year."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#20",
+    "field": "advanced.body",
+    "text": "How it is measured: atmospheric CO₂ measured at Mauna Loa, Hawaii, has risen steadily since 1957, and on top of the rise it oscillates each year: concentrations rise in the Northern Hemisphere winter and fall when plants regrow in spring, with about 2 parts per million drawn out of the atmosphere at the August peak."
+   },
+   {
+    "sid": "nutrient-cycles-ecology#21",
+    "field": "advanced.body",
+    "text": "Satellite instruments (MODIS) measure how much carbon plants and phytoplankton turn into new matter as they grow."
+   }
+  ]
+ },
+ {
+  "slug": "homeostasis",
+  "title": "Homeostasis and feedback",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "byui-homeostasis-explained",
+    "title": "Homeostasis Explained",
+    "url": "https://content.byui.edu/file/a236934c-3c60-4fe9-90aa-d343b3e3a640/1/module1/readings/homeo_explained.html",
+    "usedFor": [
+     "homeostasis: keeping relatively stable internal conditions while the outside changes; set points; Bernard (1854) and Cannon (1926, the name)",
+     "receptor → control centre → effector; hypothalamus as temperature control centre; sweating and skin vessel dilation to cool, vessel constriction and shivering to warm",
+     "set point for body temperature can rise temporarily in infection (fever)"
+    ]
+   },
+   {
+    "id": "byui-homeostasis-feedback",
+    "title": "Homeostasis Feedback Response Loops",
+    "url": "https://content.byui.edu/file/a236934c-3c60-4fe9-90aa-d343b3e3a640/1/module1/readings/homeo_feedback.html",
+    "usedFor": [
+     "negative feedback returns a variable toward its set point (sweating, blood glucose by insulin)",
+     "positive feedback increases the deviation; usually a failing negative-feedback loop (severe blood loss), but useful in childbirth: oxytocin strengthens contractions, cervical stretch releases more oxytocin until birth"
+    ]
+   },
+   {
+    "id": "kimball-bio-human-hormones",
+    "title": "Human Hormones (Biology, Kimball §15.6.1)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.06%3A_Hormones/15.6.01%3A_Human_Hormones",
+    "usedFor": [
+     "hormone levels held by homeostatic mechanisms: insulin lowers raised blood glucose and glucagon raises it; low blood Ca²⁺ stimulates and high Ca²⁺ suppresses parathyroid hormone; estrogen suppresses FSH"
+    ]
+   },
+   {
+    "id": "seer-body-functions",
+    "title": "SEER Training Modules: Body Functions & Life Process",
+    "url": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+    "usedFor": [
+     "homeostasis as a state of relative constancy of the internal environment; Claude Bernard’s observation; Walter Cannon named it and stressed that it “means a condition that may vary, but which is relatively constant”"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "homeostasis#1",
+    "field": "summary",
+    "text": "Bodies keep internal conditions near set points by negative feedback (sensor → control centre → effector); positive feedback amplifies."
+   },
+   {
+    "sid": "homeostasis#2",
+    "field": "foundational.body",
+    "text": "Homeostasis is the body’s ability to keep conditions inside relatively stable, such as temperature and blood sugar, even when the outside world changes."
+   },
+   {
+    "sid": "homeostasis#3",
+    "field": "foundational.body",
+    "text": "It works like a home thermostat: when you get too hot, you sweat and the blood vessels in your skin widen to lose heat; when you are too cold, those vessels narrow and your muscles shiver to make heat."
+   },
+   {
+    "sid": "homeostasis#4",
+    "field": "intermediate.body",
+    "text": "A receptor (sensor) detects a change in a variable and signals a control centre, often in the brain, which compares it with the set point and directs an effector to correct it."
+   },
+   {
+    "sid": "homeostasis#5",
+    "field": "intermediate.body",
+    "text": "For body temperature the control centre is the hypothalamus, and the effectors include skeletal muscle, sweat glands and skin blood vessels."
+   },
+   {
+    "sid": "homeostasis#6",
+    "field": "intermediate.body",
+    "text": "Negative feedback reverses a change, bringing the variable back toward its set point."
+   },
+   {
+    "sid": "homeostasis#7",
+    "field": "intermediate.body",
+    "text": "Hormones work this way too: insulin lowers blood glucose when it has risen and glucagon raises it when it has fallen; low blood calcium stimulates parathyroid hormone and high calcium suppresses it."
+   },
+   {
+    "sid": "homeostasis#8",
+    "field": "advanced.body",
+    "text": "Positive feedback pushes a variable further from its set point."
+   },
+   {
+    "sid": "homeostasis#9",
+    "field": "advanced.body",
+    "text": "It is often a sign that negative feedback has failed, as when severe blood loss weakens the heart, but it is useful in childbirth: oxytocin strengthens uterine contractions, stretching of the cervix triggers more oxytocin, and the loop continues until birth."
+   },
+   {
+    "sid": "homeostasis#10",
+    "field": "advanced.body",
+    "text": "Set points can move."
+   },
+   {
+    "sid": "homeostasis#11",
+    "field": "advanced.body",
+    "text": "In an infection the set point for body temperature can rise for a while, which is a fever."
+   },
+   {
+    "sid": "homeostasis#12",
+    "field": "analogy.text",
+    "text": "A home thermostat switching heating on and off to hold a set temperature."
+   },
+   {
+    "sid": "homeostasis#13",
+    "field": "analogy.limits",
+    "text": "Bodies use many overlapping controls, not a single on/off switch, and set points themselves can move."
+   },
+   {
+    "sid": "homeostasis#14",
+    "field": "misconceptions.claim",
+    "text": "Homeostasis means conditions never change."
+   },
+   {
+    "sid": "homeostasis#15",
+    "field": "misconceptions.correction",
+    "text": "Walter Cannon stressed that homeostasis “means a condition that may vary, but which is relatively constant”: values are kept within a normal range, not fixed."
+   },
+   {
+    "sid": "homeostasis#16",
+    "field": "history (cites byui-homeostasis-explained)",
+    "text": "Claude Bernard described the body’s automatic regulation of its internal conditions in 1854, and Walter Cannon named it homeostasis in 1926."
+   }
+  ]
+ },
+ {
+  "slug": "resting-membrane-potential",
+  "title": "Resting membrane potential",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "hodgkin-katz-1949",
+    "title": "The effect of sodium ions on the electrical activity of the giant axon of the squid",
+    "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1949_108",
+    "usedFor": [
+     "membrane-potential equation (4), p. 66, with its outside − inside sign convention",
+     "internal concentrations of the squid axon (K 345, Na 72, Cl 61 mM)",
+     "Table 7 (p. 67): test solutions, permeability ratios for resting, active and refractory nerve, observed and calculated potentials"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "resting-membrane-potential#1",
+    "field": "summary",
+    "text": "Unequal ion concentrations and selective leakiness leave the inside of a resting neuron negative relative to the outside."
+   },
+   {
+    "sid": "resting-membrane-potential#2",
+    "field": "foundational.body",
+    "text": "Every cell is a tiny battery."
+   },
+   {
+    "sid": "resting-membrane-potential#3",
+    "field": "foundational.body",
+    "text": "Pumps in the membrane keep more potassium inside and more sodium outside."
+   },
+   {
+    "sid": "resting-membrane-potential#4",
+    "field": "foundational.body",
+    "text": "Potassium leaks out more easily than sodium leaks in, leaving the inside slightly negative."
+   },
+   {
+    "sid": "resting-membrane-potential#5",
+    "field": "foundational.body",
+    "text": "In a resting nerve cell the inside sits a few tens of millivolts (thousandths of a volt) below the outside — the stored charge that nerve signals use."
+   },
+   {
+    "sid": "resting-membrane-potential#6",
+    "field": "intermediate.body",
+    "text": "The Na⁺/K⁺ pump builds the gradients (more K⁺ inside, more Na⁺ outside)."
+   },
+   {
+    "sid": "resting-membrane-potential#7",
+    "field": "intermediate.body",
+    "text": "At rest, K⁺ leak channels outnumber Na⁺ leak channels, so the membrane is most permeable to K⁺ and the potential sits close to (but less negative than) the K⁺ equilibrium potential."
+   },
+   {
+    "sid": "resting-membrane-potential#8",
+    "field": "intermediate.body",
+    "text": "The exact value varies with cell type and species."
+   },
+   {
+    "sid": "resting-membrane-potential#9",
+    "field": "advanced.body",
+    "text": "For one ion, the Nernst equation gives the voltage that exactly balances its concentration gradient."
+   },
+   {
+    "sid": "resting-membrane-potential#10",
+    "field": "advanced.body",
+    "text": "With several permeant ions, the Goldman–Hodgkin–Katz equation weights each by its permeability; Hodgkin and Katz (1949) used it to show that the nerve impulse involves a large rise in sodium permeability."
+   },
+   {
+    "sid": "resting-membrane-potential#11",
+    "field": "advanced.body",
+    "text": "Membrane potential is measured with an intracellular microelectrode relative to the bath."
+   },
+   {
+    "sid": "resting-membrane-potential#12",
+    "field": "equations.expr",
+    "text": "Nernst equation: E_X = (R·T / (z·F)) · ln([X]out / [X]in)"
+   },
+   {
+    "sid": "resting-membrane-potential#13",
+    "field": "equations.validity",
+    "text": "One ion at equilibrium; uses concentrations in place of activities."
+   },
+   {
+    "sid": "resting-membrane-potential#14",
+    "field": "equations.variable",
+    "text": "E_X = equilibrium potential of ion X (inside relative to outside) [V]"
+   },
+   {
+    "sid": "resting-membrane-potential#15",
+    "field": "equations.variable",
+    "text": "R = molar gas constant [J mol⁻¹ K⁻¹]"
+   },
+   {
+    "sid": "resting-membrane-potential#16",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]"
+   },
+   {
+    "sid": "resting-membrane-potential#17",
+    "field": "equations.variable",
+    "text": "z = charge number of the ion"
+   },
+   {
+    "sid": "resting-membrane-potential#18",
+    "field": "equations.variable",
+    "text": "F = Faraday constant [C mol⁻¹]"
+   },
+   {
+    "sid": "resting-membrane-potential#19",
+    "field": "equations.variable",
+    "text": "[X]out, [X]in = concentrations outside and inside [mol m⁻³]"
+   },
+   {
+    "sid": "resting-membrane-potential#20",
+    "field": "equations.expr",
+    "text": "Goldman–Hodgkin–Katz voltage equation: V = (R·T/F) · ln((P_K[K⁺]out + P_Na[Na⁺]out + P_Cl[Cl⁻]in) / (P_K[K⁺]in + P_Na[Na⁺]in + P_Cl[Cl⁻]out))"
+   },
+   {
+    "sid": "resting-membrane-potential#21",
+    "field": "equations.validity",
+    "text": "Steady state, constant field across the membrane, independent ion movement, monovalent ions; ignores pump current."
+   },
+   {
+    "sid": "resting-membrane-potential#22",
+    "field": "equations.variable",
+    "text": "V = membrane potential (inside relative to outside) [V]"
+   },
+   {
+    "sid": "resting-membrane-potential#23",
+    "field": "equations.variable",
+    "text": "P_K, P_Na, P_Cl = membrane permeabilities to each ion [m s⁻¹]"
+   },
+   {
+    "sid": "resting-membrane-potential#24",
+    "field": "equations.variable",
+    "text": "[ion]in/out = concentrations inside and outside [mol m⁻³]"
+   },
+   {
+    "sid": "resting-membrane-potential#25",
+    "field": "equations.variable",
+    "text": "R, T, F = gas constant, absolute temperature, Faraday constant"
+   },
+   {
+    "sid": "resting-membrane-potential#26",
+    "field": "misconceptions.claim",
+    "text": "The resting potential is mainly made by the pump moving more charge out."
+   },
+   {
+    "sid": "resting-membrane-potential#27",
+    "field": "misconceptions.correction",
+    "text": "The pump’s direct charge effect is small; the potential arises mostly from K⁺ leaking down the gradients the pump maintains."
+   }
+  ]
+ },
+ {
+  "slug": "action-potential",
+  "title": "The action potential (nerve impulse)",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "seer-nerve-tissue",
+    "title": "SEER Training Modules: Nerve Tissue",
+    "url": "https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+    "usedFor": [
+     "neuron cell body, dendrites, single axon; myelin from Schwann cells and oligodendrocytes; nodes of Ranvier"
+    ]
+   },
+   {
+    "id": "hodgkin-huxley-1952",
+    "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+    "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1952_117",
+    "usedFor": [
+     "membrane equation (26) and gating equations (7), (15), (16); rate constants (12), (13), (20), (21), (23), (24)",
+     "Table 3 constants; Q10 = 3 and φ = 3^((T − 6·3)/10)",
+     "eq. (34): 18·8 m/sec calculated, 21·2 m/sec measured"
+    ]
+   },
+   {
+    "id": "hodgkin-katz-1949",
+    "title": "The effect of sodium ions on the electrical activity of the giant axon of the squid",
+    "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1949_108",
+    "usedFor": [
+     "membrane-potential equation (4), p. 66, with its outside − inside sign convention",
+     "internal concentrations of the squid axon (K 345, Na 72, Cl 61 mM)",
+     "Table 7 (p. 67): test solutions, permeability ratios for resting, active and refractory nerve, observed and calculated potentials"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "action-potential#1",
+    "field": "summary",
+    "text": "Reaching threshold opens voltage-gated sodium channels; the inside briefly turns positive, then potassium outflow resets it."
+   },
+   {
+    "sid": "action-potential#2",
+    "field": "foundational.body",
+    "text": "A nerve signal is a brief flip in a neuron’s voltage that races along its long fibre (the axon)."
+   },
+   {
+    "sid": "action-potential#3",
+    "field": "foundational.body",
+    "text": "Once the voltage is pushed past a trigger level (threshold), sodium gates fly open, sodium rushes in and the inside turns positive; then potassium gates open and restore it."
+   },
+   {
+    "sid": "action-potential#4",
+    "field": "foundational.body",
+    "text": "It is all-or-nothing, like a mousetrap: once it is triggered, it fires fully."
+   },
+   {
+    "sid": "action-potential#5",
+    "field": "foundational.body",
+    "text": "A stronger stimulus gives more frequent spikes, not bigger ones."
+   },
+   {
+    "sid": "action-potential#6",
+    "field": "intermediate.body",
+    "text": "The sequence:"
+   },
+   {
+    "sid": "action-potential#7",
+    "field": "intermediate.steps",
+    "text": "Depolarisation to threshold opens voltage-gated Na⁺ channels."
+   },
+   {
+    "sid": "action-potential#8",
+    "field": "intermediate.steps",
+    "text": "Na⁺ influx drives the membrane potential positive (the overshoot)."
+   },
+   {
+    "sid": "action-potential#9",
+    "field": "intermediate.steps",
+    "text": "Repolarisation: Na⁺ channels inactivate and voltage-gated K⁺ channels open; K⁺ leaves."
+   },
+   {
+    "sid": "action-potential#10",
+    "field": "intermediate.steps",
+    "text": "Hyperpolarisation: K⁺ outflow briefly overshoots the resting level."
+   },
+   {
+    "sid": "action-potential#11",
+    "field": "intermediate.steps",
+    "text": "Refractory period: Na⁺ channels cannot reopen yet, so the impulse travels one way."
+   },
+   {
+    "sid": "action-potential#12",
+    "field": "advanced.body",
+    "text": "Hodgkin and Huxley (1952) described the squid giant axon membrane as a capacitor in parallel with voltage- and time-dependent Na⁺ and K⁺ conductances and a leak; their model predicted the propagated spike and a conduction velocity of 18·8 m/s against 21·2 m/s measured."
+   },
+   {
+    "sid": "action-potential#13",
+    "field": "advanced.body",
+    "text": "In myelinated axons the spike regenerates only at nodes of Ranvier (gaps between myelin segments), jumping between them (saltatory conduction), which is faster and uses less energy."
+   },
+   {
+    "sid": "action-potential#14",
+    "field": "analogy.text",
+    "text": "A row of dominoes: each section of membrane, once tipped past threshold, tips the next."
+   },
+   {
+    "sid": "action-potential#15",
+    "field": "analogy.limits",
+    "text": "Unlike dominoes, the membrane resets itself within milliseconds and the refractory period, not gravity, sets the direction."
+   },
+   {
+    "sid": "action-potential#16",
+    "field": "equations.expr",
+    "text": "Hodgkin–Huxley membrane equation: C_m·dV/dt = −[g_Na·m³h·(V − E_Na) + g_K·n⁴·(V − E_K) + g_L·(V − E_L)] + I_ext"
+   },
+   {
+    "sid": "action-potential#17",
+    "field": "equations.validity",
+    "text": "Fitted to the squid giant axon at a given temperature (rates scale with Q10); other neurons have additional channel types."
+   },
+   {
+    "sid": "action-potential#18",
+    "field": "equations.validity",
+    "text": "Written here in the modern sign convention."
+   },
+   {
+    "sid": "action-potential#19",
+    "field": "equations.variable",
+    "text": "C_m = membrane capacitance per area [F m⁻²]"
+   },
+   {
+    "sid": "action-potential#20",
+    "field": "equations.variable",
+    "text": "V = membrane potential [V]"
+   },
+   {
+    "sid": "action-potential#21",
+    "field": "equations.variable",
+    "text": "g_Na, g_K, g_L = maximum sodium, potassium and leak conductances per area [S m⁻²]"
+   },
+   {
+    "sid": "action-potential#22",
+    "field": "equations.variable",
+    "text": "m, h, n = gating variables (0–1) with their own voltage-dependent kinetics"
+   },
+   {
+    "sid": "action-potential#23",
+    "field": "equations.variable",
+    "text": "E_Na, E_K, E_L = reversal potentials [V]"
+   },
+   {
+    "sid": "action-potential#24",
+    "field": "equations.variable",
+    "text": "I_ext = applied current per area [A m⁻²]"
+   },
+   {
+    "sid": "action-potential#25",
+    "field": "equations.variable",
+    "text": "t = time [s]"
+   },
+   {
+    "sid": "action-potential#26",
+    "field": "misconceptions.claim",
+    "text": "Stronger stimuli make bigger action potentials."
+   },
+   {
+    "sid": "action-potential#27",
+    "field": "misconceptions.correction",
+    "text": "Spikes are all-or-nothing; intensity is coded mainly by firing frequency and the number of neurons firing."
+   },
+   {
+    "sid": "action-potential#28",
+    "field": "misconceptions.claim",
+    "text": "Nerve signals are electrons flowing along the nerve like current in a wire."
+   },
+   {
+    "sid": "action-potential#29",
+    "field": "misconceptions.correction",
+    "text": "The impulse is a wave of ion flows across the membrane, regenerated along the axon."
+   }
+  ]
+ },
+ {
+  "slug": "synaptic-transmission",
+  "title": "Synaptic transmission and neurotransmitters",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nigms-biobeat-nerve-2022",
+    "title": "Science Snippet: Get to Know Your Nerve Cells!",
+    "url": "https://www.nigms.nih.gov/biobeat/2022/02/science-snippet-get-to-know-your-nerve-cells",
+    "usedFor": [
+     "billions of interconnected nerve cells; neurotransmitters released into the synapse"
+    ]
+   },
+   {
+    "id": "azevedo-2009",
+    "title": "Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain",
+    "url": "https://doi.org/10.1002/cne.21974",
+    "usedFor": [
+     "86.1 ± 8.1 billion neurons and 84.6 ± 9.8 billion nonneuronal cells in the adult male human brain"
+    ]
+   },
+   {
+    "id": "kimball-synapses",
+    "title": "Biology (Kimball): 15.8B: Synapses",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.08%3A_Nervous_System/15.8B%3A_Synapses",
+    "usedFor": [
+     "chemical synapse cleft ~20 nm; electrical synapses via gap junctions (~2 nm) up to ten times faster",
+     "Ca²⁺ influx triggers exocytosis of vesicles; ACh opens ligand-gated Na⁺ channels; GABA_A is a ligand-gated Cl⁻ channel (~1 ms); GABA_B acts via a G protein to open K⁺ channels (up to ~1 s)",
+     "threshold about −50 mV; IPSPs to about −80 mV; ACh removed by acetylcholinesterase; other transmitters taken back into the knob by active transport"
+    ]
+   },
+   {
+    "id": "kimball-neurons",
+    "title": "Biology (Kimball): 15.8A: Neurons",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.08%3A_Nervous_System/15.8A%3A_Neurons",
+    "usedFor": [
+     "impulses recorded with an intracellular electrode and traced on an oscilloscope",
+     "EPSPs in quick succession, or from separate synapses, add together; the axon initial segment sums EPSPs and IPSPs and fires only if net depolarisation exceeds its threshold (about −50 mV in mammals)"
+    ]
+   },
+   {
+    "id": "ju-patch-clamp",
+    "title": "Neuroscience (Ju): 3.2 Patch-Clamp Electrophysiology",
+    "url": "https://med.libretexts.org/Bookshelves/Pharmacology_and_Neuroscience/Neuroscience_(Ju)/03%3A_Fundamental_Neuroscience_Techniques/3.02%3A_Patch-Clamp_Electrophysiology",
+    "usedFor": [
+     "gigaohm seal between membrane and a glass or quartz micropipette; cell-attached, whole-cell, inside-out, outside-out and perforated-patch configurations",
+     "current clamp measures membrane potential, voltage clamp manipulates it; channel properties on millisecond timescales; cell-attached mode records single-channel currents and synaptic potentials",
+     "limits: whole-cell dialysis can wash out second messengers (rundown); excised patches lose intracellular signalling; perforated patch is noisier and loses single-channel resolution"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "synaptic-transmission#1",
+    "field": "summary",
+    "text": "At a chemical synapse, an arriving impulse lets Ca²⁺ in, vesicles release neurotransmitter, and it opens channels on the next cell."
+   },
+   {
+    "sid": "synaptic-transmission#2",
+    "field": "foundational.body",
+    "text": "Neurons do not quite touch."
+   },
+   {
+    "sid": "synaptic-transmission#3",
+    "field": "foundational.body",
+    "text": "Where one meets the next is a synapse, with a tiny gap."
+   },
+   {
+    "sid": "synaptic-transmission#4",
+    "field": "foundational.body",
+    "text": "The electrical signal is turned into a chemical one: the first neuron releases a chemical messenger (a neurotransmitter), which drifts across and triggers the next cell."
+   },
+   {
+    "sid": "synaptic-transmission#5",
+    "field": "foundational.body",
+    "text": "Your brain contains billions of interconnected nerve cells signalling this way."
+   },
+   {
+    "sid": "synaptic-transmission#6",
+    "field": "intermediate.body",
+    "text": "The steps at a chemical synapse:"
+   },
+   {
+    "sid": "synaptic-transmission#7",
+    "field": "intermediate.steps",
+    "text": "An action potential depolarises the axon terminal."
+   },
+   {
+    "sid": "synaptic-transmission#8",
+    "field": "intermediate.steps",
+    "text": "Voltage-gated Ca²⁺ channels open and calcium enters."
+   },
+   {
+    "sid": "synaptic-transmission#9",
+    "field": "intermediate.steps",
+    "text": "Calcium triggers synaptic vesicles to fuse with the membrane, releasing neurotransmitter into the cleft."
+   },
+   {
+    "sid": "synaptic-transmission#10",
+    "field": "intermediate.steps",
+    "text": "Neurotransmitter binds receptors on the postsynaptic membrane, opening ion channels."
+   },
+   {
+    "sid": "synaptic-transmission#11",
+    "field": "intermediate.steps",
+    "text": "The signal ends when the transmitter is taken back up, broken down by enzymes, or diffuses away."
+   },
+   {
+    "sid": "synaptic-transmission#12",
+    "field": "advanced.body",
+    "text": "At a chemical synapse the cleft is about 20 nm wide."
+   },
+   {
+    "sid": "synaptic-transmission#13",
+    "field": "advanced.body",
+    "text": "Fast responses use ligand-gated channels: acetylcholine opens sodium channels, and the Na⁺ influx depolarises the cell (an excitatory postsynaptic potential, EPSP); GABA binding to the GABA_A receptor, itself a chloride channel, lets Cl⁻ in and inhibits, in about 1 ms."
+   },
+   {
+    "sid": "synaptic-transmission#14",
+    "field": "advanced.body",
+    "text": "Slow responses go through G proteins: GABA at GABA_B receptors activates a G protein that opens nearby K⁺ channels, taking as long as about 1 s."
+   },
+   {
+    "sid": "synaptic-transmission#15",
+    "field": "advanced.body",
+    "text": "Acetylcholine is removed by the enzyme acetylcholinesterase; other transmitters are taken back into the presynaptic terminal by active transport."
+   },
+   {
+    "sid": "synaptic-transmission#16",
+    "field": "advanced.body",
+    "text": "The postsynaptic neuron integrates its inputs."
+   },
+   {
+    "sid": "synaptic-transmission#17",
+    "field": "advanced.body",
+    "text": "EPSPs arriving in quick succession, or from separate synapses, add together, while inhibitory potentials (IPSPs, which can drive the membrane to about −80 mV) oppose them."
+   },
+   {
+    "sid": "synaptic-transmission#18",
+    "field": "advanced.body",
+    "text": "The axon initial segment, which has a lower threshold than the rest of the cell, sums them all, and an action potential starts only if the net depolarisation reaches threshold (about −50 mV in mammalian neurons)."
+   },
+   {
+    "sid": "synaptic-transmission#19",
+    "field": "advanced.body",
+    "text": "The step list above is a simplification: electrical synapses instead join cells through gap junctions (a gap of about 2 nm) and transmit up to ten times faster than chemical ones."
+   },
+   {
+    "sid": "synaptic-transmission#20",
+    "field": "advanced.body",
+    "text": "How it is measured: classic recordings use an electrode inside the cell, with voltage changes traced on an oscilloscope."
+   },
+   {
+    "sid": "synaptic-transmission#21",
+    "field": "advanced.body",
+    "text": "In patch clamp, a glass or quartz micropipette forms a gigaohm seal with the membrane."
+   },
+   {
+    "sid": "synaptic-transmission#22",
+    "field": "advanced.body",
+    "text": "Current clamp then measures the membrane potential, and voltage clamp lets the experimenter control it."
+   },
+   {
+    "sid": "synaptic-transmission#23",
+    "field": "advanced.body",
+    "text": "A cell-attached patch can record single-channel currents and synaptic potentials on millisecond timescales."
+   },
+   {
+    "sid": "synaptic-transmission#24",
+    "field": "advanced.body",
+    "text": "Each configuration has limits: whole-cell recording can wash out intracellular second messengers, and an excised patch loses the intracellular signalling that acts on its channels."
+   },
+   {
+    "sid": "synaptic-transmission#25",
+    "field": "examples",
+    "text": "Acetylcholine (nerve–muscle junctions), dopamine and serotonin (biogenic amines), glutamate and GABA (amino acids), endorphins (neuropeptides)."
+   },
+   {
+    "sid": "synaptic-transmission#26",
+    "field": "misconceptions.claim",
+    "text": "Each neurotransmitter is either “excitatory” or “inhibitory” by nature."
+   },
+   {
+    "sid": "synaptic-transmission#27",
+    "field": "misconceptions.correction",
+    "text": "The effect depends on the receptor it binds; the same transmitter can excite one cell and inhibit another."
+   }
+  ]
+ }
+]

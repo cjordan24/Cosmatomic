@@ -1,0 +1,398 @@
+{
+ "group": "W8-B",
+ "pages": [
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node23.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node24.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node44.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node47.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_13.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_16.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.info/electric-potential/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elefie.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/gaulaw.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capac.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/kirchw.html",
+   "status": "failed",
+   "note": "404"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "fitzpatrick-316-field-lines",
+   "title": "Electric Field-Lines",
+   "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node23.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "University of Texas at Austin",
+   "usedFor": [
+    "field-lines: tangent gives field direction, spacing gives strength; begin on positive charges, end on negative charges, never cross in vacuum"
+   ]
+  },
+  {
+   "id": "fitzpatrick-316-gauss-law",
+   "title": "Gauss' Law",
+   "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node24.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "University of Texas at Austin",
+   "usedFor": [
+    "Gauss' law: closed-surface integral of E·dS equals enclosed charge Q divided by epsilon-0; the integral is the electric flux, proportional to field-lines piercing the surface"
+   ]
+  },
+  {
+   "id": "physics-info-electric-potential",
+   "title": "Electric Potential",
+   "url": "https://physics.info/electric-potential/",
+   "kind": "book",
+   "authors": "Glenn Elert",
+   "year": "2026",
+   "institution": "The Physics Hypertextbook",
+   "usedFor": [
+    "field is force on a test charge per charge at every location; non-calculus derivation with average values gives E d = change in V, field times displacement is potential"
+   ]
+  },
+  {
+   "id": "kuphaldt-dc-ch10-network-analysis",
+   "title": "Lessons In Electric Circuits, Vol. I (DC), Chapter 10: Network Analysis",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "Lessons In Electric Circuits",
+   "usedFor": [
+    "branch current method: assume current directions, write KCL and KVL equations, one equation per unknown, solve; a negative result means the assumed direction was wrong"
+   ]
+  },
+  {
+   "id": "kuphaldt-dc-ch13-capacitors",
+   "title": "Lessons In Electric Circuits, Vol. I (DC), Chapter 13: Capacitors",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_13.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "Lessons In Electric Circuits",
+   "usedFor": [
+    "capacitor is two conductors separated by an insulator; stores energy in electric field; charged capacitor stays charged; current decays to zero as capacitor voltage reaches source voltage"
+   ]
+  },
+  {
+   "id": "kuphaldt-dc-ch16-rc-lr-time-constants",
+   "title": "Lessons In Electric Circuits, Vol. I (DC), Chapter 16: RC and L/R Time Constants",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_16.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "Lessons In Electric Circuits",
+   "usedFor": [
+    "series RC time constant is resistance times capacitance, in seconds, symbol tau; voltage and current approach final values along exponential curves, about 63 percent per time constant"
+   ]
+  },
+  {
+   "id": "fitzpatrick-316-capacitance",
+   "title": "Capacitance",
+   "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node44.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "University of Texas at Austin",
+   "usedFor": [
+    "capacitance C is defined as ratio of charge Q to voltage V; measures ability to store charge; unit farad equals coulomb per volt"
+   ]
+  },
+  {
+   "id": "fitzpatrick-316-energy-stored-capacitors",
+   "title": "Energy Stored by Capacitors",
+   "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node47.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2007",
+   "institution": "University of Texas at Austin",
+   "usedFor": [
+    "work to charge a capacitor is the stored energy W = Q^2/2C = CV^2/2 = QV/2, valid for any capacitor; the field between plates opposes further charge transfer; energy sits in the electric field"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "electric-field",
+   "add_sources": [
+    "fitzpatrick-316-field-lines",
+    "fitzpatrick-316-gauss-law",
+    "physics-info-electric-potential"
+   ],
+   "remove_sources": [],
+   "note": "BU pages excluded; field lines, Gauss and E d = dV now from Fitzpatrick and physics.info."
+  },
+  {
+   "slug": "kirchhoffs-circuit-rules",
+   "add_sources": [
+    "kuphaldt-dc-ch10-network-analysis"
+   ],
+   "remove_sources": [],
+   "note": "Steps now backed by Kuphaldt branch-current method; loop rule by existing hyperphysics-ohm."
+  },
+  {
+   "slug": "kirchhoff-circuit-laws",
+   "add_sources": [
+    "kuphaldt-dc-ch10-network-analysis",
+    "hyperphysics-ohm"
+   ],
+   "remove_sources": [],
+   "note": "Steps backed by Kuphaldt ch10; loop law by hyperphysics-ohm."
+  },
+  {
+   "slug": "rc-circuit-time-constant",
+   "add_sources": [
+    "kuphaldt-dc-ch13-capacitors",
+    "kuphaldt-dc-ch16-rc-lr-time-constants",
+    "fitzpatrick-316-capacitance",
+    "fitzpatrick-316-energy-stored-capacitors"
+   ],
+   "remove_sources": [],
+   "note": "Formula images replaced by Fitzpatrick text-LaTeX pages; Kuphaldt for plates and time constant."
+  },
+  {
+   "slug": "rc-time-constant",
+   "add_sources": [
+    "kuphaldt-dc-ch13-capacitors",
+    "fitzpatrick-316-capacitance"
+   ],
+   "remove_sources": [],
+   "note": "MIT PDF claims re-sourced to Kuphaldt ch13 and Fitzpatrick."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "electric-field#2",
+   "v": "FIX",
+   "new": "At every point in space around a charge, the electric field is the force a test charge would feel there, divided by its charge.",
+   "src": "physics-info-electric-potential",
+   "quote": "The electric field is the force on a test charge divided by its charge for every location in space.",
+   "why": "'region' and 'push or pull' reworded to page definition"
+  },
+  {
+   "sid": "electric-field#3",
+   "v": "SUPPORTED",
+   "src": "fitzpatrick-316-field-lines",
+   "quote": "the tangent to the field-lines is always directed radially away from the charge, giving the correct direction for the electric field."
+  },
+  {
+   "sid": "electric-field#4",
+   "v": "DROP",
+   "why": "comb example not on any readable page"
+  },
+  {
+   "sid": "electric-field#6",
+   "v": "SUPPORTED",
+   "src": "fitzpatrick-316-field-lines",
+   "quote": "begin on positive charges, end on negative charges, and are unbroken and never cross"
+  },
+  {
+   "sid": "electric-field#10",
+   "v": "SUPPORTED",
+   "src": "fitzpatrick-316-gauss-law",
+   "quote": "\\oint_S {\\bf E}\\cdot d{\\bf S}=\\frac{Q}{\\epsilon_0}"
+  },
+  {
+   "sid": "electric-field#16",
+   "v": "FIX",
+   "new": "Field times displacement: E · d = ΔV",
+   "src": "physics-info-electric-potential",
+   "quote": "Ed = ∆V",
+   "why": "page gives Ed = change in V, with average field"
+  },
+  {
+   "sid": "electric-field#17",
+   "v": "FIX",
+   "new": "Uses the average field over the distance d.",
+   "src": "physics-info-electric-potential",
+   "quote": "The only thing that's changed is we're dealing with average values right now.",
+   "why": "page says average values; plates example not on page"
+  },
+  {
+   "sid": "electric-field#19",
+   "v": "FIX",
+   "new": "d = displacement along the field [m]",
+   "src": "physics-info-electric-potential",
+   "quote": "Recall that work is force times displacement (d).",
+   "why": "page calls d displacement"
+  },
+  {
+   "sid": "electric-field#21",
+   "v": "FIX",
+   "new": "They are a way to draw the field: the field direction is tangent to the lines, and close spacing shows a strong field.",
+   "src": "fitzpatrick-316-field-lines",
+   "quote": "An electric field can be represented diagrammatically as a set of lines with arrows on",
+   "why": "inertia clause not on any page"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#7",
+   "v": "FIX",
+   "new": "Loop rule: around any closed loop, the voltage changes add up to zero (energy per charge is conserved).",
+   "src": "hyperphysics-ohm",
+   "quote": "The voltage changes around any closed loop must sum to zero.",
+   "why": "page says changes sum to zero, not rises equal drops"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#9",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "In this method, we assume directions of currents in a network, then write equations describing their relationships to each other through Kirchhoff's and Ohm's Laws."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#10",
+   "v": "FIX",
+   "new": "Write the junction rule at the junctions you need, so that you have one equation for every unknown current.",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "Once we have one equation for every unknown current, we can solve the simultaneous equations and determine all currents",
+   "why": "'every junction but one' not on page"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#11",
+   "v": "FIX",
+   "new": "Write the loop rule for each loop of the circuit.",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "(4) Write KVL equations for each loop of the circuit, substituting the product IR for E in each resistor term of the equations.",
+   "why": "'independent' not on page"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#12",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "In this case, it means that our assumed direction for I3 was opposite of its real direction."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#5",
+   "v": "FIX",
+   "new": "Second: going round any closed loop, the voltage changes add up to zero.",
+   "src": "hyperphysics-ohm",
+   "quote": "The voltage changes around any closed loop must sum to zero.",
+   "why": "page says changes sum to zero, not gains equal drops"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#9",
+   "v": "FIX",
+   "new": "To analyse a circuit, assume a direction for each unknown current, write junction and loop equations until you have one for every unknown, and solve the simultaneous equations.",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "Once we have one equation for every unknown current, we can solve the simultaneous equations and determine all currents",
+   "why": "'per independent node/loop' not on page"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#10",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "In this case, it means that our assumed direction for I3 was opposite of its real direction."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#11",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "(1) Choose a node and assume directions of currents."
+  },
+  {
+   "sid": "rc-circuit-time-constant#1",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-dc-ch16-rc-lr-time-constants",
+   "quote": "In a series RC circuit, the time constant is equal to the total resistance in ohms multiplied by the total capacitance in farads."
+  },
+  {
+   "sid": "rc-circuit-time-constant#2",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-dc-ch13-capacitors",
+   "quote": "For very small capacitors, two circular plates sandwiching an insulating material will suffice."
+  },
+  {
+   "sid": "rc-circuit-time-constant#12",
+   "v": "SUPPORTED",
+   "src": "fitzpatrick-316-energy-stored-capacitors",
+   "quote": "W = \\frac{Q^2}{2\\,C} = \\frac{C\\,V^2}{2} = \\frac{Q \\,V}{2}"
+  },
+  {
+   "sid": "rc-circuit-time-constant#15",
+   "v": "SUPPORTED",
+   "src": "fitzpatrick-316-capacitance",
+   "quote": "The units of capacitance are called farads (F), and are equivalent to coulombs per volt"
+  },
+  {
+   "sid": "rc-time-constant#2",
+   "v": "SUPPORTED",
+   "src": "fitzpatrick-316-capacitance",
+   "quote": "to store electric charge is its capacitance"
+  },
+  {
+   "sid": "rc-time-constant#4",
+   "v": "FIX",
+   "new": "As the capacitor charges its voltage rises toward the source voltage, so the charging current keeps falling and decays to zero once they are equal.",
+   "src": "kuphaldt-dc-ch13-capacitors",
+   "quote": "until the capacitor's voltage equals that of the source. Once the capacitor voltage reaches this final (charged) state, its current decays to zero.",
+   "why": "'harder to add more' wording not on page"
+  },
+  {
+   "sid": "rc-time-constant#11",
+   "v": "FIX",
+   "new": "It stores energy in its electric field, and a charged capacitor tends to stay charged, so its voltage carries a memory of what happened before.",
+   "src": "kuphaldt-dc-ch13-capacitors",
+   "quote": "A charged capacitor tends to stay charged; a discharged capacitor tends to stay discharged.",
+   "why": "memory claim reworded to page"
+  },
+  {
+   "sid": "rc-time-constant#22",
+   "v": "SUPPORTED",
+   "src": "fitzpatrick-316-capacitance",
+   "quote": "The units of capacitance are called farads (F), and are equivalent to coulombs per volt"
+  }
+ ]
+}

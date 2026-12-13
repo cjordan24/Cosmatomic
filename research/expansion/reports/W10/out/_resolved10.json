@@ -1,0 +1,79 @@
+{
+ "wave": "W10",
+ "date": "2026-12-13",
+ "cache": "fresh (scratchpad/cache10-verify, cache10-orch), robots.txt first",
+ "auditor_verdicts": {
+  "W7-dropped (81)": {
+   "SUPPORTED": 15,
+   "FIX": 37,
+   "DROP": 29
+  },
+  "W6-DROP never applied (21)": {
+   "SUPPORTED": 5,
+   "FIX": 9,
+   "DROP": 7
+  }
+ },
+ "verify10": "53 pages re-fetched, 0 failed, 0 quote failures; 4 LibreTexts sources flagged by host rule, checked: none is an OpenStax copy (pgcc-libretexts-vis-viva and libretexts-ph-scale credit only 'LibreTexts')",
+ "orchestrator_overrides": [
+  {
+   "sids": [
+    "air-parcel#27",
+    "air-parcel#29",
+    "air-parcel#31"
+   ],
+   "auditor": "DROP",
+   "decision": "KEEP (supported)",
+   "src": "psu-meteo300-skewt",
+   "page_text": [
+    "Approximately, θ e ≈θ+ l v w c p",
+    "where Θ is the potential temperature, lv is the latent heat of vaporization, w is the water vapor mixing ratio, and cp is the specific heat capacity at constant pressure"
+   ],
+   "note": "auditor missed it: page writes capital Θ and the formula is flattened MathJax [3.15]"
+  },
+  {
+   "sid": "air-parcel#28",
+   "auditor": "DROP",
+   "decision": "FIX",
+   "new": "Approximation; θe is conserved when an air parcel undergoes an adiabatic process.",
+   "src": "psu-meteo300-skewt",
+   "page_text": "The equivalent potential temperature, Θe is conserved when an air parcel or air mass undergoes an adiabatic process"
+  }
+ ],
+ "held_for_user": [
+  {
+   "sid": "mean-and-standard-deviation#22",
+   "text": "The mean of 1 and 2 is 1.5, which is not in the data.",
+   "why": "W6+W10 DROP (no page states it), but it is plain arithmetic; left in place pending user decision"
+  },
+  {
+   "sid": "vectors#25",
+   "text": "At right angles they give 5; opposite, they give 1.",
+   "why": "same: arithmetic on the vectors 3 and 4; left in place pending user decision"
+  }
+ ],
+ "w6_equation_leftovers_fix (17)": {
+  "applied": 16,
+  "kept": [
+   "photosynthesis#21: 6 CO2 + 6 H2O form kept; it is Kimball's 12-H2O equation with 6 H2O cancelled, and the 12-H2O form is already the concept's second equation"
+  ],
+  "quotes": "all 17 re-checked FOUND in fresh cache",
+  "judgement": "exponential-growth-decay#22: Lamar works ln(1/2)/k only for carbon-14; T = ln 2/|k| generalises that worked example"
+ },
+ "coulomb#6_conservation": {
+  "src": "utexas-fitzpatrick-em-coulomb",
+  "url": "https://farside.ph.utexas.edu/teaching/em/lectures/node28.html",
+  "page_text": "electric charge is a conserved quantity (i.e., the net charge of the Universe can neither increase or decrease)",
+  "robots": "Allow: /",
+  "http": 200
+ },
+ "apply_bug_fixed_by_hand": "apply10 inserted adjacent restored sentences after the same neighbour, reversing 4 pairs: buoyancy-flotation#4/5, conservation-of-energy#16/17, kirchhoffs-circuit-rules#31/32, rc-time-constant#13/14; swapped back",
+ "auditor_flags_accepted": [
+  "earth-energy-budget#13: page has ε·σ·Ts⁴ = S(1−α)/4 with ε≈1; app form is the ε=1 case (W9 φ=0 precedent)",
+  "rc-time-constant#13: e^(−t/RC) is an image on Kuphaldt; text defines e and the '1 minus the fraction' × (Final − Start) form",
+  "volcanoes#30: URI scale reads '103 - 105 poise' / 'Water: 10-2poise' (flattened superscripts)",
+  "heisenberg#11 'exact within QM' ← SEP 'theorems of the quantum mechanical formalism'",
+  "logic-gates#4 'combines AND with NOT' inferred from 'not fastened when motor running'",
+  "faradays#5, buoyancy#5, electrical-power-dissipation#4: examples swapped for the page's own examples"
+ ]
+}

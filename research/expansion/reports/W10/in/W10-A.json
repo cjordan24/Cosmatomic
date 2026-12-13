@@ -1,0 +1,1401 @@
+[
+ {
+  "slug": "alternating-and-direct-current",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-ac-power",
+    "title": "Power in AC Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/powerac.html",
+    "usedFor": [
+     "AC voltages and currents quoted as effective (rms) values; instantaneous power P = VI as for DC; average power reduced by the power factor relative to a DC circuit"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-circuits",
+    "title": "Electric Circuits",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node54.html",
+    "usedFor": [
+     "in a steady state the current out of the battery’s positive terminal equals the current back into its negative terminal; DC current always flows one way, AC current periodically switches direction"
+    ]
+   },
+   {
+    "id": "hyperphysics-ac-resistor",
+    "title": "Resistor AC Behavior",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/acres.html",
+    "usedFor": [
+     "AC currents and voltages are generally stated as rms values (square, average, square root); rms values put average AC power in the same form as DC power in a resistor; the average of sine squared over a period is 1/2"
+    ]
+   },
+   {
+    "id": "kuphaldt-ac-ch1",
+    "title": "Lessons In Electric Circuits -- Volume II (AC) - Chapter 1: Basic AC Theory",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "usedFor": [
+     "Defines DC and AC; alternators produce sine-wave AC via Faraday's law; transformers work only with AC; frequency, peak, RMS and conversion factors valid only for pure waveshapes."
+    ]
+   },
+   {
+    "id": "hyperphysics-household-wiring",
+    "title": "Household Electric Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html",
+    "usedFor": [
+     "US household 120 V circuits are wired in parallel, so appliances get the same voltage, draw different currents and can be used independently"
+    ]
+   },
+   {
+    "id": "hyperphysics-ac-phase",
+    "title": "Phase Relationships in AC Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/phase.html",
+    "usedFor": [
+     "With capacitors or inductors, current and voltage do not peak together; the phase difference is shown with phasor diagrams."
+    ]
+   },
+   {
+    "id": "physics-info-alternating-current",
+    "title": "Alternating Current",
+    "url": "https://physics.info/current-alternating/",
+    "usedFor": [
+     "sinusoidal AC written as V(t) = V sin(2πft + φ), V the maximum voltage (amplitude), f the frequency, φ the phase; root mean square of a sinusoid is its amplitude over √2 (V_rms = V/√2, I_rms = I/√2)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "alternating-and-direct-current#5",
+    "field": "foundational.body",
+    "text": "Phones and laptops convert it to DC in their chargers.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Mains electricity from a wall socket is AC because generators naturally produce it and transformers can easily change its voltage.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Chargers converting AC to DC are not on any readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "conservation-of-energy",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-conservation",
+    "title": "Conservation Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/conser.html",
+    "usedFor": [
+     "energy can neither be created nor destroyed; total energy of an isolated system is constant; momentum of an isolated system is constant"
+    ]
+   },
+   {
+    "id": "hyperphysics-work-energy-power",
+    "title": "Work, Energy and Power",
+    "url": "https://hyperphysics.gsu.edu/hbase/work.html",
+    "usedFor": [
+     "Work involves a force and movement in the direction of the force; energy is the capacity for doing work; power is the rate of doing work (100 J in one second is 100 W)"
+    ]
+   },
+   {
+    "id": "hyperphysics-kinetic-energy",
+    "title": "Kinetic Energy",
+    "url": "https://hyperphysics.gsu.edu/hbase/ke.html",
+    "usedFor": [
+     "Kinetic energy is energy of motion of a point mass; the classical expression assumes speeds much less than c; total mechanical energy is kinetic plus potential"
+    ]
+   },
+   {
+    "id": "physinfo-energy-summary",
+    "title": "Energy - Summary – The Physics Hypertextbook",
+    "url": "https://physics.info/energy/summary.shtml",
+    "usedFor": [
+     "Energy as ability to do work; forms: potential (position, arrangement) and kinetic (motion), including thermal energy as random microscopic motion; work-energy theorem"
+    ]
+   },
+   {
+    "id": "physinfo-kinetic-energy-summary",
+    "title": "Kinetic Energy - Summary – The Physics Hypertextbook",
+    "url": "https://physics.info/energy-kinetic/summary.shtml",
+    "usedFor": [
+     "Kinetic energy is the energy of motion; general equation K = ½mv²"
+    ]
+   },
+   {
+    "id": "physinfo-potential-energy-summary",
+    "title": "Potential Energy - Summary – The Physics Hypertextbook",
+    "url": "https://physics.info/energy-potential/summary.shtml",
+    "usedFor": [
+     "∆Ug = mg∆h assumes nearly constant g and small height change; conservative forces do path-independent work with a potential energy, nonconservative forces do path-dependent work"
+    ]
+   },
+   {
+    "id": "physinfo-energy-conservation-summary",
+    "title": "Conservation of Energy - Summary – The Physics Hypertextbook",
+    "url": "https://physics.info/energy-conservation/summary.shtml",
+    "usedFor": [
+     "When objects interact energy can change form or be transferred; total energy of a closed system is constant; energy can neither be created nor destroyed"
+    ]
+   },
+   {
+    "id": "hyperphysics-first-law",
+    "title": "First Law of Thermodynamics",
+    "url": "https://hyperphysics.gsu.edu/hbase/thermo/firlaw.html",
+    "usedFor": [
+     "First law applies energy conservation to heat and work; joule as unit; work done by a system decreases its internal energy; chemistry texts write ΔU = Q + W with W done on the system"
+    ]
+   },
+   {
+    "id": "physinfo-mass-energy",
+    "title": "Mass-Energy – The Physics Hypertextbook",
+    "url": "https://physics.info/mass-energy/",
+    "usedFor": [
+     "Relativistic momentum p = mv/√(1 − v²/c²) reduces to mv when v ≪ c; E = mc² for a body at rest (mass-energy equivalence)"
+    ]
+   },
+   {
+    "id": "physinfo-entropy",
+    "title": "Energy and Entropy – The Physics Hypertextbook",
+    "url": "https://physics.info/thermo-second/",
+    "usedFor": [
+     "Kelvin, Clausius and Carnot statements of the second law with Carnot 1824 quotation; ∆S = ∆Q/T; S = k log w",
+     "Macroscopic mechanical energy always dissipates as heat; Boltzmann statistical arrow of time; entropy decreases seen in small systems over short times"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "conservation-of-energy#6",
+    "field": "foundational.body",
+    "text": "On a playground swing, energy of height turns into energy of speed at the bottom and back again.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Energy is never made or destroyed; it only changes form.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "swing example not on any readable page found"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#16",
+    "field": "advanced.body",
+    "text": "In an expanding universe globally defined energy is subtle, because general relativity does not provide a unique conserved total energy in general.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Validity: exact for isolated systems in every tested regime.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "general-relativity energy subtlety not on any readable page found"
+    }
+   },
+   {
+    "sid": "conservation-of-energy#17",
+    "field": "advanced.body",
+    "text": "Measurement: calorimetry (heat), dynamometers (mechanical work), electrical metering (V·I·t).",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "In an expanding universe globally defined energy is subtle, because general relativity does not provide a unique conserved total energy in general.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "measurement methods (calorimetry, dynamometers, electrical metering) not stated on a readable page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "faradays-law-of-induction",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-faraday",
+    "title": "Faraday’s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/farlaw.html",
+    "usedFor": [
+     "induced emf = −(number of turns) × rate of change of magnetic flux; Lenz’s law: the induced current’s field opposes the change"
+    ]
+   },
+   {
+    "id": "faraday-1832",
+    "title": "Experimental Researches in Electricity",
+    "url": "https://archive.org/details/philtrans01461252",
+    "usedFor": [
+     "what Faraday meant by magnetic curves"
+    ]
+   },
+   {
+    "id": "faraday-1852",
+    "title": "Experimental Researches in Electricity — Twenty-Eighth Series",
+    "url": "https://archive.org/details/philtrans00549808",
+    "usedFor": [
+     "current “directly as the amount of curves intersected” (§3115)"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-faraday",
+    "title": "Faraday's Law",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node85.html",
+    "usedFor": [
+     "induction underlies generators, motors and transformers; flux Φ_B = AB cos θ (surface integral in general), unit weber; the emf is proportional to the rate of change of flux linking the circuit"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-induction",
+    "title": "Magnetic Induction",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node87.html",
+    "usedFor": [
+     "∮E·dr = −dΦ_B/dt holds for any closed loop: a time-varying magnetic field generates an electric field whose field-lines form loops; such a field can do net work round a closed loop, so electric potential breaks down"
+    ]
+   },
+   {
+    "id": "alkhalili-2015-faraday-induction",
+    "title": "The birth of the electric machines: a commentary on Faraday (1832) 'Experimental researches in electricity'",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360079/",
+    "usedFor": [
+     "Faraday’s 1832 paper on electromagnetic induction was the first of thirty Experimental Researches in Electricity published in the Royal Society’s Philosophical Transactions between 1832 and 1856"
+    ]
+   },
+   {
+    "id": "kuphaldt-ac-ch1",
+    "title": "Lessons In Electric Circuits -- Volume II (AC) - Chapter 1: Basic AC Theory",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "usedFor": [
+     "Defines DC and AC; alternators produce sine-wave AC via Faraday's law; transformers work only with AC; frequency, peak, RMS and conversion factors valid only for pure waveshapes."
+    ]
+   },
+   {
+    "id": "hyperphysics-transformer",
+    "title": "Transformer",
+    "url": "https://hyperphysics.gsu.edu/hbase/magnetic/transf.html",
+    "usedFor": [
+     "A transformer uses Faraday's law and an iron core to raise or lower AC voltages; it cannot increase power."
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "faradays-law-of-induction#5",
+    "field": "foundational.body",
+    "text": "A bicycle dynamo does the same on a small scale.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Power stations use it: turbines spin magnets past coils (or coils past magnets) to generate electricity.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Bicycle dynamo not on any readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "heisenberg-uncertainty-principle",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-uncertainty",
+    "title": "Uncertainty Principle",
+    "url": "https://hyperphysics.gsu.edu/hbase/uncer.html",
+    "usedFor": [
+     "position and momentum cannot be simultaneously measured with arbitrarily high precision; similar limit for energy and time; the limit comes from the wave nature of the quantum description, not instrument quality"
+    ]
+   },
+   {
+    "id": "lancaster-phys223-waves-particles",
+    "title": "I Waves are particles, particles are waves",
+    "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S1.html",
+    "usedFor": [
+     "Photons carry energy E = ħω and momentum p = ħk; ħ is the reduced Planck constant with h = 2πħ",
+     "Matter waves: ω = E/ħ, k = p/ħ; the probability density of a particle is |Ψ|²"
+    ]
+   },
+   {
+    "id": "lancaster-phys223-uncertainty",
+    "title": "VII Momentum probabilities and the uncertainty principle",
+    "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S7.html",
+    "usedFor": [
+     "Uncertainty is the standard deviation; Δx Δp ≥ ħ/2; a narrow position wave function means a broad momentum wave function",
+     "A particle can never rest at a potential minimum (zero-point energy)",
+     "Energy-time relation: time is a parameter, not an operator; a decaying excitation has a frequency spread ~1/Δt"
+    ]
+   },
+   {
+    "id": "lancaster-phys223-measurement",
+    "title": "X Consequences of the measurement postulate",
+    "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S10.html",
+    "usedFor": [
+     "Uncertainty is the root-mean-square standard deviation; expectation values average many experiments on identically prepared systems",
+     "[x, p] = iħ gives Δx Δp ≥ ħ/2; non-commuting observables cannot both be fixed at once"
+    ]
+   },
+   {
+    "id": "hyperphysics-momentum",
+    "title": "Momentum",
+    "url": "https://hyperphysics.gsu.edu/hbase/mom.html",
+    "usedFor": [
+     "Momentum is mass times velocity, a vector, SI unit kg m/s"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "heisenberg-uncertainty-principle#11",
+    "field": "advanced.body",
+    "text": "Validity: exact within quantum mechanics.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "It follows from the non-commutation [x, p] = iħ.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "no readable page states that the relation is exact within quantum mechanics"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#19",
+    "field": "openQuestions",
+    "text": "How to interpret the quantum state (what “really” happens in a measurement) remains debated; the predictions themselves are not in dispute.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "interpretation debate not on any readable page found"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "ideal-gas-law",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-ideal-gas",
+    "title": "Ideal Gas Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/idegas.html",
+    "usedFor": [
+     "PV = nRT and PV = NkT with absolute pressure and temperature; R = 8.3145 J/(mol·K); k = R/N_A; Boyle’s and Charles’ laws as special cases"
+    ]
+   },
+   {
+    "id": "physinfo-gas-laws-summary",
+    "title": "Gas Laws - Summary – The Physics Hypertextbook",
+    "url": "https://physics.info/gas-laws/summary.shtml",
+    "usedFor": [
+     "Boyle’s law (P inversely proportional to V at constant T), Charles’ law (V proportional to T at constant P), pressure proportional to T at constant V",
+     "Ideal gas law PV = nRT and PV = NkT with absolute pressure, absolute temperature, volume, moles, particles; R = 8.31 J/mol K"
+    ]
+   },
+   {
+    "id": "physinfo-kmt",
+    "title": "Kinetic-Molecular Theory – The Physics Hypertextbook",
+    "url": "https://physics.info/kmt/",
+    "usedFor": [
+     "Postulates: molecules small, moving randomly, colliding elastically; box derivation gives PV = ⅔NK and, with PV = NkT, mean kinetic energy ⟨K⟩ = (3/2)kT"
+    ]
+   },
+   {
+    "id": "physinfo-kmt-summary",
+    "title": "Kinetic-Molecular Theory - Summary – The Physics Hypertextbook",
+    "url": "https://physics.info/kmt/summary.shtml",
+    "usedFor": [
+     "Molecules in constant random motion; absolute pressure is the rate per area of momentum change at the walls; absolute temperature is proportional to mean molecular kinetic energy"
+    ]
+   },
+   {
+    "id": "hyperphysics-van-der-waals",
+    "title": "van der Waals Equation of State",
+    "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/waal.html",
+    "usedFor": [
+     "Ideal gas law treats molecules as point particles with elastic collisions and works well for dilute gases; van der Waals (1873) corrects for molecular size and attraction; about 3% departure at 20 atm for oxygen"
+    ]
+   },
+   {
+    "id": "nist-codata-boltzmann",
+    "title": "CODATA Value: Boltzmann constant",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?k",
+    "usedFor": [
+     "Boltzmann constant k = 1.380 649 × 10⁻²³ J K⁻¹, exact (2022 CODATA recommended values)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "ideal-gas-law#6",
+    "field": "foundational.body",
+    "text": "That is why a bicycle tyre feels firmer on a hot day.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Heat it and they move faster and hit harder.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "bicycle-tyre example not on any readable page found"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kirchhoffs-circuit-rules",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "kirchhoff-1845",
+    "title": "Ueber den Durchgang eines elektrischen Stromes durch eine Ebene",
+    "url": "https://archive.org/details/gesammelteabhan00unkngoog",
+    "usedFor": [
+     "the junction and loop laws; the bridge balance (AC):(BC) = (AD):(BD)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-6002-l3-thevenin",
+    "title": "Lecture 3: Superposition, Thévenin and Norton",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+    "usedFor": [
+     "node equations of a linear network written as G·e = S (conductance matrix × node voltages = linear sum of sources)",
+     "example: source V through R₁ to a node with R₂ to ground and current I injected gives e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂); with I = 0, e_V = V·R₂/(R₁ + R₂)",
+     "Thévenin equivalent v = v_TH + R_TH·i: v_TH is the open-circuit voltage at the port, R_TH the resistance seen from the port with sources set to zero",
+     "summary slide: lumped matter discipline → lumped circuit abstraction, “Physics → EE”"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-ohm",
+    "title": "Ohm’s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+    "usedFor": [
+     "for many conductors current is proportional to applied voltage; holds for “ohmic” materials whose V/I ratio is constant over a wide voltage range",
+     "W5: the same page states the voltage law (voltage changes around any closed loop sum to zero, a consequence of energy conservation) and the current law (current into a junction equals current out)"
+    ]
+   },
+   {
+    "id": "hyperphysics-dc-series-parallel",
+    "title": "DC Circuit Examples (DC parallel circuit)",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/dcex3.html",
+    "usedFor": [
+     "in a parallel circuit the entire battery voltage is applied to each resistor; in a series circuit the entire current flows through each resistor and the voltage is divided"
+    ]
+   },
+   {
+    "id": "hyperphysics-household-wiring",
+    "title": "Household Electric Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html",
+    "usedFor": [
+     "US household 120 V circuits are wired in parallel, so appliances get the same voltage, draw different currents and can be used independently"
+    ]
+   },
+   {
+    "id": "hyperphysics-batteries-bulbs",
+    "title": "Batteries and Bulbs as DC Circuit Example",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb.html",
+    "usedFor": [
+     "with an ideal voltage source, one of two parallel bulbs could be unscrewed without affecting the other; in practice the single bulb is noticeably brighter because a real battery has internal resistance"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-kirchhoff",
+    "title": "Kirchhoff's Rules",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node59.html",
+    "usedFor": [
+     "Kirchhoff proposed the junction and loop rules for DC circuits in 1845; junction rule follows from no charge build-up, loop rule from zero net work round a closed loop in an electrostatic field; sign rules; solving simultaneous equations"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-series-parallel",
+    "title": "Resistors in Series and in Parallel",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node58.html",
+    "usedFor": [
+     "the same current flows through series resistors (else charge would build up) and R_eq = R₁ + R₂; parallel resistors share the same potential drop and 1/R_eq = 1/R₁ + 1/R₂"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-induction",
+    "title": "Magnetic Induction",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node87.html",
+    "usedFor": [
+     "∮E·dr = −dΦ_B/dt holds for any closed loop: a time-varying magnetic field generates an electric field whose field-lines form loops; such a field can do net work round a closed loop, so electric potential breaks down"
+    ]
+   },
+   {
+    "id": "kuphaldt-dc-ch10-network-analysis",
+    "title": "Lessons In Electric Circuits, Vol. I (DC), Chapter 10: Network Analysis",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html",
+    "usedFor": [
+     "branch current method: assume current directions, write KCL and KVL equations, one equation per unknown, solve; a negative result means the assumed direction was wrong"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "kirchhoffs-circuit-rules#4",
+    "field": "foundational.body",
+    "text": "In a string of bulbs wired in series, one broken bulb opens the loop; an open circuit carries no current, so they all go out.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "In a parallel circuit each component has its own branch, so each gets the full battery voltage.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Bulb-string example and \"open circuit carries no current\" only in unreadable MIT PDF; no readable page found."
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#14",
+    "field": "advanced.body",
+    "text": "Nodal analysis picks a ground (reference) node, writes the current law at every other node in terms of the unknown node voltages, and solves the linear system G·e = S (conductance matrix times node voltages equals the source terms).",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Kirchhoff’s current law is charge conservation; the voltage law follows from the electrostatic field being conservative.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#16",
+    "field": "advanced.body",
+    "text": "MIT’s 6.002 course states the conditions (the lumped matter discipline): no changing magnetic flux outside the circuit elements and no net charge building up inside them.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Validity: the rules hold for lumped circuits.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#17",
+    "field": "advanced.body",
+    "text": "Under these constraints Maxwell’s equations reduce to the two algebraic rules.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "MIT’s 6.002 course states the conditions (the lumped matter discipline): no changing magnetic flux outside the circuit elements and no net charge building up inside them.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#30",
+    "field": "crossField.engineering",
+    "text": "MIT’s 6.002 course presents them as what Maxwell’s equations reduce to under the lumped matter discipline: no changing magnetic flux outside the circuit elements and no net charge building up inside them.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "In engineering the same two rules are called KCL and KVL — Σi = 0 at every node, Σv = 0 round every loop — and are the starting point of systematic circuit analysis.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#31",
+    "field": "crossField.engineering",
+    "text": "Instead of labelling a current in every branch, engineers usually use the node method: pick a ground node, take the other node voltages as the unknowns, write KCL at every node except ground, and solve the linear system G·e = S (conductance matrix times node voltages equals the sources).",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "MIT’s 6.002 course presents them as what Maxwell’s equations reduce to under the lumped matter discipline: no changing magnetic flux outside the circuit elements and no net charge building up inside them.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#32",
+    "field": "crossField.engineering",
+    "text": "Each element’s voltage and current are labelled so that current enters the + terminal, which makes v·i the power the element consumes.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Instead of labelling a current in every branch, engineers usually use the node method: pick a ground node, take the other node voltages as the unknowns, write KCL at every node except ground, and solve the linear system G·e = S (conductance matrix times node voltages equals the sources).",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "newtons-laws-of-motion",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-newton",
+    "title": "Newton’s Laws",
+    "url": "https://hyperphysics.gsu.edu/hbase/Newt.html",
+    "usedFor": [
+     "first law (rest or uniform straight-line motion unless acted on by an external force); second law uses the net external force, N = kg·m/s²; third law (forces occur in equal and opposite pairs)"
+    ]
+   },
+   {
+    "id": "physinfo-forces",
+    "title": "Forces – The Physics Hypertextbook",
+    "url": "https://physics.info/newton-first/",
+    "usedFor": [
+     "Notes textbooks informally define force as a push or a pull; lists weight, normal, friction, tension, drag and other forces",
+     "Fictitious forces (centrifugal, Coriolis) appear in accelerating or rotating coordinate systems; free-body diagrams draw every force on the object as arrows"
+    ]
+   },
+   {
+    "id": "physinfo-newton-first-summary",
+    "title": "Forces - Summary – The Physics Hypertextbook",
+    "url": "https://physics.info/newton-first/summary.shtml",
+    "usedFor": [
+     "First law (law of inertia); in mechanics inertia is resistance to change in velocity; a force is an interaction that causes a change in velocity; moving objects need no push to keep moving"
+    ]
+   },
+   {
+    "id": "physinfo-force-mass",
+    "title": "Force and Mass – The Physics Hypertextbook",
+    "url": "https://physics.info/newton-second/",
+    "usedFor": [
+     "Second law: acceleration proportional to net force, inversely proportional to mass; written ∑F = ma",
+     "Net external force matters; forces are vectors combined by geometry; SI units kg and N = kg m/s²"
+    ]
+   },
+   {
+    "id": "physinfo-action-reaction",
+    "title": "Action-Reaction – The Physics Hypertextbook",
+    "url": "https://physics.info/newton-third/",
+    "usedFor": [
+     "Third law with Principia translation; force pairs act on different objects in opposite directions, so action and reaction do not cancel"
+    ]
+   },
+   {
+    "id": "physinfo-momentum",
+    "title": "Impulse and Momentum – The Physics Hypertextbook",
+    "url": "https://physics.info/momentum/",
+    "usedFor": [
+     "Momentum p = mv in kg m/s; force is proportional to the rate of change of momentum; impulse-momentum theorem"
+    ]
+   },
+   {
+    "id": "physinfo-momentum-conservation",
+    "title": "Conservation of Momentum – The Physics Hypertextbook",
+    "url": "https://physics.info/momentum-conservation/",
+    "usedFor": [
+     "Derives momentum conservation from the third law plus the impulse-momentum theorem; total momentum of a closed system is constant; changing-mass form and rocket equation"
+    ]
+   },
+   {
+    "id": "nasa-stargaze-frames",
+    "title": "Accelerated Frames of Reference",
+    "url": "https://pwg.gsfc.nasa.gov/stargaze/Sframes2.htm",
+    "usedFor": [
+     "Braking bus example: passengers feel pushed forward; analysed in the outside frame and as an inertial (fictitious) force in the decelerating frame"
+    ]
+   },
+   {
+    "id": "nasa-stargaze-newton",
+    "title": "Newton's Laws of Motion - 1. Force and Inertia",
+    "url": "https://pwg.gsfc.nasa.gov/stargaze/Snewton.htm",
+    "usedFor": [
+     "States the three laws; acceleration is along the force, proportional to it and inversely proportional to mass (a = F/m)",
+     "Friction is what stops sliding motions; inertia increases with the amount of matter"
+    ]
+   },
+   {
+    "id": "hyperphysics-gravity",
+    "title": "Gravity Concepts and Applications",
+    "url": "https://hyperphysics.gsu.edu/hbase/grav.html",
+    "usedFor": [
+     "Gravity is the weakest fundamental force but dominates large-scale structure; force is always attractive, along the line joining the centres, equal and opposite on the two masses",
+     "General relativity links gravity to space-time curvature; without drag, dropped and fired bullets fall with the same downward acceleration"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "newtons-laws-of-motion#22",
+    "field": "advanced.body",
+    "text": "Measurement: forces are measured with calibrated spring or load-cell balances; accelerations with accelerometers, timing gates or video tracking.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "In rotating frames fictitious forces (centrifugal, Coriolis) must be added; near light speed special relativity replaces it; for atoms and electrons quantum mechanics does.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "measurement methods (load cells, accelerometers, timing gates, video tracking) not on any readable page found"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "orbital-and-escape-velocity",
+  "file": "src/shared/knowledge/concepts/astronomy.ts",
+  "sources": [
+   {
+    "id": "nasa-grc-orbit",
+    "title": "Flight To Orbit",
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-to-orbit/",
+    "usedFor": [
+     "V = √(g0Re²/(Re+h)); 17,478 mph at 100 miles"
+    ]
+   },
+   {
+    "id": "moulton-1914",
+    "title": "An Introduction to Celestial Mechanics",
+    "url": "https://archive.org/details/cu31924072676756",
+    "usedFor": [
+     "escape speed V² = 2gR (11,180 m/s); vis-viva; V_p : V_c = √2 : 1; Kepler’s third law"
+    ]
+   },
+   {
+    "id": "physinfo-gravitation-energy",
+    "title": "Gravitational Potential Energy – The Physics Hypertextbook",
+    "url": "https://physics.info/gravitation-energy/",
+    "usedFor": [
+     "Ug = −Gm1m2/r and its mg∆h limit; escape velocity is the minimum speed to go up and never come down, derived from energy conservation as v = √(2Gm/r); gravity never fully escaped"
+    ]
+   },
+   {
+    "id": "unlv-jeffery-orbit-escape",
+    "title": "An introduction to circular orbit velocity and escape velocity",
+    "url": "https://www.physics.unlv.edu/~jeffery/astro/orbit/orbit_velocity_circular_escape.html",
+    "usedFor": [
+     "v_circular = √(GM/R) (7.9053 km/s for Earth) and v_escape = √(2GM/R) (11.180 km/s) for a test particle around a spherically symmetric primary; R is the launch radius; ideal formulas ignore air drag"
+    ]
+   },
+   {
+    "id": "hyperphysics-escape-velocity",
+    "title": "Escape Velocity",
+    "url": "https://hyperphysics.gsu.edu/hbase/vesc.html",
+    "usedFor": [
+     "An object escapes if its kinetic energy equals the magnitude of its gravitational potential energy, without friction; orbit velocity found by setting gravity equal to the centripetal force"
+    ]
+   },
+   {
+    "id": "nasa-stargaze-orbits",
+    "title": "Orbits in Space",
+    "url": "https://pwg.gsfc.nasa.gov/stargaze/Sorbit.htm",
+    "usedFor": [
+     "Spacecraft need 8 km/s to enter low Earth orbit and 11.2 km/s to escape Earth altogether; Kepler formula uses the semi-major axis for ellipses; drag causes re-entry"
+    ]
+   },
+   {
+    "id": "hyperphysics-mass-weight",
+    "title": "Mass, Weight, Density",
+    "url": "https://hyperphysics.gsu.edu/hbase/mass.html",
+    "usedFor": [
+     "Mass measures inertia and amount of matter; weight is the force of gravity on an object, w = mg, in newtons; weightlessness as free fall with no perceived support"
+    ]
+   },
+   {
+    "id": "jpl-astrodynamic-parameters",
+    "title": "Astrodynamic Parameters",
+    "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+    "usedFor": [
+     "G = 6.67430 (± 0.00015) × 10⁻¹¹ kg⁻¹ m³ s⁻² (2018 CODATA); planetary GM values from ephemeris DE440, Earth GM = 398600.435507 km³ s⁻²"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "orbital-and-escape-velocity#12",
+    "field": "advanced.body",
+    "text": "General (vis-viva): v² = GM(2/r − 1/a).",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Escape: v_e = √(2GM/r).",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "vis-viva equation: only unreadable source (Moulton book scan); no readable page found"
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#22",
+    "field": "equations.expr",
+    "text": "Vis-viva equation: v² = G M (2/r − 1/a)",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Escape speed: v_e = √(2 G M / r)",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "vis-viva equation: only unreadable source (Moulton book scan)"
+    }
+   },
+   {
+    "sid": "orbital-and-escape-velocity#23",
+    "field": "equations.variable",
+    "text": "a = semi-major axis of the orbit [m]",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "v_e = escape speed [m/s]",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "vis-viva variable: only unreadable source (Moulton book scan)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "photoelectric-effect",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-photoelectric",
+    "title": "Photoelectric Effect",
+    "url": "https://hyperphysics.gsu.edu/hbase/mod2.html",
+    "usedFor": [
+     "the photoelectric work function is the minimum energy to eject an electron from a surface; the photon quantum is h times the frequency; maximum electron kinetic energy measured by the stopping voltage"
+    ]
+   },
+   {
+    "id": "hyperphysics-photoelectric-observations",
+    "title": "Wave-Particle Duality / The Photoelectric Effect",
+    "url": "https://hyperphysics.gsu.edu/hbase/mod1.html",
+    "usedFor": [
+     "Photoelectric observations: no time lag; brighter light gives more electrons but not more maximum energy; red light ejects none at any intensity; weak violet light ejects few but more energetic electrons",
+     "Ejected-electron energy is proportional to frequency; the photon gives all its energy to the electron"
+    ]
+   },
+   {
+    "id": "physics-info-photoelectric",
+    "title": "Photoelectric Effect – The Physics Hypertextbook",
+    "url": "https://physics.info/photoelectric/",
+    "usedFor": [
+     "Kmax = E − φ with E = hf and φ = hf0; Kmax = eV0 from the stopping potential",
+     "Below the threshold frequency no photoelectrons however bright the light; energy-versus-frequency lines have slope equal to Planck’s constant",
+     "History: Hertz 1887, Lenard, Millikan 1914, Einstein 1905"
+    ]
+   },
+   {
+    "id": "nasa-ems-anatomy",
+    "title": "Anatomy of an Electromagnetic Wave",
+    "url": "https://science.nasa.gov/ems/02_anatomy",
+    "usedFor": [
+     "Classical waves transfer energy without transporting matter; mechanical waves need a medium, electromagnetic waves travel through vacuum",
+     "Frequency is crests passing per second (Hz); wavelength is the distance between crests; energy rises as wavelength shortens",
+     "Light, electromagnetic waves and radiation are the same phenomenon; photons travel at the speed of light"
+    ]
+   },
+   {
+    "id": "nist-codata-e",
+    "title": "CODATA Value: elementary charge",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?e",
+    "usedFor": [
+     "Elementary charge e = 1.602 176 634 × 10⁻¹⁹ C, exact"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "photoelectric-effect#14",
+    "field": "advanced.body",
+    "text": "Validity: this simple model ignores multi-photon absorption at very high intensities.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Light shows wave behaviour (interference) and particle behaviour (photon counting); quantum mechanics describes both with one theory.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "no readable page found on multi-photon absorption"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "quantum-tunnelling",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "condon-morse-1929",
+    "title": "Quantum Mechanics",
+    "url": "https://archive.org/details/quantummechanics00cond",
+    "usedFor": [
+     "the one-dimensional equation and the rectangular barrier, eqs. (68.1)–(68.5); a sign misprint in (68.5)"
+    ]
+   },
+   {
+    "id": "gurney-condon-1928",
+    "title": "Wave mechanics and radioactive disintegration",
+    "url": "https://archive.org/details/sim_nature-uk_1928-09-22_122_3073",
+    "usedFor": [
+     "tunnelling explained as a ball slipping through a mountain; alpha decay periods from a fraction of a second to 10⁹ years"
+    ]
+   },
+   {
+    "id": "lancaster-phys223-tunnelling",
+    "title": "V Further examples: bound states, extended states, and tunneling",
+    "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S5.html",
+    "usedFor": [
+     "Rectangular barrier of height V0 and length L: inside, ψ decays with κ = √(2m(V0 − E))/ħ; T = 16E(V0 − E)/V0² · e^(−2κL) for κL ≫ 1",
+     "A classical particle with E < V0 is reflected; tunnel probability is very small for long or high barriers"
+    ]
+   },
+   {
+    "id": "hyperphysics-barrier-penetration",
+    "title": "Tunneling, Barrier Penetration",
+    "url": "https://hyperphysics.gsu.edu/hbase/quantum/barr.html",
+    "usedFor": [
+     "Classically a particle with E below the barrier height cannot penetrate; the wavefunction decays exponentially inside and continues beyond, so there is a finite tunnelling probability"
+    ]
+   },
+   {
+    "id": "hyperphysics-alpha-tunneling",
+    "title": "Alpha Particle Tunneling",
+    "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/alptun.html",
+    "usedFor": [
+     "Alpha half-lives span 20 orders of magnitude for a factor-two energy range, modelled by tunnelling through the Coulomb barrier; tunnelling does not change the particle’s energy"
+    ]
+   },
+   {
+    "id": "nature-gurney-condon-1928-page",
+    "title": "Wave Mechanics and Radioactive Disintegration",
+    "url": "https://www.nature.com/articles/122439a0",
+    "usedFor": [
+     "Article page: disintegration follows from quantum mechanics without special hypothesis; Nature’s note says Gurney and Condon (and independently Gamow) explained alpha decay by tunnelling in 1928; the alpha particle “slips away almost unnoticed”"
+    ]
+   },
+   {
+    "id": "lancaster-phys223-schrodinger",
+    "title": "II The Schrödinger equation",
+    "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S2.html",
+    "usedFor": [
+     "Stationary Schrödinger equation for a particle of mass m in a one-dimensional potential; separation of the time factor exp(−iEt/ħ)"
+    ]
+   },
+   {
+    "id": "lancaster-phys223-waves-particles",
+    "title": "I Waves are particles, particles are waves",
+    "url": "https://www.lancaster.ac.uk/people/schomeru/lecturenotes/Quantum%20Mechanics/S1.html",
+    "usedFor": [
+     "Photons carry energy E = ħω and momentum p = ħk; ħ is the reduced Planck constant with h = 2πħ",
+     "Matter waves: ω = E/ħ, k = p/ħ; the probability density of a particle is |Ψ|²"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "quantum-tunnelling#11",
+    "field": "analogy.limits",
+    "text": "Nothing digs a hole; the particle is never “caught” inside the barrier with negative kinetic energy in any measurable way.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "no readable page found for this analogy limit"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "rc-circuit-time-constant",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-capacitor-discharge",
+    "title": "Capacitor Discharging",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capdis.html",
+    "usedFor": [
+     "the time constant of an RC circuit is the product RC (seconds)"
+    ]
+   },
+   {
+    "id": "mit-6002-l12-rc",
+    "title": "Lecture 12: Capacitors and First-Order Systems",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/84f4b553fc6a1ddd7007465041c4e213_6002_l12.pdf",
+    "usedFor": [
+     "motivation: the gate–source capacitance of a MOSFET makes the output of a chain of gates rise and fall gradually, causing delay",
+     "ideal linear capacitor q = Cv, i = C·dv/dt, energy ½Cv²; a capacitor is an energy-storage, hence memory, device (“history matters”)",
+     "node method on a Thévenin source v_I, R and C gives RC·dv_C/dt + v_C = v_I; RC has units of time and is called the time constant τ",
+     "solution by particular + homogeneous parts: v_C = V_I + (V₀ − V_I)e^(−t/RC); i_C = −((V₀ − V_I)/R)e^(−t/RC)"
+    ]
+   },
+   {
+    "id": "mit-6002-l3-thevenin",
+    "title": "Lecture 3: Superposition, Thévenin and Norton",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+    "usedFor": [
+     "node equations of a linear network written as G·e = S (conductance matrix × node voltages = linear sum of sources)",
+     "example: source V through R₁ to a node with R₂ to ground and current I injected gives e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂); with I = 0, e_V = V·R₂/(R₁ + R₂)",
+     "Thévenin equivalent v = v_TH + R_TH·i: v_TH is the open-circuit voltage at the port, R_TH the resistance seen from the port with sources set to zero",
+     "summary slide: lumped matter discipline → lumped circuit abstraction, “Physics → EE”"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitance",
+    "title": "Capacitance",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capac.html",
+    "usedFor": [
+     "capacitance is typified by a parallel-plate arrangement and defined by charge storage, C = Q/V with Q the magnitude of charge on each plate; a battery transports charge from one plate to the other until the plates’ voltage equals the battery voltage"
+    ]
+   },
+   {
+    "id": "hyperphysics-parallel-plate",
+    "title": "Parallel Plate Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/pplate.html",
+    "usedFor": [
+     "the farad, the SI unit of capacitance, equals a coulomb per volt"
+    ]
+   },
+   {
+    "id": "hyperphysics-dielectric",
+    "title": "Dielectrics",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/dielec.html",
+    "usedFor": [
+     "the dielectric between capacitor plates must be a good electric insulator so as to minimise DC leakage current; a dielectric raises the capacitance by the factor k"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitor-charging",
+    "title": "Charging a Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capchg.html",
+    "usedFor": [
+     "with a battery, series resistor and capacitor the initial current is high and asymptotically approaches zero as the capacitor charges to the battery voltage; charging stores energy in the electric field between the plates; rate described by the time constant RC"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitor-energy",
+    "title": "Energy Stored on a Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capeng.html",
+    "usedFor": [
+     "the energy stored on a capacitor is stored in its electric field; only half of the work QV appears as stored energy, and when charging through a finite resistance half the battery’s energy is dissipated as heat in the resistor"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-rc-circuit",
+    "title": "The RC Circuit",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node105.html",
+    "usedFor": [
+     "charging: q(t) = Q(1 − e^(−t/RC)), Q = CV, about 63 % at τ = RC; current falls to 37 % after one RC time; discharging q(t) = Q e^(−t/RC); charge accumulates on the plates"
+    ]
+   },
+   {
+    "id": "physics-info-rc-circuits",
+    "title": "RC Circuits – The Physics Hypertextbook",
+    "url": "https://physics.info/circuits-rc/",
+    "usedFor": [
+     "starts from Kirchhoff’s circuit law V = IR + q/C (charging) and 0 = IR + q/C (discharging), turns it into a first-order differential equation and solves q = CV(1 − e^(−t/RC)), q = Q₀e^(−t/RC)"
+    ]
+   },
+   {
+    "id": "kuphaldt-dc-ch13-capacitors",
+    "title": "Lessons In Electric Circuits, Vol. I (DC), Chapter 13: Capacitors",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_13.html",
+    "usedFor": [
+     "capacitor is two conductors separated by an insulator; stores energy in electric field; charged capacitor stays charged; current decays to zero as capacitor voltage reaches source voltage"
+    ]
+   },
+   {
+    "id": "kuphaldt-dc-ch16-rc-lr-time-constants",
+    "title": "Lessons In Electric Circuits, Vol. I (DC), Chapter 16: RC and L/R Time Constants",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_16.html",
+    "usedFor": [
+     "series RC time constant is resistance times capacitance, in seconds, symbol tau; voltage and current approach final values along exponential curves, about 63 percent per time constant"
+    ]
+   },
+   {
+    "id": "fitzpatrick-316-capacitance",
+    "title": "Capacitance",
+    "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node44.html",
+    "usedFor": [
+     "capacitance C is defined as ratio of charge Q to voltage V; measures ability to store charge; unit farad equals coulomb per volt"
+    ]
+   },
+   {
+    "id": "fitzpatrick-316-energy-stored-capacitors",
+    "title": "Energy Stored by Capacitors",
+    "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node47.html",
+    "usedFor": [
+     "work to charge a capacitor is the stored energy W = Q^2/2C = CV^2/2 = QV/2, valid for any capacitor; the field between plates opposes further charge transfer; energy sits in the electric field"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "rc-circuit-time-constant#4",
+    "field": "foundational.body",
+    "text": "In a computer chip, each transistor’s gate behaves like a small capacitor, so a logic signal cannot switch instantly: it rises and falls gradually as the gate charges and discharges through the circuit’s resistance, delaying each stage.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "When a voltage is applied, charge is moved from one plate to the other until the plates reach the supply voltage; the capacitor then holds equal and opposite charges and stores energy in the electric field between its plates.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "rc-circuit-time-constant#14",
+    "field": "advanced.body",
+    "text": "Because ln(V/V₀) = −t/RC during discharge, a plot of ln V against t is a straight line of slope −1/RC, so τ can be read from that slope or from the time the voltage takes to fall to V₀/e.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Validity: ideal capacitor and resistor with constant R and C; a real capacitor passes a small leakage current through its dielectric.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Log-plot method for reading τ not on any readable page found."
+    }
+   },
+   {
+    "sid": "rc-circuit-time-constant#20",
+    "field": "equations.validity",
+    "text": "Ideal components, constant R and C.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable page states an ideal-components condition."
+    }
+   },
+   {
+    "sid": "rc-circuit-time-constant#27",
+    "field": "equations.validity",
+    "text": "From a starting voltage V₀ the general form is V(t) = V_s + (V₀ − V_s)·e^(−t/τ).",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Capacitor uncharged at t = 0; ideal components.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "rc-circuit-time-constant#32",
+    "field": "crossField.engineering",
+    "text": "MIT’s 6.002 course introduces capacitors through a practical problem: the gate of a MOSFET behaves as a capacitor, so a chain of logic gates cannot switch instantly and each stage adds a delay set by RC charging.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "In engineering the RC time constant is a timing quantity.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "rc-circuit-time-constant#33",
+    "field": "crossField.engineering",
+    "text": "Engineers treat the capacitor as an ideal lumped element, i = C·dv/dt, and replace the rest of the circuit by its Thévenin equivalent — one source behind one resistance.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "MIT’s 6.002 course introduces capacitors through a practical problem: the gate of a MOSFET behaves as a capacitor, so a chain of logic gates cannot switch instantly and each stage adds a delay set by RC charging.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "rc-circuit-time-constant#34",
+    "field": "crossField.engineering",
+    "text": "Every such circuit then obeys RC·dv_C/dt + v_C = v_I, with the general step response v_C = V_I + (V₀ − V_I)·e^(−t/RC) covering charging and discharging alike.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Engineers treat the capacitor as an ideal lumped element, i = C·dv/dt, and replace the rest of the circuit by its Thévenin equivalent — one source behind one resistance.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "second-law-of-thermodynamics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-second-law",
+    "title": "Second Law of Thermodynamics",
+    "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw.html",
+    "usedFor": [
+     "Kelvin–Planck (heat-engine) and Clausius (refrigerator) statements; in any cyclic process the entropy will either increase or remain the same"
+    ]
+   },
+   {
+    "id": "carnot-1824",
+    "title": "Réflexions sur la puissance motrice du feu",
+    "url": "https://archive.org/details/bub_gb_QX9iIWF3yOMC",
+    "usedFor": [
+     "the motive power of heat fixed only by the temperatures (p. 38)"
+    ]
+   },
+   {
+    "id": "physinfo-entropy",
+    "title": "Energy and Entropy – The Physics Hypertextbook",
+    "url": "https://physics.info/thermo-second/",
+    "usedFor": [
+     "Kelvin, Clausius and Carnot statements of the second law with Carnot 1824 quotation; ∆S = ∆Q/T; S = k log w",
+     "Macroscopic mechanical energy always dissipates as heat; Boltzmann statistical arrow of time; entropy decreases seen in small systems over short times"
+    ]
+   },
+   {
+    "id": "hyperphysics-carnot-cycle",
+    "title": "Carnot Cycle",
+    "url": "https://hyperphysics.gsu.edu/hbase/thermo/carnot.html",
+    "usedFor": [
+     "Carnot cycle sets the maximum efficiency between TH and TC; requires reversible processes; temperatures in kelvins; real processes raise entropy (Clausius inequality)"
+    ]
+   },
+   {
+    "id": "physinfo-engines",
+    "title": "Engines – The Physics Hypertextbook",
+    "url": "https://physics.info/engines/",
+    "usedFor": [
+     "Engine classification and Otto cycle strokes (intake, compression, constant-volume ignition, power, exhaust)",
+     "Efficiency = work out / energy in = 1 − Qcold/Qhot; ideal efficiency 1 − TC/TH; table of real efficiencies"
+    ]
+   },
+   {
+    "id": "nist-codata-boltzmann",
+    "title": "CODATA Value: Boltzmann constant",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?k",
+    "usedFor": [
+     "Boltzmann constant k = 1.380 649 × 10⁻²³ J K⁻¹, exact (2022 CODATA recommended values)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "second-law-of-thermodynamics#3",
+    "field": "foundational.body",
+    "text": "A hot drink cools to room temperature; a cold room never warms the drink up.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Heat (energy moving because of a temperature difference) flows by itself only from hot things to cold things.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "hot-drink example not on any readable page found"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#24",
+    "field": "misconceptions.correction",
+    "text": "They are open systems; they lower their own entropy by raising the entropy of their surroundings more (e.g. by releasing heat).",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "HyperPhysics only poses the biological-order question; no readable page answers it"
+    }
+   },
+   {
+    "sid": "second-law-of-thermodynamics#28",
+    "field": "openQuestions",
+    "text": "Why the early universe had such low entropy — the origin of the thermodynamic arrow of time — is an open question in cosmology.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "page says the universe began most ordered but not that its cause is an open question"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "universal-gravitation",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "moulton-1914",
+    "title": "An Introduction to Celestial Mechanics",
+    "url": "https://archive.org/details/cu31924072676756",
+    "usedFor": [
+     "escape speed V² = 2gR (11,180 m/s); vis-viva; V_p : V_c = √2 : 1; Kepler’s third law"
+    ]
+   },
+   {
+    "id": "physinfo-gravitation-summary",
+    "title": "Universal Gravitation - Summary – The Physics Hypertextbook",
+    "url": "https://physics.info/gravitation/summary.shtml",
+    "usedFor": [
+     "Law of universal gravitation: universal, attractive, proportional to each mass, inverse square of separation of centres; Fg = Gm1m2/r² with each symbol defined; G ≈ 6.67 × 10⁻¹¹ N m²/kg²",
+     "Gravity is weak because G is small; only the Earth exerts an appreciable gravitational force in daily life"
+    ]
+   },
+   {
+    "id": "hyperphysics-mass-weight",
+    "title": "Mass, Weight, Density",
+    "url": "https://hyperphysics.gsu.edu/hbase/mass.html",
+    "usedFor": [
+     "Mass measures inertia and amount of matter; weight is the force of gravity on an object, w = mg, in newtons; weightlessness as free fall with no perceived support"
+    ]
+   },
+   {
+    "id": "nasa-stargaze-gravity",
+    "title": "Newton's theory of \"Universal Gravitation\"",
+    "url": "https://pwg.gsfc.nasa.gov/stargaze/Sgravity.htm",
+    "usedFor": [
+     "Newton linked falling bodies to the Moon’s orbit via the inverse-square law; F = G mM/r²; Earth’s attraction replaced by mass at its centre; Cavendish torsion balance (1796) measured G; flat galaxy rotation attributed to dark matter"
+    ]
+   },
+   {
+    "id": "nasa-stargaze-mass",
+    "title": "Mass",
+    "url": "https://pwg.gsfc.nasa.gov/stargaze/Smass.htm",
+    "usedFor": [
+     "Heavier objects have proportionally greater inertia, so all fall at the same rate ignoring air resistance; weight depends on gravity (less on the Moon) while inertia does not; gravity still acts on an orbiting station"
+    ]
+   },
+   {
+    "id": "jpl-astrodynamic-parameters",
+    "title": "Astrodynamic Parameters",
+    "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+    "usedFor": [
+     "G = 6.67430 (± 0.00015) × 10⁻¹¹ kg⁻¹ m³ s⁻² (2018 CODATA); planetary GM values from ephemeris DE440, Earth GM = 398600.435507 km³ s⁻²"
+    ]
+   },
+   {
+    "id": "physinfo-general-relativity",
+    "title": "General Relativity – The Physics Hypertextbook",
+    "url": "https://physics.info/general-relativity/",
+    "usedFor": [
+     "Mercury perihelion anomaly of 43 arcsec per century unexplained by Newton’s laws; light bending confirmed by Eddington in 1919; general relativity replaces Newton’s theory as most complete theory of gravitation"
+    ]
+   },
+   {
+    "id": "hyperphysics-gravity",
+    "title": "Gravity Concepts and Applications",
+    "url": "https://hyperphysics.gsu.edu/hbase/grav.html",
+    "usedFor": [
+     "Gravity is the weakest fundamental force but dominates large-scale structure; force is always attractive, along the line joining the centres, equal and opposite on the two masses",
+     "General relativity links gravity to space-time curvature; without drag, dropped and fired bullets fall with the same downward acceleration"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "universal-gravitation#13",
+    "field": "advanced.body",
+    "text": "Validity: excellent for weak fields and slow speeds.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "GM⊕ = 3.986 004 × 10¹⁴ m³/s², IAU nominal).",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "validity range (weak fields, slow speeds) not stated on any readable page found"
+    }
+   }
+  ]
+ }
+]

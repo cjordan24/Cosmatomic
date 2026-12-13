@@ -1,0 +1,2939 @@
+[
+ {
+  "slug": "earth-layers",
+  "title": "Layers of the Earth",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "nps-plate-tectonics",
+    "title": "Plate Tectonics & Our National Parks",
+    "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+    "usedFor": [
+     "lithosphere broken into plates that move relative to one another; divergent, convergent, transform boundaries and hot spots; boundaries cause earthquakes, volcanoes and mountains"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "earth-layers#1",
+    "field": "summary",
+    "text": "Earth is layered: a thin rocky crust, a thick hot mantle and a metal core, with a rigid lithosphere riding on a softer asthenosphere."
+   },
+   {
+    "sid": "earth-layers#2",
+    "field": "foundational.body",
+    "text": "Earth is built in layers, a bit like a boiled egg: a thin shell, a thick middle and a centre."
+   },
+   {
+    "sid": "earth-layers#3",
+    "field": "foundational.body",
+    "text": "The thin outer shell is the crust (the rock we stand on)."
+   },
+   {
+    "sid": "earth-layers#4",
+    "field": "foundational.body",
+    "text": "Under it is the mantle, hot rock that is solid but can creep very slowly over millions of years."
+   },
+   {
+    "sid": "earth-layers#5",
+    "field": "foundational.body",
+    "text": "At the centre is the core, mostly iron."
+   },
+   {
+    "sid": "earth-layers#6",
+    "field": "foundational.body",
+    "text": "The top of the mantle and the crust together form the lithosphere (“rock sphere”), a rigid outer layer that is broken into plates."
+   },
+   {
+    "sid": "earth-layers#7",
+    "field": "intermediate.body",
+    "text": "Layers can be named two ways."
+   },
+   {
+    "sid": "earth-layers#8",
+    "field": "intermediate.body",
+    "text": "By composition: crust, mantle, core."
+   },
+   {
+    "sid": "earth-layers#9",
+    "field": "intermediate.body",
+    "text": "By how the material behaves: a rigid lithosphere (crust plus uppermost mantle), a weaker, slowly flowing asthenosphere beneath it, the rest of the mantle, a liquid outer core and a solid inner core."
+   },
+   {
+    "sid": "earth-layers#10",
+    "field": "intermediate.body",
+    "text": "The behavioural division matters for plate tectonics: lithospheric plates move over the asthenosphere."
+   },
+   {
+    "sid": "earth-layers#11",
+    "field": "intermediate.body",
+    "text": "Oceanic crust is thinner and denser than continental crust, which is why it is the crust that sinks at subduction zones."
+   },
+   {
+    "sid": "earth-layers#12",
+    "field": "advanced.body",
+    "text": "Nobody has drilled through the crust; the layering is inferred mainly from seismology."
+   },
+   {
+    "sid": "earth-layers#13",
+    "field": "advanced.body",
+    "text": "Seismic wave speeds change with depth, and waves bend (refract) and bounce (reflect) at boundaries."
+   },
+   {
+    "sid": "earth-layers#14",
+    "field": "advanced.body",
+    "text": "Shear (S) waves cannot travel through liquid, and their absence on the far side of the planet from an earthquake is the classic evidence for a liquid outer core."
+   },
+   {
+    "sid": "earth-layers#15",
+    "field": "advanced.body",
+    "text": "Simplification: real boundaries are not perfectly spherical shells; seismic tomography shows lateral differences in the mantle."
+   },
+   {
+    "sid": "earth-layers#16",
+    "field": "analogy.text",
+    "text": "A boiled egg: shell (crust), white (mantle), yolk (core)."
+   },
+   {
+    "sid": "earth-layers#17",
+    "field": "analogy.limits",
+    "text": "The egg shell is not broken into moving plates, and the egg has no liquid layer around a solid centre the way Earth’s outer and inner core do."
+   },
+   {
+    "sid": "earth-layers#18",
+    "field": "analogy.limits",
+    "text": "Proportions are also different."
+   },
+   {
+    "sid": "earth-layers#19",
+    "field": "misconceptions.claim",
+    "text": "The mantle is an ocean of molten lava."
+   },
+   {
+    "sid": "earth-layers#20",
+    "field": "misconceptions.correction",
+    "text": "The mantle is almost entirely solid rock."
+   },
+   {
+    "sid": "earth-layers#21",
+    "field": "misconceptions.correction",
+    "text": "It flows only over geological time, like very stiff putty."
+   },
+   {
+    "sid": "earth-layers#22",
+    "field": "misconceptions.correction",
+    "text": "Magma forms only where local conditions allow partial melting."
+   }
+  ]
+ },
+ {
+  "slug": "minerals-and-rocks",
+  "title": "Minerals and rocks",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-faq-rock-vs-mineral",
+    "title": "What is the difference between a rock and a mineral?",
+    "url": "https://www.usgs.gov/faqs/what-difference-between-a-rock-and-a-mineral",
+    "usedFor": [
+     "mineral: naturally occurring inorganic element or compound with an orderly internal structure and characteristic chemical composition, crystal form and physical properties (quartz, feldspar, mica, amphibole, olivine, calcite); rock: aggregate of one or more minerals or a body of undifferentiated mineral matter (granite, basalt, limestone, sandstone)"
+    ]
+   },
+   {
+    "id": "hyperphysics-diamond",
+    "title": "Diamond",
+    "url": "https://hyperphysics.gsu.edu/hbase/Minerals/diamond.html",
+    "usedFor": [
+     "diamond is a crystalline form of carbon with density 3.51 g/cm³ vs 2.26 g/cm³ for graphite; hardest substance, 10 on the hardness scale; diamond lattice"
+    ]
+   },
+   {
+    "id": "usgs-faq-igneous",
+    "title": "What are igneous rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-igneous-rocks",
+    "usedFor": [
+     "intrusive (plutonic) rock cools slowly from trapped magma, coarse-grained; extrusive (volcanic) cools quickly, fine-grained or glassy; examples granite, basalt, obsidian"
+    ]
+   },
+   {
+    "id": "usgs-faq-sedimentary",
+    "title": "What are sedimentary rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-sedimentary-rocks",
+    "usedFor": [
+     "formed from pre-existing rocks or pieces of once-living organisms; clastic (named by grain size) and biologic; limestone also by precipitation; weathering, transport, burial, compaction and cementation; bedding"
+    ]
+   },
+   {
+    "id": "usgs-faq-metamorphic",
+    "title": "What are metamorphic rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks",
+    "usedFor": [
+     "heat, pressure and hot fluids transform rock without melting; foliation from aligned flat minerals (gneiss, schist); non-foliated rocks and contact metamorphism"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "minerals-and-rocks#1",
+    "field": "summary",
+    "text": "Minerals are natural crystalline solids with a definite chemistry; rocks are aggregates of minerals (or of organic material) grouped by how they formed."
+   },
+   {
+    "sid": "minerals-and-rocks#2",
+    "field": "foundational.body",
+    "text": "A mineral is a naturally occurring element or compound with an orderly internal structure and its own characteristic chemical make-up, crystal form and physical properties."
+   },
+   {
+    "sid": "minerals-and-rocks#3",
+    "field": "foundational.body",
+    "text": "Quartz, feldspar, mica and calcite are minerals."
+   },
+   {
+    "sid": "minerals-and-rocks#4",
+    "field": "foundational.body",
+    "text": "A rock is an aggregate of one or more minerals."
+   },
+   {
+    "sid": "minerals-and-rocks#5",
+    "field": "foundational.body",
+    "text": "Granite, basalt, limestone and sandstone are common rocks."
+   },
+   {
+    "sid": "minerals-and-rocks#6",
+    "field": "foundational.body",
+    "text": "Geologists sort rocks into three families by how they formed: igneous (from cooled magma or lava), sedimentary (from pieces of older rock or of once-living organisms) and metamorphic (rock changed by heat, pressure and hot fluids without melting)."
+   },
+   {
+    "sid": "minerals-and-rocks#7",
+    "field": "intermediate.body",
+    "text": "A mineral is defined by both its chemistry and its structure."
+   },
+   {
+    "sid": "minerals-and-rocks#8",
+    "field": "intermediate.body",
+    "text": "Diamond is one crystalline form of carbon, with a density of 3.51 g/cm³; graphite is another form of carbon, with a density of only 2.26 g/cm³."
+   },
+   {
+    "sid": "minerals-and-rocks#9",
+    "field": "intermediate.body",
+    "text": "Diamond is the hardest substance, rating 10 on the hardness scale."
+   },
+   {
+    "sid": "minerals-and-rocks#10",
+    "field": "intermediate.body",
+    "text": "Rocks are grouped by origin and then described by texture and minerals."
+   },
+   {
+    "sid": "minerals-and-rocks#11",
+    "field": "intermediate.body",
+    "text": "Igneous rock that cools slowly underground is coarse-grained, while lava that cools quickly at the surface makes fine-grained or glassy rock."
+   },
+   {
+    "sid": "minerals-and-rocks#12",
+    "field": "intermediate.body",
+    "text": "Clastic sedimentary rocks are named by grain size, and many metamorphic rocks show foliation, a layering made by aligned flat minerals."
+   },
+   {
+    "sid": "minerals-and-rocks#13",
+    "field": "advanced.body",
+    "text": "Texture records history."
+   },
+   {
+    "sid": "minerals-and-rocks#14",
+    "field": "advanced.body",
+    "text": "Intrusive igneous rocks such as granite cooled slowly over thousands or millions of years, giving large grains; extrusive rocks such as basalt and obsidian cooled fast."
+   },
+   {
+    "sid": "minerals-and-rocks#15",
+    "field": "advanced.body",
+    "text": "Some limestone forms from accumulated organisms and some by precipitating directly from water."
+   },
+   {
+    "sid": "minerals-and-rocks#16",
+    "field": "advanced.body",
+    "text": "Metamorphism makes rock denser and creates new minerals without melting it; contact metamorphism happens where hot magma bakes nearby rock without added pressure."
+   },
+   {
+    "sid": "minerals-and-rocks#17",
+    "field": "examples",
+    "text": "Granite, basalt, limestone and sandstone: common rocks, each an aggregate of minerals."
+   },
+   {
+    "sid": "minerals-and-rocks#18",
+    "field": "examples",
+    "text": "Diamond and graphite: two forms of carbon with different densities (3.51 vs 2.26 g/cm³)."
+   }
+  ]
+ },
+ {
+  "slug": "rock-cycle",
+  "title": "The rock cycle",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-faq-igneous",
+    "title": "What are igneous rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-igneous-rocks",
+    "usedFor": [
+     "intrusive (plutonic) rock cools slowly from trapped magma, coarse-grained; extrusive (volcanic) cools quickly, fine-grained or glassy; examples granite, basalt, obsidian"
+    ]
+   },
+   {
+    "id": "usgs-faq-sedimentary",
+    "title": "What are sedimentary rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-sedimentary-rocks",
+    "usedFor": [
+     "formed from pre-existing rocks or pieces of once-living organisms; clastic (named by grain size) and biologic; limestone also by precipitation; weathering, transport, burial, compaction and cementation; bedding"
+    ]
+   },
+   {
+    "id": "usgs-faq-metamorphic",
+    "title": "What are metamorphic rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks",
+    "usedFor": [
+     "heat, pressure and hot fluids transform rock without melting; foliation from aligned flat minerals (gneiss, schist); non-foliated rocks and contact metamorphism"
+    ]
+   },
+   {
+    "id": "psu-geosc10-chemical-weathering",
+    "title": "GEOSC 10 — Chemical Weathering",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2085",
+    "usedFor": [
+     "weak acids most important; rain picks up CO2 to form carbonic acid, soil water adds more CO2 and organic acids; granite → rust + clay + dissolved Ca, Na, Mg + quartz sand; hotter, wetter climates remove more, dryland soils retain Ca, Mg or Na; soil thins if removed faster than it forms; sediment and dissolved material reach the sea and go down subduction zones to feed volcanoes that make granite; one loop takes at least millions of years"
+    ]
+   },
+   {
+    "id": "psu-geosc10-ring-of-fire",
+    "title": "GEOSC 10 — The Ring of Fire",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2048",
+    "usedFor": [
+     "almost all sea floor younger than 160 million years, continental rocks almost 4 billion years; basalt from a little melting of the mantle; melting basalt plus sediment and seawater gives andesite with more silica; wet rocks melt at lower temperature; earthquakes deepen inland along the descending slab; seismic waves travel faster through cold descending slabs than the hotter mantle; cooled dense sea floor sinks at subduction zones"
+    ]
+   },
+   {
+    "id": "psu-geosc10-isostasy",
+    "title": "GEOSC 10 — Why the Great Smokies Are Still So High",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2032",
+    "usedFor": [
+     "collision shortens and thickens crust; a range floats on the mantle with a root, about 6/7 below and 1/7 above; erosion lets the root bob up so deep, high-temperature, high-pressure rocks reach the surface; eliminating a range takes eroding the equivalent of about 7 ranges; isostasy (“equal standing”); ranges stand high on thick low-density roots or hot low-density rock beneath; isostatic adjustment takes thousands of years because the mantle flows slowly"
+    ]
+   },
+   {
+    "id": "usgs-dynamic-unanswered",
+    "title": "This Dynamic Earth: Some unanswered questions",
+    "url": "https://pubs.usgs.gov/gip/dynamic/unanswered.html",
+    "usedFor": [
+     "mantle below the plates flows slowly over long times; convection needs heat, which comes from radioactive decay (uranium, thorium, potassium; the basis of isotopic clocks used to date rocks) and residual heat from Earth’s formation; ridge push and slab pull; slab pull now considered the main driving force; no mechanism explains all facets of plate motion; when Earth’s interior stops convecting, mountain building, erosion, sedimentation and soil formation will cease"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "rock-cycle#1",
+    "field": "summary",
+    "text": "The rock cycle is the set of processes (melting, cooling, weathering, burial, heat and pressure) that turn any rock type into any other."
+   },
+   {
+    "sid": "rock-cycle#2",
+    "field": "foundational.body",
+    "text": "Rocks are not permanent."
+   },
+   {
+    "sid": "rock-cycle#3",
+    "field": "foundational.body",
+    "text": "Over very long times they are broken down, buried, squeezed, heated, melted and cooled again."
+   },
+   {
+    "sid": "rock-cycle#4",
+    "field": "foundational.body",
+    "text": "These changes link the three rock families in a loop called the rock cycle."
+   },
+   {
+    "sid": "rock-cycle#5",
+    "field": "foundational.body",
+    "text": "Example: a pebble on a beach was once part of a cliff."
+   },
+   {
+    "sid": "rock-cycle#6",
+    "field": "foundational.body",
+    "text": "Ground into sand and buried, it can become sandstone; buried deeper and heated, it can become a different rock; melted, it can cool into a new igneous rock."
+   },
+   {
+    "sid": "rock-cycle#7",
+    "field": "intermediate.body",
+    "text": "The cycle has no fixed order: any rock type can become any other."
+   },
+   {
+    "sid": "rock-cycle#8",
+    "field": "intermediate.body",
+    "text": "The main pathways are melting then crystallisation (to igneous), weathering, erosion, deposition, compaction and cementation (to sedimentary), and heat and pressure without melting (to metamorphic)."
+   },
+   {
+    "sid": "rock-cycle#9",
+    "field": "intermediate.body",
+    "text": "Uplift brings buried rock back to the surface to be weathered again."
+   },
+   {
+    "sid": "rock-cycle#10",
+    "field": "intermediate.body",
+    "text": "Plate tectonics drives much of the cycle: subduction carries rock down to be heated and melted, and collisions raise mountains that are then eroded."
+   },
+   {
+    "sid": "rock-cycle#11",
+    "field": "intermediate.steps",
+    "text": "Molten rock cools and crystallises into igneous rock."
+   },
+   {
+    "sid": "rock-cycle#12",
+    "field": "intermediate.steps",
+    "text": "Weathering and erosion break surface rock into sediment, which is transported and deposited."
+   },
+   {
+    "sid": "rock-cycle#13",
+    "field": "intermediate.steps",
+    "text": "Burial compacts and cements sediment into sedimentary rock."
+   },
+   {
+    "sid": "rock-cycle#14",
+    "field": "intermediate.steps",
+    "text": "Deeper burial or collision applies heat and pressure: the rock recrystallises as metamorphic rock."
+   },
+   {
+    "sid": "rock-cycle#15",
+    "field": "intermediate.steps",
+    "text": "Enough heat melts it; uplift returns any rock to the surface to start again."
+   },
+   {
+    "sid": "rock-cycle#16",
+    "field": "advanced.body",
+    "text": "Seen through plate tectonics, the cycle is a loop of materials."
+   },
+   {
+    "sid": "rock-cycle#17",
+    "field": "advanced.body",
+    "text": "Weathering of granite by weak carbonic acid leaves quartz sand, clay and iron oxide as soil, while calcium, sodium and magnesium dissolve and are carried to the sea."
+   },
+   {
+    "sid": "rock-cycle#18",
+    "field": "advanced.body",
+    "text": "Sediment and shells, with some trapped seawater, are carried down subduction zones; the water lowers the melting temperature of the rocks there, and the melt rises to feed arc volcanoes and to make new granite at depth."
+   },
+   {
+    "sid": "rock-cycle#19",
+    "field": "advanced.body",
+    "text": "One trip round this loop takes at least millions of years, and possibly much longer."
+   },
+   {
+    "sid": "rock-cycle#20",
+    "field": "advanced.body",
+    "text": "Uplift is largely isostatic: thickened crust floats on the denser mantle, so as erosion strips a mountain range, its root rises and rocks that were heated and squeezed deep down reach the surface."
+   },
+   {
+    "sid": "rock-cycle#21",
+    "field": "advanced.body",
+    "text": "The engine is Earth’s internal heat, from radioactive decay and heat left over from the planet’s formation, which keeps the mantle convecting."
+   },
+   {
+    "sid": "rock-cycle#22",
+    "field": "advanced.body",
+    "text": "Once the interior stops convecting, mountain building, erosion, sedimentation and soil formation will cease."
+   },
+   {
+    "sid": "rock-cycle#23",
+    "field": "advanced.body",
+    "text": "How it is measured: the time scales come from dating rocks."
+   },
+   {
+    "sid": "rock-cycle#24",
+    "field": "advanced.body",
+    "text": "Isotopic clocks use the radioactive decay of a parent isotope into a daughter isotope."
+   },
+   {
+    "sid": "rock-cycle#25",
+    "field": "advanced.body",
+    "text": "They show that almost all sea floor is younger than 160 million years while continents hold rocks almost 4 billion years old, so ocean crust is recycled quickly and continental crust survives."
+   },
+   {
+    "sid": "rock-cycle#26",
+    "field": "advanced.body",
+    "text": "Simplification: this is the general pattern; which minerals survive and how much is removed depend on climate, with hotter, wetter climates removing more."
+   },
+   {
+    "sid": "rock-cycle#27",
+    "field": "analogy.text",
+    "text": "Recycling: the same material is broken down and remade into new products."
+   },
+   {
+    "sid": "rock-cycle#28",
+    "field": "analogy.limits",
+    "text": "Recycling is done on purpose in a fixed order; the rock cycle has no goal, any step can be skipped or reversed, and one loop can take hundreds of millions of years."
+   },
+   {
+    "sid": "rock-cycle#29",
+    "field": "misconceptions.claim",
+    "text": "Rocks always go igneous → sedimentary → metamorphic in that order."
+   },
+   {
+    "sid": "rock-cycle#30",
+    "field": "misconceptions.correction",
+    "text": "There is no fixed order: any rock type can become any other."
+   },
+   {
+    "sid": "rock-cycle#31",
+    "field": "misconceptions.correction",
+    "text": "A metamorphic rock can be weathered straight into sediment, for instance."
+   }
+  ]
+ },
+ {
+  "slug": "igneous-rock",
+  "title": "Igneous rock",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-faq-igneous",
+    "title": "What are igneous rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-igneous-rocks",
+    "usedFor": [
+     "intrusive (plutonic) rock cools slowly from trapped magma, coarse-grained; extrusive (volcanic) cools quickly, fine-grained or glassy; examples granite, basalt, obsidian"
+    ]
+   },
+   {
+    "id": "nps-igneous-rocks",
+    "title": "Igneous Rocks",
+    "url": "https://www.nps.gov/subjects/geology/igneous.htm",
+    "usedFor": [
+     "composition expressed as weight % silica, about 45 to 78; mafic 45–52, intermediate 52–66, silicic > 66 wt% SiO2; low-silica rocks richer in Fe and Mg, high-silica richer in Na and K; mafic magmas high melting temperature (about 1200 °C) and low viscosity, silicic about 700–900 °C and high viscosity; quartz cannot form in mafic magmas; plutonic rocks classified by proportions of quartz, alkali feldspar and plagioclase (IUGS); volcanic rocks classified by chemical composition from analytical techniques because minerals cannot always be used; phenocrysts usually grew in the magma chamber before eruption; porphyritic texture"
+    ]
+   },
+   {
+    "id": "psu-geosc10-ring-of-fire",
+    "title": "GEOSC 10 — The Ring of Fire",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2048",
+    "usedFor": [
+     "almost all sea floor younger than 160 million years, continental rocks almost 4 billion years; basalt from a little melting of the mantle; melting basalt plus sediment and seawater gives andesite with more silica; wet rocks melt at lower temperature; earthquakes deepen inland along the descending slab; seismic waves travel faster through cold descending slabs than the hotter mantle; cooled dense sea floor sinks at subduction zones"
+    ]
+   },
+   {
+    "id": "psu-geosc10-hot-spot-volcanoes",
+    "title": "GEOSC 10 — Hot Spot Volcanoes",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2047",
+    "usedFor": [
+     "volcanoes at spreading ridges, subduction zones and hot spots; big hot spots rise from near the base of the mantle; plume head gives flood basalts, then a long-lived stem; continental hot spots pick up silica (Yellowstone); Hawaiian chain and Loihi; viscosity set by polymerisation of silica tetrahedra, reduced by heat, Fe and Mg, and volatiles; volatiles stay dissolved only under pressure; silica-rich melts usually volatile-rich; degassed viscous lava forms domes that can plug the vent; foam fragments into glass shards (ash); shield volcanoes vs andesitic stratovolcanoes; volcano type depends on many factors, composition and volatile content probably the most important"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "igneous-rock#1",
+    "field": "summary",
+    "text": "Igneous rock forms when molten rock cools and solidifies, either underground (intrusive) or at the surface (extrusive)."
+   },
+   {
+    "sid": "igneous-rock#2",
+    "field": "foundational.body",
+    "text": "Igneous rock (from the Latin for “fire”) forms when molten rock cools and turns solid, much as melted wax hardens."
+   },
+   {
+    "sid": "igneous-rock#3",
+    "field": "foundational.body",
+    "text": "If it cools slowly deep underground it is called intrusive; if it erupts and cools at the surface it is extrusive."
+   },
+   {
+    "sid": "igneous-rock#4",
+    "field": "foundational.body",
+    "text": "Granite is intrusive; basalt, the dark rock of Hawaiian lava flows, is extrusive."
+   },
+   {
+    "sid": "igneous-rock#5",
+    "field": "intermediate.body",
+    "text": "Cooling rate controls crystal size."
+   },
+   {
+    "sid": "igneous-rock#6",
+    "field": "intermediate.body",
+    "text": "Slow cooling at depth gives crystals time to grow, so intrusive rocks are coarse-grained."
+   },
+   {
+    "sid": "igneous-rock#7",
+    "field": "intermediate.body",
+    "text": "Rapid cooling at the surface gives fine grains, and very rapid quenching can give glass (obsidian)."
+   },
+   {
+    "sid": "igneous-rock#8",
+    "field": "intermediate.body",
+    "text": "Composition, especially silica content, separates darker basaltic rocks from lighter granitic ones."
+   },
+   {
+    "sid": "igneous-rock#9",
+    "field": "advanced.body",
+    "text": "Composition is given as weight per cent silica (SiO₂), which ranges from about 45 to 78 in igneous rocks."
+   },
+   {
+    "sid": "igneous-rock#10",
+    "field": "advanced.body",
+    "text": "By convention, mafic rocks have 45–52 %, intermediate 52–66 % and silicic more than 66 %."
+   },
+   {
+    "sid": "igneous-rock#11",
+    "field": "advanced.body",
+    "text": "Low-silica rocks are richer in iron and magnesium; high-silica rocks have more sodium and potassium."
+   },
+   {
+    "sid": "igneous-rock#12",
+    "field": "advanced.body",
+    "text": "Each composition has an intrusive and an extrusive member: gabbro and basalt (mafic), diorite and andesite (intermediate), granite and rhyolite (silicic)."
+   },
+   {
+    "sid": "igneous-rock#13",
+    "field": "advanced.body",
+    "text": "Mafic magmas melt at about 1200 °C and have low viscosity."
+   },
+   {
+    "sid": "igneous-rock#14",
+    "field": "advanced.body",
+    "text": "Silicic magmas melt at about 700–900 °C and are highly viscous."
+   },
+   {
+    "sid": "igneous-rock#15",
+    "field": "advanced.body",
+    "text": "Quartz cannot form in a mafic magma."
+   },
+   {
+    "sid": "igneous-rock#16",
+    "field": "advanced.body",
+    "text": "The setting decides the melt."
+   },
+   {
+    "sid": "igneous-rock#17",
+    "field": "advanced.body",
+    "text": "A small amount of melting of the mantle gives basalt, as at spreading ridges and oceanic hot spots."
+   },
+   {
+    "sid": "igneous-rock#18",
+    "field": "advanced.body",
+    "text": "At subduction zones, basalt melts together with ocean sediment and seawater to give andesite, which has more silica and less iron and magnesium."
+   },
+   {
+    "sid": "igneous-rock#19",
+    "field": "advanced.body",
+    "text": "Wet rock melts at a lower temperature than dry rock."
+   },
+   {
+    "sid": "igneous-rock#20",
+    "field": "advanced.body",
+    "text": "Where a hot spot rises through a continent, as at Yellowstone, the melt picks up silica from continental rock."
+   },
+   {
+    "sid": "igneous-rock#21",
+    "field": "advanced.body",
+    "text": "How it is measured: plutonic rocks are classified by the proportions of their main minerals: quartz, alkali feldspar and plagioclase."
+   },
+   {
+    "sid": "igneous-rock#22",
+    "field": "advanced.body",
+    "text": "Volcanic rocks are often too fine-grained or glassy for that, so they are classified by bulk chemical analysis."
+   },
+   {
+    "sid": "igneous-rock#23",
+    "field": "advanced.body",
+    "text": "Large crystals (phenocrysts) in a fine groundmass usually grew in the magma chamber before eruption, so they record crystallisation before the lava was quenched."
+   },
+   {
+    "sid": "igneous-rock#24",
+    "field": "advanced.body",
+    "text": "Simplification: the silica boundaries are naming conventions on a continuum, with in-between names such as granodiorite and dacite."
+   }
+  ]
+ },
+ {
+  "slug": "sedimentary-rock",
+  "title": "Sedimentary rock",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-faq-sedimentary",
+    "title": "What are sedimentary rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-sedimentary-rocks",
+    "usedFor": [
+     "formed from pre-existing rocks or pieces of once-living organisms; clastic (named by grain size) and biologic; limestone also by precipitation; weathering, transport, burial, compaction and cementation; bedding"
+    ]
+   },
+   {
+    "id": "nps-sedimentary-rocks",
+    "title": "Sedimentary Rocks",
+    "url": "https://www.nps.gov/subjects/geology/sedimentary.htm",
+    "usedFor": [
+     "clastic, biologic and chemical groups; definitions of cementation (minerals precipitated in the spaces between grains), compaction and lithification (compaction, cement filling pore spaces, crystallization); chemical rocks precipitate when water carrying dissolved minerals evaporates; coal, limestone and coquina as biologic rocks"
+    ]
+   },
+   {
+    "id": "psu-geosc10-sedimentary-classification",
+    "title": "GEOSC 10 — Classification of Sedimentary Rocks",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2090",
+    "usedFor": [
+     "clastic vs chemically precipitated split is not always satisfactory (shell limestone); limestones and evaporites usually treated as chemical precipitates; clastics classified mainly by grain size: shale, siltstone, sandstone, conglomerate"
+    ]
+   },
+   {
+    "id": "psu-geosc10-reading-sedimentary-rocks",
+    "title": "GEOSC 10 — Reading Sedimentary Rocks",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2100",
+    "usedFor": [
+     "grain size measures transport energy; angular clasts not transported far, rounding during transport; wind and water sort by size, landslides and glacier ice do not; olivine weathers rapidly so olivine sand implies a nearby basaltic source and short wet transport; dune and ripple slopes record current direction; mud cracks record drying and which way was up; fossils indicate environment; reading rocks relies on uniformitarianism"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "sedimentary-rock#1",
+    "field": "summary",
+    "text": "Sedimentary rock forms from pieces of older rock or organic material that are deposited, buried, compacted and cemented."
+   },
+   {
+    "sid": "sedimentary-rock#2",
+    "field": "foundational.body",
+    "text": "Sedimentary rock is made from sediment: loose grains such as sand, mud, shell pieces or minerals left behind by evaporating water."
+   },
+   {
+    "sid": "sedimentary-rock#3",
+    "field": "foundational.body",
+    "text": "Layer upon layer piles up, the weight squeezes the lower layers, and minerals glue the grains together."
+   },
+   {
+    "sid": "sedimentary-rock#4",
+    "field": "foundational.body",
+    "text": "Sandstone is cemented sand."
+   },
+   {
+    "sid": "sedimentary-rock#5",
+    "field": "foundational.body",
+    "text": "Because it forms in layers at the surface, sedimentary rock is where most fossils are found."
+   },
+   {
+    "sid": "sedimentary-rock#6",
+    "field": "intermediate.body",
+    "text": "Three routes are recognised: clastic (fragments of other rocks, sorted by grain size: conglomerate, sandstone, shale), biologic (accumulated remains of living things, e.g. chert and some limestones) and chemical (minerals precipitated directly from water, e.g. some limestones and rock salt)."
+   },
+   {
+    "sid": "sedimentary-rock#7",
+    "field": "intermediate.body",
+    "text": "Layering (bedding) and features such as ripple marks record the environment of deposition."
+   },
+   {
+    "sid": "sedimentary-rock#8",
+    "field": "advanced.body",
+    "text": "Lithification turns loose sediment into rock."
+   },
+   {
+    "sid": "sedimentary-rock#9",
+    "field": "advanced.body",
+    "text": "Compaction squeezes the grains together, cement (minerals precipitated from water) fills the pore spaces between grains, and crystallisation binds them."
+   },
+   {
+    "sid": "sedimentary-rock#10",
+    "field": "advanced.body",
+    "text": "Chemical sedimentary rocks form when water that has dissolved minerals from rock precipitates them again, for example as it evaporates."
+   },
+   {
+    "sid": "sedimentary-rock#11",
+    "field": "advanced.body",
+    "text": "Evaporites, the rocks left when salty water evaporates, form this way."
+   },
+   {
+    "sid": "sedimentary-rock#12",
+    "field": "advanced.body",
+    "text": "How it is read: a sedimentary rock records how its grains travelled."
+   },
+   {
+    "sid": "sedimentary-rock#13",
+    "field": "advanced.body",
+    "text": "Grain size measures the energy of the transporting current, since clay will not settle out of a swift stream."
+   },
+   {
+    "sid": "sedimentary-rock#14",
+    "field": "advanced.body",
+    "text": "Angular grains have not travelled far, because transport knocks the corners off."
+   },
+   {
+    "sid": "sedimentary-rock#15",
+    "field": "advanced.body",
+    "text": "Wind and water sort grains by size, while landslides and glacier ice do not."
+   },
+   {
+    "sid": "sedimentary-rock#16",
+    "field": "advanced.body",
+    "text": "Composition points to the source: olivine breaks down quickly, so olivine sand means a nearby basaltic source and only a short trip in wet conditions."
+   },
+   {
+    "sid": "sedimentary-rock#17",
+    "field": "advanced.body",
+    "text": "The slopes of fossil dunes and ripples show which way the current flowed, mud cracks show the sediment dried out and which way was up, and fossils indicate the environment."
+   },
+   {
+    "sid": "sedimentary-rock#18",
+    "field": "advanced.body",
+    "text": "Simplification: interpreting these clues assumes that the processes making sediments today also operated in the past (uniformitarianism)."
+   },
+   {
+    "sid": "sedimentary-rock#19",
+    "field": "advanced.body",
+    "text": "The clastic-versus-chemical classification is also imperfect: a limestone made of broken shells is chemical in origin but clastic in texture."
+   }
+  ]
+ },
+ {
+  "slug": "metamorphic-rock",
+  "title": "Metamorphic rock",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-faq-metamorphic",
+    "title": "What are metamorphic rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks",
+    "usedFor": [
+     "heat, pressure and hot fluids transform rock without melting; foliation from aligned flat minerals (gneiss, schist); non-foliated rocks and contact metamorphism"
+    ]
+   },
+   {
+    "id": "nps-metamorphic-rocks",
+    "title": "Metamorphic Rocks",
+    "url": "https://www.nps.gov/subjects/geology/metamorphic.htm",
+    "usedFor": [
+     "high temperature and pressure alter physical and chemical properties; some or all minerals replaced atom by atom to form new minerals; contact metamorphism (local, thermal, next to an igneous body) vs regional metamorphism (extensive region); pressure during recrystallization aligns platy or elongated minerals (foliation: slate, schist, gneiss); non-foliated marble, quartzite, hornfels"
+    ]
+   },
+   {
+    "id": "psu-geosc10-raising-rockies",
+    "title": "GEOSC 10 — Raising the Rockies",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2034",
+    "usedFor": [
+     "minerals stable at the surface (clays in shale) are not stable deep in a mountain range, where it is hotter and pressure is higher; minerals change, grow and form new types without melting (metamorphism); erosion and the rising root expose rocks formed far down; Rockies most likely raised as a subducted slab sank slowly and rumpled the overlying plate; geologists can tell the story but full understanding is incomplete"
+    ]
+   },
+   {
+    "id": "psu-geosc10-isostasy",
+    "title": "GEOSC 10 — Why the Great Smokies Are Still So High",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2032",
+    "usedFor": [
+     "collision shortens and thickens crust; a range floats on the mantle with a root, about 6/7 below and 1/7 above; erosion lets the root bob up so deep, high-temperature, high-pressure rocks reach the surface; eliminating a range takes eroding the equivalent of about 7 ranges; isostasy (“equal standing”); ranges stand high on thick low-density roots or hot low-density rock beneath; isostatic adjustment takes thousands of years because the mantle flows slowly"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "metamorphic-rock#1",
+    "field": "summary",
+    "text": "Metamorphic rock is existing rock changed by heat and pressure without melting, often growing new minerals and a layered texture (foliation)."
+   },
+   {
+    "sid": "metamorphic-rock#2",
+    "field": "foundational.body",
+    "text": "Metamorphic rock (“changed form”) is rock that has been transformed by great heat or pressure while staying solid, the way clay becomes harder and different when fired in a kiln."
+   },
+   {
+    "sid": "metamorphic-rock#3",
+    "field": "foundational.body",
+    "text": "Limestone can become marble; shale can become slate."
+   },
+   {
+    "sid": "metamorphic-rock#4",
+    "field": "intermediate.body",
+    "text": "Under new temperature and pressure conditions, minerals recrystallise into forms stable under those conditions."
+   },
+   {
+    "sid": "metamorphic-rock#5",
+    "field": "intermediate.body",
+    "text": "Directed pressure lines up flat minerals into parallel layers (foliation, as in slate, schist and gneiss); without strong directed pressure the rock is nonfoliated (marble, quartzite)."
+   },
+   {
+    "sid": "metamorphic-rock#6",
+    "field": "intermediate.body",
+    "text": "Metamorphism is common where plates collide and mountain roots are buried deep."
+   },
+   {
+    "sid": "metamorphic-rock#7",
+    "field": "advanced.body",
+    "text": "Metamorphism happens because a mineral stable in one environment is not stable in another."
+   },
+   {
+    "sid": "metamorphic-rock#8",
+    "field": "advanced.body",
+    "text": "The clays in a shale are stable at the surface."
+   },
+   {
+    "sid": "metamorphic-rock#9",
+    "field": "advanced.body",
+    "text": "Deep inside a mountain range, where it is hotter and pressure is higher, they are not, so new minerals grow without the rock melting."
+   },
+   {
+    "sid": "metamorphic-rock#10",
+    "field": "advanced.body",
+    "text": "Some or all of the original minerals are replaced atom by atom."
+   },
+   {
+    "sid": "metamorphic-rock#11",
+    "field": "advanced.body",
+    "text": "Hot, mineral-rich fluids that enter the rock can drive the reactions too."
+   },
+   {
+    "sid": "metamorphic-rock#12",
+    "field": "advanced.body",
+    "text": "Pressure applied during recrystallisation aligns platy or elongated minerals, giving foliation that shows the direction of squeezing."
+   },
+   {
+    "sid": "metamorphic-rock#13",
+    "field": "advanced.body",
+    "text": "There are two broad settings."
+   },
+   {
+    "sid": "metamorphic-rock#14",
+    "field": "advanced.body",
+    "text": "Regional metamorphism affects an extensive region, for example deep inside a mountain range or where tectonic plates meet."
+   },
+   {
+    "sid": "metamorphic-rock#15",
+    "field": "advanced.body",
+    "text": "Contact metamorphism is local and mainly thermal: rock next to an intruding body of magma is baked without added pressure."
+   },
+   {
+    "sid": "metamorphic-rock#16",
+    "field": "advanced.body",
+    "text": "How it is observed: rocks metamorphosed many kilometres down reach the surface when erosion removes the mountains above and the buoyant root rises in compensation."
+   },
+   {
+    "sid": "metamorphic-rock#17",
+    "field": "advanced.body",
+    "text": "The deeply eroded roots of old ranges, such as the rocks at the bottom of the Grand Canyon, expose them."
+   },
+   {
+    "sid": "metamorphic-rock#18",
+    "field": "advanced.body",
+    "text": "Simplification: “heat and pressure” is shorthand, since fluids also matter, and a rock can be metamorphosed more than once, so already-metamorphosed rock can change again into new types."
+   },
+   {
+    "sid": "metamorphic-rock#19",
+    "field": "misconceptions.claim",
+    "text": "Metamorphic rock forms by partly melting rock."
+   },
+   {
+    "sid": "metamorphic-rock#20",
+    "field": "misconceptions.correction",
+    "text": "Metamorphism happens in the solid state."
+   },
+   {
+    "sid": "metamorphic-rock#21",
+    "field": "misconceptions.correction",
+    "text": "If the rock melts, the product that crystallises from the melt is igneous."
+   }
+  ]
+ },
+ {
+  "slug": "plate-tectonics",
+  "title": "Plate tectonics",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "nps-plate-tectonics",
+    "title": "Plate Tectonics & Our National Parks",
+    "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+    "usedFor": [
+     "lithosphere broken into plates that move relative to one another; divergent, convergent, transform boundaries and hot spots; boundaries cause earthquakes, volcanoes and mountains"
+    ]
+   },
+   {
+    "id": "usgs-dynamic-earth",
+    "title": "This Dynamic Earth: Historical perspective",
+    "url": "https://pubs.usgs.gov/gip/dynamic/historical.html",
+    "usedFor": [
+     "Pangaea began to break up about 225–200 million years ago",
+     "Historical perspective (historical.html): continental drift seriously considered from 1912 (Wegener); matching fossils on the coasts of South America and Africa; Glossopteris in now-polar regions and glacial deposits in now-warm regions; Harold Jeffreys argued correctly that it was physically impossible for a large mass of solid rock to plow through the ocean floor without breaking up"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "plate-tectonics#1",
+    "field": "summary",
+    "text": "Earth’s rigid outer layer is broken into plates that move relative to one another; their interactions cause earthquakes, volcanoes and mountains."
+   },
+   {
+    "sid": "plate-tectonics#2",
+    "field": "foundational.body",
+    "text": "The outer shell of the Earth, the lithosphere (the crust plus the top of the mantle), is cracked into a few large pieces called plates, like the cracked shell of a boiled egg."
+   },
+   {
+    "sid": "plate-tectonics#3",
+    "field": "foundational.body",
+    "text": "The plates move very slowly, far too slowly to notice, pulling apart, pushing together or sliding past each other."
+   },
+   {
+    "sid": "plate-tectonics#4",
+    "field": "foundational.body",
+    "text": "Where they meet, the rock is stressed."
+   },
+   {
+    "sid": "plate-tectonics#5",
+    "field": "foundational.body",
+    "text": "That is where most earthquakes and volcanoes happen and where mountain ranges rise."
+   },
+   {
+    "sid": "plate-tectonics#6",
+    "field": "intermediate.body",
+    "text": "Plate tectonics unifies two older ideas: continental drift (continents move) and seafloor spreading (new ocean floor forms at mid-ocean ridges and old floor sinks at trenches)."
+   },
+   {
+    "sid": "plate-tectonics#7",
+    "field": "intermediate.body",
+    "text": "Plate boundaries come in three kinds: divergent (apart), convergent (together, often with subduction) and transform (sideways)."
+   },
+   {
+    "sid": "plate-tectonics#8",
+    "field": "intermediate.body",
+    "text": "Volcanic hot spots such as Hawaii and Yellowstone are an extra, mostly within-plate, feature."
+   },
+   {
+    "sid": "plate-tectonics#9",
+    "field": "intermediate.body",
+    "text": "The theory explains why landscapes near active boundaries are young and rugged, and why old mountain belts such as the Appalachians sit far from any present boundary: they formed at a boundary that has since moved away."
+   },
+   {
+    "sid": "plate-tectonics#10",
+    "field": "advanced.body",
+    "text": "Driving forces are discussed in terms of slab pull (the weight of dense subducting lithosphere), ridge push (gravity sliding of elevated young lithosphere) and coupling to mantle convection."
+   },
+   {
+    "sid": "plate-tectonics#11",
+    "field": "advanced.body",
+    "text": "Plate motion is measured today directly with satellite geodesy (GPS stations on different plates) and over millions of years from the magnetic stripes of ocean floor and the ages of hot-spot island chains."
+   },
+   {
+    "sid": "plate-tectonics#12",
+    "field": "advanced.body",
+    "text": "Simplification: plates are treated as rigid; in reality boundary zones can be broad and deforming."
+   },
+   {
+    "sid": "plate-tectonics#13",
+    "field": "analogy.text",
+    "text": "A cracked eggshell whose pieces slide slowly over the egg white."
+   },
+   {
+    "sid": "plate-tectonics#14",
+    "field": "analogy.limits",
+    "text": "An eggshell does not create new shell at some cracks and swallow it at others; plates do both."
+   },
+   {
+    "sid": "plate-tectonics#15",
+    "field": "analogy.limits",
+    "text": "And the mantle under them is solid rock, not a liquid."
+   },
+   {
+    "sid": "plate-tectonics#16",
+    "field": "misconceptions.claim",
+    "text": "Plates float on a layer of liquid magma."
+   },
+   {
+    "sid": "plate-tectonics#17",
+    "field": "misconceptions.correction",
+    "text": "The asthenosphere beneath the plates is mostly solid; it deforms slowly because it is hot and weak, not because it is molten."
+   },
+   {
+    "sid": "plate-tectonics#18",
+    "field": "misconceptions.claim",
+    "text": "Continents and oceans are the plates."
+   },
+   {
+    "sid": "plate-tectonics#19",
+    "field": "misconceptions.correction",
+    "text": "Many plates carry both continental and oceanic crust; plate edges often do not match coastlines."
+   },
+   {
+    "sid": "plate-tectonics#20",
+    "field": "history (cites usgs-dynamic-earth)",
+    "text": "The supercontinent Pangaea began to break up about 225–200 million years ago."
+   },
+   {
+    "sid": "plate-tectonics#21",
+    "field": "openQuestions",
+    "text": "The relative importance of slab pull, ridge push and mantle drag, and when plate tectonics began on Earth, are still debated."
+   }
+  ]
+ },
+ {
+  "slug": "continental-drift",
+  "title": "Continental drift and Pangaea",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-dynamic-earth",
+    "title": "This Dynamic Earth: Historical perspective",
+    "url": "https://pubs.usgs.gov/gip/dynamic/historical.html",
+    "usedFor": [
+     "Pangaea began to break up about 225–200 million years ago",
+     "Historical perspective (historical.html): continental drift seriously considered from 1912 (Wegener); matching fossils on the coasts of South America and Africa; Glossopteris in now-polar regions and glacial deposits in now-warm regions; Harold Jeffreys argued correctly that it was physically impossible for a large mass of solid rock to plow through the ocean floor without breaking up"
+    ]
+   },
+   {
+    "id": "usgs-dynamic-developing",
+    "title": "This Dynamic Earth: Developing the theory",
+    "url": "https://pubs.usgs.gov/gip/dynamic/developing.html",
+    "usedFor": [
+     "magnetite in basalt locks in the polarity of Earth’s field as magma cools; normal and reversed polarity; symmetric magnetic striping either side of mid-ocean ridges; seafloor spreading (1961 onward): rocks youngest at the ridge crest and progressively older away from it; Glomar Challenger cores (1968) dated by paleontologic and isotopic methods confirmed spreading; Hess: crust consumed at trenches so Earth does not grow; earthquake zones along trenches inclined 40–60° and extending several hundred km (Wadati-Benioff zones); WWSSN in the 1960s mapped earthquake zones precisely"
+    ]
+   },
+   {
+    "id": "usgs-dynamic-understanding",
+    "title": "This Dynamic Earth: Understanding plate motions",
+    "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+    "usedFor": [
+     "four boundary types including broad plate-boundary zones (Mediterranean-Alpine region, microplates); Mid-Atlantic Ridge spreading about 2.5 cm/yr; Arctic Ridge slowest (< 2.5 cm/yr), East Pacific Rise near Easter Island fastest (> 15 cm/yr); type of convergence depends on the lithosphere involved; continental rocks too light to subduct; India–Asia collision 50 million years ago, most Himalayan growth in the past 10 million years; transform faults (J. Tuzo Wilson) connect spreading centres or trenches, mostly on the ocean floor, shallow earthquakes; San Andreas about 5 cm/yr for 10 million years; past rates from magnetic striping and from offsets of mapped rock formations; present motion by space geodesy (VLBI, SLR, GPS), GPS most useful; geodetic rates averaged over years compare well with rates averaged over millions of years; 1994 Bolivia earthquake at 636 km depth"
+    ]
+   },
+   {
+    "id": "psu-geosc10-obduction",
+    "title": "GEOSC 10 — Obduction Zones: The Push-Together Boundaries",
+    "url": "https://courses.ems.psu.edu/geosc10/node/1816",
+    "usedFor": [
+     "thrust faults place older rocks on top of younger ones; in the Great Smokies older rocks were shoved as much as 70 miles (110 km); folds from push-together stresses; continents fitted back together also match the geology, e.g. glacial scratches running from Africa into the Atlantic and out onto South America; oldest Atlantic seafloor about 150 million years old"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "continental-drift#1",
+    "field": "summary",
+    "text": "The continents have moved over geological time; about 225–200 million years ago the supercontinent Pangaea began to break apart."
+   },
+   {
+    "sid": "continental-drift#2",
+    "field": "foundational.body",
+    "text": "Look at a world map and South America’s east coast seems to fit into Africa’s west coast like jigsaw pieces."
+   },
+   {
+    "sid": "continental-drift#3",
+    "field": "foundational.body",
+    "text": "That is not a coincidence: the continents were once joined in a single huge landmass called Pangaea, which began breaking up about 225–200 million years ago."
+   },
+   {
+    "sid": "continental-drift#4",
+    "field": "foundational.body",
+    "text": "The pieces have been drifting apart ever since, far too slowly to notice in a lifetime."
+   },
+   {
+    "sid": "continental-drift#5",
+    "field": "intermediate.body",
+    "text": "Evidence for past connections includes matching coastlines, the same rock formations and mountain belts on now-separated continents, identical fossil species on both sides of oceans they could not have crossed, and signs of ancient glaciation in places that are now tropical."
+   },
+   {
+    "sid": "continental-drift#6",
+    "field": "intermediate.body",
+    "text": "The idea of drifting continents was initially rejected because no mechanism was known; plate tectonics later supplied it."
+   },
+   {
+    "sid": "continental-drift#7",
+    "field": "advanced.body",
+    "text": "Wegener proposed continental drift in 1912."
+   },
+   {
+    "sid": "continental-drift#8",
+    "field": "advanced.body",
+    "text": "His evidence included matching fossils and rock structures on opposite sides of the Atlantic, coal from tropical plants in Antarctica, and glacial deposits in now-arid southern Africa."
+   },
+   {
+    "sid": "continental-drift#9",
+    "field": "advanced.body",
+    "text": "Fitting the continents back together also joins glacial scratches that run from Africa into the Atlantic and out again onto South America."
+   },
+   {
+    "sid": "continental-drift#10",
+    "field": "advanced.body",
+    "text": "His proposed mechanism failed: Harold Jeffreys argued, correctly, that continents could not plough through solid ocean floor without breaking up."
+   },
+   {
+    "sid": "continental-drift#11",
+    "field": "advanced.body",
+    "text": "The mechanism came from the sea floor."
+   },
+   {
+    "sid": "continental-drift#12",
+    "field": "advanced.body",
+    "text": "Basalt contains magnetite, whose grains lock in the polarity of Earth’s magnetic field as the rock cools."
+   },
+   {
+    "sid": "continental-drift#13",
+    "field": "advanced.body",
+    "text": "Magnetometer surveys in the 1950s found stripes of normal and reversed polarity laid out symmetrically on both sides of mid-ocean ridges."
+   },
+   {
+    "sid": "continental-drift#14",
+    "field": "advanced.body",
+    "text": "This is explained by seafloor spreading: new crust forms at the ridge crest and moves away, so rocks get progressively older with distance from the ridge."
+   },
+   {
+    "sid": "continental-drift#15",
+    "field": "advanced.body",
+    "text": "Drill cores collected by the Glomar Challenger from 1968 and dated by fossils and isotopes confirmed it."
+   },
+   {
+    "sid": "continental-drift#16",
+    "field": "advanced.body",
+    "text": "Continents do not plough through the sea floor; they ride on plates whose oceanic parts are made at ridges and consumed at trenches."
+   },
+   {
+    "sid": "continental-drift#17",
+    "field": "advanced.body",
+    "text": "How drift is measured: past rates come from the widths of magnetic stripes, using the known durations of field reversals, and from the offset of matching rock formations across a boundary."
+   },
+   {
+    "sid": "continental-drift#18",
+    "field": "advanced.body",
+    "text": "Present motion is measured directly by space geodesy (VLBI, satellite laser ranging and especially GPS)."
+   },
+   {
+    "sid": "continental-drift#19",
+    "field": "advanced.body",
+    "text": "Rates averaged over a few years agree well with rates averaged over millions of years."
+   },
+   {
+    "sid": "continental-drift#20",
+    "field": "advanced.body",
+    "text": "The oldest Atlantic sea floor is about 150 million years old, so the modern Atlantic began spreading at about that time."
+   },
+   {
+    "sid": "continental-drift#21",
+    "field": "misconceptions.claim",
+    "text": "Continents plough through the ocean floor like ships."
+   },
+   {
+    "sid": "continental-drift#22",
+    "field": "misconceptions.correction",
+    "text": "Continents are carried as part of plates; the ocean floor moves with them rather than being pushed aside."
+   },
+   {
+    "sid": "continental-drift#23",
+    "field": "history (cites usgs-dynamic-earth)",
+    "text": "Pangaea began to break up about 225–200 million years ago."
+   }
+  ]
+ },
+ {
+  "slug": "plate-boundaries",
+  "title": "Plate boundaries",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "nps-plate-tectonics",
+    "title": "Plate Tectonics & Our National Parks",
+    "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+    "usedFor": [
+     "lithosphere broken into plates that move relative to one another; divergent, convergent, transform boundaries and hot spots; boundaries cause earthquakes, volcanoes and mountains"
+    ]
+   },
+   {
+    "id": "usgs-dynamic-understanding",
+    "title": "This Dynamic Earth: Understanding plate motions",
+    "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+    "usedFor": [
+     "four boundary types including broad plate-boundary zones (Mediterranean-Alpine region, microplates); Mid-Atlantic Ridge spreading about 2.5 cm/yr; Arctic Ridge slowest (< 2.5 cm/yr), East Pacific Rise near Easter Island fastest (> 15 cm/yr); type of convergence depends on the lithosphere involved; continental rocks too light to subduct; India–Asia collision 50 million years ago, most Himalayan growth in the past 10 million years; transform faults (J. Tuzo Wilson) connect spreading centres or trenches, mostly on the ocean floor, shallow earthquakes; San Andreas about 5 cm/yr for 10 million years; past rates from magnetic striping and from offsets of mapped rock formations; present motion by space geodesy (VLBI, SLR, GPS), GPS most useful; geodetic rates averaged over years compare well with rates averaged over millions of years; 1994 Bolivia earthquake at 636 km depth"
+    ]
+   },
+   {
+    "id": "usgs-dynamic-developing",
+    "title": "This Dynamic Earth: Developing the theory",
+    "url": "https://pubs.usgs.gov/gip/dynamic/developing.html",
+    "usedFor": [
+     "magnetite in basalt locks in the polarity of Earth’s field as magma cools; normal and reversed polarity; symmetric magnetic striping either side of mid-ocean ridges; seafloor spreading (1961 onward): rocks youngest at the ridge crest and progressively older away from it; Glomar Challenger cores (1968) dated by paleontologic and isotopic methods confirmed spreading; Hess: crust consumed at trenches so Earth does not grow; earthquake zones along trenches inclined 40–60° and extending several hundred km (Wadati-Benioff zones); WWSSN in the 1960s mapped earthquake zones precisely"
+    ]
+   },
+   {
+    "id": "psu-geosc10-ring-of-fire",
+    "title": "GEOSC 10 — The Ring of Fire",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2048",
+    "usedFor": [
+     "almost all sea floor younger than 160 million years, continental rocks almost 4 billion years; basalt from a little melting of the mantle; melting basalt plus sediment and seawater gives andesite with more silica; wet rocks melt at lower temperature; earthquakes deepen inland along the descending slab; seismic waves travel faster through cold descending slabs than the hotter mantle; cooled dense sea floor sinks at subduction zones"
+    ]
+   },
+   {
+    "id": "psu-geosc10-structural-styles",
+    "title": "GEOSC 10 — The Three Structural Styles",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2031",
+    "usedFor": [
+     "pull-apart, push-together and slide-past styles; motion may be oblique; a bend in a slide-past fault produces push-together (San Gabriel Mountains) or pull-apart (Salton Sea) depending on its direction; fault-block mountains at pull-apart margins stand high over hot upwelling mantle; volcanic-arc ranges over subducting slabs; scraped-off sediment ranges; folded and thrust-faulted collision ranges"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "plate-boundaries#1",
+    "field": "summary",
+    "text": "Plates meet at divergent (pulling apart), convergent (coming together) and transform (sliding past) boundaries, each with its own landforms and hazards."
+   },
+   {
+    "sid": "plate-boundaries#2",
+    "field": "foundational.body",
+    "text": "Plates meet in three ways."
+   },
+   {
+    "sid": "plate-boundaries#3",
+    "field": "foundational.body",
+    "text": "They can pull apart (divergent), letting hot rock rise and make new crust, as along the middle of the Atlantic Ocean."
+   },
+   {
+    "sid": "plate-boundaries#4",
+    "field": "foundational.body",
+    "text": "They can push together (convergent), where one plate may dive under another or the edges crumple into mountains."
+   },
+   {
+    "sid": "plate-boundaries#5",
+    "field": "foundational.body",
+    "text": "Or they can grind sideways past each other (transform), like California’s San Andreas Fault."
+   },
+   {
+    "sid": "plate-boundaries#6",
+    "field": "intermediate.body",
+    "text": "Divergent: rifts on land and mid-ocean ridges at sea; shallow earthquakes and basaltic volcanism."
+   },
+   {
+    "sid": "plate-boundaries#7",
+    "field": "intermediate.body",
+    "text": "Convergent: where oceanic lithosphere meets another plate, the denser one subducts, forming a deep trench, a line of volcanoes and earthquakes down to great depth; where two continents meet, neither subducts easily and a mountain belt forms."
+   },
+   {
+    "sid": "plate-boundaries#8",
+    "field": "intermediate.body",
+    "text": "Transform: lithosphere is neither created nor destroyed; mainly shallow earthquakes."
+   },
+   {
+    "sid": "plate-boundaries#9",
+    "field": "intermediate.steps",
+    "text": "Divergent → new lithosphere forms (ridges, rift valleys)."
+   },
+   {
+    "sid": "plate-boundaries#10",
+    "field": "intermediate.steps",
+    "text": "Convergent, ocean–ocean or ocean–continent → subduction, trench, volcanic arc."
+   },
+   {
+    "sid": "plate-boundaries#11",
+    "field": "intermediate.steps",
+    "text": "Convergent, continent–continent → collision mountains."
+   },
+   {
+    "sid": "plate-boundaries#12",
+    "field": "intermediate.steps",
+    "text": "Transform → plates slide past; earthquakes, little volcanism."
+   },
+   {
+    "sid": "plate-boundaries#13",
+    "field": "advanced.body",
+    "text": "Divergent: spreading rates vary widely."
+   },
+   {
+    "sid": "plate-boundaries#14",
+    "field": "advanced.body",
+    "text": "The Mid-Atlantic Ridge averages about 2.5 cm per year."
+   },
+   {
+    "sid": "plate-boundaries#15",
+    "field": "advanced.body",
+    "text": "The Arctic Ridge is slowest, at less than 2.5 cm per year, and the East Pacific Rise near Easter Island is fastest, at more than 15 cm per year."
+   },
+   {
+    "sid": "plate-boundaries#16",
+    "field": "advanced.body",
+    "text": "Convergent: the outcome depends on the lithosphere involved."
+   },
+   {
+    "sid": "plate-boundaries#17",
+    "field": "advanced.body",
+    "text": "Old sea floor is cold and dense enough to sink, but continental rock is too light to subduct, so two colliding continents buckle and thicken instead."
+   },
+   {
+    "sid": "plate-boundaries#18",
+    "field": "advanced.body",
+    "text": "Water carried down with the slab lowers the melting temperature of the deep rocks, and the melt feeds the volcanic arc."
+   },
+   {
+    "sid": "plate-boundaries#19",
+    "field": "advanced.body",
+    "text": "Transform: these faults usually link two segments of spreading ridge, or less commonly trenches."
+   },
+   {
+    "sid": "plate-boundaries#20",
+    "field": "advanced.body",
+    "text": "Most lie on the ocean floor; the San Andreas is one of the few on land, with the Pacific Plate moving past the North American Plate at an average of about 5 cm per year for 10 million years."
+   },
+   {
+    "sid": "plate-boundaries#21",
+    "field": "advanced.body",
+    "text": "How boundaries are mapped: global seismograph networks show earthquakes concentrated along ridges and trenches."
+   },
+   {
+    "sid": "plate-boundaries#22",
+    "field": "advanced.body",
+    "text": "Beneath trenches, earthquakes lie along zones inclined about 40–60° that reach several hundred kilometres deep (Wadati-Benioff zones), tracing the descending slab."
+   },
+   {
+    "sid": "plate-boundaries#23",
+    "field": "advanced.body",
+    "text": "Seismic waves also travel faster through the cold slab than through the hotter mantle around it, so wave travel times reveal slabs at depth."
+   },
+   {
+    "sid": "plate-boundaries#24",
+    "field": "advanced.body",
+    "text": "Present-day relative motion across a boundary is measured with GPS."
+   },
+   {
+    "sid": "plate-boundaries#25",
+    "field": "advanced.body",
+    "text": "Simplification: the three types are idealisations."
+   },
+   {
+    "sid": "plate-boundaries#26",
+    "field": "advanced.body",
+    "text": "Motion can be oblique."
+   },
+   {
+    "sid": "plate-boundaries#27",
+    "field": "advanced.body",
+    "text": "A bend in a transform fault produces local squeezing (the mountains north of Los Angeles) or stretching (the Salton Sea basin), depending on its direction."
+   },
+   {
+    "sid": "plate-boundaries#28",
+    "field": "advanced.body",
+    "text": "In some regions, such as the Mediterranean–Alpine belt, deformation is spread over a broad plate-boundary zone containing small microplates rather than a single line."
+   }
+  ]
+ },
+ {
+  "slug": "mountain-building",
+  "title": "Mountain building",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "nps-plate-tectonics",
+    "title": "Plate Tectonics & Our National Parks",
+    "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+    "usedFor": [
+     "lithosphere broken into plates that move relative to one another; divergent, convergent, transform boundaries and hot spots; boundaries cause earthquakes, volcanoes and mountains"
+    ]
+   },
+   {
+    "id": "psu-geosc10-obduction",
+    "title": "GEOSC 10 — Obduction Zones: The Push-Together Boundaries",
+    "url": "https://courses.ems.psu.edu/geosc10/node/1816",
+    "usedFor": [
+     "thrust faults place older rocks on top of younger ones; in the Great Smokies older rocks were shoved as much as 70 miles (110 km); folds from push-together stresses; continents fitted back together also match the geology, e.g. glacial scratches running from Africa into the Atlantic and out onto South America; oldest Atlantic seafloor about 150 million years old"
+    ]
+   },
+   {
+    "id": "psu-geosc10-isostasy",
+    "title": "GEOSC 10 — Why the Great Smokies Are Still So High",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2032",
+    "usedFor": [
+     "collision shortens and thickens crust; a range floats on the mantle with a root, about 6/7 below and 1/7 above; erosion lets the root bob up so deep, high-temperature, high-pressure rocks reach the surface; eliminating a range takes eroding the equivalent of about 7 ranges; isostasy (“equal standing”); ranges stand high on thick low-density roots or hot low-density rock beneath; isostatic adjustment takes thousands of years because the mantle flows slowly"
+    ]
+   },
+   {
+    "id": "psu-geosc10-structural-styles",
+    "title": "GEOSC 10 — The Three Structural Styles",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2031",
+    "usedFor": [
+     "pull-apart, push-together and slide-past styles; motion may be oblique; a bend in a slide-past fault produces push-together (San Gabriel Mountains) or pull-apart (Salton Sea) depending on its direction; fault-block mountains at pull-apart margins stand high over hot upwelling mantle; volcanic-arc ranges over subducting slabs; scraped-off sediment ranges; folded and thrust-faulted collision ranges"
+    ]
+   },
+   {
+    "id": "psu-geosc10-raising-rockies",
+    "title": "GEOSC 10 — Raising the Rockies",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2034",
+    "usedFor": [
+     "minerals stable at the surface (clays in shale) are not stable deep in a mountain range, where it is hotter and pressure is higher; minerals change, grow and form new types without melting (metamorphism); erosion and the rising root expose rocks formed far down; Rockies most likely raised as a subducted slab sank slowly and rumpled the overlying plate; geologists can tell the story but full understanding is incomplete"
+    ]
+   },
+   {
+    "id": "usgs-dynamic-understanding",
+    "title": "This Dynamic Earth: Understanding plate motions",
+    "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+    "usedFor": [
+     "four boundary types including broad plate-boundary zones (Mediterranean-Alpine region, microplates); Mid-Atlantic Ridge spreading about 2.5 cm/yr; Arctic Ridge slowest (< 2.5 cm/yr), East Pacific Rise near Easter Island fastest (> 15 cm/yr); type of convergence depends on the lithosphere involved; continental rocks too light to subduct; India–Asia collision 50 million years ago, most Himalayan growth in the past 10 million years; transform faults (J. Tuzo Wilson) connect spreading centres or trenches, mostly on the ocean floor, shallow earthquakes; San Andreas about 5 cm/yr for 10 million years; past rates from magnetic striping and from offsets of mapped rock formations; present motion by space geodesy (VLBI, SLR, GPS), GPS most useful; geodetic rates averaged over years compare well with rates averaged over millions of years; 1994 Bolivia earthquake at 636 km depth"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mountain-building#1",
+    "field": "summary",
+    "text": "Most great mountain ranges form where plates converge: crust is folded, faulted, thickened and uplifted, then worn down by erosion."
+   },
+   {
+    "sid": "mountain-building#2",
+    "field": "foundational.body",
+    "text": "Push a tablecloth across a table and it wrinkles into folds."
+   },
+   {
+    "sid": "mountain-building#3",
+    "field": "foundational.body",
+    "text": "Something similar, but in solid rock and over millions of years, happens where two plates push together: the crust crumples, stacks up and is pushed upward into mountain ranges."
+   },
+   {
+    "sid": "mountain-building#4",
+    "field": "foundational.body",
+    "text": "At the same time rain, ice and rivers wear the mountains down."
+   },
+   {
+    "sid": "mountain-building#5",
+    "field": "intermediate.body",
+    "text": "Collisions shorten and thicken the crust by folding and by thrust faults that stack slices of rock on top of each other."
+   },
+   {
+    "sid": "mountain-building#6",
+    "field": "intermediate.body",
+    "text": "Thickened crust also has a deep root and is buoyed up by the mantle beneath."
+   },
+   {
+    "sid": "mountain-building#7",
+    "field": "intermediate.body",
+    "text": "Volcanic arcs above subduction zones build mountains by eruption instead."
+   },
+   {
+    "sid": "mountain-building#8",
+    "field": "intermediate.body",
+    "text": "The height of a range reflects a balance between uplift and erosion; old ranges whose uplift has stopped are lower and rounder."
+   },
+   {
+    "sid": "mountain-building#9",
+    "field": "advanced.body",
+    "text": "Collision shortens and thickens the crust in two main ways."
+   },
+   {
+    "sid": "mountain-building#10",
+    "field": "advanced.body",
+    "text": "It folds the layers, and it moves slices along thrust faults that put older rock on top of younger rock."
+   },
+   {
+    "sid": "mountain-building#11",
+    "field": "advanced.body",
+    "text": "In the Great Smoky Mountains, older rocks were shoved as much as 110 km over younger ones."
+   },
+   {
+    "sid": "mountain-building#12",
+    "field": "advanced.body",
+    "text": "In the field, thrusts show up as older-over-younger layering and as fault surfaces scratched by the slip, and where squeezing is still active, thrust faulting has been observed during earthquakes."
+   },
+   {
+    "sid": "mountain-building#13",
+    "field": "advanced.body",
+    "text": "Continents are too buoyant to subduct, so continued convergence keeps building the range."
+   },
+   {
+    "sid": "mountain-building#14",
+    "field": "advanced.body",
+    "text": "India hit Asia about 50 million years ago, and most of the growth of the Himalaya and the Tibetan Plateau has occurred in the past 10 million years."
+   },
+   {
+    "sid": "mountain-building#15",
+    "field": "advanced.body",
+    "text": "Isostasy: a range floats on the denser mantle like an iceberg in water."
+   },
+   {
+    "sid": "mountain-building#16",
+    "field": "advanced.body",
+    "text": "Because the density contrast between crust and mantle is larger than between ice and water, only about 1/7 of the thickened crust stands above the surroundings, and about 6/7 forms a deep root."
+   },
+   {
+    "sid": "mountain-building#17",
+    "field": "advanced.body",
+    "text": "When erosion removes the top, the root rises and the peaks are partly restored, so wiping a range out takes erosion of roughly seven times its height."
+   },
+   {
+    "sid": "mountain-building#18",
+    "field": "advanced.body",
+    "text": "That is why old ranges such as the Appalachians still stand high, and why rocks once heated and squeezed deep in the root are now exposed."
+   },
+   {
+    "sid": "mountain-building#19",
+    "field": "advanced.body",
+    "text": "The rebound takes thousands of years because the mantle flows slowly."
+   },
+   {
+    "sid": "mountain-building#20",
+    "field": "advanced.body",
+    "text": "Mountain types match boundary types."
+   },
+   {
+    "sid": "mountain-building#21",
+    "field": "advanced.body",
+    "text": "Fault-block ranges form at pull-apart margins over hot, upwelling mantle."
+   },
+   {
+    "sid": "mountain-building#22",
+    "field": "advanced.body",
+    "text": "Volcanic-arc ranges form over subducting slabs, smaller ranges are built from sediment scraped off the down-going slab, and folded and thrust-faulted ranges form in collisions."
+   },
+   {
+    "sid": "mountain-building#23",
+    "field": "advanced.body",
+    "text": "Simplification: the 1/7 to 6/7 split is approximate, and some ranges do not fit the simple scheme."
+   },
+   {
+    "sid": "mountain-building#24",
+    "field": "advanced.body",
+    "text": "The Front Range of the Rockies lies almost 1,600 km from the coast; the most likely explanation is a subducted slab that sank unusually slowly for a while and rumpled the overlying plate."
+   },
+   {
+    "sid": "mountain-building#25",
+    "field": "analogy.text",
+    "text": "A rug pushed against a wall wrinkles into folds."
+   },
+   {
+    "sid": "mountain-building#26",
+    "field": "analogy.limits",
+    "text": "A rug is not eroded while it folds and has no buoyant root; real mountains rise and wear away at the same time over millions of years."
+   }
+  ]
+ },
+ {
+  "slug": "earthquakes",
+  "title": "Earthquakes",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-science-of-earthquakes",
+    "title": "The Science of Earthquakes",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+    "usedFor": [
+     "earthquake as sudden slip of two blocks on a fault; hypocenter and epicenter; seismic waves; magnitude vs intensity; seismographs"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "earthquakes#1",
+    "field": "summary",
+    "text": "An earthquake is the sudden slip of two blocks of rock past each other along a fault, releasing stored energy as seismic waves."
+   },
+   {
+    "sid": "earthquakes#2",
+    "field": "foundational.body",
+    "text": "Rocks on either side of a crack in the ground (a fault) are being pushed by moving plates, but friction holds them stuck."
+   },
+   {
+    "sid": "earthquakes#3",
+    "field": "foundational.body",
+    "text": "Stress builds up until the rocks suddenly slip."
+   },
+   {
+    "sid": "earthquakes#4",
+    "field": "foundational.body",
+    "text": "That sudden slip is an earthquake, and the released energy spreads out as vibrations, like ripples on a pond."
+   },
+   {
+    "sid": "earthquakes#5",
+    "field": "foundational.body",
+    "text": "Everyday example: snapping your fingers."
+   },
+   {
+    "sid": "earthquakes#6",
+    "field": "foundational.body",
+    "text": "Pressure builds while friction holds, then everything slips at once."
+   },
+   {
+    "sid": "earthquakes#7",
+    "field": "intermediate.body",
+    "text": "The point underground where slip starts is the hypocenter (focus); the point on the surface directly above it is the epicenter."
+   },
+   {
+    "sid": "earthquakes#8",
+    "field": "intermediate.body",
+    "text": "Most earthquakes happen on faults at plate boundaries, where plate edges catch and then release."
+   },
+   {
+    "sid": "earthquakes#9",
+    "field": "intermediate.body",
+    "text": "Energy radiates as seismic waves, which seismographs record."
+   },
+   {
+    "sid": "earthquakes#10",
+    "field": "intermediate.body",
+    "text": "Magnitude measures the size of the earthquake itself (one value per quake)."
+   },
+   {
+    "sid": "earthquakes#11",
+    "field": "intermediate.body",
+    "text": "Intensity measures the shaking at a particular place and differs from place to place."
+   },
+   {
+    "sid": "earthquakes#12",
+    "field": "intermediate.steps",
+    "text": "Plate motion loads stress onto a locked fault."
+   },
+   {
+    "sid": "earthquakes#13",
+    "field": "intermediate.steps",
+    "text": "Rock deforms elastically, storing energy."
+   },
+   {
+    "sid": "earthquakes#14",
+    "field": "intermediate.steps",
+    "text": "Stress exceeds the friction: the fault slips suddenly."
+   },
+   {
+    "sid": "earthquakes#15",
+    "field": "intermediate.steps",
+    "text": "Stored energy radiates as seismic waves; the fault locks again and the cycle restarts."
+   },
+   {
+    "sid": "earthquakes#16",
+    "field": "advanced.body",
+    "text": "The stick–slip loading cycle above is the elastic-rebound picture."
+   },
+   {
+    "sid": "earthquakes#17",
+    "field": "advanced.body",
+    "text": "Size is measured by the seismic moment (rigidity × fault area × average slip) and expressed as moment magnitude Mw; see Earthquake magnitude."
+   },
+   {
+    "sid": "earthquakes#18",
+    "field": "advanced.body",
+    "text": "Locations come from the arrival times of P and S waves at several stations."
+   },
+   {
+    "sid": "earthquakes#19",
+    "field": "analogy.text",
+    "text": "Snapping your fingers: force builds while friction holds, then a sudden slip."
+   },
+   {
+    "sid": "earthquakes#20",
+    "field": "analogy.limits",
+    "text": "A finger snap takes no years to load and has one surface; faults load over decades to millennia, can slip in many smaller events, and the slip zone can be hundreds of kilometres long."
+   },
+   {
+    "sid": "earthquakes#21",
+    "field": "misconceptions.claim",
+    "text": "Magnitude and shaking strength are the same thing."
+   },
+   {
+    "sid": "earthquakes#22",
+    "field": "misconceptions.correction",
+    "text": "An earthquake has one magnitude, but the shaking intensity depends on where you are: distance, depth and local ground all matter."
+   },
+   {
+    "sid": "earthquakes#23",
+    "field": "misconceptions.claim",
+    "text": "The ground opens up and swallows things."
+   },
+   {
+    "sid": "earthquakes#24",
+    "field": "misconceptions.correction",
+    "text": "Faults slip along their surface; they do not open as gaping chasms."
+   },
+   {
+    "sid": "earthquakes#25",
+    "field": "misconceptions.correction",
+    "text": "Surface cracks and landslides can occur, but the fault itself is held closed by pressure."
+   },
+   {
+    "sid": "earthquakes#26",
+    "field": "openQuestions",
+    "text": "Reliable short-term prediction of when a particular fault will slip is not possible with current science; forecasts are given as probabilities."
+   }
+  ]
+ },
+ {
+  "slug": "seismic-waves",
+  "title": "Seismic waves",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-science-of-earthquakes",
+    "title": "The Science of Earthquakes",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+    "usedFor": [
+     "earthquake as sudden slip of two blocks on a fault; hypocenter and epicenter; seismic waves; magnitude vs intensity; seismographs"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "seismic-waves#1",
+    "field": "summary",
+    "text": "Earthquake energy travels as body waves (fast compressional P and slower shear S waves) and slower surface waves that cause most damage."
+   },
+   {
+    "sid": "seismic-waves#2",
+    "field": "foundational.body",
+    "text": "When a fault slips, energy spreads through the Earth as waves, like ripples from a stone dropped in a pond."
+   },
+   {
+    "sid": "seismic-waves#3",
+    "field": "foundational.body",
+    "text": "The fastest waves (P waves) push and pull the rock in the direction they travel, like a pulse along a stretched spring."
+   },
+   {
+    "sid": "seismic-waves#4",
+    "field": "foundational.body",
+    "text": "Slower S waves shake the rock side to side."
+   },
+   {
+    "sid": "seismic-waves#5",
+    "field": "foundational.body",
+    "text": "Waves along the surface arrive last and usually shake buildings hardest."
+   },
+   {
+    "sid": "seismic-waves#6",
+    "field": "intermediate.body",
+    "text": "P (primary) waves are compressional and travel through solids, liquids and gases."
+   },
+   {
+    "sid": "seismic-waves#7",
+    "field": "intermediate.body",
+    "text": "S (secondary) waves are shear waves and cannot travel through liquids."
+   },
+   {
+    "sid": "seismic-waves#8",
+    "field": "intermediate.body",
+    "text": "Because P waves arrive first, the delay between P and S arrivals at a station grows with distance, which lets seismologists estimate how far away an earthquake was; three or more stations locate it."
+   },
+   {
+    "sid": "seismic-waves#9",
+    "field": "advanced.body",
+    "text": "Body-wave speeds depend on the elastic properties and density of the rock, so travel times sample Earth’s interior."
+   },
+   {
+    "sid": "seismic-waves#10",
+    "field": "advanced.body",
+    "text": "The S-wave shadow beyond a certain distance from an earthquake indicates a liquid outer core; refraction of P waves produces a P-wave shadow zone too."
+   },
+   {
+    "sid": "seismic-waves#11",
+    "field": "advanced.body",
+    "text": "Simplification: a uniform-speed model is often used for teaching the S–P distance method, but real speeds increase with depth, curving ray paths."
+   },
+   {
+    "sid": "seismic-waves#12",
+    "field": "misconceptions.claim",
+    "text": "All earthquake waves travel at the same speed."
+   },
+   {
+    "sid": "seismic-waves#13",
+    "field": "misconceptions.correction",
+    "text": "P waves are fastest, S waves slower and surface waves slower again; the separation between them grows with distance."
+   }
+  ]
+ },
+ {
+  "slug": "earthquake-magnitude",
+  "title": "Earthquake magnitude",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-magnitude-types",
+    "title": "Magnitude Types",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/magnitude-types",
+    "usedFor": [
+     "Mw = 2/3 (log10 M0 − 16.1), M0 in dyne-cm; ML defined by Richter and Gutenberg in 1935 from Wood-Anderson amplitudes"
+    ]
+   },
+   {
+    "id": "usgs-science-of-earthquakes",
+    "title": "The Science of Earthquakes",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+    "usedFor": [
+     "earthquake as sudden slip of two blocks on a fault; hypocenter and epicenter; seismic waves; magnitude vs intensity; seismographs"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "earthquake-magnitude#1",
+    "field": "summary",
+    "text": "Magnitude is a logarithmic measure of an earthquake’s size; today the moment magnitude Mw, based on seismic moment, is the standard for large quakes."
+   },
+   {
+    "sid": "earthquake-magnitude#2",
+    "field": "foundational.body",
+    "text": "Magnitude is a single number for how big an earthquake was."
+   },
+   {
+    "sid": "earthquake-magnitude#3",
+    "field": "foundational.body",
+    "text": "The scale is logarithmic: each step up means a much bigger earthquake, not just a little bigger, like going from a pebble to a boulder rather than from one pebble to two."
+   },
+   {
+    "sid": "earthquake-magnitude#4",
+    "field": "foundational.body",
+    "text": "The original scale was defined by Richter and Gutenberg in 1935; most agencies now use the moment magnitude."
+   },
+   {
+    "sid": "earthquake-magnitude#5",
+    "field": "intermediate.body",
+    "text": "Early magnitudes (such as Richter’s local magnitude ML) were based on the largest wiggle on a particular seismograph."
+   },
+   {
+    "sid": "earthquake-magnitude#6",
+    "field": "intermediate.body",
+    "text": "These saturate for very large earthquakes."
+   },
+   {
+    "sid": "earthquake-magnitude#7",
+    "field": "intermediate.body",
+    "text": "Moment magnitude Mw is based on the seismic moment, which measures the physical size of the fault slip, so it keeps working for the largest events."
+   },
+   {
+    "sid": "earthquake-magnitude#8",
+    "field": "advanced.body",
+    "text": "The seismic moment M₀ = μ·A·D (rigidity × rupture area × average slip) is obtained from long-period waveforms."
+   },
+   {
+    "sid": "earthquake-magnitude#9",
+    "field": "advanced.body",
+    "text": "USGS gives the moment-magnitude relation below with M₀ in dyne-centimetres."
+   },
+   {
+    "sid": "earthquake-magnitude#10",
+    "field": "advanced.body",
+    "text": "Because of the 2/3 factor, one unit of Mw corresponds to a factor 10^1.5 (about 32) in seismic moment."
+   },
+   {
+    "sid": "earthquake-magnitude#11",
+    "field": "equations.expr",
+    "text": "Moment magnitude (USGS): Mw = (2/3)·(log₁₀ M₀ − 16.1)"
+   },
+   {
+    "sid": "earthquake-magnitude#12",
+    "field": "equations.validity",
+    "text": "As stated by USGS, the constant 16.1 is for M₀ in dyne-cm (1 dyne·cm = 10⁻⁷ N·m)."
+   },
+   {
+    "sid": "earthquake-magnitude#13",
+    "field": "equations.variable",
+    "text": "Mw = moment magnitude (dimensionless)"
+   },
+   {
+    "sid": "earthquake-magnitude#14",
+    "field": "equations.variable",
+    "text": "M₀ = scalar seismic moment [dyne·cm]"
+   },
+   {
+    "sid": "earthquake-magnitude#15",
+    "field": "equations.expr",
+    "text": "Seismic moment: M₀ = μ·A·D"
+   },
+   {
+    "sid": "earthquake-magnitude#16",
+    "field": "equations.validity",
+    "text": "Point-source (far-field) description of a shear rupture; gives N·m in SI units."
+   },
+   {
+    "sid": "earthquake-magnitude#17",
+    "field": "equations.variable",
+    "text": "μ = shear modulus (rigidity) of the rock [Pa]"
+   },
+   {
+    "sid": "earthquake-magnitude#18",
+    "field": "equations.variable",
+    "text": "A = rupture area of the fault [m²]"
+   },
+   {
+    "sid": "earthquake-magnitude#19",
+    "field": "equations.variable",
+    "text": "D = average slip on the fault [m]"
+   },
+   {
+    "sid": "earthquake-magnitude#20",
+    "field": "misconceptions.claim",
+    "text": "A magnitude 6 is twice as strong as a magnitude 3."
+   },
+   {
+    "sid": "earthquake-magnitude#21",
+    "field": "misconceptions.correction",
+    "text": "The scale is logarithmic: each whole step is about 32 times more seismic moment, so the difference is enormous."
+   },
+   {
+    "sid": "earthquake-magnitude#22",
+    "field": "misconceptions.claim",
+    "text": "Everyone still uses the Richter scale."
+   },
+   {
+    "sid": "earthquake-magnitude#23",
+    "field": "misconceptions.correction",
+    "text": "Richter’s 1935 local magnitude is historical; agencies now usually report moment magnitude."
+   }
+  ]
+ },
+ {
+  "slug": "volcanoes",
+  "title": "Volcanoes",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-about-volcanoes",
+    "title": "About Volcanoes",
+    "url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+    "usedFor": [
+     "volcanoes as vents for lava, tephra and steam; magma buoyancy and gas pressure; Ring of Fire; Hawaii and Yellowstone hot spots; effusive vs explosive",
+     "W5 (re-fetched by the orchestrator): about 1,350 potentially active volcanoes worldwide, not counting those under the oceans"
+    ]
+   },
+   {
+    "id": "psu-geosc10-hot-spot-volcanoes",
+    "title": "GEOSC 10 — Hot Spot Volcanoes",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2047",
+    "usedFor": [
+     "volcanoes at spreading ridges, subduction zones and hot spots; big hot spots rise from near the base of the mantle; plume head gives flood basalts, then a long-lived stem; continental hot spots pick up silica (Yellowstone); Hawaiian chain and Loihi; viscosity set by polymerisation of silica tetrahedra, reduced by heat, Fe and Mg, and volatiles; volatiles stay dissolved only under pressure; silica-rich melts usually volatile-rich; degassed viscous lava forms domes that can plug the vent; foam fragments into glass shards (ash); shield volcanoes vs andesitic stratovolcanoes; volcano type depends on many factors, composition and volatile content probably the most important"
+    ]
+   },
+   {
+    "id": "psu-geosc10-predicting-eruptions",
+    "title": "GEOSC 10 — Predicting Eruptions",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2045",
+    "usedFor": [
+     "pre-eruption signals: ground swelling, earthquakes and harmonic tremor, small eruptions, rising then ceasing gas emissions; monitoring by seismographs, repeat surveys of laser reflectors, satellite deformation, gas sampling; Pinatubo 1991 predicted with timely evacuation; eruptions ten times as big as Mt. St. Helens perhaps five times as rare; dating of past deposits gives recurrence intervals"
+    ]
+   },
+   {
+    "id": "nps-igneous-rocks",
+    "title": "Igneous Rocks",
+    "url": "https://www.nps.gov/subjects/geology/igneous.htm",
+    "usedFor": [
+     "composition expressed as weight % silica, about 45 to 78; mafic 45–52, intermediate 52–66, silicic > 66 wt% SiO2; low-silica rocks richer in Fe and Mg, high-silica richer in Na and K; mafic magmas high melting temperature (about 1200 °C) and low viscosity, silicic about 700–900 °C and high viscosity; quartz cannot form in mafic magmas; plutonic rocks classified by proportions of quartz, alkali feldspar and plagioclase (IUGS); volcanic rocks classified by chemical composition from analytical techniques because minerals cannot always be used; phenocrysts usually grew in the magma chamber before eruption; porphyritic texture"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "volcanoes#1",
+    "field": "summary",
+    "text": "Volcanoes are vents where magma reaches the surface as lava, tephra and gas; most lie at plate boundaries or over hot spots."
+   },
+   {
+    "sid": "volcanoes#2",
+    "field": "foundational.body",
+    "text": "A volcano is an opening in the ground where molten rock, broken rock and gas come out."
+   },
+   {
+    "sid": "volcanoes#3",
+    "field": "foundational.body",
+    "text": "Underground the molten rock is called magma; once it reaches the surface it is lava."
+   },
+   {
+    "sid": "volcanoes#4",
+    "field": "foundational.body",
+    "text": "Magma rises because it is lighter than the solid rock around it, like a cork rising in water, and because gas inside it pushes it up, like the fizz in a shaken bottle."
+   },
+   {
+    "sid": "volcanoes#5",
+    "field": "intermediate.body",
+    "text": "Many volcanoes ring the Pacific Ocean (the “Ring of Fire”) above subduction zones; others sit on divergent boundaries or over hot spots such as Hawaii and Yellowstone."
+   },
+   {
+    "sid": "volcanoes#6",
+    "field": "intermediate.body",
+    "text": "Eruptions range from fluid lava flows pouring from a vent to explosive blasts of rock shards (tephra) and gas."
+   },
+   {
+    "sid": "volcanoes#7",
+    "field": "intermediate.body",
+    "text": "Stickier, gas-rich magma tends to erupt explosively; runnier magma lets gas escape and flows."
+   },
+   {
+    "sid": "volcanoes#8",
+    "field": "intermediate.steps",
+    "text": "Rock partially melts at depth (by decompression, added water at subduction zones, or heating)."
+   },
+   {
+    "sid": "volcanoes#9",
+    "field": "intermediate.steps",
+    "text": "Buoyant magma rises and collects in a magma chamber."
+   },
+   {
+    "sid": "volcanoes#10",
+    "field": "intermediate.steps",
+    "text": "Dissolved gas comes out of solution as pressure drops, driving magma upward."
+   },
+   {
+    "sid": "volcanoes#11",
+    "field": "intermediate.steps",
+    "text": "Magma erupts as lava flows or is fragmented into tephra."
+   },
+   {
+    "sid": "volcanoes#12",
+    "field": "advanced.body",
+    "text": "Eruption style is controlled mainly by melt viscosity and volatile content."
+   },
+   {
+    "sid": "volcanoes#13",
+    "field": "advanced.body",
+    "text": "In a silicate melt, silicon–oxygen tetrahedra link up (polymerise) into chains and clumps that make the melt flow poorly."
+   },
+   {
+    "sid": "volcanoes#14",
+    "field": "advanced.body",
+    "text": "High temperature, plenty of iron and magnesium, and dissolved volatiles all hinder that linking."
+   },
+   {
+    "sid": "volcanoes#15",
+    "field": "advanced.body",
+    "text": "Hot, iron- and magnesium-rich basalt therefore flows easily and erupts quietly, building gently sloping shield volcanoes or flood basalts."
+   },
+   {
+    "sid": "volcanoes#16",
+    "field": "advanced.body",
+    "text": "Water, carbon dioxide and other volatiles stay dissolved only under high pressure and bubble out as magma nears the surface."
+   },
+   {
+    "sid": "volcanoes#17",
+    "field": "advanced.body",
+    "text": "Silica-rich magmas usually carry many volatiles."
+   },
+   {
+    "sid": "volcanoes#18",
+    "field": "advanced.body",
+    "text": "Once degassed, they are so viscous that they can form a dome that plugs the vent; gas from below then builds pressure until the plug fails and the foaming magma blasts out as ash made of glass shards from broken bubble walls."
+   },
+   {
+    "sid": "volcanoes#19",
+    "field": "advanced.body",
+    "text": "The andesitic stratovolcanoes of the Ring of Fire alternate thick lava flows with layers of this fragmented debris."
+   },
+   {
+    "sid": "volcanoes#20",
+    "field": "advanced.body",
+    "text": "How volcanoes are monitored: volcanoes usually give signals before erupting."
+   },
+   {
+    "sid": "volcanoes#21",
+    "field": "advanced.body",
+    "text": "The ground swells as magma rises, there are earthquakes and harmonic tremor, small eruptions occur, and gas emissions increase, then may stop if the system becomes plugged."
+   },
+   {
+    "sid": "volcanoes#22",
+    "field": "advanced.body",
+    "text": "Monitoring therefore combines seismographs, repeated surveys of reflectors on the volcano, satellite measurements of ground deformation, and gas sampling."
+   },
+   {
+    "sid": "volcanoes#23",
+    "field": "advanced.body",
+    "text": "The 1991 eruption of Pinatubo was forecast accurately enough for a timely evacuation."
+   },
+   {
+    "sid": "volcanoes#24",
+    "field": "advanced.body",
+    "text": "Dating past deposits gives recurrence intervals for hazard maps."
+   },
+   {
+    "sid": "volcanoes#25",
+    "field": "advanced.body",
+    "text": "Simplification: the type of volcano depends on many factors, including melt temperature, composition and supply rate; composition and volatile content are probably the most important."
+   },
+   {
+    "sid": "volcanoes#26",
+    "field": "advanced.body",
+    "text": "Eruption sizes are skewed: an eruption ten times as large as the 1980 Mount St."
+   },
+   {
+    "sid": "volcanoes#27",
+    "field": "advanced.body",
+    "text": "Helens eruption is perhaps five times rarer, not ten times, so a few large eruptions do most of the work."
+   },
+   {
+    "sid": "volcanoes#28",
+    "field": "advanced.body",
+    "text": "There are about 1,350 potentially active volcanoes worldwide, not counting those under the oceans."
+   },
+   {
+    "sid": "volcanoes#29",
+    "field": "analogy.text",
+    "text": "Opening a shaken fizzy drink: dissolved gas expands as pressure drops and drives the liquid out."
+   },
+   {
+    "sid": "volcanoes#30",
+    "field": "analogy.limits",
+    "text": "Magma is far hotter and can be thousands of times more viscous than a drink, and melting deep underground has no counterpart in the bottle."
+   },
+   {
+    "sid": "volcanoes#31",
+    "field": "misconceptions.claim",
+    "text": "Volcanoes are fed by a molten layer under the whole crust."
+   },
+   {
+    "sid": "volcanoes#32",
+    "field": "misconceptions.correction",
+    "text": "Magma forms locally where rock partially melts; the mantle is mostly solid."
+   }
+  ]
+ },
+ {
+  "slug": "volcanic-hot-spots",
+  "title": "Volcanic hot spots",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-about-volcanoes",
+    "title": "About Volcanoes",
+    "url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+    "usedFor": [
+     "volcanoes as vents for lava, tephra and steam; magma buoyancy and gas pressure; Ring of Fire; Hawaii and Yellowstone hot spots; effusive vs explosive",
+     "W5 (re-fetched by the orchestrator): about 1,350 potentially active volcanoes worldwide, not counting those under the oceans"
+    ]
+   },
+   {
+    "id": "nps-plate-tectonics",
+    "title": "Plate Tectonics & Our National Parks",
+    "url": "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+    "usedFor": [
+     "lithosphere broken into plates that move relative to one another; divergent, convergent, transform boundaries and hot spots; boundaries cause earthquakes, volcanoes and mountains"
+    ]
+   },
+   {
+    "id": "usgs-dynamic-hotspots",
+    "title": "This Dynamic Earth: Hotspots",
+    "url": "https://pubs.usgs.gov/gip/dynamic/hotspots.html",
+    "usedFor": [
+     "Hawaii more than 3,200 km from the nearest plate boundary; Wilson’s 1963 hotspot hypothesis: plate moving over a deep, stationary hotspot; oldest rocks on Kauai about 5.5 million years old, on the Big Island less than 0.7 million years; more than a hundred hotspots active in the past 10 million years, most under plate interiors, some near spreading ridges (Iceland, Azores, Galapagos); Yellowstone: three giant eruptions in the past two million years, the latest about 600,000 years ago; ground rises and falls by as much as 1 cm a year; authors’ note: newer studies suggest hotspots are neither deep nor fixed, as assumed in the popular plume model"
+    ]
+   },
+   {
+    "id": "psu-geosc10-hot-spot-volcanoes",
+    "title": "GEOSC 10 — Hot Spot Volcanoes",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2047",
+    "usedFor": [
+     "volcanoes at spreading ridges, subduction zones and hot spots; big hot spots rise from near the base of the mantle; plume head gives flood basalts, then a long-lived stem; continental hot spots pick up silica (Yellowstone); Hawaiian chain and Loihi; viscosity set by polymerisation of silica tetrahedra, reduced by heat, Fe and Mg, and volatiles; volatiles stay dissolved only under pressure; silica-rich melts usually volatile-rich; degassed viscous lava forms domes that can plug the vent; foam fragments into glass shards (ash); shield volcanoes vs andesitic stratovolcanoes; volcano type depends on many factors, composition and volatile content probably the most important"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "volcanic-hot-spots#1",
+    "field": "summary",
+    "text": "Hot spots are areas of long-lived volcanism that are not tied to plate boundaries, such as Hawaii and Yellowstone."
+   },
+   {
+    "sid": "volcanic-hot-spots#2",
+    "field": "foundational.body",
+    "text": "Not every volcano sits at a plate edge."
+   },
+   {
+    "sid": "volcanic-hot-spots#3",
+    "field": "foundational.body",
+    "text": "Hawaii, in the middle of the Pacific Plate, and Yellowstone are volcanic “hot spots”: places where unusually hot material comes up from below."
+   },
+   {
+    "sid": "volcanic-hot-spots#4",
+    "field": "foundational.body",
+    "text": "Imagine moving a sheet of paper slowly over a candle: a line of scorch marks forms."
+   },
+   {
+    "sid": "volcanic-hot-spots#5",
+    "field": "foundational.body",
+    "text": "A plate moving over a hot spot leaves a chain of volcanoes, oldest farthest away."
+   },
+   {
+    "sid": "volcanic-hot-spots#6",
+    "field": "intermediate.body",
+    "text": "In the Hawaiian chain, active volcanoes are at one end and islands become progressively older, more eroded and lower toward the other, recording the plate’s motion over a relatively fixed source of melt."
+   },
+   {
+    "sid": "volcanic-hot-spots#7",
+    "field": "advanced.body",
+    "text": "J."
+   },
+   {
+    "sid": "volcanic-hot-spots#8",
+    "field": "advanced.body",
+    "text": "Tuzo Wilson proposed the hotspot idea in 1963 to explain long-lived volcanism far from plate boundaries; Hawaii is more than 3,200 km from the nearest one."
+   },
+   {
+    "sid": "volcanic-hot-spots#9",
+    "field": "advanced.body",
+    "text": "In his model, a long-lasting, exceptionally hot region beneath the plate partly melts the rock above it."
+   },
+   {
+    "sid": "volcanic-hot-spots#10",
+    "field": "advanced.body",
+    "text": "Buoyant magma erupts to build a seamount and then an island, and plate motion carries each volcano off the source, which then feeds a new one."
+   },
+   {
+    "sid": "volcanic-hot-spots#11",
+    "field": "advanced.body",
+    "text": "The model predicts an age progression, and it is observed."
+   },
+   {
+    "sid": "volcanic-hot-spots#12",
+    "field": "advanced.body",
+    "text": "The oldest volcanic rocks on Kauai are about 5.5 million years old and deeply eroded, while the oldest exposed rocks on the Big Island are less than 0.7 million years old."
+   },
+   {
+    "sid": "volcanic-hot-spots#13",
+    "field": "advanced.body",
+    "text": "In the plume picture, large hot spots rise from near the base of the mantle."
+   },
+   {
+    "sid": "volcanic-hot-spots#14",
+    "field": "advanced.body",
+    "text": "A new plume’s head spreads out as it pushes upward and can erupt flood basalts over huge areas; much of central and eastern Washington and Oregon is buried by flood basalts attributed to the head of the Yellowstone hot spot."
+   },
+   {
+    "sid": "volcanic-hot-spots#15",
+    "field": "advanced.body",
+    "text": "A narrower stem can then supply melt for millions of years."
+   },
+   {
+    "sid": "volcanic-hot-spots#16",
+    "field": "advanced.body",
+    "text": "Ocean hot spots normally erupt basalt, but where one rises under a continent the melt can pick up silica."
+   },
+   {
+    "sid": "volcanic-hot-spots#17",
+    "field": "advanced.body",
+    "text": "Yellowstone has produced three gigantic caldera-forming eruptions in the past two million years, the latest about 600,000 years ago, and parts of the area still rise and fall by as much as 1 cm a year."
+   },
+   {
+    "sid": "volcanic-hot-spots#18",
+    "field": "advanced.body",
+    "text": "How it is measured and its limits: more than a hundred hot spots have been active in the past 10 million years, most under plate interiors and some near spreading ridges (Iceland, the Azores, the Galápagos)."
+   },
+   {
+    "sid": "volcanic-hot-spots#19",
+    "field": "advanced.body",
+    "text": "Rock ages that increase steadily along a chain record the plate travelling over the hot spot; the Hawaiian islands get younger from northwest to southeast."
+   },
+   {
+    "sid": "volcanic-hot-spots#20",
+    "field": "advanced.body",
+    "text": "Validity: the deep, fixed plume is a model."
+   },
+   {
+    "sid": "volcanic-hot-spots#21",
+    "field": "advanced.body",
+    "text": "The USGS authors note that newer studies suggest hot spots may be neither deep nor fixed in position over geologic time."
+   },
+   {
+    "sid": "volcanic-hot-spots#22",
+    "field": "analogy.text",
+    "text": "Paper moved slowly over a candle flame leaves a line of scorch marks."
+   },
+   {
+    "sid": "volcanic-hot-spots#23",
+    "field": "analogy.limits",
+    "text": "The candle is truly fixed; hot spots may themselves drift, and the source is rising rock, not a flame."
+   },
+   {
+    "sid": "volcanic-hot-spots#24",
+    "field": "openQuestions",
+    "text": "Whether all hot spots are fed by deep mantle plumes, and how stationary they are, is an active research question."
+   }
+  ]
+ },
+ {
+  "slug": "weathering-and-erosion",
+  "title": "Weathering, erosion and deposition",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-faq-sedimentary",
+    "title": "What are sedimentary rocks?",
+    "url": "https://www.usgs.gov/faqs/what-are-sedimentary-rocks",
+    "usedFor": [
+     "formed from pre-existing rocks or pieces of once-living organisms; clastic (named by grain size) and biologic; limestone also by precipitation; weathering, transport, burial, compaction and cementation; bedding"
+    ]
+   },
+   {
+    "id": "psu-geosc10-chemical-weathering",
+    "title": "GEOSC 10 — Chemical Weathering",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2085",
+    "usedFor": [
+     "weak acids most important; rain picks up CO2 to form carbonic acid, soil water adds more CO2 and organic acids; granite → rust + clay + dissolved Ca, Na, Mg + quartz sand; hotter, wetter climates remove more, dryland soils retain Ca, Mg or Na; soil thins if removed faster than it forms; sediment and dissolved material reach the sea and go down subduction zones to feed volcanoes that make granite; one loop takes at least millions of years"
+    ]
+   },
+   {
+    "id": "psu-geosc10-mechanical-weathering",
+    "title": "GEOSC 10 — Mechanical Weathering",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2084",
+    "usedFor": [
+     "cracks caused or enlarged by mountain-building stresses and earthquakes, expansion as erosion removes overlying rock, heating and cooling, and growth of roots, minerals and especially ice in cracks; thenardite (Na2SO4) hydrating to mirabilite (Na2SO4·10H2O) wedges cracks"
+    ]
+   },
+   {
+    "id": "psu-geosc10-reading-sedimentary-rocks",
+    "title": "GEOSC 10 — Reading Sedimentary Rocks",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2100",
+    "usedFor": [
+     "grain size measures transport energy; angular clasts not transported far, rounding during transport; wind and water sort by size, landslides and glacier ice do not; olivine weathers rapidly so olivine sand implies a nearby basaltic source and short wet transport; dune and ripple slopes record current direction; mud cracks record drying and which way was up; fossils indicate environment; reading rocks relies on uniformitarianism"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "weathering-and-erosion#1",
+    "field": "summary",
+    "text": "Weathering breaks rock down in place, erosion carries the pieces away, and deposition drops them where the carrying agent slows."
+   },
+   {
+    "sid": "weathering-and-erosion#2",
+    "field": "foundational.body",
+    "text": "Weathering breaks rock into smaller pieces where it sits: water freezing in a crack and prising it open, or rainwater slowly dissolving limestone."
+   },
+   {
+    "sid": "weathering-and-erosion#3",
+    "field": "foundational.body",
+    "text": "Erosion moves the pieces away, carried by rivers, wind, ice or gravity."
+   },
+   {
+    "sid": "weathering-and-erosion#4",
+    "field": "foundational.body",
+    "text": "Deposition is where they are dropped, for example sand settling where a river slows as it enters the sea."
+   },
+   {
+    "sid": "weathering-and-erosion#5",
+    "field": "foundational.body",
+    "text": "Everyday example: a pavement cracked by tree roots and frost, with grit washed into the gutter."
+   },
+   {
+    "sid": "weathering-and-erosion#6",
+    "field": "intermediate.body",
+    "text": "Mechanical (physical) weathering breaks rock without changing its chemistry (frost wedging, root growth, abrasion)."
+   },
+   {
+    "sid": "weathering-and-erosion#7",
+    "field": "intermediate.body",
+    "text": "Chemical weathering changes the minerals: dissolution, oxidation (rusting of iron-bearing minerals) and the conversion of feldspar to clay."
+   },
+   {
+    "sid": "weathering-and-erosion#8",
+    "field": "intermediate.body",
+    "text": "Climate controls which dominates."
+   },
+   {
+    "sid": "weathering-and-erosion#9",
+    "field": "intermediate.body",
+    "text": "The ability of water or wind to carry sediment rises with speed, so sediment is sorted as the flow slows: coarse grains drop first, fine mud last."
+   },
+   {
+    "sid": "weathering-and-erosion#10",
+    "field": "advanced.body",
+    "text": "Chemical weathering is driven mainly by weak acids."
+   },
+   {
+    "sid": "weathering-and-erosion#11",
+    "field": "advanced.body",
+    "text": "Rain dissolves carbon dioxide from the air to form carbonic acid, and soil water picks up more CO₂ and organic acids from decaying material."
+   },
+   {
+    "sid": "weathering-and-erosion#12",
+    "field": "advanced.body",
+    "text": "Granite shows the general pattern."
+   },
+   {
+    "sid": "weathering-and-erosion#13",
+    "field": "advanced.body",
+    "text": "Iron-bearing minerals rust."
+   },
+   {
+    "sid": "weathering-and-erosion#14",
+    "field": "advanced.body",
+    "text": "Aluminium, potassium and silica from the feldspars and dark minerals recombine as water-bearing clays."
+   },
+   {
+    "sid": "weathering-and-erosion#15",
+    "field": "advanced.body",
+    "text": "Calcium, sodium and magnesium dissolve and wash away to the sea."
+   },
+   {
+    "sid": "weathering-and-erosion#16",
+    "field": "advanced.body",
+    "text": "Quartz remains largely unchanged as sand."
+   },
+   {
+    "sid": "weathering-and-erosion#17",
+    "field": "advanced.body",
+    "text": "The rust, clay and sand left behind, with organic matter, become soil."
+   },
+   {
+    "sid": "weathering-and-erosion#18",
+    "field": "advanced.body",
+    "text": "Climate sets how far this goes: hotter, wetter climates remove more, while dryland soils can keep calcium and magnesium or become salty."
+   },
+   {
+    "sid": "weathering-and-erosion#19",
+    "field": "advanced.body",
+    "text": "Mechanical weathering needs cracks."
+   },
+   {
+    "sid": "weathering-and-erosion#20",
+    "field": "advanced.body",
+    "text": "These are made or widened by mountain-building stresses and earthquakes, by expansion as erosion removes the weight of overlying rock, by heating and cooling (for example in forest fires), and by things growing in cracks: roots, minerals and especially ice."
+   },
+   {
+    "sid": "weathering-and-erosion#21",
+    "field": "advanced.body",
+    "text": "Salt crystals can do the same."
+   },
+   {
+    "sid": "weathering-and-erosion#22",
+    "field": "advanced.body",
+    "text": "The mineral thenardite (Na₂SO₄) takes up water to become the much bulkier mirabilite (Na₂SO₄·10H₂O) when humidity rises, wedging cracks open again with each wet season."
+   },
+   {
+    "sid": "weathering-and-erosion#23",
+    "field": "advanced.body",
+    "text": "How it is read from sediment: grain size reflects the energy of the transporting current."
+   },
+   {
+    "sid": "weathering-and-erosion#24",
+    "field": "advanced.body",
+    "text": "Rounding increases with transport distance."
+   },
+   {
+    "sid": "weathering-and-erosion#25",
+    "field": "advanced.body",
+    "text": "Wind and water sort grains by size, but landslides and glaciers do not."
+   },
+   {
+    "sid": "weathering-and-erosion#26",
+    "field": "advanced.body",
+    "text": "Easily weathered minerals such as olivine survive only short transport in wet conditions."
+   },
+   {
+    "sid": "weathering-and-erosion#27",
+    "field": "advanced.body",
+    "text": "Simplification: this is a general description; the result depends on the minerals present and on how warm, wet and acidic conditions are."
+   },
+   {
+    "sid": "weathering-and-erosion#28",
+    "field": "advanced.body",
+    "text": "If erosion removes soil faster than weathering makes it, the soil thins."
+   },
+   {
+    "sid": "weathering-and-erosion#29",
+    "field": "misconceptions.claim",
+    "text": "Weathering and erosion are the same thing."
+   },
+   {
+    "sid": "weathering-and-erosion#30",
+    "field": "misconceptions.correction",
+    "text": "Weathering is breakdown in place; erosion is removal and transport."
+   }
+  ]
+ },
+ {
+  "slug": "fossils",
+  "title": "Fossils",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "nps-how-fossils-form",
+    "title": "How Fossils Form",
+    "url": "https://www.nps.gov/subjects/fossils/how-fossils-form.htm",
+    "usedFor": [
+     "fossils as evidence of life preserved in a geologic context; body vs trace fossils; fossilisation processes listed (permineralisation and replacement, recrystallisation, molds and casts, impressions, drying, freezing, amber, natural asphalt); rapid burial prevents decomposition, weathering and scavenging; hard parts more durable; record incomplete and biased to areas of active sedimentation (marine, rivers and floodplains)"
+    ]
+   },
+   {
+    "id": "usgs-gip-rocks-layers",
+    "title": "Fossils, Rocks, and Time: Rocks and Layers",
+    "url": "https://pubs.usgs.gov/gip/fossils/rocks-layers.html",
+    "usedFor": [
+     "sediment settling in rivers, lakes and oceans may bury animals and plants, which can become fossils; Steno (mid-1600s); Law of Superposition; Law of Original Horizontality, tilting during mountain building; strata and stratigraphy"
+    ]
+   },
+   {
+    "id": "usgs-gip-fossil-succession",
+    "title": "Fossils, Rocks, and Time: Fossil Succession",
+    "url": "https://pubs.usgs.gov/gip/fossils/succession.html",
+    "usedFor": [
+     "Law of Fossil Succession: kinds of fossils change through time, so the same kinds of fossils in different places mean rocks of the same age; index fossils; a missing part of the rock record recognised from missing species (Eocene, Virginia vs South Carolina); biostratigraphy"
+    ]
+   },
+   {
+    "id": "usgs-gip-fossils-and-rocks",
+    "title": "Fossils, Rocks, and Time: Fossils and Rocks",
+    "url": "https://pubs.usgs.gov/gip/fossils/fossils-rocks.html",
+    "usedFor": [
+     "scientists tell the age of most layered rocks from their fossils; shells and microscopic remains dominate the fossil record and are widespread in sedimentary rocks; William Smith, Georges Cuvier and Alexandre Brongniart (late 18th–early 19th century) found that rocks of the same age may contain the same fossils far apart"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "fossils#1",
+    "field": "summary",
+    "text": "Fossils are the preserved remains or traces of ancient organisms; quick burial and hard parts make preservation more likely."
+   },
+   {
+    "sid": "fossils#2",
+    "field": "foundational.body",
+    "text": "A fossil is evidence of life preserved in a geologic context: all or part of an ancient organism (a shell, bone or leaf), or a trace of what it did (such as a footprint left in wet sand)."
+   },
+   {
+    "sid": "fossils#3",
+    "field": "foundational.body",
+    "text": "Most living things never become fossils."
+   },
+   {
+    "sid": "fossils#4",
+    "field": "foundational.body",
+    "text": "The odds improve when remains are buried by sediment soon after death, for example on a lake or sea bottom where gravel, sand and mud settle."
+   },
+   {
+    "sid": "fossils#5",
+    "field": "intermediate.body",
+    "text": "There are two main kinds of fossil."
+   },
+   {
+    "sid": "fossils#6",
+    "field": "intermediate.body",
+    "text": "Body fossils are parts or all of the body of past animals, plants and microorganisms; trace fossils are evidence of activity, such as footprints, made by an organism while it was alive."
+   },
+   {
+    "sid": "fossils#7",
+    "field": "intermediate.body",
+    "text": "Rapid burial prevents decomposition, weathering and scavenging, and hard parts such as shells, bones, teeth and wood are more durable than soft tissue, so they are much more likely to be preserved."
+   },
+   {
+    "sid": "fossils#8",
+    "field": "intermediate.body",
+    "text": "As more sediment piles up, the buried layers become rock, and animal skeletons and plant pieces can become fossils."
+   },
+   {
+    "sid": "fossils#9",
+    "field": "intermediate.body",
+    "text": "Because different layers hold different kinds of fossils, fossils help put rocks in time order."
+   },
+   {
+    "sid": "fossils#10",
+    "field": "advanced.body",
+    "text": "Fossilisation can happen in several ways: permineralisation and replacement, recrystallisation, molds and casts, impressions and compressions, and preserved remains (dried, frozen, or trapped in amber or natural asphalt)."
+   },
+   {
+    "sid": "fossils#11",
+    "field": "advanced.body",
+    "text": "Taphonomy studies what happens to an organism between death and fossil."
+   },
+   {
+    "sid": "fossils#12",
+    "field": "advanced.body",
+    "text": "The fossil record is rich but incomplete."
+   },
+   {
+    "sid": "fossils#13",
+    "field": "advanced.body",
+    "text": "Fossils are much more likely where sediment was actively building up, so marine and river-floodplain organisms are much more common as fossils than those from mountains or other uplands, and fossils of winged and land insects and of birds (except some water birds) are fairly rare."
+   },
+   {
+    "sid": "fossils#14",
+    "field": "advanced.steps",
+    "text": "An organism dies or leaves a trace."
+   },
+   {
+    "sid": "fossils#15",
+    "field": "advanced.steps",
+    "text": "Sediment buries it soon after death, protecting it from decomposition, weathering and scavengers."
+   },
+   {
+    "sid": "fossils#16",
+    "field": "advanced.steps",
+    "text": "More sediment accumulates and the buried layers become rock; skeletons and plant pieces can become fossils."
+   },
+   {
+    "sid": "fossils#17",
+    "field": "misconceptions.claim",
+    "text": "The fossil record is a complete sample of past life."
+   },
+   {
+    "sid": "fossils#18",
+    "field": "misconceptions.correction",
+    "text": "It is incomplete: rapid burial, hard parts and places with active sedimentation make preservation much more likely, so upland life and organisms without hard parts are under-represented."
+   },
+   {
+    "sid": "fossils#19",
+    "field": "misconceptions.claim",
+    "text": "Fossils are always original bone or shell."
+   },
+   {
+    "sid": "fossils#20",
+    "field": "misconceptions.correction",
+    "text": "Fossilisation processes include permineralisation and replacement, molds and casts, and impressions, and trace fossils preserve only an activity such as a footprint."
+   }
+  ]
+ },
+ {
+  "slug": "relative-dating",
+  "title": "Relative dating and rock layers",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "nps-geologic-principles-superposition",
+    "title": "Geologic Principles—Superposition and Original Horizontality",
+    "url": "https://www.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm",
+    "usedFor": [
+     "Steno 1669; superposition as the most basic principle of relative dating, also applies to lava flows and ash beds; original horizontality: folded or steeply inclined layers were moved later by mountain building, faults or plate tectonics"
+    ]
+   },
+   {
+    "id": "nps-geologic-principles-cross-cutting",
+    "title": "Geologic Principles—Cross-cutting Relationships",
+    "url": "https://www.nps.gov/articles/geologic-principles-cross-cutting-relationships.htm",
+    "usedFor": [
+     "younger rocks or structures cut across older ones; intrusions younger than the rocks they intrude; faults younger than the layers they cut; erosional surfaces younger than the rocks they erode; Hutton and Salisbury Crag"
+    ]
+   },
+   {
+    "id": "usgs-gip-rocks-layers",
+    "title": "Fossils, Rocks, and Time: Rocks and Layers",
+    "url": "https://pubs.usgs.gov/gip/fossils/rocks-layers.html",
+    "usedFor": [
+     "sediment settling in rivers, lakes and oceans may bury animals and plants, which can become fossils; Steno (mid-1600s); Law of Superposition; Law of Original Horizontality, tilting during mountain building; strata and stratigraphy"
+    ]
+   },
+   {
+    "id": "usgs-gip-fossil-succession",
+    "title": "Fossils, Rocks, and Time: Fossil Succession",
+    "url": "https://pubs.usgs.gov/gip/fossils/succession.html",
+    "usedFor": [
+     "Law of Fossil Succession: kinds of fossils change through time, so the same kinds of fossils in different places mean rocks of the same age; index fossils; a missing part of the rock record recognised from missing species (Eocene, Virginia vs South Carolina); biostratigraphy"
+    ]
+   },
+   {
+    "id": "usgs-gip-superposition-cross-cutting",
+    "title": "Fossils, Rocks, and Time: The Laws of Superposition and Cross-Cutting Relations",
+    "url": "https://pubs.usgs.gov/gip/fossils/laws.html",
+    "usedFor": [
+     "a basalt flow is younger than the beds below and older than those above; a granite dike is younger than all rocks it cuts; numeric ages from the flow and dike plus relative ages from fossils contribute to the geologic time scale"
+    ]
+   },
+   {
+    "id": "usgs-gip-fossils-and-rocks",
+    "title": "Fossils, Rocks, and Time: Fossils and Rocks",
+    "url": "https://pubs.usgs.gov/gip/fossils/fossils-rocks.html",
+    "usedFor": [
+     "scientists tell the age of most layered rocks from their fossils; shells and microscopic remains dominate the fossil record and are widespread in sedimentary rocks; William Smith, Georges Cuvier and Alexandre Brongniart (late 18th–early 19th century) found that rocks of the same age may contain the same fossils far apart"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "relative-dating#1",
+    "field": "summary",
+    "text": "Relative dating puts rock layers and events in order (older below, younger above) without giving ages in years."
+   },
+   {
+    "sid": "relative-dating#2",
+    "field": "foundational.body",
+    "text": "In a pile of laundry that nobody has disturbed, the clothes at the bottom went in first."
+   },
+   {
+    "sid": "relative-dating#3",
+    "field": "foundational.body",
+    "text": "Sedimentary rock builds up the same way, particle by particle and bed by bed, so in a sequence of layers each bed is older than the one above it."
+   },
+   {
+    "sid": "relative-dating#4",
+    "field": "foundational.body",
+    "text": "This lets geologists put events in order even when they do not know how many years ago each happened."
+   },
+   {
+    "sid": "relative-dating#5",
+    "field": "intermediate.body",
+    "text": "Main principles of relative dating: superposition (the lowest bed is the oldest and the highest the youngest); original horizontality (sediment is first laid down nearly flat, so folded or steeply tilted layers were moved later by mountain building, faults or plate tectonics); cross-cutting relationships (an intrusion or fault is younger than the rocks it cuts); and fossil succession (the kinds of fossils change through time, so the same kinds of fossils in rocks from different places mean the rocks are the same age)."
+   },
+   {
+    "sid": "relative-dating#6",
+    "field": "advanced.body",
+    "text": "Superposition also applies to other surface-deposited materials such as lava flows and volcanic ash beds."
+   },
+   {
+    "sid": "relative-dating#7",
+    "field": "advanced.body",
+    "text": "An erosional surface is younger than the rocks it erodes."
+   },
+   {
+    "sid": "relative-dating#8",
+    "field": "advanced.body",
+    "text": "Index fossils, which existed for a short, well-known time, let geologists date rocks closely and match layers between places."
+   },
+   {
+    "sid": "relative-dating#9",
+    "field": "advanced.body",
+    "text": "Fossils can also reveal gaps: three microfossil species occur in a South Carolina rock core but only two in Virginia, showing that the record of the early part of the middle Eocene is missing in Virginia."
+   },
+   {
+    "sid": "relative-dating#10",
+    "field": "advanced.body",
+    "text": "Numeric ages from lava flows and dikes, combined with relative ages from fossils in the surrounding rocks, contribute to the geologic time scale."
+   },
+   {
+    "sid": "relative-dating#11",
+    "field": "misconceptions.claim",
+    "text": "The bottom layer is always the oldest, whatever has happened to the rocks."
+   },
+   {
+    "sid": "relative-dating#12",
+    "field": "misconceptions.correction",
+    "text": "Superposition describes layers as deposited."
+   },
+   {
+    "sid": "relative-dating#13",
+    "field": "misconceptions.correction",
+    "text": "Layers that are folded or steeply tilted were moved after deposition, so geologists check for such disturbance and use cross-cutting features (faults, intrusions) too."
+   },
+   {
+    "sid": "relative-dating#14",
+    "field": "history (cites nps-geologic-principles-superposition)",
+    "text": "In 1669 Nicolaus Steno made the first clear statement that layered rocks have histories, and recognised superposition and original horizontality."
+   },
+   {
+    "sid": "relative-dating#15",
+    "field": "history (cites nps-geologic-principles-cross-cutting)",
+    "text": "James Hutton showed that the basalt of Salisbury Crag, Edinburgh, had been intruded as hot magma into sedimentary rocks long after they were deposited, an example of cross-cutting relationships."
+   },
+   {
+    "sid": "relative-dating#16",
+    "field": "history (cites usgs-gip-fossils-and-rocks)",
+    "text": "In the late 1700s and early 1800s William Smith, Georges Cuvier and Alexandre Brongniart found that rocks of the same age may contain the same fossils even when far apart."
+   }
+  ]
+ },
+ {
+  "slug": "geologic-time-scale",
+  "title": "Geologic time and the age of the Earth",
+  "discipline": "earth",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-age-earth",
+    "title": "Geologic Time: Age of the Earth",
+    "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+    "usedFor": [
+     "Earth’s age 4.54 billion years"
+    ]
+   },
+   {
+    "id": "ics-chart-2024",
+    "title": "The ICS International Chronostratigraphic Chart (v2024/12)",
+    "url": "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf",
+    "usedFor": [
+     "current boundary ages (differences from USGS 2018 shown)"
+    ]
+   },
+   {
+    "id": "nps-mass-extinctions",
+    "title": "Mass Extinctions Through Geologic Time",
+    "url": "https://www.nps.gov/subjects/fossils/mass-extinctions-through-geologic-time.htm",
+    "usedFor": [
+     "dates, losses and causes of the five mass extinctions"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "geologic-time-scale#1",
+    "field": "summary",
+    "text": "Earth is about 4.54 billion years old; geologists divide that history into eons, eras, periods and epochs, dated by radioactive decay."
+   },
+   {
+    "sid": "geologic-time-scale#2",
+    "field": "foundational.body",
+    "text": "Earth is about 4.54 billion years old."
+   },
+   {
+    "sid": "geologic-time-scale#3",
+    "field": "foundational.body",
+    "text": "To make sense of such a long span, geologists divide it into named chunks (eons, eras, periods, epochs), much as a book is divided into parts, chapters and pages."
+   },
+   {
+    "sid": "geologic-time-scale#4",
+    "field": "foundational.body",
+    "text": "The boundaries usually mark big changes recorded in rocks, such as mass extinctions."
+   },
+   {
+    "sid": "geologic-time-scale#5",
+    "field": "intermediate.body",
+    "text": "The order of the time scale comes from relative dating of rock layers and fossils."
+   },
+   {
+    "sid": "geologic-time-scale#6",
+    "field": "intermediate.body",
+    "text": "Numbers in years come from radiometric dating: some atoms in minerals decay at a steady, known rate, so the ratio of remaining parent atoms to accumulated daughter atoms works as a clock."
+   },
+   {
+    "sid": "geologic-time-scale#7",
+    "field": "intermediate.body",
+    "text": "The internationally agreed boundary ages are kept by the International Commission on Stratigraphy and revised as measurements improve."
+   },
+   {
+    "sid": "geologic-time-scale#8",
+    "field": "advanced.body",
+    "text": "For a closed mineral that started with no daughter atoms, the age follows from exponential decay (below)."
+   },
+   {
+    "sid": "geologic-time-scale#9",
+    "field": "advanced.body",
+    "text": "Validity: the mineral must not have gained or lost parent or daughter atoms since it formed, and the decay constant must be known; different isotope systems are used for different age ranges, and cross-checking them tests these assumptions."
+   },
+   {
+    "sid": "geologic-time-scale#10",
+    "field": "equations.expr",
+    "text": "Radiometric age: t = (1/λ)·ln(1 + D/P)"
+   },
+   {
+    "sid": "geologic-time-scale#11",
+    "field": "equations.validity",
+    "text": "Closed system, no initial daughter (or a correction for it), known λ."
+   },
+   {
+    "sid": "geologic-time-scale#12",
+    "field": "equations.variable",
+    "text": "t = time since the mineral closed [s (usually quoted in years)]"
+   },
+   {
+    "sid": "geologic-time-scale#13",
+    "field": "equations.variable",
+    "text": "λ = decay constant of the parent isotope (ln 2 / half-life) [s⁻¹]"
+   },
+   {
+    "sid": "geologic-time-scale#14",
+    "field": "equations.variable",
+    "text": "D = number of radiogenic daughter atoms now present"
+   },
+   {
+    "sid": "geologic-time-scale#15",
+    "field": "equations.variable",
+    "text": "P = number of parent atoms now present"
+   },
+   {
+    "sid": "geologic-time-scale#16",
+    "field": "misconceptions.claim",
+    "text": "Radiometric dates are guesses that could be off by any amount."
+   },
+   {
+    "sid": "geologic-time-scale#17",
+    "field": "misconceptions.correction",
+    "text": "Decay rates are measured in the laboratory, and independent isotope systems applied to the same rocks agree; stated uncertainties are typically small fractions of the age."
+   },
+   {
+    "sid": "geologic-time-scale#18",
+    "field": "history (cites usgs-age-earth)",
+    "text": "Earth’s age is about 4.54 billion years."
+   }
+  ]
+ }
+]

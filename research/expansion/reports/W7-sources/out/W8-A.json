@@ -1,0 +1,428 @@
+{
+ "group": "W8-A",
+ "pages": [
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC_2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC_3.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC_9.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/magfie.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/elemag.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/transf.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/phase.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/impcom.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/farlaw.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/powerac.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/conins.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/miccur.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elefor.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/em/lectures/node28.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.info/charge/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elecha.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/ac.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/lenz.html",
+   "status": "failed",
+   "note": "404"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "kuphaldt-dc-ch1",
+   "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 1: Basic Concepts of Electricity",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio (Lessons In Electric Circuits)",
+   "usedFor": [
+    "Electrons carry negative charge and protons positive charge; conductors have many free electrons, insulators few or none (glass, rubber, plastic listed as insulators)."
+   ]
+  },
+  {
+   "id": "kuphaldt-ac-ch1",
+   "title": "Lessons In Electric Circuits -- Volume II (AC) - Chapter 1: Basic AC Theory",
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+   "kind": "book",
+   "authors": "Tony R. Kuphaldt",
+   "year": "n.d.",
+   "institution": "ibiblio (Lessons In Electric Circuits)",
+   "usedFor": [
+    "Defines DC and AC; alternators produce sine-wave AC via Faraday's law; transformers work only with AC; frequency, peak, RMS and conversion factors valid only for pure waveshapes."
+   ]
+  },
+  {
+   "id": "hyperphysics-magnetic-field",
+   "title": "Magnetic field",
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/magfie.html",
+   "kind": "database",
+   "authors": "Rod Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Magnetic fields are produced by electric currents; B is defined via the Lorentz force on a moving charge; B is also called magnetic flux density; SI unit tesla."
+   ]
+  },
+  {
+   "id": "hyperphysics-magnets-electromagnets",
+   "title": "Magnets and Electromagnets",
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/elemag.html",
+   "kind": "database",
+   "authors": "Rod Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Field lines are a map of the magnetic influence of a source in the surrounding space; direction is tangent to the line, strength shown by line closeness."
+   ]
+  },
+  {
+   "id": "hyperphysics-transformer",
+   "title": "Transformer",
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/transf.html",
+   "kind": "database",
+   "authors": "Rod Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "A transformer uses Faraday's law and an iron core to raise or lower AC voltages; it cannot increase power."
+   ]
+  },
+  {
+   "id": "hyperphysics-ac-phase",
+   "title": "Phase Relationships in AC Circuits",
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/phase.html",
+   "kind": "database",
+   "authors": "Rod Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "With capacitors or inductors, current and voltage do not peak together; the phase difference is shown with phasor diagrams."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "electric-charge-and-coulombs-law",
+   "add_sources": [
+    "kuphaldt-dc-ch1",
+    "hyperphysics-charge-carriers"
+   ],
+   "remove_sources": [],
+   "note": "Catalogue-page source replaced by Kuphaldt ch.1 for charge sign and conductors; HyperPhysics for quantization."
+  },
+  {
+   "slug": "alternating-and-direct-current",
+   "add_sources": [
+    "kuphaldt-ac-ch1",
+    "hyperphysics-household-wiring",
+    "hyperphysics-ac-phase"
+   ],
+   "remove_sources": [],
+   "note": "Kuphaldt AC ch.1 defines AC/DC, sine, peak, rms, transformers."
+  },
+  {
+   "slug": "magnetic-field-of-a-current",
+   "add_sources": [
+    "hyperphysics-magnetic-field",
+    "hyperphysics-magnets-electromagnets"
+   ],
+   "remove_sources": [],
+   "note": "HyperPhysics Magnetic field and Magnets pages cover B definition and field-line meaning."
+  },
+  {
+   "slug": "faradays-law-of-induction",
+   "add_sources": [
+    "kuphaldt-ac-ch1",
+    "hyperphysics-transformer"
+   ],
+   "remove_sources": [],
+   "note": "Added alternator and transformer pages; Lenz wording from existing hyperphysics-faraday."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "electric-charge-and-coulombs-law#2",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-dc-ch1",
+   "quote": "Electrons have a negative (-) electric charge. Protons have a positive (+) electric charge."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#6",
+   "v": "FIX",
+   "new": "Charge is conserved, and it comes in discrete multiples of the electron charge.",
+   "src": "hyperphysics-charge-carriers",
+   "quote": "Since electric charge is quantized in discrete multiples of the electron charge",
+   "why": "Quote backs quantization; conservation is from farside.ph.utexas.edu node28 (net charge can neither increase nor decrease)."
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#7",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-dc-ch1",
+   "quote": "Materials with high electron mobility (many free electrons) are called conductors, while materials with low electron mobility (few or no free electrons) are called insulators."
+  },
+  {
+   "sid": "alternating-and-direct-current#2",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "direct current (DC), which is electricity flowing in a constant direction, and/or possessing a voltage with constant polarity"
+  },
+  {
+   "sid": "alternating-and-direct-current#3",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "the standard power-line frequency is 60 Hz, meaning that the AC voltage oscillates at a rate of 60 complete back-and-forth cycles every second"
+  },
+  {
+   "sid": "alternating-and-direct-current#4",
+   "v": "FIX",
+   "new": "Power systems use AC because generators naturally produce it and transformers can easily step its voltage up or down.",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "The transformer's ability to step AC voltage up or down with ease gives AC an advantage unmatched by DC in the realm of power distribution",
+   "why": "Mains/wall socket not stated; page says generators naturally produce AC and transformers favour it in power distribution."
+  },
+  {
+   "sid": "alternating-and-direct-current#6",
+   "v": "FIX",
+   "new": "A sinusoidal AC voltage alternates in polarity, reaching a positive peak and then a negative peak each cycle.",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "naturally produce voltages alternating in polarity, reversing positive and negative over time",
+   "why": "Page gives polarity reversal and +peak/-peak table labels, not the V_peak symbol."
+  },
+  {
+   "sid": "alternating-and-direct-current#8",
+   "v": "FIX",
+   "new": "Household voltages are quoted as effective (rms) values; US household supply is about 120 volts effective.",
+   "src": "hyperphysics-household-wiring",
+   "quote": "The high voltage (about 120 volts effective, 60 Hz AC)",
+   "why": "'effective' = rms per hyperphysics-ac-power; page does not say all household voltages are so quoted."
+  },
+  {
+   "sid": "alternating-and-direct-current#9",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "they only work with AC, not DC. Because the phenomenon of mutual inductance relies on changing magnetic fields"
+  },
+  {
+   "sid": "alternating-and-direct-current#12",
+   "v": "FIX",
+   "new": "In AC circuits with capacitors or inductors, current and voltage do not peak together, so phasor diagrams are used.",
+   "src": "hyperphysics-ac-phase",
+   "quote": "When capacitors or inductors are involved in an AC circuit, the current and voltage do not peak at the same time.",
+   "why": "Frequency-dependent impedance not on this page; phase difference and phasor use are."
+  },
+  {
+   "sid": "alternating-and-direct-current#13",
+   "v": "FIX",
+   "new": "Validity: the rms-to-peak ratio is for pure sine waves; distorted waveshapes do not follow the same ratios.",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "The RMS and average values of distorted waveshapes are not related by the same ratios",
+   "why": "Page says conversion constants hold only for pure waveshapes."
+  },
+  {
+   "sid": "alternating-and-direct-current#14",
+   "v": "FIX",
+   "new": "Sinusoidal AC: V = V_peak · sin(angle), the angle running through 0 to 360 degrees each cycle",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "If we were to graph the trigonometric function of “sine” over a horizontal range of 0 to 360 degrees, we would find the exact same pattern",
+   "why": "Page shows sine shape vs angle; no V(t)=V_peak sin(2πft) formula."
+  },
+  {
+   "sid": "alternating-and-direct-current#15",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "to measure its peak height on a waveform graph. This is known as the peak or crest value of an AC waveform"
+  },
+  {
+   "sid": "alternating-and-direct-current#16",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "This is called frequency. The modern unit for frequency is the Hertz (abbreviated Hz)"
+  },
+  {
+   "sid": "alternating-and-direct-current#17",
+   "v": "FRAMING",
+   "why": "Symbol label for time in seconds; the equation itself is handled in the expr sentence."
+  },
+  {
+   "sid": "alternating-and-direct-current#18",
+   "v": "FIX",
+   "new": "rms value of a sine wave: V_rms = 0.707 · V_peak (that is, V_peak / √2)",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "Sinusoidal waveforms have an RMS value of 0.707 (the reciprocal of the square root of 2)",
+   "why": "Page gives 0.707 = 1/sqrt2 for sine waves, as a fraction of peak."
+  },
+  {
+   "sid": "alternating-and-direct-current#19",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "hold true only for pure forms of these waveshapes"
+  },
+  {
+   "sid": "alternating-and-direct-current#20",
+   "v": "SUPPORTED",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "The qualifier “RMS” stands for Root Mean Square, the algorithm used to obtain the DC equivalent value from points on a graph"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#2",
+   "v": "FIX",
+   "new": "A magnetic field is defined by the force it exerts on a moving charge; its field lines map the magnetic influence of a source in the space around it.",
+   "src": "hyperphysics-magnetic-field",
+   "quote": "The magnetic field B is defined in terms of force on moving charge in the Lorentz force law.",
+   "why": "Page defines B via force on moving charge; 'region where magnets feel force' not stated."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#3",
+   "v": "FIX",
+   "new": "Electric currents, which are moving charges, produce magnetic fields.",
+   "src": "hyperphysics-magnetic-field",
+   "quote": "Magnetic fields are produced by electric currents, which can be macroscopic currents in wires",
+   "why": "'Always' not stated; page says fields are produced by currents."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#15",
+   "v": "FIX",
+   "new": "The field lines around a wire are a map of the magnetic influence of the current in the space surrounding it.",
+   "src": "hyperphysics-magnets-electromagnets",
+   "quote": "The magnetic field lines can be thought of as a map representing the magnetic influence of the source object in the space surrounding it.",
+   "why": "'Nothing flows' and force-on-charges wording not on page; map-of-influence is."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-magnetic-field",
+   "quote": "The magnetic quantity B which is being called \"magnetic field\" here is sometimes called \"magnetic flux density\"."
+  },
+  {
+   "sid": "faradays-law-of-induction#2",
+   "v": "FIX",
+   "new": "Move a magnet in and out of a coil of wire and a voltage (emf) is induced in the coil.",
+   "src": "hyperphysics-faraday",
+   "quote": "moving a magnet toward or away from the coil",
+   "why": "'Only while moving' not stated; page says moving the magnet induces emf."
+  },
+  {
+   "sid": "faradays-law-of-induction#4",
+   "v": "FIX",
+   "new": "Generators use it: turning a magnet past stationary coils produces AC voltage across the coils.",
+   "src": "kuphaldt-ac-ch1",
+   "quote": "If a machine is constructed to rotate a magnetic field around a set of stationary wire coils with the turning of a shaft, AC voltage will be produced",
+   "why": "Power stations and turbines not on page; the alternator principle is."
+  },
+  {
+   "sid": "faradays-law-of-induction#9",
+   "v": "DROP",
+   "why": "No readable page states that turning a supplying generator takes effort; only Lenz opposition is stated."
+  },
+  {
+   "sid": "faradays-law-of-induction#11",
+   "v": "FIX",
+   "new": "The minus sign expresses Lenz’s law: the induced current’s magnetic field opposes the change that produces it.",
+   "src": "hyperphysics-faraday",
+   "quote": "the polarity of the induced emf is such that it produces a current whose magnetic field opposes the change which produces it",
+   "why": "'Energy conservation' not on page."
+  },
+  {
+   "sid": "faradays-law-of-induction#14",
+   "v": "FIX",
+   "new": "Applications: transformers, which use Faraday’s law to raise or lower AC voltages.",
+   "src": "hyperphysics-transformer",
+   "quote": "A transformer makes use of Faraday's law and the ferromagnetic properties of an iron core to efficiently raise or lower AC voltages.",
+   "why": "Cooktops, brakes and turns-ratio formula not readable on pages."
+  },
+  {
+   "sid": "faradays-law-of-induction#24",
+   "v": "FIX",
+   "new": "Any change in the magnetic flux through a coil induces an EMF.",
+   "src": "hyperphysics-faraday",
+   "quote": "Any change in the magnetic environment of a coil of wire will cause a voltage (emf) to be \"induced\" in the coil.",
+   "why": "'Only' not stated; page says any change induces emf."
+  }
+ ]
+}

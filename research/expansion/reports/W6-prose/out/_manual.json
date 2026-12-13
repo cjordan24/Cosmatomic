@@ -1,0 +1,493 @@
+[
+ {
+  "sid": "current-voltage-resistance#25",
+  "v": "FIX",
+  "src": "hyperphysics-ohm",
+  "quote": "if the ratio is constant over a wide range of voltages, the material is said to be an \"ohmic\" material",
+  "new": "Ohmic materials, where the ratio of voltage to current is constant over a wide range of voltages.",
+  "why": "'constant temperature' not stated here",
+  "old": "Ohmic conductors at constant temperature.",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "current-voltage-resistance#29",
+  "v": "FIX",
+  "src": "hyperphysics-electric-power",
+  "quote": "P = VI Power = Voltage x Current",
+  "new": "Electrical power for a resistor in a DC circuit: P = V·I.",
+  "why": "I squared R form not in text",
+  "old": "Electrical power: P = V · I = I²R",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "keplers-laws-of-planetary-motion#16",
+  "v": "FIX",
+  "new": "Simple form works when one mass dominates; the fuller form covers moons and binary orbits.",
+  "src": "hyperphysics-kepler",
+  "quote": "an approximation that serves well for the orbits of the planets because the Sun's mass is so dominant",
+  "why": "Two-body Newtonian wording not on page.",
+  "old": "Two-body Newtonian gravity.",
+  "file": "src/shared/knowledge/concepts/astronomy.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "reaction-rates-and-rate-laws#3",
+  "v": "DROP",
+  "why": "Page never defines rate in plain words.",
+  "old": "The rate is how quickly reactants (starting substances) turn into products.",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "reaction-rates-and-rate-laws#6",
+  "v": "DROP",
+  "why": "Fridge example and temperature effect not on the page.",
+  "old": "Food keeps longer in a fridge because cold slows the reactions that spoil it.",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "reaction-rates-and-rate-laws#15",
+  "v": "FIX",
+  "new": "Rate laws: rate = k[X] (first order), rate = k[X]^2 (second order), rate = k[X][Y] (first order in each of two reactants).",
+  "src": "purdue-kinetics",
+  "quote": "Rate = k(X)(Y)",
+  "why": "General form with orders m and n is not shown; page shows these cases.",
+  "old": "General rate law: rate = k · [A]^m · [B]^n",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "arrhenius-equation-activation-energy#20",
+  "v": "DROP",
+  "why": "Moderate temperature range and single rate-determining step not stated for the Arrhenius equation.",
+  "old": "Moderate temperature ranges; single rate-determining step.",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "eukaryotic-organelles#29",
+  "v": "DROP",
+  "why": "Dynamic exchange, changing number/shape and no manager not on pages",
+  "old": "Organelles constantly exchange membrane and material, change number and shape, and are not fixed rooms; there is no central manager.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "eukaryotic-organelles#31",
+  "v": "DROP",
+  "why": "Plant chloroplast/mitochondria roles not on pages",
+  "old": "Plant cells have both: chloroplasts make sugar, mitochondria break it down to make ATP.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "cell-size-surface-volume#17",
+  "v": "FIX",
+  "new": "Sphere: surface area A is proportional to r² and volume V to r³, so A/V is proportional to 1/r",
+  "src": "mccarty-2025-cell-size",
+  "quote": "volume of a spherical cell is proportional to the cube of its radius, whereas its surface area is proportional to the square of its radius.",
+  "why": "Page gives proportionalities only, not the exact formulas",
+  "old": "Sphere surface area, volume and ratio: A = 4πr²,  V = 4πr³/3,  A/V = 3/r",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "cell-size-surface-volume#18",
+  "v": "FIX",
+  "new": "Holds only for roughly spherical cells; elongated or donut-shaped cells have a higher surface area-to-volume ratio.",
+  "src": "mccarty-2025-cell-size",
+  "quote": "This relationship only holds for roughly spherical cells.",
+  "why": "'Exact for a sphere' not on page; reworded",
+  "old": "Exact for a sphere; real cells only approximate this shape, and elongated or donut shapes have a higher ratio.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "endosymbiotic-theory#11",
+  "v": "DROP",
+  "why": "Open research question about order of events is not on the cited pages",
+  "old": "The order of events in early eukaryote origin (which host, and whether mitochondria came before or after other eukaryotic features) is an active research question.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "glycolysis#14",
+  "v": "FIX",
+  "new": "The equation does not show the 2 ATP that are captured.",
+  "src": "kimball-bio-glycolysis",
+  "quote": "some of this difference is captured in 2 molecules of ATP",
+  "why": "'Carbon and NAD balance' claim not on page",
+  "old": "Carbon and NAD balance only; the 2 ATP gained are not shown.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "fermentation#9",
+  "v": "DROP",
+  "why": "Cited pages do not say this (glycolysis page covers only pyruvic acid to lactic acid/ethanol; Berg page is a publisher blurb)",
+  "old": "Anaerobic respiration is different: it keeps an electron transport chain but uses an inorganic final acceptor — sulfate-reducing bacteria make hydrogen sulfide; methanogens reduce CO₂ to methane.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "fermentation#18",
+  "v": "FIX",
+  "new": "Net reaction; the 2 ATP captured per glucose are not written in.",
+  "src": "kimball-bio-glycolysis",
+  "quote": "some of this difference is captured in 2 molecules of ATP",
+  "why": "ADP not on page",
+  "old": "Net reaction; the ATP and ADP of glycolysis (two ATP captured per glucose) are not written in.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "fermentation#20",
+  "v": "FIX",
+  "new": "NAD⁺ = the form regenerated when NADH reduces pyruvic acid.",
+  "src": "kimball-bio-glycolysis",
+  "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+  "why": "Full name and 'electron carrier' not on page",
+  "old": "NAD⁺ = oxidised nicotinamide adenine dinucleotide (electron carrier)",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "fermentation#30",
+  "v": "FIX",
+  "new": "NAD⁺ = the form regenerated when NADH reduces pyruvic acid.",
+  "src": "kimball-bio-glycolysis",
+  "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+  "why": "Full name and 'electron carrier' not on page",
+  "old": "NAD⁺ = oxidised nicotinamide adenine dinucleotide",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "fermentation#38",
+  "v": "FIX",
+  "new": "NAD⁺ = the form regenerated when NADH reduces pyruvic acid.",
+  "src": "kimball-bio-glycolysis",
+  "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+  "why": "Full name and 'electron carrier' not on page",
+  "old": "NAD⁺ = oxidised nicotinamide adenine dinucleotide",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "fermentation#22",
+  "v": "FIX",
+  "new": "NADH = the molecule that reduces pyruvic acid.",
+  "src": "kimball-bio-glycolysis",
+  "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+  "why": "Full name not on page",
+  "old": "NADH = reduced nicotinamide adenine dinucleotide",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "fermentation#27",
+  "v": "FIX",
+  "new": "NADH = the molecule that reduces pyruvic acid.",
+  "src": "kimball-bio-glycolysis",
+  "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+  "why": "Full name not on page",
+  "old": "NADH = reduced nicotinamide adenine dinucleotide",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "fermentation#34",
+  "v": "FIX",
+  "new": "NADH = the molecule that reduces pyruvic acid.",
+  "src": "kimball-bio-glycolysis",
+  "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+  "why": "Full name not on page",
+  "old": "NADH = reduced nicotinamide adenine dinucleotide",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "fermentation#40",
+  "v": "DROP",
+  "why": "Cited pages do not say this (glycolysis page covers only pyruvic acid to lactic acid/ethanol; Berg page is a publisher blurb)",
+  "old": "Fermentation has no electron transport chain; anaerobic respiration does, with a non-oxygen final acceptor.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "photosynthesis#21",
+  "v": "FIX",
+  "new": "Net equation of photosynthesis: 6 CO₂ + 12 H₂O + light → C₆H₁₂O₆ + 6 H₂O + 6 O₂",
+  "src": "kimball-bio-calvin-cycle",
+  "quote": "6CO2 + 12H2O -> C6H12O6 + 6H2O + 6O2",
+  "why": "Page gives the 12-water form (same as equation 27); six-water form not on page",
+  "old": "Net equation of oxygenic photosynthesis: 6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "photosynthesis#22",
+  "v": "FIX",
+  "new": "Net stoichiometry; O₂ is released when water molecules are split in the light reactions.",
+  "src": "kimball-bio-light-reactions",
+  "quote": "When these steps have occurred 4 times, requiring 2 molecules of water, 1 molecule of oxygen and 4 protons (H+) are released",
+  "why": "'Not from CO2' not stated on page",
+  "old": "Net stoichiometry; the O₂ released comes from water, not from CO₂.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "photosynthesis#25",
+  "v": "FIX",
+  "new": "C₆H₁₂O₆ = glucose, a sugar",
+  "src": "kimball-bio-calvin-cycle",
+  "quote": "For the sugar glucose (one of the most abundant products of photosynthesis) the equation is:",
+  "why": "'Hexose' not on page",
+  "old": "C₆H₁₂O₆ = a hexose sugar",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "cell-cycle-control#15",
+  "v": "DROP",
+  "why": "Open research question not on cited pages",
+  "old": "How the many mutations in a given tumour interact to escape checkpoint control differs between cancers and is an active research area.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "dna-structure#11",
+  "v": "DROP",
+  "why": "Purine/pyrimidine width argument not on cited pages",
+  "old": "Pairing a purine (A, G; two rings) with a pyrimidine (C, T; one ring) keeps the width uniform.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "mendelian-inheritance#5",
+  "v": "DROP",
+  "why": "eye colour example not on cited pages",
+  "old": "This is how two brown-eyed parents can have a blue-eyed child — a simplified textbook example, since real eye colour involves several genes.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "genetic-linkage#14",
+  "v": "FIX",
+  "new": "Recombination frequency: RF = (recombinant offspring ÷ total offspring) × 100%; map distance d is read from it in centimorgans (for C–Sh, 3.0% recombinants gives 3.0 cM).",
+  "src": "kimball-three-point-cross",
+  "quote": "The percentage of recombinants between C and Sh is 3.0%: 28/1000 of single recombinants plus 2/1000 double recombinants.",
+  "why": "general d ≈ RF (1%≈1 cM) rule not stated; example is",
+  "old": "Recombination frequency and map distance: RF = (recombinant offspring ÷ total offspring) × 100%;   d ≈ RF (1% ≈ 1 cM)",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "sources-of-genetic-variation#9",
+  "v": "DROP",
+  "why": "meiosis and fertilisation reshuffling not on cited pages",
+  "old": "In sexual organisms, meiosis (crossing over and independent assortment) and fertilisation reshuffle existing alleles into new combinations each generation.",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "earthquakes#25",
+  "v": "DROP",
+  "why": "surface cracks, landslides and fault held closed by pressure not on the page",
+  "old": "Surface cracks and landslides can occur, but the fault itself is held closed by pressure.",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "volcanoes#30",
+  "v": "DROP",
+  "why": "'thousands of times more viscous' and the temperature comparison are not on any cited page",
+  "old": "Magma is far hotter and can be thousands of times more viscous than a drink, and melting deep underground has no counterpart in the bottle.",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "volcanoes#32",
+  "v": "DROP",
+  "why": "local partial melting and solid mantle are not stated on the cited pages",
+  "old": "Magma forms locally where rock partially melts; the mantle is mostly solid.",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "thermal-wind#17",
+  "v": "DROP",
+  "why": "R is used on the page but not defined there",
+  "old": "R = gas constant for air in the ideal gas law [J kg⁻¹ K⁻¹]",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "thermal-wind#18",
+  "v": "DROP",
+  "why": "f is used on the page but not named or defined there",
+  "old": "f = Coriolis parameter [s⁻¹]",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "air-parcel#27",
+  "v": "DROP",
+  "why": "equivalent potential temperature is on no cited page",
+  "old": "Equivalent potential temperature (approximate): θe ≈ θ + lv·w / cp",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "air-parcel#28",
+  "v": "DROP",
+  "why": "equivalent potential temperature is on no cited page",
+  "old": "Approximation; θe is conserved in adiabatic ascent and descent, dry or saturated, but changes with heating, cooling or mixing.",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "air-parcel#29",
+  "v": "DROP",
+  "why": "equivalent potential temperature is on no cited page",
+  "old": "θe = equivalent potential temperature [K]",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "air-parcel#31",
+  "v": "DROP",
+  "why": "not defined on any cited page; the theta-e equation is not on them",
+  "old": "lv = latent heat of vaporisation [J kg⁻¹]",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "atmospheric-stability#25",
+  "v": "FIX",
+  "src": "psu-meteo300-stability",
+  "quote": "a dry air parcel that is pushed from its equilibrium position always moves along the dry adiabatic lapse rate (DALR) line",
+  "new": "The derivation applies to a dry parcel moving along the dry adiabatic lapse rate.",
+  "why": "explicit 'not valid once saturated' statement not on page",
+  "old": "It does not apply once the parcel is saturated and condensing.",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "tropical-cyclones#23",
+  "v": "DROP",
+  "why": "projected change in tropical-cyclone frequency is on no cited page",
+  "old": "How the frequency of tropical cyclones will change with continued warming is less certain than projected increases in their rainfall; research is ongoing.",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "earth-energy-budget#13",
+  "v": "DROP",
+  "why": "the (S/4)(1-A) = sigma T^4 balance equation is on no cited page",
+  "old": "Zero-dimensional energy balance: (S/4)·(1 − A) = σ·T_e⁴",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "earth-energy-budget#14",
+  "v": "DROP",
+  "why": "validity of the zero-dimensional balance is on no cited page",
+  "old": "Global, annual average in equilibrium; treats Earth as a single-temperature emitter.",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "greenhouse-effect#21",
+  "v": "DROP",
+  "why": "real-greenhouse mechanism is on no cited page",
+  "old": "Real greenhouses (glass houses) also warm mainly by blocking convection, so the name is itself an imperfect analogy.",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "greenhouse-effect#31",
+  "v": "FIX",
+  "src": "psu-meteo469",
+  "quote": "the radiative forcing due to a given increase in atmospheric CO 2 concentration, Δ F C O 2 , can be approximated as",
+  "new": "The radiative forcing due to a given increase in CO2 concentration can be approximated by this expression.",
+  "why": "'range of validity' and 'no feedbacks' not on page",
+  "old": "Simplified fit for CO₂ over the range of recent and projected concentrations; it does not include feedbacks.",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "definite-integral#17",
+  "v": "FIX",
+  "new": "f(x) = the function whose area is being found",
+  "src": "lamar-area-problem",
+  "quote": "What we want to do is determine the area of the region between the function and the",
+  "why": "page does not call f a rate; it is the function whose area is found",
+  "old": "f(x) = the function (rate) being accumulated",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "exponential-growth-decay#20",
+  "v": "FIX",
+  "new": "k = a non-zero constant: growth for k > 0, decay for k < 0",
+  "src": "lamar-exp-log-applications",
+  "quote": "\\(k\\) is a non-zero constant. If \\(k\\) is positive then the equation will grow without bound",
+  "why": "\"per unit time\" not on page",
+  "old": "k = growth (k > 0) or decay (k < 0) constant, per unit time",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "exponential-growth-decay#22",
+  "v": "FIX",
+  "new": "Half-life of decay: T = ln(1/2) / k = ln 2 / |k| (k < 0)",
+  "src": "lamar-exp-log-applications",
+  "quote": "\\frac{{ - 0.69314718056}}{{ - 0.000124}} = 5589.89661742",
+  "why": "page only works the carbon-14 case numerically; no doubling-time formula",
+  "old": "Doubling time / half-life: T = ln 2 / |k|",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "exponential-growth-decay#23",
+  "v": "FIX",
+  "new": "T = half-life (decay)",
+  "src": "lamar-exp-log-applications",
+  "quote": "This number is called the half-life of Carbon 14.",
+  "why": "doubling time is not on any cited page",
+  "old": "T = doubling time (growth) or half-life (decay)",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "vectors#22",
+  "v": "FIX",
+  "new": "‖v‖ = magnitude (length) of the vector",
+  "src": "lamar-vectors-basics",
+  "quote": "The magnitude, or length, of the vector",
+  "why": "\"same unit as the components\" is not stated on any cited page",
+  "old": "‖v‖ = magnitude (length), same unit as the components",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "reason": "equation field"
+ },
+ {
+  "sid": "vectors#25",
+  "v": "DROP",
+  "why": "No cited page states the 5 and 1 results; they are derived arithmetic not on the pages",
+  "old": "At right angles they give 5; opposite, they give 1.",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ },
+ {
+  "sid": "mean-and-standard-deviation#22",
+  "v": "DROP",
+  "why": "No cited page states this example; it is arithmetic not on any page",
+  "old": "The mean of 1 and 2 is 1.5, which is not in the data.",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "reason": "DROP is a whole string; edit by hand"
+ }
+]

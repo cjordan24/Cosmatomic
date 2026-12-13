@@ -1,0 +1,1510 @@
+[
+ {
+  "slug": "air-parcel",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "nws-glossary",
+    "title": "National Weather Service Glossary",
+    "url": "https://forecast.weather.gov/glossary.php",
+    "usedFor": [
+     "layers, lapse rates, stability classes, dew point, relative humidity, LCL"
+    ]
+   },
+   {
+    "id": "nws-btv-lcl",
+    "title": "Lifting Condensation Level",
+    "url": "https://www.weather.gov/btv/profileLCL",
+    "usedFor": [
+     "the LCL as an estimate of cloud base"
+    ]
+   },
+   {
+    "id": "psu-meteo300-adiabatic",
+    "title": "2.5 Adiabatic Processes: The Path of Least Resistance",
+    "url": "https://courses.ems.psu.edu/meteo300/node/666",
+    "usedFor": [
+     "adiabatic = no energy exchange (Q = 0); Poisson relation T·p^(−Rd/cp) = constant from the first law and ideal-gas law; Rd/cp = 0.286; potential temperature θ = T(1000/p)^0.286, the temperature a parcel would have at 1000 hPa; parcel pressure quickly adjusts to that of the surrounding air; Γd = g/cp = 9.8 m s⁻² / 1005 J kg⁻¹ K⁻¹ = 9.8 K km⁻¹ from the Poisson relation and the hydrostatic equation"
+    ]
+   },
+   {
+    "id": "psu-meteo300-skewt",
+    "title": "3.5 The Skew-T Diagram: A Wonderful Tool!",
+    "url": "https://courses.ems.psu.edu/meteo300/node/638",
+    "usedFor": [
+     "skew-T diagrams plot radiosonde temperature and dew point; LCL where the dry adiabat from T meets the constant mixing-ratio line from Td; cloud formation needs RH a few tenths of a percent above 100 %; moist-adiabat lapse rate less than 9.8 K/km because condensation warms the air (about 6 °C/km in the video example); wet-bulb potential temperature θw and equivalent potential temperature θe conserved in adiabatic processes; an 850-mb θw map indicates air masses and fronts; diabatic changes (warming over land, night radiative cooling) can take days; θe ≈ θ + lv·w/cp, about 2.5 K per g/kg; θe gradients indicate fronts; high-θe air tends to be unstable"
+    ]
+   },
+   {
+    "id": "psu-meteo3-single-cell",
+    "title": "Single-Cell Thunderstorms",
+    "url": "https://courses.ems.psu.edu/meteo3/node/2024",
+    "usedFor": [
+     "updraft forms as condensation warming adds buoyancy; entrainment of drier air evaporates drops and reduces buoyancy; developing-stage updrafts roughly 10 m/s; downdrafts from precipitation drag and evaporative cooling"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "air-parcel#27",
+    "field": "equations.expr",
+    "text": "Equivalent potential temperature (approximate): θe ≈ θ + lv·w / cp",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "equivalent potential temperature is on no cited page"
+    }
+   },
+   {
+    "sid": "air-parcel#28",
+    "field": "equations.validity",
+    "text": "Approximation; θe is conserved in adiabatic ascent and descent, dry or saturated, but changes with heating, cooling or mixing.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "equivalent potential temperature is on no cited page"
+    }
+   },
+   {
+    "sid": "air-parcel#29",
+    "field": "equations.variable",
+    "text": "θe = equivalent potential temperature [K]",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "equivalent potential temperature is on no cited page"
+    }
+   },
+   {
+    "sid": "air-parcel#31",
+    "field": "equations.variable",
+    "text": "lv = latent heat of vaporisation [J kg⁻¹]",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "not defined on any cited page; the theta-e equation is not on them"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "cell-cycle",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-cell-cycle",
+    "title": "Talking Glossary: Cell Cycle",
+    "url": "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+    "usedFor": [
+     "cell cycle: interphase (G1, S, G2) then mitosis (M)"
+    ]
+   },
+   {
+    "id": "kimball-bio-cell-cycle",
+    "title": "The Cell Cycle (Biology, Kimball §7.2)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/07%3A_Cell_Division/7.02%3A_The_Cell_Cycle",
+    "usedFor": [
+     "phases G1, S (DNA synthesis), G2 and M; interphase = everything but mitosis",
+     "genome doubled in S and halved in M",
+     "DNA-damage checkpoints in G1 and G2; spindle checkpoint arrests cells in metaphase"
+    ]
+   },
+   {
+    "id": "nickle-barrette-ng-dna-content",
+    "title": "The Cell Cycle and Changes in DNA Content (Online Open Genetics §2.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Genetics/Online_Open_Genetics_(Nickle_and_Barrette-Ng)/02%3A_Chromosomes_Mitosis_and_Meiosis/2.04%3A_The_Cell_Cycle_and_Changes_in_DNA_Content",
+    "usedFor": [
+     "c/n counting: S doubles DNA to 4c while chromosome number stays 2n (sister chromatids counted as one chromosome); mitotic daughters 2c, 2n; gametes 1c, 1n"
+    ]
+   },
+   {
+    "id": "nih-stem-cell-basics",
+    "title": "Stem Cell Basics",
+    "url": "https://stemcells.nih.gov/info/basics/stc-basics",
+    "usedFor": [
+     "self-renewal and differentiation; potency; embryonic vs adult stem cells; induced pluripotent stem cells"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-cycle#10",
+    "field": "advanced.body",
+    "text": "Phase durations vary widely between cell types and conditions; they are commonly estimated by counting the fraction of cells in each stage of an asynchronous population, which is proportional to the stage’s share of the cycle time if the population is in steady state.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Progress is gated by checkpoints driven by cyclin–Cdk complexes (see cell-cycle control).",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable page found on phase durations or their estimation from asynchronous populations"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "cell-cycle-control",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-bio-cell-cycle",
+    "title": "The Cell Cycle (Biology, Kimball §7.2)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/07%3A_Cell_Division/7.02%3A_The_Cell_Cycle",
+    "usedFor": [
+     "phases G1, S (DNA synthesis), G2 and M; interphase = everything but mitosis",
+     "genome doubled in S and halved in M",
+     "DNA-damage checkpoints in G1 and G2; spindle checkpoint arrests cells in metaphase"
+    ]
+   },
+   {
+    "id": "kimball-bio-tumor-suppressors",
+    "title": "Tumor Suppressor Genes (Biology, Kimball §12.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/12%3A_Cancer/12.04%3A_Tumor_Suppressor_Genes",
+    "usedFor": [
+     "unphosphorylated Rb binds E2F and blocks entry into S phase; phosphorylated Rb releases E2F",
+     "p53 halts the cycle when DNA is damaged and triggers apoptosis if the damage cannot be repaired; p16INK4a inhibits Cdk4",
+     "tumor suppressor alleles behave as recessives; oncogenes as dominants"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-cycle-control#15",
+    "field": "openQuestions",
+    "text": "How the many mutations in a given tumour interact to escape checkpoint control differs between cancers and is an active research area.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "Open research question not on cited pages"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "cell-types-prokaryote-eukaryote",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-glossary",
+    "title": "Talking Glossary of Genomic and Genetic Terms",
+    "url": "https://www.genome.gov/genetics-glossary",
+    "usedFor": [
+     "quoted definitions of amino acids, base pairs, codons, the genetic code, nucleotides, proteins, translation and uracil",
+     "quoted definitions of the cell, nucleus, mitochondria, ribosome, cell membrane, organelle and cytoplasm"
+    ]
+   },
+   {
+    "id": "seer-cell-structure",
+    "title": "SEER Training Modules: Cell Structure",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+    "usedFor": [
+     "plasma membrane as phospholipid bilayer with channel, carrier and receptor proteins; organelles; diffusion works only over short distances"
+    ]
+   },
+   {
+    "id": "nhgri-gg-cell",
+    "title": "Cell",
+    "url": "https://www.genome.gov/genetics-glossary/Cell",
+    "usedFor": [
+     "a cell is the basic building block of living things; all cells are eukaryotes or prokaryotes",
+     "a eukaryote has a nucleus and membrane-bound organelles, a prokaryote does not; plants and animals are made of eukaryotic cells"
+    ]
+   },
+   {
+    "id": "kimball-bio-bacteria",
+    "title": "19.2A: Bacteria",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/19%3A_The_Diversity_of_Life/19.02%3A_Microbes/19.2A%3A_Bacteria",
+    "usedFor": [
+     "bacteria have no membrane-enclosed nucleus or organelles; archaea share this but had a long independent evolutionary history",
+     "bacterial properties: single circular chromosome, flagellin flagella, ribosomes differing from eukaryotes, peptidoglycan wall, no mitosis",
+     "Lactobacillus species convert milk into cheese, butter and yogurt"
+    ]
+   },
+   {
+    "id": "umd-bsci223-prokaryotic-vs-eukaryotic",
+    "title": "Comparison Between Prokaryotic and Eukaryotic Cells",
+    "url": "https://science.umd.edu/classroom/bsci424/BSCI223WebSiteFiles/ProkaryoticvsEukaryotic.htm",
+    "usedFor": [
+     "table: prokaryotes typically 0.2-2.0 µm across, eukaryotes 10-100 µm; prokaryotes have a nucleoid, no membrane-enclosed organelles",
+     "prokaryotes: capsule or slime layer, usually a cell wall, 70S ribosomes, single circular chromosome, binary fission; eukaryotes: 80S ribosomes, multiple linear chromosomes with histones, mitosis"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-types-prokaryote-eukaryote#12",
+    "field": "advanced.body",
+    "text": "Internal membranes let eukaryotes compartmentalise reactions and transport materials internally rather than relying on diffusion alone.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Size differences matter because exchange happens across the surface while demand scales with volume (see surface-area-to-volume).",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable page found on internal membranes compartmentalising reactions versus diffusion"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "cellular-respiration",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "berg-biochemistry-2019",
+    "title": "Biochemistry",
+    "url": "https://www.macmillanlearning.com/college/us/product/Biochemistry/p/1319114679",
+    "usedFor": [
+     "net equations of photosynthesis, respiration, fermentation, ATP hydrolysis"
+    ]
+   },
+   {
+    "id": "nasa-carbon-cycle-2011",
+    "title": "The Carbon Cycle",
+    "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+    "usedFor": [
+     "photosynthesis: CO2 + H2O + energy = CH2O + O2; respiration and decay: CH2O + O2 = CO2 + H2O + energy"
+    ]
+   },
+   {
+    "id": "kimball-bio-respiration",
+    "title": "Cellular Respiration (Biology, Kimball §4.5)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.05%3A_Cellular_Respiration",
+    "usedFor": [
+     "pyruvate → acetyl-CoA + CO₂ + NADH; each pyruvate carbon leaves as CO₂; NAD⁺ reduced at 4 steps and FAD at 1 per turn of the cycle; 2 ATP per glucose in the cycle",
+     "matrix holds the soluble enzymes that respire pyruvic acid; the inner membrane holds the electron-transport complexes and ATP synthase",
+     "electrons from NADH/FADH₂ to O₂ forming water",
+     "theoretical 34 + 4 = 38 ATP; actual yield “probably seldom exceeds 30”"
+    ]
+   },
+   {
+    "id": "kimball-bio-glycolysis",
+    "title": "Glycolysis (Biology, Kimball §4.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.04%3A_Glycolysis",
+    "usedFor": [
+     "glucose → 2 pyruvic acid + 2 NADH, 2 ATP captured; in eukaryotes glycolysis is in the cytosol",
+     "W5: alcoholic and lactic fermentation (pyruvic acid reduced by NADH); some 95% of glucose free energy remains in ethanol; lactic acid can lower blood pH; respiration traps approximately 40% of glucose energy in ATP"
+    ]
+   },
+   {
+    "id": "kimball-bio-human-respiratory-system",
+    "title": "15.2A: Human Respiratory System",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.02%3A_Gas_Exchange/15.2A%3A_Human_Respiratory_System",
+    "usedFor": [
+     "breathing mechanics; in the alveoli oxygen diffuses into the blood and carbon dioxide diffuses out of the blood to be exhaled"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cellular-respiration#14",
+    "field": "advanced.body",
+    "text": "Respiration rates are measured as oxygen consumption or CO₂ production (respirometry); the ratio CO₂/O₂ indicates which fuel is being used.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "The total ATP per glucose is not a fixed number: protons pumped per complex differ between species, NADH made in the cytoplasm enters mitochondria by different shuttle systems with different yields, and intermediates are drawn off for biosynthesis.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable page found on respirometry or the CO2/O2 ratio"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "dna-replication",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-dna-replication",
+    "title": "Talking Glossary: DNA Replication",
+    "url": "https://www.genome.gov/genetics-glossary/DNA-Replication",
+    "usedFor": [
+     "the genome is copied before division by DNA polymerases; takes several hours in a human cell"
+    ]
+   },
+   {
+    "id": "nhgri-gg-double-helix",
+    "title": "Talking Glossary: Double Helix",
+    "url": "https://www.genome.gov/genetics-glossary/Double-Helix",
+    "usedFor": [
+     "two strands with sugar–phosphate backbones; A pairs with T, C with G; each strand is a template for the other; structure discovered in the 1950s"
+    ]
+   },
+   {
+    "id": "kimball-bp-dna-replication",
+    "title": "DNA Replication",
+    "url": "https://www.biology-pages.info/D/DNAReplication.html",
+    "usedFor": [
+     "DNA is unzipped and each strand templates a complementary strand (C with G); helicase unwinds; synthesis only 5' to 3', so one strand is continuous and the other made as Okazaki fragments joined by DNA ligase; replication is semiconservative",
+     "E. coli genome (4.7 x 10^6 bp) copied from a single origin at about 1000 nucleotides per second in no more than 40 minutes; eukaryotic chromosomes have thousands of origins"
+    ]
+   },
+   {
+    "id": "mun-carr-meselson-stahl",
+    "title": "The Meselson - Stahl experiment: Proof of Semi-Conservative Replication",
+    "url": "https://www.mun.ca/biology/scarr/Meselson_StahL_experiment.html",
+    "usedFor": [
+     "bacteria grown on 15N then moved to 14N; DNA band densities over generations showed replication is semi-conservative, each daughter with one old and one new strand"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "dna-replication#14",
+    "field": "advanced.body",
+    "text": "Fork speeds are measured by labelling newly made DNA for a set time and measuring the labelled stretches.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Copying all the DNA of a human cell takes several hours even though eukaryotic chromosomes use many origins at once.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable page on measuring fork speed by timed labelling"
+    }
+   },
+   {
+    "sid": "dna-replication#17",
+    "field": "equations.expr",
+    "text": "Replication time for one origin with two forks: t ≈ L / (2·v)",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Equation t ≈ L/(2v) not stated on any readable page"
+    }
+   },
+   {
+    "sid": "dna-replication#18",
+    "field": "equations.validity",
+    "text": "Simplification: one origin, constant fork speed, no pauses; ignores multiple origins (eukaryotes) and overlapping rounds in fast-growing bacteria.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Validity of a dropped equation; not on readable pages"
+    }
+   },
+   {
+    "sid": "dna-replication#19",
+    "field": "equations.variable",
+    "text": "t = time to replicate the chromosome [s]",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Variable of a dropped equation"
+    }
+   },
+   {
+    "sid": "dna-replication#20",
+    "field": "equations.variable",
+    "text": "L = genome length [base pairs]",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "t = time to replicate the chromosome [s]",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Variable of a dropped equation"
+    }
+   },
+   {
+    "sid": "dna-replication#21",
+    "field": "equations.variable",
+    "text": "v = speed of one fork [nucleotides s⁻¹]",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "L = genome length [base pairs]",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Variable of a dropped equation"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "earth-energy-budget",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "nasa-earth-energy-budget",
+    "title": "Climate and Earth’s Energy Budget",
+    "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+    "usedFor": [
+     "total solar irradiance about 1,360 W/m²; planet-averaged sunlight one-fourth of it, about 340 W/m²; about 29 % reflected, 23 % absorbed in the atmosphere, 48 % at the surface; about 240 W/m² absorbed"
+    ]
+   },
+   {
+    "id": "nasa-glossary",
+    "title": "NASA Science Universe Glossary",
+    "url": "https://science.nasa.gov/universe/glossary/",
+    "usedFor": [
+     "Stefan–Boltzmann law and σ"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "earth-energy-budget#13",
+    "field": "equations.expr",
+    "text": "Zero-dimensional energy balance: (S/4)·(1 − A) = σ·T_e⁴",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "the (S/4)(1-A) = sigma T^4 balance equation is on no cited page"
+    }
+   },
+   {
+    "sid": "earth-energy-budget#14",
+    "field": "equations.validity",
+    "text": "Global, annual average in equilibrium; treats Earth as a single-temperature emitter.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "validity of the zero-dimensional balance is on no cited page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "earthquakes",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-science-of-earthquakes",
+    "title": "The Science of Earthquakes",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+    "usedFor": [
+     "earthquake as sudden slip of two blocks on a fault; hypocenter and epicenter; seismic waves; magnitude vs intensity; seismographs"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "earthquakes#25",
+    "field": "misconceptions.correction",
+    "text": "Surface cracks and landslides can occur, but the fault itself is held closed by pressure.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "surface cracks, landslides and fault held closed by pressure not on the page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "endosymbiotic-theory",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-bio-endosymbiosis",
+    "title": "Endosymbiosis (Biology, Kimball §18.11)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.11%3A_Endosymbiosis",
+    "usedFor": [
+     "theory: mitochondria from an aerobic bacterium (probably related to rickettsias) in an archaeal host; chloroplasts from an endosymbiotic cyanobacterium in a mitochondria-containing host",
+     "evidence: organelles arise only from preexisting ones; own bacteria-like circular genome without histones; bacteria-like protein synthesis (fMet start, streptomycin sensitivity)",
+     "human mtDNA 16,569 bp encoding 2 rRNAs, 22 tRNAs, 13 polypeptides; >900 nuclear-encoded proteins imported",
+     "secondary endosymbiosis: eukaryotes engulfing photosynthetic eukaryotes"
+    ]
+   },
+   {
+    "id": "kimball-bio-respiration",
+    "title": "Cellular Respiration (Biology, Kimball §4.5)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.05%3A_Cellular_Respiration",
+    "usedFor": [
+     "pyruvate → acetyl-CoA + CO₂ + NADH; each pyruvate carbon leaves as CO₂; NAD⁺ reduced at 4 steps and FAD at 1 per turn of the cycle; 2 ATP per glucose in the cycle",
+     "matrix holds the soluble enzymes that respire pyruvic acid; the inner membrane holds the electron-transport complexes and ATP synthase",
+     "electrons from NADH/FADH₂ to O₂ forming water",
+     "theoretical 34 + 4 = 38 ATP; actual yield “probably seldom exceeds 30”"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "endosymbiotic-theory#11",
+    "field": "openQuestions",
+    "text": "The order of events in early eukaryote origin (which host, and whether mitochondria came before or after other eukaryotic features) is an active research question.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "Open research question about order of events is not on the cited pages"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "enzyme-function",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "michaelis-menten-1913",
+    "title": "Die Kinetik der Invertinwirkung",
+    "url": "https://archive.org/details/sim_biochemische-zeitschrift-beitraege-zur-chemischen_1913_49",
+    "usedFor": [
+     "equations (2)–(4): bound enzyme and initial rate v = CΦ[S]/([S] + k)",
+     "log k = −1.78 for invertase on sucrose (Fig. 4a)"
+    ]
+   },
+   {
+    "id": "kimball-bio-enzymes",
+    "title": "4.1: Enzymes",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.01%3A_Enzymes",
+    "usedFor": [
+     "enzymes are catalysts, mostly proteins, that bind substrates in the active site and lower activation energy; lock-and-key and induced fit (lysozyme)",
+     "competitive inhibition reversed by more substrate; cofactors (metal ions, vitamin-derived coenzymes); pH and temperature optima; feedback inhibition and allosteric regulation"
+    ]
+   },
+   {
+    "id": "uw-chem452-enzyme-kinetics",
+    "title": "8. Enzyme Kinetics",
+    "url": "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/enzyme_kinetics.html",
+    "usedFor": [
+     "enzymes lower activation barriers, are not consumed and do not shift equilibrium",
+     "derives v = Vmax[S]/(KM + [S]) under the steady-state approximation for one substrate; v = Vmax/2 at [S] = KM; data fitted to find KM; minimal model"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "enzyme-function#4",
+    "field": "foundational.body",
+    "text": "Biological washing powder uses enzymes to break down food stains at low temperatures.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "The molecule it acts on (its substrate) fits into a pocket called the active site.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable page on washing-powder enzymes at low temperature; Kimball mentions detergent enzymes only for high temperatures"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "eukaryotic-organelles",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "seer-cell-structure",
+    "title": "SEER Training Modules: Cell Structure",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+    "usedFor": [
+     "plasma membrane as phospholipid bilayer with channel, carrier and receptor proteins; organelles; diffusion works only over short distances"
+    ]
+   },
+   {
+    "id": "nigms-biobeat-organelles-2021",
+    "title": "Take a Tour of Your Cells’ Organelles!",
+    "url": "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+    "usedFor": [
+     "organelle size table (cell 30 µm, nucleus 5 µm, mitochondrion 1–2 µm, lysosome 50–3000 nm, ribosome 20–30 nm)"
+    ]
+   },
+   {
+    "id": "nhgri-glossary",
+    "title": "Talking Glossary of Genomic and Genetic Terms",
+    "url": "https://www.genome.gov/genetics-glossary",
+    "usedFor": [
+     "quoted definitions of amino acids, base pairs, codons, the genetic code, nucleotides, proteins, translation and uracil",
+     "quoted definitions of the cell, nucleus, mitochondria, ribosome, cell membrane, organelle and cytoplasm"
+    ]
+   },
+   {
+    "id": "nigms-glossary",
+    "title": "NIGMS Glossary",
+    "url": "https://nigms.nih.gov/education/glossary",
+    "usedFor": [
+     "quoted definitions of cells and organelles",
+     "quoted definitions of photosynthesis, viruses, microbes, microorganisms, fungi, yeast and pathogens"
+    ]
+   },
+   {
+    "id": "kimball-bio-nucleus",
+    "title": "The Nucleus (Biology, Kimball §3.3)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.03%3A_The_Nucleus",
+    "usedFor": [
+     "nuclear envelope: two membranes whose lumen is continuous with the ER; thousands of nuclear pore complexes built from nucleoporins; active transport needing energy and cargo-specific carriers; nuclear localization sequence (import) and nuclear export sequence (export)",
+     "nucleolus makes 28S, 18S and 5.8S rRNA",
+     "electron micrograph of chromatin shows nucleosomes as “beads on a string”; chromosome-specific fluorescent stains label two nuclear regions (chromosome territories)"
+    ]
+   },
+   {
+    "id": "kimball-bio-ribosomes",
+    "title": "Ribosomes (Biology, Kimball §3.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.04%3A_Ribosomes",
+    "usedFor": [
+     "ribosomes about 20 nm, resolved only by electron microscope",
+     "free ribosomes make cytosolic proteins; ER-bound ribosomes make proteins for secretion, plasma membrane and lysosomes, pushed into the ER lumen as made, then processed in the Golgi",
+     "S value = sedimentation coefficient, the rate at which particles are spun down in the ultracentrifuge; S values not additive; bacterial 70S (50S + 30S), eukaryotic 80S (60S + 40S), mitochondrial 55S; mitochondrial ribosomes make 13 inner-membrane proteins"
+    ]
+   },
+   {
+    "id": "kimball-bio-endoplasmic-reticulum",
+    "title": "Endoplasmic Reticulum (Biology, Kimball §3.5)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.05%3A_Endoplasmic_Reticulum",
+    "usedFor": [
+     "growing polypeptide inserted into the RER membrane; secreted proteins enter the lumen, transmembrane proteins stay in the membrane; extensive (mainly N-linked) glycosylation in the lumen",
+     "SER lacks ribosomes; major function lipid synthesis, including steroids"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "eukaryotic-organelles#29",
+    "field": "analogy.limits",
+    "text": "Organelles constantly exchange membrane and material, change number and shape, and are not fixed rooms; there is no central manager.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "Dynamic exchange, changing number/shape and no manager not on pages"
+    }
+   },
+   {
+    "sid": "eukaryotic-organelles#31",
+    "field": "misconceptions.correction",
+    "text": "Plant cells have both: chloroplasts make sugar, mitochondria break it down to make ATP.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "Plant chloroplast/mitochondria roles not on pages"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "evidence-for-evolution",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-evolution",
+    "title": "Talking Glossary: Evolution",
+    "url": "https://www.genome.gov/genetics-glossary/Evolution",
+    "usedFor": [
+     "evolution as change over time from genomic variation; better-suited individuals leave more offspring"
+    ]
+   },
+   {
+    "id": "ncbi-genetic-codes",
+    "title": "The Genetic Codes",
+    "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+    "usedFor": [
+     "the Standard Code (transl_table=1) and the Vertebrate Mitochondrial Code (transl_table=2): codons, stops and initiation codons"
+    ]
+   },
+   {
+    "id": "nps-radiometric-age-dating",
+    "title": "Radiometric Age Dating",
+    "url": "https://www.nps.gov/subjects/geology/radiometric-age-dating.htm",
+    "usedFor": [
+     "half-life = time for one-half of the original radioactive isotope to decay; decay occurs at a fixed rate",
+     "U-238→Pb-206 (4.5 billion yr) and U-235→Pb-207 (704 million yr) in zircon; K-40→Ar-40 (1.25 billion yr) in whole crushed volcanic rock incl. lava flows and ash; C-14→N-14 (5,730 yr) in previously living things, effective range 100–50,000 years"
+    ]
+   },
+   {
+    "id": "nps-old-dog-in-the-sand-2022",
+    "title": "The Curious Case of the Old Dog in the Sand",
+    "url": "https://www.nps.gov/articles/000/the-curious-case-of-the-old-dog-in-the-sand.htm",
+    "usedFor": [
+     "fossils are often in rock types that cannot be dated directly; radiocarbon unusable because fossilisation replaces organic matter and C-14 is gone after 50,000 years",
+     "volcanic ash dated by argon-40/argon-39; fossils dated as younger (above) or older (below) a dated ash bed; canid jaw between bed G ash (3.84 million yr) and bed F (at least 3.9 million yr)"
+    ]
+   },
+   {
+    "id": "kimball-evolution-adaptation",
+    "title": "Biology (Kimball): 18.1: Evolution and Adaptation",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.01%3A_Evolution_and_Adaptation",
+    "usedFor": [
+     "Grants’ Daphne Major study (from 1973): 1976–77 drought, Geospiza fortis fell from 1400 to 200; survivors had larger beaks; offspring beak depth up 4–5%",
+     "peppered moth: black form found near Manchester in 1849 reached 90% of the population there within a century"
+    ]
+   },
+   {
+    "id": "usgs-gip-fossil-succession",
+    "title": "Fossils, Rocks, and Time: Fossil Succession",
+    "url": "https://pubs.usgs.gov/gip/fossils/succession.html",
+    "usedFor": [
+     "Law of Fossil Succession: kinds of fossils change through time, so the same kinds of fossils in different places mean rocks of the same age; index fossils; a missing part of the rock record recognised from missing species (Eocene, Virginia vs South Carolina); biostratigraphy"
+    ]
+   },
+   {
+    "id": "kimball-speciation",
+    "title": "Biology (Kimball): 18.2: Speciation",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.02%3A_Speciation",
+    "usedFor": [
+     "Ernst Mayr’s species definition (interbreeding populations); horse × donkey gives a sterile mule",
+     "allopatric speciation: geographic isolation lets selection or drift produce distinct gene pools; Darwin’s finches (13, perhaps 17, species from one ancestor)",
+     "reunion test: subspecies that meet again and fail to interbreed have become species",
+     "prezygotic isolating mechanisms (mate choice, habitat, flowering time, structure) and postzygotic ones (hybrid inviability or sterility)",
+     "hybridization followed by chromosome doubling (polyploidy) a frequent mechanism of speciation in angiosperms",
+     "adaptive radiation = formation of diverse species from one ancestral species",
+     "sympatric speciation (some biologists doubt it occurs); three-spined sticklebacks; clines and ring species (parapatric speciation)"
+    ]
+   },
+   {
+    "id": "kimball-bp-recapitulation",
+    "title": "Recapitulation",
+    "url": "https://www.biology-pages.info/R/Recapitulation.html",
+    "usedFor": [
+     "vertebrate embryos at the pharyngula stage share a notochord, dorsal nerve cord, tail and paired branchial grooves; the more distantly related two vertebrates are, the shorter they share similar embryonic stages"
+    ]
+   },
+   {
+    "id": "nhgri-comparative-genomics",
+    "title": "Comparative Genomics Fact Sheet",
+    "url": "https://www.genome.gov/about-genomics/fact-sheets/Comparative-Genomics-Fact-Sheet",
+    "usedFor": [
+     "comparing genomes of species shows genes shared or related among species; about 60 percent of genes are conserved between fruit flies and humans; a tool for studying evolution"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "evidence-for-evolution#4",
+    "field": "foundational.body",
+    "text": "The same set of bones shapes a human arm and a whale flipper.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Fossils record change over millions of years.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable reputable page found on homologous arm and flipper bones"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "fermentation",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "berg-biochemistry-2019",
+    "title": "Biochemistry",
+    "url": "https://www.macmillanlearning.com/college/us/product/Biochemistry/p/1319114679",
+    "usedFor": [
+     "net equations of photosynthesis, respiration, fermentation, ATP hydrolysis"
+    ]
+   },
+   {
+    "id": "kimball-bio-glycolysis",
+    "title": "Glycolysis (Biology, Kimball §4.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.04%3A_Glycolysis",
+    "usedFor": [
+     "glucose → 2 pyruvic acid + 2 NADH, 2 ATP captured; in eukaryotes glycolysis is in the cytosol",
+     "W5: alcoholic and lactic fermentation (pyruvic acid reduced by NADH); some 95% of glucose free energy remains in ethanol; lactic acid can lower blood pH; respiration traps approximately 40% of glucose energy in ATP"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "fermentation#40",
+    "field": "misconceptions.correction",
+    "text": "Fermentation has no electron transport chain; anaerobic respiration does, with a non-oxygen final acceptor.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "Cited pages do not say this (glycolysis page covers only pyruvic acid to lactic acid/ethanol; Berg page is a publisher blurb)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "genetic-drift",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-genetic-drift",
+    "title": "Talking Glossary: Genetic Drift",
+    "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+    "usedFor": [
+     "random fluctuations in allele frequency; strongest in small, isolated populations; can eliminate or fix alleles"
+    ]
+   },
+   {
+    "id": "kimball-hardy-weinberg",
+    "title": "Biology (Kimball): 18.6: The Hardy-Weinberg Equilibrium",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.06%3A_The_Hardy-Weinberg_Equilibrium",
+    "usedFor": [
+     "p + q = 1 and (p+q)² = p² + 2pq + q²; p², q² homozygote and 2pq heterozygote fractions; gene pool = all genes in a population",
+     "hamster example: 80% B / 20% b gametes give 64% BB, 32% Bb, 4% bb, and the next generation’s gametes are again 80% / 20%",
+     "Hardy-Weinberg law: in a randomly breeding population, gene and genotype frequencies stay constant if conditions are met; recessive alleles are not lost however rare",
+     "law named for the two men who first saw the significance of the binomial expansion to population genetics; a population in HW equilibrium shows no change",
+     "the law fails under five conditions: mutation, gene flow, genetic drift, nonrandom mating, natural selection",
+     "W5: by itself, mutation of one allele to another probably plays only a minor role (rates too low); gene flow can introduce new genes or alter frequencies; 1–3% of human genes acquired by introgression from Neanderthals; inbreeding predisposes to homozygosity"
+    ]
+   },
+   {
+    "id": "mun-carr-bottleneck",
+    "title": "The effect of a Genetic Bottleneck on genetic variability",
+    "url": "https://www.mun.ca/biology/scarr/NS_02-03.html",
+    "usedFor": [
+     "drift occurs in all finite populations and is most noticeable in the smallest; a bottleneck sharply cuts N, changing allele variety and proportions by chance",
+     "founder effect: a new population started by a small random sample; both can cause continuing loss of rarer alleles"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "genetic-drift#9",
+    "field": "advanced.body",
+    "text": "In the idealised Wright–Fisher model, each generation’s 2N gene copies are a random binomial sample of the last.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable page found on the Wright-Fisher model (robots/403 on candidates)"
+    }
+   },
+   {
+    "sid": "genetic-drift#10",
+    "field": "advanced.body",
+    "text": "Expected heterozygosity then decays as Hₜ = H₀(1 − 1/(2N))ᵗ, and a neutral allele eventually fixes with probability equal to its current frequency.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "In the idealised Wright–Fisher model, each generation’s 2N gene copies are a random binomial sample of the last.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Heterozygosity decay and fixation probability not on any readable page found"
+    }
+   },
+   {
+    "sid": "genetic-drift#11",
+    "field": "advanced.body",
+    "text": "Real populations are summarised by an effective size Nₑ that is usually smaller than the census size.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Expected heterozygosity then decays as Hₜ = H₀(1 − 1/(2N))ᵗ, and a neutral allele eventually fixes with probability equal to its current frequency.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Effective population size not on any readable page found"
+    }
+   },
+   {
+    "sid": "genetic-drift#12",
+    "field": "equations.expr",
+    "text": "Loss of heterozygosity under drift (Wright–Fisher): Hₜ = H₀ · (1 − 1/(2N))ᵗ",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Equation not on any readable page found"
+    }
+   },
+   {
+    "sid": "genetic-drift#13",
+    "field": "equations.validity",
+    "text": "Idealised: constant N, non-overlapping generations, random mating, no selection, mutation or migration.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Validity of a dropped equation"
+    }
+   },
+   {
+    "sid": "genetic-drift#14",
+    "field": "equations.variable",
+    "text": "Hₜ = expected heterozygosity after t generations",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Variable of a dropped equation"
+    }
+   },
+   {
+    "sid": "genetic-drift#15",
+    "field": "equations.variable",
+    "text": "H₀ = initial heterozygosity",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Hₜ = expected heterozygosity after t generations",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Variable of a dropped equation"
+    }
+   },
+   {
+    "sid": "genetic-drift#16",
+    "field": "equations.variable",
+    "text": "N = effective number of diploid individuals",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "H₀ = initial heterozygosity",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Variable of a dropped equation"
+    }
+   },
+   {
+    "sid": "genetic-drift#17",
+    "field": "equations.variable",
+    "text": "t = number of generations",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "N = effective number of diploid individuals",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Variable of a dropped equation"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "greenhouse-effect",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "psu-meteo469",
+    "title": "METEO 469: From Meteorology to Mitigation",
+    "url": "https://www.e-education.psu.edu/meteo469/node/146",
+    "usedFor": [
+     "ΔF = 5.35 ln(C/C₀); “just under 4 W m-2” for doubling"
+    ]
+   },
+   {
+    "id": "nasa-earth-energy-budget",
+    "title": "Climate and Earth’s Energy Budget",
+    "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+    "usedFor": [
+     "total solar irradiance about 1,360 W/m²; planet-averaged sunlight one-fourth of it, about 340 W/m²; about 29 % reflected, 23 % absorbed in the atmosphere, 48 % at the surface; about 240 W/m² absorbed"
+    ]
+   },
+   {
+    "id": "noaa-aggi",
+    "title": "The NOAA Annual Greenhouse Gas Index",
+    "url": "https://gml.noaa.gov/aggi/aggi.html",
+    "usedFor": [
+     "2025 forcing by gas; AGGI 1.56; concentrations; forcing formulas (Table 1)"
+    ]
+   },
+   {
+    "id": "psu-meteo300-climate-radiation",
+    "title": "7.2 Atmospheric Radiation and Earth’s Climate",
+    "url": "https://courses.ems.psu.edu/meteo300/node/647",
+    "usedFor": [
+     "radiative equilibrium πR²F(1 − a) = 4πR²σT⁴; T_top = ((F/4)(1 − a)/σ)^(1/4) = 255 K with F = 1361 W m⁻², a = 0.294, σ = 5.67×10⁻⁸; mean surface 288 K; no-atmosphere model 255 K; two-layer infrared-opaque model with IR multiplier 3 gives 336 K; flat model with energy moving only vertically; real atmosphere between because of absorbing bands and windows; downward emission by the troposphere is the greenhouse effect, poorly named because a greenhouse suppresses convection; Kiehl and Trenberth (1997): 81 % gases, 19 % clouds; of gases water vapour 60 %, CO₂ 26 %, O₃/N₂O/CH₄ 14 %; greenhouse warming 33 °C; water-vapour lifetime about 8 days; CO₂ as “control knob” via water-vapour feedback; Kiehl and Trenberth (1997): 81% of the greenhouse effect from gases, 19% from clouds; of the gases 60% water vapour, 26% CO₂, 14% ozone, nitrous oxide and methane; water vapour lifetime about 8 days; Clausius–Clapeyron water-vapour feedback"
+    ]
+   },
+   {
+    "id": "psu-meteo300-remote-sensing",
+    "title": "7.4 Applications to Remote Sensing",
+    "url": "https://courses.ems.psu.edu/meteo300/node/648",
+    "usedFor": [
+     "GOES channels: visible 0.55–0.75 μm reflected sunlight; infrared window 10.2–11.2 μm where the cloud-free atmosphere is transparent, colder (higher) cloud tops appear brighter; water-vapour band 6.5–7.0 μm emission from the top of the highest moist layer, at least a kilometre above the surface"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "greenhouse-effect#21",
+    "field": "analogy.limits",
+    "text": "Real greenhouses (glass houses) also warm mainly by blocking convection, so the name is itself an imperfect analogy.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "real-greenhouse mechanism is on no cited page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "jet-stream",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "noaa-jetstream-jet-stream",
+    "title": "The Jet Stream (JetStream online school)",
+    "url": "https://www.noaa.gov/jetstream/global/jet-stream",
+    "usedFor": [
+     "narrow bands of strong upper-level westerlies; typically about 30,000 ft (9,100 m); polar jet 50–60°, subtropical jet near 30°; strongest in winter; follow the Sun seasonally"
+    ]
+   },
+   {
+    "id": "nws-zhu-winds",
+    "title": "Prevailing Winds / Flight Environment",
+    "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/winds/Wx_Terms/Flight_Environment.htm",
+    "usedFor": [
+     "geostrophic balance, the three circulation cells, jet streams, friction"
+    ]
+   },
+   {
+    "id": "psu-meteo300-thermal-wind",
+    "title": "10.11 Why are midlatitude winds mostly westerly (i.e., eastward)?",
+    "url": "https://courses.ems.psu.edu/meteo300/node/787",
+    "usedFor": [
+     "warmer tropics: pressure falls off less with altitude, so pressure on a height surface is greater in the tropics, driving poleward flow that veers to the right in the Northern Hemisphere (section titled “Why are midlatitude winds mostly westerly”); thermal wind is not really a wind but the difference in geostrophic winds at two levels; thermal wind equations ∂u_g/∂ln p = (R/f)(∂T/∂y)_p, ∂v_g/∂ln p = −(R/f)(∂T/∂x)_p from geostrophic balance, hydrostatic equation and ideal gas law; valid where geostrophic and hydrostatic approximations hold (large-scale flow in the free atmosphere); temperature measurements alone give the change of wind with height; cold air on the left in the Northern Hemisphere, warm air on the left in the Southern; backing = cold advection, veering = warm advection"
+    ]
+   },
+   {
+    "id": "psu-meteo300-lesson10",
+    "title": "Lesson 10: Dynamics",
+    "url": "https://courses.ems.psu.edu/meteo300/book/export/html/696",
+    "usedFor": [
+     "Pressure-gradient force per unit mass -(1/rho) grad p",
+     "Horizontal Coriolis force magnitude 2 Omega V sin(phi), 90 degrees right of velocity in NH; Coriolis parameter f = 2 Omega sin(phi)",
+     "Geostrophic balance from scale analysis; Rossby number; inertial balance radius"
+    ]
+   },
+   {
+    "id": "psu-meteo300-lesson2",
+    "title": "Lesson 2: Thermodynamics",
+    "url": "https://courses.ems.psu.edu/meteo300/book/export/html/6",
+    "usedFor": [
+     "Hydrostatic equation dp/dz = -rho g derived from force balance on an air parcel; with ideal gas law pressure falls off exponentially with height (scale height)",
+     "Dry adiabatic lapse rate Gamma_d = g/cp = 9.8 K/km derived from Poisson relation and hydrostatic equation"
+    ]
+   },
+   {
+    "id": "psu-meteo3-upper-air",
+    "title": "Upper-Air Patterns",
+    "url": "https://courses.ems.psu.edu/meteo3/node/2011",
+    "usedFor": [
+     "jet stream as narrow west-to-east channel of fast winds in the upper troposphere; waves give divergence and convergence aloft; meridional patterns favour stronger mid-latitude cyclones, zonal patterns weaker ones"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "jet-stream#22",
+    "field": "openQuestions",
+    "text": "How a warming Arctic affects the waviness of the polar jet is an active research question with conflicting results.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Arctic-warming research question is on no readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "membrane-diffusion-osmosis",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "seer-cell-structure",
+    "title": "SEER Training Modules: Cell Structure",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+    "usedFor": [
+     "plasma membrane as phospholipid bilayer with channel, carrier and receptor proteins; organelles; diffusion works only over short distances"
+    ]
+   },
+   {
+    "id": "fick-1855",
+    "title": "On liquid diffusion",
+    "url": "https://archive.org/details/londonedinburghp10maga",
+    "usedFor": [
+     "the law of diffusion (p. 30) and equation (2), δy/δt = −k δ²y/δx² (p. 31)"
+    ]
+   },
+   {
+    "id": "van-t-hoff-1887",
+    "title": "Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen",
+    "url": "https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1",
+    "usedFor": [
+     "PV = RT holds for the osmotic pressure of dilute solutions (§V, p. 491), with his numbers for R"
+    ]
+   },
+   {
+    "id": "kimball-bio-membrane-transport",
+    "title": "Diffusion, Active Transport and Membrane Channels (Biology, Kimball §3.23)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.23%3A_Diffusion_Active_Transport_and_Membrane_Channels",
+    "usedFor": [
+     "all cells acquire the molecules and ions they need from the extracellular fluid across the plasma membrane",
+     "active transport moves molecules or ions against their concentration gradient, needs a transporter and energy, usually ATP; direct vs indirect active transport",
+     "Na⁺/K⁺ ATPase pumps 3 Na⁺ out for 2 K⁺ in; cytosolic K⁺ up to 20× ECF, ECF Na⁺ up to 10× cytosol; helps make the interior negative; almost one-third of mitochondrial energy in animal cells runs this pump",
+     "symport (Na⁺/glucose transporter in intestine and kidney) and antiport pumps driven by the Na⁺ gradient",
+     "W5: lipid bilayer permeable to water and a few small uncharged molecules (O₂, CO₂) but not to ions or small hydrophilic molecules like glucose; patch clamp with a ~0.5 µm pipette shows channels open and close all-or-none; Neher and Sakmann, Nobel Prize 1991"
+    ]
+   },
+   {
+    "id": "mathbench-umd-diffusion-watching",
+    "title": "Watching diffusion happen",
+    "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page05.htm",
+    "usedFor": [
+     "particles move randomly yet spread from a clump until evenly distributed; once the gradient is gone continual movement gives no net change, so no flux"
+    ]
+   },
+   {
+    "id": "mathbench-umd-fick-first-law",
+    "title": "A familiar equation for Fick's First Law",
+    "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page09.htm",
+    "usedFor": [
+     "Fick's first law J = -D dC/dx: flux proportional to the concentration gradient with diffusion coefficient D; minus sign because diffusion goes down the gradient",
+     "flux J has units mol m-2 s-1; concentration C = n/V"
+    ]
+   },
+   {
+    "id": "mathbench-umd-diffusion-summary",
+    "title": "General Transport Equations (Summary)",
+    "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page15.htm",
+    "usedFor": [
+     "net diffusion is more particles moving from high to low concentration than the reverse; D has units of m2 s-1 or cm2 s-1"
+    ]
+   },
+   {
+    "id": "uw-chem452-osmotic-pressure",
+    "title": "5. Ideal Solutions and Colligative Properties",
+    "url": "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/ideal_solutions_and_colligative_properties.html",
+    "usedFor": [
+     "osmosis is solvent movement across a semipermeable membrane from low to high solute concentration; osmotic pressure is the pressure that stops net solvent influx",
+     "derives Π = C_B R T assuming an ideal dilute solution and a membrane permeable to solvent but not solute; worked example in Pa with R = 8.31 J/(K mol)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "membrane-diffusion-osmosis#15",
+    "field": "equations.validity",
+    "text": "Dilute solutions, no bulk flow; for a membrane, replace D·dc/dx by permeability × concentration difference.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable page states Fick's-law validity limits or the membrane permeability form"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "mitosis",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-mitosis",
+    "title": "Talking Glossary: Mitosis",
+    "url": "https://www.genome.gov/genetics-glossary/Mitosis",
+    "usedFor": [
+     "mitosis replicates and segregates chromosomes into two identical nuclei, generally followed by division into two daughter cells with identical genomes"
+    ]
+   },
+   {
+    "id": "nhgri-gg-cell-cycle",
+    "title": "Talking Glossary: Cell Cycle",
+    "url": "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+    "usedFor": [
+     "cell cycle: interphase (G1, S, G2) then mitosis (M)"
+    ]
+   },
+   {
+    "id": "kimball-bp-mitosis",
+    "title": "Mitosis",
+    "url": "https://www.biology-pages.info/M/Mitosis.html",
+    "usedFor": [
+     "chromosomes duplicated in S phase as sister chromatids held by cohesin; prophase, prometaphase (envelope breaks down, kinetochores attach), metaphase plate, anaphase (cohesin breakdown), telophase",
+     "cytokinesis: actin-myosin belt pinches animal cells in two; plant cells build a cell plate from vesicles, then a new wall"
+    ]
+   },
+   {
+    "id": "umd-bsci223-prokaryotic-vs-eukaryotic",
+    "title": "Comparison Between Prokaryotic and Eukaryotic Cells",
+    "url": "https://science.umd.edu/classroom/bsci424/BSCI223WebSiteFiles/ProkaryoticvsEukaryotic.htm",
+    "usedFor": [
+     "table: prokaryotes typically 0.2-2.0 µm across, eukaryotes 10-100 µm; prokaryotes have a nucleoid, no membrane-enclosed organelles",
+     "prokaryotes: capsule or slime layer, usually a cell wall, 70S ribosomes, single circular chromosome, binary fission; eukaryotes: 80S ribosomes, multiple linear chromosomes with histones, mitosis"
+    ]
+   },
+   {
+    "id": "nickle-barrette-ng-dna-content",
+    "title": "The Cell Cycle and Changes in DNA Content (Online Open Genetics §2.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Genetics/Online_Open_Genetics_(Nickle_and_Barrette-Ng)/02%3A_Chromosomes_Mitosis_and_Meiosis/2.04%3A_The_Cell_Cycle_and_Changes_in_DNA_Content",
+    "usedFor": [
+     "c/n counting: S doubles DNA to 4c while chromosome number stays 2n (sister chromatids counted as one chromosome); mitotic daughters 2c, 2n; gametes 1c, 1n"
+    ]
+   },
+   {
+    "id": "nih-stem-cell-basics",
+    "title": "Stem Cell Basics",
+    "url": "https://stemcells.nih.gov/info/basics/stc-basics",
+    "usedFor": [
+     "self-renewal and differentiation; potency; embryonic vs adult stem cells; induced pluripotent stem cells"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mitosis#14",
+    "field": "advanced.body",
+    "text": "Errors give aneuploid daughter cells.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Correct segregation depends on bi-orientation: the spindle (M) checkpoint holds anaphase until each sister pair is attached to opposite poles.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "No readable page links mitotic errors to aneuploid daughter cells"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "natural-selection",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-evolution",
+    "title": "Talking Glossary: Evolution",
+    "url": "https://www.genome.gov/genetics-glossary/Evolution",
+    "usedFor": [
+     "evolution as change over time from genomic variation; better-suited individuals leave more offspring"
+    ]
+   },
+   {
+    "id": "kimball-evolution-adaptation",
+    "title": "Biology (Kimball): 18.1: Evolution and Adaptation",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.01%3A_Evolution_and_Adaptation",
+    "usedFor": [
+     "Grants’ Daphne Major study (from 1973): 1976–77 drought, Geospiza fortis fell from 1400 to 200; survivors had larger beaks; offspring beak depth up 4–5%",
+     "peppered moth: black form found near Manchester in 1849 reached 90% of the population there within a century"
+    ]
+   },
+   {
+    "id": "kimball-hardy-weinberg",
+    "title": "Biology (Kimball): 18.6: The Hardy-Weinberg Equilibrium",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.06%3A_The_Hardy-Weinberg_Equilibrium",
+    "usedFor": [
+     "p + q = 1 and (p+q)² = p² + 2pq + q²; p², q² homozygote and 2pq heterozygote fractions; gene pool = all genes in a population",
+     "hamster example: 80% B / 20% b gametes give 64% BB, 32% Bb, 4% bb, and the next generation’s gametes are again 80% / 20%",
+     "Hardy-Weinberg law: in a randomly breeding population, gene and genotype frequencies stay constant if conditions are met; recessive alleles are not lost however rare",
+     "law named for the two men who first saw the significance of the binomial expansion to population genetics; a population in HW equilibrium shows no change",
+     "the law fails under five conditions: mutation, gene flow, genetic drift, nonrandom mating, natural selection",
+     "W5: by itself, mutation of one allele to another probably plays only a minor role (rates too low); gene flow can introduce new genes or alter frequencies; 1–3% of human genes acquired by introgression from Neanderthals; inbreeding predisposes to homozygosity"
+    ]
+   },
+   {
+    "id": "kimball-bp-antibiotics",
+    "title": "Antibiotics",
+    "url": "https://www.biology-pages.info/A/Antibiotics.html",
+    "usedFor": [
+     "bacteria acquire resistance to antibiotics, e.g. Shigella ampicillin resistance rose from 32% to 67% in 1985-1995; finishing prescribed doses minimises the chance to select for resistance"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "natural-selection#11",
+    "field": "advanced.body",
+    "text": "A rare recessive advantageous allele spreads slowly at first because it is mostly hidden in heterozygotes.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "One-locus viability selection: with relative fitnesses w_AA, w_Aa, w_aa and random mating, the next-generation allele frequency is p′ = (p²w_AA + pq·w_Aa)/w̄, where w̄ = p²w_AA + 2pq·w_Aa + q²w_aa.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Slow initial spread of rare recessive advantageous alleles not on readable pages"
+    }
+   },
+   {
+    "sid": "natural-selection#26",
+    "field": "misconceptions.correction",
+    "text": "In science a theory is a well-tested body of explanation supported by many lines of evidence.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Evolution is not goal-directed; selection sorts variation that already exists.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Meaning of 'theory' not on any readable cited page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "thermal-wind",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "psu-meteo300-thermal-wind",
+    "title": "10.11 Why are midlatitude winds mostly westerly (i.e., eastward)?",
+    "url": "https://courses.ems.psu.edu/meteo300/node/787",
+    "usedFor": [
+     "warmer tropics: pressure falls off less with altitude, so pressure on a height surface is greater in the tropics, driving poleward flow that veers to the right in the Northern Hemisphere (section titled “Why are midlatitude winds mostly westerly”); thermal wind is not really a wind but the difference in geostrophic winds at two levels; thermal wind equations ∂u_g/∂ln p = (R/f)(∂T/∂y)_p, ∂v_g/∂ln p = −(R/f)(∂T/∂x)_p from geostrophic balance, hydrostatic equation and ideal gas law; valid where geostrophic and hydrostatic approximations hold (large-scale flow in the free atmosphere); temperature measurements alone give the change of wind with height; cold air on the left in the Northern Hemisphere, warm air on the left in the Southern; backing = cold advection, veering = warm advection"
+    ]
+   },
+   {
+    "id": "nws-glossary-thermal-wind",
+    "title": "Glossary: Thermal Wind",
+    "url": "https://forecast.weather.gov/glossary.php?word=THERMAL+WIND",
+    "usedFor": [
+     "thermal wind as a theoretical wind blowing parallel to thickness lines; closer thickness lines, stronger thermal wind; cold air on the left facing downstream; found by subtracting the geostrophic winds at two levels"
+    ]
+   },
+   {
+    "id": "noaa-jetstream-constant-pressure",
+    "title": "Constant Pressure vs. Constant Elevation (JetStream online school)",
+    "url": "https://www.noaa.gov/jetstream/upper-air-charts/verses",
+    "usedFor": [
+     "colder air is denser, so the altitude of any particular pressure is lower when the air is colder; the greatest gradient in heights of a pressure level lies between the colder, denser air and the warmer, less dense air"
+    ]
+   },
+   {
+    "id": "noaa-jetstream-jet-stream",
+    "title": "The Jet Stream (JetStream online school)",
+    "url": "https://www.noaa.gov/jetstream/global/jet-stream",
+    "usedFor": [
+     "narrow bands of strong upper-level westerlies; typically about 30,000 ft (9,100 m); polar jet 50–60°, subtropical jet near 30°; strongest in winter; follow the Sun seasonally"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "thermal-wind#17",
+    "field": "equations.variable",
+    "text": "R = gas constant for air in the ideal gas law [J kg⁻¹ K⁻¹]",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "R is used on the page but not defined there"
+    }
+   },
+   {
+    "sid": "thermal-wind#18",
+    "field": "equations.variable",
+    "text": "f = Coriolis parameter [s⁻¹]",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "f is used on the page but not named or defined there"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "tropical-cyclones",
+  "file": "src/shared/knowledge/concepts/atmosphere.ts",
+  "sources": [
+   {
+    "id": "noaa-nos-hurricane-typhoon",
+    "title": "What is the difference between a hurricane and a typhoon?",
+    "url": "https://oceanservice.noaa.gov/facts/cyclone.html",
+    "usedFor": [
+     "hurricane, typhoon and tropical cyclone differ only by location; named at maximum sustained winds of 74 mph or higher"
+    ]
+   },
+   {
+    "id": "nasa-eo-hurricanes",
+    "title": "Hurricanes: The Greatest Storms on Earth",
+    "url": "https://science.nasa.gov/earth/natural-disasters/hurricanes-typhoons/hurricanes-the-greatest-storms-on-earth/",
+    "usedFor": [
+     "formation conditions, rain bands, weakening"
+    ]
+   },
+   {
+    "id": "nhc-glossary",
+    "title": "NHC Glossary",
+    "url": "https://www.nhc.noaa.gov/aboutgloss.shtml",
+    "usedFor": [
+     "tropical cyclone definitions, stages, eye, eyewall, storm surge, extratropical transition"
+    ]
+   },
+   {
+    "id": "nhc-sshws",
+    "title": "Saffir-Simpson Hurricane Wind Scale",
+    "url": "https://www.nhc.noaa.gov/aboutsshws.php",
+    "usedFor": [
+     "category wind ranges"
+    ]
+   },
+   {
+    "id": "psu-meteo3",
+    "title": "METEO 3: Introductory Meteorology",
+    "url": "https://courses.ems.psu.edu/meteo3/node/2056",
+    "usedFor": [
+     "tropical-cyclone ingredients; the mid-latitude cyclone life cycle"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "tropical-cyclones#23",
+    "field": "openQuestions",
+    "text": "How the frequency of tropical cyclones will change with continued warming is less certain than projected increases in their rainfall; research is ongoing.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "projected change in tropical-cyclone frequency is on no cited page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "volcanoes",
+  "file": "src/shared/knowledge/concepts/earth.ts",
+  "sources": [
+   {
+    "id": "usgs-about-volcanoes",
+    "title": "About Volcanoes",
+    "url": "https://www.usgs.gov/programs/VHP/about-volcanoes",
+    "usedFor": [
+     "volcanoes as vents for lava, tephra and steam; magma buoyancy and gas pressure; Ring of Fire; Hawaii and Yellowstone hot spots; effusive vs explosive",
+     "W5 (re-fetched by the orchestrator): about 1,350 potentially active volcanoes worldwide, not counting those under the oceans"
+    ]
+   },
+   {
+    "id": "psu-geosc10-hot-spot-volcanoes",
+    "title": "GEOSC 10 — Hot Spot Volcanoes",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2047",
+    "usedFor": [
+     "volcanoes at spreading ridges, subduction zones and hot spots; big hot spots rise from near the base of the mantle; plume head gives flood basalts, then a long-lived stem; continental hot spots pick up silica (Yellowstone); Hawaiian chain and Loihi; viscosity set by polymerisation of silica tetrahedra, reduced by heat, Fe and Mg, and volatiles; volatiles stay dissolved only under pressure; silica-rich melts usually volatile-rich; degassed viscous lava forms domes that can plug the vent; foam fragments into glass shards (ash); shield volcanoes vs andesitic stratovolcanoes; volcano type depends on many factors, composition and volatile content probably the most important"
+    ]
+   },
+   {
+    "id": "psu-geosc10-predicting-eruptions",
+    "title": "GEOSC 10 — Predicting Eruptions",
+    "url": "https://courses.ems.psu.edu/geosc10/node/2045",
+    "usedFor": [
+     "pre-eruption signals: ground swelling, earthquakes and harmonic tremor, small eruptions, rising then ceasing gas emissions; monitoring by seismographs, repeat surveys of laser reflectors, satellite deformation, gas sampling; Pinatubo 1991 predicted with timely evacuation; eruptions ten times as big as Mt. St. Helens perhaps five times as rare; dating of past deposits gives recurrence intervals"
+    ]
+   },
+   {
+    "id": "nps-igneous-rocks",
+    "title": "Igneous Rocks",
+    "url": "https://www.nps.gov/subjects/geology/igneous.htm",
+    "usedFor": [
+     "composition expressed as weight % silica, about 45 to 78; mafic 45–52, intermediate 52–66, silicic > 66 wt% SiO2; low-silica rocks richer in Fe and Mg, high-silica richer in Na and K; mafic magmas high melting temperature (about 1200 °C) and low viscosity, silicic about 700–900 °C and high viscosity; quartz cannot form in mafic magmas; plutonic rocks classified by proportions of quartz, alkali feldspar and plagioclase (IUGS); volcanic rocks classified by chemical composition from analytical techniques because minerals cannot always be used; phenocrysts usually grew in the magma chamber before eruption; porphyritic texture"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "volcanoes#30",
+    "field": "analogy.limits",
+    "text": "Magma is far hotter and can be thousands of times more viscous than a drink, and melting deep underground has no counterpart in the bottle.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "'thousands of times more viscous' and the temperature comparison are not on any cited page"
+    }
+   },
+   {
+    "sid": "volcanoes#32",
+    "field": "misconceptions.correction",
+    "text": "Magma forms locally where rock partially melts; the mantle is mostly solid.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "local partial melting and solid mantle are not stated on the cited pages"
+    }
+   }
+  ]
+ }
+]

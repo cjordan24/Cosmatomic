@@ -1,0 +1,949 @@
+{
+ "group": "W10-C",
+ "pages": [
+  {
+   "url": "https://courses.ems.psu.edu/meteo469/node/137",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://darwin.eeb.uconn.edu/eeb348-notes/drift.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.utmb.edu/pedi_ed/NUTRITION/05-02_learn_more.asp",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.tepapa.govt.nz/about/touring-exhibitions/whales-tohora/whale-lab/movement",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.usgs.gov/faqs/can-ground-open-during-earthquake",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://volcano.uri.edu/lava/MagmaProperties/viscosity.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.earthobservatory.sg/faq-on-earth-sciences/earth%E2%80%99s-mantle-made-liquid-magma",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://science.nasa.gov/earth/climate-change/a-force-of-nature-hurricanes-in-a-changing-climate/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://nsidc.org/learn/ask-scientist/declining-sea-ice-changing-atmosphere",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://personal.ems.psu.edu/~fraser/Bad/BadGreenhouse.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/science-at-multiple-levels/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.biology-pages.info/C/CellCycle.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4292153/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://microbescholar.mimg.ucla.edu/the-microbe/fermentation",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://scienceinschool.web.cern.ch/article/2019/which-laundry-enzymes-work-best",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4109856/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227199/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.saps.org.uk/growth-hub/misconceptions-in-biology/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://employees.csbsju.edu/hjakubowski/classes/ch331/transkinetics/oldiffusioneq.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1456198/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://spark.ucar.edu/earth-system/planetary-energy-balance-temperature-calculate",
+   "status": "read",
+   "note": "equations only in images; not cited"
+  },
+  {
+   "url": "https://www.e-education.psu.edu/meteo469/node/137",
+   "status": "failed",
+   "note": "timeout; read courses.ems.psu.edu copy instead"
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=EQUIVALENT+POTENTIAL+TEMPERATURE",
+   "status": "read",
+   "note": "defines theta-e in words only; no equation"
+  },
+  {
+   "url": "https://www.faculty.luther.edu/~bernatzr/Courses/Sci123/Chapter02/equivalentTemp.html",
+   "status": "read",
+   "note": "equivalent temperature only, not theta-e"
+  },
+  {
+   "url": "https://cran.r-project.org/web/packages/evolved/vignettes/popgen_drift.html",
+   "status": "read",
+   "note": "no H_t formula; not cited"
+  },
+  {
+   "url": "https://dgkinglab.siu.edu/304/drift.htm",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531494/",
+   "status": "failed",
+   "note": "reCAPTCHA page"
+  },
+  {
+   "url": "https://www.amnh.org/exhibitions/darwin/evolution-today/how-do-we-know-living-things-are-related/homologies",
+   "status": "failed",
+   "note": "403"
+  },
+  {
+   "url": "https://www.amnh.org/explore/news-blogs/on-exhibit-posts/sperm-whales-amazing-adaptations",
+   "status": "failed",
+   "note": "403"
+  },
+  {
+   "url": "https://evolution.berkeley.edu/evolibrary/article/0_0_0/lines_05",
+   "status": "failed",
+   "note": "robots"
+  },
+  {
+   "url": "https://www.monash.edu/student-academic-success/biology/relatedness-of-species/structural-morphology",
+   "status": "failed",
+   "note": "robots 403"
+  },
+  {
+   "url": "https://ucmp.berkeley.edu/glossary/gloss3/homology.html",
+   "status": "failed",
+   "note": "robots"
+  },
+  {
+   "url": "https://www.mun.ca/biology/scarr/Homology_of_forelimbs.htm",
+   "status": "read",
+   "note": "animals named only in image; not cited"
+  },
+  {
+   "url": "https://blogs.ucl.ac.uk/museums/2018/07/20/specimen-of-the-week-352-the-dolphin-fin",
+   "status": "read",
+   "note": "dolphin fin homologous to human arm; blog, not cited"
+  },
+  {
+   "url": "https://opentextbc.ca/geology/chapter/3-2-magma-and-magma-formation/",
+   "status": "failed",
+   "note": "403"
+  },
+  {
+   "url": "https://opentextbc.ca/physicalgeology2ed/chapter/3-2-magma-and-magma-formation/",
+   "status": "failed",
+   "note": "403"
+  },
+  {
+   "url": "https://www.science.smith.edu/~jbrady/petrology/igrocks-topics/where-why/where-page04.php",
+   "status": "failed",
+   "note": "CAPTCHA page"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+   "status": "read",
+   "note": "mantle 'semi-solid'; not cited"
+  },
+  {
+   "url": "https://www.gfdl.noaa.gov/global-warming-and-hurricanes/",
+   "status": "failed",
+   "note": "TLS protocol error"
+  },
+  {
+   "url": "https://www.hko.gov.hk/en/climate_change/proj_global_tc.htm",
+   "status": "read",
+   "note": "rainfall/intensity only, no frequency; not cited"
+  },
+  {
+   "url": "https://nationalacademies.org/evolution/science-and-religion",
+   "status": "failed",
+   "note": "robots 403"
+  },
+  {
+   "url": "https://www.biology-pages.info/A/Aneuploidy.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Aneuploidy",
+   "status": "read",
+   "note": "defines aneuploidy only; not cited"
+  },
+  {
+   "url": "https://www.cancer.gov/about-cancer/causes-prevention/genetics",
+   "status": "read",
+   "note": "unique mutation combinations; nothing on checkpoint escape"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7714512/",
+   "status": "read",
+   "note": "G2/M flow method; not cited"
+  },
+  {
+   "url": "https://oercollective.caul.edu.au/threshold-concepts-in-biochemistry/chapter/3-2-metabolism/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://plantfacts.osu.edu/resources/hcs300/respire.htm",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "http://book.bionumbers.org/what-is-the-rate-of-replication-of-dna/",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://darwin.eeb.uconn.edu/eeb348-notes/selection.html",
+   "status": "read",
+   "note": "nothing on rare recessives; not cited"
+  },
+  {
+   "url": "https://tepapa.govt.nz/about/touring-exhibitions/whales-tohora/whale-lab/movement",
+   "status": "failed",
+   "note": "308 redirect; www copy read"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "psu-meteo469-simple-climate-models",
+   "title": "Simple Climate Models | METEO 469: From Meteorology to Mitigation: Understanding Global Warming",
+   "url": "https://courses.ems.psu.edu/meteo469/node/137",
+   "kind": "book",
+   "authors": "Michael E. Mann (Penn State)",
+   "year": "n.d.",
+   "institution": "Penn State College of Earth and Mineral Sciences",
+   "usedFor": [
+    "zero-dimensional energy balance model: Earth treated as a point with no latitude, longitude or altitude; equilibrium gives epsilon sigma T^4 = S(1-alpha)/4; factor 1/4 from sphere area vs cross-section; result 255 K"
+   ]
+  },
+  {
+   "id": "uconn-eeb348-genetic-drift",
+   "title": "Genetic Drift",
+   "url": "https://darwin.eeb.uconn.edu/eeb348-notes/drift.html",
+   "kind": "book",
+   "authors": "Kent E. Holsinger",
+   "year": "n.d.",
+   "institution": "University of Connecticut, EEB 348 notes",
+   "usedFor": [
+    "next generation formed by picking 2N gametes at random: binomial distribution",
+    "heterozygotes are lost over time; probability an allele eventually fixes equals its current frequency",
+    "effective size defined as size of an ideal population with the same drift properties; smaller than actual size when sex ratio departs from 50:50"
+   ]
+  },
+  {
+   "id": "utmb-nutrition-respiratory-quotient",
+   "title": "Nutrition: Foundations for Life (Learn more)",
+   "url": "https://www.utmb.edu/pedi_ed/NUTRITION/05-02_learn_more.asp",
+   "kind": "book",
+   "authors": "University of Texas Medical Branch, Pediatrics education",
+   "year": "n.d.",
+   "institution": "University of Texas Medical Branch",
+   "usedFor": [
+    "indirect calorimetry measures oxygen consumption and CO2 production; respiratory quotient = CO2 production / O2 consumption; RQ about 0.7 fat, 0.85 protein, 1.0 carbohydrate"
+   ]
+  },
+  {
+   "id": "tepapa-whale-movement",
+   "title": "Movement | Te Papa",
+   "url": "https://www.tepapa.govt.nz/about/touring-exhibitions/whales-tohora/whale-lab/movement",
+   "kind": "report",
+   "authors": "Museum of New Zealand Te Papa Tongarewa",
+   "year": "n.d.",
+   "institution": "Te Papa (national museum of New Zealand)",
+   "usedFor": [
+    "X-rays of a whale flipper and a human hand show humans share the same kinds of bones; the flipper has become a rigid paddle while the hand kept mobile joints"
+   ]
+  },
+  {
+   "id": "usgs-faq-ground-open",
+   "title": "Can the ground open up during an earthquake? | U.S. Geological Survey",
+   "url": "https://www.usgs.gov/faqs/can-ground-open-during-earthquake",
+   "kind": "report",
+   "authors": "U.S. Geological Survey",
+   "year": "n.d.",
+   "institution": "USGS",
+   "usedFor": [
+    "shallow crevasses can form in earthquake-induced landslides, lateral spreads and other ground failures, but faults do not open up; friction locks the blocks"
+   ]
+  },
+  {
+   "id": "uri-volcano-magma-viscosity",
+   "title": "Volcano @ URI: Viscosities of Common Liquids and Magmas",
+   "url": "https://volcano.uri.edu/lava/MagmaProperties/viscosity.html",
+   "kind": "report",
+   "authors": "University of Rhode Island, Graduate School of Oceanography",
+   "year": "n.d.",
+   "institution": "University of Rhode Island",
+   "usedFor": [
+    "viscosity scale: water 10^-2 poise, ketchup 10^2, basalt and andesite magma 10^3-10^5, rhyolite magma 10^9-10^14 poise"
+   ]
+  },
+  {
+   "id": "eos-faq-mantle-not-liquid",
+   "title": "Is the Earth's mantle made of liquid magma? | Earth Observatory of Singapore, NTU",
+   "url": "https://www.earthobservatory.sg/faq-on-earth-sciences/earth%E2%80%99s-mantle-made-liquid-magma",
+   "kind": "report",
+   "authors": "Earth Observatory of Singapore",
+   "year": "n.d.",
+   "institution": "Nanyang Technological University",
+   "usedFor": [
+    "the mantle is not liquid magma; it is mostly solid rock from the outer core to the crust, but can creep over long times"
+   ]
+  },
+  {
+   "id": "nasa-hurricanes-changing-climate",
+   "title": "A Force of Nature: Hurricanes in a Changing Climate - NASA Science",
+   "url": "https://science.nasa.gov/earth/climate-change/a-force-of-nature-hurricanes-in-a-changing-climate/",
+   "kind": "report",
+   "authors": "NASA",
+   "year": "2022",
+   "institution": "NASA",
+   "usedFor": [
+    "models project more intense hurricane rainfall with warming; global frequency of storms may decrease or remain unchanged while more storms become intense"
+   ]
+  },
+  {
+   "id": "nsidc-ask-sea-ice-weather",
+   "title": "Is Arctic sea ice loss changing the weather? | National Snow and Ice Data Center",
+   "url": "https://nsidc.org/learn/ask-scientist/declining-sea-ice-changing-atmosphere",
+   "kind": "report",
+   "authors": "Michon Scott (NSIDC)",
+   "year": "2023",
+   "institution": "National Snow and Ice Data Center",
+   "usedFor": [
+    "a warmer Arctic could leave the jet stream wavier; some studies found a strong link, others none or a weak one, and climate models disagreed; still an area of active research and debate"
+   ]
+  },
+  {
+   "id": "psu-fraser-bad-greenhouse",
+   "title": "Bad Greenhouse",
+   "url": "https://personal.ems.psu.edu/~fraser/Bad/BadGreenhouse.html",
+   "kind": "report",
+   "authors": "Alistair B. Fraser",
+   "year": "n.d.",
+   "institution": "Penn State Department of Meteorology",
+   "usedFor": [
+    "the name greenhouse effect is a misnomer: a real greenhouse stays warm mainly by suppressing convection, which is not how the atmosphere warms the surface"
+   ]
+  },
+  {
+   "id": "undsci-science-multiple-levels",
+   "title": "Science at multiple levels",
+   "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/science-at-multiple-levels/",
+   "kind": "report",
+   "authors": "Understanding Science, UC Museum of Paleontology",
+   "year": "n.d.",
+   "institution": "University of California, Berkeley",
+   "usedFor": [
+    "in science a theory is a powerful explanation for a broad set of observations; to be accepted it must be strongly supported by many lines of evidence"
+   ]
+  },
+  {
+   "id": "kimball-bp-cell-cycle",
+   "title": "The Cell Cycle",
+   "url": "https://www.biology-pages.info/C/CellCycle.html",
+   "kind": "book",
+   "authors": "John W. Kimball",
+   "year": "n.d.",
+   "institution": "Kimball's Biology Pages",
+   "usedFor": [
+    "failure of the spindle checkpoint (MAD mutations) lets the cell finish mitosis but produce daughter cells with too many or too few chromosomes: aneuploidy"
+   ]
+  },
+  {
+   "id": "poole-gribaldo-2014-eukaryote-origins",
+   "title": "Eukaryotic Origins: How and When Was the Mitochondrion Acquired?",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4292153/",
+   "kind": "journal-article",
+   "authors": "Anthony M. Poole, Simonetta Gribaldo",
+   "year": "2014",
+   "institution": "Cold Spring Harbor Perspectives in Biology (PMC)",
+   "usedFor": [
+    "timing of mitochondrial acquisition, nature of the host and mechanism of acquisition have been subjects of extensive debate in eukaryote origins"
+   ]
+  },
+  {
+   "id": "ucla-microbescholar-fermentation",
+   "title": "Fermentation – Microbe Scholar",
+   "url": "https://microbescholar.mimg.ucla.edu/the-microbe/fermentation",
+   "kind": "report",
+   "authors": "Robert Gunsalus, Imke Schröder",
+   "year": "n.d.",
+   "institution": "UCLA Department of Microbiology, Immunology and Molecular Genetics",
+   "usedFor": [
+    "fermentation makes ATP by substrate-level phosphorylation and operates when electron acceptors for respiration (O2, nitrate, nitrite, TMAO, DMSO) are unavailable"
+   ]
+  },
+  {
+   "id": "sis-laundry-enzymes-2019",
+   "title": "Which laundry enzymes work best? – scienceinschool.org",
+   "url": "https://scienceinschool.web.cern.ch/article/2019/which-laundry-enzymes-work-best",
+   "kind": "journal-article",
+   "authors": "Mariona Lladonosa Soler",
+   "year": "2019",
+   "institution": "Science in School (EIROforum)",
+   "usedFor": [
+    "detergent enzymes break down stains; biological detergent is effective at lower temperatures and in quick washes; proteases, lipases and amylases target protein, fat and starch stains"
+   ]
+  },
+  {
+   "id": "weber-2014-cell-cycle-phases",
+   "title": "Quantifying the Length and Variance of the Eukaryotic Cell Cycle Phases by a Stochastic Model and Dual Nucleoside Pulse Labelling",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4109856/",
+   "kind": "journal-article",
+   "authors": "Tom S. Weber, Irene Jaehnert, Christian Schichor, Michal Or-Guil, Jorge Carneiro",
+   "year": "2014",
+   "institution": "PLoS Computational Biology (PMC)",
+   "usedFor": [
+    "the length of each cell cycle phase varies considerably between kinds of cells and among genetically indistinguishable cells"
+   ]
+  },
+  {
+   "id": "schwab-2011-dna-fiber",
+   "title": "Visualization of DNA Replication in the Vertebrate Model System DT40 using the DNA Fiber Technique",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227199/",
+   "kind": "journal-article",
+   "authors": "Rebekka A. V. Schwab, Wojciech Niedzwiedz",
+   "year": "2011",
+   "institution": "Journal of Visualized Experiments (PMC)",
+   "usedFor": [
+    "DNA fiber technique: nascent DNA pulse-labelled with nucleotide analogues, fibers stretched and labelled tracts measured; fork movement followed directly; average fork speed 0.4 um/min in DT40"
+   ]
+  },
+  {
+   "id": "saps-misconceptions-biology",
+   "title": "Misconceptions in Biology - Science & Plants for Schools",
+   "url": "https://www.saps.org.uk/growth-hub/misconceptions-in-biology/",
+   "kind": "report",
+   "authors": "Science & Plants for Schools (SAPS)",
+   "year": "n.d.",
+   "institution": "SAPS, University of Cambridge",
+   "usedFor": [
+    "all plant cells contain mitochondria for aerobic respiration; cells in green parts also contain chloroplasts and carry out photosynthesis"
+   ]
+  },
+  {
+   "id": "jakubowski-simple-diffusion",
+   "title": "Biochemistry Online: An Approach Based on Chemical Logic (simple diffusion)",
+   "url": "https://employees.csbsju.edu/hjakubowski/classes/ch331/transkinetics/oldiffusioneq.html",
+   "kind": "book",
+   "authors": "Henry Jakubowski",
+   "year": "n.d.",
+   "institution": "College of St. Benedict / St. John's University",
+   "usedFor": [
+    "Fick's first law J = -D dA/dx integrated across a membrane of thickness x gives J = (D/x)[Aout - Ain] = P[Aout - Ain], P the permeability coefficient (cm/s)"
+   ]
+  },
+  {
+   "id": "teshima-przeworski-2006-dominance",
+   "title": "Directional Positive Selection on an Allele of Arbitrary Dominance",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1456198/",
+   "kind": "journal-article",
+   "authors": "Kosuke M. Teshima, Molly Przeworski",
+   "year": "2006",
+   "institution": "Genetics (PMC)",
+   "usedFor": [
+    "a rare beneficial allele is found almost only in heterozygotes; if recessive it is hidden from selection early and takes longer to reach appreciable frequency"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "air-parcel",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "Theta-e equation still on no readable page; stays dropped."
+  },
+  {
+   "slug": "cell-cycle",
+   "add_sources": [
+    "weber-2014-cell-cycle-phases"
+   ],
+   "remove_sources": [],
+   "note": "Weber 2014 (PMC) backs phase-length variation; estimation method dropped."
+  },
+  {
+   "slug": "cell-cycle-control",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "No readable page for the open question; stays dropped."
+  },
+  {
+   "slug": "cell-types-prokaryote-eukaryote",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "No readable page on compartmentalisation vs diffusion; stays dropped."
+  },
+  {
+   "slug": "cellular-respiration",
+   "add_sources": [
+    "utmb-nutrition-respiratory-quotient"
+   ],
+   "remove_sources": [],
+   "note": "UTMB page backs O2/CO2 measurement and respiratory quotient."
+  },
+  {
+   "slug": "dna-replication",
+   "add_sources": [
+    "schwab-2011-dna-fiber"
+   ],
+   "remove_sources": [],
+   "note": "JoVE DNA-fiber protocol (PMC) backs fork-speed labelling; t = L/2v still unsupported."
+  },
+  {
+   "slug": "earth-energy-budget",
+   "add_sources": [
+    "psu-meteo469-simple-climate-models"
+   ],
+   "remove_sources": [],
+   "note": "PSU METEO 469 zero-dimensional EBM page states the balance equation and its point-model assumptions."
+  },
+  {
+   "slug": "earthquakes",
+   "add_sources": [
+    "usgs-faq-ground-open"
+   ],
+   "remove_sources": [],
+   "note": "USGS FAQ backs surface cracks vs faults not opening; pressure claim replaced."
+  },
+  {
+   "slug": "endosymbiotic-theory",
+   "add_sources": [
+    "poole-gribaldo-2014-eukaryote-origins"
+   ],
+   "remove_sources": [],
+   "note": "Poole & Gribaldo 2014 (PMC) states timing and host are debated."
+  },
+  {
+   "slug": "enzyme-function",
+   "add_sources": [
+    "sis-laundry-enzymes-2019"
+   ],
+   "remove_sources": [],
+   "note": "Science in School article backs low-temperature biological detergents."
+  },
+  {
+   "slug": "eukaryotic-organelles",
+   "add_sources": [
+    "saps-misconceptions-biology"
+   ],
+   "remove_sources": [],
+   "note": "SAPS backs plant mitochondria plus chloroplasts; NIGMS Golgi text backs material exchange."
+  },
+  {
+   "slug": "evidence-for-evolution",
+   "add_sources": [
+    "tepapa-whale-movement"
+   ],
+   "remove_sources": [],
+   "note": "Te Papa museum page backs same kinds of bones in flipper and human limb."
+  },
+  {
+   "slug": "fermentation",
+   "add_sources": [
+    "ucla-microbescholar-fermentation"
+   ],
+   "remove_sources": [],
+   "note": "UCLA MicrobeScholar backs substrate-level phosphorylation and respiration acceptors."
+  },
+  {
+   "slug": "genetic-drift",
+   "add_sources": [
+    "uconn-eeb348-genetic-drift"
+   ],
+   "remove_sources": [],
+   "note": "UConn EEB 348 drift notes back binomial sampling, fixation probability, effective size; H_t equation still unsupported."
+  },
+  {
+   "slug": "greenhouse-effect",
+   "add_sources": [
+    "psu-fraser-bad-greenhouse"
+   ],
+   "remove_sources": [],
+   "note": "Fraser (PSU) page backs real greenhouses warming by suppressing convection."
+  },
+  {
+   "slug": "jet-stream",
+   "add_sources": [
+    "nsidc-ask-sea-ice-weather"
+   ],
+   "remove_sources": [],
+   "note": "NSIDC Ask a Scientist backs conflicting results on Arctic warming and jet waviness."
+  },
+  {
+   "slug": "membrane-diffusion-osmosis",
+   "add_sources": [
+    "jakubowski-simple-diffusion"
+   ],
+   "remove_sources": [],
+   "note": "Jakubowski page backs the permeability form of Fick's law."
+  },
+  {
+   "slug": "mitosis",
+   "add_sources": [
+    "kimball-bp-cell-cycle"
+   ],
+   "remove_sources": [],
+   "note": "Kimball Cell Cycle page backs checkpoint failure giving aneuploid daughters."
+  },
+  {
+   "slug": "natural-selection",
+   "add_sources": [
+    "teshima-przeworski-2006-dominance",
+    "undsci-science-multiple-levels"
+   ],
+   "remove_sources": [],
+   "note": "Teshima & Przeworski 2006 backs slow spread of rare recessives; Understanding Science backs theory meaning."
+  },
+  {
+   "slug": "thermal-wind",
+   "add_sources": [
+    "psu-meteo300-lesson2",
+    "psu-meteo300-lesson10"
+   ],
+   "remove_sources": [],
+   "note": "PSU METEO 300 lessons 2 and 10 define Rd and the Coriolis parameter f."
+  },
+  {
+   "slug": "tropical-cyclones",
+   "add_sources": [
+    "nasa-hurricanes-changing-climate"
+   ],
+   "remove_sources": [],
+   "note": "NASA article backs rainfall increase vs uncertain storm frequency."
+  },
+  {
+   "slug": "volcanoes",
+   "add_sources": [
+    "uri-volcano-magma-viscosity",
+    "eos-faq-mantle-not-liquid"
+   ],
+   "remove_sources": [],
+   "note": "URI viscosity scale and EOS mantle FAQ back corrected wording."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "air-parcel#27",
+   "v": "DROP",
+   "why": "No readable page states theta-e ~ theta + lv*w/cp; NWS glossary defines theta-e only in words, other candidates PDFs"
+  },
+  {
+   "sid": "air-parcel#28",
+   "v": "DROP",
+   "why": "Validity of a dropped equation"
+  },
+  {
+   "sid": "air-parcel#29",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "air-parcel#31",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "cell-cycle#10",
+   "v": "FIX",
+   "new": "Phase durations vary considerably between kinds of cells, and even among genetically identical cells.",
+   "src": "weber-2014-cell-cycle-phases",
+   "quote": "the length of each phase varies considerably in different kinds of cells but also among genetically and morphologically indistinguishable cells",
+   "why": "Estimation from steady-state fractions not stated on a readable page"
+  },
+  {
+   "sid": "cell-cycle-control#15",
+   "v": "DROP",
+   "why": "No readable page states how tumour mutations jointly escape checkpoint control is an open question (NCI page only says each cancer's mutations are unique)"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#12",
+   "v": "DROP",
+   "why": "No readable reputable page found on internal membranes compartmentalising reactions versus diffusion (candidates 403/404 or study-guide sites)"
+  },
+  {
+   "sid": "cellular-respiration#14",
+   "v": "FIX",
+   "new": "Energy use can be measured as oxygen consumption and CO₂ production; their ratio, the respiratory quotient, varies with the fuel being used.",
+   "src": "utmb-nutrition-respiratory-quotient",
+   "quote": "measuring oxygen consumption and carbon dioxide production, and is expressed as a respiratory quotient (RQ) (ratio of CO2 production to O2 consumption). RQ varies based on the dietary substrate.",
+   "why": "Page speaks of energy expenditure and dietary substrate, not respirometry by name"
+  },
+  {
+   "sid": "dna-replication#14",
+   "v": "SUPPORTED",
+   "src": "schwab-2011-dna-fiber",
+   "quote": "the rate of movement of active forks can be followed directly when using the DNA fiber technique"
+  },
+  {
+   "sid": "dna-replication#17",
+   "v": "DROP",
+   "why": "No readable page states t = L/(2v); BioNumbers entries give fork speeds only"
+  },
+  {
+   "sid": "dna-replication#18",
+   "v": "DROP",
+   "why": "Validity of a dropped equation"
+  },
+  {
+   "sid": "dna-replication#19",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "dna-replication#20",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "dna-replication#21",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "earth-energy-budget#13",
+   "v": "SUPPORTED",
+   "src": "psu-meteo469-simple-climate-models",
+   "quote": "ε⋅σ⋅ T s  4 = S( 1−α ) 4"
+  },
+  {
+   "sid": "earth-energy-budget#14",
+   "v": "FIX",
+   "new": "Equilibrium only; treats Earth as a single point with one temperature, with no latitude, longitude or altitude.",
+   "src": "psu-meteo469-simple-climate-models",
+   "quote": "the Earth is treated as a mathematical point in space—that is to say, there is no explicit accounting for latitude, longitude, or altitude",
+   "why": "Page does not say annual average; it says point model in equilibrium"
+  },
+  {
+   "sid": "earthquakes#25",
+   "v": "FIX",
+   "new": "Shallow cracks can form in landslides and other ground failures, but faults do not open up during an earthquake.",
+   "src": "usgs-faq-ground-open",
+   "quote": "Shallow crevasses can form during earthquake-induced landslides, lateral spreads, or from other types of ground failures, but faults do not open up during an earthquake.",
+   "why": "USGS cites friction locking blocks, not pressure holding the fault closed"
+  },
+  {
+   "sid": "endosymbiotic-theory#11",
+   "v": "SUPPORTED",
+   "src": "poole-gribaldo-2014-eukaryote-origins",
+   "quote": "Three aspects of eukaryote origins have been the subject of extensive debate: the timing of mitochondrial acquisition, nature of the host, and mechanism of acquisition."
+  },
+  {
+   "sid": "enzyme-function#4",
+   "v": "SUPPORTED",
+   "src": "sis-laundry-enzymes-2019",
+   "quote": "Enzymes provide extra help to break down stains that are otherwise hard to remove. The main advantage of using a biological detergent is that it is effective at lower temperatures"
+  },
+  {
+   "sid": "eukaryotic-organelles#29",
+   "v": "FIX",
+   "new": "Organelles are not sealed rooms: the Golgi receives new proteins and lipids from the ER and ships them on to their destinations.",
+   "src": "nigms-biobeat-organelles-2021",
+   "quote": "it receives newly made proteins and lipids from the ER, helps them mature and become functional, then packs them up and sends them to their final destinations",
+   "why": "Changing number/shape and no central manager are on no readable page"
+  },
+  {
+   "sid": "eukaryotic-organelles#31",
+   "v": "FIX",
+   "new": "Plant cells have both: all contain mitochondria for aerobic respiration, and cells in green parts also have chloroplasts for photosynthesis.",
+   "src": "saps-misconceptions-biology",
+   "quote": "All plant cells contain mitochondria, the site of aerobic respiration. Cells in the green parts of the plant contain chloroplasts and can carry out photosynthesis.",
+   "why": "Page does not say chloroplasts make sugar that mitochondria break down for ATP"
+  },
+  {
+   "sid": "evidence-for-evolution#4",
+   "v": "FIX",
+   "new": "A human arm and a whale flipper are built from the same kinds of bones.",
+   "src": "tepapa-whale-movement",
+   "quote": "You might not recognise a whale’s flipper as an arm, but if you examine the X-rays you will see that humans share the same kinds of bones.",
+   "why": "Page says same kinds of bones, not the same set"
+  },
+  {
+   "sid": "fermentation#40",
+   "v": "FIX",
+   "new": "Fermentation makes ATP by substrate-level phosphorylation when no acceptor for respiration is available; anaerobic respiration uses acceptors such as nitrate instead of oxygen.",
+   "src": "ucla-microbescholar-fermentation",
+   "quote": "metabolized to make ATP by Substrate Level Phosphorylation (SLP). Fermentation pathways operate under anaerobic cell growth conditions when electron acceptors are unavailable to support cellular respiration",
+   "why": "Same page notes a fermentation step using membrane electron transport, so 'no chain' overstated"
+  },
+  {
+   "sid": "genetic-drift#9",
+   "v": "FIX",
+   "new": "In an idealised population of N diploid individuals, the next generation's 2N gene copies are a random binomial sample of the last.",
+   "src": "uconn-eeb348-genetic-drift",
+   "quote": "The next generation is constructed by picking \\(2N\\) gametes at random from the large number originally produced.",
+   "why": "Page describes the model but does not name it Wright–Fisher"
+  },
+  {
+   "sid": "genetic-drift#10",
+   "v": "FIX",
+   "new": "Heterozygotes are lost over time, and an allele eventually becomes fixed with probability equal to its current frequency.",
+   "src": "uconn-eeb348-genetic-drift",
+   "quote": "The probability that any allele will eventually become fixed in the population is equal to its current frequency.",
+   "why": "H_t formula not on readable page (only in inbreeding-coefficient form); loss stated qualitatively"
+  },
+  {
+   "sid": "genetic-drift#11",
+   "v": "FIX",
+   "new": "Real populations are summarised by an effective size Nₑ, the size of an ideal population with the same drift; an uneven sex ratio makes it smaller than the actual size.",
+   "src": "uconn-eeb348-genetic-drift",
+   "quote": "The effective size of a population is the size of an ideal population that has the same properties with respect to genetic drift as our actual population does.",
+   "why": "'Usually smaller' not stated; page gives sex-ratio and fluctuating-size cases"
+  },
+  {
+   "sid": "genetic-drift#12",
+   "v": "DROP",
+   "why": "No readable page states H_t = H_0(1 − 1/2N)^t; UConn notes give only the inbreeding-coefficient form, other sources PDFs"
+  },
+  {
+   "sid": "genetic-drift#13",
+   "v": "DROP",
+   "why": "Validity of a dropped equation"
+  },
+  {
+   "sid": "genetic-drift#14",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "genetic-drift#15",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "genetic-drift#16",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "genetic-drift#17",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "greenhouse-effect#21",
+   "v": "SUPPORTED",
+   "src": "psu-fraser-bad-greenhouse",
+   "quote": "The primary mechanism keeping the air warm in a real greenhouse is the suppression of convection"
+  },
+  {
+   "sid": "jet-stream#22",
+   "v": "SUPPORTED",
+   "src": "nsidc-ask-sea-ice-weather",
+   "quote": "But other studies found no such relationship, or found a weak, partial, or murky relationship. Not only did scientists disagree, so did climate models."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#15",
+   "v": "FIX",
+   "new": "For a membrane of thickness x, Fick's law becomes flux = permeability × concentration difference, with permeability P = D/x.",
+   "src": "jakubowski-simple-diffusion",
+   "quote": "JA = (D/x) [Aout - Ain] or JA = P [Aout - Ain] where P is the permeability coefficient",
+   "why": "Dilute-solution and no-bulk-flow limits not on a readable page"
+  },
+  {
+   "sid": "mitosis#14",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-cell-cycle",
+   "quote": "The cell finishes mitosis but produces daughter cells with too many or too few chromosomes, a condition called aneuploidy."
+  },
+  {
+   "sid": "natural-selection#11",
+   "v": "SUPPORTED",
+   "src": "teshima-przeworski-2006-dominance",
+   "quote": "When the allele is rare, it is found almost exclusively in heterozygotes. Thus, if it is recessive (e.g., h = 0.1), it will be hidden from selection"
+  },
+  {
+   "sid": "natural-selection#26",
+   "v": "FIX",
+   "new": "In science a theory is a powerful explanation for a broad set of observations, strongly supported by many different lines of evidence.",
+   "src": "undsci-science-multiple-levels",
+   "quote": "in science, a theory is a powerful explanation for a broad set of observations. To be accepted by the scientific community, a theory",
+   "why": "Page wording: powerful explanation, not well-tested body"
+  },
+  {
+   "sid": "thermal-wind#17",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "We can divide R* by Mi to get a mass-specific gas constant, such as Rd = R*/Mdry air."
+  },
+  {
+   "sid": "thermal-wind#18",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "Define the Coriolis parameter as f≡2Ωsinϕ"
+  },
+  {
+   "sid": "tropical-cyclones#23",
+   "v": "FIX",
+   "new": "Models project more intense hurricane rainfall with warming, but the global number of storms may decrease or stay unchanged; research is ongoing.",
+   "src": "nasa-hurricanes-changing-climate",
+   "quote": "global climate models predict hurricanes will likely cause more intense rainfall",
+   "why": "Page gives frequency may decrease or remain unchanged, not an explicit certainty comparison"
+  },
+  {
+   "sid": "volcanoes#30",
+   "v": "FIX",
+   "new": "Magma is far more viscous than a drink (basalt magma 10³–10⁵ poise against water's 10⁻²), and melting deep underground has no counterpart in the bottle.",
+   "src": "uri-volcano-magma-viscosity",
+   "quote": "Basalt Magma: 103 - 105 poise",
+   "why": "'Thousands of times' understates the page's scale; temperature comparison not on this page"
+  },
+  {
+   "sid": "volcanoes#32",
+   "v": "FIX",
+   "new": "The mantle is not liquid magma: it is mostly solid rock, though it can slowly creep.",
+   "src": "eos-faq-mantle-not-liquid",
+   "quote": "The Earth’s mantle is mostly solid from the liquid outer core to the crust, but it can creep on the long-term",
+   "why": "Local partial melting not stated on a readable page"
+  }
+ ]
+}

@@ -1,0 +1,2610 @@
+{
+ "group": "H5-astro-chem",
+ "pages": [
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Starlog/staspe.html",
+   "status": "read",
+   "note": "table of classes with colours; not cited (ATNF covers it)"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Starlog/herrus.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://astronomy.swin.edu.au/cosmos/S/Spectral+Classification",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/spectral_class.html",
+   "status": "read",
+   "note": "spectral and luminosity classes"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/photometry_colour.html",
+   "status": "read",
+   "note": "star colour, colour index"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/spectra_astro_types.html",
+   "status": "read",
+   "note": "continuous, absorption, emission spectra"
+  },
+  {
+   "url": "https://science.nasa.gov/sun/facts/",
+   "status": "read",
+   "note": "Star type: G2 V"
+  },
+  {
+   "url": "https://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt",
+   "status": "read",
+   "note": "plain-text table with L/T/Y rows and notes on standard stars"
+  },
+  {
+   "url": "https://www.ipac.caltech.edu/2mass/overview/dwarfs.html",
+   "status": "read",
+   "note": "L/T dwarf overview; not cited"
+  },
+  {
+   "url": "https://www.stsci.edu/~inr/ldwarf1.html",
+   "status": "read",
+   "note": "why the letter L; not cited"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_hrintro.html",
+   "status": "read",
+   "note": "H-R diagram, axes, L = 4πR²σT⁴"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_postmain.html",
+   "status": "read",
+   "note": "leaving the main sequence"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_clusters.html",
+   "status": "read",
+   "note": "cluster turn-off ages"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/astrometry_parallax.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/photometry_absmag.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://sci.esa.int/web/gaia/-/60198-gaia-hertzsprung-russell-diagram",
+   "status": "read",
+   "note": "existing source, re-read"
+  },
+  {
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "status": "read",
+   "note": "Sun luminosity 382.8e24 J/s, Teff 5772 K"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?sigma",
+   "status": "read",
+   "note": "Stefan-Boltzmann constant"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/stefan.html",
+   "status": "read",
+   "note": "formulas are images; not cited"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_mainsequence.html",
+   "status": "read",
+   "note": "main-sequence stars, pp chain, CNO, mass defect, E = Δm c²"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Astro/procyc.html",
+   "status": "read",
+   "note": "pp cycle ~25 MeV, tunnelling, electron neutrino"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Astro/carbcyc.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/NucEne/nucbin.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://solarscience.msfc.nasa.gov/interior.shtml",
+   "status": "read",
+   "note": "existing source, re-read"
+  },
+  {
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/spectra_info.html",
+   "status": "read",
+   "note": "helioseismology, Doppler shift"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Astro/hubble.html",
+   "status": "read",
+   "note": "Hubble law, raisin bread, bound groups; formulas are images"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Astro/redshf.html",
+   "status": "read",
+   "note": "redshift, z and scale factor"
+  },
+  {
+   "url": "https://www.astro.ucla.edu/~wright/cosmo_01.htm",
+   "status": "read",
+   "note": "v = H*D, 1 + z definition, peculiar velocities"
+  },
+  {
+   "url": "https://www.astro.ucla.edu/~wright/cosmology_faq.html",
+   "status": "read",
+   "note": "bound systems, no edge or centre, expanding into nothing"
+  },
+  {
+   "url": "https://www.astro.ucla.edu/~wright/nocenter.html",
+   "status": "read",
+   "note": "Big Bang not an explosion from a point"
+  },
+  {
+   "url": "https://science.nasa.gov/universe/dark-matter-dark-energy/",
+   "status": "read",
+   "note": "dark energy causes acceleration, a mystery"
+  },
+  {
+   "url": "https://science.nasa.gov/universe/overview/",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://map.gsfc.nasa.gov/universe/bb_concepts.html",
+   "status": "failed",
+   "note": "redirects to NASA front page"
+  },
+  {
+   "url": "https://map.gsfc.nasa.gov/universe/uni_expansion.html",
+   "status": "failed",
+   "note": "redirects to NASA front page"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Astro/bigbang.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://astronomy.swin.edu.au/cosmos/H/Hubble+Law",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://arxiv.org/abs/2112.04510",
+   "status": "read",
+   "note": "existing source, abstract re-read"
+  },
+  {
+   "url": "https://arxiv.org/abs/2106.15656",
+   "status": "read",
+   "note": "existing source, abstract re-read"
+  },
+  {
+   "url": "https://arxiv.org/abs/1807.06209",
+   "status": "read",
+   "note": "existing source, abstract re-read"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/atoms/properties/gcse.html",
+   "status": "read",
+   "note": "protons, neutrons, electrons, isotopes, energy levels"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/atoms/properties/elstructs.html",
+   "status": "read",
+   "note": "electronic structures, outer electrons"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/atoms/properties/atomorbs.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch6/bohr.html",
+   "status": "read",
+   "note": "Bohr model, E = hv, orbitals; equations are images"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch6/quantum.html",
+   "status": "read",
+   "note": "quantum numbers n, l, m, s"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/bohr.html",
+   "status": "read",
+   "note": "quantized energy states, principal quantum number"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/hyde.html",
+   "status": "read",
+   "note": "hydrogen levels and Balmer lines; formulas are images"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/atspect.html",
+   "status": "read",
+   "note": "element line spectra; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/sodzee.html",
+   "status": "read",
+   "note": "sodium doublet and lamp"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/atomstru.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/hydwf.html",
+   "status": "read",
+   "note": "almost empty; not cited"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rydhcev",
+   "status": "read",
+   "note": "Rydberg energy 13.605 693 122 990 eV (CODATA 2022)"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?h",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://physics.nist.gov/asd",
+   "status": "read",
+   "note": "existing source, re-read"
+  },
+  {
+   "url": "https://physics.nist.gov/PhysRefData/ASD/Html/help.html",
+   "status": "read",
+   "note": "help index; not cited"
+  },
+  {
+   "url": "https://physics.nist.gov/PhysRefData/HDEL/intro.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.nist.gov/pml/atomic-spectroscopy-compendium-basic-ideas-notation-data-and-formulas",
+   "status": "read",
+   "note": "landing page only; not cited"
+  },
+  {
+   "url": "https://www.aps.org/apsnews/2012/03/bohr-model-atom-rutherford",
+   "status": "read",
+   "note": "Bohr's March 1913 paper to Rutherford"
+  },
+  {
+   "url": "https://www.aip.org/he-spectrum-as-proving-ground",
+   "status": "read",
+   "note": "Bohr's 1913 trilogy reproduced the Balmer series"
+  },
+  {
+   "url": "https://www.lanl.gov/science-engineering/periodic-table",
+   "status": "read",
+   "note": "existing source; element list with atomic numbers and masses"
+  },
+  {
+   "url": "https://doi.org/10.1103/PhysRev.36.57",
+   "status": "read",
+   "note": "existing source; APS abstract page"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/atoms/properties/atradius.html",
+   "status": "read",
+   "note": "atomic radius trends, noble gases do not bond"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/atoms/properties/ies.html",
+   "status": "read",
+   "note": "ionisation energy trends, screening"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/atoms/bonding/electroneg.html",
+   "status": "read",
+   "note": "electronegativity trends"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/inorganic/group1/reacth2o.html",
+   "status": "read",
+   "note": "group 1 metals react vigorously with water"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/inorganic/period3/elementsphys.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch7/",
+   "status": "read",
+   "note": "Size of Atoms: radius trends"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch7/ie_ea.php",
+   "status": "read",
+   "note": "ionization energy trends; not cited"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch7/whydoes.html",
+   "status": "read",
+   "note": "metals vs nonmetals, metallic character trends"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch7/periodic.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/pertab/pertab.html",
+   "status": "read",
+   "note": "table is images and links; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Chemical/pertab.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na",
+   "status": "read",
+   "note": "Avogadro constant (exact)"
+  },
+  {
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?r",
+   "status": "read",
+   "note": "molar gas constant (exact)"
+  },
+  {
+   "url": "https://physics.nist.gov/cuu/Units/current.html",
+   "status": "read",
+   "note": "SI base unit definitions incl. mole"
+  },
+  {
+   "url": "https://www.nist.gov/si-redefinition/mole",
+   "status": "read",
+   "note": "redefining the mole; counting by weighing"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/",
+   "status": "read",
+   "note": "mole, molar mass, Avogadro's constant, grams to moles"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch4/gaslaws3.html",
+   "status": "read",
+   "note": "Avogadro's hypothesis"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/idegas.html",
+   "status": "read",
+   "note": "existing source; n, N, k = R/NA"
+  },
+  {
+   "url": "https://www.ciaaw.org/atomic-weights.htm",
+   "status": "read",
+   "note": "standard atomic weights, intervals, notes"
+  },
+  {
+   "url": "https://www.ciaaw.org/",
+   "status": "read",
+   "note": "front page menu only"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/mole.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch4/avogadro.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/basicrates/moles.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/stoichiometry.php",
+   "status": "failed",
+   "note": "404 (also stoich.php, problems.php, reactions.php, chemical.php)"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/kt/idealgases.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch16/lechat.php",
+   "status": "read",
+   "note": "existing source, re-read"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/equilibria/lechatelier.html",
+   "status": "read",
+   "note": "principle, pressure, temperature, catalysts, only a guide"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/equilibria/introduction.html",
+   "status": "read",
+   "note": "reversible reactions, dynamic equilibrium, equal rates"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/equilibria/kc.html",
+   "status": "read",
+   "note": "Kc expression rules (expressions are images)"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/equilibria/change.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/equilibria/dynamic.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch21/gibbs.php",
+   "status": "read",
+   "note": "ΔG = ΔG° + RT ln Q, ΔG° = −RT ln K, temperature dependence"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch16/",
+   "status": "failed",
+   "note": "403"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch16/kc.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch16/q.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.pmel.noaa.gov/co2/story/A%2Bprimer%2Bon%2BpH",
+   "status": "read",
+   "note": "existing source, re-read"
+  },
+  {
+   "url": "https://srd.nist.gov/JPCRD/jpcrd696.pdf",
+   "status": "failed",
+   "note": "pdf (existing source; not re-read)"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch11/acidbase.php",
+   "status": "read",
+   "note": "Boyle's properties of acids and alkalies"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch17/ph.php",
+   "status": "read",
+   "note": "Kw, neutral point, pH definition, strong vs weak, Ka"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/theories.html",
+   "status": "read",
+   "note": "Bronsted-Lowry, conjugate pairs"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/acids.html",
+   "status": "read",
+   "note": "strong and weak acids, pKa, strong vs concentrated"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/kw.html",
+   "status": "read",
+   "note": "Kw, its temperature dependence, pH of pure water"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/buffers.html",
+   "status": "read",
+   "note": "buffer solutions"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/indicators.html",
+   "status": "read",
+   "note": "acid-base indicators, litmus"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/ph.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch17/acid.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch17/buffer.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch11/properties.php",
+   "status": "failed",
+   "note": "404"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "atnf-spectral-classes",
+   "title": "Spectral Classes - Australia Telescope National Facility",
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/spectral_class.html",
+   "kind": "book",
+   "authors": "CSIRO Australia Telescope National Facility",
+   "year": "n.d.",
+   "institution": "CSIRO Australia Telescope National Facility (Astrophysics for Senior Physics)",
+   "usedFor": [
+    "Classes O, B, A, F, G, K, M run from hot to cool, set mainly by the temperature of the star's outer gas; subdivided 0 to 9; tentative cooler L class",
+    "Which lines mark each class: ionised He+ in O, neutral He in B, hydrogen Balmer strongest in A, ionised Ca+ in F and G, TiO in M",
+    "Luminosity classes (0, Ia to V, white dwarfs) separate stars of the same temperature but very different luminosity; the Sun is class V"
+   ]
+  },
+  {
+   "id": "atnf-star-colour",
+   "title": "The Colour of Stars - Australia Telescope National Facility",
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/photometry_colour.html",
+   "kind": "book",
+   "authors": "CSIRO Australia Telescope National Facility",
+   "year": "n.d.",
+   "institution": "CSIRO Australia Telescope National Facility (Astrophysics for Senior Physics)",
+   "usedFor": [
+    "A star's colour depends mainly on its effective temperature: hot stars appear blue, cool stars red, the Sun pale yellow; colour table by spectral class",
+    "Colour index B - V; the Sun is G2 V with B - V of +0.65; colour gives approximate temperature without a spectrum"
+   ]
+  },
+  {
+   "id": "atnf-spectra-types",
+   "title": "Types of Astronomical Spectra - Australia Telescope National Facility",
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/spectra_astro_types.html",
+   "kind": "book",
+   "authors": "CSIRO Australia Telescope National Facility",
+   "year": "n.d.",
+   "institution": "CSIRO Australia Telescope National Facility (Astrophysics for Senior Physics)",
+   "usedFor": [
+    "How continuous, absorption and emission spectra form; gas in a star's outer layers absorbs photons of specific frequency, giving dark absorption lines; most stars show absorption lines",
+    "H II regions glow pinkish-red; galaxy and quasar spectra are redshifted"
+   ]
+  },
+  {
+   "id": "atnf-hr-diagram",
+   "title": "The Hertzsprung-Russell Diagram - Australia Telescope National Facility",
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_hrintro.html",
+   "kind": "book",
+   "authors": "CSIRO Australia Telescope National Facility",
+   "year": "n.d.",
+   "institution": "CSIRO Australia Telescope National Facility (Astrophysics for Senior Physics)",
+   "usedFor": [
+    "H-R diagram plots luminosity against temperature, colour or spectral class, hottest on the left; most stars including the Sun lie on the main sequence, fusing hydrogen to helium in their cores",
+    "L ≈ 4πR²σT⁴: at equal temperature a more luminous star is bigger; giants and supergiants are cool and luminous, white dwarfs hot, dim and small"
+   ]
+  },
+  {
+   "id": "atnf-post-main-sequence",
+   "title": "Post-Main Sequence Stars - Australia Telescope National Facility",
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_postmain.html",
+   "kind": "book",
+   "authors": "CSIRO Australia Telescope National Facility",
+   "year": "n.d.",
+   "institution": "CSIRO Australia Telescope National Facility (Astrophysics for Senior Physics)",
+   "usedFor": [
+    "A star stays on the main sequence while it has core hydrogen to fuse; it brightens slightly with age within the band, then moves off to the red giant branch"
+   ]
+  },
+  {
+   "id": "atnf-star-clusters",
+   "title": "Star Clusters - Australia Telescope National Facility",
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_clusters.html",
+   "kind": "book",
+   "authors": "CSIRO Australia Telescope National Facility",
+   "year": "n.d.",
+   "institution": "CSIRO Australia Telescope National Facility (Astrophysics for Senior Physics)",
+   "usedFor": [
+    "Cluster stars share a common origin and distance; the main-sequence turn-off point on a cluster's colour-magnitude diagram gives its age: the lower the turn-off, the older the cluster"
+   ]
+  },
+  {
+   "id": "nssdc-sun-factsheet",
+   "title": "Sun Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "kind": "database",
+   "authors": "D. R. Williams, NASA Goddard Space Flight Center",
+   "year": "n.d.",
+   "institution": "NASA Space Science Data Coordinated Archive",
+   "usedFor": [
+    "Solar luminosity 382.8 × 10²⁴ J/s, effective temperature 5772 K, absolute magnitude +4.83"
+   ]
+  },
+  {
+   "id": "nist-codata-stefan-boltzmann",
+   "title": "CODATA Value: Stefan-Boltzmann constant",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?sigma",
+   "kind": "database",
+   "authors": "NIST",
+   "year": "n.d.",
+   "institution": "NIST Reference on Constants, Units and Uncertainty",
+   "usedFor": [
+    "Stefan-Boltzmann constant 5.670 374 419... × 10⁻⁸ W m⁻² K⁻⁴ (exact)"
+   ]
+  },
+  {
+   "id": "atnf-main-sequence",
+   "title": "Main Sequence Stars - Australia Telescope National Facility",
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/stellarevolution_mainsequence.html",
+   "kind": "book",
+   "authors": "CSIRO Australia Telescope National Facility",
+   "year": "n.d.",
+   "institution": "CSIRO Australia Telescope National Facility (Astrophysics for Senior Physics)",
+   "usedFor": [
+    "Main-sequence stars fuse hydrogen into helium in their cores; fusion needs about 10 million K and high density; protons fuse by quantum tunnelling through their repulsion",
+    "ppI net reaction 4H-1 → He-4 + 2e+ + 2ν + 2γ; CNO cycle dominates above about 1.5 solar masses (hotter cores)",
+    "Helium-4 has less mass than four protons; E = Δm c²; 'burning' is a nuclear, not chemical, reaction"
+   ]
+  },
+  {
+   "id": "hyperphysics-proton-proton",
+   "title": "Proton-proton fusion",
+   "url": "https://hyperphysics.gsu.edu/hbase/Astro/procyc.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "The pp cycle fuels the Sun and stars with core temperatures below 15 million K and yields about 25 MeV per cycle",
+    "Protons tunnel through the Coulomb barrier; deuterium formation produces a positron and an electron neutrino"
+   ]
+  },
+  {
+   "id": "atnf-spectra-info",
+   "title": "Information from Astronomical Spectra - Australia Telescope National Facility",
+   "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/spectra_info.html",
+   "kind": "book",
+   "authors": "CSIRO Australia Telescope National Facility",
+   "year": "n.d.",
+   "institution": "CSIRO Australia Telescope National Facility (Astrophysics for Senior Physics)",
+   "usedFor": [
+    "Helioseismology uses oscillations seen in solar spectral lines to probe the solar interior",
+    "Doppler shift: lines of a receding source shift to longer (redder) wavelengths, (λ' − λ)/λ = v/c for slow speeds"
+   ]
+  },
+  {
+   "id": "hyperphysics-hubble-law",
+   "title": "Hubble law and the expanding universe",
+   "url": "https://hyperphysics.gsu.edu/hbase/Astro/hubble.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Distant galaxies recede, shown by redshifts; raisin-bread model; galaxies in the same bound group do not recede",
+    "Hubble constant is the proportionality of recession velocity to distance; Cepheids are the main standard candle for nearby galaxies, type Ia supernovae further; space itself expands"
+   ]
+  },
+  {
+   "id": "hyperphysics-redshift",
+   "title": "Doppler Redshift",
+   "url": "https://hyperphysics.gsu.edu/hbase/Astro/redshf.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Galaxy spectra are shifted to the red; more distant galaxies recede faster; redshift is proportional to distance",
+    "z relates to the scale factor (z = 3 means expanded fourfold); at large z redshift is not a valid measure of recession velocity"
+   ]
+  },
+  {
+   "id": "wright-cosmology-tutorial-1",
+   "title": "Ned Wright's Cosmology Tutorial - Part 1",
+   "url": "https://www.astro.ucla.edu/~wright/cosmo_01.htm",
+   "kind": "book",
+   "authors": "E. L. Wright",
+   "year": "n.d.",
+   "institution": "UCLA Division of Astronomy and Astrophysics",
+   "usedFor": [
+    "Hubble (1929): radial velocities proportional to distance, v = H*D, slope is the Hubble constant in km/sec/Mpc; 1 + z = λobserved/λemitted; higher-order terms are model dependent; peculiar velocities of several hundred km/s; smooth on 100 Mpc scales"
+   ]
+  },
+  {
+   "id": "wright-cosmology-faq",
+   "title": "Cosmology FAQ",
+   "url": "https://www.astro.ucla.edu/~wright/cosmology_faq.html",
+   "kind": "book",
+   "authors": "E. L. Wright",
+   "year": "n.d.",
+   "institution": "UCLA Division of Astronomy and Astrophysics",
+   "usedFor": [
+    "Planets orbit in fixed-size orbits because they are bound to the Sun; we see no edge, boundary or centre of expansion and the Universe is not expanding into anything we can see; raisin-loaf analogy and its edge"
+   ]
+  },
+  {
+   "id": "wright-no-center",
+   "title": "Cosmology FAQ: Where is center of the Big Bang?",
+   "url": "https://www.astro.ucla.edu/~wright/nocenter.html",
+   "kind": "book",
+   "authors": "E. L. Wright",
+   "year": "1997",
+   "institution": "UCLA Division of Astronomy and Astrophysics",
+   "usedFor": [
+    "The Big Bang has no centre and is not an explosion radiating from a point; all positions in the Universe are equivalent"
+   ]
+  },
+  {
+   "id": "nasa-dark-matter",
+   "title": "Dark Matter - NASA Science",
+   "url": "https://science.nasa.gov/universe/dark-matter-dark-energy/",
+   "kind": "report",
+   "authors": "NASA",
+   "year": "n.d.",
+   "institution": "NASA Science",
+   "usedFor": [
+    "Dark energy is the name for whatever causes the universe's accelerating expansion, a cosmic mystery; universe is about 5 % normal matter, 27 % dark matter, 68 % dark energy"
+   ]
+  },
+  {
+   "id": "chemguide-atomic-structure",
+   "title": "A simple view of atomic structure",
+   "url": "https://www.chemguide.co.uk/atoms/properties/gcse.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "2010",
+   "institution": "chemguide",
+   "usedFor": [
+    "Nucleus at the centre holds protons (+1) and neutrons (0); electrons (−1) have 1/1836 the mass; virtually all mass is in the nucleus",
+    "Proton number defines the element; isotopes differ in neutron number; electrons occupy energy levels, filling the lowest first"
+   ]
+  },
+  {
+   "id": "chemguide-electronic-structures",
+   "title": "Electronic structures of atoms",
+   "url": "https://www.chemguide.co.uk/atoms/properties/elstructs.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Orbitals fill in order of energy; s-, p-, d- and f-block elements; group 1 is ns1; the outer electron governs the properties of sodium and potassium"
+   ]
+  },
+  {
+   "id": "purdue-bohr-model",
+   "title": "Emission Spectrum of Hydrogen (Development of Current Atomic Theory)",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch6/bohr.html",
+   "kind": "book",
+   "authors": "Bodner Research Web, Purdue University",
+   "year": "n.d.",
+   "institution": "Purdue University Department of Chemistry",
+   "usedFor": [
+    "Bohr model: circular orbits with quantized energies, energy inversely proportional to n²; light emitted equals the energy difference; E = hv with Planck's constant 6.626 × 10⁻³⁴ J s",
+    "Bohr model works only for one-electron atoms; Schrödinger orbitals give the probability of finding the electron"
+   ]
+  },
+  {
+   "id": "purdue-quantum-numbers",
+   "title": "Quantum Numbers and Electron Configurations",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch6/quantum.html",
+   "kind": "book",
+   "authors": "Bodner Research Web, Purdue University",
+   "year": "n.d.",
+   "institution": "Purdue University Department of Chemistry",
+   "usedFor": [
+    "Orbitals are described by quantum numbers n, l and m, plus a spin quantum number s; shells and subshells"
+   ]
+  },
+  {
+   "id": "hyperphysics-bohr-energy",
+   "title": "Quantized Energy States (Bohr model)",
+   "url": "https://hyperphysics.gsu.edu/hbase/bohr.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "Electrons in free atoms can only be in certain discrete energy states; n is the principal quantum number; Bohr energies for hydrogen match the Schrödinger result"
+   ]
+  },
+  {
+   "id": "hyperphysics-sodium-doublet",
+   "title": "The Sodium Doublet",
+   "url": "https://hyperphysics.gsu.edu/hbase/quantum/sodzee.html",
+   "kind": "book",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "The bright yellow light of a sodium lamp comes from the sodium doublet, a 3p to 3s transition split by spin-orbit interaction"
+   ]
+  },
+  {
+   "id": "nist-codata-rydberg-energy",
+   "title": "CODATA Value: Rydberg constant times hc in eV",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rydhcev",
+   "kind": "database",
+   "authors": "NIST",
+   "year": "n.d.",
+   "institution": "NIST Reference on Constants, Units and Uncertainty",
+   "usedFor": [
+    "Rydberg constant times hc = 13.605 693 122 990 eV (CODATA 2022)"
+   ]
+  },
+  {
+   "id": "aip-bohr-he-spectrum",
+   "title": "The spectrum of He+ as a proving ground for Bohr's model of the atom",
+   "url": "https://www.aip.org/he-spectrum-as-proving-ground",
+   "kind": "report",
+   "authors": "American Institute of Physics",
+   "year": "n.d.",
+   "institution": "American Institute of Physics",
+   "usedFor": [
+    "Bohr's 1913 trilogy on the atomic model; his theory reproduced the Balmer series and the Rydberg constant for hydrogen and explained the He+ Pickering series"
+   ]
+  },
+  {
+   "id": "chemguide-group1-water",
+   "title": "Reactions of the Group 1 elements with water",
+   "url": "https://www.chemguide.co.uk/inorganic/group1/reacth2o.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Lithium, sodium, potassium, rubidium and caesium all react vigorously or explosively with cold water, giving the hydroxide and hydrogen; reactivity increases down the group"
+   ]
+  },
+  {
+   "id": "chemguide-atomic-radius",
+   "title": "Atomic and ionic radius",
+   "url": "https://www.chemguide.co.uk/atoms/properties/atradius.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Atoms get smaller across a period as nuclear charge rises with constant screening (e.g. Li to F, all in the 2-level); noble gases at the end of each period, such as neon and argon, do not form bonds"
+   ]
+  },
+  {
+   "id": "chemguide-ionisation-energy",
+   "title": "First ionisation energy",
+   "url": "https://www.chemguide.co.uk/atoms/properties/ies.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Ionisation energy generally increases across a period and falls down a group; inner electrons screen the outer electron from the nuclear charge"
+   ]
+  },
+  {
+   "id": "chemguide-electronegativity",
+   "title": "Electronegativity",
+   "url": "https://www.chemguide.co.uk/atoms/bonding/electroneg.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Electronegativity increases across a period and decreases down a group; fluorine is the most electronegative element"
+   ]
+  },
+  {
+   "id": "purdue-size-of-atoms",
+   "title": "Size of Atoms",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch7/",
+   "kind": "book",
+   "authors": "Bodner Research Web, Purdue University",
+   "year": "n.d.",
+   "institution": "Purdue University Department of Chemistry",
+   "usedFor": [
+    "Atomic radius increases down a column (valence electrons in larger orbitals) and decreases across a row (more protons hold electrons more tightly)"
+   ]
+  },
+  {
+   "id": "purdue-metals-nonmetals",
+   "title": "Why Does? (Why Do Semimetals Exist?)",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch7/whydoes.html",
+   "kind": "book",
+   "authors": "Bodner Research Web, Purdue University",
+   "year": "n.d.",
+   "institution": "Purdue University Department of Chemistry",
+   "usedFor": [
+    "Metallic character decreases across a row and increases down a column, so the change from metal to nonmetal is gradual; properties of metals and nonmetals"
+   ]
+  },
+  {
+   "id": "nist-codata-avogadro",
+   "title": "CODATA Value: Avogadro constant",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na",
+   "kind": "database",
+   "authors": "NIST",
+   "year": "n.d.",
+   "institution": "NIST Reference on Constants, Units and Uncertainty",
+   "usedFor": [
+    "Avogadro constant 6.022 140 76 × 10²³ mol⁻¹, exact"
+   ]
+  },
+  {
+   "id": "nist-codata-molar-gas-constant",
+   "title": "CODATA Value: molar gas constant",
+   "url": "https://physics.nist.gov/cgi-bin/cuu/Value?r",
+   "kind": "database",
+   "authors": "NIST",
+   "year": "n.d.",
+   "institution": "NIST Reference on Constants, Units and Uncertainty",
+   "usedFor": [
+    "Molar gas constant 8.314 462 618... J mol⁻¹ K⁻¹, exact"
+   ]
+  },
+  {
+   "id": "nist-si-base-units",
+   "title": "SI Units (Definitions of SI base units)",
+   "url": "https://physics.nist.gov/cuu/Units/current.html",
+   "kind": "report",
+   "authors": "NIST",
+   "year": "2019",
+   "institution": "NIST Physical Measurement Laboratory",
+   "usedFor": [
+    "One mole contains exactly 6.02214076 × 10²³ elementary entities, the fixed value of the Avogadro constant; amount of substance n measures the number of specified entities"
+   ]
+  },
+  {
+   "id": "nist-redefining-mole",
+   "title": "Redefining the Mole",
+   "url": "https://www.nist.gov/si-redefinition/mole",
+   "kind": "report",
+   "authors": "NIST",
+   "year": "n.d.",
+   "institution": "National Institute of Standards and Technology",
+   "usedFor": [
+    "18 g of water holds about 600 billion trillion molecules, too many to count; the mole links weighable amounts to numbers of particles and to reaction amounts; old carbon-12 definition"
+   ]
+  },
+  {
+   "id": "purdue-stoichiometry-mole",
+   "title": "Stoichiometry (Definition of Terms: The Mole, Avogadro's Constant, Converting Grams Into Moles)",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/",
+   "kind": "book",
+   "authors": "Bodner Research Web, Purdue University",
+   "year": "n.d.",
+   "institution": "Purdue University Department of Chemistry",
+   "usedFor": [
+    "A mole of any atoms has a mass in grams equal to the element's atomic weight; molar mass; Avogadro's constant 6.022 × 10²³; unit factors from molar mass convert grams to moles; atomic weight averages isotopes"
+   ]
+  },
+  {
+   "id": "purdue-gas-laws-avogadro",
+   "title": "Gas Laws (Avogadro's Hypothesis)",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch4/gaslaws3.html",
+   "kind": "book",
+   "authors": "Bodner Research Web, Purdue University",
+   "year": "n.d.",
+   "institution": "Purdue University Department of Chemistry",
+   "usedFor": [
+    "Avogadro (1811): equal volumes of different gases under similar conditions contain the same number of particles"
+   ]
+  },
+  {
+   "id": "ciaaw-standard-atomic-weights",
+   "title": "Standard Atomic Weights",
+   "url": "https://www.ciaaw.org/atomic-weights.htm",
+   "kind": "database",
+   "authors": "IUPAC Commission on Isotopic Abundances and Atomic Weights",
+   "year": "2024",
+   "institution": "IUPAC CIAAW",
+   "usedFor": [
+    "Standard atomic weights 2024; some given as intervals (e.g. hydrogen [1.007 84, 1.008 11]) because the range of isotopic composition in normal terrestrial material prevents a more precise value"
+   ]
+  },
+  {
+   "id": "chemguide-le-chatelier",
+   "title": "Le Chatelier's Principle",
+   "url": "https://www.chemguide.co.uk/physical/equilibria/lechatelier.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Disturbed dynamic equilibria shift to counteract the change; higher pressure favours the side with fewer gas molecules; higher temperature favours the endothermic direction",
+    "Catalysts do not change the position of equilibrium but speed up reaching it; the principle is only a guide and explains nothing"
+   ]
+  },
+  {
+   "id": "chemguide-equilibrium-intro",
+   "title": "Dynamic equilibrium (introduction to chemical equilibria)",
+   "url": "https://www.chemguide.co.uk/physical/equilibria/introduction.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "A reversible reaction can go either way; in a closed system forward and back rates become equal, amounts stop changing while both reactions continue (dynamic equilibrium)"
+   ]
+  },
+  {
+   "id": "chemguide-kc",
+   "title": "Equilibrium constants: Kc",
+   "url": "https://www.chemguide.co.uk/physical/equilibria/kc.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Kc combines equilibrium concentrations (mol dm⁻³): products on top, reactants below, raised to the numbers in the equation; constant at fixed temperature, unaffected by pressure or catalyst"
+   ]
+  },
+  {
+   "id": "purdue-free-energy-equilibrium",
+   "title": "Gibbs Free Energy (Standard-State Free Energies of Reaction and Equilibrium Constants)",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch21/gibbs.php",
+   "kind": "book",
+   "authors": "Bodner Research Web, Purdue University",
+   "year": "n.d.",
+   "institution": "Purdue University Department of Chemistry",
+   "usedFor": [
+    "ΔG = ΔG° + RT ln Q with R in J/mol-K, T in kelvin, Q the reaction quotient; at equilibrium Q = K and ΔG° = −RT ln K; small Q means the reaction shifts right; K changes with temperature"
+   ]
+  },
+  {
+   "id": "purdue-acid-base-definitions",
+   "title": "Definitions of Acids and Bases, and the Role of Water",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch11/acidbase.php",
+   "kind": "book",
+   "authors": "Bodner Research Web, Purdue University",
+   "year": "n.d.",
+   "institution": "Purdue University Department of Chemistry",
+   "usedFor": [
+    "Boyle (1661): acids taste sour (vinegar, lemon juice), alkalies feel slippery, and each loses its character when combined with the other (neutralization); Arrhenius and Brønsted definitions"
+   ]
+  },
+  {
+   "id": "purdue-ph-ka",
+   "title": "pH, pOH, and Ka",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch17/ph.php",
+   "kind": "book",
+   "authors": "Bodner Research Web, Purdue University",
+   "year": "n.d.",
+   "institution": "Purdue University Department of Chemistry",
+   "usedFor": [
+    "[H3O+][OH−] = 1.0 × 10⁻¹⁴ at 25 °C; equal concentrations define the neutral point; pH = −log[H3O+]",
+    "Strong acids donate H+ almost completely, weak acids poorly (acetic acid about 1.3 %); Ka measures acid strength"
+   ]
+  },
+  {
+   "id": "chemguide-acid-base-theories",
+   "title": "Theories of acids and bases",
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/theories.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Brønsted-Lowry: an acid is a proton donor, a base a proton acceptor; HA and A− form a conjugate pair"
+   ]
+  },
+  {
+   "id": "chemguide-strong-weak-acids",
+   "title": "Strong and weak acids",
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/acids.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "A strong acid is virtually 100 % ionised; a weak acid does not ionise fully and sets up an equilibrium; strength differs from concentration; Ka and pKa"
+   ]
+  },
+  {
+   "id": "chemguide-kw",
+   "title": "The ionic product for water, Kw",
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/kw.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Kw = [H+][OH−], about 1.00 × 10⁻¹⁴ mol² dm⁻⁶ at room temperature; Kw rises with temperature, so pure water has pH 7 only at about 25 °C (7.47 at 0 °C, 6.92 at 30 °C)"
+   ]
+  },
+  {
+   "id": "chemguide-buffers",
+   "title": "Buffer solutions",
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/buffers.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "A buffer resists pH change when small amounts of acid or alkali are added; acidic buffers are a weak acid plus one of its salts (equal ethanoic acid and ethanoate gives pH 4.76)"
+   ]
+  },
+  {
+   "id": "chemguide-indicators",
+   "title": "Acid-base indicators",
+   "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/indicators.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Indicators such as litmus and methyl orange change colour as the equilibrium between their two forms shifts with acid or alkali; litmus is used to test for acids and alkalis"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "stellar-spectral-classification",
+   "add_sources": [
+    "atnf-spectral-classes",
+    "atnf-star-colour",
+    "atnf-spectra-types",
+    "nasa-sun-facts"
+   ],
+   "remove_sources": [],
+   "note": "Glossary page is a JS term index. Added ATNF senior-astrophysics pages (classes, lines, luminosity classes, colours, absorption spectra) and NASA Sun facts for G2 V."
+  },
+  {
+   "slug": "hertzsprung-russell-diagram",
+   "add_sources": [
+    "atnf-hr-diagram",
+    "atnf-post-main-sequence",
+    "atnf-star-clusters",
+    "atnf-spectral-classes",
+    "nssdc-sun-factsheet",
+    "nist-codata-stefan-boltzmann"
+   ],
+   "remove_sources": [],
+   "note": "IAU page is a PDF index and glossary JS-only. Added ATNF H-R, post-main-sequence and cluster pages, NSSDC Sun sheet and NIST σ value."
+  },
+  {
+   "slug": "stellar-nuclear-fusion",
+   "add_sources": [
+    "atnf-main-sequence",
+    "hyperphysics-proton-proton",
+    "atnf-spectra-info",
+    "nasa-sun-facts"
+   ],
+   "remove_sources": [
+    {
+     "id": "pdg-2025",
+     "why": "Fetched page is only the PDG contents index; the neutrino review is a separate PDF. Energy per cycle now from HyperPhysics."
+    }
+   ],
+   "note": "PDG index unreadable for Q. Added ATNF main-sequence page (pp, CNO, mass defect, tunnelling), HyperPhysics pp cycle and ATNF helioseismology."
+  },
+  {
+   "slug": "expanding-universe-hubble-law",
+   "add_sources": [
+    "hyperphysics-hubble-law",
+    "hyperphysics-redshift",
+    "wright-cosmology-tutorial-1",
+    "wright-cosmology-faq",
+    "wright-no-center",
+    "nasa-dark-matter",
+    "atnf-spectra-info"
+   ],
+   "remove_sources": [],
+   "note": "Only research-abstract pages were cited. Added HyperPhysics Hubble/redshift pages, Ned Wright's tutorial and FAQ (UCLA) and NASA dark-energy page for the basic physics."
+  },
+  {
+   "slug": "atomic-energy-levels",
+   "add_sources": [
+    "chemguide-atomic-structure",
+    "chemguide-electronic-structures",
+    "purdue-bohr-model",
+    "purdue-quantum-numbers",
+    "hyperphysics-bohr-energy",
+    "hyperphysics-sodium-doublet",
+    "nist-codata-rydberg-energy",
+    "aip-bohr-he-spectrum",
+    "atnf-spectra-info"
+   ],
+   "remove_sources": [],
+   "note": "Archive scan and CODATA index were unreadable for the text. Added chemguide atomic structure, Purdue Bohr/quantum pages, HyperPhysics, NIST Rydberg value (2022) and AIP history."
+  },
+  {
+   "slug": "periodic-table-organisation",
+   "add_sources": [
+    "chemguide-atomic-structure",
+    "chemguide-electronic-structures",
+    "chemguide-group1-water",
+    "chemguide-atomic-radius",
+    "chemguide-ionisation-energy",
+    "chemguide-electronegativity",
+    "purdue-size-of-atoms",
+    "purdue-metals-nonmetals"
+   ],
+   "remove_sources": [],
+   "note": "LANL page is only a list; added chemguide and Purdue pages for groups, shells, blocks, reactivity and periodic trends."
+  },
+  {
+   "slug": "mole-and-avogadro-constant",
+   "add_sources": [
+    "nist-codata-avogadro",
+    "nist-codata-molar-gas-constant",
+    "nist-si-base-units",
+    "nist-redefining-mole",
+    "purdue-stoichiometry-mole",
+    "purdue-gas-laws-avogadro",
+    "ciaaw-standard-atomic-weights",
+    "hyperphysics-ideal-gas"
+   ],
+   "remove_sources": [
+    {
+     "id": "codata-2018",
+     "why": "Readable index page only; Avogadro and gas-constant values now cited from their NIST value pages."
+    },
+    {
+     "id": "iupac-ciaaw",
+     "why": "Front page is only a menu; replaced by the CIAAW standard atomic weights page."
+    }
+   ],
+   "note": "CODATA index and CIAAW front page held no values. Added NIST constant and SI pages, Purdue mole/molar-mass and gas pages, CIAAW atomic weights. Balancing and mole-ratio steps found on no readable page."
+  },
+  {
+   "slug": "le-chatelier-principle",
+   "add_sources": [
+    "chemguide-le-chatelier",
+    "chemguide-equilibrium-intro",
+    "chemguide-kc",
+    "purdue-free-energy-equilibrium"
+   ],
+   "remove_sources": [],
+   "note": "Purdue page lacked dynamic equilibrium, Q and ΔG°. Added chemguide equilibrium pages and Purdue free-energy page; activity-based validity still has no readable page."
+  },
+  {
+   "slug": "ph-acids-and-bases",
+   "add_sources": [
+    "purdue-acid-base-definitions",
+    "purdue-ph-ka",
+    "chemguide-acid-base-theories",
+    "chemguide-strong-weak-acids",
+    "chemguide-kw",
+    "chemguide-buffers",
+    "chemguide-indicators"
+   ],
+   "remove_sources": [],
+   "note": "Only NOAA primer and an unreadable PDF were cited. Added Purdue and chemguide acid-base pages; activity, dilute-solution validity and Henderson-Hasselbalch found on no readable page."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "stellar-spectral-classification#1",
+   "v": "SUPPORTED",
+   "src": "atnf-spectral-classes",
+   "quote": "The standard spectral class classification scheme is thus based on temperature. Most stars fit into one of the following types or spectral classes: O, B, A, F, G, K, M"
+  },
+  {
+   "sid": "stellar-spectral-classification#2",
+   "v": "FIX",
+   "new": "Stars come in colours: blue stars are the hottest, yellow ones like the Sun are in between, and red stars are the coolest.",
+   "src": "atnf-star-colour",
+   "quote": "Hot stars appear blue because most energy is emitted in the bluer parts of the spectrum. There is little emission in the blue parts of the spectrum for cool stars",
+   "why": "Page lists O (hottest) as blue, B as blue-white; Sun appears pale yellow."
+  },
+  {
+   "sid": "stellar-spectral-classification#3",
+   "v": "SUPPORTED",
+   "src": "atnf-star-colour",
+   "quote": "The colour of a star is primarily a function of its effective temperature."
+  },
+  {
+   "sid": "stellar-spectral-classification#4",
+   "v": "SUPPORTED",
+   "src": "atnf-spectra-types",
+   "quote": "Photons of specific frequency can be absorbed by electrons in the diffuse outer layer of gas, causing the electron to change energy levels."
+  },
+  {
+   "sid": "stellar-spectral-classification#5",
+   "v": "SUPPORTED",
+   "src": "atnf-spectral-classes",
+   "quote": "Why do different stars have different lines? This question is the key to helping us classify stars."
+  },
+  {
+   "sid": "stellar-spectral-classification#6",
+   "v": "SUPPORTED",
+   "src": "nasa-sun-facts",
+   "quote": "Star type: G2 V, yellow dwarf main-sequence star"
+  },
+  {
+   "sid": "stellar-spectral-classification#7",
+   "v": "FIX",
+   "new": "Most stars show continuous spectra crossed by absorption lines.",
+   "src": "atnf-spectra-types",
+   "quote": "Stars of different temperatures, size and metallicities will have different spectra but most exhibit absorption lines",
+   "why": "Page says most stars, not all, show absorption lines."
+  },
+  {
+   "sid": "stellar-spectral-classification#8",
+   "v": "SUPPORTED",
+   "src": "atnf-spectral-classes",
+   "quote": "F and G stars have lines corresponding to ionised Ca+. The K and M stars have many more lines visible but the Balmer series is very weak."
+  },
+  {
+   "sid": "stellar-spectral-classification#9",
+   "v": "FIX",
+   "new": "The sequence has been extended to cooler dwarfs of types L, T and Y.",
+   "src": "pecaut-mamajek-2013",
+   "quote": "nor the properties of dwarfs of # types L, T, Y",
+   "why": "Table lists L, T, Y dwarfs; it does not call them brown dwarfs."
+  },
+  {
+   "sid": "stellar-spectral-classification#10",
+   "v": "SUPPORTED",
+   "src": "atnf-spectral-classes",
+   "quote": "The basic system of a letter to denote spectral class is further refined by adding a number from 0 to 9 following it."
+  },
+  {
+   "sid": "stellar-spectral-classification#11",
+   "v": "FIX",
+   "new": "Line strengths depend mainly on the temperature of a star's outer gas; missing lines do not mean the element is missing.",
+   "src": "atnf-spectral-classes",
+   "quote": "The variations in spectral lines for different stars are due primarily to the difference in temperature of the outer layers of gas in the star.",
+   "why": "Page gives temperature cause and helium example; no Boltzmann or Saha equations."
+  },
+  {
+   "sid": "stellar-spectral-classification#12",
+   "v": "SUPPORTED",
+   "src": "atnf-spectral-classes",
+   "quote": "two stars could have the same effective temperature (hence also colour and spectral class) but vary enormously in luminosity and thus absolute magnitude"
+  },
+  {
+   "sid": "stellar-spectral-classification#13",
+   "v": "FIX",
+   "new": "Measurement: types are assigned against standard stars, and tables give mean effective temperatures and colours for each type (e.g.",
+   "src": "pecaut-mamajek-2013",
+   "quote": "The author's notes on standard stars and mean parameters for stars # for each dwarf spectral type",
+   "why": "Table gives mean Teff and colours per type; 'calibrated against' overstates it."
+  },
+  {
+   "sid": "stellar-spectral-classification#14",
+   "v": "SUPPORTED",
+   "src": "pecaut-mamajek-2013",
+   "quote": "A Modern Mean Dwarf Stellar Color and Effective Temperature Sequence"
+  },
+  {
+   "sid": "stellar-spectral-classification#15",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "stellar-spectral-classification#16",
+   "v": "FIX",
+   "new": "In stars, red means relatively cool and blue means hot.",
+   "src": "atnf-star-colour",
+   "quote": "There is little emission in the blue parts of the spectrum for cool stars - they appear red.",
+   "why": "Tap-label comparison is not on the page."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#1",
+   "v": "SUPPORTED",
+   "src": "atnf-hr-diagram",
+   "quote": "The majority of stars, including our Sun, are found along a region called the Main Sequence."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#2",
+   "v": "SUPPORTED",
+   "src": "atnf-hr-diagram",
+   "quote": "Their resultant plots showed that the relationship between temperature and luminosity of a star was not random but instead appeared to fall into distinct groups."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#3",
+   "v": "SUPPORTED",
+   "src": "atnf-hr-diagram",
+   "quote": "the effective temperature does not increase as it goes from left to right, it actually decreases, that is the highest temperature is on the left-hand side"
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#4",
+   "v": "SUPPORTED",
+   "src": "atnf-hr-diagram",
+   "quote": "The majority of stars, including our Sun, are found along a region called the Main Sequence."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#5",
+   "v": "SUPPORTED",
+   "src": "atnf-hr-diagram",
+   "quote": "The fact that they are so dim however, means that they must be extremely small and have a very low surface area."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#6",
+   "v": "SUPPORTED",
+   "src": "atnf-hr-diagram",
+   "quote": "These stars are fusing hydrogen to helium in their cores."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#7",
+   "v": "SUPPORTED",
+   "src": "esa-gaia-hrd-2018",
+   "quote": "Massive stars, which have bluer or whiter colours, are found in the upper left end of the main sequence, while intermediate-mass stars like our Sun"
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#8",
+   "v": "SUPPORTED",
+   "src": "atnf-post-main-sequence",
+   "quote": "A star remains on the main sequence as long as there is hydrogen in its core that it can fuse into helium."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#9",
+   "v": "FIX",
+   "new": "Luminosity, radius and effective temperature are linked by L = 4πR²σT_eff⁴, so at the same temperature a more luminous star is bigger.",
+   "src": "atnf-hr-diagram",
+   "quote": "it must have a greater total power output therefore must have a much greater surface area – the more luminous star is bigger",
+   "why": "Page draws the size inference; constant-radius diagonal lines are not stated."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#10",
+   "v": "SUPPORTED",
+   "src": "atnf-star-clusters",
+   "quote": "The further down the main sequence the turnoff point is, the older the cluster."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#11",
+   "v": "SUPPORTED",
+   "src": "esa-gaia-hrd-2018",
+   "quote": "Information about stellar distances is fundamental to calculate the true brightness, or absolute magnitude, of stars."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#12",
+   "v": "FIX",
+   "new": "Gaia distances) plus apparent brightness; temperature from colour or spectral type.",
+   "src": "atnf-hr-diagram",
+   "quote": "A third alternative along the horizontal axis is to use spectral class. Of course, all three quantities are essentially showing the same thing.",
+   "why": "Parallax is not named on the readable pages; Gaia distances are."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#13",
+   "v": "SUPPORTED",
+   "src": "atnf-hr-diagram",
+   "quote": "We can see this from the full expression for luminosity in equation 4.6: L ≈ 4πR2σT4 (4.6)"
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#14",
+   "v": "SUPPORTED",
+   "src": "atnf-spectral-classes",
+   "quote": "This is the temperature of a black body having the same size and luminosity as the star and is determined by Stefan’s Law."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#15",
+   "v": "FIX",
+   "new": "L = luminosity (Sun: 3.828 × 10²⁶ W) [W]",
+   "src": "nssdc-sun-factsheet",
+   "quote": "Luminosity (1024 J/s) 382.8",
+   "why": "Readable page gives 382.8 × 10²⁴ J/s; 'IAU nominal' label is only in the PDF."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#16",
+   "v": "SUPPORTED",
+   "src": "atnf-hr-diagram",
+   "quote": "therefore must have a much greater surface area – the more luminous star is bigger"
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#17",
+   "v": "SUPPORTED",
+   "src": "nist-codata-stefan-boltzmann",
+   "quote": "5.670 374 419... x 10-8 W m-2 K-4"
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#18",
+   "v": "SUPPORTED",
+   "src": "atnf-spectral-classes",
+   "quote": "By temperature we really mean the effective temperature of the star (sometimes called the surface temperature)."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#19",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "hertzsprung-russell-diagram#20",
+   "v": "FIX",
+   "new": "A star drifts only slightly within the band while fusing core hydrogen, then leaves the main sequence.",
+   "src": "atnf-post-main-sequence",
+   "quote": "as a main sequence star ages its luminosity increases slightly, resulting in it expanding and its outer layer cooling",
+   "why": "Page says stars brighten slightly within the band, not stay at one point."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#1",
+   "v": "FIX",
+   "new": "Main-sequence stars like the Sun shine by fusing hydrogen into helium in their hot cores.",
+   "src": "atnf-main-sequence",
+   "quote": "Main sequence stars are characterised by the source of their energy. They are all undergoing fusion of hydrogen into helium within their cores.",
+   "why": "Page states this for main-sequence stars, not all stars."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#2",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "The nuclear fusion in the cores of main sequence stars involves positive hydrogen nuclei, ionised hydrogen atoms or protons, to slam together, releasing energy in the process."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#3",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "Nuclear fusion only starts in the cores of stars when the density in the core is great and the temperature reaches about 10 million K."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#4",
+   "v": "SUPPORTED",
+   "src": "nasa-msfc-solar-interior",
+   "quote": "These reactions release the energy that ultimately leaves the surface as visible light."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#5",
+   "v": "SUPPORTED",
+   "src": "nasa-sun-facts",
+   "quote": "Nuclear reactions here – where hydrogen is fused to form helium – power the Sun’s heat and light."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#6",
+   "v": "SUPPORTED",
+   "src": "nasa-msfc-solar-interior",
+   "quote": "In the first step two protons collide to produce deuterium, a positron, and a neutrino."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#7",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "You will recall that the mass of a helium-4 nucleus is slightly less than the sum of the four separate protons needed to form it."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#8",
+   "v": "FIX",
+   "new": "Each complete proton–proton cycle releases about 25 MeV.",
+   "src": "hyperphysics-proton-proton",
+   "quote": "A reaction cycle yields about 25 MeV of energy.",
+   "why": "PDG review unreadable; HyperPhysics gives about 25 MeV per cycle."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#9",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "ppI: 4H-1 → He-4 + 2e+ + 2ν + 2γ"
+  },
+  {
+   "sid": "stellar-nuclear-fusion#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-proton-proton",
+   "quote": "it was realized that on this scale the protons must be considered to have wave properties and that there was the possibility of tunneling through the coulomb barrier"
+  },
+  {
+   "sid": "stellar-nuclear-fusion#11",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "Stars with a mass of about 1.5 solar masses or more produce most of their energy by a different form of hydrogen fusion, the CNO cycle."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#12",
+   "v": "SUPPORTED",
+   "src": "atnf-spectra-info",
+   "quote": "This information is used to compile harmonic oscillation modes for the Sun which provides details about the solar interior"
+  },
+  {
+   "sid": "stellar-nuclear-fusion#13",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "ppI: 4H-1 → He-4 + 2e+ + 2ν + 2γ"
+  },
+  {
+   "sid": "stellar-nuclear-fusion#14",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "four hydrogen nuclei, protons, undergo a sequence of fusion reactions to produce a helium-4 nucleus"
+  },
+  {
+   "sid": "stellar-nuclear-fusion#15",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "four hydrogen nuclei, protons, undergo a sequence of fusion reactions to produce a helium-4 nucleus"
+  },
+  {
+   "sid": "stellar-nuclear-fusion#16",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "Positrons are the antiparticle of electrons."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-proton-proton",
+   "quote": "This process requires energy and produces a positron and an electron neutrino."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#18",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "E = Δm c2 where Δm is the change in mass. (Equation 6.2)"
+  },
+  {
+   "sid": "stellar-nuclear-fusion#19",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "E = Δm c2 where Δm is the change in mass."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#20",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "where E is the energy, m the mass and c the speed of light in a vacuum"
+  },
+  {
+   "sid": "stellar-nuclear-fusion#21",
+   "v": "SUPPORTED",
+   "src": "atnf-main-sequence",
+   "quote": "This mass difference is what accounts for the energy released according to Einstein’s famous equation"
+  },
+  {
+   "sid": "stellar-nuclear-fusion#22",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "stellar-nuclear-fusion#23",
+   "v": "FIX",
+   "new": "Burning is a chemical reaction; the Sun is powered by nuclear fusion, which is a nuclear reaction, not a chemical one.",
+   "src": "atnf-main-sequence",
+   "quote": "“Burning” implies a combustion reaction with oxygen but the process within stellar cores is a nuclear reaction, not a chemical one.",
+   "why": "Energy-per-kilogram comparison is not on a readable page."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-redshift",
+   "quote": "it becomes evident that the more distant galaxies are moving away from us faster. This is the kind of result one would expect for an expanding universe."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#2",
+   "v": "SUPPORTED",
+   "src": "atnf-spectra-info",
+   "quote": "the spectral lines would appear to shift towards the longer wavelength or redder part of the spectrum. Such a shift is termed a redshift."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-redshift",
+   "quote": "led Hubble to the fact that the red shift (recession speed) is proportional to distance"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#4",
+   "v": "FIX",
+   "new": "This tells us the universe is expanding: space itself is growing, so galaxies outside our own bound group move apart.",
+   "src": "hyperphysics-hubble-law",
+   "quote": "Another approach to the Hubble parameter gives emphasis to the fact that space itself is expanding",
+   "why": "'Not flying through space' contrast is not stated on the pages."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#5",
+   "v": "FRAMING",
+   "why": "Raisin-dough picture is a pedagogical analogy."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#6",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-tutorial-1",
+   "quote": "claim that the radial velocities of galaxies are proportional to their distance."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-hubble-law",
+   "quote": "The proportionality between recession velocity and distance in the Hubble Law is called the Hubble constant"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#8",
+   "v": "FIX",
+   "new": "Distances come from a ladder of methods: Cepheid variables, the main standard candle for nearby galaxies, then type Ia supernovae for more distant ones.",
+   "src": "hyperphysics-hubble-law",
+   "quote": "Distance measurement to nearby galaxies uses Cepheid variables as the main standard candle, but more distant galaxies must be examined",
+   "why": "Parallax rung is not on the readable pages."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#9",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-tutorial-1",
+   "quote": "The redshift z is defined such that: 1 + z = lambda(observed)/lambda(emitted)"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-redshift",
+   "quote": "then R=1/4 and we imply that the universe has expanded by a factor of four since light left that object"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#11",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-tutorial-1",
+   "quote": "Hubble's data in 1929 is actually quite poor, since individual galaxies have peculiar velocities of several hundred km/sec"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#12",
+   "v": "FRAMING",
+   "why": "Pedagogical analogy."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#13",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-faq",
+   "quote": "we see no edge or boundary or center of expansion. Thus the Universe is not expanding into anything that we can see"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#14",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-tutorial-1",
+   "quote": "v = dD/dt = H*D"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-redshift",
+   "quote": "At such large values of z, the redshift is mainly the cosmological redshift, and not a valid measure of the actual recessional velocity of the object with respect to us."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-hubble-law",
+   "quote": "a direct correlation between the distance to a galaxy and its recessional velocity as determined by the red shift"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#17",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-tutorial-1",
+   "quote": "The slope of the fitted line is 464 km/sec/Mpc, and is now known as the Hubble constant, Ho."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-hubble-law",
+   "quote": "it differs from the proper distance by less than 5% for z<2"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#19",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-tutorial-1",
+   "quote": "1 + z = lambda(observed)/lambda(emitted)"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#20",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-tutorial-1",
+   "quote": "The redshift z is defined such that: 1 + z = lambda(observed)/lambda(emitted)"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#21",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-tutorial-1",
+   "quote": "1 + z = lambda(observed)/lambda(emitted) where lambda is the wavelength of a line or feature in the spectrum of an object"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#22",
+   "v": "SUPPORTED",
+   "src": "wright-cosmology-tutorial-1",
+   "quote": "1 + z = lambda(observed)/lambda(emitted) where lambda is the wavelength of a line or feature in the spectrum of an object"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#23",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#24",
+   "v": "FIX",
+   "new": "It is not an explosion from a point: it has no centre, because all positions in the universe are equivalent.",
+   "src": "wright-no-center",
+   "quote": "The Big Bang has no center. It is not an explosion radiating from a point.",
+   "why": "'Everywhere at once from a hot dense state' wording is not on the page."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#25",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#26",
+   "v": "FIX",
+   "new": "Bound systems, such as planets held to the Sun by gravity, do not expand with the universe.",
+   "src": "wright-cosmology-faq",
+   "quote": "Planets are going around the Sun in fixed size orbits because they are bound to the Sun.",
+   "why": "Page gives gravitational binding only; electromagnetism and atoms are not discussed."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#27",
+   "v": "SUPPORTED",
+   "src": "freedman-2021",
+   "quote": "the claimed tension in Ho between the locally-measured and the CMB-inferred value"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#28",
+   "v": "SUPPORTED",
+   "src": "riess-2022",
+   "quote": "H0=73.04+-1.04 km/s/Mpc, which includes systematics"
+  },
+  {
+   "sid": "expanding-universe-hubble-law#29",
+   "v": "SUPPORTED",
+   "src": "riess-2022",
+   "quote": "The source of this now long-standing discrepancy between direct and cosmological routes to determining the Hubble constant remains unknown."
+  },
+  {
+   "sid": "expanding-universe-hubble-law#30",
+   "v": "SUPPORTED",
+   "src": "nasa-dark-matter",
+   "quote": "Dark energy is the name scientists have given to whatever is causing our universe to expand at an accelerating rate over time — another cosmic mystery."
+  },
+  {
+   "sid": "atomic-energy-levels#1",
+   "v": "FIX",
+   "new": "An atom is a nucleus of protons and neutrons surrounded by electrons that can only have certain energies.",
+   "src": "chemguide-atomic-structure",
+   "quote": "The nucleus is at the centre of the atom and contains the protons and neutrons.",
+   "why": "Pages do not give the nucleus size; 'tiny' removed."
+  },
+  {
+   "sid": "atomic-energy-levels#2",
+   "v": "FIX",
+   "new": "An atom has a heavy centre called the nucleus, made of protons (positive charge) and neutrons (no charge), surrounded by much lighter electrons (negative charge).",
+   "src": "chemguide-atomic-structure",
+   "quote": "Virtually all the mass of the atom is concentrated in the nucleus, because the electrons weigh so little.",
+   "why": "Nucleus size is not stated; 'tiny' removed."
+  },
+  {
+   "sid": "atomic-energy-levels#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bohr-energy",
+   "quote": "The electrons in free atoms can only be found in certain discrete energy states."
+  },
+  {
+   "sid": "atomic-energy-levels#4",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "The energy of the light emitted or absorbed is exactly equal to the difference between the energies of the orbits."
+  },
+  {
+   "sid": "atomic-energy-levels#5",
+   "v": "FIX",
+   "new": "That is why sodium street lamps glow with their own bright yellow light.",
+   "src": "hyperphysics-sodium-doublet",
+   "quote": "The well known bright doublet which is responsible for the bright yellow light from a sodium lamp",
+   "why": "Neon signs are not on a readable page."
+  },
+  {
+   "sid": "atomic-energy-levels#6",
+   "v": "SUPPORTED",
+   "src": "chemguide-atomic-structure",
+   "quote": "the number of protons defines what sort of element you are talking about"
+  },
+  {
+   "sid": "atomic-energy-levels#7",
+   "v": "SUPPORTED",
+   "src": "chemguide-atomic-structure",
+   "quote": "Isotopes are atoms which have the same atomic number but different mass numbers. They have the same number of protons but different numbers of neutrons."
+  },
+  {
+   "sid": "atomic-energy-levels#8",
+   "v": "FIX",
+   "new": "Each element has its own set of energy levels and therefore its own pattern of spectral lines — a fingerprint used to identify elements, even in a distant star.",
+   "src": "atnf-spectra-info",
+   "quote": "The presence of a spectral line corresponding to a specific energy transition for an ion, element or molecule in the spectrum of a star",
+   "why": "Page covers stars; laboratory-sample use is not stated."
+  },
+  {
+   "sid": "atomic-energy-levels#9",
+   "v": "SUPPORTED",
+   "src": "chemguide-electronic-structures",
+   "quote": "The outer electron governs their properties and that electron is in the same sort of orbital in both of the elements."
+  },
+  {
+   "sid": "atomic-energy-levels#10",
+   "v": "FIX",
+   "new": "Bohr's model of hydrogen gave its line wavelengths from two integers n₁ and n₂ and the Rydberg constant; transitions down to n = 2 give the visible Balmer lines.",
+   "src": "purdue-bohr-model",
+   "quote": "In this equation, n1 and n2 are both integers and RH is the proportionality constant known as the Rydberg constant.",
+   "why": "Formula is an image on readable pages; text gives integers and Rydberg constant."
+  },
+  {
+   "sid": "atomic-energy-levels#11",
+   "v": "FIX",
+   "new": "Energy levels are Eₙ = −R∞hc/n², with R∞hc = 13.605 693 122 990 eV (CODATA 2022).",
+   "src": "nist-codata-rydberg-energy",
+   "quote": "13.605 693 122 990 eV",
+   "why": "Readable NIST page gives the CODATA 2022 value, last digits 990."
+  },
+  {
+   "sid": "atomic-energy-levels#12",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "The Bohr model works for one-electron atoms or ions only because certain factors present in more complex atoms are not present in these atoms or ions."
+  },
+  {
+   "sid": "atomic-energy-levels#13",
+   "v": "FIX",
+   "new": "Measurement: atomic spectroscopy; reference wavelengths and energy levels are compiled in the NIST Atomic Spectra Database.",
+   "src": "nist-asd",
+   "quote": "critically evaluated data on atomic energy levels, wavelengths, and transition probabilities",
+   "why": "Page does not describe emission and absorption methods."
+  },
+  {
+   "sid": "atomic-energy-levels#14",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "Bohr then used classical physics to show that the energy of an electron in any one of these orbits is inversely proportional to the square of the integer n."
+  },
+  {
+   "sid": "atomic-energy-levels#15",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "The Bohr model works for one-electron atoms or ions only"
+  },
+  {
+   "sid": "atomic-energy-levels#16",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "the energy of an electron in any one of these orbits is inversely proportional to the square of the integer n"
+  },
+  {
+   "sid": "atomic-energy-levels#17",
+   "v": "SUPPORTED",
+   "src": "nist-codata-rydberg-energy",
+   "quote": "Rydberg constant times hc in eV"
+  },
+  {
+   "sid": "atomic-energy-levels#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-bohr-energy",
+   "quote": "In the hydrogenic case, the number n is the principal quantum number."
+  },
+  {
+   "sid": "atomic-energy-levels#19",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "The energy of the light emitted or absorbed is exactly equal to the difference between the energies of the orbits."
+  },
+  {
+   "sid": "atomic-energy-levels#20",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "h is a constant known as Planck's constant, which is equal to 6.626 x 10-34 J-s."
+  },
+  {
+   "sid": "atomic-energy-levels#21",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "Second, he assumed that the energy of a photon is proportional to its frequency. E = hv"
+  },
+  {
+   "sid": "atomic-energy-levels#22",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "atomic-energy-levels#23",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "The electron in a hydrogen atom travels around the nucleus in a circular orbit."
+  },
+  {
+   "sid": "atomic-energy-levels#24",
+   "v": "SUPPORTED",
+   "src": "purdue-bohr-model",
+   "quote": "describes the probability that an electron can be found in a given region of space at a given time"
+  },
+  {
+   "sid": "atomic-energy-levels#25",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "atomic-energy-levels#26",
+   "v": "FIX",
+   "new": "Almost all of an atom's mass is in the nucleus, and the electrons lie at considerable distances from it.",
+   "src": "chemguide-atomic-structure",
+   "quote": "Virtually all the mass of the atom is concentrated in the nucleus, because the electrons weigh so little.",
+   "why": "Nucleus size relative to the atom is not stated; distance of electrons is."
+  },
+  {
+   "sid": "atomic-energy-levels#27",
+   "v": "SUPPORTED",
+   "src": "aip-bohr-he-spectrum",
+   "quote": "Bohr’s theory proved capable of not just reproducing what was well known and well established, such as the Balmer series or the Rydberg constant for hydrogen"
+  },
+  {
+   "sid": "periodic-table-organisation#1",
+   "v": "SUPPORTED",
+   "src": "chemguide-atomic-structure",
+   "quote": "The number of electrons in the outer level is the same as the group number."
+  },
+  {
+   "sid": "periodic-table-organisation#2",
+   "v": "SUPPORTED",
+   "src": "chemguide-atomic-structure",
+   "quote": "The atomic number is tied to the position of the element in the Periodic Table and therefore the number of protons defines what sort of element you are talking about."
+  },
+  {
+   "sid": "periodic-table-organisation#3",
+   "v": "SUPPORTED",
+   "src": "chemguide-electronic-structures",
+   "quote": "There is strong evidence for this in the similarities in the chemistry of elements like sodium"
+  },
+  {
+   "sid": "periodic-table-organisation#4",
+   "v": "SUPPORTED",
+   "src": "chemguide-group1-water",
+   "quote": "All of these metals react vigorously or even explosively with cold water."
+  },
+  {
+   "sid": "periodic-table-organisation#5",
+   "v": "FIX",
+   "new": "The far-right column holds the noble gases, such as neon, which do not normally form chemical bonds.",
+   "src": "chemguide-atomic-radius",
+   "quote": "You have to ignore the noble gas at the end of each period. Because neon and argon don't form bonds",
+   "why": "Page says they don't form bonds; 'hardly react at all' reworded to match."
+  },
+  {
+   "sid": "periodic-table-organisation#6",
+   "v": "FIX",
+   "new": "Across each row (period) the outer electrons go into the same shell, such as the 2-level from lithium to fluorine.",
+   "src": "chemguide-atomic-radius",
+   "quote": "From lithium to fluorine, those electrons are all in the 2-level, being screened by the 1s2 electrons.",
+   "why": "Page shows the shell for period 2; no general statement about successive shells."
+  },
+  {
+   "sid": "periodic-table-organisation#7",
+   "v": "SUPPORTED",
+   "src": "chemguide-electronic-structures",
+   "quote": "The outer electron governs their properties and that electron is in the same sort of orbital in both of the elements."
+  },
+  {
+   "sid": "periodic-table-organisation#8",
+   "v": "SUPPORTED",
+   "src": "purdue-metals-nonmetals",
+   "quote": "elements toward the top of a column of the periodic table are the most nonmetallic, while elements toward the bottom of a column are the most metallic"
+  },
+  {
+   "sid": "periodic-table-organisation#9",
+   "v": "SUPPORTED",
+   "src": "chemguide-electronic-structures",
+   "quote": "d-block elements are elements in which the last electron to be added to the atom using the Aufbau Principle is in a d orbital."
+  },
+  {
+   "sid": "periodic-table-organisation#10",
+   "v": "SUPPORTED",
+   "src": "purdue-size-of-atoms",
+   "quote": "The metallic radius becomes smaller as we go from left to right across a row of the periodic table because the number of protons in the nucleus also increases"
+  },
+  {
+   "sid": "periodic-table-organisation#11",
+   "v": "FIX",
+   "new": "Shielding is estimated with simple approximate rules, such as Slater's.",
+   "src": "slater-1930",
+   "quote": "simple rules are set up giving approximate analytic atomic wave functions for all the atoms",
+   "why": "Abstract describes simple approximate rules; wording aligned."
+  },
+  {
+   "sid": "periodic-table-organisation#12",
+   "v": "FIX",
+   "new": "Exceptions occur, such as the electron configurations of chromium and copper.",
+   "src": "chemguide-electronic-structures",
+   "quote": "Remember that chromium and copper have electronic structures which break the pattern in the first row of the d-block.",
+   "why": "Close subshell energies and relativistic effects are not on a readable page."
+  },
+  {
+   "sid": "periodic-table-organisation#13",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "periodic-table-organisation#14",
+   "v": "SUPPORTED",
+   "src": "lanl-periodic-table",
+   "quote": "52 127.6 Te Tellurium 53 126.9 I Iodine"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#1",
+   "v": "SUPPORTED",
+   "src": "nist-si-base-units",
+   "quote": "One mole contains exactly 6.02214076 × 1023 elementary entities."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#2",
+   "v": "SUPPORTED",
+   "src": "nist-redefining-mole",
+   "quote": "18 grams of water—a macro quantity you can easily see and measure—contains approximately 600 billion trillion individual water molecules—a submicroscopic quantity not easily measured"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#3",
+   "v": "SUPPORTED",
+   "src": "nist-si-base-units",
+   "quote": "One mole contains exactly 6.02214076 × 1023 elementary entities."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#4",
+   "v": "FIX",
+   "new": "The handy part: a mole of any element weighs, in grams, its atomic weight shown on the periodic table — so weighing a sample tells you how many atoms it contains.",
+   "src": "purdue-stoichiometry-mole",
+   "quote": "A mole of any atoms has a mass in grams equal to the atomic weight of the element.",
+   "why": "Page uses atomic weight, not mass number."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#5",
+   "v": "SUPPORTED",
+   "src": "purdue-stoichiometry-mole",
+   "quote": "it is easy to choose the correct unit factor to convert grams of sugar into moles of sugar"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#6",
+   "v": "FIX",
+   "new": "Counting particles in moles lets chemists work out exactly how much of each substance a reaction needs (stoichiometry).",
+   "src": "nist-redefining-mole",
+   "quote": "Because of this, you can easily design chemical reactions at the atomic level that would produce exactly the amount of substance you need",
+   "why": "Mole ratios from balanced equations are not stated on a readable page."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#7",
+   "v": "SUPPORTED",
+   "src": "purdue-gas-laws-avogadro",
+   "quote": "equal volumes of different gases collected under similar conditions contain the same number of particles"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#8",
+   "v": "DROP",
+   "why": "Balancing step is on no readable page found (Purdue stoichiometry-problem pages 404)."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#9",
+   "v": "SUPPORTED",
+   "src": "purdue-stoichiometry-mole",
+   "quote": "it is easy to choose the correct unit factor to convert grams of sugar into moles of sugar"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#10",
+   "v": "DROP",
+   "why": "Mole-ratio step is on no readable page found."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#11",
+   "v": "FIX",
+   "new": "Convert back to the mass asked for.",
+   "src": "purdue-stoichiometry-mole",
+   "quote": "A pair of unit factors can be constructed from the molecular weight or molar mass.",
+   "why": "Page covers mass-mole conversion; gas volumes not covered."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#12",
+   "v": "FIX",
+   "new": "In the revised SI the Avogadro constant N_A = 6.022 140 76 × 10²³ mol⁻¹ is exact, and the mole is defined by it.",
+   "src": "nist-si-base-units",
+   "quote": "This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol−1 and is called the Avogadro number.",
+   "why": "Year 2019 is not stated in the definition text."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#13",
+   "v": "SUPPORTED",
+   "src": "nist-codata-molar-gas-constant",
+   "quote": "8.314 462 618... J mol-1 K-1 Standard uncertainty (exact)"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#14",
+   "v": "SUPPORTED",
+   "src": "ciaaw-standard-atomic-weights",
+   "quote": "Range in isotopic composition of normal terrestrial material prevents a more precise standard atomic weight being given"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#15",
+   "v": "SUPPORTED",
+   "src": "purdue-stoichiometry-mole",
+   "quote": "We then use Avogadro's number to determine the number of C12H22O11 molecules in our sample."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#16",
+   "v": "SUPPORTED",
+   "src": "nist-si-base-units",
+   "quote": "The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#17",
+   "v": "SUPPORTED",
+   "src": "purdue-stoichiometry-mole",
+   "quote": "convert grams of sugar into moles of sugar"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#18",
+   "v": "SUPPORTED",
+   "src": "purdue-stoichiometry-mole",
+   "quote": "A mole of C12H22O11 would have a mass of 342.299 grams.This quantity is known as the molar mass"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "N = number of molecules"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#20",
+   "v": "SUPPORTED",
+   "src": "nist-codata-avogadro",
+   "quote": "6.022 140 76 x 1023 mol-1 Standard uncertainty (exact)"
+  },
+  {
+   "sid": "mole-and-avogadro-constant#21",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#22",
+   "v": "SUPPORTED",
+   "src": "purdue-stoichiometry-mole",
+   "quote": "A mole of any atoms has a mass in grams equal to the atomic weight of the element."
+  },
+  {
+   "sid": "le-chatelier-principle#1",
+   "v": "SUPPORTED",
+   "src": "chemguide-le-chatelier",
+   "quote": "If a dynamic equilibrium is disturbed by changing the conditions, the position of equilibrium moves to counteract the change."
+  },
+  {
+   "sid": "le-chatelier-principle#2",
+   "v": "SUPPORTED",
+   "src": "chemguide-equilibrium-intro",
+   "quote": "A reversible reaction is one which can be made to go in either direction depending on the conditions."
+  },
+  {
+   "sid": "le-chatelier-principle#3",
+   "v": "SUPPORTED",
+   "src": "chemguide-equilibrium-intro",
+   "quote": "Eventually, the rates of the two reactions will become equal."
+  },
+  {
+   "sid": "le-chatelier-principle#4",
+   "v": "SUPPORTED",
+   "src": "chemguide-equilibrium-intro",
+   "quote": "At equilibrium, the quantities of everything present in the mixture remain constant, although the reactions are still continuing."
+  },
+  {
+   "sid": "le-chatelier-principle#5",
+   "v": "SUPPORTED",
+   "src": "purdue-le-chatelier",
+   "quote": "A change in one of the variables that describe a system at equilibrium produces a shift in the position of the equilibrium that counteracts the effect of this change."
+  },
+  {
+   "sid": "le-chatelier-principle#6",
+   "v": "FRAMING",
+   "why": "Pedagogical analogy."
+  },
+  {
+   "sid": "le-chatelier-principle#7",
+   "v": "SUPPORTED",
+   "src": "purdue-le-chatelier",
+   "quote": "Adding an excess of one of the products would have the opposite effect; it would shift the equilibrium toward the reactants."
+  },
+  {
+   "sid": "le-chatelier-principle#8",
+   "v": "SUPPORTED",
+   "src": "chemguide-le-chatelier",
+   "quote": "Increasing the pressure on a gas reaction shifts the position of equilibrium towards the side with fewer molecules."
+  },
+  {
+   "sid": "le-chatelier-principle#9",
+   "v": "SUPPORTED",
+   "src": "purdue-le-chatelier",
+   "quote": "Changes in the temperature of the system, however, affect the position of the equilibrium by changing the magnitude of the equilibrium constant for the reaction."
+  },
+  {
+   "sid": "le-chatelier-principle#10",
+   "v": "SUPPORTED",
+   "src": "purdue-le-chatelier",
+   "quote": "raising the temperature of this system is equivalent to adding excess product to the system. The equilibrium constant therefore decreases with increasing temperature."
+  },
+  {
+   "sid": "le-chatelier-principle#11",
+   "v": "SUPPORTED",
+   "src": "chemguide-le-chatelier",
+   "quote": "A catalyst speeds up the rate at which a reaction reaches dynamic equilibrium."
+  },
+  {
+   "sid": "le-chatelier-principle#12",
+   "v": "FIX",
+   "new": "For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b) at equilibrium.",
+   "src": "chemguide-kc",
+   "quote": "the substances on the right-hand side of the equation are written at the top of the Kc expression, and those on the left-hand side at the bottom",
+   "why": "'Strictly in activities' is not on a readable page."
+  },
+  {
+   "sid": "le-chatelier-principle#13",
+   "v": "FIX",
+   "new": "The reaction quotient Q has the same form at any moment: when Q is small (mostly reactants) the reaction runs forward, and at Q = K it is at equilibrium.",
+   "src": "purdue-free-energy-equilibrium",
+   "quote": "relatively far from equilibrium and the reaction must shift to the right to reach equilibrium",
+   "why": "Page shows small Q shifts right and Q = K is equilibrium; no explicit Q > K rule."
+  },
+  {
+   "sid": "le-chatelier-principle#14",
+   "v": "FIX",
+   "new": "K is related to the standard Gibbs energy change by ΔG° = −RT ln K, and because ΔG° depends on temperature, so does K.",
+   "src": "purdue-free-energy-equilibrium",
+   "quote": "As a result, the equilibrium constant must depend on the temperature of the reaction.",
+   "why": "Van 't Hoff equation is not named on a readable page."
+  },
+  {
+   "sid": "le-chatelier-principle#15",
+   "v": "SUPPORTED",
+   "src": "chemguide-le-chatelier",
+   "quote": "Le Chatelier's Principle is no more than a useful guide to help you work out what happens"
+  },
+  {
+   "sid": "le-chatelier-principle#16",
+   "v": "SUPPORTED",
+   "src": "chemguide-kc",
+   "quote": "The indices (the powers that you have to raise the concentrations to - for example, squared or cubed or whatever) are just the numbers that appear in the equation."
+  },
+  {
+   "sid": "le-chatelier-principle#17",
+   "v": "DROP",
+   "why": "Ideal-solution and activity validity is on no readable page found."
+  },
+  {
+   "sid": "le-chatelier-principle#18",
+   "v": "SUPPORTED",
+   "src": "chemguide-kc",
+   "quote": "The equilibrium constant always has the same value (provided you don't change the temperature)"
+  },
+  {
+   "sid": "le-chatelier-principle#19",
+   "v": "SUPPORTED",
+   "src": "chemguide-kc",
+   "quote": "you still measure concentrations in mol dm-3"
+  },
+  {
+   "sid": "le-chatelier-principle#20",
+   "v": "SUPPORTED",
+   "src": "chemguide-kc",
+   "quote": "are just the numbers that appear in the equation"
+  },
+  {
+   "sid": "le-chatelier-principle#21",
+   "v": "SUPPORTED",
+   "src": "purdue-free-energy-equilibrium",
+   "quote": "= - RT ln K This equation allows us to calculate the equilibrium constant for any reaction from the standard-state free energy of reaction, or vice versa."
+  },
+  {
+   "sid": "le-chatelier-principle#22",
+   "v": "SUPPORTED",
+   "src": "purdue-free-energy-equilibrium",
+   "quote": "is equal to the standard-state free energy of reaction"
+  },
+  {
+   "sid": "le-chatelier-principle#23",
+   "v": "SUPPORTED",
+   "src": "purdue-free-energy-equilibrium",
+   "quote": "R is the ideal gas constant in units of J/mol-K"
+  },
+  {
+   "sid": "le-chatelier-principle#24",
+   "v": "SUPPORTED",
+   "src": "purdue-free-energy-equilibrium",
+   "quote": "T is the temperature in kelvin"
+  },
+  {
+   "sid": "le-chatelier-principle#25",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "le-chatelier-principle#26",
+   "v": "SUPPORTED",
+   "src": "chemguide-equilibrium-intro",
+   "quote": "At equilibrium, the quantities of everything present in the mixture remain constant, although the reactions are still continuing."
+  },
+  {
+   "sid": "le-chatelier-principle#27",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "le-chatelier-principle#28",
+   "v": "SUPPORTED",
+   "src": "purdue-le-chatelier",
+   "quote": "According to this calculation, only 1% of the nitrogen present initially is converted into ammonia."
+  },
+  {
+   "sid": "le-chatelier-principle#29",
+   "v": "SUPPORTED",
+   "src": "purdue-le-chatelier",
+   "quote": "In 1884 the French chemist and engineer Henry-Louis Le Chatelier proposed one of the central concepts of chemical equilibria."
+  },
+  {
+   "sid": "ph-acids-and-bases#1",
+   "v": "SUPPORTED",
+   "src": "chemguide-acid-base-theories",
+   "quote": "An acid is a proton (hydrogen ion) donor. A base is a proton (hydrogen ion) acceptor."
+  },
+  {
+   "sid": "ph-acids-and-bases#2",
+   "v": "SUPPORTED",
+   "src": "purdue-acid-base-definitions",
+   "quote": "Vinegar tastes sour because it is a dilute solution of acetic acid in water. Lemon juice tastes sour because it contains citric acid."
+  },
+  {
+   "sid": "ph-acids-and-bases#3",
+   "v": "FIX",
+   "new": "Bases (alkalis) feel slippery.",
+   "src": "purdue-acid-base-definitions",
+   "quote": "Alkalies feel slippery.",
+   "why": "Soap comparison is not on the page."
+  },
+  {
+   "sid": "ph-acids-and-bases#4",
+   "v": "SUPPORTED",
+   "src": "purdue-acid-base-definitions",
+   "quote": "In essence, Boyle defined alkalies as substances that consume, or neutralize, acids."
+  },
+  {
+   "sid": "ph-acids-and-bases#5",
+   "v": "SUPPORTED",
+   "src": "noaa-pmel-ph",
+   "quote": "pH is the scale on which acidity is expressed"
+  },
+  {
+   "sid": "ph-acids-and-bases#6",
+   "v": "SUPPORTED",
+   "src": "chemguide-kw",
+   "quote": "In fact, pure water only has a pH of 7 at a particular temperature"
+  },
+  {
+   "sid": "ph-acids-and-bases#7",
+   "v": "SUPPORTED",
+   "src": "noaa-pmel-ph",
+   "quote": "a change of one pH unit corresponds to a ten-fold change in hydrogen ion concentration"
+  },
+  {
+   "sid": "ph-acids-and-bases#8",
+   "v": "SUPPORTED",
+   "src": "chemguide-acid-base-theories",
+   "quote": "An acid is a proton (hydrogen ion) donor. A base is a proton (hydrogen ion) acceptor."
+  },
+  {
+   "sid": "ph-acids-and-bases#9",
+   "v": "SUPPORTED",
+   "src": "chemguide-strong-weak-acids",
+   "quote": "A weak acid is one which doesn't ionise fully when it is dissolved in water."
+  },
+  {
+   "sid": "ph-acids-and-bases#10",
+   "v": "SUPPORTED",
+   "src": "noaa-pmel-ph",
+   "quote": "Because the pH scale is logarithmic (pH = -log[H+])"
+  },
+  {
+   "sid": "ph-acids-and-bases#11",
+   "v": "SUPPORTED",
+   "src": "noaa-pmel-ph",
+   "quote": "a change of one pH unit corresponds to a ten-fold change in hydrogen ion concentration"
+  },
+  {
+   "sid": "ph-acids-and-bases#12",
+   "v": "SUPPORTED",
+   "src": "noaa-pmel-ph",
+   "quote": "Since the Industrial Revolution, the global average pH of the surface ocean has decreased by 0.11, which corresponds to approximately a 30% increase in the hydrogen ion concentration."
+  },
+  {
+   "sid": "ph-acids-and-bases#13",
+   "v": "FIX",
+   "new": "Water self-ionises: K_w = [H⁺][OH⁻] ≈ 1.0 × 10⁻¹⁴ at 25 °C, and K_w rises with temperature, so neutral pH is temperature-dependent.",
+   "src": "chemguide-kw",
+   "quote": "The effect of that is to increase the value of Kw as temperature increases.",
+   "why": "Bandura & Lvov pK_w = 13.99 is only in an unreadable PDF."
+  },
+  {
+   "sid": "ph-acids-and-bases#14",
+   "v": "FIX",
+   "new": "For a weak acid, K_a = [H⁺][A⁻]/[HA]; a buffer made from a weak acid and its salt resists pH change.",
+   "src": "chemguide-buffers",
+   "quote": "A buffer solution is one which resists changes in pH when small quantities of an acid or an alkali are added to it.",
+   "why": "pH = pK_a and Henderson-Hasselbalch are not on a readable page."
+  },
+  {
+   "sid": "ph-acids-and-bases#15",
+   "v": "DROP",
+   "why": "Hydrogen-ion activity is on no readable page found."
+  },
+  {
+   "sid": "ph-acids-and-bases#16",
+   "v": "FIX",
+   "new": "Measurement: indicator dyes such as litmus, whose colour changes with acidity.",
+   "src": "chemguide-indicators",
+   "quote": "that's why litmus is commonly used to test for acids and alkalis",
+   "why": "Glass-electrode pH meters are not on a readable page."
+  },
+  {
+   "sid": "ph-acids-and-bases#17",
+   "v": "SUPPORTED",
+   "src": "chemguide-kw",
+   "quote": "pH = - log10 [H+]"
+  },
+  {
+   "sid": "ph-acids-and-bases#18",
+   "v": "DROP",
+   "why": "Dilute-solution validity is on no readable page found."
+  },
+  {
+   "sid": "ph-acids-and-bases#19",
+   "v": "FIX",
+   "new": "[H⁺] = hydrogen-ion concentration [mol/L]",
+   "src": "noaa-pmel-ph",
+   "quote": "The concentration of hydrogen ions can vary across many orders of magnitude—from 1 to 0.00000000000001 moles per liter",
+   "why": "'Strictly activity' is not on a readable page."
+  },
+  {
+   "sid": "ph-acids-and-bases#20",
+   "v": "SUPPORTED",
+   "src": "chemguide-kw",
+   "quote": "[H+] [OH-] = 1.00 x 10-14"
+  },
+  {
+   "sid": "ph-acids-and-bases#21",
+   "v": "SUPPORTED",
+   "src": "chemguide-kw",
+   "quote": "Like any other equilibrium constant, the value of Kw varies with temperature. Its value is usually taken to be 1.00 x 10-14 mol2 dm-6 at room temperature."
+  },
+  {
+   "sid": "ph-acids-and-bases#22",
+   "v": "DROP",
+   "why": "Henderson-Hasselbalch equation is on no readable page found."
+  },
+  {
+   "sid": "ph-acids-and-bases#23",
+   "v": "FIX",
+   "new": "Buffers made from a weak acid and one of its salts.",
+   "src": "chemguide-buffers",
+   "quote": "Acidic buffer solutions are commonly made from a weak acid and one of its salts",
+   "why": "Comparable-concentration condition belongs to the dropped equation."
+  },
+  {
+   "sid": "ph-acids-and-bases#24",
+   "v": "SUPPORTED",
+   "src": "chemguide-strong-weak-acids",
+   "quote": "pKa bears exactly the same relationship to Ka as pH does to the hydrogen ion concentration"
+  },
+  {
+   "sid": "ph-acids-and-bases#25",
+   "v": "SUPPORTED",
+   "src": "chemguide-acid-base-theories",
+   "quote": "When the acid, HA, loses a proton it forms a base, A-."
+  },
+  {
+   "sid": "ph-acids-and-bases#26",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "ph-acids-and-bases#27",
+   "v": "SUPPORTED",
+   "src": "purdue-ph-ka",
+   "quote": "The point at which the concentrations of the H3O+ and OH- ions are equal is called the neutral point."
+  },
+  {
+   "sid": "ph-acids-and-bases#28",
+   "v": "FRAMING",
+   "why": "Misconception stated in order to be corrected."
+  },
+  {
+   "sid": "ph-acids-and-bases#29",
+   "v": "SUPPORTED",
+   "src": "chemguide-strong-weak-acids",
+   "quote": "It is perfectly possible to have a concentrated solution of a weak acid, or a dilute solution of a strong acid."
+  }
+ ]
+}

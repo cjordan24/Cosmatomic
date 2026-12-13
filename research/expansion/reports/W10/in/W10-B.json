@@ -1,0 +1,1408 @@
+[
+ {
+  "slug": "arrhenius-equation-activation-energy",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "sources": [
+   {
+    "id": "purdue-activation-energy",
+    "title": "Activation Energy",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch22/activate.php",
+    "usedFor": [
+     "Arrhenius equation k = Z e^(−Ea/RT) with its variables; ln k against 1/T gives a straight line of slope −Ea/R; Ea is the potential-energy change of a pair of molecules needed to begin the reaction; catalysts provide a mechanism with smaller Ea, speed forward and reverse reactions equally and leave K unchanged"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "arrhenius-equation-activation-energy#20",
+    "field": "equations.validity",
+    "text": "Moderate temperature ranges; single rate-determining step.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "Moderate temperature range and single rate-determining step not stated for the Arrhenius equation."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "buoyancy-flotation",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "archimedes-heath",
+    "title": "The Works of Archimedes",
+    "url": "https://archive.org/details/worksofarchimede00arch",
+    "usedFor": [
+     "the law of the lever"
+    ]
+   },
+   {
+    "id": "physinfo-buoyancy-summary",
+    "title": "Buoyancy - Summary – The Physics Hypertextbook",
+    "url": "https://physics.info/buoyancy/summary.shtml",
+    "usedFor": [
+     "Buoyancy is the upward force on an immersed object, in newtons, caused by pressure increasing with depth in a static fluid; Archimedes’ principle B = ρgV displaced",
+     "Factors: fluid density, displaced volume, local g; object density relative to fluid decides rise, float, neutral buoyancy or sink"
+    ]
+   },
+   {
+    "id": "hyperphysics-buoyancy",
+    "title": "Buoyancy",
+    "url": "https://hyperphysics.gsu.edu/hbase/pbuoy.html",
+    "usedFor": [
+     "Buoyancy from pressure increasing with depth; Archimedes’ principle; equal volumes feel equal buoyant forces; density of irregular objects from mass in air and apparent mass submerged"
+    ]
+   },
+   {
+    "id": "schoolphysics-icebergs",
+    "title": "Floating and immersion - icebergs",
+    "url": "https://www.schoolphysics.co.uk/age11-14/Mechanics/Statics/text/Icebergs/index.html",
+    "usedFor": [
+     "For a floating object the upthrust equals its weight, so submerged volume / total volume = density of object / density of fluid; worked iceberg example"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "buoyancy-flotation#4",
+    "field": "foundational.body",
+    "text": "A steel ship floats because its hollow hull displaces a lot of water, so its average density (steel plus the air inside) is less than water’s.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "That upward push, called buoyancy, equals the weight of the water the object moves out of the way.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "steel-ship example not on any readable page found"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#5",
+    "field": "foundational.body",
+    "text": "A solid steel bar of the same weight sinks.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "A steel ship floats because its hollow hull displaces a lot of water, so its average density (steel plus the air inside) is less than water’s.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "steel-bar example not on any readable page found"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#10",
+    "field": "advanced.body",
+    "text": "Naval architects must also ensure stability: the centre of buoyancy (centroid of the displaced volume) shifts as the hull tilts, and the ship rights itself when the resulting torque opposes the tilt.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "ship stability (centre of buoyancy, righting torque) not on any readable page found"
+    }
+   },
+   {
+    "sid": "buoyancy-flotation#11",
+    "field": "advanced.body",
+    "text": "Submarines and fish change average density with ballast tanks or swim bladders; hot-air balloons apply the same principle in air.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Naval architects must also ensure stability: the centre of buoyancy (centroid of the displaced volume) shifts as the hull tilts, and the ship rights itself when the resulting torque opposes the tilt.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "submarines, swim bladders and hot-air balloons not on any readable page found"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "derivative",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "cauchy-1847",
+    "title": "Méthode générale pour la résolution des systèmes d’équations simultanées",
+    "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0025",
+    "usedFor": [
+     "the method of steepest descent: α = −θX, …; eq. (3), p. 537"
+    ]
+   },
+   {
+    "id": "lamar-tangents-rates",
+    "title": "Calculus I - Tangent Lines and Rates of Change",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcI/Tangents_Rates.aspx",
+    "usedFor": [
+     "Secant slopes approach the tangent slope as the second point moves closer; average rate of change estimates the instantaneous rate; units of rate are output per input"
+    ]
+   },
+   {
+    "id": "lamar-derivative-definition",
+    "title": "Calculus I - The Definition of the Derivative",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DefnofDerivative.aspx",
+    "usedFor": [
+     "f'(x) = lim h->0 [f(x+h) - f(x)]/h; derivative does not exist if the limit does not exist; |x| not differentiable at 0",
+     "Differentiable at a point implies continuous there, not the reverse"
+    ]
+   },
+   {
+    "id": "lamar-derivative-interpretation",
+    "title": "Calculus I - Interpretation of the Derivative",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DerivativeInterp.aspx",
+    "usedFor": [
+     "Derivative as instantaneous rate of change, slope of the tangent line, and velocity of a moving object; horizontal tangent means zero derivative"
+    ]
+   },
+   {
+    "id": "lamar-higher-order-derivatives",
+    "title": "Calculus I - Higher Order Derivatives",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcI/HigherOrderDerivatives.aspx",
+    "usedFor": [
+     "Acceleration is the first derivative of velocity and the second derivative of position"
+    ]
+   },
+   {
+    "id": "d2l-gradient-descent",
+    "title": "Gradient Descent - Dive into Deep Learning",
+    "url": "https://d2l.ai/chapter_optimization/gd.html",
+    "usedFor": [
+     "Deep learning optimizers evaluate the gradient of the loss and step in the opposite direction; the negative gradient is the direction of steepest local descent"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitor-discharge",
+    "title": "Capacitor Discharging",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capdis.html",
+    "usedFor": [
+     "the time constant of an RC circuit is the product RC (seconds)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "derivative#16",
+    "field": "advanced.body",
+    "text": "In practice a derivative of measured data is estimated by finite differences, which amplify noise; smaller steps reduce truncation error but increase the effect of measurement noise.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Differentiability implies continuity, but not the reverse.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "no readable page found on finite differences amplifying measurement noise"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "electrical-power-dissipation",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "eia-td-losses",
+    "title": "How much electricity is lost in transmission and distribution?",
+    "url": "https://www.eia.gov/tools/faqs/faq.php?id=105&t=3",
+    "usedFor": [
+     "T&D losses about 5 %"
+    ]
+   },
+   {
+    "id": "hyperphysics-electric-power",
+    "title": "Electric Power",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/elepow.html",
+    "usedFor": [
+     "electric power (watts) is the rate at which electrical energy of the moving charges is converted to other forms, e.g. heat; for a resistor in a DC circuit P = VI, watts = volts × amperes",
+     "power dissipated in a resistor obtained with Ohm’s law; depends on the square of the current"
+    ]
+   },
+   {
+    "id": "hyperphysics-ac-power",
+    "title": "Power in AC Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/powerac.html",
+    "usedFor": [
+     "AC voltages and currents quoted as effective (rms) values; instantaneous power P = VI as for DC; average power reduced by the power factor relative to a DC circuit"
+    ]
+   },
+   {
+    "id": "hyperphysics-bulbs-series-parallel",
+    "title": "Batteries and Bulbs as DC Circuit Example (bulbs in series and parallel)",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb2.html",
+    "usedFor": [
+     "measured lamp resistance 9.3 Ω when brightly lit and 3.58 Ω when dimly lit; the hotter filament has the higher resistance"
+    ]
+   },
+   {
+    "id": "physics-info-electric-power",
+    "title": "Electric Power – The Physics Hypertextbook",
+    "url": "https://physics.info/electric-power/",
+    "usedFor": [
+     "derives P = VI from the definition of power and, by substituting Ohm's law, P = I²R = V²/R; Joule found heat proportional to resistance times the square of current"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-dc-ch2-ohms-law",
+    "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 2",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "usedFor": [
+     "voltage, current and resistance defined with units (volts, amps, ohms); resistance is the opposition to electron flow; Ohm's law E = IR, I = E/R, R = E/I; any two quantities give the third",
+     "power P = IE in watts; Joule's law P = I²R = E²/R; doubling voltage and current on a 3 Ω lamp quadruples power; resistors have power ratings and overheat and fail beyond them",
+     "Ohm's law has limitations: resistance of metals changes with temperature; lamp filaments, ionised gases and varistors are nonlinear; the water-pipe relationship is more complex than Ohm's law"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electrical-power-dissipation#4",
+    "field": "foundational.body",
+    "text": "A kettle draws a large current to deliver a lot of power as heat.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "For an electrical device it equals voltage × current.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "kettle example not on any readable page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "heat-engine-efficiency",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "carnot-1824",
+    "title": "Réflexions sur la puissance motrice du feu",
+    "url": "https://archive.org/details/bub_gb_QX9iIWF3yOMC",
+    "usedFor": [
+     "the motive power of heat fixed only by the temperatures (p. 38)"
+    ]
+   },
+   {
+    "id": "rankine-1859",
+    "title": "A Manual of the Steam Engine and Other Prime Movers",
+    "url": "https://archive.org/details/amanualsteameng01rankgoog",
+    "usedFor": [
+     "efficiency (τ₁ − τ₂)/τ₁, eq. (2), p. 343"
+    ]
+   },
+   {
+    "id": "nasa-grc-otto",
+    "title": "Beginner’s Guide to Aeronautics — the Otto cycle",
+    "url": "https://www.grc.nasa.gov/www/k-12/airplane/otto.html",
+    "usedFor": [
+     "compression ratio r; T₃/T₂ = r^(γ−1); real cycles do less work"
+    ]
+   },
+   {
+    "id": "hyperphysics-heat-engines",
+    "title": "Heat Engines",
+    "url": "https://hyperphysics.gsu.edu/hbase/thermo/heaeng.html",
+    "usedFor": [
+     "Heat engine takes energy from a hot reservoir, uses part for work and must exhaust part to a cold reservoir; for a car the cold reservoir is the environment; cyclic operation; PV loop area is work per cycle"
+    ]
+   },
+   {
+    "id": "hyperphysics-thermal-bottleneck",
+    "title": "Second Law of Thermodynamics (The Thermal Bottleneck)",
+    "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw2.html",
+    "usedFor": [
+     "No heat engine can use all the heat to do work; Carnot sets the ideal efficiency with no friction, mechanical losses or leakage, and real efficiencies are much less; qualitative statements of the second law"
+    ]
+   },
+   {
+    "id": "hyperphysics-carnot-cycle",
+    "title": "Carnot Cycle",
+    "url": "https://hyperphysics.gsu.edu/hbase/thermo/carnot.html",
+    "usedFor": [
+     "Carnot cycle sets the maximum efficiency between TH and TC; requires reversible processes; temperatures in kelvins; real processes raise entropy (Clausius inequality)"
+    ]
+   },
+   {
+    "id": "physinfo-engines",
+    "title": "Engines – The Physics Hypertextbook",
+    "url": "https://physics.info/engines/",
+    "usedFor": [
+     "Engine classification and Otto cycle strokes (intake, compression, constant-volume ignition, power, exhaust)",
+     "Efficiency = work out / energy in = 1 − Qcold/Qhot; ideal efficiency 1 − TC/TH; table of real efficiencies"
+    ]
+   },
+   {
+    "id": "physinfo-entropy",
+    "title": "Energy and Entropy – The Physics Hypertextbook",
+    "url": "https://physics.info/thermo-second/",
+    "usedFor": [
+     "Kelvin, Clausius and Carnot statements of the second law with Carnot 1824 quotation; ∆S = ∆Q/T; S = k log w",
+     "Macroscopic mechanical energy always dissipates as heat; Boltzmann statistical arrow of time; entropy decreases seen in small systems over short times"
+    ]
+   },
+   {
+    "id": "hyperphysics-second-law",
+    "title": "Second Law of Thermodynamics",
+    "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw.html",
+    "usedFor": [
+     "Kelvin–Planck (heat-engine) and Clausius (refrigerator) statements; in any cyclic process the entropy will either increase or remain the same"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "heat-engine-efficiency#16",
+    "field": "advanced.body",
+    "text": "Efficiency is measured as shaft (brake) power divided by the fuel’s rate of heat release.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Real engines fall short because of friction, finite-rate heat transfer, and combustion and exhaust losses.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "brake-power efficiency measurement not on any readable page found"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kirchhoff-circuit-laws",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "kirchhoff-1845",
+    "title": "Ueber den Durchgang eines elektrischen Stromes durch eine Ebene",
+    "url": "https://archive.org/details/gesammelteabhan00unkngoog",
+    "usedFor": [
+     "the junction and loop laws; the bridge balance (AC):(BC) = (AD):(BD)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-ohm",
+    "title": "Ohm’s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+    "usedFor": [
+     "for many conductors current is proportional to applied voltage; holds for “ohmic” materials whose V/I ratio is constant over a wide voltage range",
+     "W5: the same page states the voltage law (voltage changes around any closed loop sum to zero, a consequence of energy conservation) and the current law (current into a junction equals current out)"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-kirchhoff",
+    "title": "Kirchhoff's Rules",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node59.html",
+    "usedFor": [
+     "Kirchhoff proposed the junction and loop rules for DC circuits in 1845; junction rule follows from no charge build-up, loop rule from zero net work round a closed loop in an electrostatic field; sign rules; solving simultaneous equations"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-induction",
+    "title": "Magnetic Induction",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node87.html",
+    "usedFor": [
+     "∮E·dr = −dΦ_B/dt holds for any closed loop: a time-varying magnetic field generates an electric field whose field-lines form loops; such a field can do net work round a closed loop, so electric potential breaks down"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-circuits",
+    "title": "Electric Circuits",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node54.html",
+    "usedFor": [
+     "in a steady state the current out of the battery’s positive terminal equals the current back into its negative terminal; DC current always flows one way, AC current periodically switches direction"
+    ]
+   },
+   {
+    "id": "kuphaldt-dc-ch10-network-analysis",
+    "title": "Lessons In Electric Circuits, Vol. I (DC), Chapter 10: Network Analysis",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html",
+    "usedFor": [
+     "branch current method: assume current directions, write KCL and KVL equations, one equation per unknown, solve; a negative result means the assumed direction was wrong"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "kirchhoff-circuit-laws#15",
+    "field": "advanced.body",
+    "text": "Nodal analysis — writing the current law at every node in terms of node voltages — gives a linear system G·v = i (conductance matrix G) that circuit simulators solve directly.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Nodal-analysis matrix and simulators only in unreadable MIT PDF; no readable page found."
+    }
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#29",
+    "field": "crossField.physics",
+    "text": "MIT’s 6.002 course shows how engineering inherits these laws: under the lumped matter discipline — no changing magnetic flux outside the elements and no net charge building up inside them — Maxwell’s equations reduce to the algebraic KVL and KCL.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "It then uses them to explain series and parallel circuits.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#30",
+    "field": "crossField.physics",
+    "text": "Engineers then organise the work with the node method: choose a ground node, take the other node voltages as unknowns, write KCL at every node except ground, and solve the resulting linear system.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "MIT’s 6.002 course shows how engineering inherits these laws: under the lumped matter discipline — no changing magnetic flux outside the elements and no net charge building up inside them — Maxwell’s equations reduce to the algebraic KVL and KCL.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "le-chatelier-principle",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "sources": [
+   {
+    "id": "purdue-le-chatelier",
+    "title": "Le Chatelier’s Principle",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch16/lechat.php",
+    "usedFor": [
+     "statement of the principle (Le Chatelier, 1884); excess reactant shifts toward products; pressure increase shifts toward fewer gas particles; temperature changes the magnitude of the equilibrium constant (exothermic NO₂ dimerisation: K falls as T rises)"
+    ]
+   },
+   {
+    "id": "purdue-activation-energy",
+    "title": "Activation Energy",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch22/activate.php",
+    "usedFor": [
+     "Arrhenius equation k = Z e^(−Ea/RT) with its variables; ln k against 1/T gives a straight line of slope −Ea/R; Ea is the potential-energy change of a pair of molecules needed to begin the reaction; catalysts provide a mechanism with smaller Ea, speed forward and reverse reactions equally and leave K unchanged"
+    ]
+   },
+   {
+    "id": "greenwood-earnshaw-1997",
+    "title": "Chemistry of the Elements",
+    "url": "https://doi.org/10.1016/C2009-0-30414-6",
+    "usedFor": [
+     "industrial processes (Haber–Bosch, contact, Ostwald, reforming)"
+    ]
+   },
+   {
+    "id": "chemguide-le-chatelier",
+    "title": "Le Chatelier's Principle",
+    "url": "https://www.chemguide.co.uk/physical/equilibria/lechatelier.html",
+    "usedFor": [
+     "Disturbed dynamic equilibria shift to counteract the change; higher pressure favours the side with fewer gas molecules; higher temperature favours the endothermic direction",
+     "Catalysts do not change the position of equilibrium but speed up reaching it; the principle is only a guide and explains nothing"
+    ]
+   },
+   {
+    "id": "chemguide-equilibrium-intro",
+    "title": "Dynamic equilibrium (introduction to chemical equilibria)",
+    "url": "https://www.chemguide.co.uk/physical/equilibria/introduction.html",
+    "usedFor": [
+     "A reversible reaction can go either way; in a closed system forward and back rates become equal, amounts stop changing while both reactions continue (dynamic equilibrium)"
+    ]
+   },
+   {
+    "id": "chemguide-kc",
+    "title": "Equilibrium constants: Kc",
+    "url": "https://www.chemguide.co.uk/physical/equilibria/kc.html",
+    "usedFor": [
+     "Kc combines equilibrium concentrations (mol dm⁻³): products on top, reactants below, raised to the numbers in the equation; constant at fixed temperature, unaffected by pressure or catalyst"
+    ]
+   },
+   {
+    "id": "purdue-free-energy-equilibrium",
+    "title": "Gibbs Free Energy (Standard-State Free Energies of Reaction and Equilibrium Constants)",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch21/gibbs.php",
+    "usedFor": [
+     "ΔG = ΔG° + RT ln Q with R in J/mol-K, T in kelvin, Q the reaction quotient; at equilibrium Q = K and ΔG° = −RT ln K; small Q means the reaction shifts right; K changes with temperature"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "le-chatelier-principle#17",
+    "field": "equations.validity",
+    "text": "Ideal (dilute) solutions or ideal gases; otherwise use activities.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Ideal-solution and activity validity is on no readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "logic-gates",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "shannon-1938",
+    "title": "A Symbolic Analysis of Relay and Switching Circuits",
+    "url": "https://archive.org/details/per_transactions-american-institute-of-electrical_1938_57",
+    "usedFor": [
+     "the analogy between switching circuits and Boolean logic; his hindrance convention and its dual (Table I and footnote, p. 714)"
+    ]
+   },
+   {
+    "id": "boole-1854",
+    "title": "An Investigation of the Laws of Thought",
+    "url": "https://archive.org/details/aninvestigation00boolgoog",
+    "usedFor": [
+     "the law x² = x, eq. (2), p. 31"
+    ]
+   },
+   {
+    "id": "mit-6004-combinational-logic",
+    "title": "Combinational Logic (Computation Structures notes, ch. 7)",
+    "url": "https://computationstructures.org/notes/combinational_logic/notes.html",
+    "usedFor": [
+     "Boolean expressions on truth values 0 and 1 with AND, OR, NOT; identities incl. distributivity and DeMorgan's law; truth tables of 2^k rows; XOR and XNOR",
+     "AND, OR, NOT is a universal set and NAND or NOR alone is universal; sum-of-products from a truth table, then simplification; propagation delay bounded by the longest path"
+    ]
+   },
+   {
+    "id": "mit-6004-digital-abstraction",
+    "title": "The Digital Abstraction (Computation Structures notes, ch. 5)",
+    "url": "https://computationstructures.org/notes/digitalabstraction/notes.html",
+    "usedFor": [
+     "voltage ranges represent 0 and 1 with a forbidden zone; combinational devices have a propagation delay; noise margins: devices accept sloppy inputs but must produce clean outputs"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-digital-ch7-boolean-algebra",
+    "title": "Lessons In Electric Circuits -- Volume IV (Digital) - Chapter 7",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_7.html",
+    "usedFor": [
+     "Boolean variables take only the values 1 or 0; Boolean addition is OR (parallel switch contacts) and multiplication is AND (series switch contacts); 1 + 1 = 1",
+     "Boole's 1854 Laws of Thought; Shannon applied Boolean algebra to on-off circuits, giving a tool for designing digital circuits; De Morgan's theorems"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-digital-ch9-combinational-functions",
+    "title": "Lessons In Electric Circuits -- Volume IV (Digital) - Chapter 9",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_9.html",
+    "usedFor": [
+     "half-adder adds two binary digits: 1 + 1 = 10 in binary; the sum output is an XOR gate and the carry output an AND gate; full adders allow chaining for larger sums"
+    ]
+   },
+   {
+    "id": "hyperphysics-transistor-gates",
+    "title": "Transistor Gates",
+    "url": "https://hyperphysics.gsu.edu/hbase/Electronic/trangate.html",
+    "usedFor": [
+     "logic gates are built from transistors used as fast switches driven into saturation; AND uses transistors in series, OR in parallel"
+    ]
+   },
+   {
+    "id": "hyperphysics-xor-gate",
+    "title": "Exclusive OR Gate",
+    "url": "https://hyperphysics.gsu.edu/hbase/Electronic/xor.html",
+    "usedFor": [
+     "XOR output is high when either input is high but not when both are; it can be built from NAND gates only"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "logic-gates#4",
+    "field": "foundational.body",
+    "text": "Example: a car’s seat-belt warning — “ignition on AND belt NOT fastened” — is a two-gate circuit.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "An AND gate outputs 1 only if both inputs are 1; an OR gate outputs 1 if either is; a NOT gate flips its input.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "seat-belt example not on any readable page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "mean-and-standard-deviation",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "nist-ehandbook-location",
+    "title": "1.3.5.1. Measures of Location",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "usedFor": [
+     "mean = sum of the data points divided by the number of data points, Ȳ = ΣYᵢ/N; median splits the data in half",
+     "extreme values in the tails distort the mean but not the median; for such data the median is a better estimate of location"
+    ]
+   },
+   {
+    "id": "nist-ehandbook-scale",
+    "title": "1.3.5.6. Measures of Scale",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+    "usedFor": [
+     "variance s² = Σ(Yᵢ − Ȳ)²/(N − 1), roughly the average squared distance from the mean; standard deviation is its square root and restores the original data units",
+     "variance and standard deviation can be greatly affected by tail behaviour / extreme values (lack robustness of validity)",
+     "interquartile range = 75th minus 25th percentile; it and the median absolute deviation have robustness of validity"
+    ]
+   },
+   {
+    "id": "mit-1805-s22-clt-lln",
+    "title": "Central Limit Theorem and the Law of Large Numbers (18.05 Class 6)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class06-prep-b.pdf",
+    "usedFor": [
+     "average of many measurements tends to give a better estimate than one, because random errors cancel",
+     "a defective or poorly calibrated device makes the average a highly accurate estimate of the wrong thing: systematic error, not controlled by the LoLN",
+     "LoLN for i.i.d. samples: as n grows the probability that the average is close to μ goes to 1; fair-coin example (1000 heads in 1000 flips possible but very unlikely)",
+     "CLT: for large n the average X̄ₙ ≈ N(μ, σ²/n), σ_X̄ = σ/√n; applies whenever Xᵢ has a mean and a variance",
+     "often n need not be large; asymmetric (exponential) densities take more terms to converge than uniform ones",
+     "normal: within 1, 2, 3 standard deviations ≈ 0.68, 0.95, 0.997; polling margin of error ±1/√n"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mean-and-standard-deviation#22",
+    "field": "misconceptions.correction",
+    "text": "The mean of 1 and 2 is 1.5, which is not in the data.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "No cited page states this example; it is arithmetic not on any page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "mole-and-avogadro-constant",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "sources": [
+   {
+    "id": "nist-codata-avogadro",
+    "title": "CODATA Value: Avogadro constant",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?na",
+    "usedFor": [
+     "Avogadro constant 6.022 140 76 × 10²³ mol⁻¹, exact"
+    ]
+   },
+   {
+    "id": "nist-codata-molar-gas-constant",
+    "title": "CODATA Value: molar gas constant",
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?r",
+    "usedFor": [
+     "Molar gas constant 8.314 462 618... J mol⁻¹ K⁻¹, exact"
+    ]
+   },
+   {
+    "id": "nist-si-base-units",
+    "title": "SI Units (Definitions of SI base units)",
+    "url": "https://physics.nist.gov/cuu/Units/current.html",
+    "usedFor": [
+     "One mole contains exactly 6.02214076 × 10²³ elementary entities, the fixed value of the Avogadro constant; amount of substance n measures the number of specified entities"
+    ]
+   },
+   {
+    "id": "nist-redefining-mole",
+    "title": "Redefining the Mole",
+    "url": "https://www.nist.gov/si-redefinition/mole",
+    "usedFor": [
+     "18 g of water holds about 600 billion trillion molecules, too many to count; the mole links weighable amounts to numbers of particles and to reaction amounts; old carbon-12 definition"
+    ]
+   },
+   {
+    "id": "purdue-stoichiometry-mole",
+    "title": "Stoichiometry (Definition of Terms: The Mole, Avogadro's Constant, Converting Grams Into Moles)",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/",
+    "usedFor": [
+     "A mole of any atoms has a mass in grams equal to the element's atomic weight; molar mass; Avogadro's constant 6.022 × 10²³; unit factors from molar mass convert grams to moles; atomic weight averages isotopes"
+    ]
+   },
+   {
+    "id": "purdue-gas-laws-avogadro",
+    "title": "Gas Laws (Avogadro's Hypothesis)",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch4/gaslaws3.html",
+    "usedFor": [
+     "Avogadro (1811): equal volumes of different gases under similar conditions contain the same number of particles"
+    ]
+   },
+   {
+    "id": "ciaaw-standard-atomic-weights",
+    "title": "Standard Atomic Weights",
+    "url": "https://www.ciaaw.org/atomic-weights.htm",
+    "usedFor": [
+     "Standard atomic weights 2024; some given as intervals (e.g. hydrogen [1.007 84, 1.008 11]) because the range of isotopic composition in normal terrestrial material prevents a more precise value"
+    ]
+   },
+   {
+    "id": "hyperphysics-ideal-gas",
+    "title": "Ideal Gas Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/idegas.html",
+    "usedFor": [
+     "PV = nRT and PV = NkT with absolute pressure and temperature; R = 8.3145 J/(mol·K); k = R/N_A; Boyle’s and Charles’ laws as special cases"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mole-and-avogadro-constant#8",
+    "field": "intermediate.steps",
+    "text": "Balance the equation.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Balancing step is on no readable page found (Purdue stoichiometry-problem pages 404)."
+    }
+   },
+   {
+    "sid": "mole-and-avogadro-constant#10",
+    "field": "intermediate.steps",
+    "text": "Use the mole ratio from the equation.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Convert given masses to moles.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Mole-ratio step is on no readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "ohms-law-engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "ohm-1827",
+    "title": "Die galvanische Kette, mathematisch bearbeitet",
+    "url": "https://archive.org/details/diegalvanischeke00ohmg",
+    "usedFor": [
+     "S = A/L and its statement in words (p. 36)"
+    ]
+   },
+   {
+    "id": "hyperphysics-ohm",
+    "title": "Ohm’s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+    "usedFor": [
+     "for many conductors current is proportional to applied voltage; holds for “ohmic” materials whose V/I ratio is constant over a wide voltage range",
+     "W5: the same page states the voltage law (voltage changes around any closed loop sum to zero, a consequence of energy conservation) and the current law (current into a junction equals current out)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-dc-ch2-ohms-law",
+    "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 2",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "usedFor": [
+     "voltage, current and resistance defined with units (volts, amps, ohms); resistance is the opposition to electron flow; Ohm's law E = IR, I = E/R, R = E/I; any two quantities give the third",
+     "power P = IE in watts; Joule's law P = I²R = E²/R; doubling voltage and current on a 3 Ω lamp quadruples power; resistors have power ratings and overheat and fail beyond them",
+     "Ohm's law has limitations: resistance of metals changes with temperature; lamp filaments, ionised gases and varistors are nonlinear; the water-pipe relationship is more complex than Ohm's law"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-dc-ch5-series-parallel",
+    "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 5",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "usedFor": [
+     "series circuit has one path: same current through all parts, resistances add, voltage drops add to the supply voltage; an open in series stops all current",
+     "parallel circuit: all parts across the same points share the same voltage, branch currents add, total resistance is less than any branch; conductance G = 1/R and parallel conductances add",
+     "household lamps are wired in parallel; a short draws in theory infinite current; real sources have internal resistance that is usually ignorable but matters at high currents"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-dc-ch8-dc-metering",
+    "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 8",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+    "usedFor": [
+     "an ideal voltmeter has infinite resistance and an ideal ammeter zero resistance; meter loading makes a voltmeter read less than the unloaded voltage",
+     "an ohmmeter uses an internal battery to drive current through the resistance; the Kelvin (4-wire) method avoids errors from wire resistance"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-semi-ch3-diodes",
+    "title": "Lessons In Electric Circuits -- Volume III (Semiconductors) - Chapter 3",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "usedFor": [
+     "a diode is a one-way valve for current; forward bias thins the depletion region, reverse bias widens it; a small leakage current flows in reverse and too large a reverse voltage causes breakdown",
+     "diode voltage drop is not like a resistor's; the P-N junction has an exponential current/voltage relationship described by the diode equation"
+    ]
+   },
+   {
+    "id": "hyperphysics-water-analogy",
+    "title": "Water circuit analogy to electric circuit",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/watcir.html",
+    "usedFor": [
+     "voltage is the available energy per unit charge that drives current round a closed circuit; increasing resistance proportionately decreases the current",
+     "water circuit: pressure drives water round a closed loop at a volume flowrate; a battery is like a pump; a resistor is like a severe constriction in the pipe"
+    ]
+   },
+   {
+    "id": "mactutor-ohm-biography",
+    "title": "Georg Ohm - Biography",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ohm/",
+    "usedFor": [
+     "Ohm's law appears in Ohm's 1827 book Die galvanische Kette, mathematisch bearbeitet, which begins with mathematical background and gives his complete theory of electricity"
+    ]
+   },
+   {
+    "id": "physics-info-batteries-in-circuits",
+    "title": "Batteries in Circuits – The Physics Hypertextbook",
+    "url": "https://physics.info/circuits-v/",
+    "usedFor": [
+     "terminal voltage V = ℰ − Ir: a battery has internal resistance r, so the voltage at its terminals under load is less than its emf"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "ohms-law-engineering#13",
+    "field": "advanced.body",
+    "text": "For those, engineers linearise around an operating point using the small-signal resistance dV/dI.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Ohm’s law is empirical, not fundamental: resistance of real conductors changes with temperature, and many devices (diodes, transistors, gas discharges) have curved current–voltage characteristics.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "small-signal resistance dV/dI and linearisation not found on any readable page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#31",
+    "field": "crossField.physics",
+    "text": "In circuit courses such as MIT’s 6.002 the resistor is one of a few ideal lumped elements — resistor V = IR, voltage source V = V₀, current source I = I₀ — and current is counted positive flowing into an element’s + terminal, so the power v·i it consumes comes out positive (6.002 calls this the associated variables discipline).",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Here the same relation is a design rule.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "only unreadable source (MIT 6.002 lecture PDF); associated variables discipline not found on a readable page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "ph-acids-and-bases",
+  "file": "src/shared/knowledge/concepts/chemistry.ts",
+  "sources": [
+   {
+    "id": "noaa-pmel-ph",
+    "title": "A primer on pH",
+    "url": "https://www.pmel.noaa.gov/co2/story/A%2Bprimer%2Bon%2BpH",
+    "usedFor": [
+     "surface pH down 0.11 since the Industrial Revolution"
+    ]
+   },
+   {
+    "id": "bandura-lvov-2006",
+    "title": "The Ionization Constant of Water over Wide Ranges of Temperature and Density",
+    "url": "https://srd.nist.gov/JPCRD/jpcrd696.pdf",
+    "usedFor": [
+     "pK_w = 13.99 at 25 °C and 0.1 MPa (Table 4), used to derive K_b of ammonia"
+    ]
+   },
+   {
+    "id": "purdue-acid-base-definitions",
+    "title": "Definitions of Acids and Bases, and the Role of Water",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch11/acidbase.php",
+    "usedFor": [
+     "Boyle (1661): acids taste sour (vinegar, lemon juice), alkalies feel slippery, and each loses its character when combined with the other (neutralization); Arrhenius and Brønsted definitions"
+    ]
+   },
+   {
+    "id": "purdue-ph-ka",
+    "title": "pH, pOH, and Ka",
+    "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch17/ph.php",
+    "usedFor": [
+     "[H3O+][OH−] = 1.0 × 10⁻¹⁴ at 25 °C; equal concentrations define the neutral point; pH = −log[H3O+]",
+     "Strong acids donate H+ almost completely, weak acids poorly (acetic acid about 1.3 %); Ka measures acid strength"
+    ]
+   },
+   {
+    "id": "chemguide-acid-base-theories",
+    "title": "Theories of acids and bases",
+    "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/theories.html",
+    "usedFor": [
+     "Brønsted-Lowry: an acid is a proton donor, a base a proton acceptor; HA and A− form a conjugate pair"
+    ]
+   },
+   {
+    "id": "chemguide-strong-weak-acids",
+    "title": "Strong and weak acids",
+    "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/acids.html",
+    "usedFor": [
+     "A strong acid is virtually 100 % ionised; a weak acid does not ionise fully and sets up an equilibrium; strength differs from concentration; Ka and pKa"
+    ]
+   },
+   {
+    "id": "chemguide-kw",
+    "title": "The ionic product for water, Kw",
+    "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/kw.html",
+    "usedFor": [
+     "Kw = [H+][OH−], about 1.00 × 10⁻¹⁴ mol² dm⁻⁶ at room temperature; Kw rises with temperature, so pure water has pH 7 only at about 25 °C (7.47 at 0 °C, 6.92 at 30 °C)"
+    ]
+   },
+   {
+    "id": "chemguide-buffers",
+    "title": "Buffer solutions",
+    "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/buffers.html",
+    "usedFor": [
+     "A buffer resists pH change when small amounts of acid or alkali are added; acidic buffers are a weak acid plus one of its salts (equal ethanoic acid and ethanoate gives pH 4.76)"
+    ]
+   },
+   {
+    "id": "chemguide-indicators",
+    "title": "Acid-base indicators",
+    "url": "https://www.chemguide.co.uk/physical/acidbaseeqia/indicators.html",
+    "usedFor": [
+     "Indicators such as litmus and methyl orange change colour as the equilibrium between their two forms shifts with acid or alkali; litmus is used to test for acids and alkalis"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "ph-acids-and-bases#15",
+    "field": "advanced.body",
+    "text": "Validity: strictly, pH is defined by hydrogen-ion activity, not concentration; the two differ in concentrated solutions.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "For a weak acid, K_a = [H⁺][A⁻]/[HA]; buffers resist pH change near pH = pK_a (Henderson–Hasselbalch).",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Hydrogen-ion activity is on no readable page found."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#18",
+    "field": "equations.validity",
+    "text": "Dilute aqueous solutions.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": null,
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Dilute-solution validity is on no readable page found."
+    }
+   },
+   {
+    "sid": "ph-acids-and-bases#22",
+    "field": "equations.expr",
+    "text": "Henderson–Hasselbalch: pH = pK_a + log₁₀([A⁻]/[HA])",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Ionic product of water: K_w = [H⁺][OH⁻]",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Henderson-Hasselbalch equation is on no readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "rc-time-constant",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "mit-6002-l12-rc",
+    "title": "Lecture 12: Capacitors and First-Order Systems",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/84f4b553fc6a1ddd7007465041c4e213_6002_l12.pdf",
+    "usedFor": [
+     "motivation: the gate–source capacitance of a MOSFET makes the output of a chain of gates rise and fall gradually, causing delay",
+     "ideal linear capacitor q = Cv, i = C·dv/dt, energy ½Cv²; a capacitor is an energy-storage, hence memory, device (“history matters”)",
+     "node method on a Thévenin source v_I, R and C gives RC·dv_C/dt + v_C = v_I; RC has units of time and is called the time constant τ",
+     "solution by particular + homogeneous parts: v_C = V_I + (V₀ − V_I)e^(−t/RC); i_C = −((V₀ − V_I)/R)e^(−t/RC)"
+    ]
+   },
+   {
+    "id": "utexas-fitzpatrick-rc-circuit",
+    "title": "The RC Circuit",
+    "url": "https://farside.ph.utexas.edu/teaching/302l/lectures/node105.html",
+    "usedFor": [
+     "charging: q(t) = Q(1 − e^(−t/RC)), Q = CV, about 63 % at τ = RC; current falls to 37 % after one RC time; discharging q(t) = Q e^(−t/RC); charge accumulates on the plates"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitor-charging",
+    "title": "Charging a Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capchg.html",
+    "usedFor": [
+     "with a battery, series resistor and capacitor the initial current is high and asymptotically approaches zero as the capacitor charges to the battery voltage; charging stores energy in the electric field between the plates; rate described by the time constant RC"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitor-discharge",
+    "title": "Capacitor Discharging",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capdis.html",
+    "usedFor": [
+     "the time constant of an RC circuit is the product RC (seconds)"
+    ]
+   },
+   {
+    "id": "physics-info-rc-circuits",
+    "title": "RC Circuits – The Physics Hypertextbook",
+    "url": "https://physics.info/circuits-rc/",
+    "usedFor": [
+     "starts from Kirchhoff’s circuit law V = IR + q/C (charging) and 0 = IR + q/C (discharging), turns it into a first-order differential equation and solves q = CV(1 − e^(−t/RC)), q = Q₀e^(−t/RC)"
+    ]
+   },
+   {
+    "id": "kuphaldt-dc-ch13-capacitors",
+    "title": "Lessons In Electric Circuits, Vol. I (DC), Chapter 13: Capacitors",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_13.html",
+    "usedFor": [
+     "capacitor is two conductors separated by an insulator; stores energy in electric field; charged capacitor stays charged; current decays to zero as capacitor voltage reaches source voltage"
+    ]
+   },
+   {
+    "id": "fitzpatrick-316-capacitance",
+    "title": "Capacitance",
+    "url": "https://farside.ph.utexas.edu/teaching/316/lectures/node44.html",
+    "usedFor": [
+     "capacitance C is defined as ratio of charge Q to voltage V; measures ability to store charge; unit farad equals coulomb per volt"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "rc-time-constant#13",
+    "field": "advanced.body",
+    "text": "For a step input V_I and a starting voltage V₀, the solution is v_C = V_I + (V₀ − V_I)·e^(−t/RC), which covers both charging and discharging.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Applying the node method to a source v_I driving R and C in series gives RC·dv_C/dt + v_C = v_I.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "rc-time-constant#14",
+    "field": "advanced.body",
+    "text": "This is why digital circuits have delays: the gate of a MOSFET behaves as a capacitor, so a logic signal driven through a resistance rises and falls along these exponentials instead of switching instantly.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "For a step input V_I and a starting voltage V₀, the solution is v_C = V_I + (V₀ − V_I)·e^(−t/RC), which covers both charging and discharging.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   },
+   {
+    "sid": "rc-time-constant#30",
+    "field": "crossField.physics",
+    "text": "Engineers usually reach it with the node method, solve it once in the general form v_C = V_I + (V₀ − V_I)·e^(−t/RC), and read τ as the delay a circuit introduces — for example, why a logic gate cannot switch instantly when its input behaves like a capacitor.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "This page uses the same first-order equation, RC·dv/dt + v = v_I, as a working tool.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Only unreadable source (MIT 6.002 lecture PDF); no readable page found."
+    }
+   }
+  ]
+ },
+ {
+  "slug": "semiconductor-doping",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "shockley-1949",
+    "title": "The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors",
+    "url": "https://archive.org/details/bstj28-3-435",
+    "usedFor": [
+     "n- and p-type silicon and germanium, the rectifying p-n junction; the junction current, eq. (4.13), p. 460"
+    ]
+   },
+   {
+    "id": "hyperphysics-doped-semiconductors",
+    "title": "Doped Semiconductors",
+    "url": "https://hyperphysics.gsu.edu/hbase/Solids/dope.html",
+    "usedFor": [
+     "small amounts of foreign atoms change silicon's electrical properties; pentavalent (antimony, arsenic, phosphorus) give n-type, trivalent (boron, aluminium, gallium) give p-type holes; donor levels near top of gap easily excited"
+    ]
+   },
+   {
+    "id": "hyperphysics-band-theory",
+    "title": "Band Theory for Solids",
+    "url": "https://hyperphysics.gsu.edu/hbase/Solids/band.html",
+    "usedFor": [
+     "semiconductors have a small gap between valence and conduction bands that thermal excitation can bridge; small doping raises conductivity dramatically and is the basis of solid-state electronics; intrinsic current small compared with doped"
+    ]
+   },
+   {
+    "id": "hyperphysics-silicon-germanium",
+    "title": "Silicon and Germanium",
+    "url": "https://hyperphysics.gsu.edu/hbase/Solids/sili.html",
+    "usedFor": [
+     "silicon and germanium each have four valence electrons; intrinsic silicon crystal conducts a small amount of current"
+    ]
+   },
+   {
+    "id": "hyperphysics-pn-junction",
+    "title": "The P-N Junction",
+    "url": "https://hyperphysics.gsu.edu/hbase/Solids/pnjun.html",
+    "usedFor": [
+     "p-n junction conducts readily in one direction only; electrons diffuse across to fill holes, forming a depletion region of ions whose space charge inhibits further transfer; donor sites left as positive ions"
+    ]
+   },
+   {
+    "id": "pveducation-doping",
+    "title": "Doping | PVEducation",
+    "url": "https://www.pveducation.org/pvcdrom/pn-junctions/doping",
+    "usedFor": [
+     "doping varies the numbers of electrons and holes; group V atoms (one more valence electron than silicon) make n-type, group III make p-type; majority and minority carriers"
+    ]
+   },
+   {
+    "id": "pveducation-band-gap",
+    "title": "Band Gap | PVEducation",
+    "url": "https://www.pveducation.org/pvcdrom/pn-junctions/band-gap",
+    "usedFor": [
+     "band gap is the energy between valence and conduction bands; an excited electron leaves a hole in the valence band, which moves like a positively charged particle as neighbouring electrons fill it"
+    ]
+   },
+   {
+    "id": "physics-info-semiconductors",
+    "title": "Semiconductors – The Physics Hypertextbook",
+    "url": "https://physics.info/semiconductors/",
+    "usedFor": [
+     "a semiconductor's conductivity is between a conductor's and an insulator's; silicon and germanium most used; FET current controlled by gate voltage; most of today's transistors are MOSFETs"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "semiconductor-doping#13",
+    "field": "advanced.body",
+    "text": "Doping is measured with Hall-effect and resistivity measurements.",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Carrier density, and hence conductivity, is set by the dopant concentration rather than by temperature over a useful range.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "Hall-effect measurement of doping not on any readable page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "vectors",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-vectors",
+    "title": "Basic Vector Operations",
+    "url": "https://hyperphysics.gsu.edu/hbase/vect.html",
+    "usedFor": [
+     "a vector quantity needs both a magnitude and a direction, unlike a scalar, which is just a number",
+     "graphical addition: the beginning of B is placed at the end of A; the sum runs from the beginning to the end point",
+     "components found from right triangles can simply be added to give the components of the resultant"
+    ]
+   },
+   {
+    "id": "lamar-vectors-basics",
+    "title": "Calculus II - Vectors - The Basics",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/Vectors_Basics.aspx",
+    "usedFor": [
+     "vectors represent quantities that have both a magnitude and a direction; they give no information about where the quantity is applied",
+     "components a_i; 3-D form ⟨a₁, a₂, a₃⟩; magnitude ‖v‖ = √(a₁² + a₂² + a₃²), 2-D version by dropping the third component",
+     "any vector with magnitude 1 is a unit vector"
+    ]
+   },
+   {
+    "id": "lamar-vector-arithmetic",
+    "title": "Calculus II - Vector Arithmetic",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/VectorArithmetic.aspx",
+    "usedFor": [
+     "add vectors by adding corresponding components; geometrically the parallelogram law or triangle law",
+     "scalar multiplication multiplies every component by c; c > 1 stretches, c < 1 shrinks; a negative scalar makes the vector point in exactly the opposite direction"
+    ]
+   },
+   {
+    "id": "lamar-dot-product",
+    "title": "Calculus II - Dot Product",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/DotProduct.aspx",
+    "usedFor": [
+     "a·b = a₁b₁ + a₂b₂ + a₃b₃; a·b = ‖a‖‖b‖cos θ; orthogonal vectors (90°) have a·b = 0"
+    ]
+   },
+   {
+    "id": "lamar-cross-product",
+    "title": "Calculus II - Cross Product",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/CrossProduct.aspx",
+    "usedFor": [
+     "provided a×b ≠ 0, a×b is orthogonal to both a and b; ‖a×b‖ = ‖a‖‖b‖ sin θ"
+    ]
+   },
+   {
+    "id": "hyperphysics-scalar-product",
+    "title": "Scalar Product of Vectors",
+    "url": "https://hyperphysics.gsu.edu/hbase/vsca.html",
+    "usedFor": [
+     "scalar product formed from the component of one vector in the direction of the other; the angle between vectors can be found from it",
+     "one important physical application of the scalar product is the calculation of work",
+     "equals the sum of the products of corresponding components"
+    ]
+   },
+   {
+    "id": "hyperphysics-vector-product",
+    "title": "Vector Product of Vectors",
+    "url": "https://hyperphysics.gsu.edu/hbase/vvec.html",
+    "usedFor": [
+     "magnitude = product of the magnitudes times the sine of the angle; always perpendicular to both vectors; right-hand rule gives direction",
+     "appears in the calculation of torque and of the magnetic force on a moving charge"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "vectors#25",
+    "field": "misconceptions.correction",
+    "text": "At right angles they give 5; opposite, they give 1.",
+    "state": "still in the concept",
+    "prior": {
+     "wave": "W6",
+     "v": "DROP",
+     "why": "No cited page states the 5 and 1 results; they are derived arithmetic not on the pages"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "voltage-divider",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-voltage-divider",
+    "title": "Voltage Divider",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/voldiv.html",
+    "usedFor": [
+     "the two-resistor divider is often used to supply a voltage different from that of an available battery; output voltage depends on the load it drives",
+     "loaded output uses the parallel resistance of R₂ and the load R_L; a larger R₂ compared with R₁ gives a larger output; a load smaller than R₂ diminishes the output and requires a larger current and total power from the supply"
+    ]
+   },
+   {
+    "id": "mit-6002-l3-thevenin",
+    "title": "Lecture 3: Superposition, Thévenin and Norton",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+    "usedFor": [
+     "node equations of a linear network written as G·e = S (conductance matrix × node voltages = linear sum of sources)",
+     "example: source V through R₁ to a node with R₂ to ground and current I injected gives e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂); with I = 0, e_V = V·R₂/(R₁ + R₂)",
+     "Thévenin equivalent v = v_TH + R_TH·i: v_TH is the open-circuit voltage at the port, R_TH the resistance seen from the port with sources set to zero",
+     "summary slide: lumped matter discipline → lumped circuit abstraction, “Physics → EE”"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-dc-ch6-divider-circuits",
+    "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 6",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "usedFor": [
+     "in a series voltage divider each resistor's drop is proportional to its resistance; the ratio of individual to total resistance equals the ratio of individual drop to supply voltage, fixed by resistance values alone"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-dc-ch8-dc-metering",
+    "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 8",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+    "usedFor": [
+     "an ideal voltmeter has infinite resistance and an ideal ammeter zero resistance; meter loading makes a voltmeter read less than the unloaded voltage",
+     "an ohmmeter uses an internal battery to drive current through the resistance; the Kelvin (4-wire) method avoids errors from wire resistance"
+    ]
+   },
+   {
+    "id": "kuphaldt-lec-dc-ch10-network-analysis",
+    "title": "Lessons In Electric Circuits -- Volume I (DC) - Chapter 10",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html",
+    "usedFor": [
+     "some networks, such as an unbalanced bridge, cannot be solved by series/parallel reduction and need branch-current, mesh or node methods using Kirchhoff's and Ohm's laws",
+     "Thevenin's theorem: any linear circuit seen from a load reduces to a single voltage source in series with a resistance"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "voltage-divider#12",
+    "field": "advanced.body",
+    "text": "If a current I is fed into the output node, the node voltage is e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂).",
+    "state": "removed in W7",
+    "previous_sentence_same_field": "Circuit analysis makes this precise.",
+    "prior": {
+     "wave": "W7",
+     "v": "DROP",
+     "why": "only unreadable source (MIT 6.002 lecture 3 PDF) gives the injected-current node formula"
+    }
+   }
+  ]
+ }
+]

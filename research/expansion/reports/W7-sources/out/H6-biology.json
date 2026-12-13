@@ -1,0 +1,2803 @@
+{
+ "group": "H6-biology",
+ "pages": [
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Cell",
+   "status": "read",
+   "note": "definition text readable"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/19%3A_The_Diversity_of_Life/19.02%3A_Microbes/19.2A%3A_Bacteria",
+   "status": "read",
+   "note": "Kimball Bacteria"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/19%3A_The_Diversity_of_Life/19.02%3A_Microbes/19.2B%3A_Archaea",
+   "status": "read",
+   "note": "Kimball Archaea; no membrane-lipid detail, not cited"
+  },
+  {
+   "url": "https://science.umd.edu/classroom/bsci424/BSCI223WebSiteFiles/ProkaryoticvsEukaryotic.htm",
+   "status": "read",
+   "note": "comparison table; micro sign lost in text"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.01%3A_Animal_Cells",
+   "status": "read",
+   "note": "labels only, not cited"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK9841/",
+   "status": "failed",
+   "note": "reCAPTCHA browser check, no text"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.23%3A_Diffusion_Active_Transport_and_Membrane_Channels",
+   "status": "read",
+   "note": "existing id kimball-bio-membrane-transport"
+  },
+  {
+   "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page05.htm",
+   "status": "read",
+   "note": "net flux stops when gradient gone"
+  },
+  {
+   "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page08.htm",
+   "status": "read",
+   "note": "gradient definition; not cited"
+  },
+  {
+   "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page09.htm",
+   "status": "read",
+   "note": "Fick's first law, equation in image alt text"
+  },
+  {
+   "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page15.htm",
+   "status": "read",
+   "note": "summary, D units"
+  },
+  {
+   "url": "https://web.mit.edu/1.061/www/diffuse/theory.htm",
+   "status": "read",
+   "note": "equations are images; not cited"
+  },
+  {
+   "url": "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/ideal_solutions_and_colligative_properties.html",
+   "status": "read",
+   "note": "osmotic pressure derivation"
+  },
+  {
+   "url": "https://www.tf.uni-kiel.de/matwis/amat/td_kin_i/kap_1/backbone/r_se82.html",
+   "status": "read",
+   "note": "van 't Hoff derivation; not cited (UW page preferred)"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/diffus.html",
+   "status": "read",
+   "note": "diffusion and osmosis overview; not cited"
+  },
+  {
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/ospres.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.01%3A_Enzymes",
+   "status": "read",
+   "note": "Kimball Enzymes"
+  },
+  {
+   "url": "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/enzyme_kinetics.html",
+   "status": "read",
+   "note": "Michaelis-Menten derivation, inhibitors"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.05%3A_Cellular_Respiration",
+   "status": "read",
+   "note": "existing id kimball-bio-respiration"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.04%3A_Glycolysis",
+   "status": "read",
+   "note": "existing id kimball-bio-glycolysis"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.02%3A_Gas_Exchange/15.2A%3A_Human_Respiratory_System",
+   "status": "read",
+   "note": "breathing and gas exchange in alveoli"
+  },
+  {
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+   "status": "read",
+   "note": "existing source re-read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.11%3A_Metabolism",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/07%3A_Cell_Division/7.02%3A_The_Cell_Cycle",
+   "status": "read",
+   "note": "existing id kimball-bio-cell-cycle"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Genetics/Online_Open_Genetics_(Nickle_and_Barrette-Ng)/02%3A_Chromosomes_Mitosis_and_Meiosis/2.04%3A_The_Cell_Cycle_and_Changes_in_DNA_Content",
+   "status": "read",
+   "note": "existing id; G0"
+  },
+  {
+   "url": "https://stemcells.nih.gov/info/basics/stc-basics",
+   "status": "read",
+   "note": "existing id nih-stem-cell-basics"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+   "status": "read",
+   "note": "definition and narration"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/14%3A_Embryonic_Development_and_its_Regulation/14.07%3A_Stem_Cells",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/07%3A_Cell_Division/7.03%3A_Mitosis",
+   "status": "read",
+   "note": "LibreTexts copy truncated: stages missing; not cited"
+  },
+  {
+   "url": "https://www.biology-pages.info/M/Mitosis.html",
+   "status": "read",
+   "note": "Kimball original page, full stages"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Mitosis",
+   "status": "read",
+   "note": "definition"
+  },
+  {
+   "url": "https://www.biology-pages.info/M/Meiosis.html",
+   "status": "read",
+   "note": "Kimball original page; superscripts flattened (2n, 223)"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Meiosis",
+   "status": "read",
+   "note": "definition"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Crossing-Over",
+   "status": "read",
+   "note": "definition"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/05%3A_DNA/5.05%3A_DNA_Replication",
+   "status": "read",
+   "note": "truncated to licensing section; not cited"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/05%3A_DNA/5.06%3A_The_Meselson_-_Stahl_Experiment",
+   "status": "read",
+   "note": "no heavy-nitrogen text; not cited"
+  },
+  {
+   "url": "https://www.biology-pages.info/D/DNAReplication.html",
+   "status": "read",
+   "note": "Kimball original page"
+  },
+  {
+   "url": "https://www.biology-pages.info/M/MeselsonStahl.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.mun.ca/biology/scarr/Meselson_StahL_experiment.html",
+   "status": "read",
+   "note": "Memorial University course page"
+  },
+  {
+   "url": "https://www.mun.ca/biology/scarr/Meselson_&_Stahl_1958.htm",
+   "status": "read",
+   "note": "lecture outline; not cited"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.06%3A_The_Hardy-Weinberg_Equilibrium",
+   "status": "read",
+   "note": "existing id kimball-hardy-weinberg"
+  },
+  {
+   "url": "https://www.biology-pages.info/H/Hardy_Weinberg.html",
+   "status": "read",
+   "note": "same text as LibreTexts copy; not cited"
+  },
+  {
+   "url": "https://www.mun.ca/biology/scarr/NS_02-03.html",
+   "status": "read",
+   "note": "bottleneck and founder effect"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+   "status": "read",
+   "note": "definition and narration"
+  },
+  {
+   "url": "https://evolution.berkeley.edu/bottlenecks-and-founder-effects/",
+   "status": "failed",
+   "note": "robots"
+  },
+  {
+   "url": "https://evolution.berkeley.edu/genetic-drift/",
+   "status": "failed",
+   "note": "robots"
+  },
+  {
+   "url": "https://ucmp.berkeley.edu/education/dynamic/session3/sess3_variation3.htm",
+   "status": "failed",
+   "note": "robots"
+  },
+  {
+   "url": "https://ww2.tnstate.edu/ganter/BIO513%20L03%20Drift.html",
+   "status": "failed",
+   "note": "503"
+  },
+  {
+   "url": "https://dgkinglab.siu.edu/510/MR06.HTM",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.zoology.ubc.ca/~bio336/Bio336/Lectures/Lecture12/Overheads.html",
+   "status": "failed",
+   "note": "403"
+  },
+  {
+   "url": "https://www.biology-pages.info/G/GeneticDrift.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.01%3A_Evolution_and_Adaptation",
+   "status": "read",
+   "note": "existing id kimball-evolution-adaptation"
+  },
+  {
+   "url": "https://www.biology-pages.info/E/Evolution.html",
+   "status": "read",
+   "note": "same text as LibreTexts copy; not cited"
+  },
+  {
+   "url": "https://www.biology-pages.info/A/Antibiotics.html",
+   "status": "read",
+   "note": "Kimball original page; resistance section"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/19%3A_The_Diversity_of_Life/19.02%3A_Microbes/19.2C%3A_Antibiotics",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://www.biology-pages.info/N/NaturalSelection.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/fossils/succession.html",
+   "status": "read",
+   "note": "existing id usgs-gip-fossil-succession"
+  },
+  {
+   "url": "https://pubs.usgs.gov/gip/fossils/fossils-rocks.html",
+   "status": "read",
+   "note": "not cited"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.02%3A_Speciation",
+   "status": "read",
+   "note": "existing id kimball-speciation"
+  },
+  {
+   "url": "https://www.biology-pages.info/S/Speciation.html",
+   "status": "read",
+   "note": "same text; not cited"
+  },
+  {
+   "url": "https://www.biology-pages.info/R/Recapitulation.html",
+   "status": "read",
+   "note": "embryonic similarities of vertebrates"
+  },
+  {
+   "url": "https://www.biology-pages.info/H/Homology.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.genome.gov/about-genomics/fact-sheets/Comparative-Genomics-Fact-Sheet",
+   "status": "read",
+   "note": "shared genes among species"
+  },
+  {
+   "url": "https://www.nps.gov/subjects/geology/radiometric-age-dating.htm",
+   "status": "read",
+   "note": "existing source re-read"
+  },
+  {
+   "url": "https://www.nps.gov/articles/000/the-curious-case-of-the-old-dog-in-the-sand.htm",
+   "status": "read",
+   "note": "existing source re-read"
+  },
+  {
+   "url": "https://www.biology-pages.info/E/EvolutionEvidence.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Biology/mempot.html",
+   "status": "read",
+   "note": "resting -70 mV, pump; not cited"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Biology/nernst.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.08%3A_Nervous_System/15.8A%3A_Neurons",
+   "status": "read",
+   "note": "existing id kimball-neurons"
+  },
+  {
+   "url": "https://www.st-andrews.ac.uk/~wjh/neurotut/RestingPotential.html",
+   "status": "read",
+   "note": "Nernst, Goldman, pump, leak channels"
+  },
+  {
+   "url": "https://neurotext.library.stonybrook.edu/C2/C2_4/C2_4.html",
+   "status": "read",
+   "note": "Nernst equation derivation"
+  },
+  {
+   "url": "https://neurotext.library.stonybrook.edu/C3/C3_6/C3_6.html",
+   "status": "read",
+   "note": "Goldman equation"
+  },
+  {
+   "url": "https://opentext.uoregon.edu/neurobiology/chapter/the-membrane-at-rest/",
+   "status": "read",
+   "note": "leak channels, Goldman"
+  },
+  {
+   "url": "https://opentext.uoregon.edu/neurobiology/chapter/membrane-potential/",
+   "status": "read",
+   "note": "Nernst 61/z log form; not cited"
+  },
+  {
+   "url": "https://pressbooks.uiowa.edu/inb/chapter/the-membrane-at-rest-2",
+   "status": "read",
+   "note": "copy of Oregon text; not cited"
+  },
+  {
+   "url": "https://mcb.berkeley.edu/courses/mcb64/membrane_at_rest.html",
+   "status": "read",
+   "note": "short animation page; not cited"
+  },
+  {
+   "url": "https://journals.physiology.org/doi/full/10.1152/advan.00188.2020",
+   "status": "failed",
+   "note": "403"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Biology/actpot.html",
+   "status": "read",
+   "note": "threshold, all-or-none, phases"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Biology/nervecell.html",
+   "status": "read",
+   "note": "saltatory conduction; not cited"
+  },
+  {
+   "url": "https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+   "status": "read",
+   "note": "existing seer-nerve-tissue; anatomy only"
+  },
+  {
+   "url": "https://neurotext.library.stonybrook.edu/C4/C4_2/C4_2.html",
+   "status": "read",
+   "note": "overshoot, threshold, refractory; not cited"
+  },
+  {
+   "url": "https://neurotext.library.stonybrook.edu/C4/C4_5/C4_5.html",
+   "status": "read",
+   "note": "Na and K conductance changes"
+  },
+  {
+   "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+   "status": "read",
+   "note": "conduction, myelin, nodes of Ranvier"
+  },
+  {
+   "url": "https://neurotext.library.stonybrook.edu/C8/C8_3/C8_3.html",
+   "status": "read",
+   "note": "Hodgkin-Huxley gating model"
+  },
+  {
+   "url": "https://neurotext.library.stonybrook.edu/C8/C8_4/C8_4.html",
+   "status": "read",
+   "note": "Hodgkin-Huxley membrane equation"
+  },
+  {
+   "url": "https://neurotext.library.stonybrook.edu/C7/C7_3/C7_3.html",
+   "status": "failed",
+   "note": "404"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "nhgri-gg-cell",
+   "title": "Cell",
+   "url": "https://www.genome.gov/genetics-glossary/Cell",
+   "kind": "database",
+   "authors": "National Human Genome Research Institute",
+   "year": "n.d.",
+   "institution": "NHGRI, U.S. National Institutes of Health",
+   "usedFor": [
+    "a cell is the basic building block of living things; all cells are eukaryotes or prokaryotes",
+    "a eukaryote has a nucleus and membrane-bound organelles, a prokaryote does not; plants and animals are made of eukaryotic cells"
+   ]
+  },
+  {
+   "id": "kimball-bio-bacteria",
+   "title": "19.2A: Bacteria",
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/19%3A_The_Diversity_of_Life/19.02%3A_Microbes/19.2A%3A_Bacteria",
+   "kind": "book",
+   "authors": "John W. Kimball",
+   "year": "n.d.",
+   "institution": "Kimball's Biology Pages, hosted by LibreTexts",
+   "usedFor": [
+    "bacteria have no membrane-enclosed nucleus or organelles; archaea share this but had a long independent evolutionary history",
+    "bacterial properties: single circular chromosome, flagellin flagella, ribosomes differing from eukaryotes, peptidoglycan wall, no mitosis",
+    "Lactobacillus species convert milk into cheese, butter and yogurt"
+   ]
+  },
+  {
+   "id": "umd-bsci223-prokaryotic-vs-eukaryotic",
+   "title": "Comparison Between Prokaryotic and Eukaryotic Cells",
+   "url": "https://science.umd.edu/classroom/bsci424/BSCI223WebSiteFiles/ProkaryoticvsEukaryotic.htm",
+   "kind": "book",
+   "authors": "University of Maryland, BSCI 223 General Microbiology",
+   "year": "n.d.",
+   "institution": "University of Maryland, College Park",
+   "usedFor": [
+    "table: prokaryotes typically 0.2-2.0 µm across, eukaryotes 10-100 µm; prokaryotes have a nucleoid, no membrane-enclosed organelles",
+    "prokaryotes: capsule or slime layer, usually a cell wall, 70S ribosomes, single circular chromosome, binary fission; eukaryotes: 80S ribosomes, multiple linear chromosomes with histones, mitosis"
+   ]
+  },
+  {
+   "id": "mathbench-umd-diffusion-watching",
+   "title": "Watching diffusion happen",
+   "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page05.htm",
+   "kind": "book",
+   "authors": "MathBench, University of Maryland",
+   "year": "2007",
+   "institution": "University of Maryland",
+   "usedFor": [
+    "particles move randomly yet spread from a clump until evenly distributed; once the gradient is gone continual movement gives no net change, so no flux"
+   ]
+  },
+  {
+   "id": "mathbench-umd-fick-first-law",
+   "title": "A familiar equation for Fick's First Law",
+   "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page09.htm",
+   "kind": "book",
+   "authors": "MathBench, University of Maryland",
+   "year": "2007",
+   "institution": "University of Maryland",
+   "usedFor": [
+    "Fick's first law J = -D dC/dx: flux proportional to the concentration gradient with diffusion coefficient D; minus sign because diffusion goes down the gradient",
+    "flux J has units mol m-2 s-1; concentration C = n/V"
+   ]
+  },
+  {
+   "id": "mathbench-umd-diffusion-summary",
+   "title": "General Transport Equations (Summary)",
+   "url": "https://mathbench.umd.edu/modules-au/cell-processes_diffusion/page15.htm",
+   "kind": "book",
+   "authors": "MathBench, University of Maryland",
+   "year": "2007",
+   "institution": "University of Maryland",
+   "usedFor": [
+    "net diffusion is more particles moving from high to low concentration than the reverse; D has units of m2 s-1 or cm2 s-1"
+   ]
+  },
+  {
+   "id": "uw-chem452-osmotic-pressure",
+   "title": "5. Ideal Solutions and Colligative Properties",
+   "url": "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/ideal_solutions_and_colligative_properties.html",
+   "kind": "book",
+   "authors": "Joshua Vaughan",
+   "year": "2021",
+   "institution": "University of Washington, CHEM 452 Thermodynamics and Kinetics",
+   "usedFor": [
+    "osmosis is solvent movement across a semipermeable membrane from low to high solute concentration; osmotic pressure is the pressure that stops net solvent influx",
+    "derives Π = C_B R T assuming an ideal dilute solution and a membrane permeable to solvent but not solute; worked example in Pa with R = 8.31 J/(K mol)"
+   ]
+  },
+  {
+   "id": "kimball-bio-enzymes",
+   "title": "4.1: Enzymes",
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.01%3A_Enzymes",
+   "kind": "book",
+   "authors": "John W. Kimball",
+   "year": "n.d.",
+   "institution": "Kimball's Biology Pages, hosted by LibreTexts",
+   "usedFor": [
+    "enzymes are catalysts, mostly proteins, that bind substrates in the active site and lower activation energy; lock-and-key and induced fit (lysozyme)",
+    "competitive inhibition reversed by more substrate; cofactors (metal ions, vitamin-derived coenzymes); pH and temperature optima; feedback inhibition and allosteric regulation"
+   ]
+  },
+  {
+   "id": "uw-chem452-enzyme-kinetics",
+   "title": "8. Enzyme Kinetics",
+   "url": "https://faculty.washington.edu/jcv2/CHEM452_WI2023/html/enzyme_kinetics.html",
+   "kind": "book",
+   "authors": "Joshua Vaughan",
+   "year": "2021",
+   "institution": "University of Washington, CHEM 452 Thermodynamics and Kinetics",
+   "usedFor": [
+    "enzymes lower activation barriers, are not consumed and do not shift equilibrium",
+    "derives v = Vmax[S]/(KM + [S]) under the steady-state approximation for one substrate; v = Vmax/2 at [S] = KM; data fitted to find KM; minimal model"
+   ]
+  },
+  {
+   "id": "kimball-bio-human-respiratory-system",
+   "title": "15.2A: Human Respiratory System",
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.02%3A_Gas_Exchange/15.2A%3A_Human_Respiratory_System",
+   "kind": "book",
+   "authors": "John W. Kimball",
+   "year": "n.d.",
+   "institution": "Kimball's Biology Pages, hosted by LibreTexts",
+   "usedFor": [
+    "breathing mechanics; in the alveoli oxygen diffuses into the blood and carbon dioxide diffuses out of the blood to be exhaled"
+   ]
+  },
+  {
+   "id": "kimball-bp-mitosis",
+   "title": "Mitosis",
+   "url": "https://www.biology-pages.info/M/Mitosis.html",
+   "kind": "book",
+   "authors": "John W. Kimball",
+   "year": "2024",
+   "institution": "Kimball's Biology Pages",
+   "usedFor": [
+    "chromosomes duplicated in S phase as sister chromatids held by cohesin; prophase, prometaphase (envelope breaks down, kinetochores attach), metaphase plate, anaphase (cohesin breakdown), telophase",
+    "cytokinesis: actin-myosin belt pinches animal cells in two; plant cells build a cell plate from vesicles, then a new wall"
+   ]
+  },
+  {
+   "id": "kimball-bp-meiosis",
+   "title": "Meiosis",
+   "url": "https://www.biology-pages.info/M/Meiosis.html",
+   "kind": "book",
+   "authors": "John W. Kimball",
+   "year": "2024",
+   "institution": "Kimball's Biology Pages",
+   "usedFor": [
+    "two divisions with no S phase between give 4 cells with half the chromosomes; homologues pair, held by chiasmata between nonsister chromatids and the synaptonemal complex; meiosis II like mitosis",
+    "random orientation of homologues gives 2^n combinations, 2^23 (8,388,608) in humans; at least one crossover per bivalent; nondisjunction causes aneuploidy"
+   ]
+  },
+  {
+   "id": "kimball-bp-dna-replication",
+   "title": "DNA Replication",
+   "url": "https://www.biology-pages.info/D/DNAReplication.html",
+   "kind": "book",
+   "authors": "John W. Kimball",
+   "year": "2024",
+   "institution": "Kimball's Biology Pages",
+   "usedFor": [
+    "DNA is unzipped and each strand templates a complementary strand (C with G); helicase unwinds; synthesis only 5' to 3', so one strand is continuous and the other made as Okazaki fragments joined by DNA ligase; replication is semiconservative",
+    "E. coli genome (4.7 x 10^6 bp) copied from a single origin at about 1000 nucleotides per second in no more than 40 minutes; eukaryotic chromosomes have thousands of origins"
+   ]
+  },
+  {
+   "id": "mun-carr-meselson-stahl",
+   "title": "The Meselson - Stahl experiment: Proof of Semi-Conservative Replication",
+   "url": "https://www.mun.ca/biology/scarr/Meselson_StahL_experiment.html",
+   "kind": "book",
+   "authors": "Steven M. Carr",
+   "year": "2026",
+   "institution": "Memorial University of Newfoundland, Department of Biology",
+   "usedFor": [
+    "bacteria grown on 15N then moved to 14N; DNA band densities over generations showed replication is semi-conservative, each daughter with one old and one new strand"
+   ]
+  },
+  {
+   "id": "mun-carr-bottleneck",
+   "title": "The effect of a Genetic Bottleneck on genetic variability",
+   "url": "https://www.mun.ca/biology/scarr/NS_02-03.html",
+   "kind": "book",
+   "authors": "Steven M. Carr",
+   "year": "2025",
+   "institution": "Memorial University of Newfoundland, Department of Biology",
+   "usedFor": [
+    "drift occurs in all finite populations and is most noticeable in the smallest; a bottleneck sharply cuts N, changing allele variety and proportions by chance",
+    "founder effect: a new population started by a small random sample; both can cause continuing loss of rarer alleles"
+   ]
+  },
+  {
+   "id": "kimball-bp-antibiotics",
+   "title": "Antibiotics",
+   "url": "https://www.biology-pages.info/A/Antibiotics.html",
+   "kind": "book",
+   "authors": "John W. Kimball",
+   "year": "n.d.",
+   "institution": "Kimball's Biology Pages",
+   "usedFor": [
+    "bacteria acquire resistance to antibiotics, e.g. Shigella ampicillin resistance rose from 32% to 67% in 1985-1995; finishing prescribed doses minimises the chance to select for resistance"
+   ]
+  },
+  {
+   "id": "kimball-bp-recapitulation",
+   "title": "Recapitulation",
+   "url": "https://www.biology-pages.info/R/Recapitulation.html",
+   "kind": "book",
+   "authors": "John W. Kimball",
+   "year": "2011",
+   "institution": "Kimball's Biology Pages",
+   "usedFor": [
+    "vertebrate embryos at the pharyngula stage share a notochord, dorsal nerve cord, tail and paired branchial grooves; the more distantly related two vertebrates are, the shorter they share similar embryonic stages"
+   ]
+  },
+  {
+   "id": "nhgri-comparative-genomics",
+   "title": "Comparative Genomics Fact Sheet",
+   "url": "https://www.genome.gov/about-genomics/fact-sheets/Comparative-Genomics-Fact-Sheet",
+   "kind": "report",
+   "authors": "National Human Genome Research Institute",
+   "year": "n.d.",
+   "institution": "NHGRI, U.S. National Institutes of Health",
+   "usedFor": [
+    "comparing genomes of species shows genes shared or related among species; about 60 percent of genes are conserved between fruit flies and humans; a tool for studying evolution"
+   ]
+  },
+  {
+   "id": "heitler-resting-potential",
+   "title": "Origin of the Resting Membrane Potential",
+   "url": "https://www.st-andrews.ac.uk/~wjh/neurotut/RestingPotential.html",
+   "kind": "book",
+   "authors": "W. J. Heitler",
+   "year": "n.d.",
+   "institution": "School of Psychology and Neuroscience, University of St Andrews",
+   "usedFor": [
+    "nerve resting potential about -40 to -90 mV measured with a microelectrode; Nernst equation defines an ion's equilibrium (reversal) potential; R, T, F, z defined",
+    "Goldman equation is a permeability-weighted steady state; Na-K pump maintains gradients, is electrogenic but its direct contribution is small; large rise in Na permeability during the spike"
+   ]
+  },
+  {
+   "id": "neurotext-equilibrium-potential",
+   "title": "Equilibrium Potential",
+   "url": "https://neurotext.library.stonybrook.edu/C2/C2_4/C2_4.html",
+   "kind": "book",
+   "authors": "David McKinnon",
+   "year": "n.d.",
+   "institution": "Cellular Neurophysiology (NeuroText), Stony Brook University",
+   "usedFor": [
+    "derivation of the Nernst equation E_X = (RT/zF) ln([X]out/[X]in); equilibrium potential as inside minus outside potential"
+   ]
+  },
+  {
+   "id": "neurotext-goldman-equation",
+   "title": "The Goldman Equation",
+   "url": "https://neurotext.library.stonybrook.edu/C3/C3_6/C3_6.html",
+   "kind": "book",
+   "authors": "David McKinnon",
+   "year": "n.d.",
+   "institution": "Cellular Neurophysiology (NeuroText), Stony Brook University",
+   "usedFor": [
+    "Goldman equation V_m = (RT/F) ln of permeability-weighted outside and inside concentrations of monovalent cations and anions; V_m is the membrane potential"
+   ]
+  },
+  {
+   "id": "uoregon-neurobio-membrane-at-rest",
+   "title": "The Membrane at Rest",
+   "url": "https://opentext.uoregon.edu/neurobiology/chapter/the-membrane-at-rest/",
+   "kind": "book",
+   "authors": "Casey Henley",
+   "year": "n.d.",
+   "institution": "Introduction to Neurobiology, University of Oregon Libraries",
+   "usedFor": [
+    "at rest more potassium leak channels are open than sodium channels, so the membrane is far more permeable to potassium; Goldman equation variables"
+   ]
+  },
+  {
+   "id": "hyperphysics-action-potentials",
+   "title": "Action Potentials",
+   "url": "https://hyperphysics.gsu.edu/hbase/Biology/actpot.html",
+   "kind": "book",
+   "authors": "Carl R. Nave; Ka Xiong Charand",
+   "year": "n.d.",
+   "institution": "HyperPhysics, Georgia State University",
+   "usedFor": [
+    "threshold near -55 mV, all-or-none firing, voltage-gated Na+ influx to about +30 mV, K+ repolarization, hyperpolarization below rest, refractory period"
+   ]
+  },
+  {
+   "id": "neurotext-na-k-conductances",
+   "title": "Changes in Sodium and Potassium Conductances",
+   "url": "https://neurotext.library.stonybrook.edu/C4/C4_5/C4_5.html",
+   "kind": "book",
+   "authors": "David McKinnon",
+   "year": "n.d.",
+   "institution": "Cellular Neurophysiology (NeuroText), Stony Brook University",
+   "usedFor": [
+    "Na+ channels open on depolarization then inactivate; delayed K+ channels repolarize; spike lasts about 1 ms; absolute and relative refractory periods"
+   ]
+  },
+  {
+   "id": "neurotext-ap-conduction",
+   "title": "Conduction of Action Potentials along Axons",
+   "url": "https://neurotext.library.stonybrook.edu/C4/C4_6/C4_6.html",
+   "kind": "book",
+   "authors": "David McKinnon",
+   "year": "n.d.",
+   "institution": "Cellular Neurophysiology (NeuroText), Stony Brook University",
+   "usedFor": [
+    "self-propagating wave of depolarization; refractory membrane behind keeps it one-way; nodes of Ranvier; excitation jumps between nodes; myelinated axons are metabolically efficient"
+   ]
+  },
+  {
+   "id": "neurotext-voltage-gated-channels",
+   "title": "Voltage-Gated Channels",
+   "url": "https://neurotext.library.stonybrook.edu/C8/C8_3/C8_3.html",
+   "kind": "book",
+   "authors": "David McKinnon",
+   "year": "n.d.",
+   "institution": "Cellular Neurophysiology (NeuroText), Stony Brook University",
+   "usedFor": [
+    "Hodgkin-Huxley equivalent circuit with variable Na+ and K+ conductances; gating probabilities n, m, h; temperature-dependent rate constants (6 degrees C)"
+   ]
+  },
+  {
+   "id": "neurotext-ap-small-cell",
+   "title": "Action Potential in a Small Cell",
+   "url": "https://neurotext.library.stonybrook.edu/C8/C8_4/C8_4.html",
+   "kind": "book",
+   "authors": "David McKinnon",
+   "year": "n.d.",
+   "institution": "Cellular Neurophysiology (NeuroText), Stony Brook University",
+   "usedFor": [
+    "Hodgkin-Huxley current balance I_stim = C_m dV/dt + G_L(V - V_L) + G_K n^4 (V - E_K) + G_Na m^3 h (V - E_Na); specific capacitance and stimulus current"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "cell-types-prokaryote-eukaryote",
+   "add_sources": [
+    "nhgri-gg-cell",
+    "kimball-bio-bacteria",
+    "umd-bsci223-prokaryotic-vs-eukaryotic"
+   ],
+   "remove_sources": [],
+   "note": "Cited pages never defined prokaryotes/eukaryotes; added NHGRI Cell entry, Kimball Bacteria page and a UMD comparison table covering nucleus, organelles, size, chromosomes."
+  },
+  {
+   "slug": "membrane-diffusion-osmosis",
+   "add_sources": [
+    "kimball-bio-membrane-transport",
+    "mathbench-umd-diffusion-watching",
+    "mathbench-umd-fick-first-law",
+    "mathbench-umd-diffusion-summary",
+    "uw-chem452-osmotic-pressure"
+   ],
+   "remove_sources": [],
+   "note": "Only SEER plus archive.org landing pages; added Kimball membrane transport (diffusion, osmosis, tonicity), UMD MathBench Fick's-law pages and UW CHEM 452 osmotic-pressure derivation."
+  },
+  {
+   "slug": "enzyme-function",
+   "add_sources": [
+    "kimball-bio-enzymes",
+    "uw-chem452-enzyme-kinetics"
+   ],
+   "remove_sources": [],
+   "note": "Only an archive.org landing page was cited; added Kimball Enzymes (catalysis, active site, induced fit, pH/temperature, cofactors, regulation) and UW CHEM 452 Michaelis-Menten chapter."
+  },
+  {
+   "slug": "cellular-respiration",
+   "add_sources": [
+    "kimball-bio-respiration",
+    "kimball-bio-glycolysis",
+    "kimball-bio-human-respiratory-system"
+   ],
+   "remove_sources": [],
+   "note": "Berg was a publisher blurb and NASA gave only CH2O; added existing Kimball respiration and glycolysis pages plus Kimball breathing page for the breathing distinction."
+  },
+  {
+   "slug": "cell-cycle",
+   "add_sources": [
+    "kimball-bio-cell-cycle",
+    "nickle-barrette-ng-dna-content",
+    "nih-stem-cell-basics"
+   ],
+   "remove_sources": [],
+   "note": "NHGRI glossary alone lacked G0, checkpoints and non-dividing cells; added existing Kimball cell-cycle, Nickle & Barrette-Ng (G0) and NIH stem-cell pages."
+  },
+  {
+   "slug": "mitosis",
+   "add_sources": [
+    "kimball-bp-mitosis",
+    "umd-bsci223-prokaryotic-vs-eukaryotic",
+    "nickle-barrette-ng-dna-content",
+    "nih-stem-cell-basics"
+   ],
+   "remove_sources": [],
+   "note": "NHGRI entries lacked stages; added Kimball's Biology Pages mitosis page (stages, cohesin, cytokinesis), UMD table for binary fission and Nickle & Barrette-Ng for DNA content."
+  },
+  {
+   "slug": "meiosis",
+   "add_sources": [
+    "kimball-bp-meiosis"
+   ],
+   "remove_sources": [],
+   "note": "NHGRI entries lacked stages and counting; added Kimball's Biology Pages meiosis page covering stages, chiasmata, random assortment (2^n, 2^23), nondisjunction."
+  },
+  {
+   "slug": "dna-replication",
+   "add_sources": [
+    "kimball-bp-dna-replication",
+    "mun-carr-meselson-stahl"
+   ],
+   "remove_sources": [],
+   "note": "NHGRI entries lacked mechanism; LibreTexts Kimball copy is truncated. Added Kimball's Biology Pages DNA replication (enzymes, semiconservative, speeds) and Memorial University Meselson-Stahl page."
+  },
+  {
+   "slug": "genetic-drift",
+   "add_sources": [
+    "kimball-hardy-weinberg",
+    "mun-carr-bottleneck"
+   ],
+   "remove_sources": [],
+   "note": "NHGRI entry lacked bottleneck/founder detail; added Kimball Hardy-Weinberg (drift in small populations, aimless) and Memorial University bottleneck/founder page. No readable Wright-Fisher page found."
+  },
+  {
+   "slug": "natural-selection",
+   "add_sources": [
+    "kimball-evolution-adaptation",
+    "kimball-hardy-weinberg",
+    "kimball-bp-antibiotics"
+   ],
+   "remove_sources": [],
+   "note": "NHGRI entry alone lacked Darwin's argument; added existing Kimball evolution and Hardy-Weinberg pages. Selection equation rewritten to the Δp form the Kimball page gives."
+  },
+  {
+   "slug": "evidence-for-evolution",
+   "add_sources": [
+    "usgs-gip-fossil-succession",
+    "kimball-speciation",
+    "kimball-bp-recapitulation",
+    "nhgri-comparative-genomics"
+   ],
+   "remove_sources": [],
+   "note": "Fossil, embryology, biogeography and gene-sharing lines lacked pages; added USGS fossil succession, Kimball speciation and recapitulation, NHGRI comparative genomics. No readable homology page found."
+  },
+  {
+   "slug": "resting-membrane-potential",
+   "add_sources": [
+    "kimball-neurons",
+    "heitler-resting-potential",
+    "neurotext-equilibrium-potential",
+    "neurotext-goldman-equation",
+    "uoregon-neurobio-membrane-at-rest"
+   ],
+   "remove_sources": [],
+   "note": "Only source was the 1949 journal volume landing page; added Kimball neurons, Heitler (St Andrews) tutorial, Stony Brook NeuroText Nernst and Goldman pages, and Oregon neurobiology text."
+  },
+  {
+   "slug": "action-potential",
+   "add_sources": [
+    "kimball-neurons",
+    "heitler-resting-potential",
+    "hyperphysics-action-potentials",
+    "neurotext-na-k-conductances",
+    "neurotext-ap-conduction",
+    "neurotext-voltage-gated-channels",
+    "neurotext-ap-small-cell"
+   ],
+   "remove_sources": [],
+   "note": "1952 and 1949 papers are volume landing pages only; added HyperPhysics action potentials, Kimball neurons and Stony Brook NeuroText pages on conductances, conduction and the Hodgkin-Huxley model."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "cell-types-prokaryote-eukaryote#1",
+   "v": "FIX",
+   "new": "Cells are the basic building blocks of living things.",
+   "src": "nhgri-gg-cell",
+   "quote": "A cell is the basic building block of living things.",
+   "why": "Page says basic building block, not that all life is cells"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#2",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-cell",
+   "quote": "A eukaryote has a nucleus and membrane-bound organelles, while a prokaryote does not."
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#3",
+   "v": "FIX",
+   "new": "A cell is a tiny bag of gel-like fluid (cytoplasm) wrapped in a thin skin (the plasma membrane), which controls what passes in and out.",
+   "src": "seer-cell-structure",
+   "quote": "The cytoplasm is the gel-like fluid inside the cell.",
+   "why": "Smallest-unit-alive and DNA-plus-ribosomes in every cell not stated on page"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#4",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#5",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-bacteria",
+   "quote": "prokaryotic (no membrane-enclosed nucleus)"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#6",
+   "v": "FIX",
+   "new": "Eukaryotes, including plants and animals, keep their DNA in a nucleus and have membrane-bound organelles.",
+   "src": "nhgri-gg-cell",
+   "quote": "Plants and animals are made of numerous eukaryotic cells",
+   "why": "Fungi not named on page; 'many other compartments' made specific"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#7",
+   "v": "FIX",
+   "new": "Both kinds of cell have a plasma membrane, cytoplasm and ribosomes, but prokaryotic ribosomes are smaller (70S) than eukaryotic ones (80S).",
+   "src": "umd-bsci223-prokaryotic-vs-eukaryotic",
+   "quote": "Smaller size (70S)",
+   "why": "Table compares these parts; no 'four shared parts' list"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#8",
+   "v": "FIX",
+   "new": "Prokaryotes (Bacteria and Archaea) keep their DNA in a nucleoid region, not a membrane-bound nucleus; most have a cell wall, and some have a capsule or flagella.",
+   "src": "umd-bsci223-prokaryotic-vs-eukaryotic",
+   "quote": "No nuclear membrane or nucleoli (nucleoid)",
+   "why": "Pili not on page; wall 'usually present'"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#9",
+   "v": "SUPPORTED",
+   "src": "umd-bsci223-prokaryotic-vs-eukaryotic",
+   "quote": "Multiple linear chromosomes with histones"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#10",
+   "v": "SUPPORTED",
+   "src": "umd-bsci223-prokaryotic-vs-eukaryotic",
+   "quote": "Typically 10-100 m"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#11",
+   "v": "FIX",
+   "new": "Size matters because every material in a cell must reach the membrane to be exchanged, and diffusion works only over short distances.",
+   "src": "seer-cell-structure",
+   "quote": "All materials within a cell must have access to the cell membrane (the cell's boundary) for the needed exchange.",
+   "why": "Volume-scaling demand not on page; kept membrane access and short-range diffusion"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#12",
+   "v": "DROP",
+   "why": "No readable page found on internal membranes compartmentalising reactions versus diffusion"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#13",
+   "v": "FIX",
+   "new": "The two-category split is a simplification: Archaea and Bacteria both lack a nucleus, but they differ so much that they must have had a long, independent evolutionary history.",
+   "src": "kimball-bio-bacteria",
+   "quote": "the archaea, meet these criteria but are so different from the bacteria in other ways that they must have had a long, independent evolutionary history",
+   "why": "Membrane-lipid detail not on page; kept deep difference"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#14",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#15",
+   "v": "FIX",
+   "new": "Cells are not designed and have no managers; the “rooms” are membranes, and prokaryotes have no such membrane-enclosed rooms at all.",
+   "src": "kimball-bio-bacteria",
+   "quote": "have neither a membrane-enclosed nucleus nor other membrane-enclosed organelles like mitochondria and chloroplasts",
+   "why": "Internal organisation of prokaryotes without membranes not on page"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#16",
+   "v": "FIX",
+   "new": "Lactobacillus, a yogurt-making bacterium (a prokaryote), beside a human cell (a eukaryote).",
+   "src": "kimball-bio-bacteria",
+   "quote": "Several species are used to convert milk into cheese, butter, and yogurt.",
+   "why": "E. coli and cheek cell not on cited pages; Lactobacillus is"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#17",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#18",
+   "v": "FIX",
+   "new": "Prokaryotes are built differently, not just smaller: their ribosomes, flagella and chromosome differ from those of eukaryotes.",
+   "src": "kimball-bio-bacteria",
+   "quote": "Ribosomes differ in their structure from those of eukaryotes",
+   "why": "'Sophisticated machinery' not stated; page lists structural differences"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "Molecules and ions move spontaneously down their concentration gradient (i.e., from a region of higher to a region of lower concentration) by diffusion."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#2",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "from a region of higher to a region of lower concentration) by diffusion"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#3",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "a few other small, uncharged, molecules like oxygen (O2) and carbon dioxide (CO2). These diffuse freely in and out of the cell."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#4",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-osmotic-pressure",
+   "quote": "Osmosis is the movement of solvent across a semipermeable membrane to a region from a region of low solute concentration to a region of high solute concentration."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#5",
+   "v": "FIX",
+   "new": "That is why a red blood cell in pure water swells and bursts, and why plant cells in sea water shrink away from their walls.",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "A red blood cell placed in a hypotonic solution (e.g., pure water) bursts immediately",
+   "why": "Page gives plant cells in sea water (plasmolysis), not wilting in salty soil"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#6",
+   "v": "FIX",
+   "new": "Membranes let only some substances through.",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "Lipid bilayers are impermeable to most essential molecules and ions.",
+   "why": "Term 'selectively permeable' not on page; restated as page says"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#7",
+   "v": "FIX",
+   "new": "Small uncharged molecules (O₂, CO₂) cross the lipid bilayer; ions and small hydrophilic molecules such as glucose need facilitated diffusion through selective, often gated protein channels (aquaporins speed water).",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "Lipid bilayers are not permeable to ions such as K+, Na+, Ca2+",
+   "why": "Carrier shape change is only speculated on page; saturation not stated"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#8",
+   "v": "FIX",
+   "new": "Tonicity describes the effect on a cell: in hypotonic solution water enters (red blood cells burst; plant cells build turgor), in hypertonic solution water leaves (red cells shrivel; plant cells plasmolyse), and isotonic solutions cause no gain or loss.",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "they lose water by osmosis and the cells shrivel up. Sea water is hypertonic to their cytosol.",
+   "why": "'Crenate' and 'turgid' not on page; page uses shrivel and turgor"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#9",
+   "v": "SUPPORTED",
+   "src": "mathbench-umd-diffusion-watching",
+   "quote": "After the gradient is gone, then the continual movement no longer results in a net change in distribution."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#10",
+   "v": "SUPPORTED",
+   "src": "mathbench-umd-fick-first-law",
+   "quote": "Fick’s First Law states that flux is proportional to the CONCENTRATION GRADIENT, and the proportionality constant D is the DIFFUSION COEFFICIENT."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#11",
+   "v": "FIX",
+   "new": "Both are idealisations: the osmotic-pressure formula assumes an ideal, dilute solution, behaviour that real solutions only approximate.",
+   "src": "uw-chem452-osmotic-pressure",
+   "quote": "While this behavior is approximated in some dilute systems",
+   "why": "Finite membrane permeability caveat not on readable pages"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#12",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#13",
+   "v": "SUPPORTED",
+   "src": "mathbench-umd-diffusion-watching",
+   "quote": "Notice that although each particle is moving randomly, the net effect is that the clumped particles get spread out evenly."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#14",
+   "v": "SUPPORTED",
+   "src": "mathbench-umd-fick-first-law",
+   "quote": "flux(J) = -D dC/dx"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#15",
+   "v": "DROP",
+   "why": "No readable page states Fick's-law validity limits or the membrane permeability form"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#16",
+   "v": "SUPPORTED",
+   "src": "mathbench-umd-fick-first-law",
+   "quote": "The symbol for flux is J and the units of flux are mol m-2 s-1."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#17",
+   "v": "SUPPORTED",
+   "src": "mathbench-umd-diffusion-summary",
+   "quote": "D (the diffusion coefficient) has units of m2 s-1 or cm2 s-1"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#18",
+   "v": "SUPPORTED",
+   "src": "mathbench-umd-fick-first-law",
+   "quote": "The number of particles n in a certain volume V is the concentration C (C =n/V)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#19",
+   "v": "SUPPORTED",
+   "src": "mathbench-umd-fick-first-law",
+   "quote": "Now we know that the gradient is represented by dC/dx"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#20",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-osmotic-pressure",
+   "quote": "\\Pi = \\frac{n_\\textrm{B}}{V}RT = C_\\textrm{B}RT"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#21",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-osmotic-pressure",
+   "quote": "Illustration of osmotic pressure with a semipermeable membrane that is permeable to solvent but not solute."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#22",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-osmotic-pressure",
+   "quote": "is the pressure above ambient pressure that is just sufficient to stop the net influx of solvent from the surroundings into the solution."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#23",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-osmotic-pressure",
+   "quote": "Note that concentration, above, was converted to units of \\(\\textrm{mol/m}^3\\) to be consistent with SI units."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#24",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-osmotic-pressure",
+   "quote": "8.31\\frac{\\textrm{J}}{\\textrm{K mol}}"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#25",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-osmotic-pressure",
+   "quote": "It says that osmotic pressure is higher for higer concentrations and also for higher temperatures."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#26",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#27",
+   "v": "SUPPORTED",
+   "src": "mathbench-umd-diffusion-watching",
+   "quote": "After the gradient is gone, then the continual movement no longer results in a net change in distribution."
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#28",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#29",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-osmotic-pressure",
+   "quote": "a semipermeable membrane that is permeable to solvent but not solute"
+  },
+  {
+   "sid": "enzyme-function#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-enzymes",
+   "quote": "Enzymes are catalysts. Most are proteins."
+  },
+  {
+   "sid": "enzyme-function#2",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "they are not consumed during a reaction, and they don’t shift the position of the equilibrium"
+  },
+  {
+   "sid": "enzyme-function#3",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-enzymes",
+   "quote": "the forces that hold the substrate in the active site of the enzyme are noncovalent"
+  },
+  {
+   "sid": "enzyme-function#4",
+   "v": "DROP",
+   "why": "No readable page on washing-powder enzymes at low temperature; Kimball mentions detergent enzymes only for high temperatures"
+  },
+  {
+   "sid": "enzyme-function#5",
+   "v": "FIX",
+   "new": "Too much heat or the wrong acidity can disrupt the enzyme’s shape, so it works less well.",
+   "src": "kimball-bio-enzymes",
+   "quote": "Hydrogen bonds are easily disrupted by increasing temperature. This, in turn, may disrupt the shape of the enzyme so that its affinity for its substrate diminishes.",
+   "why": "Page says activity decreases, not that it stops"
+  },
+  {
+   "sid": "enzyme-function#6",
+   "v": "FIX",
+   "new": "Enzymes lower the activation energy of a reaction; reactants and products keep the same energies, so enzymes do not shift the equilibrium.",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "enzymes, like other catalysts, do not shift the position of equilibrium",
+   "why": "Transition-state and favourability wording not on page"
+  },
+  {
+   "sid": "enzyme-function#7",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-enzymes",
+   "quote": "So the \"lock\" as well as the \"key\" changes shape as the two are brought together."
+  },
+  {
+   "sid": "enzyme-function#8",
+   "v": "FIX",
+   "new": "Each enzyme works best at a certain temperature and pH; heat can disrupt its shape, and pH changes alter charged amino acids needed for binding or catalysis.",
+   "src": "kimball-bio-enzymes",
+   "quote": "Changes in pH alter the state of ionization of charged amino acids (e.g., Asp, Lys) that may play a crucial role in substrate binding and/or the catalytic action itself.",
+   "why": "Page gives optima, not rising-until-denaturing curve"
+  },
+  {
+   "sid": "enzyme-function#9",
+   "v": "FIX",
+   "new": "Competitive inhibitors bind the active site in place of the substrate, so adding more substrate restores the rate.",
+   "src": "kimball-bio-enzymes",
+   "quote": "The inhibition is called competitive because if you increase the ratio of succinic to malonic acid in the mixture, you will gradually restore the rate of catalysis.",
+   "why": "Noncompetitive inhibition not described on readable pages"
+  },
+  {
+   "sid": "enzyme-function#10",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-enzymes",
+   "quote": "Some cofactors are small organic molecules called coenzymes. The B vitamins thiamine (B1), riboflavin (B2) and nicotinamide"
+  },
+  {
+   "sid": "enzyme-function#11",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "we assumed in our derivation (Section 8.1.2) that only one substrate can bind the enzyme not two"
+  },
+  {
+   "sid": "enzyme-function#12",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "data could be fit with the Eq. (8.5) in order to computationally determine"
+  },
+  {
+   "sid": "enzyme-function#13",
+   "v": "FIX",
+   "new": "It assumes the enzyme–substrate complex is at steady state, its concentration roughly constant.",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "is approximately constant, so its rate of change is zero",
+   "why": "Substrate-excess assumption not stated on page"
+  },
+  {
+   "sid": "enzyme-function#14",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "enzyme-function#15",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-enzymes",
+   "quote": "at most, a few reactions involving substrates sharing the same general structure"
+  },
+  {
+   "sid": "enzyme-function#16",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "v=V_\\textrm{max}[\\textrm{S}]/(K_\\textrm{M}+[\\textrm{S}])"
+  },
+  {
+   "sid": "enzyme-function#17",
+   "v": "FIX",
+   "new": "Steady-state complex and a single substrate; a minimal model that may omit intermediate steps.",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "the MM model is a minimal model and it may omit or simplify many details, including a potentially complex set of intermediates",
+   "why": "[S]≫[E], cooperativity and product-inhibition limits not on page"
+  },
+  {
+   "sid": "enzyme-function#18",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "which we define as the rate of change of product with respect to time"
+  },
+  {
+   "sid": "enzyme-function#19",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "the maximum speed achievable by the enzyme"
+  },
+  {
+   "sid": "enzyme-function#20",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "is achieved as the substrate concentration \\([\\textrm{S}]\\) grows very large"
+  },
+  {
+   "sid": "enzyme-function#21",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "the fraction equals 0.5, so that the achieved speed is half of the maximum possible speed"
+  },
+  {
+   "sid": "enzyme-function#22",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "enzyme-function#23",
+   "v": "SUPPORTED",
+   "src": "uw-chem452-enzyme-kinetics",
+   "quote": "they are not consumed during a reaction"
+  },
+  {
+   "sid": "enzyme-function#24",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "enzyme-function#25",
+   "v": "FIX",
+   "new": "Enzymes are not alive; heat breaks the hydrogen bonds that hold the enzyme’s shape.",
+   "src": "kimball-bio-enzymes",
+   "quote": "Hydrogen bonds are easily disrupted by increasing temperature.",
+   "why": "'Denature/unfold' wording not on page; page says hydrogen bonds and shape"
+  },
+  {
+   "sid": "cellular-respiration#1",
+   "v": "FIX",
+   "new": "Cells oxidise glucose to CO₂ and water and trap the energy as ATP, through glycolysis followed by the citric acid cycle and electron transport chain in mitochondria.",
+   "src": "kimball-bio-respiration",
+   "quote": "Cellular respiration is the process of oxidizing food molecules, like glucose, to carbon dioxide and water.",
+   "why": "Page describes two phases, not 'three stages'; stages named as on page"
+  },
+  {
+   "sid": "cellular-respiration#2",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The energy released is trapped in the form of ATP for use by all the energy-consuming activities of the cell."
+  },
+  {
+   "sid": "cellular-respiration#3",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-human-respiratory-system",
+   "quote": "At the same time, some of the carbon dioxide in the blood diffuses into the alveoli from which it can be exhaled."
+  },
+  {
+   "sid": "cellular-respiration#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The energy released is trapped in the form of ATP for use by all the energy-consuming activities of the cell."
+  },
+  {
+   "sid": "cellular-respiration#5",
+   "v": "FIX",
+   "new": "It is the same overall reaction as burning sugar in a fire.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "In each case, oxygen combines with sugar to release water, carbon dioxide, and energy.",
+   "why": "'Slow, controlled' not stated; page says fire involves the same reaction"
+  },
+  {
+   "sid": "cellular-respiration#6",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "C_6H_{12}O_{6} + 6O_2 + 6H_2O → 12H_2O + 6 CO_2"
+  },
+  {
+   "sid": "cellular-respiration#7",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "cellular-respiration#8",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Glycolysis is the anaerobic catabolism of glucose and occurs in virtually all cells"
+  },
+  {
+   "sid": "cellular-respiration#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "Each of the 3 carbon atoms present in the pyruvate that entered the mitochondrion leaves as a molecule of carbon dioxide (CO2)."
+  },
+  {
+   "sid": "cellular-respiration#10",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "Most of the ATP is generated by the proton gradient that develops across the inner mitochondrial membrane."
+  },
+  {
+   "sid": "cellular-respiration#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The stepwise transfer of electrons from NADH (and FADH2) to oxygen molecules to form (with the aid of protons) water molecules (H2O)."
+  },
+  {
+   "sid": "cellular-respiration#12",
+   "v": "FIX",
+   "new": "Most of the ATP comes from chemiosmosis, and only about 40% of glucose’s energy is trapped in ATP.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Approximately 40% of the energy in the original glucose molecule is trapped in molecules of ATP.",
+   "why": "Release of the rest as heat not stated; page gives about 40%"
+  },
+  {
+   "sid": "cellular-respiration#13",
+   "v": "FIX",
+   "new": "The total ATP per glucose is not fixed: the proton gradient also powers transport into mitochondria and NADH is used in other reactions, so the yield varies and probably seldom exceeds 30.",
+   "src": "kimball-bio-respiration",
+   "quote": "So the actual yield of ATP as mitochondria respire varies with conditions and probably seldom exceeds 30.",
+   "why": "Species pumping differences and shuttle systems not on page"
+  },
+  {
+   "sid": "cellular-respiration#14",
+   "v": "DROP",
+   "why": "No readable page found on respirometry or the CO2/O2 ratio"
+  },
+  {
+   "sid": "cellular-respiration#15",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "cellular-respiration#16",
+   "v": "FIX",
+   "new": "Protons cross a membrane rather than fall under gravity; the energy is stored in a proton gradient, a miniature battery, not in height.",
+   "src": "kimball-bio-respiration",
+   "quote": "The gradient of protons formed across the inner membrane by this process of active transport forms a miniature battery.",
+   "why": "Leaking 'dam' not stated on page"
+  },
+  {
+   "sid": "cellular-respiration#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "C_6H_{12}O_{6} + 6O_2 + 6H_2O → 12H_2O + 6 CO_2"
+  },
+  {
+   "sid": "cellular-respiration#18",
+   "v": "FIX",
+   "new": "Net stoichiometry only; it hides the many enzymatic steps and the variable ATP yield.",
+   "src": "kimball-bio-respiration",
+   "quote": "It is tempting to try to view the synthesis of ATP as a simple matter of stoichiometry",
+   "why": "'Dozens' of steps not counted on page"
+  },
+  {
+   "sid": "cellular-respiration#19",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "where it converts a molecule of glucose into 2 molecules of pyruvic acid"
+  },
+  {
+   "sid": "cellular-respiration#20",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "oxygen combines with sugar to release water, carbon dioxide, and energy"
+  },
+  {
+   "sid": "cellular-respiration#21",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "oxygen combines with sugar to release water, carbon dioxide, and energy"
+  },
+  {
+   "sid": "cellular-respiration#22",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "oxygen combines with sugar to release water, carbon dioxide, and energy"
+  },
+  {
+   "sid": "cellular-respiration#23",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cellular-respiration#24",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-human-respiratory-system",
+   "quote": "Some of the oxygen dissolves in the film of moisture covering the epithelium of the alveoli. From here it diffuses into the blood in a nearby capillary."
+  },
+  {
+   "sid": "cellular-respiration#25",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cellular-respiration#26",
+   "v": "FIX",
+   "new": "Plants also break down sugar to get the energy they need to grow; photosynthesis is an additional process.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "Plants break down the sugar to get the energy they need to grow.",
+   "why": "'All the time' and plant mitochondria not stated on readable pages"
+  },
+  {
+   "sid": "cellular-respiration#27",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cellular-respiration#28",
+   "v": "FIX",
+   "new": "The yield varies with conditions; the textbook count of 38 is theoretical, and the real yield probably seldom exceeds 30.",
+   "src": "kimball-bio-respiration",
+   "quote": "So the actual yield of ATP as mitochondria respire varies with conditions and probably seldom exceeds 30.",
+   "why": "Cell type and shuttle variation not on page"
+  },
+  {
+   "sid": "cell-cycle#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "G1 = growth and preparation of the chromosomes for replication, S = synthesis of DNA and duplication of the centrosome, G2 = preparation for M = mitosis."
+  },
+  {
+   "sid": "cell-cycle#2",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "Cell cycle is the name we give the process through which cells replicate and make two new cells."
+  },
+  {
+   "sid": "cell-cycle#3",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "The cell has several systems for interrupting the cell cycle if something goes wrong."
+  },
+  {
+   "sid": "cell-cycle#4",
+   "v": "FIX",
+   "new": "Cells lost through normal wear and tear are replaced this way.",
+   "src": "nih-stem-cell-basics",
+   "quote": "generates replacements for cells that are lost through normal wear and tear, injury, or disease",
+   "why": "Skin and gut lining not named on readable pages"
+  },
+  {
+   "sid": "cell-cycle#5",
+   "v": "FIX",
+   "new": "Some cells, such as nerve cells, do not normally divide.",
+   "src": "nih-stem-cell-basics",
+   "quote": "Unlike muscle cells, blood cells, or nerve cells—which do not normally replicate—",
+   "why": "'Mature' and 'leave the cycle' not stated"
+  },
+  {
+   "sid": "cell-cycle#6",
+   "v": "FIX",
+   "new": "Interphase: G1 (growth and preparing the chromosomes for replication), S (DNA synthesis and duplication of the centrosome), G2 (preparation for mitosis).",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "G1 = growth and preparation of the chromosomes for replication, S = synthesis of DNA and duplication of the centrosome, G2 = preparation for M = mitosis.",
+   "why": "Chromosome-movement proteins in G2 not on page"
+  },
+  {
+   "sid": "cell-cycle#7",
+   "v": "FIX",
+   "new": "M phase: mitosis, usually followed by cytokinesis.",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "Some cells deliberately cut the cell cycle short allowing repeated S phases without completing mitosis and/or cytokinesis.",
+   "why": "Term 'karyokinesis' not on page"
+  },
+  {
+   "sid": "cell-cycle#8",
+   "v": "FIX",
+   "new": "Some cells never leave G1 and enter a permanent, non-dividing stage called G0.",
+   "src": "nickle-barrette-ng-dna-content",
+   "quote": "Some cells never leave G1 phase, and are said to enter a permanent, non-dividing stage called G0.",
+   "why": "Temporary G0 and growth-factor example not on page"
+  },
+  {
+   "sid": "cell-cycle#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "Damage to DNA before the cell enters S phase inhibits the action of Cdk2 thus stopping the progression of the cell cycle until the damage can be repaired."
+  },
+  {
+   "sid": "cell-cycle#10",
+   "v": "DROP",
+   "why": "No readable page found on phase durations or their estimation from asynchronous populations"
+  },
+  {
+   "sid": "cell-cycle#11",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cell-cycle#12",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "A cell spends most of its time in what is called interphase, and during this time it grows, replicates its chromosomes, and prepares for cell division."
+  },
+  {
+   "sid": "mitosis#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-mitosis",
+   "quote": "Mitosis is the process of separating the duplicates of each of the cell's chromosomes. It is usually followed by division of the cell."
+  },
+  {
+   "sid": "mitosis#2",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-mitosis",
+   "quote": "Mitosis is generally followed by equal division of the cell’s content into two daughter cells that have identical genomes."
+  },
+  {
+   "sid": "mitosis#3",
+   "v": "FIX",
+   "new": "First each chromosome (a bundle of DNA) has been copied, so it is made of two identical sister chromatids held together by proteins.",
+   "src": "kimball-bp-mitosis",
+   "quote": "This produces dyads, each made up of 2 identical sister chromatids. These are held together by a ring of proteins called cohesin.",
+   "why": "X shape not on page"
+  },
+  {
+   "sid": "mitosis#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-mitosis",
+   "quote": "tightens the belt, and the cell is pinched into two daughter cells"
+  },
+  {
+   "sid": "mitosis#5",
+   "v": "FIX",
+   "new": "Dividing cells replace cells lost through wear and tear or injury.",
+   "src": "nih-stem-cell-basics",
+   "quote": "generates replacements for cells that are lost through normal wear and tear, injury, or disease",
+   "why": "Cut-finger healing not on readable pages"
+  },
+  {
+   "sid": "mitosis#6",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "mitosis#7",
+   "v": "FIX",
+   "new": "Prophase: chromosomes condense; the spindle forms as the centrosomes move to opposite poles.",
+   "src": "kimball-bp-mitosis",
+   "quote": "The mitotic spindle forms.",
+   "why": "Page places nuclear-envelope breakdown in prometaphase"
+  },
+  {
+   "sid": "mitosis#8",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-mitosis",
+   "quote": "A protein structure, the kinetochore, forms at the centromere of each chromatid."
+  },
+  {
+   "sid": "mitosis#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-mitosis",
+   "quote": "all the dyads have reached an equilibrium position midway between the poles called the metaphase plate"
+  },
+  {
+   "sid": "mitosis#10",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-mitosis",
+   "quote": "Separation of the sister chromatids depends on the breakdown of the cohesin that has been holding them together."
+  },
+  {
+   "sid": "mitosis#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-mitosis",
+   "quote": "The endoplasmic reticulum forms a new nuclear envelope around each cluster of chromosomes, and these return to their more extended form."
+  },
+  {
+   "sid": "mitosis#12",
+   "v": "FIX",
+   "new": "Cytokinesis: a belt of actin filaments tightens and pinches the cell in two (animal cells), or vesicles fuse into a cell plate where a new wall forms (plant cells).",
+   "src": "kimball-bp-mitosis",
+   "quote": "In animal cells, a belt of actin filaments forms around the perimeter of the cell, midway between the poles.",
+   "why": "Term 'cleavage furrow' not on page"
+  },
+  {
+   "sid": "mitosis#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-mitosis",
+   "quote": "Failure of a kinetochore to become attached to a spindle fiber interrupts the process."
+  },
+  {
+   "sid": "mitosis#14",
+   "v": "DROP",
+   "why": "No readable page links mitotic errors to aneuploid daughter cells"
+  },
+  {
+   "sid": "mitosis#15",
+   "v": "SUPPORTED",
+   "src": "umd-bsci223-prokaryotic-vs-eukaryotic",
+   "quote": "Binary fission"
+  },
+  {
+   "sid": "mitosis#16",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "mitosis#17",
+   "v": "FIX",
+   "new": "Copying happens in S phase before mitosis begins, and mitosis is a physical sorting of chromosomes by spindle fibres made of microtubules, not a reading process.",
+   "src": "kimball-bp-mitosis",
+   "quote": "This is an array of spindle fibers, each containing ~20 microtubules.",
+   "why": "Motor proteins only named in a link, not described on page"
+  },
+  {
+   "sid": "mitosis#18",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "mitosis#19",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-mitosis",
+   "quote": "Duplicate each chromosome during the S phase of the cell cycle."
+  },
+  {
+   "sid": "mitosis#20",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "mitosis#21",
+   "v": "SUPPORTED",
+   "src": "nickle-barrette-ng-dna-content",
+   "quote": "In contrast, the 4 cells that come from meiosis of a 2n, 4c cell are each 1c and 1n"
+  },
+  {
+   "sid": "meiosis#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "the result: 4 cells with half the number of chromosomes of the starting cell, e.g., 2n → n"
+  },
+  {
+   "sid": "meiosis#2",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-meiosis",
+   "quote": "Meiosis is a type of cell division in sexually reproducing organisms that reduces the number of chromosomes in gametes (the sex cells, or egg and sperm)."
+  },
+  {
+   "sid": "meiosis#3",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-meiosis",
+   "quote": "To maintain this state, the egg and sperm that unite during fertilization must be haploid, with a single set of chromosomes."
+  },
+  {
+   "sid": "meiosis#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "no two human beings have ever shared an identical genome unless they had an identical sibling"
+  },
+  {
+   "sid": "meiosis#5",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "no DNA synthesis (no S phase) between the two divisions"
+  },
+  {
+   "sid": "meiosis#6",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "one or more chiasmata (sing. = chiasma) which form between two nonsister chromatids at points where they have crossed over."
+  },
+  {
+   "sid": "meiosis#7",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "In meiosis I, the orientation of paternal and maternal homologues at the metaphase plate is random."
+  },
+  {
+   "sid": "meiosis#8",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "Result: the homologous dyads separate and migrate toward their respective poles."
+  },
+  {
+   "sid": "meiosis#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "Chromosome behavior in meiosis II is like that of mitosis."
+  },
+  {
+   "sid": "meiosis#10",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-meiosis",
+   "quote": "each diploid cell undergoes two rounds of division to yield four haploid daughter cells"
+  },
+  {
+   "sid": "meiosis#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "Random assortment of homologues in humans produces 223 (8,388,608) different combinations of chromosomes."
+  },
+  {
+   "sid": "meiosis#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "Aneuploidy — the gain or loss of whole chromosomes — is the most common chromosome abnormality. It is caused by nondisjunction"
+  },
+  {
+   "sid": "meiosis#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "the number of possible combinations of maternal and paternal homologues is 2n, where n = the haploid number of chromosomes"
+  },
+  {
+   "sid": "meiosis#14",
+   "v": "FIX",
+   "new": "Ignores crossing over, which makes every chromosome a mix of maternal and paternal parts.",
+   "src": "kimball-bp-meiosis",
+   "quote": "because of crossing over, none of these chromosomes is \"pure\" maternal or paternal",
+   "why": "'All homologues differ' assumption not stated on page"
+  },
+  {
+   "sid": "meiosis#15",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "the number of possible combinations of maternal and paternal homologues is 2n"
+  },
+  {
+   "sid": "meiosis#16",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "where n = the haploid number of chromosomes"
+  },
+  {
+   "sid": "meiosis#17",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "meiosis#18",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-meiosis",
+   "quote": "no DNA synthesis (no S phase) between the two divisions"
+  },
+  {
+   "sid": "meiosis#19",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "meiosis#20",
+   "v": "FIX",
+   "new": "It occurs between non-sister chromatids of homologous chromosomes, which may carry different alleles.",
+   "src": "kimball-bp-meiosis",
+   "quote": "the segments exchanged by each nonsister chromatid are identical (but may carry different alleles)",
+   "why": "Sister-swap reasoning not stated on page"
+  },
+  {
+   "sid": "dna-replication#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-dna-replication",
+   "quote": "Because DNA synthesis can only occur 5' to 3', a molecule of a second type of DNA polymerase (delta, δ, in eukaryotes) binds to the other template strand"
+  },
+  {
+   "sid": "dna-replication#2",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-dna-replication",
+   "quote": "Before a cell can divide, it must duplicate all its DNA."
+  },
+  {
+   "sid": "dna-replication#3",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-dna-replication",
+   "quote": "the sequence of bases on each of the separated strands serves as a template to guide the insertion of a complementary set of bases on the strand being synthesized"
+  },
+  {
+   "sid": "dna-replication#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-dna-replication",
+   "quote": "This mode of replication is described as semi-conservative: one-half of each new molecule of DNA is old; one-half new."
+  },
+  {
+   "sid": "dna-replication#5",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-dna-replication",
+   "quote": "This mode of replication is described as semi-conservative: one-half of each new molecule of DNA is old; one-half new."
+  },
+  {
+   "sid": "dna-replication#6",
+   "v": "SUPPORTED",
+   "src": "mun-carr-meselson-stahl",
+   "quote": "Meselson & Stahl first grew bacteria for several generations in medium containing only 15N (\"heavy\" nitrogen)."
+  },
+  {
+   "sid": "dna-replication#7",
+   "v": "FRAMING",
+   "why": "transition label"
+  },
+  {
+   "sid": "dna-replication#8",
+   "v": "FIX",
+   "new": "Helicase unwinds a portion of the double helix.",
+   "src": "kimball-bp-dna-replication",
+   "quote": "A portion of the double helix is unwound by a helicase.",
+   "why": "ATP use, single-strand binding proteins and topoisomerase not on page"
+  },
+  {
+   "sid": "dna-replication#9",
+   "v": "FIX",
+   "new": "Each incoming nucleotide is joined to the free 3′ carbon of the strand being built.",
+   "src": "kimball-bp-dna-replication",
+   "quote": "Each incoming nucleotide is covalently linked to the \"free\" 3' carbon atom on the pentose",
+   "why": "Primase and RNA primers not on readable pages"
+  },
+  {
+   "sid": "dna-replication#10",
+   "v": "FIX",
+   "new": "DNA polymerase adds nucleotides 5′→3′: continuously on the leading strand, in short Okazaki fragments on the lagging strand.",
+   "src": "kimball-bp-dna-replication",
+   "quote": "This molecule must synthesize discontinuous segments of polynucleotides (called Okazaki fragments).",
+   "why": "Page names eukaryotic polymerases, not polymerase III"
+  },
+  {
+   "sid": "dna-replication#11",
+   "v": "FIX",
+   "new": "DNA ligase stitches the Okazaki fragments together into a continuous lagging strand.",
+   "src": "kimball-bp-dna-replication",
+   "quote": "Another enzyme, DNA ligase I then stitches these together into the lagging strand.",
+   "why": "Polymerase I primer replacement not on page"
+  },
+  {
+   "sid": "dna-replication#12",
+   "v": "FIX",
+   "new": "A bacterial chromosome such as that of E. coli (4.7 million base pairs) is copied from a single origin at about 1000 nucleotides per second, in no more than 40 minutes.",
+   "src": "kimball-bp-dna-replication",
+   "quote": "the replication origin, proceeds at about 1000 nucleotides per second, and thus is done in no more than 40 minutes",
+   "why": "Two-fork time formula not stated; page gives E. coli figures"
+  },
+  {
+   "sid": "dna-replication#13",
+   "v": "FIX",
+   "new": "Eukaryotic chromosomes use thousands of origins at once; from a single origin, copying an average human chromosome would take about a month.",
+   "src": "kimball-bp-dna-replication",
+   "quote": "The process would take a month (rather than the hour it actually does) but for the fact that there are thousands of places on the eukaryotic chromosome",
+   "why": "Page gives month-versus-hour per chromosome, not several hours per cell"
+  },
+  {
+   "sid": "dna-replication#14",
+   "v": "DROP",
+   "why": "No readable page on measuring fork speed by timed labelling"
+  },
+  {
+   "sid": "dna-replication#15",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "dna-replication#16",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-dna-replication",
+   "quote": "This molecule must synthesize discontinuous segments of polynucleotides (called Okazaki fragments)."
+  },
+  {
+   "sid": "dna-replication#17",
+   "v": "DROP",
+   "why": "Equation t ≈ L/(2v) not stated on any readable page"
+  },
+  {
+   "sid": "dna-replication#18",
+   "v": "DROP",
+   "why": "Validity of a dropped equation; not on readable pages"
+  },
+  {
+   "sid": "dna-replication#19",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "dna-replication#20",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "dna-replication#21",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "dna-replication#22",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "dna-replication#23",
+   "v": "SUPPORTED",
+   "src": "kimball-bp-dna-replication",
+   "quote": "Because DNA synthesis can only occur 5' to 3', a molecule of a second type of DNA polymerase"
+  },
+  {
+   "sid": "dna-replication#24",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "dna-replication#25",
+   "v": "FIX",
+   "new": "Density-labelling experiments showed instead that replication is semiconservative: each daughter has one old and one new strand.",
+   "src": "mun-carr-meselson-stahl",
+   "quote": "these experiments showed that DNA replication was semi-conservative",
+   "why": "Page poses the conservative model as an exercise, not as ruled out"
+  },
+  {
+   "sid": "genetic-drift#1",
+   "v": "SUPPORTED",
+   "src": "mun-carr-bottleneck",
+   "quote": "Drift occurs in all finite populations, and is most noticeable in the smallest, where chance fluctuations of allele frequencies between generations are most marked."
+  },
+  {
+   "sid": "genetic-drift#2",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Chance alone may eliminate certain members out of proportion to their numbers in the population."
+  },
+  {
+   "sid": "genetic-drift#3",
+   "v": "FRAMING",
+   "why": "hypothetical illustration, not a claim about a real system"
+  },
+  {
+   "sid": "genetic-drift#4",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Ultimately, the allele may represent 100% of the gene pool or, just as likely, disappear from it."
+  },
+  {
+   "sid": "genetic-drift#5",
+   "v": "SUPPORTED",
+   "src": "mun-carr-bottleneck",
+   "quote": "Drift occurs in all finite populations, and is most noticeable in the smallest"
+  },
+  {
+   "sid": "genetic-drift#6",
+   "v": "FIX",
+   "new": "In a bottleneck, the population is sharply reduced, so the few survivors carry only some of the alleles, in changed proportions.",
+   "src": "mun-carr-bottleneck",
+   "quote": "both the variety of alleles and their relative proportions are subject to drastic change",
+   "why": "'Catastrophe' cause not stated; page says sharp reduction in numbers"
+  },
+  {
+   "sid": "genetic-drift#7",
+   "v": "SUPPORTED",
+   "src": "mun-carr-bottleneck",
+   "quote": "occurs a new population is started by a small random sample in a new environment"
+  },
+  {
+   "sid": "genetic-drift#8",
+   "v": "FIX",
+   "new": "Drift can also make an initially rare allele much more frequent.",
+   "src": "nhgri-gg-genetic-drift",
+   "quote": "It could also cause initially rare alleles to become much more frequent, and even fixed.",
+   "why": "No page ties rare-allele rise specifically to bottleneck and founder events"
+  },
+  {
+   "sid": "genetic-drift#9",
+   "v": "DROP",
+   "why": "No readable page found on the Wright-Fisher model (robots/403 on candidates)"
+  },
+  {
+   "sid": "genetic-drift#10",
+   "v": "DROP",
+   "why": "Heterozygosity decay and fixation probability not on any readable page found"
+  },
+  {
+   "sid": "genetic-drift#11",
+   "v": "DROP",
+   "why": "Effective population size not on any readable page found"
+  },
+  {
+   "sid": "genetic-drift#12",
+   "v": "DROP",
+   "why": "Equation not on any readable page found"
+  },
+  {
+   "sid": "genetic-drift#13",
+   "v": "DROP",
+   "why": "Validity of a dropped equation"
+  },
+  {
+   "sid": "genetic-drift#14",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "genetic-drift#15",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "genetic-drift#16",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "genetic-drift#17",
+   "v": "DROP",
+   "why": "Variable of a dropped equation"
+  },
+  {
+   "sid": "genetic-drift#18",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "genetic-drift#19",
+   "v": "FIX",
+   "new": "Drift changes allele frequencies at random, with no guarantee that the population becomes more fit.",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Drift produces evolutionary change, but there is no guarantee that the new population will be more fit than the original one.",
+   "why": "Removal of beneficial alleles not stated"
+  },
+  {
+   "sid": "natural-selection#1",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "Those variants best adapted to the conditions of their life are most likely to survive and reproduce themselves"
+  },
+  {
+   "sid": "natural-selection#2",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "Living things produce more offspring than the finite resources available to them can support."
+  },
+  {
+   "sid": "natural-selection#3",
+   "v": "FIX",
+   "new": "They vary, and some of that variation is inherited.",
+   "src": "kimball-evolution-adaptation",
+   "quote": "Some of this variation is inheritable; that is, it is a reflection of variations in genotype.",
+   "why": "Page says 'some', not 'much'"
+  },
+  {
+   "sid": "natural-selection#4",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "Those variants best adapted to the conditions of their life are most likely to survive and reproduce themselves"
+  },
+  {
+   "sid": "natural-selection#5",
+   "v": "FIX",
+   "new": "Bacteria becoming resistant to antibiotics is a fast, everyday example: treatment can select for resistance among the bacteria that remain.",
+   "src": "kimball-bp-antibiotics",
+   "quote": "This will minimize the opportunity to select for resistance among the bacteria that remain late in the infection.",
+   "why": "Page frames it as selecting resistance, not 'few happen to resist then multiply'"
+  },
+  {
+   "sid": "natural-selection#6",
+   "v": "FIX",
+   "new": "Natural selection, the mechanism proposed by Darwin, rests on: overproduction, so individuals struggle for limited resources; variation among individuals; inheritance of some of that variation; and better survival and reproduction of the best adapted.",
+   "src": "kimball-evolution-adaptation",
+   "quote": "Second, he proposed a mechanism — natural selection — to explain how evolution takes place.",
+   "why": "Wallace not named on page"
+  },
+  {
+   "sid": "natural-selection#7",
+   "v": "FIX",
+   "new": "Darwin held that all living things are the descendants, with modifications, of earlier species.",
+   "src": "kimball-evolution-adaptation",
+   "quote": "He said that all living things on earth today are the descendants — with modifications — of earlier species.",
+   "why": "Exact phrase 'descent with modification' not on page"
+  },
+  {
+   "sid": "natural-selection#8",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "only if there is a change in the genotypes of a population has evolution occurred"
+  },
+  {
+   "sid": "natural-selection#9",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "The forces of natural selection act on phenotypes, but only if there is a change in the genotypes of a population has evolution occurred."
+  },
+  {
+   "sid": "natural-selection#10",
+   "v": "FIX",
+   "new": "Selection against a recessive phenotype with fitness w = 1 − s changes the dominant allele’s frequency in one generation by Δp = s·p₀q₀² / (1 − s·q₀²).",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Δp = \\dfrac{s p_0 q_0^2}{1 - s q_0^2}",
+   "why": "Page gives the recessive-selection Δp form, not the general p′ formula"
+  },
+  {
+   "sid": "natural-selection#11",
+   "v": "DROP",
+   "why": "Slow initial spread of rare recessive advantageous alleles not on readable pages"
+  },
+  {
+   "sid": "natural-selection#12",
+   "v": "FIX",
+   "new": "Selection is measured by comparing individuals that survived with those that died, and by tracking traits across generations.",
+   "src": "kimball-evolution-adaptation",
+   "quote": "Sampling the birds that died as well as those that survived showed that",
+   "why": "Page shows survivor comparison and offspring beak change; allele tracking not described"
+  },
+  {
+   "sid": "natural-selection#13",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "natural-selection#14",
+   "v": "FIX",
+   "new": "A sieve is passive and fixed; environments change, mates and predators shape the “holes”, and fitness is reproductive success, not just survival.",
+   "src": "kimball-evolution-adaptation",
+   "quote": "Fitness is a measure of reproductive success.",
+   "why": "Reworded to page's fitness, sexual selection and predation examples"
+  },
+  {
+   "sid": "natural-selection#15",
+   "v": "FIX",
+   "new": "Selection against a recessive phenotype: Δp = s·p₀·q₀² / (1 − s·q₀²)",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Δp = \\dfrac{s p_0 q_0^2}{1 - s q_0^2}",
+   "why": "Page gives this form; general p′ formula not on readable pages"
+  },
+  {
+   "sid": "natural-selection#16",
+   "v": "FIX",
+   "new": "One generation; otherwise Hardy-Weinberg conditions (no mutation, gene flow, drift or nonrandom mating).",
+   "src": "kimball-hardy-weinberg",
+   "quote": "we must examine the circumstances in which the Hardy-Weinberg law may fail to apply. There are five:",
+   "why": "Matched to the conditions the page lists"
+  },
+  {
+   "sid": "natural-selection#17",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "So, \\(p + q = 1\\)"
+  },
+  {
+   "sid": "natural-selection#18",
+   "v": "FIX",
+   "new": "Δp = change in frequency of the dominant allele after one generation",
+   "src": "kimball-hardy-weinberg",
+   "quote": "after one generation is expressed by the equation",
+   "why": "Variable matched to the Δp equation on page"
+  },
+  {
+   "sid": "natural-selection#19",
+   "v": "FIX",
+   "new": "s = selection coefficient, s = 1 − w, where w is the fitness of the recessive phenotype",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Their relative disadvantage can also be expressed as a selection coefficient",
+   "why": "Variable matched to the Δp equation on page"
+  },
+  {
+   "sid": "natural-selection#20",
+   "v": "FIX",
+   "new": "p₀, q₀ = initial frequencies of the dominant and recessive alleles",
+   "src": "kimball-hardy-weinberg",
+   "quote": "are the initial frequencies of the dominant and recessive alleles respectively",
+   "why": "Variable matched to the Δp equation on page"
+  },
+  {
+   "sid": "natural-selection#21",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "natural-selection#22",
+   "v": "FIX",
+   "new": "Evolution is a change in the genotypes of a population across generations, not a change within one individual.",
+   "src": "kimball-evolution-adaptation",
+   "quote": "only if there is a change in the genotypes of a population has evolution occurred",
+   "why": "'Individuals develop and change' not on page"
+  },
+  {
+   "sid": "natural-selection#23",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "natural-selection#24",
+   "v": "FIX",
+   "new": "Selection can only sort variation that already exists; new alleles arise only by mutation.",
+   "src": "kimball-hardy-weinberg",
+   "quote": "evolution absolutely depends on mutations because this is the only way that new alleles are created",
+   "why": "'Not goal-directed' not stated for selection on page"
+  },
+  {
+   "sid": "natural-selection#25",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "natural-selection#26",
+   "v": "DROP",
+   "why": "Meaning of 'theory' not on any readable cited page"
+  },
+  {
+   "sid": "evidence-for-evolution#1",
+   "v": "FIX",
+   "new": "Fossils, shared embryonic stages, the geography of species and shared genes all point to common descent.",
+   "src": "usgs-gip-fossil-succession",
+   "quote": "All of the new information has supported Darwin's basic concept--that living beings have changed through time and older species are ancestors of younger ones.",
+   "why": "Shared adult anatomy (homology) not on readable pages"
+  },
+  {
+   "sid": "evidence-for-evolution#2",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "any two species on earth today have shared a common ancestor at some point in their history"
+  },
+  {
+   "sid": "evidence-for-evolution#3",
+   "v": "FIX",
+   "new": "Fossils record how life has changed through time.",
+   "src": "usgs-gip-fossil-succession",
+   "quote": "The kinds of fossils found in rocks of different ages differ because life on Earth has changed through time.",
+   "why": "'Millions of years' not stated on this page"
+  },
+  {
+   "sid": "evidence-for-evolution#4",
+   "v": "DROP",
+   "why": "No readable reputable page found on homologous arm and flipper bones"
+  },
+  {
+   "sid": "evidence-for-evolution#5",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "Among the animals he studied were what appeared to be 13 species* of finches found nowhere else on earth"
+  },
+  {
+   "sid": "evidence-for-evolution#6",
+   "v": "FIX",
+   "new": "And different species share many of the same genes.",
+   "src": "nhgri-comparative-genomics",
+   "quote": "A study discovered that about 60 percent of genes are conserved between fruit flies and humans",
+   "why": "Graded similarity with relatedness not stated; shared genes are"
+  },
+  {
+   "sid": "evidence-for-evolution#7",
+   "v": "SUPPORTED",
+   "src": "usgs-gip-fossil-succession",
+   "quote": "The kinds of fossils found in rocks of different ages differ because life on Earth has changed through time."
+  },
+  {
+   "sid": "evidence-for-evolution#8",
+   "v": "FIX",
+   "new": "Related groups share early embryonic features: vertebrate embryos all pass through a stage with a notochord, a tail and paired gill grooves, and closer relatives share such stages longer.",
+   "src": "kimball-bp-recapitulation",
+   "quote": "the more distantly related two vertebrates are, the shorter the period during which they pass through similar embryonic stages",
+   "why": "Homologous and vestigial structures not on readable pages"
+  },
+  {
+   "sid": "evidence-for-evolution#9",
+   "v": "FIX",
+   "new": "Biogeography matches descent and dispersal: a single finch species reaching the Galápagos gave rise to the many species found only there.",
+   "src": "kimball-speciation",
+   "quote": "how a single species reaching the Galapagos from Central or South America could - over a few million years - give rise to the various species that live there today",
+   "why": "Plate movements not on readable pages"
+  },
+  {
+   "sid": "evidence-for-evolution#10",
+   "v": "FIX",
+   "new": "Molecular evidence: many genes are shared or related among species.",
+   "src": "nhgri-comparative-genomics",
+   "quote": "genes that are shared or related among species",
+   "why": "'Near-universal' code and graded similarity not stated on readable pages"
+  },
+  {
+   "sid": "evidence-for-evolution#11",
+   "v": "FIX",
+   "new": "Fossil ages come from radiometric dating, usually of volcanic ash near the fossils.",
+   "src": "nps-old-dog-in-the-sand-2022",
+   "quote": "We can then indirectly date fossils by determining the age range for a fossil relative to the dated ash in the same area.",
+   "why": "Fossils themselves are usually not dated directly"
+  },
+  {
+   "sid": "evidence-for-evolution#12",
+   "v": "SUPPORTED",
+   "src": "nps-radiometric-age-dating",
+   "quote": "the length of time it takes for one-half of the original atom of the radioactive isotope to decay into an atom of a new isotope"
+  },
+  {
+   "sid": "evidence-for-evolution#13",
+   "v": "SUPPORTED",
+   "src": "nps-radiometric-age-dating",
+   "quote": "Depending on the half-life and the material being dated, various methods are used."
+  },
+  {
+   "sid": "evidence-for-evolution#14",
+   "v": "SUPPORTED",
+   "src": "nps-radiometric-age-dating",
+   "quote": "The effective dating range of the carbon-14 method is between 100 and 50,000 years."
+  },
+  {
+   "sid": "evidence-for-evolution#15",
+   "v": "SUPPORTED",
+   "src": "nps-old-dog-in-the-sand-2022",
+   "quote": "the process of becoming a fossil often causes all the organic matter to be replaced with minerals and elements like calcite, iron, and silica"
+  },
+  {
+   "sid": "evidence-for-evolution#16",
+   "v": "SUPPORTED",
+   "src": "nps-old-dog-in-the-sand-2022",
+   "quote": "We used this to date fossil sites as either younger than (found above) or older than (found below) the suspected elevation of bed G."
+  },
+  {
+   "sid": "evidence-for-evolution#17",
+   "v": "SUPPORTED",
+   "src": "nps-old-dog-in-the-sand-2022",
+   "quote": "These fossils are above another ash layer named bed F that we think is at least 3.9 million years old"
+  },
+  {
+   "sid": "evidence-for-evolution#18",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "But did it produce evolution? The answer turned out to be yes"
+  },
+  {
+   "sid": "evidence-for-evolution#19",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "(an increase of 4–5% for beak depth)"
+  },
+  {
+   "sid": "evidence-for-evolution#20",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "Within a century, this black form had increased to 90% of the population in this region."
+  },
+  {
+   "sid": "resting-membrane-potential#1",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "the differential distribution of sodium and potassium ions across the membrane, and the different permeability of the membrane to those ions"
+  },
+  {
+   "sid": "resting-membrane-potential#2",
+   "v": "FRAMING",
+   "why": "battery analogy for stored membrane voltage"
+  },
+  {
+   "sid": "resting-membrane-potential#3",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "The Na-K exchange pump maintains the Na and K concentration gradients across the cell membrane."
+  },
+  {
+   "sid": "resting-membrane-potential#4",
+   "v": "SUPPORTED",
+   "src": "uoregon-neurobio-membrane-at-rest",
+   "quote": "Significantly more potassium channels are open than sodium channels, and this makes the membrane at rest far more permeable to potassium than sodium."
+  },
+  {
+   "sid": "resting-membrane-potential#5",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "In nerve cells the value of the resting potential varies between about -40 and -90 mV."
+  },
+  {
+   "sid": "resting-membrane-potential#6",
+   "v": "SUPPORTED",
+   "src": "kimball-neurons",
+   "quote": "a concentration of K+ inside the cell some 20 times greater than that outside the cell."
+  },
+  {
+   "sid": "resting-membrane-potential#7",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "resting membrane potential is a compromise between the negative equilibrium potential for K⁺ and and the positive equilibrium potential for Na⁺, weighted towards K because of its greater permeability."
+  },
+  {
+   "sid": "resting-membrane-potential#8",
+   "v": "SUPPORTED",
+   "src": "kimball-neurons",
+   "quote": "The size of the resting potential varies, but in excitable cells runs about −70 millivolts (mv)."
+  },
+  {
+   "sid": "resting-membrane-potential#9",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "The Nernst equation defines the equilibrium potential for an ion - i.e. the electrical potential that exactly balances a concentration gradient for that ion."
+  },
+  {
+   "sid": "resting-membrane-potential#10",
+   "v": "FIX",
+   "new": "With several permeant ions, the Goldman–Hodgkin–Katz equation weights each by its permeability; during the nerve impulse the membrane's sodium permeability rises sharply.",
+   "src": "heitler-resting-potential",
+   "quote": "A massive increase in Na⁺ permeability (α = 20) causes the membrane potential to shift towards the Na⁺ equilibrium potential.",
+   "why": "1949 paper unreadable here; attribution to Hodgkin and Katz not checkable"
+  },
+  {
+   "sid": "resting-membrane-potential#11",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "which measures the potential difference between the inside of the cell and the surrounding environment. This voltage is the membrane potential."
+  },
+  {
+   "sid": "resting-membrane-potential#12",
+   "v": "SUPPORTED",
+   "src": "neurotext-equilibrium-potential",
+   "quote": "E_{X} = \\frac{\\text{RT}}{z\\text{F}}\\ln\\frac{\\left\\lbrack X \\right\\rbrack_{\\text{out}}}{\\left\\lbrack X \\right\\rbrack_{\\text{in}}}"
+  },
+  {
+   "sid": "resting-membrane-potential#13",
+   "v": "FIX",
+   "new": "One ion at equilibrium.",
+   "src": "heitler-resting-potential",
+   "quote": "The Nernst equation defines the electrical potential across a membrane that will balance a particular chemical concentration gradient of an ion.",
+   "why": "Activities caveat not stated on readable pages"
+  },
+  {
+   "sid": "resting-membrane-potential#14",
+   "v": "SUPPORTED",
+   "src": "neurotext-equilibrium-potential",
+   "quote": "The electrical potential across the membrane at this point is known as the equilibrium potential"
+  },
+  {
+   "sid": "resting-membrane-potential#15",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "R is the gas constant (8.31 J K⁻¹ mol⁻¹)"
+  },
+  {
+   "sid": "resting-membrane-potential#16",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "T is the absolute temperature (°K)"
+  },
+  {
+   "sid": "resting-membrane-potential#17",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "moving n moles of a charged particle with valency z in an electric field"
+  },
+  {
+   "sid": "resting-membrane-potential#18",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "F is Faraday's number (C mol⁻¹)"
+  },
+  {
+   "sid": "resting-membrane-potential#19",
+   "v": "SUPPORTED",
+   "src": "neurotext-equilibrium-potential",
+   "quote": "is the ion concentration outside the cell, and"
+  },
+  {
+   "sid": "resting-membrane-potential#20",
+   "v": "SUPPORTED",
+   "src": "neurotext-goldman-equation",
+   "quote": "The Goldman equation in its most general form for monovalent cations (C) and anions (A) is,"
+  },
+  {
+   "sid": "resting-membrane-potential#21",
+   "v": "FIX",
+   "new": "Steady state (not equilibrium), constant field across the membrane, monovalent ions; ignores pump current.",
+   "src": "heitler-resting-potential",
+   "quote": "The Goldman equation describes a steady-state condition, unlike the Nernst equation, which describes an equilibrium condition.",
+   "why": "Independent ion movement not stated on readable pages"
+  },
+  {
+   "sid": "resting-membrane-potential#22",
+   "v": "SUPPORTED",
+   "src": "neurotext-goldman-equation",
+   "quote": "is the resting membrane potential"
+  },
+  {
+   "sid": "resting-membrane-potential#23",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "where Pion is the membrane permeability to that ion."
+  },
+  {
+   "sid": "resting-membrane-potential#24",
+   "v": "SUPPORTED",
+   "src": "uoregon-neurobio-membrane-at-rest",
+   "quote": "[Ion]inside is the intracellular concentration of each ion"
+  },
+  {
+   "sid": "resting-membrane-potential#25",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "R is the gas constant (8.31 J K⁻¹ mol⁻¹), T is the absolute temperature (°K)"
+  },
+  {
+   "sid": "resting-membrane-potential#26",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "resting-membrane-potential#27",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "The pump is electrogenic and makes a contribution to the resting membrane potential, but this is usually quite small."
+  },
+  {
+   "sid": "action-potential#1",
+   "v": "SUPPORTED",
+   "src": "kimball-neurons",
+   "quote": "If depolarization at a spot on the cell reaches the threshold voltage, the reduced voltage now opens up hundreds of voltage-gated sodium channels"
+  },
+  {
+   "sid": "action-potential#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-action-potentials",
+   "quote": "In the sequence, it actually reverses its normal polarity for a brief period before reestablishing the rest potential."
+  },
+  {
+   "sid": "action-potential#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-action-potentials",
+   "quote": "Once the threshold is reached, more sodium gates open and Na+ ions flood into the cell, raising the voltage rapidly."
+  },
+  {
+   "sid": "action-potential#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-action-potentials",
+   "quote": "Having reached the threshold, there is no turning back and the cell will fire into the full action potential."
+  },
+  {
+   "sid": "action-potential#5",
+   "v": "SUPPORTED",
+   "src": "kimball-neurons",
+   "quote": "However, the strength of the stimulus is encoded in the frequency of the action potentials that it generates."
+  },
+  {
+   "sid": "action-potential#6",
+   "v": "FRAMING",
+   "why": "list lead-in"
+  },
+  {
+   "sid": "action-potential#7",
+   "v": "SUPPORTED",
+   "src": "neurotext-na-k-conductances",
+   "quote": "During the upstroke of the action potential, depolarization causes the activation gates of the Na+ channel to open."
+  },
+  {
+   "sid": "action-potential#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-action-potentials",
+   "quote": "The depolarization continues until the interior cell potential goes positive to about 30mV."
+  },
+  {
+   "sid": "action-potential#9",
+   "v": "SUPPORTED",
+   "src": "neurotext-na-k-conductances",
+   "quote": "During the repolarizing phase, the Na+ channel inactivation gate closes and the activation gates of the K+ channels are now fully open."
+  },
+  {
+   "sid": "action-potential#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-action-potentials",
+   "quote": "Hyperpolarization is the name given to the period of overshoot of the interior cell potential to values more negative than the normal rest state."
+  },
+  {
+   "sid": "action-potential#11",
+   "v": "SUPPORTED",
+   "src": "neurotext-ap-conduction",
+   "quote": "because the membrane region behind the action potential wave front is in the refractory period and unable to support a new action potential"
+  },
+  {
+   "sid": "action-potential#12",
+   "v": "FIX",
+   "new": "Hodgkin and Huxley (1952) described the squid giant axon membrane as a capacitor in parallel with voltage- and time-dependent Na⁺ and K⁺ conductances and a leak, and modelled the spike.",
+   "src": "neurotext-voltage-gated-channels",
+   "quote": "Hodgkin and Huxley interpreted their voltage-clamp results in terms of the equivalent circuit shown in Figure 2.",
+   "why": "18·8 vs 21·2 m/s velocities not on any readable page"
+  },
+  {
+   "sid": "action-potential#13",
+   "v": "SUPPORTED",
+   "src": "neurotext-ap-conduction",
+   "quote": "Sodium channels are clustered at the nodes of Ranvier and are largely absent in the internodal membrane. As a consequence, a propagating action potential leaps from node to node."
+  },
+  {
+   "sid": "action-potential#14",
+   "v": "FRAMING",
+   "why": "domino analogy"
+  },
+  {
+   "sid": "action-potential#15",
+   "v": "SUPPORTED",
+   "src": "neurotext-na-k-conductances",
+   "quote": "The entire duration of the action potential is about 1 millisecond, although this is quite variable for different types of neurons."
+  },
+  {
+   "sid": "action-potential#16",
+   "v": "SUPPORTED",
+   "src": "neurotext-ap-small-cell",
+   "quote": "I_{\\text{stim}} = C_{m}\\frac{\\text{dV}}{\\text{dt}} + G_{L}\\left( V - V_{L} \\right) + G_{K}n^{4}\\left( V - E_{K} \\right) + G_{\\mathit{Na}}m^{3}h(V - E_{\\mathit{Na}})"
+  },
+  {
+   "sid": "action-potential#17",
+   "v": "FIX",
+   "new": "Fitted to the squid giant axon at a given temperature; the rate constants are temperature dependent.",
+   "src": "neurotext-voltage-gated-channels",
+   "quote": "The rate constants are temperature dependent and were calculated for T = 6°C.",
+   "why": "Q10 scaling and other neurons' channel types not on readable pages"
+  },
+  {
+   "sid": "action-potential#18",
+   "v": "FRAMING",
+   "why": "note on notation convention"
+  },
+  {
+   "sid": "action-potential#19",
+   "v": "SUPPORTED",
+   "src": "neurotext-ap-small-cell",
+   "quote": "is the specific capacitance, and"
+  },
+  {
+   "sid": "action-potential#20",
+   "v": "SUPPORTED",
+   "src": "neurotext-ap-small-cell",
+   "quote": "Solution of these four equations describes the trajectory of the membrane potential during an action potential."
+  },
+  {
+   "sid": "action-potential#21",
+   "v": "SUPPORTED",
+   "src": "neurotext-voltage-gated-channels",
+   "quote": "is the total voltage-gated potassium conductance (the conductance if all the channels in the membrane were open)"
+  },
+  {
+   "sid": "action-potential#22",
+   "v": "SUPPORTED",
+   "src": "neurotext-voltage-gated-channels",
+   "quote": "In the model 1-n and n are dimensionless probabilities that describe the probability of a hypothetical gating particle being in either the closed (1-n) or open (n) states."
+  },
+  {
+   "sid": "action-potential#23",
+   "v": "SUPPORTED",
+   "src": "heitler-resting-potential",
+   "quote": "This is also called the reversal potential"
+  },
+  {
+   "sid": "action-potential#24",
+   "v": "SUPPORTED",
+   "src": "neurotext-ap-small-cell",
+   "quote": "is the stimulus current injected into the cell to trigger an action potential."
+  },
+  {
+   "sid": "action-potential#25",
+   "v": "SUPPORTED",
+   "src": "neurotext-voltage-gated-channels",
+   "quote": "The time and voltage dependent changes of the voltage-gated sodium and potassium conductances"
+  },
+  {
+   "sid": "action-potential#26",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "action-potential#27",
+   "v": "FIX",
+   "new": "Spikes are all-or-nothing; intensity is coded mainly by firing frequency.",
+   "src": "kimball-neurons",
+   "quote": "However, the strength of the stimulus is encoded in the frequency of the action potentials that it generates.",
+   "why": "Recruitment of more neurons not stated on readable pages"
+  },
+  {
+   "sid": "action-potential#28",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "action-potential#29",
+   "v": "SUPPORTED",
+   "src": "neurotext-ap-conduction",
+   "quote": "This self-propagating wave of depolarization travels down the axon and ends in the nerve terminal."
+  }
+ ]
+}

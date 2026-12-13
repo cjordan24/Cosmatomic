@@ -1,0 +1,2454 @@
+{
+ "group": "H7-atmosphere",
+ "pages": [
+  {
+   "url": "https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://scied.ucar.edu/learning-zone/atmosphere/change-atmosphere-altitude",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo300/node/594",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/book/export/html/1998",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo300/book/export/html/6",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo300/book/export/html/696",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo7/book/export/html/1993",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.noaa.gov/jetstream/atmosphere/transfer-of-heat-energy",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/book/export/html/2019",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.terpconnect.umd.edu/~dsvolpe/TREND/2019/Media/Chang/convection.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=lapse%20rate",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=inversion",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=relative%20humidity",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=dew%20point",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/book/export/html/1977",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo300/book/export/html/517",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.noaa.gov/jetstream/synoptic/norwegian-cyclone-model",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.atmos.albany.edu/facstaff/brose/classes/ATM623_Spring2015/Notes/Lectures/Lecture11%20--%20Insolation.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=insolation",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.weather.gov/car/SeasonalChanges",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.noaa.gov/jetstream/global/jet-stream",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo300/node/787",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=THERMAL+WIND",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://ntrs.nasa.gov/citations/19880009355",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/node/2013",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/node/2011",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/node/2007",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.nhc.noaa.gov/aboutgloss.shtml",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.noaa.gov/jetstream/synoptic/air-masses",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://spaceplace.nasa.gov/seasons/en/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://courses.ems.psu.edu/meteo3/node/2056",
+   "status": "read",
+   "note": "off-topic: tropical cyclone ingredients; removed from mid-latitude-cyclones"
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=standard%20atmosphere",
+   "status": "read",
+   "note": "off-topic: no lapse-rate value; not cited"
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=tropopause",
+   "status": "read",
+   "note": "not needed; not cited"
+  },
+  {
+   "url": "https://forecast.weather.gov/glossary.php?word=dew%20point",
+   "status": "read",
+   "note": "read; PSU page used instead; not cited"
+  },
+  {
+   "url": "https://www.weather.gov/epz/wxcalc_vaporpressure",
+   "status": "read",
+   "note": "calculator page; formula not in page text; not cited"
+  },
+  {
+   "url": "http://www2.ocean.washington.edu/oc540/lec02-8/",
+   "status": "failed",
+   "note": "DNS failure (host not found)"
+  },
+  {
+   "url": "https://www-spof.gsfc.nasa.gov/stargaze/Sseason.htm",
+   "status": "failed",
+   "note": "DNS failure (host not found)"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "noaa-jetstream-layers",
+   "title": "Layers of the Atmosphere",
+   "url": "https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere",
+   "kind": "report",
+   "authors": "NOAA National Weather Service JetStream",
+   "year": "n.d.",
+   "institution": "National Oceanic and Atmospheric Administration",
+   "usedFor": [
+    "Layers identified by temperature changes, composition, movement and density, bounded by 'pauses'",
+    "Troposphere height 18-20 km at equator, 9 km at 50 degrees, 6 km at poles; almost all weather; temperature falls with height",
+    "Stratosphere warms with height, which prevents convection; anvil tops of cumulonimbus mark its bottom",
+    "Thermosphere absorbs high-energy UV and X-rays, so temperature increases with height"
+   ]
+  },
+  {
+   "id": "ucar-scied-layers",
+   "title": "Layers of Earth's Atmosphere",
+   "url": "https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere",
+   "kind": "report",
+   "authors": "UCAR Center for Science Education",
+   "year": "n.d.",
+   "institution": "University Corporation for Atmospheric Research",
+   "usedFor": [
+    "Layers in order: troposphere, stratosphere, mesosphere, thermosphere, exosphere",
+    "Humans live in the troposphere where nearly all weather occurs; it gets colder with height",
+    "Ozone absorbs UV and the stratosphere warms with height; mesosphere cools with height; thermosphere absorbs X-rays and UV"
+   ]
+  },
+  {
+   "id": "ucar-scied-altitude",
+   "title": "Change in the Atmosphere with Altitude",
+   "url": "https://scied.ucar.edu/learning-zone/atmosphere/change-atmosphere-altitude",
+   "kind": "report",
+   "authors": "UCAR Center for Science Education",
+   "year": "n.d.",
+   "institution": "University Corporation for Atmospheric Research",
+   "usedFor": [
+    "The atmosphere is divided into layers depending on how temperature changes",
+    "Temperature increases with altitude in the stratosphere and thermosphere, decreases in the troposphere and mesosphere",
+    "Standard (average) lapse rate of 6.5 C per 1000 m when climbing a mountain"
+   ]
+  },
+  {
+   "id": "psu-meteo300-temp-profile",
+   "title": "3.6 Understanding the Atmosphere's Temperature Profile",
+   "url": "https://courses.ems.psu.edu/meteo300/node/594",
+   "kind": "book",
+   "authors": "William H. Brune, Penn State",
+   "year": "n.d.",
+   "institution": "Penn State College of Earth and Mineral Sciences (METEO 300)",
+   "usedFor": [
+    "Typical tropospheric lapse rate 5-8 K per km; ICAO standard atmosphere 15 C at surface and 6.5 C per km from 0 to 11 km",
+    "Standard profile is a global, yearly average unlikely ever to be seen by a radiosonde"
+   ]
+  },
+  {
+   "id": "psu-meteo3-lesson6",
+   "title": "Lesson 6: Surface Patterns of Pressure and Wind",
+   "url": "https://courses.ems.psu.edu/meteo3/book/export/html/1998",
+   "kind": "book",
+   "authors": "Steve Seman, Penn State (original materials by Lee Grenci)",
+   "year": "n.d.",
+   "institution": "Penn State College of Earth and Mineral Sciences (METEO 3)",
+   "usedFor": [
+    "Surface pressure approximately the weight of the air column above a fixed area; pressure decreases with height; reduction to sea level; isobars",
+    "Pressure-gradient force perpendicular to isobars from high to low, stronger where isobars are packed",
+    "Coriolis as apparent force, rightward deflection in NH, magnitude grows with latitude, speed and time; zero at equator; not visible in drains",
+    "Geostrophic balance, low pressure on left, friction makes wind cross isobars about 30 degrees toward low"
+   ]
+  },
+  {
+   "id": "psu-meteo300-lesson2",
+   "title": "Lesson 2: Thermodynamics",
+   "url": "https://courses.ems.psu.edu/meteo300/book/export/html/6",
+   "kind": "book",
+   "authors": "William H. Brune, Penn State",
+   "year": "n.d.",
+   "institution": "Penn State College of Earth and Mineral Sciences (METEO 300)",
+   "usedFor": [
+    "Hydrostatic equation dp/dz = -rho g derived from force balance on an air parcel; with ideal gas law pressure falls off exponentially with height (scale height)",
+    "Dry adiabatic lapse rate Gamma_d = g/cp = 9.8 K/km derived from Poisson relation and hydrostatic equation"
+   ]
+  },
+  {
+   "id": "psu-meteo300-lesson10",
+   "title": "Lesson 10: Dynamics",
+   "url": "https://courses.ems.psu.edu/meteo300/book/export/html/696",
+   "kind": "book",
+   "authors": "Penn State Department of Meteorology and Atmospheric Science",
+   "year": "n.d.",
+   "institution": "Penn State College of Earth and Mineral Sciences (METEO 300)",
+   "usedFor": [
+    "Pressure-gradient force per unit mass -(1/rho) grad p",
+    "Horizontal Coriolis force magnitude 2 Omega V sin(phi), 90 degrees right of velocity in NH; Coriolis parameter f = 2 Omega sin(phi)",
+    "Geostrophic balance from scale analysis; Rossby number; inertial balance radius"
+   ]
+  },
+  {
+   "id": "noaa-jetstream-global-circulation",
+   "title": "Global Atmospheric Circulations",
+   "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+   "kind": "report",
+   "authors": "NOAA National Weather Service JetStream",
+   "year": "n.d.",
+   "institution": "National Oceanic and Atmospheric Administration",
+   "usedFor": [
+    "Three circulation cells per hemisphere (Hadley, Ferrel, polar) due to Earth's rotation",
+    "Tilt shifts where most sunlight falls; land-water distribution creates semi-permanent highs and lows",
+    "High-pressure bands near 30 degrees and poles, low-pressure at equator and 50-60 degrees; deserts near 30 degrees"
+   ]
+  },
+  {
+   "id": "psu-meteo7-three-cells",
+   "title": "The Three Cells in the Atmosphere",
+   "url": "https://courses.ems.psu.edu/meteo7/book/export/html/1993",
+   "kind": "book",
+   "authors": "Penn State Department of Meteorology and Atmospheric Science",
+   "year": "n.d.",
+   "institution": "Penn State College of Earth and Mineral Sciences (METEO 7)",
+   "usedFor": [
+    "Coriolis deflection limits the Hadley cell to about 30 degrees; equatorward surface flow forms trade winds, Ferrel lower branch forms westerlies",
+    "Hadley and polar cells thermally direct; Ferrel cell thermally indirect, existing through interaction of the other two",
+    "Rising branches give low pressure and rain; sinking branches give high pressure and dry, desert-like climates"
+   ]
+  },
+  {
+   "id": "noaa-jetstream-heat-transfer",
+   "title": "The Transfer of Heat Energy",
+   "url": "https://www.noaa.gov/jetstream/atmosphere/transfer-of-heat-energy",
+   "kind": "report",
+   "authors": "NOAA National Weather Service JetStream",
+   "year": "n.d.",
+   "institution": "National Oceanic and Atmospheric Administration",
+   "usedFor": [
+    "Convection is the transfer of heat energy in a fluid; seen as circulation in a boiling liquid",
+    "Sun-warmed ground forms a warm air bubble that rises and cools, replaced by cooler denser air; large convection currents drive many weather patterns",
+    "Conduction and radiation as the other heat-transfer modes"
+   ]
+  },
+  {
+   "id": "psu-meteo3-lesson8",
+   "title": "Lesson 8: The Role of Stability in Thunderstorm Formation",
+   "url": "https://courses.ems.psu.edu/meteo3/book/export/html/2019",
+   "kind": "book",
+   "authors": "Steve Seman, Penn State (original materials by Lee Grenci)",
+   "year": "n.d.",
+   "institution": "Penn State College of Earth and Mineral Sciences (METEO 3)",
+   "usedFor": [
+    "Buoyancy: warm parcels less dense than surroundings rise; rising parcels cool as they expand",
+    "Stability judged by comparing environmental lapse rate (average 6.5 C/km) with parcel cooling: dry about 10 C/km, moist about 6 C/km, slower due to latent heat",
+    "Convective cumulus clouds; tropopause acts as a lid where storm tops spread into the anvil"
+   ]
+  },
+  {
+   "id": "umd-trend-rayleigh-benard",
+   "title": "Rayleigh-Bénard Convection",
+   "url": "https://www.terpconnect.umd.edu/~dsvolpe/TREND/2019/Media/Chang/convection.html",
+   "kind": "report",
+   "authors": "TREND REU Media Project (Chang), University of Maryland",
+   "year": "2019",
+   "institution": "University of Maryland TREND REU program",
+   "usedFor": [
+    "Definition Ra = alpha g DeltaT H^3/(nu kappa) with each variable named",
+    "Below Ra = 1708 heat moves by conduction only; convection begins at 1708"
+   ]
+  },
+  {
+   "id": "nws-glossary-lapse-rate",
+   "title": "NWS Glossary: lapse rate",
+   "url": "https://forecast.weather.gov/glossary.php?word=lapse%20rate",
+   "kind": "database",
+   "authors": "NOAA National Weather Service",
+   "year": "n.d.",
+   "institution": "National Oceanic and Atmospheric Administration",
+   "usedFor": [
+    "Adiabatic lapse rate for a lifted parcel that cannot exchange heat; dry adiabatic lapse rate 9.8 C per km",
+    "Environmental lapse rate usually measured with a radiosonde",
+    "Moist adiabatic lapse rate not constant, depends on parcel temperature and pressure"
+   ]
+  },
+  {
+   "id": "nws-glossary-inversion",
+   "title": "NWS Glossary: inversion",
+   "url": "https://forecast.weather.gov/glossary.php?word=inversion",
+   "kind": "database",
+   "authors": "NOAA National Weather Service",
+   "year": "n.d.",
+   "institution": "National Oceanic and Atmospheric Administration",
+   "usedFor": [
+    "Temperature inversion: a layer where temperature increases with height",
+    "Nocturnal inversions form overnight by radiational cooling and erode after sunrise"
+   ]
+  },
+  {
+   "id": "nws-glossary-relative-humidity",
+   "title": "NWS Glossary: relative humidity",
+   "url": "https://forecast.weather.gov/glossary.php?word=relative%20humidity",
+   "kind": "database",
+   "authors": "NOAA National Weather Service",
+   "year": "n.d.",
+   "institution": "National Oceanic and Atmospheric Administration",
+   "usedFor": [
+    "Relative humidity: ratio in percent of moisture present to the amount present if saturated; depends on moisture and temperature, so not a direct measure of moisture"
+   ]
+  },
+  {
+   "id": "psu-meteo3-lesson4",
+   "title": "Lesson 4: The Role of Water in Weather",
+   "url": "https://courses.ems.psu.edu/meteo3/book/export/html/1977",
+   "kind": "book",
+   "authors": "Steve Seman, Penn State (original materials by Lee Grenci)",
+   "year": "n.d.",
+   "institution": "Penn State College of Earth and Mineral Sciences (METEO 3)",
+   "usedFor": [
+    "Relative humidity compares condensation and evaporation rates; dew point is an absolute measure of water vapour and a guide to comfort",
+    "RH falls as air warms and rises as it cools while dew point stays constant",
+    "Rejects 'warm air holds more water'; dew on a cold cup explained by net condensation"
+   ]
+  },
+  {
+   "id": "psu-meteo300-lesson3",
+   "title": "Lesson 3: Moist Processes",
+   "url": "https://courses.ems.psu.edu/meteo300/book/export/html/517",
+   "kind": "book",
+   "authors": "William H. Brune, Penn State",
+   "year": "n.d.",
+   "institution": "Penn State College of Earth and Mineral Sciences (METEO 300)",
+   "usedFor": [
+    "RH = w/ws, approximately e/es; expressed as percent",
+    "Clausius-Clapeyron: es rises about 7% per K; integrated forms over liquid water and ice with To = 273 K, eso = 6.11 hPa, T in kelvin",
+    "Dew point: vapour pressure equals saturation vapour pressure at Td"
+   ]
+  },
+  {
+   "id": "noaa-jetstream-norwegian-cyclone",
+   "title": "Norwegian Cyclone Model",
+   "url": "https://www.noaa.gov/jetstream/synoptic/norwegian-cyclone-model",
+   "kind": "report",
+   "authors": "NOAA National Weather Service JetStream",
+   "year": "n.d.",
+   "institution": "National Oceanic and Atmospheric Administration",
+   "usedFor": [
+    "Mid-latitude (extratropical) cyclones drive weather from fall to spring; form on a front separating warm air to the south from cold air to the north",
+    "Wave and kink develop when an upper-level low in the jet stream moves over the front; stationary front becomes cold and warm fronts",
+    "Faster cold front overtakes warm front to form an occlusion, removing warm air from the low, which then dissipates"
+   ]
+  },
+  {
+   "id": "albany-atm623-insolation",
+   "title": "ATM 623 Lecture 11: Insolation",
+   "url": "https://www.atmos.albany.edu/facstaff/brose/classes/ATM623_Spring2015/Notes/Lectures/Lecture11%20--%20Insolation.html",
+   "kind": "book",
+   "authors": "Brian E. J. Rose",
+   "year": "2015",
+   "institution": "University at Albany, Department of Atmospheric and Environmental Sciences",
+   "usedFor": [
+    "Insolation at the top of the atmosphere depends on latitude, season and time of day; Q = S0 (d/d)^2 cos(zenith angle), zero when the Sun is below the horizon",
+    "Zenith angle and declination defined; declination varies between +23.45 and -23.45 degrees; cos h0 = -tan(lat) tan(dec)",
+    "Daily-average insolation formula; perpetual daylight or darkness poleward of 90 degrees minus declination; used with past orbital variations"
+   ]
+  },
+  {
+   "id": "nws-glossary-insolation",
+   "title": "NWS Glossary: insolation",
+   "url": "https://forecast.weather.gov/glossary.php?word=insolation",
+   "kind": "database",
+   "authors": "NOAA National Weather Service",
+   "year": "n.d.",
+   "institution": "National Oceanic and Atmospheric Administration",
+   "usedFor": [
+    "Insolation defined as incoming solar radiation; solar heating; sunshine"
+   ]
+  },
+  {
+   "id": "nws-car-seasons",
+   "title": "The Seasons, the Equinox, and the Solstices",
+   "url": "https://www.weather.gov/car/SeasonalChanges",
+   "kind": "report",
+   "authors": "NOAA National Weather Service, Caribou ME forecast office",
+   "year": "n.d.",
+   "institution": "National Oceanic and Atmospheric Administration",
+   "usedFor": [
+    "Equinoxes: axis tilted neither toward nor away from the Sun, nearly equal day and night at all latitudes; solstices at maximum tilt toward or away",
+    "Distance change over the orbit is not significant for climate; seasons caused by 23.5 degree tilt",
+    "Warmest temperatures lag the summer solstice because ground and water take time to heat up"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "atmosphere-layers",
+   "add_sources": [
+    "noaa-jetstream-layers",
+    "ucar-scied-layers",
+    "ucar-scied-altitude",
+    "psu-meteo300-temp-profile",
+    "psu-meteo3-lesson8"
+   ],
+   "remove_sources": [],
+   "note": "USSA 1976 is abstract-only and the NWS glossary index has no entries; NOAA JetStream, UCAR and PSU METEO 300 pages now carry layers, lapse rate and pauses."
+  },
+  {
+   "slug": "air-pressure",
+   "add_sources": [
+    "psu-meteo3-lesson6",
+    "psu-meteo300-lesson2"
+   ],
+   "remove_sources": [],
+   "note": "Weight-of-column, isobars and hydrostatic equation were only in the unreadable USSA PDF; PSU METEO 3 lesson 6 and METEO 300 lesson 2 now carry them."
+  },
+  {
+   "slug": "pressure-gradient-force",
+   "add_sources": [
+    "psu-meteo3-lesson6",
+    "psu-meteo300-lesson10"
+   ],
+   "remove_sources": [
+    {
+     "id": "nws-glossary",
+     "why": "Glossary index page only; it holds no pressure-gradient entry text."
+    }
+   ],
+   "note": "NWS glossary index unreadable and Zhu page thin; PSU METEO 3 lesson 6 (PGF direction, isobar spacing) and METEO 300 lesson 10 (−(1/ρ)∇p) now back it."
+  },
+  {
+   "slug": "coriolis-effect",
+   "add_sources": [
+    "psu-meteo3-lesson6",
+    "psu-meteo300-lesson10"
+   ],
+   "remove_sources": [
+    {
+     "id": "nws-glossary",
+     "why": "Glossary index page only; it holds no Coriolis entry text."
+    }
+   ],
+   "note": "Humphreys is an archive.org record, NWS glossary an index; PSU METEO 3 lesson 6 and METEO 300 lesson 10 give deflection, f = 2Ω sin φ, inertial balance, Rossby number."
+  },
+  {
+   "slug": "geostrophic-wind",
+   "add_sources": [
+    "psu-meteo3-lesson6",
+    "psu-meteo300-lesson10"
+   ],
+   "remove_sources": [
+    {
+     "id": "nws-glossary",
+     "why": "Glossary index page only; it holds no geostrophic-wind entry text."
+    }
+   ],
+   "note": "Force balance, friction and equation were on no readable page; PSU METEO 3 lesson 6 and METEO 300 lesson 10 describe geostrophic balance, its development and the balance equation."
+  },
+  {
+   "slug": "global-circulation-cells",
+   "add_sources": [
+    "noaa-jetstream-global-circulation",
+    "psu-meteo7-three-cells"
+   ],
+   "remove_sources": [],
+   "note": "Zhu flight-environment page was thin on rain belts, deserts, Ferrel dynamics and seasonal shifts; NOAA JetStream and PSU METEO 7 three-cells page cover them."
+  },
+  {
+   "slug": "jet-stream",
+   "add_sources": [
+    "psu-meteo300-thermal-wind",
+    "psu-meteo300-lesson10",
+    "psu-meteo300-lesson2",
+    "psu-meteo3-upper-air"
+   ],
+   "remove_sources": [],
+   "note": "Thermal-wind text and equation had no readable page; PSU METEO 300 10.11 gives the thermal wind (pressure coordinates), so the equation is rewritten in that form."
+  },
+  {
+   "slug": "atmospheric-convection",
+   "add_sources": [
+    "noaa-jetstream-heat-transfer",
+    "psu-meteo3-lesson8",
+    "umd-trend-rayleigh-benard"
+   ],
+   "remove_sources": [],
+   "note": "Rayleigh's book is an archive.org record and Koschmieder only an abstract; NOAA JetStream, PSU METEO 3 lesson 8 and a UMD Rayleigh–Bénard page now carry basics, stability and Ra."
+  },
+  {
+   "slug": "lapse-rates",
+   "add_sources": [
+    "nws-glossary-lapse-rate",
+    "nws-glossary-inversion",
+    "psu-meteo3-lesson8",
+    "psu-meteo300-lesson2",
+    "psu-meteo300-temp-profile"
+   ],
+   "remove_sources": [
+    {
+     "id": "nws-glossary",
+     "why": "Glossary index page only; the lapse-rate entries are on the per-word page now cited."
+    }
+   ],
+   "note": "FAA and USSA are PDFs, Humphreys an archive.org record and the glossary an index; per-word NWS glossary pages and PSU METEO 3/300 pages now back rates and Γd = g/cp."
+  },
+  {
+   "slug": "humidity-and-dew-point",
+   "add_sources": [
+    "nws-glossary-relative-humidity",
+    "psu-meteo3-lesson4",
+    "psu-meteo300-lesson3",
+    "psu-meteo3-lesson8"
+   ],
+   "remove_sources": [
+    {
+     "id": "nws-glossary",
+     "why": "Glossary index page only; the RH and dew-point entries are on the per-word pages now cited."
+    }
+   ],
+   "note": "NWS formula sheet is a PDF, glossary an index; NWS per-word glossary and PSU METEO 3/300 pages replace them; equation rewritten to PSU's Clausius–Clapeyron form."
+  },
+  {
+   "slug": "mid-latitude-cyclones",
+   "add_sources": [
+    "noaa-jetstream-norwegian-cyclone",
+    "nhc-glossary"
+   ],
+   "remove_sources": [
+    {
+     "id": "psu-meteo3",
+     "why": "Tropical Cyclone Ingredients page; it covers neither fronts nor mid-latitude cyclones."
+    }
+   ],
+   "note": "psu-meteo3 was the tropical-cyclone page; replaced by NOAA JetStream Norwegian cyclone model and the NHC glossary (cyclone definitions) alongside the existing PSU mid-latitude pages."
+  },
+  {
+   "slug": "insolation",
+   "add_sources": [
+    "albany-atm623-insolation",
+    "nws-glossary-insolation"
+   ],
+   "remove_sources": [],
+   "note": "Insolation formulas and zenith angle were on no cited page; University at Albany ATM 623 notes give Q = S cos θz and the daily-mean formula; NWS glossary defines insolation."
+  },
+  {
+   "slug": "seasons",
+   "add_sources": [
+    "nasa-earth-energy-budget",
+    "nws-car-seasons",
+    "albany-atm623-insolation"
+   ],
+   "remove_sources": [],
+   "note": "Space Place lacked day length, solstices, lag and declination; NASA Earth Observatory energy-budget page, NWS Caribou seasons page and Albany insolation notes now cover them."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "atmosphere-layers#1",
+   "v": "SUPPORTED",
+   "src": "ucar-scied-altitude",
+   "quote": "The atmosphere is divided into different layers depending on how temperature changes."
+  },
+  {
+   "sid": "atmosphere-layers#2",
+   "v": "SUPPORTED",
+   "src": "ucar-scied-altitude",
+   "quote": "The atmosphere is divided into different layers depending on how temperature changes."
+  },
+  {
+   "sid": "atmosphere-layers#3",
+   "v": "SUPPORTED",
+   "src": "ucar-scied-layers",
+   "quote": "We humans live in the troposphere, and nearly all weather occurs in this lowest layer."
+  },
+  {
+   "sid": "atmosphere-layers#4",
+   "v": "SUPPORTED",
+   "src": "ucar-scied-layers",
+   "quote": "Ozone molecules in this layer absorb high-energy ultraviolet (UV) light from the Sun, converting the UV energy into heat."
+  },
+  {
+   "sid": "atmosphere-layers#5",
+   "v": "SUPPORTED",
+   "src": "ucar-scied-layers",
+   "quote": "Moving upward from ground level, these layers are called the troposphere, stratosphere, mesosphere, thermosphere, and exosphere."
+  },
+  {
+   "sid": "atmosphere-layers#6",
+   "v": "FIX",
+   "new": "The boundaries (“pauses”) are where the greatest changes in temperature and other properties occur: tropopause, stratopause, mesopause.",
+   "src": "noaa-jetstream-layers",
+   "quote": "Each of the layers are bounded by \"pauses\" where the greatest changes in thermal characteristics, chemical composition, movement, and density occur.",
+   "why": "Page defines pauses by greatest changes, not by temperature-trend reversal."
+  },
+  {
+   "sid": "atmosphere-layers#7",
+   "v": "FIX",
+   "new": "In the standard atmosphere,",
+   "src": "psu-meteo300-temp-profile",
+   "quote": "the standard atmosphere has a temperature of 15 oC at the surface, a lapse rate of 6.5 oC km–1 from 0 km to 11 km",
+   "why": "Fragment of #8; readable page gives the ICAO standard atmosphere, USSA 1976 text is PDF-only."
+  },
+  {
+   "sid": "atmosphere-layers#8",
+   "v": "FIX",
+   "new": "temperature in the troposphere falls by 6.5 °C per kilometre, from the surface up to 11 km.",
+   "src": "psu-meteo300-temp-profile",
+   "quote": "the standard atmosphere has a temperature of 15 oC at the surface, a lapse rate of 6.5 oC km–1 from 0 km to 11 km",
+   "why": "Readable page gives 6.5 °C/km for 0–11 km in the standard atmosphere."
+  },
+  {
+   "sid": "atmosphere-layers#9",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson8",
+   "quote": "With the tropopause acting like a \"lid\" in this sense, air parcels spread out horizontally along it to form the glaciated anvil"
+  },
+  {
+   "sid": "atmosphere-layers#10",
+   "v": "FIX",
+   "new": "Where sunlight is absorbed shapes the profile: ozone absorbs ultraviolet in the stratosphere, and the thin thermosphere absorbs high-energy X-rays and ultraviolet, which heats it.",
+   "src": "ucar-scied-layers",
+   "quote": "High-energy X-rays and UV radiation from the Sun are absorbed in the thermosphere, raising its temperature to hundreds or at times thousands of degrees.",
+   "why": "Ground-heating claim not on the page; absorption in stratosphere and thermosphere is."
+  },
+  {
+   "sid": "atmosphere-layers#11",
+   "v": "FIX",
+   "new": "Standard atmospheres average temperature profiles over the whole year and globe; a real profile is unlikely ever to match one exactly.",
+   "src": "psu-meteo300-temp-profile",
+   "quote": "Even though this standard profile is a good representation of a globally averaged profile, it is unlikely that such a temperature profile was ever seen with a radiosonde.",
+   "why": "Page calls the standard profile a global, yearly average, not mid-latitude."
+  },
+  {
+   "sid": "atmosphere-layers#12",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected, not asserted."
+  },
+  {
+   "sid": "atmosphere-layers#13",
+   "v": "SUPPORTED",
+   "src": "ucar-scied-altitude",
+   "quote": "Temperature decreases as you gain altitude in the troposphere and mesosphere."
+  },
+  {
+   "sid": "atmosphere-layers#14",
+   "v": "FIX",
+   "new": "The stratosphere and thermosphere warm with height because they absorb the Sun's ultraviolet and X-ray energy.",
+   "src": "ucar-scied-layers",
+   "quote": "High-energy X-rays and UV radiation from the Sun are absorbed in the thermosphere, raising its temperature",
+   "why": "'Sunlight directly' too broad; page names UV and X-rays."
+  },
+  {
+   "sid": "air-pressure#1",
+   "v": "FIX",
+   "new": "Air pressure at the ground is approximately the weight of the air column above each unit area; standard sea-level pressure is 1013.25 hPa and it falls with height.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "The pressure exerted by air molecules at a weather station is approximately the weight of the air in a column that extends from a fixed area on the ground",
+   "why": "Page says 'approximately' the column weight."
+  },
+  {
+   "sid": "air-pressure#2",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "At sea level, the weight of a column of air on one square inch of area is roughly 14.7 pounds"
+  },
+  {
+   "sid": "air-pressure#3",
+   "v": "FIX",
+   "new": "Air pressure is roughly the weight of all the air above you pressing down on each unit of area.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "The pressure exerted by air molecules at a weather station is approximately the weight of the air in a column that extends from a fixed area on the ground",
+   "why": "Page gives weight per area as an approximation; directions handled in #18."
+  },
+  {
+   "sid": "air-pressure#4",
+   "v": "FIX",
+   "new": "It drops as you climb, because there is less air, and so less weight, above you.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the higher the altitude, the less air (and weight) there is above you in an atmospheric column",
+   "why": "Snack-bag example is on no page."
+  },
+  {
+   "sid": "air-pressure#5",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-air-pressure",
+   "quote": "The standard pressure at sea-level is 1013.25 in both millibars (mb) and hectopascal (hPa)."
+  },
+  {
+   "sid": "air-pressure#6",
+   "v": "FIX",
+   "new": "Air thins with height: half of the atmosphere’s molecules lie below about 5.6 km.",
+   "src": "noaa-jetstream-air-pressure",
+   "quote": "one half of the air molecules in the atmosphere are contained within the first 18,000 feet (5.6 km)",
+   "why": "'Compressible' causal link not on the page."
+  },
+  {
+   "sid": "air-pressure#7",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-air-pressure",
+   "quote": "the air pressure reading, regardless of the observation station elevation, is converted to a value that would be observed if that instrument were located at sea level"
+  },
+  {
+   "sid": "air-pressure#8",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "Maps of sea-level isobars help weather forecasters quickly spot areas of low and high pressure"
+  },
+  {
+   "sid": "air-pressure#9",
+   "v": "FIX",
+   "new": "In a resting atmosphere the upward and downward pressure forces on each parcel of air balance its weight (hydrostatic balance).",
+   "src": "psu-meteo300-lesson2",
+   "quote": "There are three forces in balance, the downward pressure force, which is pressure times area in the parcel's top, and an upward pressure force on the parcel's bottom",
+   "why": "Page states the balance per parcel, not 'weight of air above'."
+  },
+  {
+   "sid": "air-pressure#10",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "the atmospheric pressure falls off exponentially with height at a rate given by the scale height"
+  },
+  {
+   "sid": "air-pressure#11",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "dp dz =−ρg This equation is not rendering properly"
+  },
+  {
+   "sid": "air-pressure#12",
+   "v": "FIX",
+   "new": "Holds to a good approximation for nearly all air, though the forces are not always in hydrostatic balance.",
+   "src": "psu-meteo300-lesson2",
+   "quote": "Of course the forces are not always in hydrostatic balance",
+   "why": "Thunderstorm-updraft limit is not on the page."
+  },
+  {
+   "sid": "air-pressure#13",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "where p is pressure (Pa = kg m–1 s–2)"
+  },
+  {
+   "sid": "air-pressure#14",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "dz is top altitude minus bottom altitude"
+  },
+  {
+   "sid": "air-pressure#15",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "If the density is ρ, the volume is V"
+  },
+  {
+   "sid": "air-pressure#16",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "and g the standard gravity"
+  },
+  {
+   "sid": "air-pressure#17",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "air-pressure#18",
+   "v": "FIX",
+   "new": "Air molecules move in all directions, so air pressure is exerted in all directions, even upward.",
+   "src": "noaa-jetstream-air-pressure",
+   "quote": "Since molecules move in all directions, they can even exert air pressure upwards as they smash into object from underneath.",
+   "why": "'Equally', ears and evacuated-can examples not on page."
+  },
+  {
+   "sid": "pressure-gradient-force#1",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "The pressure-gradient force (PGF) is a vector which points from higher pressure to lower pressure while crossing isobars at a right angle. Its magnitude depends on the pressure gradient"
+  },
+  {
+   "sid": "pressure-gradient-force#2",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the main driving force of the wind is caused by pressure differences across the earth's surface"
+  },
+  {
+   "sid": "pressure-gradient-force#3",
+   "v": "FIX",
+   "new": "Air is pushed from where pressure is higher toward where it is lower, as when air rushes out of a balloon.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "Air behaves much the same way on small time and spatial scales (for example, letting the air out of a balloon).",
+   "why": "Page uses a balloon, not a tyre."
+  },
+  {
+   "sid": "pressure-gradient-force#4",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "identifying areas with a relatively strong pressure-gradient force is as simple as finding areas on a map of sea-level pressure with where isobars are packed closely together"
+  },
+  {
+   "sid": "pressure-gradient-force#5",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the pressure-gradient force is always directed perpendicularly to the isobars, and is directed from high to low pressure"
+  },
+  {
+   "sid": "pressure-gradient-force#6",
+   "v": "FIX",
+   "new": "Its strength depends on the pressure gradient: how much the pressure changes over a given distance.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "if we're talking about the pressure gradient, we're measuring the difference in pressure over a certain distance",
+   "why": "'Not on the pressure value itself' is not stated."
+  },
+  {
+   "sid": "pressure-gradient-force#7",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "When the pressure-gradient force and Coriolis force act on the air, \"parcels\" of air (the purple boxes) flow parallel to local isobars"
+  },
+  {
+   "sid": "pressure-gradient-force#8",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "we get the 3-D vector form of the pressure gradient force per unit mass: F → p m =− 1 ρ ∇ → p"
+  },
+  {
+   "sid": "pressure-gradient-force#9",
+   "v": "FIX",
+   "new": "Horizontal pressure gradients are small, often a tiny fraction of a millibar per mile, yet where isobars are tightly packed they drive strong winds.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "ultimately amount to a change of a tiny fraction of a millibar per mile. Yet, when isobars are tightly packed, wicked winds can blow!",
+   "why": "Comparison with the vertical gradient and 'all winds' are not on the page."
+  },
+  {
+   "sid": "pressure-gradient-force#10",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "we get the 3-D vector form of the pressure gradient force per unit mass: F → p m =− 1 ρ ∇ → p"
+  },
+  {
+   "sid": "pressure-gradient-force#11",
+   "v": "FIX",
+   "new": "A term of the momentum equation; the minus sign means the force moves air from high toward low pressure.",
+   "src": "psu-meteo300-lesson10",
+   "quote": "This makes sense since the pressure gradient force would move air from high pressure to low pressure",
+   "why": "'General' replaced by the page's framing as a momentum-equation term."
+  },
+  {
+   "sid": "pressure-gradient-force#12",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "the pressure gradient force is minus 1 over the density times the pressure gradient force-- really the pressure gradient acceleration"
+  },
+  {
+   "sid": "pressure-gradient-force#13",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "the mass of an air parcel, which equals the density times the volume of the parcel"
+  },
+  {
+   "sid": "pressure-gradient-force#14",
+   "v": "FIX",
+   "new": "∇p = pressure gradient (change of pressure per unit distance) [Pa m⁻¹]",
+   "src": "psu-meteo3-lesson6",
+   "quote": "if we're talking about the pressure gradient, we're measuring the difference in pressure over a certain distance",
+   "why": "Direction 'toward higher pressure' not stated on the page."
+  },
+  {
+   "sid": "pressure-gradient-force#15",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "pressure-gradient-force#16",
+   "v": "FIX",
+   "new": "Only at the very start, before the Coriolis force has turned the moving air.",
+   "src": "psu-meteo300-lesson10",
+   "quote": "The Coriolis force is thus zero and the parcel begins to move from high pressure toward low pressure.",
+   "why": "Equator case not stated on the page."
+  },
+  {
+   "sid": "pressure-gradient-force#17",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the real atmosphere is often very close to geostrophic balance at high altitudes, where friction becomes negligible"
+  },
+  {
+   "sid": "coriolis-effect#1",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "Coriolis deflections to the right in the Northern Hemisphere (left in the Southern Hemisphere) occur regardless of the direction of motion."
+  },
+  {
+   "sid": "coriolis-effect#2",
+   "v": "SUPPORTED",
+   "src": "noaa-nos-coriolis",
+   "quote": "Because the Earth rotates on its axis, circulating air is deflected toward the right in the Northern Hemisphere"
+  },
+  {
+   "sid": "coriolis-effect#3",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "it's what happens when objects moving in a straight line appear to curve because you are rotating"
+  },
+  {
+   "sid": "coriolis-effect#4",
+   "v": "FRAMING",
+   "why": "Playground-roundabout analogy, pedagogical."
+  },
+  {
+   "sid": "coriolis-effect#5",
+   "v": "SUPPORTED",
+   "src": "noaa-nos-coriolis",
+   "quote": "the air deflects toward the right in the Northern Hemisphere and toward the left in the Southern Hemisphere, resulting in curved paths"
+  },
+  {
+   "sid": "coriolis-effect#6",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "which, like the centrifugal force, is an \"apparent\" force. Indeed, the Coriolis force arises simply as a consequence of the eastward rotation of our spherical earth."
+  },
+  {
+   "sid": "coriolis-effect#7",
+   "v": "FIX",
+   "new": "It acts at right angles to the motion (to the right in the Northern Hemisphere), so it turns the moving air.",
+   "src": "psu-meteo300-lesson10",
+   "quote": "The direction of the Coriolis force is 90 degrees to the right of the horizontal velocity vector in the Northern Hemisphere",
+   "why": "'Not speed' is not stated on the page."
+  },
+  {
+   "sid": "coriolis-effect#8",
+   "v": "FIX",
+   "new": "It is zero at the equator and grows toward the poles, with speed and with travel time, which is why it matters for winds that travel far for long periods but not for small, quick motions.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the magnitude of the Coriolis force increases with increasing latitude (closer to the poles) and is zero at the equator.",
+   "why": "Page adds travel time; 'hundreds of kilometres over hours or days' not stated."
+  },
+  {
+   "sid": "coriolis-effect#9",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "The magnitude of the horizontal Coriolis force is simply 2Ω| V → |sinφ, where φ is the latitude."
+  },
+  {
+   "sid": "coriolis-effect#10",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "For f = 10–4 s–1 and V = 10 m s–1, R = –100 km."
+  },
+  {
+   "sid": "coriolis-effect#11",
+   "v": "FIX",
+   "new": "The effect dominates when the Rossby number, a parcel’s acceleration divided by the Coriolis force, is much less than 1.",
+   "src": "psu-meteo300-lesson10",
+   "quote": "The Rossby number is defined to be the magnitude of the acceleration divided by the magnitude of the Coriolis force.",
+   "why": "Page defines Ro as acceleration over Coriolis, with radius of curvature, not U/(fL)."
+  },
+  {
+   "sid": "coriolis-effect#12",
+   "v": "FRAMING",
+   "why": "Analogy."
+  },
+  {
+   "sid": "coriolis-effect#13",
+   "v": "FIX",
+   "new": "Unlike on a roundabout, on Earth the effect depends on latitude: it is zero at the equator and grows toward the poles.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the magnitude of the Coriolis force increases with increasing latitude (closer to the poles) and is zero at the equator.",
+   "why": "sin φ and axis wording reduced to what the page states."
+  },
+  {
+   "sid": "coriolis-effect#14",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "The magnitude of the horizontal Coriolis force is simply 2Ω| V → |sinφ, where φ is the latitude."
+  },
+  {
+   "sid": "coriolis-effect#15",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "The magnitude of the horizontal Coriolis force is simply 2Ω| V → |sinφ"
+  },
+  {
+   "sid": "coriolis-effect#16",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "Coriolis acceleration in the y direction= Dv Dt =−2Ωusinϕ"
+  },
+  {
+   "sid": "coriolis-effect#17",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "be Earth’s angular velocity vector"
+  },
+  {
+   "sid": "coriolis-effect#18",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "acts on an air parcel (or any other object) only when it is moving with respect to the Earth"
+  },
+  {
+   "sid": "coriolis-effect#19",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "where φ is the latitude"
+  },
+  {
+   "sid": "coriolis-effect#20",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "Define the Coriolis parameter as f≡2Ωsinϕ"
+  },
+  {
+   "sid": "coriolis-effect#21",
+   "v": "FIX",
+   "new": "Rossby number: Ro = V / (f·R)",
+   "src": "psu-meteo300-lesson10",
+   "quote": "R o = acceleration Coriolis force = V 2 /R fV = V fR",
+   "why": "Page writes Ro with speed V and radius of curvature R."
+  },
+  {
+   "sid": "coriolis-effect#22",
+   "v": "FIX",
+   "new": "Ro ≪ 1: the Coriolis force balances the pressure-gradient force (geostrophic balance).",
+   "src": "psu-meteo300-lesson10",
+   "quote": "If Ro << 1, then the centrifugal force is much smaller than the Coriolis force and the Coriolis force must balance the PGF (geostrophic balance).",
+   "why": "Page states the geostrophic case, not 'weather systems'."
+  },
+  {
+   "sid": "coriolis-effect#23",
+   "v": "FIX",
+   "new": "Ro ≫ 1: the Coriolis force is negligible, as in very small-scale motions.",
+   "src": "psu-meteo300-lesson10",
+   "quote": "the scale of the motion is so small that Coriolis acceleration is not important",
+   "why": "Sink and bathtub examples not on this page."
+  },
+  {
+   "sid": "coriolis-effect#24",
+   "v": "FIX",
+   "new": "V = wind speed [m s⁻¹]",
+   "src": "psu-meteo300-lesson10",
+   "quote": "R o = acceleration Coriolis force = V 2 /R fV = V fR",
+   "why": "Matches page's symbol for the Rossby number."
+  },
+  {
+   "sid": "coriolis-effect#25",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "Define the Coriolis parameter as f≡2Ωsinϕ"
+  },
+  {
+   "sid": "coriolis-effect#26",
+   "v": "FIX",
+   "new": "R = radius of curvature of the flow [m]",
+   "src": "psu-meteo300-lesson10",
+   "quote": "the centripetal acceleration) is the velocity squared divided by the radius of curvature of the rotation",
+   "why": "Page's Rossby number uses radius of curvature, not a length scale L."
+  },
+  {
+   "sid": "coriolis-effect#27",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "coriolis-effect#28",
+   "v": "FIX",
+   "new": "In a sink the speed is too slow and the time too short for Coriolis to show; the basin’s design or leftover swirl from filling sets the direction.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "you typically cannot observe the Coriolis deflection of water emptying from a drain (the speed is too slow and the time is too short)",
+   "why": "Page explains via speed and time, not Rossby number."
+  },
+  {
+   "sid": "coriolis-effect#29",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "coriolis-effect#30",
+   "v": "FIX",
+   "new": "It is an apparent force that cannot cause motion; acting at right angles to the motion, it only turns the air.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the Coriolis force is not a true force in the tradition of gravity or the pressure gradient force. It cannot cause motion.",
+   "why": "'Does no work' not stated; page says it cannot cause motion."
+  },
+  {
+   "sid": "geostrophic-wind#1",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "Whenever the pressure-gradient force and the Coriolis force balance each other, an air parcel in geostrophic balance will move parallel to the isobars."
+  },
+  {
+   "sid": "geostrophic-wind#2",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the real atmosphere is often very close to geostrophic balance at high altitudes, where friction becomes negligible"
+  },
+  {
+   "sid": "geostrophic-wind#3",
+   "v": "FIX",
+   "new": "The push toward low pressure is balanced by Earth’s turning effect, so the air ends up flowing along the lines of equal pressure.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "Whenever the pressure-gradient force and the Coriolis force balance each other, an air parcel in geostrophic balance will move parallel to the isobars.",
+   "why": "Skier comparison is on no page."
+  },
+  {
+   "sid": "geostrophic-wind#4",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "if you imagine standing on the map with the geostrophic wind at your back, low pressure should be on your left in the Northern Hemisphere"
+  },
+  {
+   "sid": "geostrophic-wind#5",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "This balance between the pressure-gradient force and the Coriolis force is called geostrophic balance"
+  },
+  {
+   "sid": "geostrophic-wind#6",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the end result is geostrophic balance, with a stronger pressure-gradient force leading to faster wind speeds"
+  },
+  {
+   "sid": "geostrophic-wind#7",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "Friction disrupts geostrophic balance by slowing down the air parcels, which weakens the Coriolis force slightly."
+  },
+  {
+   "sid": "geostrophic-wind#8",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "The Coriolis force is thus zero and the parcel begins to move from high pressure toward low pressure."
+  },
+  {
+   "sid": "geostrophic-wind#9",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "the magnitude of the Coriolis force also steadily increases because the magnitude of the Coriolis force increases as speed increases"
+  },
+  {
+   "sid": "geostrophic-wind#10",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "The parcel curves toward the right until the magnitude of the Coriolis force balances the pressure-gradient force (geostrophic balance), and the parcel moves parallel to the isobars"
+  },
+  {
+   "sid": "geostrophic-wind#11",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "Eventually a balance develops between the pressure-gradient force, the Coriolis force, and friction, with parcels now crossing local isobars in toward lower pressure"
+  },
+  {
+   "sid": "geostrophic-wind#12",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "0=− 1 ρ ∂p ∂y −fu"
+  },
+  {
+   "sid": "geostrophic-wind#13",
+   "v": "FIX",
+   "new": "It is a good approximation for straight flow well above the surface (small Rossby number), but not in the friction layer or in curved flow, where the gradient wind differs from it.",
+   "src": "psu-meteo300-lesson10",
+   "quote": "well above Earth’s surface, so that friction does not matter. The Rossby number, Ro, is much less than 1.",
+   "why": "Mid-latitude and equatorial limits not stated on the page."
+  },
+  {
+   "sid": "geostrophic-wind#14",
+   "v": "FRAMING",
+   "why": "Skier analogy."
+  },
+  {
+   "sid": "geostrophic-wind#15",
+   "v": "FIX",
+   "new": "The skier chooses the path; the wind is held on its path by a force balance, and with friction it does drift across the isobars toward low pressure.",
+   "src": "psu-meteo3-lesson6",
+   "quote": "with parcels now crossing local isobars in toward lower pressure",
+   "why": "Only the friction part is a physical claim; kept to what the page states."
+  },
+  {
+   "sid": "geostrophic-wind#16",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "0=− 1 ρ ∂p ∂y −fu"
+  },
+  {
+   "sid": "geostrophic-wind#17",
+   "v": "FIX",
+   "new": "Straight flow well above the surface, where friction does not matter.",
+   "src": "psu-meteo300-lesson10",
+   "quote": "This balance occurs often in atmospheric flow that is a straight line (R = ±∞) well above Earth’s surface, so that friction does not matter.",
+   "why": "'Steady' and 'away from the equator' not stated on page."
+  },
+  {
+   "sid": "geostrophic-wind#18",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "rearrange the equation to get an expression for the geostrophic wind speed"
+  },
+  {
+   "sid": "geostrophic-wind#19",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "the mass of an air parcel, which equals the density times the volume of the parcel"
+  },
+  {
+   "sid": "geostrophic-wind#20",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "Define the Coriolis parameter as f≡2Ωsinϕ"
+  },
+  {
+   "sid": "geostrophic-wind#21",
+   "v": "FIX",
+   "new": "∂p/∂n = pressure change per distance in the n direction, at right angles to the wind and toward its left [Pa m⁻¹]",
+   "src": "psu-meteo300-lesson10",
+   "quote": "Note that the n direction is always to the left of the velocity when looking downwind.",
+   "why": "Page defines n relative to the wind, not to the isobars."
+  },
+  {
+   "sid": "geostrophic-wind#22",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "geostrophic-wind#23",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson6",
+   "quote": "you can see that air essentially spirals inward toward the center of the low"
+  },
+  {
+   "sid": "global-circulation-cells#1",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-global-circulation",
+   "quote": "Three main circulations exist between the equator and poles due to the Earth's rotation."
+  },
+  {
+   "sid": "global-circulation-cells#2",
+   "v": "SUPPORTED",
+   "src": "psu-meteo7-three-cells",
+   "quote": "with the equator receiving more rates of heat from the Sun than the poles"
+  },
+  {
+   "sid": "global-circulation-cells#3",
+   "v": "SUPPORTED",
+   "src": "psu-meteo7-three-cells",
+   "quote": "The warm air spreads out towards the poles, gradually cooling and sinking as it moves before descending to the surface and flowing back to the equator."
+  },
+  {
+   "sid": "global-circulation-cells#4",
+   "v": "FIX",
+   "new": "Earth’s spin turns these flows into the trade winds of the tropics and the westerly winds of the mid-latitudes.",
+   "src": "psu-meteo7-three-cells",
+   "quote": "Air in the lower branch moving northwards is deflected to the east, producing the Westerlies.",
+   "why": "'Steady' and 'carry weather' not stated; page calls Ferrel-cell westerlies variable."
+  },
+  {
+   "sid": "global-circulation-cells#5",
+   "v": "SUPPORTED",
+   "src": "psu-meteo7-three-cells",
+   "quote": "areas at the surface under the branches of the Hadley cells where air descends experience high-pressure conditions – this leads to drier climates akin to desert regions"
+  },
+  {
+   "sid": "global-circulation-cells#6",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-global-circulation",
+   "quote": "Instead of one large circulation in each hemisphere, there are three circulations in each:"
+  },
+  {
+   "sid": "global-circulation-cells#7",
+   "v": "SUPPORTED",
+   "src": "psu-meteo7-three-cells",
+   "quote": "Where air is rising, an area of low pressure is created, so these areas see much more rainfall."
+  },
+  {
+   "sid": "global-circulation-cells#8",
+   "v": "FIX",
+   "new": "Coriolis turns the equatorward surface flow of the Hadley cell into the easterly trade winds, and the poleward surface flow of the Ferrel cell into the westerlies.",
+   "src": "psu-meteo7-three-cells",
+   "quote": "Air in the lower branch moving northwards is deflected to the east, producing the Westerlies.",
+   "why": "NE/SE trade naming not stated on the page."
+  },
+  {
+   "sid": "global-circulation-cells#9",
+   "v": "FIX",
+   "new": "The model is a simplification: the Hadley and polar cells are driven directly by temperature differences, while the Ferrel cell is thermally indirect and exists because of the cells on either side.",
+   "src": "psu-meteo7-three-cells",
+   "quote": "the Ferrell cell is termed thermally indirect because its circulation is not primarily driven by temperature differences. Instead, it exists because of the interactions between the Hadley and Polar cells.",
+   "why": "Zonal-average and storm-driven explanation not on the page."
+  },
+  {
+   "sid": "global-circulation-cells#10",
+   "v": "FIX",
+   "new": "The zone of strongest sunshine shifts with the seasons, and the uneven spread of land and water breaks the belts into semi-permanent highs and lows.",
+   "src": "noaa-jetstream-global-circulation",
+   "quote": "further breaks up the uniformity of air movement, with larger amounts of land in the Northern Hemisphere creating semi-permanent highs and lows.",
+   "why": "Page states the shifting sunshine, not a seasonal shift of the cells themselves."
+  },
+  {
+   "sid": "global-circulation-cells#11",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "global-circulation-cells#12",
+   "v": "SUPPORTED",
+   "src": "psu-meteo7-three-cells",
+   "quote": "this deflection prevents the Hadley cell from spanning the entire hemisphere; it only reaches about 30 degrees latitude"
+  },
+  {
+   "sid": "jet-stream#1",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-jet-stream",
+   "quote": "Jet streams are relatively narrow bands of strong wind in the upper levels of the atmosphere, typically occurring around 30,000 feet (9,100 meters) in elevation."
+  },
+  {
+   "sid": "jet-stream#2",
+   "v": "FIX",
+   "new": "Jet streams are fast “rivers” of wind high up, typically around 9,100 m (30,000 ft).",
+   "src": "noaa-jetstream-jet-stream",
+   "quote": "Jet streams are relatively narrow bands of strong wind in the upper levels of the atmosphere, typically occurring around 30,000 feet (9,100 meters) in elevation.",
+   "why": "Airliner-cruise comparison not on the page."
+  },
+  {
+   "sid": "jet-stream#3",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-jet-stream",
+   "quote": "Within jet streams, the winds blow from west to east, but the band often shifts north and south because jet streams follow the boundaries between hot and cold air."
+  },
+  {
+   "sid": "jet-stream#4",
+   "v": "FIX",
+   "new": "Flights from the West Coast to the East Coast of the U.S. are often quicker than the return trip because the jet stream gives them a tailwind.",
+   "src": "psu-meteo3-upper-air",
+   "quote": "its west-to-east flow gives planes traveling from the West Coast toward the East Coast of the U.S. a strong tailwind, resulting in a faster trip",
+   "why": "Page gives the U.S. coast-to-coast case, not North America–Europe."
+  },
+  {
+   "sid": "jet-stream#5",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-jet-stream",
+   "quote": "The polar jet is located between the 50°-60° latitude lines in both the northern and southern hemispheres. The subtropical jet is located around the 30° latitude line."
+  },
+  {
+   "sid": "jet-stream#6",
+   "v": "FIX",
+   "new": "Jets are strongest in winter, when the boundaries between hot and cold air are most pronounced, and they “follow the Sun”, moving poleward in spring and toward the equator in autumn.",
+   "src": "noaa-jetstream-jet-stream",
+   "quote": "Since these hot and cold air boundaries are most pronounced in winter, jet streams are the strongest during both the northern and southern hemisphere winters.",
+   "why": "Page ties winter strength to hot–cold boundaries, not equator–pole contrast."
+  },
+  {
+   "sid": "jet-stream#7",
+   "v": "FIX",
+   "new": "Their west-to-east flow is why weather systems tend to move from west to east across the middle latitudes.",
+   "src": "psu-meteo3-upper-air",
+   "quote": "This general west-to-east flow aloft is the reason why weather systems tend to move from west-to-east across the middle latitudes",
+   "why": "Page says the flow moves weather systems; separating surface air masses not stated."
+  },
+  {
+   "sid": "jet-stream#8",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-jet-stream",
+   "quote": "For air moving toward the poles, the Earth's rotational velocity decreases beneath it, but the air itself retains its eastward momentum."
+  },
+  {
+   "sid": "jet-stream#9",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-thermal-wind",
+   "quote": "Since the geostrophic vertical shear is directly proportional to the horizontal temperature gradient, it is also called the Thermal Wind."
+  },
+  {
+   "sid": "jet-stream#10",
+   "v": "FIX",
+   "new": "Strong horizontal temperature contrasts therefore produce the strongest upper-level winds, around 30° and 50°–60° latitude.",
+   "src": "noaa-jetstream-jet-stream",
+   "quote": "As the difference in temperature increases between the two locations, the strength of the wind increases.",
+   "why": "Fronts, tropopause and jet-core link not on the page."
+  },
+  {
+   "sid": "jet-stream#11",
+   "v": "FIX",
+   "new": "Simplification: the thermal-wind relation is a balance statement; the jet’s actual shape comes from complex interactions of pressure systems, warm and cold air and the seasons.",
+   "src": "noaa-jetstream-jet-stream",
+   "quote": "The actual appearance of jet streams result from complex interaction between many variables, such as the locations of high and low pressure systems, warm and cold air, and seasonal changes.",
+   "why": "Rossby waves are not on any readable page found."
+  },
+  {
+   "sid": "jet-stream#12",
+   "v": "FIX",
+   "new": "Thermal wind (zonal component, pressure coordinates): ∂u_g/∂ln p = (R/f)·(∂T/∂y)_p",
+   "src": "psu-meteo300-thermal-wind",
+   "quote": "∂ u g ∂lnp = R f ( ∂T ∂y ) p",
+   "why": "Page gives the thermal wind in pressure coordinates, not the height form."
+  },
+  {
+   "sid": "jet-stream#13",
+   "v": "FIX",
+   "new": "Geostrophic and hydrostatic balance (large-scale flow in the free atmosphere); the thermal wind blows with cold air on its left in the Northern Hemisphere.",
+   "src": "psu-meteo300-thermal-wind",
+   "quote": "assuming that the geostrophic and hydrostatic approximations are valid (which is the case for large-scale flow in the free atmosphere)",
+   "why": "Validity rewritten to the page's form."
+  },
+  {
+   "sid": "jet-stream#14",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-thermal-wind",
+   "quote": "Look at the x and y components of Equation [10.33] for geostrophic winds"
+  },
+  {
+   "sid": "jet-stream#15",
+   "v": "FIX",
+   "new": "p = pressure [Pa]",
+   "src": "psu-meteo300-thermal-wind",
+   "quote": "the geostrophic wind vector at pressure level (p1) higher in the atmosphere",
+   "why": "Equation now uses ln p instead of height z."
+  },
+  {
+   "sid": "jet-stream#16",
+   "v": "FIX",
+   "new": "R = gas constant for dry air [J kg⁻¹ K⁻¹]",
+   "src": "psu-meteo300-lesson2",
+   "quote": "We can divide R* by Mi to get a mass-specific gas constant, such as Rd = R*/Mdry air.",
+   "why": "Pressure-coordinate form uses R in place of g."
+  },
+  {
+   "sid": "jet-stream#17",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "Define the Coriolis parameter as f≡2Ωsinϕ"
+  },
+  {
+   "sid": "jet-stream#18",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "and T is the temperature (K)"
+  },
+  {
+   "sid": "jet-stream#19",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson10",
+   "quote": "Set y = 0 at the equator, and y approaches roughly a quarter of Earth's circumference near the pole."
+  },
+  {
+   "sid": "jet-stream#20",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "jet-stream#21",
+   "v": "FIX",
+   "new": "There are polar and subtropical jets in each hemisphere; they meander, split at times and shift with the seasons.",
+   "src": "noaa-jetstream-jet-stream",
+   "quote": "They meander around the globe, dipping and rising in altitude/latitude, splitting at times and forming eddies, and even disappearing altogether to reappear somewhere else.",
+   "why": "'Break up' softened to the page's 'splitting at times'."
+  },
+  {
+   "sid": "jet-stream#22",
+   "v": "DROP",
+   "why": "Arctic-warming research question is on no readable page found."
+  },
+  {
+   "sid": "atmospheric-convection#1",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-heat-transfer",
+   "quote": "As the hot air mass rises, it is replaced by the surrounding cooler, more dense air, which we feel as wind."
+  },
+  {
+   "sid": "atmospheric-convection#2",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-heat-transfer",
+   "quote": "Convection is the transfer of heat energy in a fluid."
+  },
+  {
+   "sid": "atmospheric-convection#3",
+   "v": "FIX",
+   "new": "In the kitchen, convection shows up as the circulation that develops in a pot of boiling liquid.",
+   "src": "noaa-jetstream-heat-transfer",
+   "quote": "In the kitchen, this type of heating is most commonly seen as the circulation that develops in a boiling liquid.",
+   "why": "Soup rising/sinking detail not on the page."
+  },
+  {
+   "sid": "atmospheric-convection#4",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-heat-transfer",
+   "quote": "Air in the atmosphere acts as a fluid."
+  },
+  {
+   "sid": "atmospheric-convection#5",
+   "v": "FIX",
+   "new": "Sun-warmed ground heats the air above it, forming a bubble of air warmer than its surroundings, and the bubble rises.",
+   "src": "noaa-jetstream-heat-transfer",
+   "quote": "forming a bubble of air that is warmer than the surrounding air. This bubble of air rises into the atmosphere.",
+   "why": "'Thermals' and birds and gliders not on the page."
+  },
+  {
+   "sid": "atmospheric-convection#6",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson8",
+   "quote": "If the air rises far enough that it cools to the point of net condensation, clouds will form"
+  },
+  {
+   "sid": "atmospheric-convection#7",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson8",
+   "quote": "rising air parcels also cool as they expand"
+  },
+  {
+   "sid": "atmospheric-convection#8",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson8",
+   "quote": "it's more likely that a rising parcel can remain warmer than its surroundings, and keep accelerating upward because of positive buoyancy"
+  },
+  {
+   "sid": "atmospheric-convection#9",
+   "v": "FIX",
+   "new": "Condensing water vapour releases latent heat, which slows the cooling of rising air and helps it stay buoyant for longer.",
+   "src": "psu-meteo3-lesson8",
+   "quote": "tends to extend positive buoyancy for a longer time on ascent because of the slower cooling rate in a \"moist\" parcel",
+   "why": "Growth into a thunderstorm not tied to latent heat on the page."
+  },
+  {
+   "sid": "atmospheric-convection#10",
+   "v": "FIX",
+   "new": "Large convection currents, covering large parts of the Earth, are responsible for many weather patterns in the troposphere.",
+   "src": "noaa-jetstream-heat-transfer",
+   "quote": "The large cycles are called convection currents and are responsible for many weather patterns in the troposphere.",
+   "why": "Poleward heat transport by convection not stated on the page."
+  },
+  {
+   "sid": "atmospheric-convection#11",
+   "v": "FIX",
+   "new": "In a fluid layer heated from below, convection begins when the Rayleigh number reaches a critical value of 1708.",
+   "src": "koschmieder-1988",
+   "quote": "the critical Rayleigh number R sub C = 1708 which determines the onset of convection in Boussinesq fluid layers",
+   "why": "'Two rigid plates' condition not on any readable page."
+  },
+  {
+   "sid": "atmospheric-convection#12",
+   "v": "FIX",
+   "new": "In the atmosphere, meteorologists judge whether air will keep rising by comparing rising parcels with the environmental lapse rate.",
+   "src": "psu-meteo3-lesson8",
+   "quote": "The bottom line is that assessing stability requires meteorologists to pay attention to lapse rates.",
+   "why": "Contrast with Ra and 'not a bounded layer' not on the page."
+  },
+  {
+   "sid": "atmospheric-convection#13",
+   "v": "SUPPORTED",
+   "src": "umd-trend-rayleigh-benard",
+   "quote": "Ra = \\frac{\\alpha g \\Delta T H^{3}}{\\nu \\kappa}"
+  },
+  {
+   "sid": "atmospheric-convection#14",
+   "v": "FIX",
+   "new": "Onset at Ra_c = 1708 for a fluid layer heated from below (laboratory Rayleigh–Bénard set-up).",
+   "src": "koschmieder-1988",
+   "quote": "the critical Rayleigh number R sub C = 1708 which determines the onset of convection in Boussinesq fluid layers",
+   "why": "Rigid-plate condition not on any readable page."
+  },
+  {
+   "sid": "atmospheric-convection#15",
+   "v": "SUPPORTED",
+   "src": "umd-trend-rayleigh-benard",
+   "quote": "= acceleration due to gravity"
+  },
+  {
+   "sid": "atmospheric-convection#16",
+   "v": "SUPPORTED",
+   "src": "umd-trend-rayleigh-benard",
+   "quote": "= thermal expansion coefficient"
+  },
+  {
+   "sid": "atmospheric-convection#17",
+   "v": "SUPPORTED",
+   "src": "umd-trend-rayleigh-benard",
+   "quote": "= temperature difference between the top and bottom boundaries"
+  },
+  {
+   "sid": "atmospheric-convection#18",
+   "v": "SUPPORTED",
+   "src": "umd-trend-rayleigh-benard",
+   "quote": "= thickness of the fluid layer"
+  },
+  {
+   "sid": "atmospheric-convection#19",
+   "v": "SUPPORTED",
+   "src": "umd-trend-rayleigh-benard",
+   "quote": "= kinematic viscosity of the fluid"
+  },
+  {
+   "sid": "atmospheric-convection#20",
+   "v": "SUPPORTED",
+   "src": "umd-trend-rayleigh-benard",
+   "quote": "= thermal diffusivity of the fluid"
+  },
+  {
+   "sid": "atmospheric-convection#21",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "atmospheric-convection#22",
+   "v": "FIX",
+   "new": "Warm air rises because it is less dense than the cooler air around it, which makes it buoyant; the air moves and carries the heat with it.",
+   "src": "psu-meteo3-lesson8",
+   "quote": "A relatively warm parcel of air has a lower density than the cooler air surrounding it; therefore, it will be positively buoyant and have a tendency to rise.",
+   "why": "'Heat has no direction' wording not on the page."
+  },
+  {
+   "sid": "atmospheric-convection#23",
+   "v": "FIX",
+   "new": "Heat also moves by conduction and by radiation.",
+   "src": "noaa-jetstream-heat-transfer",
+   "quote": "Conduction is the transfer of heat energy from one substance to another or within a substance.",
+   "why": "'In every direction' not stated."
+  },
+  {
+   "sid": "lapse-rates#1",
+   "v": "SUPPORTED",
+   "src": "nws-glossary-lapse-rate",
+   "quote": "For parcels that remain unsaturated during lifting, the (dry adiabatic) lapse rate is 9.8°C per kilometer."
+  },
+  {
+   "sid": "lapse-rates#2",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson8",
+   "quote": "a lapse rate is the rate of decrease in temperature with increasing height"
+  },
+  {
+   "sid": "lapse-rates#3",
+   "v": "FRAMING",
+   "why": "Transition."
+  },
+  {
+   "sid": "lapse-rates#4",
+   "v": "SUPPORTED",
+   "src": "nws-glossary-lapse-rate",
+   "quote": "The rate of decrease of air temperature with height, usually measured with a radiosonde."
+  },
+  {
+   "sid": "lapse-rates#5",
+   "v": "SUPPORTED",
+   "src": "nws-glossary-lapse-rate",
+   "quote": "For parcels that remain unsaturated during lifting, the (dry adiabatic) lapse rate is 9.8°C per kilometer."
+  },
+  {
+   "sid": "lapse-rates#6",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-lesson8",
+   "quote": "meteorologists have to compare the existing environmental lapse rates"
+  },
+  {
+   "sid": "lapse-rates#7",
+   "v": "SUPPORTED",
+   "src": "nws-glossary-lapse-rate",
+   "quote": "For parcels that remain unsaturated during lifting, the (dry adiabatic) lapse rate is 9.8°C per kilometer."
+  },
+  {
+   "sid": "lapse-rates#8",
+   "v": "FIX",
+   "new": "Moist (saturated) adiabatic lapse rate: smaller, because condensation releases latent heat; it is not constant but averages about 6 °C per km.",
+   "src": "psu-meteo3-lesson8",
+   "quote": "it depends on just how much condensation is occurring, but you can think of 6 degrees Celsius per kilometer as an average",
+   "why": "FAA 1.1–2.8 °C per 1,000 ft is only in an unreadable PDF."
+  },
+  {
+   "sid": "lapse-rates#9",
+   "v": "FIX",
+   "new": "Environmental lapse rate: whatever the actual atmosphere has on the day, varying from time to time and place to place.",
+   "src": "psu-meteo3-lesson8",
+   "quote": "while atmospheric lapse rates vary from time to time and place to place, the average environmental lapse rate is about 6.5 degrees Celsius per kilometer",
+   "why": "Trailing 'the U.S.' fragment removed; #10 now names the standard atmosphere."
+  },
+  {
+   "sid": "lapse-rates#10",
+   "v": "FIX",
+   "new": "The standard atmosphere uses 6.5 °C per km from the surface to 11 km.",
+   "src": "psu-meteo300-temp-profile",
+   "quote": "the standard atmosphere has a temperature of 15 oC at the surface, a lapse rate of 6.5 oC km–1 from 0 km to 11 km",
+   "why": "Readable page gives the ICAO standard atmosphere; USSA text is PDF-only."
+  },
+  {
+   "sid": "lapse-rates#11",
+   "v": "FIX",
+   "new": "The DALR follows from the adiabatic (Poisson) relation between temperature and pressure together with hydrostatic balance: Γd = g/cp.",
+   "src": "psu-meteo300-lesson2",
+   "quote": "Thus we can determine the dry adiabatic lapse rate by starting with the Poisson relation between pressure and temperature",
+   "why": "Page derives it from the Poisson relation, not stated as 'first law'."
+  },
+  {
+   "sid": "lapse-rates#12",
+   "v": "FIX",
+   "new": "The moist rate depends on how much vapour condenses, so it is not constant but varies with the parcel’s temperature and pressure.",
+   "src": "nws-glossary-lapse-rate",
+   "quote": "is not a constant like the dry adiabatic lapse rate but is dependent on parcel temperature and pressure",
+   "why": "Warm-moist and very-cold limits not stated on any readable page."
+  },
+  {
+   "sid": "lapse-rates#13",
+   "v": "FIX",
+   "new": "Environmental lapse rates are usually measured with radiosondes.",
+   "src": "nws-glossary-lapse-rate",
+   "quote": "The rate of decrease of air temperature with height, usually measured with a radiosonde.",
+   "why": "Aircraft measurements not stated."
+  },
+  {
+   "sid": "lapse-rates#14",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "− d T d z ≡ Γ d = g c p = 9.8"
+  },
+  {
+   "sid": "lapse-rates#15",
+   "v": "SUPPORTED",
+   "src": "nws-glossary-lapse-rate",
+   "quote": "under the restriction that it cannot exchange heat with its environment. For parcels that remain unsaturated during lifting"
+  },
+  {
+   "sid": "lapse-rates#16",
+   "v": "SUPPORTED",
+   "src": "nws-glossary-lapse-rate",
+   "quote": "the (dry adiabatic) lapse rate is 9.8°C per kilometer"
+  },
+  {
+   "sid": "lapse-rates#17",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "Γd is called the dry adiabatic lapse rate."
+  },
+  {
+   "sid": "lapse-rates#18",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "and T is the temperature (K)"
+  },
+  {
+   "sid": "lapse-rates#19",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "dz is top altitude minus bottom altitude"
+  },
+  {
+   "sid": "lapse-rates#20",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "and g the standard gravity"
+  },
+  {
+   "sid": "lapse-rates#21",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson2",
+   "quote": "cp is the specific heat capacity at constant pressure"
+  },
+  {
+   "sid": "lapse-rates#22",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "lapse-rates#23",
+   "v": "FIX",
+   "new": "Only the dry adiabatic rate is a constant; even the moist rate depends on temperature and pressure.",
+   "src": "nws-glossary-lapse-rate",
+   "quote": "is not a constant like the dry adiabatic lapse rate but is dependent on parcel temperature and pressure",
+   "why": "Page calls only the dry rate constant."
+  },
+  {
+   "sid": "lapse-rates#24",
+   "v": "SUPPORTED",
+   "src": "nws-glossary-inversion",
+   "quote": "a temperature inversion can be created overnight, but typically erodes quickly after sunrise"
+  },
+  {
+   "sid": "humidity-and-dew-point#1",
+   "v": "FIX",
+   "new": "Relative humidity compares the water vapour in air with the amount present if the air were saturated at that temperature; the dew point is where it would saturate.",
+   "src": "nws-glossary-relative-humidity",
+   "quote": "of the amount of atmospheric moisture present relative to the amount that would be present if the air were saturated",
+   "why": "Page compares with the saturated amount, not what air 'could hold'."
+  },
+  {
+   "sid": "humidity-and-dew-point#2",
+   "v": "FIX",
+   "new": "Air contains water vapour, water in gas form.",
+   "src": "psu-meteo300-lesson3",
+   "quote": "Water vapor, the next most abundant, can exist as vapor, liquid, or solid.",
+   "why": "'Holds' framing is called a myth on PSU pages; 'invisible' not stated."
+  },
+  {
+   "sid": "humidity-and-dew-point#3",
+   "v": "FIX",
+   "new": "In warm air, more water vapour is needed before water drops can form than in cold air.",
+   "src": "psu-meteo3-lesson4",
+   "quote": "when it's warm, more water vapor molecules are needed in order for liquid water drops to form and grow",
+   "why": "Page rejects 'warm air can hold more' as a myth."
+  },
+  {
+   "sid": "humidity-and-dew-point#4",
+   "v": "FIX",
+   "new": "Relative humidity, given as a percentage, says how close the air is to saturation.",
+   "src": "nws-glossary-relative-humidity",
+   "quote": "A dimensionless ratio, expressed in percent, of the amount of atmospheric moisture present relative to the amount that would be present if the air were saturated.",
+   "why": "'How full' replaced by the page's saturation wording."
+  },
+  {
+   "sid": "humidity-and-dew-point#5",
+   "v": "FIX",
+   "new": "The dew point is the temperature the air would have to cool to for its water vapour to condense; this is why drops form on the cold outside of a cup holding a cold drink.",
+   "src": "psu-meteo3-lesson4",
+   "quote": "the approximate temperature to which the water vapor in the air must be cooled at constant pressure in order for it to condense into liquid water drops",
+   "why": "'Full' replaced by condensation wording used on the page."
+  },
+  {
+   "sid": "humidity-and-dew-point#6",
+   "v": "FIX",
+   "new": "Relative humidity ≈ actual vapour pressure ÷ saturation vapour pressure.",
+   "src": "psu-meteo300-lesson3",
+   "quote": "condensation evaporation = e e s =S≅RH= w w s",
+   "why": "Page gives e/es as approximately equal to RH."
+  },
+  {
+   "sid": "humidity-and-dew-point#7",
+   "v": "FIX",
+   "new": "Relative humidity falls during a warm afternoon and rises at night even when the amount of water vapour stays the same, because it depends on temperature.",
+   "src": "psu-meteo3-lesson4",
+   "quote": "the amount of water vapor present changed very little throughout the daytime, and yet relative humidity changed quite a bit",
+   "why": "Saturation-pressure mechanism not on this page."
+  },
+  {
+   "sid": "humidity-and-dew-point#8",
+   "v": "FIX",
+   "new": "The dew point, by contrast, is an absolute measure of the water vapour present, so forecasters use it to judge how muggy the air feels.",
+   "src": "psu-meteo3-lesson4",
+   "quote": "By itself, dew point is a much more useful number to gauge human comfort than relative humidity",
+   "why": "Cloud-base use and 'unchanged by heating' not stated."
+  },
+  {
+   "sid": "humidity-and-dew-point#9",
+   "v": "FIX",
+   "new": "The integrated Clausius–Clapeyron equation below gives saturation vapour pressure over liquid water.",
+   "src": "psu-meteo300-lesson3",
+   "quote": "The equilibrium vapor pressure above a liquid water surface as calculated by the Clausius–Clapeyron Equation.",
+   "why": "NWS formula is only in an unreadable PDF."
+  },
+  {
+   "sid": "humidity-and-dew-point#10",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson3",
+   "quote": "the water vapor pressure at some temperature T (not multiplied by T) equals the water vapor saturation pressure at the dewpoint temperature, Td"
+  },
+  {
+   "sid": "humidity-and-dew-point#11",
+   "v": "FIX",
+   "new": "Validity: over liquid water; over ice the same form applies with different constants.",
+   "src": "psu-meteo300-lesson3",
+   "quote": "The same methods can be applied and the same basic equations are obtained, except with a different constant",
+   "why": "Matches the Clausius–Clapeyron form now used."
+  },
+  {
+   "sid": "humidity-and-dew-point#12",
+   "v": "FIX",
+   "new": "Saturation vapour pressure (Clausius–Clapeyron) and relative humidity: e_s = e_so·exp[(6808 K)(1/T_o − 1/T) − 5.09·ln(T/T_o)], with T_o = 273 K and e_so = 6.11 hPa;  RH ≈ e / e_s",
+   "src": "psu-meteo300-lesson3",
+   "quote": "e s = e so exp[ ( 6808 K )( 1 T o − 1 T )−5.09ln T T o ]",
+   "why": "NWS formula unreadable (PDF); PSU gives this form."
+  },
+  {
+   "sid": "humidity-and-dew-point#13",
+   "v": "FIX",
+   "new": "Over liquid water; T in kelvin. Ice uses different constants.",
+   "src": "psu-meteo300-lesson3",
+   "quote": "Note that T in these equations must be in Kelvin.",
+   "why": "Validity rewritten for the PSU equation."
+  },
+  {
+   "sid": "humidity-and-dew-point#14",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson3",
+   "quote": "es is the saturation vapor pressure"
+  },
+  {
+   "sid": "humidity-and-dew-point#15",
+   "v": "FIX",
+   "new": "T = air temperature [K]",
+   "src": "psu-meteo300-lesson3",
+   "quote": "Note that T in these equations must be in Kelvin.",
+   "why": "PSU equation uses kelvin, not °C."
+  },
+  {
+   "sid": "humidity-and-dew-point#16",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson3",
+   "quote": "the water vapor pressure at some temperature T (not multiplied by T) equals the water vapor saturation pressure at the dewpoint temperature, Td"
+  },
+  {
+   "sid": "humidity-and-dew-point#17",
+   "v": "SUPPORTED",
+   "src": "psu-meteo300-lesson3",
+   "quote": "Relative humidity is usually expressed as a percent. Thus, when w = ws, RH = 1 = 100%."
+  },
+  {
+   "sid": "humidity-and-dew-point#18",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "humidity-and-dew-point#19",
+   "v": "FIX",
+   "new": "Saturation means condensation can start (dew, fog, cloud); cloud drops are much smaller than raindrops and cannot grow large enough to fall by condensation alone.",
+   "src": "psu-meteo3-lesson8",
+   "quote": "Cloud drops are typically much smaller than raindrops and can't grow large enough from net condensation alone.",
+   "why": "Reworded to the page's statement on droplet growth."
+  },
+  {
+   "sid": "humidity-and-dew-point#20",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "humidity-and-dew-point#21",
+   "v": "FIX",
+   "new": "Warming air without adding water vapour widens the gap between temperature and dew point, so its relative humidity falls.",
+   "src": "psu-meteo3-lesson4",
+   "quote": "With dew point remaining constant, the warming of the air caused the difference between temperature and dew point to grow, and relative humidity decreased.",
+   "why": "Indoor-heating example and 'genuinely dry' not on the page."
+  },
+  {
+   "sid": "mid-latitude-cyclones#1",
+   "v": "FIX",
+   "new": "Mid-latitude cyclones are low-pressure storms that form on fronts between cold and warm air and drive much of the weather from fall to spring.",
+   "src": "noaa-jetstream-norwegian-cyclone",
+   "quote": "This cycle results in what are called mid-latitude or extratropical cyclones, which drive weather across the globe from fall to spring.",
+   "why": "Page says cold/warm air and fall-to-spring weather, not polar/tropical air or 'outside the tropics'."
+  },
+  {
+   "sid": "mid-latitude-cyclones#2",
+   "v": "FIX",
+   "new": "Outside the tropics, much of the weather from fall to spring comes from swirling low-pressure storms called mid-latitude cyclones.",
+   "src": "noaa-jetstream-norwegian-cyclone",
+   "quote": "This cycle results in what are called mid-latitude or extratropical cyclones, which drive weather across the globe from fall to spring.",
+   "why": "'Much of our rain and wind' share not on the page."
+  },
+  {
+   "sid": "mid-latitude-cyclones#3",
+   "v": "FIX",
+   "new": "They form along a front separating warm air to the south from cold air to the north.",
+   "src": "noaa-jetstream-norwegian-cyclone",
+   "quote": "there will initially be a boundary, or front, separating warm air to the south from cold air to the north",
+   "why": "Polar and tropical origin of the air not stated."
+  },
+  {
+   "sid": "mid-latitude-cyclones#4",
+   "v": "FIX",
+   "new": "A low brings a warm front and a cold front, and like other weather systems it usually moves from west to east.",
+   "src": "psu-meteo3-upper-air",
+   "quote": "This general west-to-east flow aloft is the reason why weather systems tend to move from west-to-east across the middle latitudes",
+   "why": "'A day or two' timing not on any readable page."
+  },
+  {
+   "sid": "mid-latitude-cyclones#5",
+   "v": "FIX",
+   "new": "The classic life cycle: a wave forms on a front, a warm front and a cold front develop, and finally the faster cold front catches the warm front to form an occlusion as the storm matures and then decays.",
+   "src": "noaa-jetstream-norwegian-cyclone",
+   "quote": "The cold front, which moves faster than the warm front, \"catches up\" with the warm front and overtakes it, forming an occluded front",
+   "why": "'Pressure falls at its crest' not on the page."
+  },
+  {
+   "sid": "mid-latitude-cyclones#6",
+   "v": "FIX",
+   "new": "These storms need strong temperature contrasts between air masses to grow, and they move with the west-to-east flow aloft.",
+   "src": "psu-meteo3-midlat-cyclone",
+   "quote": "strong temperature gradients are required for mid-latitude cyclone development because the temperature advections play a key role in a positive feedback process",
+   "why": "'Converting stored energy' and 'steered' not stated as such."
+  },
+  {
+   "sid": "mid-latitude-cyclones#7",
+   "v": "FIX",
+   "new": "A kink develops on a stationary front when an upper-level low in the jet stream moves over it.",
+   "src": "noaa-jetstream-norwegian-cyclone",
+   "quote": "A wave develops on the front when an upper-level low pressure system, embedded in the jet stream, moves over the front. The front develops a \"kink\"",
+   "why": "'Favourable jet pattern' made specific as on the page."
+  },
+  {
+   "sid": "mid-latitude-cyclones#8",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-norwegian-cyclone",
+   "quote": "the stationary front transitions into a cold front and warm front as the air masses begin to move"
+  },
+  {
+   "sid": "mid-latitude-cyclones#9",
+   "v": "SUPPORTED",
+   "src": "noaa-jetstream-norwegian-cyclone",
+   "quote": "The cold front, which moves faster than the warm front, \"catches up\" with the warm front"
+  },
+  {
+   "sid": "mid-latitude-cyclones#10",
+   "v": "FIX",
+   "new": "Occlusion: the warm, moist air is removed from the centre of the low; the storm weakens.",
+   "src": "noaa-jetstream-norwegian-cyclone",
+   "quote": "progressively removing the warm moist air from the center of the low pressure system. Without the warm air mass to maintain it, the low-pressure system gradually dissipates.",
+   "why": "'Lifted off the surface' not on the page."
+  },
+  {
+   "sid": "mid-latitude-cyclones#11",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-midlat-cyclone",
+   "quote": "The basic ingredients for a mid-latitude cyclone are an upper-level disturbance that causes divergence aloft and a surface front"
+  },
+  {
+   "sid": "mid-latitude-cyclones#12",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-midlat-cyclone",
+   "quote": "a mid-latitude cyclone is born when an upper-level disturbance passes over a surface stationary front, creating a weak area of low pressure along it"
+  },
+  {
+   "sid": "mid-latitude-cyclones#13",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-midlat-cyclone",
+   "quote": "a positive feedback process that strengthens the cyclone (the cyclone strengthens itself)"
+  },
+  {
+   "sid": "mid-latitude-cyclones#14",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-midlat-cyclone",
+   "quote": "These temperature advections help to modify the upper-air pattern"
+  },
+  {
+   "sid": "mid-latitude-cyclones#15",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-upper-air",
+   "quote": "In meridional patterns, areas of divergence (and convergence) aloft become more pronounced, which favors the formation of more intense mid-latitude cyclones."
+  },
+  {
+   "sid": "mid-latitude-cyclones#16",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-midlat-cyclone",
+   "quote": "First of all, the main source of upper-level divergence eventually moves away."
+  },
+  {
+   "sid": "mid-latitude-cyclones#17",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-midlat-cyclone",
+   "quote": "By transporting warmer air poleward and colder air equatorward, the low has helped to reduce horizontal temperature contrasts between cooler high latitudes and warmer low latitudes."
+  },
+  {
+   "sid": "mid-latitude-cyclones#18",
+   "v": "SUPPORTED",
+   "src": "psu-meteo3-midlat-cyclone",
+   "quote": "most mid-latitude cyclones last for a few days to a little more than a week"
+  },
+  {
+   "sid": "mid-latitude-cyclones#19",
+   "v": "FIX",
+   "new": "On infrared satellite images, a mature storm often shows a characteristic comma-shaped cloud pattern.",
+   "src": "psu-meteo3-midlat-cyclone",
+   "quote": "a classic \"comma\" shape to the cloud pattern, which is common for well-developed, mature mid-latitude cyclones",
+   "why": "Tracking on surface analyses not stated on the page."
+  },
+  {
+   "sid": "mid-latitude-cyclones#20",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "mid-latitude-cyclones#21",
+   "v": "FIX",
+   "new": "“Cyclone” means any closed circulation turning counter-clockwise in the Northern Hemisphere and clockwise in the Southern.",
+   "src": "nhc-glossary",
+   "quote": "An atmospheric closed circulation rotating counter-clockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere.",
+   "why": "NHC defines it by closed circulation and rotation sense."
+  },
+  {
+   "sid": "mid-latitude-cyclones#22",
+   "v": "SUPPORTED",
+   "src": "nhc-glossary",
+   "quote": "A cyclone of any intensity for which the primary energy source is baroclinic, that is, results from the temperature contrast between warm and cold air masses."
+  },
+  {
+   "sid": "insolation#1",
+   "v": "SUPPORTED",
+   "src": "nasa-earth-energy-budget",
+   "quote": "The solar radiation received at Earth’s surface varies by time and latitude."
+  },
+  {
+   "sid": "insolation#2",
+   "v": "SUPPORTED",
+   "src": "nws-glossary-insolation",
+   "quote": "Incoming solar radiation. Solar heating; sunshine."
+  },
+  {
+   "sid": "insolation#3",
+   "v": "FIX",
+   "new": "When the Sun is high, its light hits the ground head-on and is concentrated; when the Sun is low, the same light is spread over a larger area.",
+   "src": "nasa-earth-energy-budget",
+   "quote": "the Sun’ rays meet Earth at smaller and smaller angles, and the light gets spread over larger and larger surface areas",
+   "why": "Torch comparison not on the page."
+  },
+  {
+   "sid": "insolation#4",
+   "v": "FIX",
+   "new": "That is why the Sun heats the tropics more than the poles, and why sunlight is stronger at noon than in the early morning.",
+   "src": "nasa-earth-energy-budget",
+   "quote": "The strength of sunlight increases from sunrise until noon",
+   "why": "Page speaks of sunlight strength and heating, not air temperature."
+  },
+  {
+   "sid": "insolation#5",
+   "v": "SUPPORTED",
+   "src": "nasa-earth-energy-budget",
+   "quote": "the average intensity of solar energy reaching the top of the atmosphere directly facing the Sun is about 1,360 watts per square meter"
+  },
+  {
+   "sid": "insolation#6",
+   "v": "FIX",
+   "new": "Averaged over the whole globe, day and night, the planet receives one quarter of that, about 340 W per square metre.",
+   "src": "nasa-earth-energy-budget",
+   "quote": "the amount of sunlight arriving at the top of Earth’s atmosphere is only one-fourth of the total solar irradiance, or approximately 340 watts per square meter",
+   "why": "Sphere-to-disc area reason not given on the page."
+  },
+  {
+   "sid": "insolation#7",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "Just like the flux itself, the solar zenith angle depends latitude, season, and time of day."
+  },
+  {
+   "sid": "insolation#8",
+   "v": "SUPPORTED",
+   "src": "nasa-earth-energy-budget",
+   "quote": "The highest daily amounts of incoming energy (pale pink) occur at high latitudes in summer, when days are long, rather than at the equator."
+  },
+  {
+   "sid": "insolation#9",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "Q = S_0 \\left( \\frac{\\overline{d}}{d} \\right)^2 \\cos \\theta_s"
+  },
+  {
+   "sid": "insolation#10",
+   "v": "FIX",
+   "new": "Integrating over a day gives the daily-mean insolation formula below; it depends on latitude and solar declination (which tracks season) and is used to study the effects of past orbital variations.",
+   "src": "albany-atm623-insolation",
+   "quote": "To look at past orbital variations and their effects on insolation, we use the module climlab.solar.orbital.py",
+   "why": "'Milankovitch' is not named on the page."
+  },
+  {
+   "sid": "insolation#11",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "Q = S_0 \\left( \\frac{\\overline{d}}{d} \\right)^2 \\cos \\theta_s"
+  },
+  {
+   "sid": "insolation#12",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "then the sun is below the horizon and the insolation is zero"
+  },
+  {
+   "sid": "insolation#13",
+   "v": "SUPPORTED",
+   "src": "nasa-earth-energy-budget",
+   "quote": "29% is reflected back into space, primarily by clouds, but also by other bright surfaces and the atmosphere itself. About 23% of incoming energy is absorbed in the atmosphere"
+  },
+  {
+   "sid": "insolation#14",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "We can write the solar flux per unit surface area as"
+  },
+  {
+   "sid": "insolation#15",
+   "v": "SUPPORTED",
+   "src": "nasa-earth-energy-budget",
+   "quote": "the average intensity of solar energy reaching the top of the atmosphere directly facing the Sun is about 1,360 watts per square meter"
+  },
+  {
+   "sid": "insolation#16",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "as the angle between the local normal to Earth's surface and a line between a point on Earth's surface and the sun"
+  },
+  {
+   "sid": "insolation#17",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "\\overline{Q}^{day} = \\frac{S_0}{\\pi} \\left( \\frac{\\overline{d}}{d} \\right)^2 \\Big( h_0 \\sin\\phi \\sin\\delta + \\cos\\phi \\cos\\delta \\sin h_0 \\Big)"
+  },
+  {
+   "sid": "insolation#18",
+   "v": "FIX",
+   "new": "Top of atmosphere; poleward of 90° − |δ| there is perpetual daylight in summer and perpetual darkness (Q̄ = 0) in winter.",
+   "src": "albany-atm623-insolation",
+   "quote": "are in perpetual darkness",
+   "why": "Page describes polar day and night, not the h₀ = π setting."
+  },
+  {
+   "sid": "insolation#19",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "To get the daily average insolation, we integrate this expression between sunrise and sunset and divide by 24 hours"
+  },
+  {
+   "sid": "insolation#20",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "is the mean distance for which the flux density $S_0$ (i.e. the solar constant) is measured, and $d$ is the actual distance from the sun"
+  },
+  {
+   "sid": "insolation#21",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "\\cos h_0 = - \\tan\\phi \\tan\\delta"
+  },
+  {
+   "sid": "insolation#22",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "we can express the solar zenith angle for any latitude $\\phi$, season, and time of day"
+  },
+  {
+   "sid": "insolation#23",
+   "v": "SUPPORTED",
+   "src": "albany-atm623-insolation",
+   "quote": "The seasonal dependence can be expressed in terms of the declination angle of the sun"
+  },
+  {
+   "sid": "insolation#24",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "insolation#25",
+   "v": "FIX",
+   "new": "In the summer hemisphere, more direct sunlight and longer days mean the pole can receive more incoming sunlight than the tropics.",
+   "src": "nasa-earth-energy-budget",
+   "quote": "the combination of more direct sunlight and longer days means the pole can receive more incoming sunlight than the tropics",
+   "why": "June solstice and North Pole specifics not on the page."
+  },
+  {
+   "sid": "seasons#1",
+   "v": "SUPPORTED",
+   "src": "nasa-earth-energy-budget",
+   "quote": "As the Earth orbits the Sun, the tilt causes one hemisphere and then the other to receive more direct sunlight and to have longer days."
+  },
+  {
+   "sid": "seasons#2",
+   "v": "SUPPORTED",
+   "src": "nasa-spaceplace-seasons",
+   "quote": "As Earth orbits the Sun, its tilted axis always points in the same direction."
+  },
+  {
+   "sid": "seasons#3",
+   "v": "SUPPORTED",
+   "src": "nasa-earth-energy-budget",
+   "quote": "As the Earth orbits the Sun, the tilt causes one hemisphere and then the other to receive more direct sunlight and to have longer days."
+  },
+  {
+   "sid": "seasons#4",
+   "v": "SUPPORTED",
+   "src": "nasa-spaceplace-seasons",
+   "quote": "Sometimes it is the North Pole tilting toward the Sun (around June) and sometimes it is the South Pole tilting toward the Sun (around December)."
+  },
+  {
+   "sid": "seasons#5",
+   "v": "SUPPORTED",
+   "src": "nasa-spaceplace-seasons",
+   "quote": "in the Northern Hemisphere, we are having winter when Earth is closest to the Sun and summer when it is farthest away!"
+  },
+  {
+   "sid": "seasons#6",
+   "v": "FIX",
+   "new": "The tilt changes two things together: how directly the sunlight arrives (more direct sunlight is more concentrated) and how long the days are.",
+   "src": "nasa-earth-energy-budget",
+   "quote": "the tilt causes one hemisphere and then the other to receive more direct sunlight and to have longer days",
+   "why": "Torch comparison and 'hours of heating' not on the page."
+  },
+  {
+   "sid": "seasons#7",
+   "v": "SUPPORTED",
+   "src": "nws-car-seasons",
+   "quote": "the Earth's axis is tilted neither toward nor away from the sun, resulting in a \"nearly\" equal amount of daylight and darkness at all latitudes"
+  },
+  {
+   "sid": "seasons#8",
+   "v": "FIX",
+   "new": "The warmest weeks lag the summer solstice because ground and water take time to heat up.",
+   "src": "nws-car-seasons",
+   "quote": "This lag is due to the time required for ground and water to heat up.",
+   "why": "Coldest-week lag and 'especially oceans' not stated."
+  },
+  {
+   "sid": "seasons#9",
+   "v": "FIX",
+   "new": "The solar declination δ swings between about +23.45° and −23.45° over the year; together with latitude it sets the daily insolation (see Insolation).",
+   "src": "albany-atm623-insolation",
+   "quote": "varies between +23.45º at northern summer solstice (June 21) to -23.45º at northern winter solstice (Dec. 21)",
+   "why": "Page gives the numeric range, not '± obliquity'."
+  },
+  {
+   "sid": "seasons#10",
+   "v": "FIX",
+   "new": "Earth’s slightly oval orbit changes the Earth–Sun distance a little over the year, but this makes little difference to the weather.",
+   "src": "nasa-spaceplace-seasons",
+   "quote": "Compared with how far away the Sun is, this change in Earth's distance throughout the year does not make much difference to our weather.",
+   "why": "'Total irradiance' and explicit comparison with tilt not on the page."
+  },
+  {
+   "sid": "seasons#11",
+   "v": "FIX",
+   "new": "Over long times Earth’s orbital parameters, including obliquity, vary and change insolation; their values are tabulated for the past 5 million years.",
+   "src": "albany-atm623-insolation",
+   "quote": "To look at past orbital variations and their effects on insolation, we use the module climlab.solar.orbital.py which accesses tables of values for the past 5 million years.",
+   "why": "'Milankovitch' and 'tens of thousands of years' not on the page."
+  },
+  {
+   "sid": "seasons#12",
+   "v": "FRAMING",
+   "why": "Torch analogy."
+  },
+  {
+   "sid": "seasons#13",
+   "v": "FRAMING",
+   "why": "Comment on the limits of the analogy."
+  },
+  {
+   "sid": "seasons#14",
+   "v": "SUPPORTED",
+   "src": "nasa-earth-energy-budget",
+   "quote": "the tilt causes one hemisphere and then the other to receive more direct sunlight and to have longer days"
+  },
+  {
+   "sid": "seasons#15",
+   "v": "FRAMING",
+   "why": "Misconception statement being corrected."
+  },
+  {
+   "sid": "seasons#16",
+   "v": "FIX",
+   "new": "NASA: the Northern Hemisphere has winter when Earth is closest to the Sun, so distance is not the cause; the two hemispheres have opposite seasons.",
+   "src": "nasa-spaceplace-seasons",
+   "quote": "As the poles are on opposite ends of Earth, they experience opposite timing for the seasons.",
+   "why": "Counterfactual 'summer at the same time' not on the page."
+  }
+ ]
+}

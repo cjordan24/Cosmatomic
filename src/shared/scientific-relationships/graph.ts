@@ -8,7 +8,7 @@
 import { allEntities, allRelationships, getEntity, type Entity, type Relationship, type RelationshipType } from './registry';
 import { getSource } from '@/shared/sources/sources';
 
-export type EntityMode = 'atomic' | 'cosmic' | 'spectral' | 'biologic' | 'engineering' | 'meteorology' | 'planned';
+export type EntityMode = 'atomic' | 'cosmic' | 'spectral' | 'biologic' | 'engineering' | 'meteorology' | 'index' | 'planned';
 
 /** The environment that opens an entity, read from its route; entities without a route are planned. */
 export function entityMode(e: Entity): EntityMode {
@@ -18,6 +18,8 @@ export function entityMode(e: Entity): EntityMode {
   if (e.route.startsWith('#/biologic')) return 'biologic';
   if (e.route.startsWith('#/engineering')) return 'engineering';
   if (e.route.startsWith('#/meteorology')) return 'meteorology';
+  // Expansion W5: knowledge concepts (#/index/concept/…) and simulations (#/sim/…) are not spectral views.
+  if (e.route.startsWith('#/index') || e.route.startsWith('#/sim')) return 'index';
   return 'spectral';
 }
 
@@ -106,13 +108,23 @@ export function components(types: TypeFilter = null): string[][] {
 
 export const degree = (id: string) => allRelationships().filter((r) => r.from === id || r.to === id).length;
 
-/** A source id from the index, or a reaction's own citation text (Gate 4.1 edges cite the reaction record). */
+/**
+ * Editorial edge types: a concept's `prerequisites` (builds-on) and `related` lists in the knowledge index.
+ * They record a study order chosen when the concept page was written, not a claim made by any cited source,
+ * so they carry no Source id and are labelled as editorial wherever an edge's source is shown.
+ */
+export const EDITORIAL_TYPES: readonly RelationshipType[] = ['builds-on', 'related-to'];
+export const EDITORIAL_SOURCE_TEXT = 'Knowledge index (editorial link)';
+export const isEditorial = (r: Pick<Relationship, 'type'>) => EDITORIAL_TYPES.includes(r.type);
+
+/** A source id from the index, a reaction's own citation text (Gate 4.1 edges cite the reaction record), or the editorial label. */
 export function edgeSource(r: Relationship): { id: string | null; text: string } {
+  if (isEditorial(r)) return { id: null, text: EDITORIAL_SOURCE_TEXT };
   const s = getSource(r.source);
   return s ? { id: s.id, text: `${s.authors.split(',')[0]} (${s.year})` } : { id: null, text: r.source };
 }
 
-export const ALL_TYPES: RelationshipType[] = ['participates-in', 'produces', 'consumes', 'emits', 'absorbs', 'has-spectrum', 'has-property', 'observed-with', 'located-in', 'part-of', 'drives', 'explains'];
+export const ALL_TYPES: RelationshipType[] = ['participates-in', 'produces', 'consumes', 'emits', 'absorbs', 'has-spectrum', 'has-property', 'observed-with', 'located-in', 'part-of', 'drives', 'explains', 'builds-on', 'related-to'];
 
 /** Verb for an edge read forwards and backwards (the same wording as RelatedLinks). */
 export const VERBS: Record<RelationshipType, [string, string]> = {
@@ -128,6 +140,8 @@ export const VERBS: Record<RelationshipType, [string, string]> = {
   'part-of': ['member of', 'includes'],
   drives: ['drives', 'driven by'],
   explains: ['explains', 'explained by'],
+  'builds-on': ['builds on', 'needed for'],
+  'related-to': ['related to', 'related to'],
 };
 
 export const stepVerb = (s: Step) => VERBS[s.edge.type][s.forward ? 0 : 1];

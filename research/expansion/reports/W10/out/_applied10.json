@@ -1,0 +1,539 @@
+[
+ {
+  "sid": "conservation-of-energy#6",
+  "v": "FIX",
+  "field": "foundational.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "conservation-of-energy#16",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "conservation-of-energy#17",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "heisenberg-uncertainty-principle#11",
+  "v": "SUPPORTED",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#4",
+  "v": "FIX",
+  "field": "foundational.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#14",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#31",
+  "v": "FIX",
+  "field": "crossField.engineering",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#32",
+  "v": "FIX",
+  "field": "crossField.engineering",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "orbital-and-escape-velocity#12",
+  "v": "SUPPORTED",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "rc-circuit-time-constant#14",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "rc-circuit-time-constant#33",
+  "v": "FIX",
+  "field": "crossField.engineering",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "second-law-of-thermodynamics#3",
+  "v": "FIX",
+  "field": "foundational.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "universal-gravitation#13",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "alternating-and-direct-current",
+  "v": "SOURCES",
+  "added": [
+   "usafa-ece315-ac-to-dc"
+  ]
+ },
+ {
+  "sid": "conservation-of-energy",
+  "v": "SOURCES",
+  "added": [
+   "mtroyal-pendulum-energy-lesson",
+   "baez-weiss-energy-gr",
+   "hyperphysics-calorimetry"
+  ]
+ },
+ {
+  "sid": "faradays-law-of-induction",
+  "v": "SOURCES",
+  "added": [
+   "vuw-bicycle-generator"
+  ]
+ },
+ {
+  "sid": "heisenberg-uncertainty-principle",
+  "v": "SOURCES",
+  "added": [
+   "sep-qt-uncertainty",
+   "sep-qt-issues"
+  ]
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-lec-dc-ch5-series-parallel",
+   "uottawa-passive-sign-convention"
+  ]
+ },
+ {
+  "sid": "orbital-and-escape-velocity",
+  "v": "SOURCES",
+  "added": [
+   "pgcc-libretexts-vis-viva"
+  ]
+ },
+ {
+  "sid": "rc-circuit-time-constant",
+  "v": "SOURCES",
+  "added": [
+   "rose-hulman-rc-lab"
+  ]
+ },
+ {
+  "sid": "second-law-of-thermodynamics",
+  "v": "SOURCES",
+  "added": [
+   "nexus-physics-second-law",
+   "nexus-physics-bio-second-law",
+   "sep-time-thermo"
+  ]
+ },
+ {
+  "sid": "universal-gravitation",
+  "v": "SOURCES",
+  "added": [
+   "aarhus-fedorov-newtonian-limit"
+  ]
+ },
+ {
+  "sid": "arrhenius-equation-activation-energy#20",
+  "v": "FIX",
+  "field": "equations.validity",
+  "state": "still in the concept"
+ },
+ {
+  "sid": "buoyancy-flotation#4",
+  "v": "FIX",
+  "field": "foundational.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "buoyancy-flotation#5",
+  "v": "FIX",
+  "field": "foundational.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "buoyancy-flotation#10",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "buoyancy-flotation#11",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "derivative#16",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "electrical-power-dissipation#4",
+  "v": "FIX",
+  "field": "foundational.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#15",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#30",
+  "v": "FIX",
+  "field": "crossField.physics",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "logic-gates#4",
+  "v": "FIX",
+  "field": "foundational.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "ph-acids-and-bases#15",
+  "v": "SUPPORTED",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "rc-time-constant#13",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "rc-time-constant#14",
+  "v": "SUPPORTED",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "rc-time-constant#30",
+  "v": "FIX",
+  "field": "crossField.physics",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "semiconductor-doping#13",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "arrhenius-equation-activation-energy",
+  "v": "SOURCES",
+  "added": [
+   "chemguide-arrhenius"
+  ]
+ },
+ {
+  "sid": "buoyancy-flotation",
+  "v": "SOURCES",
+  "added": [
+   "schoolphysics-floating-sinking",
+   "schoolphysics-archimedes-principle",
+   "utexas-fitzpatrick-336l-floating-stability"
+  ]
+ },
+ {
+  "sid": "derivative",
+  "v": "SOURCES",
+  "added": [
+   "mcmaster-pelinovsky-difference-errors"
+  ]
+ },
+ {
+  "sid": "electrical-power-dissipation",
+  "v": "SOURCES",
+  "added": [
+   "schoolphysics-electrical-power"
+  ]
+ },
+ {
+  "sid": "le-chatelier-principle",
+  "v": "SOURCES",
+  "added": [
+   "libretexts-activities-equilibria"
+  ]
+ },
+ {
+  "sid": "logic-gates",
+  "v": "SOURCES",
+  "added": [
+   "bucknell-elec101-logic-lab"
+  ]
+ },
+ {
+  "sid": "mole-and-avogadro-constant",
+  "v": "SOURCES",
+  "added": [
+   "purdue-chemical-reactions-stoichiometry"
+  ]
+ },
+ {
+  "sid": "ph-acids-and-bases",
+  "v": "SOURCES",
+  "added": [
+   "libretexts-ph-scale",
+   "libretexts-henderson-hasselbalch"
+  ]
+ },
+ {
+  "sid": "rc-time-constant",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-dc-ch16-rc-lr-time-constants",
+   "mit-6004-cmos"
+  ]
+ },
+ {
+  "sid": "semiconductor-doping",
+  "v": "SOURCES",
+  "added": [
+   "nist-hall-effect"
+  ]
+ },
+ {
+  "sid": "cell-cycle#10",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "cellular-respiration#14",
+  "v": "FIX",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "dna-replication#14",
+  "v": "SUPPORTED",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "earth-energy-budget#14",
+  "v": "FIX",
+  "field": "equations.validity",
+  "state": "still in the concept"
+ },
+ {
+  "sid": "earthquakes#25",
+  "v": "FIX",
+  "field": "misconceptions.correction",
+  "state": "still in the concept"
+ },
+ {
+  "sid": "enzyme-function#4",
+  "v": "SUPPORTED",
+  "field": "foundational.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "eukaryotic-organelles#29",
+  "v": "FIX",
+  "field": "analogy.limits",
+  "state": "still in the concept"
+ },
+ {
+  "sid": "eukaryotic-organelles#31",
+  "v": "FIX",
+  "field": "misconceptions.correction",
+  "state": "still in the concept"
+ },
+ {
+  "sid": "evidence-for-evolution#4",
+  "v": "FIX",
+  "field": "foundational.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "fermentation#40",
+  "v": "FIX",
+  "field": "misconceptions.correction",
+  "state": "still in the concept"
+ },
+ {
+  "sid": "mitosis#14",
+  "v": "SUPPORTED",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "natural-selection#11",
+  "v": "SUPPORTED",
+  "field": "advanced.body",
+  "state": "removed in W7"
+ },
+ {
+  "sid": "tropical-cyclones#23",
+  "v": "FIX",
+  "field": "openQuestions",
+  "state": "still in the concept"
+ },
+ {
+  "sid": "volcanoes#30",
+  "v": "FIX",
+  "field": "analogy.limits",
+  "state": "still in the concept"
+ },
+ {
+  "sid": "volcanoes#32",
+  "v": "FIX",
+  "field": "misconceptions.correction",
+  "state": "still in the concept"
+ },
+ {
+  "sid": "cell-cycle",
+  "v": "SOURCES",
+  "added": [
+   "weber-2014-cell-cycle-phases"
+  ]
+ },
+ {
+  "sid": "cellular-respiration",
+  "v": "SOURCES",
+  "added": [
+   "utmb-nutrition-respiratory-quotient"
+  ]
+ },
+ {
+  "sid": "dna-replication",
+  "v": "SOURCES",
+  "added": [
+   "schwab-2011-dna-fiber"
+  ]
+ },
+ {
+  "sid": "earth-energy-budget",
+  "v": "SOURCES",
+  "added": [
+   "psu-meteo469-simple-climate-models"
+  ]
+ },
+ {
+  "sid": "earthquakes",
+  "v": "SOURCES",
+  "added": [
+   "usgs-faq-ground-open"
+  ]
+ },
+ {
+  "sid": "endosymbiotic-theory",
+  "v": "SOURCES",
+  "added": [
+   "poole-gribaldo-2014-eukaryote-origins"
+  ]
+ },
+ {
+  "sid": "enzyme-function",
+  "v": "SOURCES",
+  "added": [
+   "sis-laundry-enzymes-2019"
+  ]
+ },
+ {
+  "sid": "eukaryotic-organelles",
+  "v": "SOURCES",
+  "added": [
+   "saps-misconceptions-biology"
+  ]
+ },
+ {
+  "sid": "evidence-for-evolution",
+  "v": "SOURCES",
+  "added": [
+   "tepapa-whale-movement"
+  ]
+ },
+ {
+  "sid": "fermentation",
+  "v": "SOURCES",
+  "added": [
+   "ucla-microbescholar-fermentation"
+  ]
+ },
+ {
+  "sid": "genetic-drift",
+  "v": "SOURCES",
+  "added": [
+   "uconn-eeb348-genetic-drift"
+  ]
+ },
+ {
+  "sid": "greenhouse-effect",
+  "v": "SOURCES",
+  "added": [
+   "psu-fraser-bad-greenhouse"
+  ]
+ },
+ {
+  "sid": "jet-stream",
+  "v": "SOURCES",
+  "added": [
+   "nsidc-ask-sea-ice-weather"
+  ]
+ },
+ {
+  "sid": "membrane-diffusion-osmosis",
+  "v": "SOURCES",
+  "added": [
+   "jakubowski-simple-diffusion"
+  ]
+ },
+ {
+  "sid": "mitosis",
+  "v": "SOURCES",
+  "added": [
+   "kimball-bp-cell-cycle"
+  ]
+ },
+ {
+  "sid": "natural-selection",
+  "v": "SOURCES",
+  "added": [
+   "teshima-przeworski-2006-dominance",
+   "undsci-science-multiple-levels"
+  ]
+ },
+ {
+  "sid": "thermal-wind",
+  "v": "SOURCES",
+  "added": [
+   "psu-meteo300-lesson2",
+   "psu-meteo300-lesson10"
+  ]
+ },
+ {
+  "sid": "tropical-cyclones",
+  "v": "SOURCES",
+  "added": [
+   "nasa-hurricanes-changing-climate"
+  ]
+ },
+ {
+  "sid": "volcanoes",
+  "v": "SOURCES",
+  "added": [
+   "uri-volcano-magma-viscosity",
+   "eos-faq-mantle-not-liquid"
+  ]
+ }
+]

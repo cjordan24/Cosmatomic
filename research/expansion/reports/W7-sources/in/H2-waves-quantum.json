@@ -1,0 +1,2493 @@
+[
+ {
+  "slug": "blackbody-radiation",
+  "title": "Black-body (thermal) radiation",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "planck-1914",
+    "title": "The Theory of Heat Radiation",
+    "url": "https://archive.org/details/theoryofheatradi00planrich",
+    "usedFor": [
+     "Kirchhoff’s law: the ratio of emissive to absorbing power is independent of the body; a black body has A = 1 (Pt I ch. II §§44–45, eq. 48, pp. 39–40)",
+     "Stefan–Boltzmann u = aT⁴, K = (ac/4π)T⁴ (Pt II ch. II §63, eqs. 75–76, p. 63)",
+     "Wien’s displacement λ_m T = b and Lummer and Pringsheim’s b = 0.294 cm·degree; E_max ∝ T⁵ (Pt II ch. III §§89–90, eqs. 109–111, p. 86)",
+     "Planck’s law E_λ = (c²h/λ⁵)/(e^{ch/kλT} − 1) (Pt IV ch. IV §156, eq. 276, p. 168)"
+    ]
+   },
+   {
+    "id": "nasa-glossary",
+    "title": "NASA Science Universe Glossary",
+    "url": "https://science.nasa.gov/universe/glossary/",
+    "usedFor": [
+     "Stefan–Boltzmann law and σ"
+    ]
+   },
+   {
+    "id": "fixsen-2009",
+    "title": "The Temperature of the Cosmic Microwave Background",
+    "url": "https://doi.org/10.1088/0004-637X/707/2/916",
+    "usedFor": [
+     "CMB temperature 2.72548 ± 0.00057 K (blackbody example; T₀ of the CMB view)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "blackbody-radiation#1",
+    "field": "summary",
+    "text": "Every object glows with light whose colour and brightness depend on its temperature; hotter means brighter and bluer.",
+    "w6": {
+     "v": "FIX",
+     "why": "'brighter and bluer' and 'every object' not worded on page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#2",
+    "field": "foundational.body",
+    "text": "Everything warmer than absolute zero gives off light (electromagnetic radiation).",
+    "w6": {
+     "v": "FIX",
+     "why": "'warmer than absolute zero' not on page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#3",
+    "field": "foundational.body",
+    "text": "Cool objects such as people glow in infrared, which our eyes cannot see.",
+    "w6": {
+     "v": "DROP",
+     "why": "people glowing in infrared not on page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#4",
+    "field": "foundational.body",
+    "text": "A stove ring heated enough glows red, then orange.",
+    "w6": {
+     "v": "DROP",
+     "why": "stove ring colours not on page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#5",
+    "field": "foundational.body",
+    "text": "A black body is an ideal object that absorbs all light falling on it.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#6",
+    "field": "foundational.body",
+    "text": "It is also the best possible emitter at each temperature.",
+    "w6": {
+     "v": "FIX",
+     "why": "'best possible emitter at each temperature' not on page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#7",
+    "field": "intermediate.body",
+    "text": "Wien’s displacement law: the wavelength of peak emission is inversely proportional to temperature.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#8",
+    "field": "intermediate.body",
+    "text": "Stefan–Boltzmann law: the total power radiated per square metre grows as T⁴.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#9",
+    "field": "intermediate.body",
+    "text": "Kirchhoff’s law: a good absorber at a wavelength is an equally good emitter at that wavelength.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "Kirchhoff law is in Planck book scan; archive page text unreadable"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#10",
+    "field": "advanced.body",
+    "text": "Planck’s law gives the spectral radiance of a black body; it required the assumption that energy is exchanged in quanta hν, the start of quantum physics.",
+    "w6": {
+     "v": "FIX",
+     "why": "'required quanta' and 'start of quantum physics' not on page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#11",
+    "field": "advanced.body",
+    "text": "Validity: real surfaces emit a fraction ε (emissivity) of the black-body value, often wavelength-dependent.",
+    "w6": {
+     "v": "DROP",
+     "why": "emissivity not on any readable page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#12",
+    "field": "advanced.body",
+    "text": "The cosmic microwave background is the most perfect black body measured.",
+    "w6": {
+     "v": "FIX",
+     "why": "'most perfect measured' not on page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#13",
+    "field": "advanced.body",
+    "text": "Measurement: radiometers and spectrometers compare an object’s spectrum with Planck curves; this is how star and planet temperatures are found.",
+    "w6": {
+     "v": "FIX",
+     "why": "radiometer/spectrometer methods not on page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#14",
+    "field": "equations.expr",
+    "text": "Wien’s displacement law: λ_max · T = b",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#15",
+    "field": "equations.variable",
+    "text": "λ_max = wavelength of peak spectral radiance [m]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#16",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#17",
+    "field": "equations.variable",
+    "text": "b = Wien’s displacement constant [m·K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "constant b only in Planck book scan"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#18",
+    "field": "equations.expr",
+    "text": "Stefan–Boltzmann law: j = σ · T⁴",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#19",
+    "field": "equations.validity",
+    "text": "Ideal black body; multiply by emissivity ε for real surfaces.",
+    "w6": {
+     "v": "DROP",
+     "why": "emissivity not on any readable page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#20",
+    "field": "equations.variable",
+    "text": "j = power radiated per unit area [W/m²]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#21",
+    "field": "equations.variable",
+    "text": "σ = Stefan–Boltzmann constant [W m⁻² K⁻⁴]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#22",
+    "field": "misconceptions.claim",
+    "text": "Black bodies look black.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#23",
+    "field": "misconceptions.correction",
+    "text": "Only when cold.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "blackbody-radiation#24",
+    "field": "misconceptions.correction",
+    "text": "A hot black body glows; the Sun is close to a black body.",
+    "w6": {
+     "v": "DROP",
+     "why": "Sun as blackbody not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "wave-speed-frequency-wavelength",
+  "title": "Waves: speed, frequency and wavelength",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-wave-relation",
+    "title": "Wave Equation, Wave Packet Solution",
+    "url": "https://hyperphysics.gsu.edu/hbase/Waves/wavsol.html",
+    "usedFor": [
+     "v = fλ; T = 1/f; k = 2π/λ; ω = 2πf; wave velocity set by the medium"
+    ]
+   },
+   {
+    "id": "rayleigh-1894-vol1",
+    "title": "The Theory of Sound, Volume I",
+    "url": "https://archive.org/details/in.ernet.dli.2015.162701",
+    "usedFor": [
+     "string wave speed: T₁/ρ = a² with ρ the linear density and T₁ the tension (§§122–123, eq. 1, checked on the page image); the ideal string (§118)",
+     "sound needs a medium: “A bell rung in vacuo … remains inaudible” (§2)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "wave-speed-frequency-wavelength#1",
+    "field": "summary",
+    "text": "A wave carries energy without carrying matter along; its speed equals frequency × wavelength.",
+    "w6": {
+     "v": "FIX",
+     "why": "energy-not-matter claim not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#2",
+    "field": "foundational.body",
+    "text": "A wave is a travelling disturbance that carries energy from place to place without carrying the material with it.",
+    "w6": {
+     "v": "DROP",
+     "why": "definition of wave not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#3",
+    "field": "foundational.body",
+    "text": "Drop a stone in a pond: the ripples spread out, but a floating leaf only bobs up and down.",
+    "w6": {
+     "v": "DROP",
+     "why": "pond example not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#4",
+    "field": "foundational.body",
+    "text": "Wavelength is the distance from one crest to the next.",
+    "w6": {
+     "v": "DROP",
+     "why": "wavelength definition not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#5",
+    "field": "foundational.body",
+    "text": "Frequency is how many crests pass each second (hertz).",
+    "w6": {
+     "v": "DROP",
+     "why": "frequency definition not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#6",
+    "field": "foundational.body",
+    "text": "Multiply them and you get the wave’s speed.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#7",
+    "field": "intermediate.body",
+    "text": "Transverse waves (light, waves on a string) vibrate across the direction of travel; longitudinal waves (sound in air) vibrate along it.",
+    "w6": {
+     "v": "DROP",
+     "why": "transverse/longitudinal not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#8",
+    "field": "intermediate.body",
+    "text": "The speed is set by the medium.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#9",
+    "field": "intermediate.body",
+    "text": "When a wave enters a new medium its frequency stays the same and its wavelength changes.",
+    "w6": {
+     "v": "DROP",
+     "why": "new medium not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#10",
+    "field": "intermediate.body",
+    "text": "Amplitude (the size of the vibration) sets the energy carried, not the speed.",
+    "w6": {
+     "v": "FIX",
+     "why": "energy carried by amplitude not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#11",
+    "field": "intermediate.body",
+    "text": "Waves add where they overlap (superposition), producing interference, standing waves and beats.",
+    "w6": {
+     "v": "DROP",
+     "why": "superposition not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#12",
+    "field": "advanced.body",
+    "text": "A sinusoidal travelling wave is y(x,t) = A sin(kx − ωt) with k = 2π/λ and ω = 2πf, so v = ω/k = fλ.",
+    "w6": {
+     "v": "FIX",
+     "why": "y = A sin(kx - wt) form not in text"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#13",
+    "field": "advanced.body",
+    "text": "It solves the wave equation ∂²y/∂t² = v² ∂²y/∂x².",
+    "w6": {
+     "v": "FIX",
+     "why": "wave equation itself not in text"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#14",
+    "field": "advanced.body",
+    "text": "For a string, v = √(T/μ) (tension over linear density).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "string speed formula only in Rayleigh scan or formula image"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#15",
+    "field": "advanced.body",
+    "text": "In dispersive media v depends on frequency, and the group velocity (speed of energy) differs from the phase velocity.",
+    "w6": {
+     "v": "DROP",
+     "why": "dispersion not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#16",
+    "field": "analogy.text",
+    "text": "A stadium “Mexican wave”: the wave goes round the stadium, but each person only stands up and sits down.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#17",
+    "field": "analogy.limits",
+    "text": "People react to neighbours by choice and delay; physical waves follow from forces in the medium and obey superposition.",
+    "w6": {
+     "v": "DROP",
+     "why": "analogy limits not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#18",
+    "field": "equations.expr",
+    "text": "Wave relation: v = f · λ",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#19",
+    "field": "equations.variable",
+    "text": "v = wave (phase) speed [m/s]",
+    "w6": {
+     "v": "FIX",
+     "why": "'phase' wording not applied to v in parameter list"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#20",
+    "field": "equations.variable",
+    "text": "f = frequency [Hz]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#21",
+    "field": "equations.variable",
+    "text": "λ = wavelength [m]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#22",
+    "field": "equations.expr",
+    "text": "Related quantities: T = 1/f, k = 2π/λ, ω = 2πf",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#23",
+    "field": "equations.variable",
+    "text": "T = period [s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#24",
+    "field": "equations.variable",
+    "text": "k = wave number [rad/m]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#25",
+    "field": "equations.variable",
+    "text": "ω = angular frequency [rad/s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#26",
+    "field": "equations.expr",
+    "text": "Waves on a string: v = √(T_s / μ)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "formula only in Rayleigh scan or formula image"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#27",
+    "field": "equations.validity",
+    "text": "Ideal flexible string, small amplitudes.",
+    "w6": {
+     "v": "FIX",
+     "why": "small amplitudes not on page"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#28",
+    "field": "equations.variable",
+    "text": "T_s = string tension [N]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "variable definitions only in scan"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#29",
+    "field": "equations.variable",
+    "text": "μ = mass per unit length [kg/m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "variable definitions only in scan"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#30",
+    "field": "misconceptions.claim",
+    "text": "Higher-frequency sound travels faster.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "wave-speed-frequency-wavelength#31",
+    "field": "misconceptions.correction",
+    "text": "In air all audible frequencies travel at essentially the same speed; higher frequency means shorter wavelength.",
+    "w6": {
+     "v": "DROP",
+     "why": "sound speed vs frequency in air not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "refraction-and-snells-law",
+  "title": "Refraction and Snell’s law",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-refraction",
+    "title": "Refraction of Light",
+    "url": "https://hyperphysics.gsu.edu/hbase/geoopt/refr.html",
+    "usedFor": [
+     "refraction is bending of a wave entering a medium where its speed differs; n = c/v; sample indices 1.000 (vacuum), 4/3 (water), 2.417 (diamond); Snell’s law relates the indices and the angles from the normal"
+    ]
+   },
+   {
+    "id": "southall-1910",
+    "title": "The Principles and Methods of Geometrical Optics",
+    "url": "https://archive.org/details/principlesmethod00soutuoft",
+    "usedFor": [
+     "prism deviation ε = α₁ − α′₂ − β (ch. IV §70, eq. 25, p. 80) and minimum deviation n = sin((β + ε₀)/2)/sin(β/2) (§71, eq. 27, p. 83)"
+    ]
+   },
+   {
+    "id": "huygens-1912",
+    "title": "Treatise on Light",
+    "url": "https://archive.org/details/treatiseonlight031310mbp",
+    "usedFor": [
+     "Huygens’ principle: “around each particle there is made a wave of which that particle is the centre” (ch. I, p. 19)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "refraction-and-snells-law#1",
+    "field": "summary",
+    "text": "Light bends when it crosses into a material where it travels at a different speed; Snell’s law gives the angle.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#2",
+    "field": "foundational.body",
+    "text": "Refraction is the bending of light as it passes from one material into another, because light travels at different speeds in them.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#3",
+    "field": "foundational.body",
+    "text": "A straw in a glass of water looks broken at the surface for this reason.",
+    "w6": {
+     "v": "DROP",
+     "why": "straw example not on page"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#4",
+    "field": "foundational.body",
+    "text": "Light slows down in water and glass.",
+    "w6": {
+     "v": "FIX",
+     "why": "'slows down' not stated; inferred from index values"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#5",
+    "field": "foundational.body",
+    "text": "Going from air into water it bends toward the normal (an imaginary line at right angles to the surface).",
+    "w6": {
+     "v": "FIX",
+     "why": "air-to-water example not on page"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#6",
+    "field": "intermediate.body",
+    "text": "The refractive index n of a material is the speed of light in vacuum divided by its speed in the material: n = c/v.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#7",
+    "field": "intermediate.body",
+    "text": "Sample values: vacuum 1.000, water 4/3, diamond 2.417.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#8",
+    "field": "intermediate.body",
+    "text": "Entering a higher-index material, the refracted angle is smaller than the incident angle.",
+    "w6": {
+     "v": "FIX",
+     "why": "page states fast-to-slow bending toward the normal"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#9",
+    "field": "intermediate.body",
+    "text": "Leaving a dense material at a steep enough angle, light cannot get out at all — total internal reflection, used in optical fibres.",
+    "w6": {
+     "v": "FIX",
+     "why": "optical fibres not on page"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#10",
+    "field": "intermediate.body",
+    "text": "Because n depends slightly on wavelength (dispersion), prisms split white light into colours.",
+    "w6": {
+     "v": "FIX",
+     "why": "prisms splitting white light not on page"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#11",
+    "field": "advanced.body",
+    "text": "Snell’s law n₁ sin θ₁ = n₂ sin θ₂ follows from Fermat’s principle of least time or from the boundary conditions on electromagnetic fields.",
+    "w6": {
+     "v": "FIX",
+     "why": "'least time' and 'boundary conditions' not worded on page"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#12",
+    "field": "advanced.body",
+    "text": "The critical angle is θ_c = arcsin(n₂/n₁) for n₁ > n₂.",
+    "w6": {
+     "v": "FIX",
+     "why": "arcsin formula not in text"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#13",
+    "field": "advanced.body",
+    "text": "Validity: geometric optics applies when features are much larger than the wavelength; otherwise diffraction must be included.",
+    "w6": {
+     "v": "DROP",
+     "why": "geometric optics validity not on page"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#14",
+    "field": "advanced.body",
+    "text": "Indices are measured with refractometers or minimum-deviation prisms.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "minimum-deviation prism method only in book scan"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#15",
+    "field": "equations.expr",
+    "text": "Refractive index: n = c / v",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#16",
+    "field": "equations.variable",
+    "text": "n = refractive index [1]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#17",
+    "field": "equations.variable",
+    "text": "c = speed of light in vacuum, 299 792 458 m/s (exact) [m/s]",
+    "w6": {
+     "v": "FIX",
+     "why": "299 792 458 m/s not on page"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#18",
+    "field": "equations.variable",
+    "text": "v = speed of light in the medium [m/s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#19",
+    "field": "equations.expr",
+    "text": "Snell’s law: n₁ · sin θ₁ = n₂ · sin θ₂",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "formula is an image; page text lacks it"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#20",
+    "field": "equations.validity",
+    "text": "Smooth, isotropic interfaces; geometric-optics scale.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#21",
+    "field": "equations.variable",
+    "text": "n₁, n₂ = indices of the first and second media [1]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#22",
+    "field": "equations.variable",
+    "text": "θ₁, θ₂ = angles from the normal, incident and refracted [rad]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#23",
+    "field": "misconceptions.claim",
+    "text": "Light bends because it hits the surface at an angle and “slips”.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "refraction-and-snells-law#24",
+    "field": "misconceptions.correction",
+    "text": "Bending follows from the change of speed; at normal incidence the light slows but does not bend.",
+    "w6": {
+     "v": "DROP",
+     "why": "normal incidence not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "electromagnetic-spectrum",
+  "title": "The electromagnetic spectrum",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "nasa-tour-ems",
+    "title": "Tour of the Electromagnetic Spectrum",
+    "url": "https://science.nasa.gov/ems/",
+    "usedFor": [
+     "encyclopedia entries (verbatim excerpts) for the electromagnetic spectrum, radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electromagnetic-spectrum#1",
+    "field": "summary",
+    "text": "Radio, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays are all the same kind of wave at different wavelengths.",
+    "w6": {
+     "v": "FIX",
+     "why": "'same kind of wave at different wavelengths' not worded on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#2",
+    "field": "foundational.body",
+    "text": "Light is one member of a family of electromagnetic waves — waves of electric and magnetic fields that can travel through empty space.",
+    "w6": {
+     "v": "FIX",
+     "why": "'travel through empty space' and 'light is one member' not on page; page says all EM radiation is light"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#3",
+    "field": "foundational.body",
+    "text": "The family runs from long radio waves through microwaves, infrared, visible light and ultraviolet to X-rays and gamma rays.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#4",
+    "field": "foundational.body",
+    "text": "They differ only in wavelength.",
+    "w6": {
+     "v": "FIX",
+     "why": "'differ only in wavelength' not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#5",
+    "field": "foundational.body",
+    "text": "Your phone uses radio waves, a microwave oven uses microwaves, and a hospital uses X-rays, but all travel at the speed of light.",
+    "w6": {
+     "v": "FIX",
+     "why": "phone, oven, hospital X-ray and equal speed not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#6",
+    "field": "intermediate.body",
+    "text": "Shorter wavelength means higher frequency and more energy per photon.",
+    "w6": {
+     "v": "FIX",
+     "why": "frequency and per-photon wording not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#7",
+    "field": "intermediate.body",
+    "text": "That is why ultraviolet can damage skin cells and X-rays can pass through soft tissue, while radio waves carry too little energy per photon to break chemical bonds.",
+    "w6": {
+     "v": "FIX",
+     "why": "skin damage, soft tissue, chemical bonds not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#8",
+    "field": "intermediate.body",
+    "text": "Earth’s atmosphere blocks much of the spectrum, which is why X-ray and much infrared astronomy is done from space.",
+    "w6": {
+     "v": "FIX",
+     "why": "infrared astronomy and causal link not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#9",
+    "field": "advanced.body",
+    "text": "In vacuum all electromagnetic waves travel at c = 299 792 458 m/s (exact by definition of the metre).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "c value not on NIST landing page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#10",
+    "field": "advanced.body",
+    "text": "Each photon carries E = hf.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "E = hf not on NIST landing page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#11",
+    "field": "advanced.body",
+    "text": "Band boundaries (e.g. where ultraviolet ends and X-rays begin) are conventions set by standards bodies rather than physical edges.",
+    "w6": {
+     "v": "DROP",
+     "why": "band boundaries as conventions not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#12",
+    "field": "equations.expr",
+    "text": "Waves in vacuum: c = f · λ",
+    "w6": {
+     "v": "DROP",
+     "why": "c = f lambda not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#13",
+    "field": "equations.variable",
+    "text": "c = speed of light in vacuum [m/s]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "c value not on NIST landing page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#14",
+    "field": "equations.variable",
+    "text": "f = frequency [Hz]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#15",
+    "field": "equations.variable",
+    "text": "λ = wavelength [m]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#16",
+    "field": "equations.expr",
+    "text": "Photon energy: E = h · f",
+    "w6": {
+     "v": "DROP",
+     "why": "E = hf not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#17",
+    "field": "equations.variable",
+    "text": "E = energy of one photon [J]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#18",
+    "field": "equations.variable",
+    "text": "h = Planck constant, 6.626 070 15 × 10⁻³⁴ J·s (exact) [J·s]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "h value not on NIST landing page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#19",
+    "field": "misconceptions.claim",
+    "text": "Radio waves and light are different things.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#20",
+    "field": "misconceptions.correction",
+    "text": "They are the same phenomenon at different wavelengths.",
+    "w6": {
+     "v": "FIX",
+     "why": "'same phenomenon at different wavelengths' not worded on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#21",
+    "field": "misconceptions.claim",
+    "text": "All “radiation” is radioactive and dangerous.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#22",
+    "field": "misconceptions.correction",
+    "text": "Radiation just means energy travelling outward.",
+    "w6": {
+     "v": "DROP",
+     "why": "meaning of radiation not on page"
+    }
+   },
+   {
+    "sid": "electromagnetic-spectrum#23",
+    "field": "misconceptions.correction",
+    "text": "Only short-wavelength (ionising) radiation can knock electrons off atoms.",
+    "w6": {
+     "v": "DROP",
+     "why": "ionising radiation not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "photoelectric-effect",
+  "title": "Photons and the photoelectric effect",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-photoelectric",
+    "title": "Photoelectric Effect",
+    "url": "https://hyperphysics.gsu.edu/hbase/mod2.html",
+    "usedFor": [
+     "the photoelectric work function is the minimum energy to eject an electron from a surface; the photon quantum is h times the frequency; maximum electron kinetic energy measured by the stopping voltage"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "photoelectric-effect#1",
+    "field": "summary",
+    "text": "Light delivers energy in packets (photons) of size h·f; only photons above a threshold frequency can knock electrons out of a metal.",
+    "w6": {
+     "v": "FIX",
+     "why": "threshold-frequency statement not worded on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#2",
+    "field": "foundational.body",
+    "text": "Shine light on a metal and electrons can be knocked out.",
+    "w6": {
+     "v": "FIX",
+     "why": "general 'shine light' wording not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#3",
+    "field": "foundational.body",
+    "text": "Surprisingly, dim blue or ultraviolet light can do it while bright red light cannot.",
+    "w6": {
+     "v": "DROP",
+     "why": "dim blue vs bright red not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#4",
+    "field": "foundational.body",
+    "text": "The explanation is that light arrives in tiny packets of energy called photons.",
+    "w6": {
+     "v": "FIX",
+     "why": "'photons' wording not on this page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#5",
+    "field": "foundational.body",
+    "text": "Each electron absorbs one photon, and a red photon simply does not carry enough energy.",
+    "w6": {
+     "v": "DROP",
+     "why": "one photon per electron not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#6",
+    "field": "foundational.body",
+    "text": "Solar panels and camera sensors rely on light being absorbed photon by photon.",
+    "w6": {
+     "v": "DROP",
+     "why": "solar panels and sensors not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#7",
+    "field": "intermediate.body",
+    "text": "The photon energy is E = hf, so it depends on frequency, not brightness.",
+    "w6": {
+     "v": "FIX",
+     "why": "brightness comparison not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#8",
+    "field": "intermediate.body",
+    "text": "Brighter light means more photons, which ejects more electrons — but each with the same maximum energy.",
+    "w6": {
+     "v": "DROP",
+     "why": "brightness and electron count not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#9",
+    "field": "intermediate.body",
+    "text": "The minimum energy needed to free an electron from the surface is the work function φ.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#10",
+    "field": "intermediate.body",
+    "text": "Below the threshold frequency f₀ = φ/h, no electrons are emitted however bright the light.",
+    "w6": {
+     "v": "FIX",
+     "why": "general threshold formula and 'no electrons however bright' not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#11",
+    "field": "advanced.body",
+    "text": "K_max = hf − φ.",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#12",
+    "field": "advanced.body",
+    "text": "K_max is measured with the stopping voltage V_s, where eV_s = K_max; plotting V_s against f gives a straight line of slope h/e.",
+    "w6": {
+     "v": "FIX",
+     "why": "straight-line plot of slope h/e not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#13",
+    "field": "advanced.body",
+    "text": "Light shows wave behaviour (interference) and particle behaviour (photon counting); quantum mechanics describes both with one theory.",
+    "w6": {
+     "v": "DROP",
+     "why": "wave/particle statement not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#14",
+    "field": "advanced.body",
+    "text": "Validity: this simple model ignores multi-photon absorption at very high intensities.",
+    "w6": {
+     "v": "DROP",
+     "why": "multi-photon not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#15",
+    "field": "equations.expr",
+    "text": "Einstein’s photoelectric equation: K_max = h·f − φ",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#16",
+    "field": "equations.validity",
+    "text": "One photon per electron (ordinary intensities).",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#17",
+    "field": "equations.variable",
+    "text": "K_max = maximum kinetic energy of emitted electrons [J]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#18",
+    "field": "equations.variable",
+    "text": "h = Planck constant [J·s]",
+    "w6": {
+     "v": "DROP",
+     "why": "h not defined on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#19",
+    "field": "equations.variable",
+    "text": "f = light frequency [Hz]",
+    "w6": {
+     "v": "DROP",
+     "why": "f not defined on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#20",
+    "field": "equations.variable",
+    "text": "φ = work function of the surface [J]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#21",
+    "field": "equations.expr",
+    "text": "Stopping voltage: e · V_s = K_max",
+    "w6": {
+     "v": "DROP",
+     "why": "equation not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#22",
+    "field": "equations.variable",
+    "text": "e = elementary charge [C]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#23",
+    "field": "equations.variable",
+    "text": "V_s = stopping voltage [V]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#24",
+    "field": "misconceptions.claim",
+    "text": "Brighter light gives the electrons more energy.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "photoelectric-effect#25",
+    "field": "misconceptions.correction",
+    "text": "Brightness changes the number of electrons; frequency sets their maximum energy.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "heisenberg-uncertainty-principle",
+  "title": "Heisenberg uncertainty principle",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-uncertainty",
+    "title": "Uncertainty Principle",
+    "url": "https://hyperphysics.gsu.edu/hbase/uncer.html",
+    "usedFor": [
+     "position and momentum cannot be simultaneously measured with arbitrarily high precision; similar limit for energy and time; the limit comes from the wave nature of the quantum description, not instrument quality"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "heisenberg-uncertainty-principle#1",
+    "field": "summary",
+    "text": "A particle’s position and momentum cannot both be known with unlimited precision — a property of nature, not of instruments.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#2",
+    "field": "foundational.body",
+    "text": "In the quantum world — the world of atoms and electrons — you cannot know exactly where a particle is and exactly how fast it is moving at the same time.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#3",
+    "field": "foundational.body",
+    "text": "The more precisely one is fixed, the fuzzier the other becomes.",
+    "w6": {
+     "v": "DROP",
+     "why": "more precise/fuzzier trade-off not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#4",
+    "field": "foundational.body",
+    "text": "This is not about clumsy measuring tools.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#5",
+    "field": "foundational.body",
+    "text": "It comes from particles behaving like waves: a wave squeezed into a small space must be made of many wavelengths, so its momentum is spread out.",
+    "w6": {
+     "v": "FIX",
+     "why": "'many wavelengths' and momentum spread not stated"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#6",
+    "field": "intermediate.body",
+    "text": "Momentum is mass times velocity.",
+    "w6": {
+     "v": "DROP",
+     "why": "momentum definition not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#7",
+    "field": "intermediate.body",
+    "text": "For an electron confined inside an atom, the uncertainty in momentum is large, which is why electrons cannot sit still at the nucleus and atoms have a size.",
+    "w6": {
+     "v": "FIX",
+     "why": "'electrons cannot sit still' not stated"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#8",
+    "field": "intermediate.body",
+    "text": "A similar relation links energy and time: short-lived states have a spread of energies, which broadens spectral lines.",
+    "w6": {
+     "v": "FIX",
+     "why": "line broadening not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#9",
+    "field": "advanced.body",
+    "text": "Δx·Δp ≥ ħ/2, where Δ denotes the standard deviation of repeated measurements on identically prepared systems.",
+    "w6": {
+     "v": "FIX",
+     "why": "hbar/2 and standard-deviation reading not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#10",
+    "field": "advanced.body",
+    "text": "It follows from the non-commutation [x, p] = iħ.",
+    "w6": {
+     "v": "DROP",
+     "why": "commutator not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#11",
+    "field": "advanced.body",
+    "text": "Validity: exact within quantum mechanics.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#12",
+    "field": "advanced.body",
+    "text": "The energy–time relation is of a different character, because time is not an operator; it is usually stated for lifetimes and line widths.",
+    "w6": {
+     "v": "DROP",
+     "why": "operator remark not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#13",
+    "field": "equations.expr",
+    "text": "Position–momentum uncertainty: Δx · Δp ≥ ħ / 2",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "formula is an image; page text lacks the hbar/2 value"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#14",
+    "field": "equations.variable",
+    "text": "Δx = standard deviation of position [m]",
+    "w6": {
+     "v": "FIX",
+     "why": "'standard deviation' not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#15",
+    "field": "equations.variable",
+    "text": "Δp = standard deviation of momentum [kg·m/s]",
+    "w6": {
+     "v": "FIX",
+     "why": "'standard deviation' not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#16",
+    "field": "equations.variable",
+    "text": "ħ = reduced Planck constant h/2π [J·s]",
+    "w6": {
+     "v": "DROP",
+     "why": "hbar definition not on page"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#17",
+    "field": "misconceptions.claim",
+    "text": "The uncertainty comes from the measurement disturbing the particle.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#18",
+    "field": "misconceptions.correction",
+    "text": "Disturbance happens, but the principle is more basic: a quantum state does not have sharp values of both quantities at once.",
+    "w6": {
+     "v": "FIX",
+     "why": "'disturbance happens' not stated"
+    }
+   },
+   {
+    "sid": "heisenberg-uncertainty-principle#19",
+    "field": "openQuestions",
+    "text": "How to interpret the quantum state (what “really” happens in a measurement) remains debated; the predictions themselves are not in dispute.",
+    "w6": {
+     "v": "DROP",
+     "why": "interpretation debate not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "particle-in-a-box",
+  "title": "Quantised energy: the particle in a box",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "mott-1930",
+    "title": "An Outline of Wave Mechanics",
+    "url": "https://archive.org/details/outlineofwavemec0000nfmo",
+    "usedFor": [
+     "the electron in a box: νₙ = hn²/8ml² (eq. 4) and energy hν; his 1-cm example"
+    ]
+   },
+   {
+    "id": "schrodinger-1928",
+    "title": "Collected Papers on Wave Mechanics",
+    "url": "https://archive.org/details/in.ernet.dli.2015.220691",
+    "usedFor": [
+     "the wave equation (18″); the oscillator levels Eₙ = ((2n + 1)/2)hν₀, (25′)"
+    ]
+   },
+   {
+    "id": "debroglie-1930",
+    "title": "An Introduction to the Study of Wave Mechanics",
+    "url": "https://archive.org/details/introductiontoth032904mbp",
+    "usedFor": [
+     "electron wavelength λ = h/√(2meP(1 + eP/2mc²)), eq. (24), and its approximation (25)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "particle-in-a-box#1",
+    "field": "summary",
+    "text": "A particle trapped in a small space can only have certain energies, because its matter wave must fit the space.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#2",
+    "field": "foundational.body",
+    "text": "In quantum physics, particles such as electrons behave like waves.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#3",
+    "field": "foundational.body",
+    "text": "Trap one in a tiny box and its wave must fit neatly between the walls, like a guitar string that can only vibrate at certain notes.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#4",
+    "field": "foundational.body",
+    "text": "So the trapped particle can only have certain energies — its energy is quantised (comes in steps).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#5",
+    "field": "foundational.body",
+    "text": "This is why atoms give out light of particular colours.",
+    "w6": {
+     "v": "DROP",
+     "why": "atomic line colours not on any readable page"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#6",
+    "field": "intermediate.body",
+    "text": "Allowed waves have a whole number n of half-wavelengths across the box.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#7",
+    "field": "intermediate.body",
+    "text": "Shorter wavelengths mean higher momentum (de Broglie: λ = h/p), so energy rises as n².",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#8",
+    "field": "intermediate.body",
+    "text": "The lowest energy is not zero: a confined particle always jiggles (zero-point energy).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#9",
+    "field": "intermediate.body",
+    "text": "Smaller boxes give bigger gaps between levels — used in quantum-dot displays, where dot size sets the colour.",
+    "w6": {
+     "v": "DROP",
+     "why": "quantum dots not on any readable page"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#10",
+    "field": "advanced.body",
+    "text": "Solving the time-independent Schrödinger equation with ψ = 0 at the walls gives Eₙ = n²h²/(8mL²), n = 1, 2, 3 … with ψₙ = √(2/L) sin(nπx/L).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#11",
+    "field": "advanced.body",
+    "text": "Validity: idealised infinitely high walls; real (finite) wells have a finite number of bound states and waves that leak into the walls (see tunnelling).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#12",
+    "field": "analogy.text",
+    "text": "A guitar string fixed at both ends can only play its fundamental note and the harmonics.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#13",
+    "field": "analogy.limits",
+    "text": "The string’s wave is a physical displacement; the quantum wavefunction is a probability amplitude, and its square gives where the particle is likely to be found.",
+    "w6": {
+     "v": "DROP",
+     "why": "probability amplitude comparison not on any readable page"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#14",
+    "field": "equations.expr",
+    "text": "Infinite square well levels: Eₙ = n² · h² / (8 m L²)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#15",
+    "field": "equations.validity",
+    "text": "Infinitely high walls, one dimension, non-relativistic.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#16",
+    "field": "equations.variable",
+    "text": "Eₙ = energy of level n [J]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#17",
+    "field": "equations.variable",
+    "text": "n = quantum number 1, 2, 3 … [1]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#18",
+    "field": "equations.variable",
+    "text": "h = Planck constant [J·s]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#19",
+    "field": "equations.variable",
+    "text": "m = particle mass [kg]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#20",
+    "field": "equations.variable",
+    "text": "L = box width [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#21",
+    "field": "equations.expr",
+    "text": "de Broglie wavelength: λ = h / p",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#22",
+    "field": "equations.variable",
+    "text": "p = momentum [kg·m/s]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#23",
+    "field": "misconceptions.claim",
+    "text": "The particle bounces back and forth inside the box like a ball.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "particle-in-a-box#24",
+    "field": "misconceptions.correction",
+    "text": "In a stationary state the probability distribution does not move; the particle has no definite path.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book scan is readable; no text"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "quantum-tunnelling",
+  "title": "Quantum tunnelling",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "condon-morse-1929",
+    "title": "Quantum Mechanics",
+    "url": "https://archive.org/details/quantummechanics00cond",
+    "usedFor": [
+     "the one-dimensional equation and the rectangular barrier, eqs. (68.1)–(68.5); a sign misprint in (68.5)"
+    ]
+   },
+   {
+    "id": "gurney-condon-1928",
+    "title": "Wave mechanics and radioactive disintegration",
+    "url": "https://archive.org/details/sim_nature-uk_1928-09-22_122_3073",
+    "usedFor": [
+     "tunnelling explained as a ball slipping through a mountain; alpha decay periods from a fraction of a second to 10⁹ years"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "quantum-tunnelling#1",
+    "field": "summary",
+    "text": "A quantum particle can pass through an energy barrier it classically could not climb, with a probability that drops steeply with barrier width.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#2",
+    "field": "foundational.body",
+    "text": "A ball rolled at a hill too high for it always rolls back.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "classical contrast / pedagogical illustration"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#3",
+    "field": "foundational.body",
+    "text": "A quantum particle, such as an electron, sometimes appears on the other side instead — it “tunnels” through.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#4",
+    "field": "foundational.body",
+    "text": "This is not common sense, but it is real and useful: it explains how some radioactive nuclei emit alpha particles, and it is how scanning tunnelling microscopes see individual atoms.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#5",
+    "field": "intermediate.body",
+    "text": "Because the particle is described by a wave, the wave does not stop dead at a barrier; it decays inside it.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#6",
+    "field": "intermediate.body",
+    "text": "If the barrier is thin enough, a little of the wave survives on the far side, giving a chance of passing through.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#7",
+    "field": "intermediate.body",
+    "text": "The chance falls roughly exponentially with barrier width and with the square root of how far the barrier exceeds the particle’s energy.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#8",
+    "field": "advanced.body",
+    "text": "For a rectangular barrier of height V₀ > E and width a, inside the barrier ψ ∝ e^(−κx) with κ = √(2m(V₀ − E))/ħ; for κa ≫ 1 the transmission T ≈ 16(E/V₀)(1 − E/V₀)e^(−2κa).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#9",
+    "field": "advanced.body",
+    "text": "Gurney and Condon (1928) explained alpha decay as tunnelling, accounting for half-lives that range over many orders of magnitude.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#10",
+    "field": "analogy.text",
+    "text": "Gurney and Condon compared it to a ball slipping through a mountain rather than over it.",
+    "w6": {
+     "v": "DROP",
+     "why": "attribution of the analogy to Gurney and Condon not on any readable page"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#11",
+    "field": "analogy.limits",
+    "text": "Nothing digs a hole; the particle is never “caught” inside the barrier with negative kinetic energy in any measurable way.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on any readable page"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#12",
+    "field": "equations.expr",
+    "text": "Thick rectangular barrier: T ≈ 16 (E/V₀)(1 − E/V₀) · e^(−2κa),  κ = √(2m(V₀ − E)) / ħ",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#13",
+    "field": "equations.validity",
+    "text": "One dimension, E < V₀, κa ≫ 1.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#14",
+    "field": "equations.variable",
+    "text": "T = transmission probability [1]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#15",
+    "field": "equations.variable",
+    "text": "E = particle energy [J]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#16",
+    "field": "equations.variable",
+    "text": "V₀ = barrier height [J]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#17",
+    "field": "equations.variable",
+    "text": "a = barrier width [m]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#18",
+    "field": "equations.variable",
+    "text": "m = particle mass [kg]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#19",
+    "field": "equations.variable",
+    "text": "ħ = reduced Planck constant [J·s]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#20",
+    "field": "misconceptions.claim",
+    "text": "Tunnelling lets particles gain energy for free.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#21",
+    "field": "misconceptions.correction",
+    "text": "Energy is conserved; the particle leaves the barrier with the same energy it came in with.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   },
+   {
+    "sid": "quantum-tunnelling#22",
+    "field": "history (cites gurney-condon-1928)",
+    "text": "Gurney and Condon proposed in 1928 that alpha decay happens by tunnelling.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a catalogue record of the book or journal issue is readable; no text"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "radioactive-decay-and-half-life",
+  "title": "Radioactive decay and half-life",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-half-life",
+    "title": "Radioactive Half-Life",
+    "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/halfli2.html",
+    "usedFor": [
+     "radioactive decay is a statistical process; the decay of any given nucleus is completely unpredictable; random decays lead to exponential decay; half-life = 0.693 × mean lifetime; mean lifetime = 1/λ"
+    ]
+   },
+   {
+    "id": "nubase2020",
+    "title": "NUBASE2020",
+    "url": "https://www-nds.iaea.org/amdc/",
+    "usedFor": [
+     "nuclide masses, half-lives, decay modes"
+    ]
+   },
+   {
+    "id": "doe-std-1128",
+    "title": "DOE-STD-1128-2008",
+    "url": "https://www.energy.gov/sites/default/files/2026-05/DOE-STD-1128-2008.pdf",
+    "usedFor": [
+     "Pu-238 half-life 87.7 years; decay heat 0.567 W/g"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "radioactive-decay-and-half-life#1",
+    "field": "summary",
+    "text": "Unstable nuclei decay at random; for a large sample half of them decay in each half-life, giving exponential decay.",
+    "w6": {
+     "v": "FIX",
+     "why": "'half decay each half-life' not stated as such"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#2",
+    "field": "foundational.body",
+    "text": "Some atoms have unstable nuclei (cores).",
+    "w6": {
+     "v": "FIX",
+     "why": "'unstable nuclei (cores)' wording not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#3",
+    "field": "foundational.body",
+    "text": "Sooner or later each one changes into a different nucleus, giving out radiation.",
+    "w6": {
+     "v": "DROP",
+     "why": "daughter nucleus and radiation not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#4",
+    "field": "foundational.body",
+    "text": "When any single nucleus will decay is completely unpredictable.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#5",
+    "field": "foundational.body",
+    "text": "With huge numbers of nuclei, though, a fixed fraction decays in each interval.",
+    "w6": {
+     "v": "FIX",
+     "why": "'fixed fraction' stated as proportionality"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#6",
+    "field": "foundational.body",
+    "text": "The half-life is the time for half of them to decay.",
+    "w6": {
+     "v": "DROP",
+     "why": "half-life definition as time for half not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#7",
+    "field": "foundational.body",
+    "text": "It is like popcorn: you cannot say which kernel pops next, but you can say how fast the bag pops overall.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#8",
+    "field": "intermediate.body",
+    "text": "Each nucleus has the same chance per second of decaying (the decay constant λ), regardless of its age.",
+    "w6": {
+     "v": "FIX",
+     "why": "'same chance regardless of age' not stated"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#9",
+    "field": "intermediate.body",
+    "text": "That is why the number remaining falls exponentially: after one half-life ½ remain, after two ¼, after three ⅛.",
+    "w6": {
+     "v": "FIX",
+     "why": "fractions 1/2, 1/4, 1/8 not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#10",
+    "field": "intermediate.body",
+    "text": "Main decay types: alpha (a helium-4 nucleus), beta (an electron or positron) and gamma (a high-energy photon, often following alpha or beta).",
+    "w6": {
+     "v": "DROP",
+     "why": "decay types not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#11",
+    "field": "intermediate.body",
+    "text": "For example, plutonium-238, used to power deep-space probes, has a half-life of 87.7 years.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "DOE PDF not extractable; Pu-238 half-life only there"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#12",
+    "field": "advanced.body",
+    "text": "N(t) = N₀e^(−λt); mean lifetime τ = 1/λ; half-life t½ = ln 2/λ ≈ 0.693τ.",
+    "w6": {
+     "v": "FIX",
+     "why": "N(t) formula is an image"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#13",
+    "field": "advanced.body",
+    "text": "Activity A = λN (becquerels).",
+    "w6": {
+     "v": "FIX",
+     "why": "A = lambda N and becquerels not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#14",
+    "field": "advanced.body",
+    "text": "For small samples the number decaying in a fixed interval follows a binomial (≈ Poisson) distribution, so counts fluctuate by about √N; the smooth exponential is the average.",
+    "w6": {
+     "v": "DROP",
+     "why": "binomial/Poisson fluctuations not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#15",
+    "field": "advanced.body",
+    "text": "Validity: decay constants are essentially independent of temperature, pressure and chemistry (tiny exceptions exist for electron capture in some ions).",
+    "w6": {
+     "v": "FIX",
+     "why": "electron-capture exceptions not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#16",
+    "field": "advanced.body",
+    "text": "Measured by counting decays (Geiger–Müller, scintillation detectors) or, for very long half-lives, by measuring activity and the number of atoms.",
+    "w6": {
+     "v": "DROP",
+     "why": "measurement methods not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#17",
+    "field": "analogy.text",
+    "text": "Popcorn in a pan, or a crowd each flipping a coin every minute and leaving on heads.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#18",
+    "field": "analogy.limits",
+    "text": "Popcorn pops more as it heats; nuclei have a fixed chance per unit time that does not depend on age or surroundings.",
+    "w6": {
+     "v": "FIX",
+     "why": "popcorn comparison and 'age' not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#19",
+    "field": "equations.expr",
+    "text": "Exponential decay: N(t) = N₀ · e^(−λ t)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "standard-form decay equation is an image; page text lacks it"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#20",
+    "field": "equations.validity",
+    "text": "Large N (the expected value); single isotope without in-growth.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#21",
+    "field": "equations.variable",
+    "text": "N(t) = nuclei remaining at time t [1]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#22",
+    "field": "equations.variable",
+    "text": "N₀ = initial number [1]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#23",
+    "field": "equations.variable",
+    "text": "λ = decay constant (probability per unit time) [s⁻¹]",
+    "w6": {
+     "v": "FIX",
+     "why": "'probability per unit time' not stated"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#24",
+    "field": "equations.variable",
+    "text": "t = time [s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#25",
+    "field": "equations.expr",
+    "text": "Half-life: t½ = ln 2 / λ = 0.693 τ",
+    "w6": {
+     "v": "FIX",
+     "why": "ln 2 / lambda form is an image"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#26",
+    "field": "equations.variable",
+    "text": "t½ = half-life [s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#27",
+    "field": "equations.variable",
+    "text": "τ = mean lifetime 1/λ [s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#28",
+    "field": "equations.expr",
+    "text": "Activity: A = λ · N",
+    "w6": {
+     "v": "DROP",
+     "why": "activity formula not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#29",
+    "field": "equations.variable",
+    "text": "A = decays per second [Bq]",
+    "w6": {
+     "v": "DROP",
+     "why": "becquerel not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#30",
+    "field": "misconceptions.claim",
+    "text": "After two half-lives the material is all gone.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#31",
+    "field": "misconceptions.correction",
+    "text": "After two half-lives a quarter remains; the amount halves again in each half-life.",
+    "w6": {
+     "v": "DROP",
+     "why": "quarter remaining not on page"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#32",
+    "field": "misconceptions.claim",
+    "text": "An old nucleus is “due” to decay.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "radioactive-decay-and-half-life#33",
+    "field": "misconceptions.correction",
+    "text": "The decay probability per second is the same for every nucleus of a kind, whatever its age.",
+    "w6": {
+     "v": "FIX",
+     "why": "'whatever its age' not stated"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "special-relativity-time-dilation",
+  "title": "Special relativity and time dilation",
+  "discipline": "physics",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "sources": [
+   {
+    "id": "einstein-1905",
+    "title": "On the Electrodynamics of Moving Bodies",
+    "url": "https://www.fourmilab.ch/etexts/einstein/specrel/www/",
+    "usedFor": [
+     "time dilation: a clock moving with speed v marks τ = t√(1 − v²/c²), “slow by 1 − √(1 − v²/c²) seconds per second” (§4) (replaced OpenStax University Physics Vol. 3 on 2026-11-27)"
+    ]
+   },
+   {
+    "id": "einstein-1916",
+    "title": "Die Grundlage der allgemeinen Relativitätstheorie",
+    "url": "https://archive.org/details/sim_annalen-der-physik_1916_49_7",
+    "usedFor": [
+     "light bending, eq. (74), 1.7″ at the Sun; perihelion advance, eq. (75), 43″ per century for Mercury"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant …)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "special-relativity-time-dilation#1",
+    "field": "summary",
+    "text": "The speed of light is the same for every observer, so moving clocks tick slowly and lengths contract along the motion.",
+    "w6": {
+     "v": "FIX",
+     "why": "'same for every observer' is stronger than the postulate stated"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#2",
+    "field": "foundational.body",
+    "text": "Einstein’s special relativity starts from one surprising fact: everyone measures the same speed for light, however fast they are moving.",
+    "w6": {
+     "v": "FIX",
+     "why": "'everyone measures the same speed' is wider than the paper's statement"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#3",
+    "field": "foundational.body",
+    "text": "A consequence is that a moving clock runs slow compared with yours — time dilation.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#4",
+    "field": "foundational.body",
+    "text": "At everyday speeds the effect is tiny, but precise atomic clocks carried on fast aircraft and satellites detect it.",
+    "w6": {
+     "v": "FIX",
+     "why": "atomic clocks on aircraft and satellites not in the paper"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#5",
+    "field": "intermediate.body",
+    "text": "The two postulates: the laws of physics are the same in every inertial frame, and the speed of light in vacuum is the same for all observers.",
+    "w6": {
+     "v": "FIX",
+     "why": "wording differs from 'every inertial frame'"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#6",
+    "field": "intermediate.body",
+    "text": "Together they force time and space measurements to depend on relative motion.",
+    "w6": {
+     "v": "FIX",
+     "why": "'time and space measurements depend on motion' broader than page"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#7",
+    "field": "intermediate.body",
+    "text": "Effects grow with speed: time dilation, length contraction along the direction of motion, and the relativity of simultaneity.",
+    "w6": {
+     "v": "FIX",
+     "why": "'effects grow with speed' only for contraction: the greater v, the greater the shortening"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#8",
+    "field": "intermediate.body",
+    "text": "Nothing with mass can reach light speed.",
+    "w6": {
+     "v": "FIX",
+     "why": "'nothing with mass' not stated"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#9",
+    "field": "advanced.body",
+    "text": "A clock moving at speed v records proper time τ = t√(1 − v²/c²) = t/γ.",
+    "w6": {
+     "v": "FIX",
+     "why": "'= t/gamma' and 'proper time' wording not in paper"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#10",
+    "field": "advanced.body",
+    "text": "Momentum becomes p = γmv and energy E = γmc², reducing to E = mc² at rest.",
+    "w6": {
+     "v": "DROP",
+     "why": "p = gamma m v and E = gamma m c2 not in this paper text"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#11",
+    "field": "advanced.body",
+    "text": "Validity: inertial frames without significant gravity; general relativity adds gravitational time dilation.",
+    "w6": {
+     "v": "DROP",
+     "why": "gravity/general relativity not on page"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#12",
+    "field": "advanced.body",
+    "text": "Tested with particle lifetimes in accelerators, atomic clocks flown on aircraft and satellites.",
+    "w6": {
+     "v": "DROP",
+     "why": "tests with accelerators and aircraft not on page"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#13",
+    "field": "equations.expr",
+    "text": "Time dilation: τ = t · √(1 − v²/c²) = t / γ",
+    "w6": {
+     "v": "FIX",
+     "why": "'= t/gamma' not in paper"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#14",
+    "field": "equations.validity",
+    "text": "Inertial frames, flat spacetime.",
+    "w6": {
+     "v": "DROP",
+     "why": "flat spacetime not on page"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#15",
+    "field": "equations.variable",
+    "text": "τ = time on the moving clock (proper time) [s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#16",
+    "field": "equations.variable",
+    "text": "t = time in the observer’s frame [s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#17",
+    "field": "equations.variable",
+    "text": "v = relative speed [m/s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#18",
+    "field": "equations.variable",
+    "text": "c = speed of light [m/s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#19",
+    "field": "equations.variable",
+    "text": "γ = Lorentz factor 1/√(1 − v²/c²) [1]",
+    "w6": {
+     "v": "DROP",
+     "why": "Lorentz factor not in paper"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#20",
+    "field": "equations.expr",
+    "text": "Total energy: E = γ · m · c²",
+    "w6": {
+     "v": "DROP",
+     "why": "E = gamma m c2 not in paper"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#21",
+    "field": "equations.variable",
+    "text": "m = rest mass [kg]",
+    "w6": {
+     "v": "DROP",
+     "why": "not in paper"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#22",
+    "field": "equations.variable",
+    "text": "E = total energy [J]",
+    "w6": {
+     "v": "DROP",
+     "why": "not in paper"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#23",
+    "field": "misconceptions.claim",
+    "text": "Time dilation is just an illusion of signal delay.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "special-relativity-time-dilation#24",
+    "field": "misconceptions.correction",
+    "text": "It remains after correcting for light travel time, and moving clocks really do record less elapsed time.",
+    "w6": {
+     "v": "FIX",
+     "why": "'after correcting light travel time' not stated"
+    }
+   }
+  ]
+ }
+]

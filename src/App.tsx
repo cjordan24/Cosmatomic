@@ -27,7 +27,12 @@ const DarkMatterView = lazy(() => import('@/modes/cosmic/universe/DarkMatterView
 const GwView = lazy(() => import('@/modes/cosmic/universe/GwView'));
 const NotebookView = lazy(() => import('@/ui/NotebookView'));
 const ScaleView = lazy(() => import('@/modes/scale/ScaleView'));
-const RelationsView = lazy(() => import('@/modes/relations/RelationsView'));
+// Expansion W4: concepts and simulations join the relationship graph only when Relationships opens (user
+// decision 2026-12-13), so the knowledge chunk stays out of the main bundle. registerKnowledgeEntities is idempotent.
+const RelationsView = lazy(() => Promise.all([
+  import('@/modes/relations/RelationsView'),
+  import('@/shared/knowledge').then((k) => k.registerKnowledgeEntities()),
+]).then(([view]) => view));
 const WaveLab = lazy(() => import('@/modes/spectral/laboratory/WaveLab'));
 const SpectralAtlas = lazy(() => import('@/modes/spectral/atlas/SpectralAtlas'));
 const FieldsView = lazy(() => import('@/modes/spectral/fields/FieldsView'));
@@ -101,6 +106,9 @@ const ValidationView = lazy(() => import('@/modes/meteorology/validation/Validat
 const IceAgesView = lazy(() => import('@/modes/meteorology/iceages/IceAgesView'));
 const PlanetsWeatherView = lazy(() => import('@/modes/meteorology/planets/PlanetsView'));
 const EngSystemsView = lazy(() => import('@/modes/engineering/systems/SystemsView'));
+const IndexView = lazy(() => import('@/modes/index/IndexView'));
+const SimView = lazy(() => import('@/modes/sim/SimView'));
+const Librarian = lazy(() => import('@/ui/Librarian'));
 
 export default function App() {
   const { path } = useRoute();
@@ -119,7 +127,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = mode === 'atomic' ? 'Atomic · Voyager Ventures' : mode === 'cosmic' ? 'Cosmic · Voyager Ventures' : mode === 'spectral' ? 'Spectral · Voyager Ventures' : mode === 'biologic' ? 'Biologic · Voyager Ventures' : mode === 'engineering' ? 'Engineering · Voyager Ventures' : mode === 'meteorology' ? 'Meteorology · Voyager Ventures' : mode === 'scale' ? 'Scale · Voyager Ventures' : mode === 'relations' ? 'Relationships · Voyager Ventures' : 'Voyager Ventures';
+    document.title = mode === 'atomic' ? 'Atomic · Voyager Ventures' : mode === 'cosmic' ? 'Cosmic · Voyager Ventures' : mode === 'spectral' ? 'Spectral · Voyager Ventures' : mode === 'biologic' ? 'Biologic · Voyager Ventures' : mode === 'engineering' ? 'Engineering · Voyager Ventures' : mode === 'meteorology' ? 'Meteorology · Voyager Ventures' : mode === 'scale' ? 'Scale · Voyager Ventures' : mode === 'relations' ? 'Relationships · Voyager Ventures' : mode === 'index' ? 'Index · Voyager Ventures' : mode === 'sim' ? 'Simulation · Voyager Ventures' : 'Voyager Ventures';
   }, [mode]);
 
   let view;
@@ -144,6 +152,8 @@ export default function App() {
   else if (mode === 'scale') view = <ScaleView />;
   else if (mode === 'relations') view = <RelationsView />;
   else if (mode === 'sources') view = <SourcesView id={path[1] ?? null} />;
+  else if (mode === 'index') view = <IndexView path={path} />;
+  else if (mode === 'sim') view = <SimView />;
   else view = <Landing />;
 
   // fade between views: keyed by the view, not the full path, so picking a planet or an element does not remount a 3D scene
@@ -157,6 +167,7 @@ export default function App() {
         <Suspense fallback={<Loading />}><div className="route-fade" key={viewKey}>{view}</div></Suspense>
         {mode === 'spectral' && <SpectralWheel />}
       </main>
+      <Suspense fallback={null}><Librarian /></Suspense>
     </div>
   );
 }

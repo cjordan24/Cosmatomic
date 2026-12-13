@@ -12,6 +12,8 @@
  * tests/science/sources.test.ts checks that every dataset manifest and every record citation maps to
  * an entry here.
  */
+import { KNOWLEDGE_SOURCES, USED_FOR_EXTENSIONS } from '@/shared/knowledge/sources';
+
 export type SourceKind = 'journal-article' | 'book' | 'database' | 'standard' | 'software' | 'report';
 
 export interface Source {
@@ -2257,6 +2259,10 @@ export const SOURCES: Source[] = [
   {"id":"choi-2014-ito-tft-lcd-recovery","kind":"journal-article","citation":"Choi, Hong, Son, et al. (2014). Characteristics of Indium Tin Oxide (ITO) Nanoparticles Recovered by Lift-off Method from TFT-LCD Panel Scraps. Materials, 7(12), 7662. https://doi.org/10.3390/ma7127662","title":"Characteristics of Indium Tin Oxide (ITO) Nanoparticles Recovered by Lift-off Method from TFT-LCD Panel Scraps","authors":"Choi, Hong, Son, et al.","year":2014,"institution":"MDPI Materials","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC5456444/","doi":"10.3390/ma7127662","license":"Creative Commons Attribution license (CC BY 4.0), as stated on the page","authorBio":null,"usedFor":["Z49 object size"],"datasets":["scale-chain"]},
   {"id":"ihli-2017-fcc-3d-deactivation","kind":"journal-article","citation":"Ihli, J., Jacob, R. R., Holler, M., Guizar-Sicairos, M., Diaz, A., da Silva, J. C., Ferreira Sanchez, D., Krumeich, F., Grolimund, D., Taddei, M., Cheng, W.-C., Shu, Y., et al. (2017). A three-dimensional view of structural changes caused by deactivation of fluid catalytic cracking catalysts. Nature Communications, 8, 809. https://doi.org/10.1038/s41467-017-00789-w","title":"A three-dimensional view of structural changes caused by deactivation of fluid catalytic cracking catalysts","authors":"Ihli, J., et al.","year":2017,"institution":"Nature Communications","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC5634498/","doi":"10.1038/s41467-017-00789-w","license":"Creative Commons Attribution 4.0 (CC BY 4.0), as stated on the page","authorBio":null,"usedFor":["Z57 object size"],"datasets":["scale-chain"]},
 ];
+
+// Expansion hook (T-INT): knowledge-layer sources (manifest D3), merged before the lookup map is built.
+SOURCES.push(...KNOWLEDGE_SOURCES);
+for (const s of SOURCES) if (USED_FOR_EXTENSIONS[s.id]) s.usedFor = [...(s.usedFor ?? []), ...USED_FOR_EXTENSIONS[s.id]];
 
 const BY_ID = new Map(SOURCES.map((s) => [s.id, s]));
 export const getSource = (id: string) => BY_ID.get(id);

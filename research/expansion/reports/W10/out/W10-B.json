@@ -1,0 +1,670 @@
+{
+ "group": "W10-B",
+ "pages": [
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node29.html",
+   "status": "read",
+   "note": "angular stability of floating bodies; righting torque"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node30.html",
+   "status": "read",
+   "note": "metacentric height derivation; not cited"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node26.html",
+   "status": "read",
+   "note": "buoyancy derivation; not cited"
+  },
+  {
+   "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node27.html",
+   "status": "read",
+   "note": "floating equilibrium; not cited"
+  },
+  {
+   "url": "https://www.schoolphysics.co.uk/age11-14/Matter/text/Floating_and_sinking/index.html",
+   "status": "read",
+   "note": "steel ship average density; iron lump sinks"
+  },
+  {
+   "url": "https://www.schoolphysics.co.uk/age16-19/Mechanics/Statics/text/Archimedes_principle/index.html",
+   "status": "read",
+   "note": "upthrust in air supports helium and hot-air balloons"
+  },
+  {
+   "url": "https://www.schoolphysics.co.uk/age14-16/Matter/text/Archimedes_and_fish/index.html",
+   "status": "read",
+   "note": "off-topic (no swim bladder)"
+  },
+  {
+   "url": "https://www.schoolphysics.co.uk/age14-16/Matter/text/Floating_objects/index.html",
+   "status": "read",
+   "note": "no ship/submarine content"
+  },
+  {
+   "url": "https://www.schoolphysics.co.uk/age11-14/Matter/text/Upthrust_in_fluids/index.html",
+   "status": "read",
+   "note": "no ship/submarine content"
+  },
+  {
+   "url": "https://physics.info/buoyancy/",
+   "status": "read",
+   "note": "density table only; nothing on ships"
+  },
+  {
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/buoy.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.grc.nasa.gov/www/k-12/WindTunnel/Activities/buoy_Archimedes.html",
+   "status": "failed",
+   "note": "fetch hung / no response"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/basicrates/arrhenius.html",
+   "status": "read",
+   "note": "A taken as constant over small temperature ranges"
+  },
+  {
+   "url": "https://dmpeli.math.mcmaster.ca/Matlab/Math4Q3/Lecture3-1/Example3-1.html",
+   "status": "read",
+   "note": "truncation vs round-off error in difference approximations"
+  },
+  {
+   "url": "https://people.eecs.berkeley.edu/~demmel/ma128a_Spr02/LectureNotes/Differentiation.html",
+   "status": "read",
+   "note": "truncation vs roundoff; not cited (McMaster used)"
+  },
+  {
+   "url": "https://www.schoolphysics.co.uk/age14-16/Electricity%20and%20magnetism/Current%20electricity/text/Electrical_power/index.html",
+   "status": "read",
+   "note": "3.6 kW immersion heater at 200 V draws 18 A"
+  },
+  {
+   "url": "https://spark.iop.org/kettle-power",
+   "status": "failed",
+   "note": "SSL protocol error"
+  },
+  {
+   "url": "https://spark.iop.org/power-and-domestic-appliances",
+   "status": "failed",
+   "note": "SSL protocol error"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html",
+   "status": "read",
+   "note": "no kettle/current example"
+  },
+  {
+   "url": "https://physics.info/electric-power/",
+   "status": "read",
+   "note": "no kettle example"
+  },
+  {
+   "url": "https://physics.info/engines/",
+   "status": "read",
+   "note": "no brake-power efficiency"
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html",
+   "status": "read",
+   "note": "node voltage method: reference node, KCL per node, solve system"
+  },
+  {
+   "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Nonideal_Solutions/Activities_and_their_Effects_on_Equilibria",
+   "status": "read",
+   "note": "mass-action expressions should use activities to be thermodynamically correct"
+  },
+  {
+   "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Acids_and_Bases/Acids_and_Bases_in_Aqueous_Solutions/The_pH_Scale",
+   "status": "read",
+   "note": "pH strictly from H+ activity; concentration form valid for dilute solutions"
+  },
+  {
+   "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Acids_and_Bases/Buffers/Henderson-Hasselbalch_Approximation",
+   "status": "read",
+   "note": "Henderson-Hasselbalch equation and derivation"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch17/buffer.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://www.chemguide.co.uk/physical/equilibria/kp.html",
+   "status": "read",
+   "note": "no activities"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/equations.php",
+   "status": "read",
+   "note": "balancing equations; mole ratios"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/massmol.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/eqn.php",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://da-iitb.vlabs.ac.in/exp/seat-belt-warning-system/theory.html",
+   "status": "failed",
+   "note": "robots disallowed"
+  },
+  {
+   "url": "https://www.eg.bucknell.edu/~kozick/elec10101/lab8",
+   "status": "read",
+   "note": "car alarm logic lab incl. seatbelt-not-fastened-when-motor-running"
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+   "status": "read",
+   "note": "no small-signal resistance dV/dI"
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+   "status": "read",
+   "note": "rEE = 26 mV/IE only; no general linearisation"
+  },
+  {
+   "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_16.html",
+   "status": "read",
+   "note": "universal time constant formula (formula itself is an image)"
+  },
+  {
+   "url": "https://computationstructures.org/notes/cmos/notes.html",
+   "status": "read",
+   "note": "MOSFET gate acts as capacitor; delays from charging capacitance, exponential rise with RC time constant"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/Hall.html",
+   "status": "read",
+   "note": "Hall voltage; no doping measurement"
+  },
+  {
+   "url": "https://www.nist.gov/pml/nanoscale-device-characterization-division/popular-links/hall-effect/hall-effect",
+   "status": "read",
+   "note": "Hall + resistivity measurements give carrier density and mobility in semiconductors"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/vect.html",
+   "status": "read",
+   "note": "no 3-4-5 example"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/vect2.html",
+   "status": "failed",
+   "note": "404"
+  },
+  {
+   "url": "https://tutorial.math.lamar.edu/Classes/CalcII/VectorArithmetic.aspx",
+   "status": "read",
+   "note": "no 3-4-5 example"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/voldiv.html",
+   "status": "read",
+   "note": "no injected-current node formula"
+  }
+ ],
+ "new_sources": [
+  {
+   "id": "utexas-fitzpatrick-336l-floating-stability",
+   "title": "Angular Stability of Floating Bodies",
+   "url": "https://farside.ph.utexas.edu/teaching/336L/Fluid/node29.html",
+   "kind": "book",
+   "authors": "Richard Fitzpatrick",
+   "year": "2016",
+   "institution": "University of Texas at Austin",
+   "usedFor": [
+    "When a floating body tilts, the altered shape of the displaced water shifts the centre of buoyancy; weight and buoyancy then give a torque",
+    "If the metacentre lies above the centre of gravity the torque reduces the tilt (a righting torque) and the body is stable"
+   ]
+  },
+  {
+   "id": "schoolphysics-floating-sinking",
+   "title": "Floating and sinking",
+   "url": "https://www.schoolphysics.co.uk/age11-14/Matter/text/Floating_and_sinking/index.html",
+   "kind": "book",
+   "authors": "Keith Gibbs",
+   "year": "2020",
+   "institution": "schoolphysics",
+   "usedFor": [
+    "Objects denser than the liquid sink, less dense ones float; a lump of iron (7300 kg/m³) sinks in water",
+    "A ship floats because its average density (steel plus the air in the ship) is less than that of water"
+   ]
+  },
+  {
+   "id": "schoolphysics-archimedes-principle",
+   "title": "Archimedes' principle",
+   "url": "https://www.schoolphysics.co.uk/age16-19/Mechanics/Statics/text/Archimedes_principle/index.html",
+   "kind": "book",
+   "authors": "Keith Gibbs",
+   "year": "n.d.",
+   "institution": "schoolphysics",
+   "usedFor": [
+    "Upthrust equals the weight of fluid displaced; the fluid may be a gas: upthrust in air is small but supports a helium-filled or hot-air balloon"
+   ]
+  },
+  {
+   "id": "chemguide-arrhenius",
+   "title": "Rate constants and the Arrhenius equation",
+   "url": "https://www.chemguide.co.uk/physical/basicrates/arrhenius.html",
+   "kind": "book",
+   "authors": "Jim Clark",
+   "year": "n.d.",
+   "institution": "chemguide",
+   "usedFor": [
+    "Arrhenius equation k = A e^(−EA/RT); A varies slightly with temperature and is often taken as constant across small temperature ranges"
+   ]
+  },
+  {
+   "id": "mcmaster-pelinovsky-difference-errors",
+   "title": "Errors of the difference approximations for derivatives",
+   "url": "https://dmpeli.math.mcmaster.ca/Matlab/Math4Q3/Lecture3-1/Example3-1.html",
+   "kind": "book",
+   "authors": "Dmitry Pelinovsky",
+   "year": "n.d.",
+   "institution": "McMaster University, Department of Mathematics",
+   "usedFor": [
+    "Numerical differentiation is ill-conditioned; smaller step sizes reduce truncation error but increase round-off error, so an optimal step minimises their sum"
+   ]
+  },
+  {
+   "id": "schoolphysics-electrical-power",
+   "title": "Electrical Power",
+   "url": "https://www.schoolphysics.co.uk/age14-16/Electricity%20and%20magnetism/Current%20electricity/text/Electrical_power/index.html",
+   "kind": "book",
+   "authors": "Keith Gibbs",
+   "year": "n.d.",
+   "institution": "schoolphysics",
+   "usedFor": [
+    "Electrical power = voltage × current; worked example: a 3.6 kW immersion heater at 200 V draws 18 A; an immersion heater converts electrical energy into heat"
+   ]
+  },
+  {
+   "id": "libretexts-activities-equilibria",
+   "title": "Activities and their Effects on Equilibria",
+   "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Solutions_and_Mixtures/Nonideal_Solutions/Activities_and_their_Effects_on_Equilibria",
+   "kind": "book",
+   "authors": "Tom Neils",
+   "year": "n.d.",
+   "institution": "Chemistry LibreTexts",
+   "usedFor": [
+    "Mass-action expressions are often treated as ideal (partial pressures, molarities); to be thermodynamically correct activities must be used; in very dilute solutions activities approach concentrations"
+   ]
+  },
+  {
+   "id": "libretexts-ph-scale",
+   "title": "The pH Scale",
+   "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Acids_and_Bases/Acids_and_Bases_in_Aqueous_Solutions/The_pH_Scale",
+   "kind": "book",
+   "authors": "LibreTexts",
+   "year": "n.d.",
+   "institution": "Chemistry LibreTexts",
+   "usedFor": [
+    "pH = −log[H+] is an approximation; the proper definition uses hydrogen-ion activity; the concentration form is correct for very dilute, pure solutions and fails at high concentrations"
+   ]
+  },
+  {
+   "id": "libretexts-henderson-hasselbalch",
+   "title": "Henderson-Hasselbalch Approximation",
+   "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Acids_and_Bases/Buffers/Henderson-Hasselbalch_Approximation",
+   "kind": "book",
+   "authors": "Gurinder Khaira, Alexander Kot",
+   "year": "n.d.",
+   "institution": "Chemistry LibreTexts",
+   "usedFor": [
+    "Henderson-Hasselbalch approximation pH = pKa + log10([A−]/[HA]) for buffer pH, derived from the acid ionization constant Ka"
+   ]
+  },
+  {
+   "id": "purdue-chemical-reactions-stoichiometry",
+   "title": "Chemical Reactions - Stoichiometry",
+   "url": "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch3/equations.php",
+   "kind": "book",
+   "authors": "Bodner Research Group",
+   "year": "n.d.",
+   "institution": "Purdue University, Department of Chemistry",
+   "usedFor": [
+    "Chemical equations must be balanced (same atoms of each element on both sides); a mole ratio from the balanced equation converts moles of one compound into moles of another; grams to moles via molecular weight"
+   ]
+  },
+  {
+   "id": "bucknell-elec101-logic-lab",
+   "title": "ELEC 101: Laboratory Assignment 8 - Digital Logic Circuit Design, Simulation, and Implementation",
+   "url": "https://www.eg.bucknell.edu/~kozick/elec10101/lab8",
+   "kind": "report",
+   "authors": "Rich Kozick",
+   "year": "2001",
+   "institution": "Bucknell University, Electrical Engineering",
+   "usedFor": [
+    "Car alarm buzzer designed from AND, OR, NOT, NAND gates; sounds if, among other conditions, the driver's seatbelt is not fastened when the motor is running"
+   ]
+  },
+  {
+   "id": "nist-hall-effect",
+   "title": "The Hall Effect",
+   "url": "https://www.nist.gov/pml/nanoscale-device-characterization-division/popular-links/hall-effect/hall-effect",
+   "kind": "report",
+   "authors": "NIST",
+   "year": "n.d.",
+   "institution": "National Institute of Standards and Technology",
+   "usedFor": [
+    "Hall voltage gives the sheet density of charge carriers in semiconductors; a combination of resistivity and Hall measurements (van der Pauw technique) determines carrier density and mobility"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "arrhenius-equation-activation-energy",
+   "add_sources": [
+    "chemguide-arrhenius"
+   ],
+   "remove_sources": [],
+   "note": "chemguide says A is taken as constant over small temperature ranges; rate-determining-step condition unsupported, dropped."
+  },
+  {
+   "slug": "buoyancy-flotation",
+   "add_sources": [
+    "schoolphysics-floating-sinking",
+    "schoolphysics-archimedes-principle",
+    "utexas-fitzpatrick-336l-floating-stability"
+   ],
+   "remove_sources": [],
+   "note": "schoolphysics pages back the ship, iron and balloon examples; Fitzpatrick backs tilt stability. Submarines and swim bladders unsupported, cut."
+  },
+  {
+   "slug": "derivative",
+   "add_sources": [
+    "mcmaster-pelinovsky-difference-errors"
+   ],
+   "remove_sources": [],
+   "note": "McMaster page backs the step-size trade-off, but with round-off error rather than measurement noise."
+  },
+  {
+   "slug": "electrical-power-dissipation",
+   "add_sources": [
+    "schoolphysics-electrical-power"
+   ],
+   "remove_sources": [],
+   "note": "Kettle example has no page; replaced with schoolphysics immersion-heater worked example."
+  },
+  {
+   "slug": "heat-engine-efficiency",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "Brake-thermal-efficiency definition only in PDFs or off-limits sites; stays dropped."
+  },
+  {
+   "slug": "kirchhoff-circuit-laws",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "Kuphaldt DC_10 (already cited) backs the node voltage method; G·v=i/simulator and 6.002 lumped-matter claims stay dropped."
+  },
+  {
+   "slug": "le-chatelier-principle",
+   "add_sources": [
+    "libretexts-activities-equilibria"
+   ],
+   "remove_sources": [],
+   "note": "LibreTexts page says concentration K is the ideal treatment and activities are needed to be thermodynamically correct."
+  },
+  {
+   "slug": "logic-gates",
+   "add_sources": [
+    "bucknell-elec101-logic-lab"
+   ],
+   "remove_sources": [],
+   "note": "Bucknell lab gives the seatbelt-alarm condition; reworded to match it."
+  },
+  {
+   "slug": "mean-and-standard-deviation",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "No reputable readable page states the 1-and-2 example; stays dropped."
+  },
+  {
+   "slug": "mole-and-avogadro-constant",
+   "add_sources": [
+    "purdue-chemical-reactions-stoichiometry"
+   ],
+   "remove_sources": [],
+   "note": "Purdue ch3 equations.php (readable) backs balancing and mole-ratio steps."
+  },
+  {
+   "slug": "ohms-law-engineering",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "Small-signal dV/dI and 6.002 associated-variables only in PDFs/forums; stay dropped."
+  },
+  {
+   "slug": "ph-acids-and-bases",
+   "add_sources": [
+    "libretexts-ph-scale",
+    "libretexts-henderson-hasselbalch"
+   ],
+   "remove_sources": [],
+   "note": "LibreTexts modules back activity definition, dilute validity and Henderson-Hasselbalch."
+  },
+  {
+   "slug": "rc-time-constant",
+   "add_sources": [
+    "kuphaldt-dc-ch16-rc-lr-time-constants",
+    "mit-6004-cmos"
+   ],
+   "remove_sources": [],
+   "note": "6.004 CMOS notes back gate-capacitance delays; Kuphaldt universal formula replaces the 6.002 general solution."
+  },
+  {
+   "slug": "semiconductor-doping",
+   "add_sources": [
+    "nist-hall-effect"
+   ],
+   "remove_sources": [],
+   "note": "NIST Hall page backs carrier-density measurement by Hall plus resistivity."
+  },
+  {
+   "slug": "vectors",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "3-4-5 arithmetic on no reputable readable page; stays dropped."
+  },
+  {
+   "slug": "voltage-divider",
+   "add_sources": [],
+   "remove_sources": [],
+   "note": "Injected-current node formula only in the 6.002 PDF; stays dropped."
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "arrhenius-equation-activation-energy#20",
+   "v": "FIX",
+   "new": "Small temperature ranges, over which the pre-exponential factor A can be taken as constant.",
+   "src": "chemguide-arrhenius",
+   "quote": "It varies slightly with temperature, although not much. It is often taken as constant across small temperature ranges.",
+   "why": "Page supports small temperature ranges via constant A; single rate-determining step is on no page."
+  },
+  {
+   "sid": "buoyancy-flotation#4",
+   "v": "FIX",
+   "new": "A steel ship floats because its average density (steel plus the air inside) is less than water’s.",
+   "src": "schoolphysics-floating-sinking",
+   "quote": "ship floats in water because its average density (steel plus the air in the ship) is less than that of water",
+   "why": "Hollow-hull displacement clause not on page; average-density reason is."
+  },
+  {
+   "sid": "buoyancy-flotation#5",
+   "v": "FIX",
+   "new": "A solid lump of iron, by contrast, sinks.",
+   "src": "schoolphysics-floating-sinking",
+   "quote": "but a lump of iron (density 7300 kg/cubic metre) will sink",
+   "why": "Page gives a lump of iron, not a same-weight steel bar."
+  },
+  {
+   "sid": "buoyancy-flotation#10",
+   "v": "FIX",
+   "new": "Stability matters too: when a floating body tilts, its centre of buoyancy shifts, and if the metacentre lies above the centre of gravity the resulting righting torque reduces the tilt.",
+   "src": "utexas-fitzpatrick-336l-floating-stability",
+   "quote": "Owing to the altered shape of the volume of displaced water, the center of buoyancy is shifted to some new position",
+   "why": "Page states stability via metacentre above centre of gravity; 'naval architects' and 'centroid' wording not on page."
+  },
+  {
+   "sid": "buoyancy-flotation#11",
+   "v": "FIX",
+   "new": "The same principle works in air: the upthrust is small but enough to support a helium-filled balloon or a hot-air balloon.",
+   "src": "schoolphysics-archimedes-principle",
+   "quote": "the upthrust in air in usually small, but sufficient to support a helium-filled balloon or a hot air balloon",
+   "why": "Submarine ballast tanks and swim bladders on no reputable readable page; balloon part supported."
+  },
+  {
+   "sid": "derivative#16",
+   "v": "FIX",
+   "new": "In practice a derivative of sampled data is estimated by finite differences: smaller steps reduce truncation error but increase round-off error, so the best step balances the two.",
+   "src": "mcmaster-pelinovsky-difference-errors",
+   "quote": "An optimal step size h exists when the sum of truncation and round-off errors are minimized",
+   "why": "Page discusses round-off error, not measurement noise."
+  },
+  {
+   "sid": "electrical-power-dissipation#4",
+   "v": "FIX",
+   "new": "A 3.6 kW immersion heater running at 200 V draws a current of 18 A.",
+   "src": "schoolphysics-electrical-power",
+   "quote": "Calculate the current used by a 3.6 kW immersion heater running at 200 V. Power = 3600 = 200 x current Therefore: Current = 3600/200 = 18 A",
+   "why": "Kettle example on no readable page; page's immersion-heater example substituted."
+  },
+  {
+   "sid": "heat-engine-efficiency#16",
+   "v": "DROP",
+   "why": "Brake power over fuel heat-release rate found only in PDFs, Scribd or off-limits (NAP) pages; no readable reputable page."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#15",
+   "v": "FIX",
+   "new": "Nodal analysis writes the current law at each node in terms of unknown node voltages, using conductances, and solves the resulting system of equations.",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "The node voltage method of analysis solves for unknown voltages at circuit nodes in terms of a system of KCL equations.",
+   "why": "Matrix form G·v = i and circuit-simulator claim not on the page."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#29",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 PDFs); no readable page on the lumped matter discipline found."
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#30",
+   "v": "FIX",
+   "new": "Engineers can organise the work with the node voltage method: select a reference node, write a KCL equation for each other node in terms of the unknown node voltages, and solve the system.",
+   "src": "kuphaldt-dc-ch10-network-analysis",
+   "quote": "Given a network of conductances and current sources, the node voltage method of circuit analysis solves for unknown node voltages from KCL equations.",
+   "why": "Reworded to Kuphaldt's steps; 'then' dropped since the preceding 6.002 sentence stays dropped."
+  },
+  {
+   "sid": "le-chatelier-principle#17",
+   "v": "FIX",
+   "new": "Treats the system as ideal; to be thermodynamically correct, use activities instead of concentrations.",
+   "src": "libretexts-activities-equilibria",
+   "quote": "To be thermodynamically correct, however, the activities of the substances must be compared in the mass-action expression.",
+   "why": "Page frames concentration K as an ideal treatment; 'dilute solutions or ideal gases' wording not stated as validity."
+  },
+  {
+   "sid": "logic-gates#4",
+   "v": "FIX",
+   "new": "Example: a car alarm that sounds if the driver’s seatbelt is not fastened when the motor is running combines AND with NOT.",
+   "src": "bucknell-elec101-logic-lab",
+   "quote": "seatbelt is not fastened when the motor is running",
+   "why": "Page has motor-running/seatbelt condition, not 'ignition on' or 'two-gate circuit'."
+  },
+  {
+   "sid": "mean-and-standard-deviation#22",
+   "v": "DROP",
+   "why": "Arithmetic example on no reputable readable page (only tutoring/Q&A sites found)."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#8",
+   "v": "SUPPORTED",
+   "src": "purdue-chemical-reactions-stoichiometry",
+   "quote": "Chemical equations must be balanced -- they must have the same number of atoms of each element on both sides of the equation."
+  },
+  {
+   "sid": "mole-and-avogadro-constant#10",
+   "v": "SUPPORTED",
+   "src": "purdue-chemical-reactions-stoichiometry",
+   "quote": "A mole ratio converts moles of one compound in a balanced chemical equation into moles of another compound."
+  },
+  {
+   "sid": "ohms-law-engineering#13",
+   "v": "DROP",
+   "why": "Small-signal resistance dV/dI and linearisation found only in PDFs and forums; Kuphaldt gives only rEE = 26 mV/IE."
+  },
+  {
+   "sid": "ohms-law-engineering#31",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 PDF); associated variables discipline on no readable page."
+  },
+  {
+   "sid": "ph-acids-and-bases#15",
+   "v": "SUPPORTED",
+   "src": "libretexts-ph-scale",
+   "quote": "this definition is only an approximation (albeit very good under most situations) of the proper definition of pH, which depends on the activity of the hydrogen ion"
+  },
+  {
+   "sid": "ph-acids-and-bases#18",
+   "v": "SUPPORTED",
+   "src": "libretexts-ph-scale",
+   "quote": "correct for those solutions that are so dilute and so pure the H+ ions are not influenced by anything but the solvent molecules (usually water)"
+  },
+  {
+   "sid": "ph-acids-and-bases#22",
+   "v": "SUPPORTED",
+   "src": "libretexts-henderson-hasselbalch",
+   "quote": "The Henderson-Hasselbalch approximation allows us one method to approximate the pH of a buffer solution."
+  },
+  {
+   "sid": "rc-time-constant#13",
+   "v": "FIX",
+   "new": "For any starting and final value, the change equals (Final − Start) multiplied by 1 − e^(−t/RC), a universal formula that works for both charging and discharging.",
+   "src": "kuphaldt-dc-ch16-rc-lr-time-constants",
+   "quote": "by multiplying this quantity by the difference between the final and starting circuit values",
+   "why": "6.002 v_C form only in PDF; Kuphaldt's universal time-constant formula is the readable equivalent."
+  },
+  {
+   "sid": "rc-time-constant#14",
+   "v": "SUPPORTED",
+   "src": "mit-6004-cmos",
+   "quote": "The physical basis for these delays is the time required to change voltage on circuit nodes due to capacitance"
+  },
+  {
+   "sid": "rc-time-constant#30",
+   "v": "FIX",
+   "new": "Engineers read τ as the delay a circuit introduces: a logic gate’s output rises exponentially, with time constant RC, as it charges the capacitance of the inputs it drives.",
+   "src": "mit-6004-cmos",
+   "quote": "The result is an exponential rise of the output voltage toward $V_{DD}$ whose time constant is the product of the capacitance $C$ and the resistance",
+   "why": "Node-method derivation and 6.002 general form not on a readable page."
+  },
+  {
+   "sid": "semiconductor-doping#13",
+   "v": "FIX",
+   "new": "Carrier density is measured with a combination of Hall-effect and resistivity measurements.",
+   "src": "nist-hall-effect",
+   "quote": "In order to determine both the mobility µ and the sheet density ns, a combination of a resistivity measurement and a Hall measurement is needed.",
+   "why": "NIST page says carrier density and mobility, not doping directly."
+  },
+  {
+   "sid": "vectors#25",
+   "v": "DROP",
+   "why": "3-4-5 resultant arithmetic on no reputable readable page (only Q&A/tutoring sites)."
+  },
+  {
+   "sid": "voltage-divider#12",
+   "v": "DROP",
+   "why": "Only unreadable source (MIT 6.002 lecture 3 PDF); injected-current node formula on no readable page."
+  }
+ ]
+}

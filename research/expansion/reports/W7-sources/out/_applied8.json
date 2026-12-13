@@ -1,0 +1,220 @@
+[
+ {
+  "sid": "electric-charge-and-coulombs-law#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "alternating-and-direct-current#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "alternating-and-direct-current#6",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "alternating-and-direct-current#8",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "alternating-and-direct-current#12",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "alternating-and-direct-current#13",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "magnetic-field-of-a-current#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "magnetic-field-of-a-current#3",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "magnetic-field-of-a-current#15",
+  "v": "FIX",
+  "field": "analogy.limits"
+ },
+ {
+  "sid": "faradays-law-of-induction#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "faradays-law-of-induction#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "faradays-law-of-induction#9",
+  "v": "DROP",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "faradays-law-of-induction#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "faradays-law-of-induction#14",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "faradays-law-of-induction#24",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "electric-charge-and-coulombs-law",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-dc-ch1",
+   "hyperphysics-charge-carriers"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "alternating-and-direct-current",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-ac-ch1",
+   "hyperphysics-household-wiring",
+   "hyperphysics-ac-phase"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "magnetic-field-of-a-current",
+  "v": "SOURCES",
+  "added": [
+   "hyperphysics-magnetic-field",
+   "hyperphysics-magnets-electromagnets"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "faradays-law-of-induction",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-ac-ch1",
+   "hyperphysics-transformer"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "electric-field#2",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electric-field#4",
+  "v": "DROP",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "electric-field#17",
+  "v": "FIX",
+  "field": "equations.validity"
+ },
+ {
+  "sid": "electric-field#19",
+  "v": "FIX",
+  "field": "equations.variable"
+ },
+ {
+  "sid": "electric-field#21",
+  "v": "FIX",
+  "field": "misconceptions.correction"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#7",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#10",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules#11",
+  "v": "FIX",
+  "field": "intermediate.steps"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#5",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "kirchhoff-circuit-laws#9",
+  "v": "FIX",
+  "field": "intermediate.body"
+ },
+ {
+  "sid": "rc-time-constant#4",
+  "v": "FIX",
+  "field": "foundational.body"
+ },
+ {
+  "sid": "rc-time-constant#11",
+  "v": "FIX",
+  "field": "advanced.body"
+ },
+ {
+  "sid": "electric-field",
+  "v": "SOURCES",
+  "added": [
+   "fitzpatrick-316-field-lines",
+   "fitzpatrick-316-gauss-law",
+   "physics-info-electric-potential"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "kirchhoffs-circuit-rules",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-dc-ch10-network-analysis"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "kirchhoff-circuit-laws",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-dc-ch10-network-analysis"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "rc-circuit-time-constant",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-dc-ch13-capacitors",
+   "kuphaldt-dc-ch16-rc-lr-time-constants",
+   "fitzpatrick-316-capacitance",
+   "fitzpatrick-316-energy-stored-capacitors"
+  ],
+  "removed": []
+ },
+ {
+  "sid": "rc-time-constant",
+  "v": "SOURCES",
+  "added": [
+   "kuphaldt-dc-ch13-capacitors",
+   "fitzpatrick-316-capacitance"
+  ],
+  "removed": []
+ }
+]

@@ -1,0 +1,73 @@
+{
+ "checked": "2026-12-13",
+ "cache": "/private/tmp/claude-501/s/035123021724/scratchpad/w8-verify",
+ "summary": {
+  "W8-A": {
+   "sentences": 28,
+   "verdicts": {
+    "SUPPORTED": 10,
+    "FIX": 16,
+    "FRAMING": 1,
+    "DROP": 1
+   },
+   "new_sources": 6,
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "issues": 0,
+   "quote_failures": 0
+  },
+  "W8-B": {
+   "sentences": 26,
+   "verdicts": {
+    "FIX": 12,
+    "SUPPORTED": 13,
+    "DROP": 1
+   },
+   "new_sources": 8,
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "issues": 0,
+   "quote_failures": 0
+  }
+ },
+ "problems": [
+  {
+   "group": "W8-A",
+   "issues": [],
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "W8-B",
+   "issues": [],
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  }
+ ],
+ "pages": {
+  "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html": "read",
+  "https://www.ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html": "read",
+  "https://hyperphysics.gsu.edu/hbase/magnetic/magfie.html": "read",
+  "https://hyperphysics.gsu.edu/hbase/magnetic/elemag.html": "read",
+  "https://hyperphysics.gsu.edu/hbase/magnetic/transf.html": "read",
+  "https://hyperphysics.gsu.edu/hbase/electric/phase.html": "read",
+  "https://hyperphysics.gsu.edu/hbase/electric/miccur.html": "read",
+  "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html": "read",
+  "https://hyperphysics.gsu.edu/hbase/electric/farlaw.html": "read",
+  "https://farside.ph.utexas.edu/teaching/316/lectures/node23.html": "read",
+  "https://farside.ph.utexas.edu/teaching/316/lectures/node24.html": "read",
+  "https://physics.info/electric-potential/": "read",
+  "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_10.html": "read",
+  "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_13.html": "read",
+  "https://www.ibiblio.org/kuphaldt/electricCircuits/DC/DC_16.html": "read",
+  "https://farside.ph.utexas.edu/teaching/316/lectures/node44.html": "read",
+  "https://farside.ph.utexas.edu/teaching/316/lectures/node47.html": "read",
+  "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html": "read"
+ }
+}

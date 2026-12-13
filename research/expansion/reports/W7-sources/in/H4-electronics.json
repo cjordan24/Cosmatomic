@@ -1,0 +1,2058 @@
+[
+ {
+  "slug": "ohms-law-engineering",
+  "title": "Ohm’s law in circuit design",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "ohm-1827",
+    "title": "Die galvanische Kette, mathematisch bearbeitet",
+    "url": "https://archive.org/details/diegalvanischeke00ohmg",
+    "usedFor": [
+     "S = A/L and its statement in words (p. 36)"
+    ]
+   },
+   {
+    "id": "hyperphysics-ohm",
+    "title": "Ohm’s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+    "usedFor": [
+     "for many conductors current is proportional to applied voltage; holds for “ohmic” materials whose V/I ratio is constant over a wide voltage range",
+     "W5: the same page states the voltage law (voltage changes around any closed loop sum to zero, a consequence of energy conservation) and the current law (current into a junction equals current out)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "ohms-law-engineering#1",
+    "field": "summary",
+    "text": "For an ohmic component, voltage equals current times resistance — the first tool for sizing any circuit.",
+    "w6": {
+     "v": "FIX",
+     "why": "'first tool for sizing any circuit' not on page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#2",
+    "field": "foundational.body",
+    "text": "Voltage (the electrical “push”, in volts) drives current (the flow of charge, in amperes) through a component.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#3",
+    "field": "foundational.body",
+    "text": "Resistance (in ohms) is how strongly the component opposes that flow.",
+    "w6": {
+     "v": "FIX",
+     "why": "page defines resistance as the V/I ratio, not as opposition strength"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#4",
+    "field": "foundational.body",
+    "text": "Ohm’s law links them: voltage = current × resistance.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#5",
+    "field": "foundational.body",
+    "text": "A torch bulb connected to a stronger battery glows brighter because more current flows through the same resistance.",
+    "w6": {
+     "v": "FIX",
+     "why": "bulb brightness and battery strength not on page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#6",
+    "field": "intermediate.body",
+    "text": "Engineers use V = IR three ways: to find the current a load will draw, to choose a resistor that limits current (for example to protect an LED), and to find the voltage dropped across a part.",
+    "w6": {
+     "v": "FIX",
+     "why": "LED and 'three ways' detail not on page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#7",
+    "field": "intermediate.body",
+    "text": "Example arithmetic: 12 V across 4 Ω gives 3 A.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#8",
+    "field": "intermediate.body",
+    "text": "Components that obey this straight-line relation are called ohmic; those that do not — such as diodes — are nonohmic.",
+    "w6": {
+     "v": "FIX",
+     "why": "diodes/nonohmic naming not on page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#9",
+    "field": "intermediate.steps",
+    "text": "Identify the two known quantities.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#10",
+    "field": "intermediate.steps",
+    "text": "Rearrange: I = V/R, R = V/I, or V = IR.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#11",
+    "field": "intermediate.steps",
+    "text": "Check units: volts, amperes, ohms.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#12",
+    "field": "advanced.body",
+    "text": "Ohm’s law is empirical, not fundamental: resistance of real conductors changes with temperature, and many devices (diodes, transistors, gas discharges) have curved current–voltage characteristics.",
+    "w6": {
+     "v": "FIX",
+     "why": "temperature, devices, 'empirical' not on page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#13",
+    "field": "advanced.body",
+    "text": "For those, engineers linearise around an operating point using the small-signal resistance dV/dI.",
+    "w6": {
+     "v": "DROP",
+     "why": "small-signal resistance/linearisation not on any readable cited page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#14",
+    "field": "advanced.body",
+    "text": "Resistance is measured with an ohmmeter (which drives a known current) or, for low values, a four-wire (Kelvin) measurement that excludes lead resistance.",
+    "w6": {
+     "v": "DROP",
+     "why": "ohmmeter and Kelvin measurement not on any readable cited page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#15",
+    "field": "analogy.text",
+    "text": "Water pressure pushes water through a narrow pipe; a narrower pipe (more resistance) lets less water through at the same pressure.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical water analogy"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#16",
+    "field": "analogy.limits",
+    "text": "Water flow in pipes is not linear in pressure once flow turns turbulent, and electric charge does not “fill up” a wire the way water fills a pipe.",
+    "w6": {
+     "v": "DROP",
+     "why": "claims about turbulence and charge not on any cited page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#17",
+    "field": "equations.expr",
+    "text": "Ohm’s law: V = I·R",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#18",
+    "field": "equations.validity",
+    "text": "Ohmic components at constant temperature; not diodes, transistors or other nonlinear devices.",
+    "w6": {
+     "v": "FIX",
+     "why": "constant temperature and device exclusions not on page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#19",
+    "field": "equations.variable",
+    "text": "V = voltage across the component [V]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#20",
+    "field": "equations.variable",
+    "text": "I = current through it [A]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#21",
+    "field": "equations.variable",
+    "text": "R = resistance [Ω]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#22",
+    "field": "misconceptions.claim",
+    "text": "Ohm’s law applies to every electrical component.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#23",
+    "field": "misconceptions.correction",
+    "text": "Only to ohmic ones.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#24",
+    "field": "misconceptions.correction",
+    "text": "A diode’s current rises exponentially with voltage, so it has no single resistance.",
+    "w6": {
+     "v": "DROP",
+     "why": "diode exponential law not on any cited page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#25",
+    "field": "misconceptions.claim",
+    "text": "A battery supplies a fixed current.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#26",
+    "field": "misconceptions.correction",
+    "text": "A battery supplies a (roughly) fixed voltage; the current depends on the resistance connected to it.",
+    "w6": {
+     "v": "DROP",
+     "why": "battery behaviour not on any cited page"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#27",
+    "field": "history (cites ohm-1827)",
+    "text": "Georg Ohm published his mathematical treatment of the galvanic circuit in 1827.",
+    "w6": {
+     "v": "FIX",
+     "why": "catalogue page gives title, author, 1827; 'mathematical treatment' not shown"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#28",
+    "field": "crossField.physics",
+    "text": "The physics page explains what current, voltage and resistance are and treats Ohm’s law as a property of materials: a material is called ohmic when the ratio V/I stays constant over a wide range of voltages.",
+    "w6": {
+     "v": "FIX",
+     "why": "claims about the sibling page's contents not checkable; kept the supported part"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#29",
+    "field": "crossField.physics",
+    "text": "It asks why charge flows and when the straight-line relation holds.",
+    "w6": {
+     "v": "FIX",
+     "why": "original describes sibling page; page gives the microscopic view"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#30",
+    "field": "crossField.physics",
+    "text": "Here the same relation is a design rule.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "transition sentence"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#31",
+    "field": "crossField.physics",
+    "text": "In circuit courses such as MIT’s 6.002 the resistor is one of a few ideal lumped elements — resistor V = IR, voltage source V = V₀, current source I = I₀ — and current is counted positive flowing into an element’s + terminal, so the power v·i it consumes comes out positive (6.002 calls this the associated variables discipline).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "ohms-law-engineering#32",
+    "field": "crossField.physics",
+    "text": "Engineers also allow for parts that are not ideal: a real battery has internal resistance, so its terminal voltage drops as it delivers current, and resistors are made to a stated tolerance, marked on colour-coded resistors as 5 % (gold band) or 10 % (silver).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "series-parallel-resistors",
+  "title": "Series and parallel circuits",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "series-parallel-resistors#1",
+    "field": "summary",
+    "text": "In series the current is shared and resistances add; in parallel the voltage is shared and conductances add.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#2",
+    "field": "foundational.body",
+    "text": "In a series circuit, parts are connected one after another with no branches, so the same current passes through each.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#3",
+    "field": "foundational.body",
+    "text": "A break anywhere opens the only path, and an open circuit carries no current.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#4",
+    "field": "foundational.body",
+    "text": "In a parallel circuit, each part is connected across the same two points, so each has the same voltage across it.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#5",
+    "field": "foundational.body",
+    "text": "Loads such as lamps and heaters are generally connected in parallel across the power supply.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#6",
+    "field": "intermediate.body",
+    "text": "Series: because charge is conserved, the current is the same in each resistor; the voltage drops add up to the supply voltage, and the equivalent resistance is the sum R₁ + R₂ + … If one resistance is much larger than the others, it sets most of the total.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#7",
+    "field": "intermediate.body",
+    "text": "Parallel: the voltage across each branch is the same, the supply current divides among the branches, and the equivalent resistance follows from 1/R = 1/R₁ + 1/R₂ + ….",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#8",
+    "field": "intermediate.body",
+    "text": "Every branch adds a term, so an extra branch lowers the total.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#9",
+    "field": "intermediate.body",
+    "text": "If one branch has a much smaller resistance than the rest, almost all the current takes it — which is why a short circuit draws nearly all the current.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#10",
+    "field": "intermediate.body",
+    "text": "Circuit engineers often work with conductance G = 1/R.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#11",
+    "field": "intermediate.body",
+    "text": "In parallel, conductances simply add: G = G₁ + G₂ + …",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#12",
+    "field": "advanced.body",
+    "text": "Real networks are reduced step by step, replacing series and parallel groups by their equivalents.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#13",
+    "field": "advanced.body",
+    "text": "A network that is not made only of such groups, such as a bridge, is solved with Kirchhoff’s laws or the node method.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#14",
+    "field": "advanced.body",
+    "text": "Sources and meters have resistance of their own.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#15",
+    "field": "advanced.body",
+    "text": "A real battery has internal resistance, so its terminal voltage falls as it delivers current; an ideal ammeter would have zero resistance and an ideal voltmeter infinite resistance.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#16",
+    "field": "advanced.body",
+    "text": "When these resistances are not negligible, they must be included in the network.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#17",
+    "field": "equations.expr",
+    "text": "Series: R_s = R₁ + R₂ + … + R_N",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#18",
+    "field": "equations.variable",
+    "text": "R_s = equivalent series resistance [Ω]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#19",
+    "field": "equations.variable",
+    "text": "Rᵢ = individual resistances [Ω]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#20",
+    "field": "equations.expr",
+    "text": "Parallel: 1/R_p = 1/R₁ + 1/R₂ + … + 1/R_N",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#21",
+    "field": "equations.validity",
+    "text": "Ohmic resistors; ideal connecting wires.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#22",
+    "field": "equations.variable",
+    "text": "R_p = equivalent parallel resistance [Ω]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#23",
+    "field": "equations.variable",
+    "text": "Rᵢ = individual resistances [Ω]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#24",
+    "field": "misconceptions.claim",
+    "text": "Adding more resistors always increases total resistance.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#25",
+    "field": "misconceptions.correction",
+    "text": "Only in series.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "series-parallel-resistors#26",
+    "field": "misconceptions.correction",
+    "text": "In parallel, each extra branch gives current another path, so total resistance falls.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "voltage-divider",
+  "title": "The voltage divider",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-voltage-divider",
+    "title": "Voltage Divider",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/voldiv.html",
+    "usedFor": [
+     "the two-resistor divider is often used to supply a voltage different from that of an available battery; output voltage depends on the load it drives",
+     "loaded output uses the parallel resistance of R₂ and the load R_L; a larger R₂ compared with R₁ gives a larger output; a load smaller than R₂ diminishes the output and requires a larger current and total power from the supply"
+    ]
+   },
+   {
+    "id": "mit-6002-l3-thevenin",
+    "title": "Lecture 3: Superposition, Thévenin and Norton",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+    "usedFor": [
+     "node equations of a linear network written as G·e = S (conductance matrix × node voltages = linear sum of sources)",
+     "example: source V through R₁ to a node with R₂ to ground and current I injected gives e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂); with I = 0, e_V = V·R₂/(R₁ + R₂)",
+     "Thévenin equivalent v = v_TH + R_TH·i: v_TH is the open-circuit voltage at the port, R_TH the resistance seen from the port with sources set to zero",
+     "summary slide: lumped matter discipline → lumped circuit abstraction, “Physics → EE”"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "voltage-divider#1",
+    "field": "summary",
+    "text": "Two resistors in series split a voltage in proportion to their resistances — the basis of sensors and level shifting.",
+    "w6": {
+     "v": "FIX",
+     "why": "sensors/level shifting and proportional split not on readable page"
+    }
+   },
+   {
+    "sid": "voltage-divider#2",
+    "field": "foundational.body",
+    "text": "Put two resistors one after the other across a battery and the battery’s voltage is shared between them.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "voltage-divider#3",
+    "field": "foundational.body",
+    "text": "The bigger resistor gets the bigger share.",
+    "w6": {
+     "v": "FIX",
+     "why": "page gives R2 vs R1 only"
+    }
+   },
+   {
+    "sid": "voltage-divider#4",
+    "field": "foundational.body",
+    "text": "Dividers are often used to get a voltage different from the one the available battery gives.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "voltage-divider#5",
+    "field": "intermediate.body",
+    "text": "The same current flows through both series resistors, I = V_in/(R₁ + R₂), so the output taken across R₂ is V_out = I·R₂ = V_in·R₂/(R₁ + R₂).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable; hyperphysics formula is an image"
+    }
+   },
+   {
+    "sid": "voltage-divider#6",
+    "field": "intermediate.body",
+    "text": "The ratio V_out/V_in is fixed by the two resistors alone.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "voltage-divider#7",
+    "field": "intermediate.body",
+    "text": "Making R₂ larger compared with R₁ gives a larger output voltage.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "voltage-divider#8",
+    "field": "advanced.body",
+    "text": "The formula assumes nothing draws current from the output.",
+    "w6": {
+     "v": "FIX",
+     "why": "'assumes nothing draws current' not stated as such"
+    }
+   },
+   {
+    "sid": "voltage-divider#9",
+    "field": "advanced.body",
+    "text": "A load R_L connected across R₂ is in parallel with it, so the output is set by R₂ and R_L in parallel.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "voltage-divider#10",
+    "field": "advanced.body",
+    "text": "A load smaller than R₂ pulls the output down and makes the supply deliver more current and power.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "voltage-divider#11",
+    "field": "advanced.body",
+    "text": "Circuit analysis makes this precise.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "transition sentence"
+    }
+   },
+   {
+    "sid": "voltage-divider#12",
+    "field": "advanced.body",
+    "text": "If a current I is fed into the output node, the node voltage is e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "voltage-divider#13",
+    "field": "advanced.body",
+    "text": "Seen from its output, the divider therefore behaves like a source of V·R₂/(R₁ + R₂) behind a resistance R₁R₂/(R₁ + R₂) — its Thévenin equivalent — and that internal resistance is why loading lowers the output.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "voltage-divider#14",
+    "field": "equations.expr",
+    "text": "Unloaded divider: V_out = V_in · R₂ / (R₁ + R₂)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "voltage-divider#15",
+    "field": "equations.validity",
+    "text": "No current drawn at the output.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "voltage-divider#16",
+    "field": "equations.validity",
+    "text": "A load across R₂ is in parallel with it and lowers V_out.",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "voltage-divider#17",
+    "field": "equations.variable",
+    "text": "V_in = voltage across the pair [V]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable; page symbols are images"
+    }
+   },
+   {
+    "sid": "voltage-divider#18",
+    "field": "equations.variable",
+    "text": "V_out = voltage across R₂ [V]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable; page symbols are images"
+    }
+   },
+   {
+    "sid": "voltage-divider#19",
+    "field": "equations.variable",
+    "text": "R₁, R₂ = the two series resistances [Ω]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable; page symbols are images"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "electrical-power-dissipation",
+  "title": "Electrical power and heating",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "eia-td-losses",
+    "title": "How much electricity is lost in transmission and distribution?",
+    "url": "https://www.eia.gov/tools/faqs/faq.php?id=105&t=3",
+    "usedFor": [
+     "T&D losses about 5 %"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electrical-power-dissipation#1",
+    "field": "summary",
+    "text": "Power delivered to a component is current times voltage; in a resistor it all becomes heat, rising with the square of current.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#2",
+    "field": "foundational.body",
+    "text": "Power is how fast energy is transferred, measured in watts.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#3",
+    "field": "foundational.body",
+    "text": "For an electrical device it equals voltage × current.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#4",
+    "field": "foundational.body",
+    "text": "A kettle draws a large current to deliver a lot of power as heat.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#5",
+    "field": "foundational.body",
+    "text": "Every wire and resistor turns some electrical energy into heat.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#6",
+    "field": "foundational.body",
+    "text": "That is useful in a toaster, and wasteful in a power line.",
+    "w6": {
+     "v": "FIX",
+     "why": "page gives loss figure only; toaster claim not on page"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#7",
+    "field": "intermediate.body",
+    "text": "P = IV holds for any device.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#8",
+    "field": "intermediate.body",
+    "text": "For a resistor, substituting Ohm’s law gives P = I²R = V²/R.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#9",
+    "field": "intermediate.body",
+    "text": "Because heating grows with the square of current, doubling the current through the same resistance quadruples the heat.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#10",
+    "field": "intermediate.body",
+    "text": "This is why electricity is transmitted at high voltage: for the same power, a higher voltage needs a lower current, and the I²R loss in the lines falls.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#11",
+    "field": "advanced.body",
+    "text": "Components carry a power rating; exceeding it raises temperature until the part fails, so designs include a margin and heat-sinking.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#12",
+    "field": "advanced.body",
+    "text": "For AC, the formulas use root-mean-square values, and with reactive loads the average power is I_rms·V_rms·cos φ.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#13",
+    "field": "equations.expr",
+    "text": "Electric power: P = I·V",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#14",
+    "field": "equations.variable",
+    "text": "P = power [W]",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#15",
+    "field": "equations.variable",
+    "text": "I = current [A]",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#16",
+    "field": "equations.variable",
+    "text": "V = voltage across the device [V]",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#17",
+    "field": "equations.expr",
+    "text": "Power in a resistor: P = I²·R = V²/R",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#18",
+    "field": "equations.validity",
+    "text": "Ohmic resistors (DC, or AC with rms values and purely resistive loads).",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#19",
+    "field": "equations.variable",
+    "text": "R = resistance [Ω]",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#20",
+    "field": "misconceptions.claim",
+    "text": "A higher-resistance bulb always glows brighter.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#21",
+    "field": "misconceptions.correction",
+    "text": "It depends on the circuit.",
+    "w6": {
+     "v": "DROP",
+     "why": "no cited page supports it"
+    }
+   },
+   {
+    "sid": "electrical-power-dissipation#22",
+    "field": "misconceptions.correction",
+    "text": "In parallel at fixed voltage, P = V²/R, so the lower-resistance bulb is brighter; in series, P = I²R favours the higher resistance.",
+    "w6": {
+     "v": "DROP",
+     "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "logic-gates",
+  "title": "Logic gates",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "shannon-1938",
+    "title": "A Symbolic Analysis of Relay and Switching Circuits",
+    "url": "https://archive.org/details/per_transactions-american-institute-of-electrical_1938_57",
+    "usedFor": [
+     "the analogy between switching circuits and Boolean logic; his hindrance convention and its dual (Table I and footnote, p. 714)"
+    ]
+   },
+   {
+    "id": "boole-1854",
+    "title": "An Investigation of the Laws of Thought",
+    "url": "https://archive.org/details/aninvestigation00boolgoog",
+    "usedFor": [
+     "the law x² = x, eq. (2), p. 31"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "logic-gates#1",
+    "field": "summary",
+    "text": "Small circuits that compute AND, OR, NOT and their combinations on 1/0 signals — the building blocks of every computer.",
+    "w6": {
+     "v": "DROP",
+     "why": "gate and computer claims not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#2",
+    "field": "foundational.body",
+    "text": "A logic gate is a tiny electronic circuit that takes on/off signals (1 or 0) and produces an on/off answer.",
+    "w6": {
+     "v": "DROP",
+     "why": "electronic gate definition not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#3",
+    "field": "foundational.body",
+    "text": "An AND gate outputs 1 only if both inputs are 1; an OR gate outputs 1 if either is; a NOT gate flips its input.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title only; Boole's algebra text unread"
+    }
+   },
+   {
+    "sid": "logic-gates#4",
+    "field": "foundational.body",
+    "text": "Example: a car’s seat-belt warning — “ignition on AND belt NOT fastened” — is a two-gate circuit.",
+    "w6": {
+     "v": "DROP",
+     "why": "seat-belt example not on any page"
+    }
+   },
+   {
+    "sid": "logic-gates#5",
+    "field": "intermediate.body",
+    "text": "Each gate is described by a truth table listing its output for every input combination.",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#6",
+    "field": "intermediate.body",
+    "text": "Common gates: AND, OR, NOT, NAND (NOT-AND), NOR (NOT-OR), XOR (1 when inputs differ) and XNOR.",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#7",
+    "field": "intermediate.body",
+    "text": "Gates combine into larger circuits: an XOR and an AND make a half adder that adds two bits; chains of adders add whole binary numbers.",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#8",
+    "field": "intermediate.body",
+    "text": "NAND on its own can build every other gate.",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#9",
+    "field": "advanced.body",
+    "text": "In hardware a gate is a few transistors acting as switches.",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#10",
+    "field": "advanced.body",
+    "text": "Real gates take a finite time to switch (propagation delay), which limits clock speed, and they recognise a range of voltages as 0 or 1, giving noise margins.",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#11",
+    "field": "advanced.body",
+    "text": "Circuit designers minimise gate count with Boolean identities and Karnaugh maps, and verify timing across the slowest path.",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#12",
+    "field": "analogy.text",
+    "text": "Two light switches wired in series to one bulb make an AND gate; wired in parallel, an OR gate.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page is the 1938 AIEE volume record; paper text unread"
+    }
+   },
+   {
+    "sid": "logic-gates#13",
+    "field": "analogy.limits",
+    "text": "Mechanical switches are operated by hand; electronic gates are switched by other gates’ outputs, billions of times a second, and their output is regenerated to a clean level.",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#14",
+    "field": "equations.expr",
+    "text": "Half adder: S = A ⊕ B;  C = A·B",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#15",
+    "field": "equations.variable",
+    "text": "A, B = input bits",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#16",
+    "field": "equations.variable",
+    "text": "S = sum bit (XOR)",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#17",
+    "field": "equations.variable",
+    "text": "C = carry bit (AND)",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#18",
+    "field": "misconceptions.claim",
+    "text": "XOR and OR are the same.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "logic-gates#19",
+    "field": "misconceptions.correction",
+    "text": "OR gives 1 when both inputs are 1; XOR gives 0 in that case.",
+    "w6": {
+     "v": "DROP",
+     "why": "modern gate/hardware claim not on catalogue pages"
+    }
+   },
+   {
+    "sid": "logic-gates#20",
+    "field": "history (cites shannon-1938)",
+    "text": "Shannon (1938) showed that relay switching circuits can be analysed with Boolean algebra.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page is the 1938 AIEE volume record; Shannon paper text unread"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "semiconductor-doping",
+  "title": "Semiconductors and doping",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "tudelft-ocw-solar",
+    "title": "Solar Energy — 12.1 Crystalline silicon",
+    "url": "https://ocw.tudelft.nl/courses/solar-energy/",
+    "usedFor": [
+     "silicon’s band gap 1.12 eV, 1107 nm, indirect"
+    ]
+   },
+   {
+    "id": "shockley-1949",
+    "title": "The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors",
+    "url": "https://archive.org/details/bstj28-3-435",
+    "usedFor": [
+     "n- and p-type silicon and germanium, the rectifying p-n junction; the junction current, eq. (4.13), p. 460"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "semiconductor-doping#1",
+    "field": "summary",
+    "text": "Semiconductors like silicon conduct a little; adding tiny amounts of impurity (doping) controls whether electrons or holes carry current.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#2",
+    "field": "foundational.body",
+    "text": "A semiconductor is a material, such as silicon, that conducts electricity better than an insulator but much worse than a metal.",
+    "w6": {
+     "v": "DROP",
+     "why": "no readable cited page defines semiconductors"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#3",
+    "field": "foundational.body",
+    "text": "Crucially, its conductivity can be changed on purpose.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#4",
+    "field": "foundational.body",
+    "text": "Doping means adding a tiny trace of another element.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#5",
+    "field": "foundational.body",
+    "text": "Some impurities add spare electrons that can move (n-type); others leave gaps, called holes, that behave like moving positive charges (p-type).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#6",
+    "field": "foundational.body",
+    "text": "Every computer chip is built from such regions.",
+    "w6": {
+     "v": "DROP",
+     "why": "computer chip claim not on any cited page"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#7",
+    "field": "intermediate.body",
+    "text": "In a semiconductor the valence band is full and the conduction band is empty, separated by a fairly small energy gap — for silicon 1.12 eV — so heat or light can lift some electrons across.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "course landing page has no band-gap text; content in downloads"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#8",
+    "field": "intermediate.body",
+    "text": "Silicon has four valence electrons.",
+    "w6": {
+     "v": "DROP",
+     "why": "valence-electron count not on any readable page"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#9",
+    "field": "intermediate.body",
+    "text": "Adding an impurity with one more (arsenic) gives a donor: its extra electron becomes a carrier, making n-type material.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#10",
+    "field": "intermediate.body",
+    "text": "Adding one with one fewer (aluminium) gives an acceptor: it leaves a hole, making p-type material where holes are the main carriers.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#11",
+    "field": "advanced.body",
+    "text": "Donor levels lie just below the conduction band and acceptor levels just above the valence band, close enough that room-temperature thermal energy ionises them.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#12",
+    "field": "advanced.body",
+    "text": "Carrier density, and hence conductivity, is set by the dopant concentration rather than by temperature over a useful range.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#13",
+    "field": "advanced.body",
+    "text": "Doping is measured with Hall-effect and resistivity measurements.",
+    "w6": {
+     "v": "DROP",
+     "why": "Hall-effect measurement not on any cited page"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#14",
+    "field": "misconceptions.claim",
+    "text": "Holes are positively charged particles.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#15",
+    "field": "misconceptions.correction",
+    "text": "A hole is a missing electron in the valence band; it moves as nearby electrons shift into it, and behaves like a positive carrier.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#16",
+    "field": "misconceptions.claim",
+    "text": "n-type material is negatively charged.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "semiconductor-doping#17",
+    "field": "misconceptions.correction",
+    "text": "Doped material is electrically neutral overall; each free electron is balanced by a positive donor ion.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "pn-junction-diode",
+  "title": "The p-n junction diode",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "shockley-1949",
+    "title": "The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors",
+    "url": "https://archive.org/details/bstj28-3-435",
+    "usedFor": [
+     "n- and p-type silicon and germanium, the rectifying p-n junction; the junction current, eq. (4.13), p. 460"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "pn-junction-diode#1",
+    "field": "summary",
+    "text": "Where p-type meets n-type silicon a barrier forms that lets current flow easily one way and almost not at all the other.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#2",
+    "field": "foundational.body",
+    "text": "A diode is an electrical one-way valve.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#3",
+    "field": "foundational.body",
+    "text": "It lets current pass in one direction and blocks it in the other.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#4",
+    "field": "foundational.body",
+    "text": "It is made by joining p-type and n-type semiconductor.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#5",
+    "field": "foundational.body",
+    "text": "Phone chargers use diodes to turn the back-and-forth (AC) mains current into one-way (DC) current.",
+    "w6": {
+     "v": "DROP",
+     "why": "phone charger example not on catalogue page"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#6",
+    "field": "intermediate.body",
+    "text": "At the junction, electrons from the n-side diffuse across and fill holes on the p-side, leaving a thin depletion layer with fixed charges on each side.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#7",
+    "field": "intermediate.body",
+    "text": "Its electric field stops further diffusion.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#8",
+    "field": "intermediate.body",
+    "text": "Forward bias (positive terminal to the p-side) narrows the layer and current flows easily.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#9",
+    "field": "intermediate.body",
+    "text": "Reverse bias (positive to the n-side) widens it and only a tiny current flows — until breakdown, when it rises sharply.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#10",
+    "field": "advanced.body",
+    "text": "The ideal-diode (Shockley) equation describes the current: it rises exponentially with forward voltage and saturates at −I₀ in reverse.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#11",
+    "field": "advanced.body",
+    "text": "The diode is nonohmic, so it is characterised by its I–V curve rather than a resistance.",
+    "w6": {
+     "v": "DROP",
+     "why": "nonohmic claim not on catalogue page"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#12",
+    "field": "advanced.body",
+    "text": "Real diodes add series resistance, recombination current and breakdown, which the ideal equation omits.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#13",
+    "field": "equations.expr",
+    "text": "Ideal diode equation: I = I₀·(e^(eV/k_BT) − 1)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#14",
+    "field": "equations.validity",
+    "text": "Ideal junction; excludes series resistance, high injection and reverse breakdown.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#15",
+    "field": "equations.variable",
+    "text": "I = net current [A]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#16",
+    "field": "equations.variable",
+    "text": "I₀ = saturation current [A]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#17",
+    "field": "equations.variable",
+    "text": "e = elementary charge [C]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#18",
+    "field": "equations.variable",
+    "text": "V = bias voltage (positive = forward) [V]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#19",
+    "field": "equations.variable",
+    "text": "k_B = Boltzmann constant [J/K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#20",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#21",
+    "field": "misconceptions.claim",
+    "text": "A diode has zero current in reverse.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#22",
+    "field": "misconceptions.correction",
+    "text": "A small reverse saturation current flows, and large reverse voltages cause breakdown.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "pn-junction-diode#23",
+    "field": "history (cites shockley-1949)",
+    "text": "Shockley published the theory of the p-n junction and its current equation in 1949.",
+    "w6": {
+     "v": "FIX",
+     "why": "'its current equation' not shown on catalogue page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "transistor-switch",
+  "title": "The transistor as amplifier and switch",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "shockley-1949",
+    "title": "The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors",
+    "url": "https://archive.org/details/bstj28-3-435",
+    "usedFor": [
+     "n- and p-type silicon and germanium, the rectifying p-n junction; the junction current, eq. (4.13), p. 460"
+    ]
+   },
+   {
+    "id": "kilby-us3138743",
+    "title": "Miniaturized Electronic Circuits (US 3,138,743)",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3138743",
+    "usedFor": [
+     "“all components of the electronic circuit are completely integrated into the body of semiconductor material” (col. 2)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "transistor-switch#1",
+    "field": "summary",
+    "text": "A small current or voltage at one terminal controls a much larger current — enough to amplify signals or switch logic on and off.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "transistor-switch#2",
+    "field": "foundational.body",
+    "text": "A transistor is an electrically controlled valve.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "pedagogical analogy"
+    }
+   },
+   {
+    "sid": "transistor-switch#3",
+    "field": "foundational.body",
+    "text": "A small signal at its control terminal turns a much larger current on, off, or anywhere in between.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "transistor-switch#4",
+    "field": "foundational.body",
+    "text": "Used partly open, it amplifies — a microphone’s tiny signal drives a loudspeaker.",
+    "w6": {
+     "v": "DROP",
+     "why": "microphone example not on any cited page"
+    }
+   },
+   {
+    "sid": "transistor-switch#5",
+    "field": "foundational.body",
+    "text": "Used fully on or off, it is a switch, and billions of these switches make up a computer chip.",
+    "w6": {
+     "v": "DROP",
+     "why": "billions-of-switches claim not on any cited page"
+    }
+   },
+   {
+    "sid": "transistor-switch#6",
+    "field": "intermediate.body",
+    "text": "A junction transistor has three regions: emitter, a thin base, and collector.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "transistor-switch#7",
+    "field": "intermediate.body",
+    "text": "A small base current I_B controls a larger collector current I_C ≈ β·I_B, where β is the current gain.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "transistor-switch#8",
+    "field": "intermediate.body",
+    "text": "In digital circuits the transistor is driven hard on or fully off, acting as an on-off switch.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on any cited page"
+    }
+   },
+   {
+    "sid": "transistor-switch#9",
+    "field": "intermediate.body",
+    "text": "Logic gates are made from a few such switches.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on any cited page"
+    }
+   },
+   {
+    "sid": "transistor-switch#10",
+    "field": "advanced.body",
+    "text": "β varies between devices and with temperature, so amplifier designs use feedback to make gain depend on resistor ratios instead.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on any cited page"
+    }
+   },
+   {
+    "sid": "transistor-switch#11",
+    "field": "advanced.body",
+    "text": "Most modern digital chips use field-effect transistors (MOSFETs), controlled by gate voltage rather than base current; the integrated circuit puts all components into one piece of semiconductor.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "patent PDF not extractable; MOSFET clause also unsupported"
+    }
+   },
+   {
+    "sid": "transistor-switch#12",
+    "field": "equations.expr",
+    "text": "Current gain: I_C = β·I_B",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "transistor-switch#13",
+    "field": "equations.validity",
+    "text": "Bipolar transistor in its active (amplifying) region; not when saturated or cut off.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "transistor-switch#14",
+    "field": "equations.variable",
+    "text": "I_C = collector current [A]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "transistor-switch#15",
+    "field": "equations.variable",
+    "text": "I_B = base current [A]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "transistor-switch#16",
+    "field": "equations.variable",
+    "text": "β = current gain (dimensionless)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "catalogue page shows title/keywords only; paper text unread"
+    }
+   },
+   {
+    "sid": "transistor-switch#17",
+    "field": "misconceptions.claim",
+    "text": "A transistor creates energy when it amplifies.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "misconception statement being corrected"
+    }
+   },
+   {
+    "sid": "transistor-switch#18",
+    "field": "misconceptions.correction",
+    "text": "The extra power comes from the power supply; the transistor only controls how much flows.",
+    "w6": {
+     "v": "DROP",
+     "why": "power-supply claim not on any cited page"
+    }
+   },
+   {
+    "sid": "transistor-switch#19",
+    "field": "history (cites kilby-us3138743)",
+    "text": "Kilby’s patent described a circuit with all components integrated into the body of semiconductor material.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "patent PDF not extractable"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "boolean-algebra",
+  "title": "Boolean algebra",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "boole-1854",
+    "title": "An Investigation of the Laws of Thought",
+    "url": "https://archive.org/details/aninvestigation00boolgoog",
+    "usedFor": [
+     "the law x² = x, eq. (2), p. 31"
+    ]
+   },
+   {
+    "id": "shannon-1938",
+    "title": "A Symbolic Analysis of Relay and Switching Circuits",
+    "url": "https://archive.org/details/per_transactions-american-institute-of-electrical_1938_57",
+    "usedFor": [
+     "the analogy between switching circuits and Boolean logic; his hindrance convention and its dual (Table I and footnote, p. 714)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "boolean-algebra#1",
+    "field": "summary",
+    "text": "An algebra of true/false (1/0) values with AND, OR and NOT; the mathematics behind every digital circuit.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#2",
+    "field": "foundational.body",
+    "text": "Boolean algebra works with only two values: true and false, written 1 and 0.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#3",
+    "field": "foundational.body",
+    "text": "Instead of adding and multiplying ordinary numbers, it combines statements with AND, OR and NOT.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#4",
+    "field": "foundational.body",
+    "text": "Example: “the alarm sounds if the door is open AND the system is armed.” That rule is a Boolean expression, and a circuit can be built to follow it exactly.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "illustrative alarm example (pedagogical)"
+    }
+   },
+   {
+    "sid": "boolean-algebra#5",
+    "field": "intermediate.body",
+    "text": "AND gives 1 only when both inputs are 1; OR gives 1 when at least one input is 1; NOT swaps 1 and 0.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#6",
+    "field": "intermediate.body",
+    "text": "A truth table lists the output for every combination of inputs.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#7",
+    "field": "intermediate.body",
+    "text": "George Boole (1854) wrote the law x² = x: “x and x” is just x, true only for the values 0 and 1.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#8",
+    "field": "intermediate.body",
+    "text": "Claude Shannon (1938) showed that relay and switching circuits obey the same algebra, so logic could be designed with equations.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#9",
+    "field": "advanced.body",
+    "text": "Useful identities: De Morgan’s laws ¬(A∧B) = ¬A∨¬B and ¬(A∨B) = ¬A∧¬B; distributivity in both directions.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#10",
+    "field": "advanced.body",
+    "text": "Any Boolean function can be written as a sum of products from its truth table and then simplified.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#11",
+    "field": "advanced.body",
+    "text": "NAND alone (or NOR alone) is functionally complete — it can build every other function.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#12",
+    "field": "equations.expr",
+    "text": "Boole’s idempotent law: x² = x  (x·x = x)",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#13",
+    "field": "equations.validity",
+    "text": "Holds only for the values 0 and 1.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#14",
+    "field": "equations.variable",
+    "text": "x = a Boolean variable, 0 or 1",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#15",
+    "field": "equations.expr",
+    "text": "De Morgan’s laws: ¬(A ∧ B) = ¬A ∨ ¬B;  ¬(A ∨ B) = ¬A ∧ ¬B",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#16",
+    "field": "equations.variable",
+    "text": "A, B = Boolean variables",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#17",
+    "field": "equations.variable",
+    "text": "∧, ∨, ¬ = AND, OR, NOT",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#18",
+    "field": "misconceptions.claim",
+    "text": "In Boolean algebra 1 + 1 = 2.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "states the misconception being corrected"
+    }
+   },
+   {
+    "sid": "boolean-algebra#19",
+    "field": "misconceptions.correction",
+    "text": "With + read as OR, 1 + 1 = 1.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#20",
+    "field": "misconceptions.correction",
+    "text": "Binary arithmetic (where 1 + 1 = 10₂) is a different operation built from XOR and AND.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#21",
+    "field": "history (cites boole-1854)",
+    "text": "Boole stated the law x² = x as a law of thought in 1854.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   },
+   {
+    "sid": "boolean-algebra#22",
+    "field": "history (cites shannon-1938)",
+    "text": "Shannon’s 1938 paper drew the analogy between relay switching circuits and Boolean logic.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "archive.org item page gives only metadata (title, date, author or journal volume); scan text not readable here, so this content cannot be confirmed"
+    }
+   }
+  ]
+ }
+]

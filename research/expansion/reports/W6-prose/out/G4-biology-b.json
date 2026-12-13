@@ -1,0 +1,3213 @@
+{
+ "group": "G4-biology-b",
+ "pages": [
+  {
+   "url": "https://www.genome.gov/genetics-glossary/DNA-Replication",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Double-Helix",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Genetic-Code",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/06%3A_Gene_Expression/6.02%3A_The_Transcription_of_DNA_into_RNA",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/06%3A_Gene_Expression/6.04%3A_The_Translation_of_RNA_into_Proteins",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/06%3A_Gene_Expression/6.06%3A_Expressed_Sequence_Tags",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Mendelian-Inheritance",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/08%3A_The_Genetic_Consequences_of_Meiosis/8.01%3A_Mendel's_Monohybrid_Crosses",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Linkage",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Meiosis",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Crossing-Over",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/08%3A_The_Genetic_Consequences_of_Meiosis/8.04%3A_Genetic_linkage_and_Genetic_Maps",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/08%3A_The_Genetic_Consequences_of_Meiosis/8.05%3A_Gene_Mapping_with_Three-point_Crosses",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.06%3A_The_Hardy-Weinberg_Equilibrium",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Mutation",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Evolution",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.05%3A_Mutation_and_Evolution",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/10%3A_Mutation/10.01%3A_Mutations_-_Causes_and_Significance",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.nps.gov/subjects/geology/radiometric-age-dating.htm",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.nps.gov/articles/000/the-curious-case-of-the-old-dog-in-the-sand.htm",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.01%3A_Evolution_and_Adaptation",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.02%3A_Speciation",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.03%3A_The_Growth_of_Populations/17.3A%3A_The_Human_Population",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.01%3A_The_Malthusian_Growth_Model",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.02%3A_The_Logistic_Equation",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.03%3A_The_Growth_of_Populations/17.3B%3A_Principles_of_Population_Growth",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.04%3A_The_Lotka-Volterra_Predator-Prey_Model",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.04%3A_Interactions_between_Species/17.4A%3A_Symbiosis",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematical_Biology_(Chasnov)/01%3A_Population_Dynamics/1.03%3A_A_Model_of_Species_Competition",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.nps.gov/im/sean/seaotters.htm",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.01%3A_Energy_Flow_through_the_Biosphere/17.1B%3A_Food_Chains_and_Food_Webs",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.01%3A_Energy_Flow_through_the_Biosphere/17.1A%3A_Ecosystem_Productivity",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/17%3A_Ecology/17.02%3A_Cycles_of_Matter_in_the_Biosphere/17.2B%3A_Nitrogen_Cycle",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://content.byui.edu/file/a236934c-3c60-4fe9-90aa-d343b3e3a640/1/module1/readings/homeo_explained.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://content.byui.edu/file/a236934c-3c60-4fe9-90aa-d343b3e3a640/1/module1/readings/homeo_feedback.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.06%3A_Hormones/15.6.01%3A_Human_Hormones",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1949_108",
+   "status": "failed",
+   "note": "page fetched but is only the Internet Archive volume landing page (Journal of Physiology volume); no article text, equations or tables"
+  },
+  {
+   "url": "https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1952_117",
+   "status": "failed",
+   "note": "page fetched but is only the Internet Archive volume landing page (Journal of Physiology volume); no article text, equations or tables"
+  },
+  {
+   "url": "https://www.nigms.nih.gov/biobeat/2022/02/science-snippet-get-to-know-your-nerve-cells",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://doi.org/10.1002/cne.21974",
+   "status": "failed",
+   "note": "HTTP 403; no sentence relies on it (brain neuron count not in the concept text)"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.08%3A_Nervous_System/15.8B%3A_Synapses",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/15%3A_The_Anatomy_and_Physiology_of_Animals/15.08%3A_Nervous_System/15.8A%3A_Neurons",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://med.libretexts.org/Bookshelves/Pharmacology_and_Neuroscience/Neuroscience_(Ju)/03%3A_Fundamental_Neuroscience_Techniques/3.02%3A_Patch-Clamp_Electrophysiology",
+   "status": "read",
+   "note": ""
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "dna-replication#1",
+   "v": "FIX",
+   "new": "Before a cell divides its DNA is copied by DNA polymerases, with each of the two complementary strands acting as the template for making the other.",
+   "src": "nhgri-gg-double-helix",
+   "quote": "two complementary strands of DNA that each provide the template for making the other strand",
+   "why": "helicase, 5'->3', semiconservative detail not on pages"
+  },
+  {
+   "sid": "dna-replication#2",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-dna-replication",
+   "quote": "Before a cell divides, it must first copy (or replicate) its entire genome"
+  },
+  {
+   "sid": "dna-replication#3",
+   "v": "FIX",
+   "new": "Each old strand of the double helix is used as a template (a pattern) to build a new partner strand, following the pairing rule A–T and C–G.",
+   "src": "nhgri-gg-double-helix",
+   "quote": "adenine bonds with thymine, and cytosine bonds with guanine",
+   "why": "'unzipped' step not on page; template and pairing are"
+  },
+  {
+   "sid": "dna-replication#4",
+   "v": "FIX",
+   "new": "Each of the two strands is the template for making its partner strand, like a zip where each half gets a fresh partner.",
+   "src": "nhgri-gg-double-helix",
+   "quote": "two complementary strands of DNA that each provide the template for making the other strand",
+   "why": "one-old-one-new claim not on page; template claim is"
+  },
+  {
+   "sid": "dna-replication#5",
+   "v": "DROP",
+   "why": "semiconservative replication not stated on cited pages"
+  },
+  {
+   "sid": "dna-replication#6",
+   "v": "DROP",
+   "why": "density-labelling experiments not on cited pages"
+  },
+  {
+   "sid": "dna-replication#7",
+   "v": "FRAMING",
+   "why": "transition label"
+  },
+  {
+   "sid": "dna-replication#8",
+   "v": "DROP",
+   "why": "enzyme/fork/origin details not on cited pages"
+  },
+  {
+   "sid": "dna-replication#9",
+   "v": "DROP",
+   "why": "enzyme/fork/origin details not on cited pages"
+  },
+  {
+   "sid": "dna-replication#10",
+   "v": "DROP",
+   "why": "enzyme/fork/origin details not on cited pages"
+  },
+  {
+   "sid": "dna-replication#11",
+   "v": "DROP",
+   "why": "enzyme/fork/origin details not on cited pages"
+  },
+  {
+   "sid": "dna-replication#12",
+   "v": "DROP",
+   "why": "enzyme/fork/origin details not on cited pages"
+  },
+  {
+   "sid": "dna-replication#14",
+   "v": "DROP",
+   "why": "enzyme/fork/origin details not on cited pages"
+  },
+  {
+   "sid": "dna-replication#13",
+   "v": "FIX",
+   "new": "Copying all the DNA of a single human cell takes several hours of pure copying time.",
+   "src": "nhgri-gg-dna-replication",
+   "quote": "Replicating all of the DNA in a single human cell takes several hours of just pure copying time.",
+   "why": "origins clause not on page"
+  },
+  {
+   "sid": "dna-replication#15",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "dna-replication#16",
+   "v": "DROP",
+   "why": "claims about strand directions and fragments not on cited pages"
+  },
+  {
+   "sid": "dna-replication#17",
+   "v": "DROP",
+   "why": "equation not on cited pages"
+  },
+  {
+   "sid": "dna-replication#18",
+   "v": "DROP",
+   "why": "equation not on cited pages"
+  },
+  {
+   "sid": "dna-replication#19",
+   "v": "DROP",
+   "why": "equation not on cited pages"
+  },
+  {
+   "sid": "dna-replication#20",
+   "v": "DROP",
+   "why": "equation not on cited pages"
+  },
+  {
+   "sid": "dna-replication#21",
+   "v": "DROP",
+   "why": "equation not on cited pages"
+  },
+  {
+   "sid": "dna-replication#22",
+   "v": "DROP",
+   "why": "misconception content not on cited pages"
+  },
+  {
+   "sid": "dna-replication#23",
+   "v": "DROP",
+   "why": "misconception content not on cited pages"
+  },
+  {
+   "sid": "dna-replication#24",
+   "v": "DROP",
+   "why": "misconception content not on cited pages"
+  },
+  {
+   "sid": "dna-replication#25",
+   "v": "DROP",
+   "why": "misconception content not on cited pages"
+  },
+  {
+   "sid": "gene-expression-central-dogma#1",
+   "v": "SUPPORTED",
+   "src": "nhgri-glossary",
+   "quote": "There are 64 different codons: 61 specify amino acids and 3 are used as stop signals."
+  },
+  {
+   "sid": "gene-expression-central-dogma#2",
+   "v": "FIX",
+   "new": "A gene holds the instructions that tell a cell how to make a specific protein.",
+   "src": "nhgri-gg-genetic-code",
+   "quote": "instructions contained in a gene that tell a cell how to make a specific protein",
+   "why": "'stretch of DNA' wording not on page"
+  },
+  {
+   "sid": "gene-expression-central-dogma#3",
+   "v": "SUPPORTED",
+   "src": "nhgri-glossary",
+   "quote": "Translation takes place on ribosomes in the cell cytoplasm, where mRNA is read and translated into the string of amino acid chains"
+  },
+  {
+   "sid": "gene-expression-central-dogma#4",
+   "v": "SUPPORTED",
+   "src": "nhgri-glossary",
+   "quote": "forms a unit of genomic information encoding a particular amino acid or signaling the termination of protein synthesis"
+  },
+  {
+   "sid": "gene-expression-central-dogma#5",
+   "v": "SUPPORTED",
+   "src": "nhgri-glossary",
+   "quote": "There are 64 different codons: 61 specify amino acids and 3 are used as stop signals."
+  },
+  {
+   "sid": "gene-expression-central-dogma#6",
+   "v": "FIX",
+   "new": "The code is degenerate: most amino acids are encoded by synonymous codons that differ in the third position of the codon.",
+   "src": "kimball-bio-translation",
+   "quote": "Most of the amino acids are encoded by synonymous codons that differ in the third position of the codon.",
+   "why": "effect on point mutations not on pages"
+  },
+  {
+   "sid": "gene-expression-central-dogma#7",
+   "v": "FIX",
+   "new": "A few organisms and organelles use variants of the standard genetic code, which NCBI catalogues as separate translation tables.",
+   "src": "ncbi-genetic-codes",
+   "quote": "Differences from the Standard Code:",
+   "why": "'nearly universal' and 'almost all species' not stated"
+  },
+  {
+   "sid": "gene-expression-central-dogma#8",
+   "v": "DROP",
+   "why": "common origin inference not on cited pages"
+  },
+  {
+   "sid": "gene-expression-central-dogma#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-transcription",
+   "quote": "Some 50 different protein transcription factors bind to promoter sites, usually on the 5′ side of the gene to be transcribed."
+  },
+  {
+   "sid": "gene-expression-central-dogma#10",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-transcription",
+   "quote": "RNA polymerase III (Pol III). It transcribes the 5S rRNA genes and all the tRNA genes."
+  },
+  {
+   "sid": "gene-expression-central-dogma#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-transcription",
+   "quote": "This is a modified guanine (G) which is attached to the 5′ end of the pre-mRNA"
+  },
+  {
+   "sid": "gene-expression-central-dogma#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-transcription",
+   "quote": "It is now estimated that 92–94% of our genes produce pre-mRNAs that are alternatively-spliced."
+  },
+  {
+   "sid": "gene-expression-central-dogma#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-translation",
+   "quote": "The amino acid is attached to the appropriate tRNA by an activating enzyme (one of 20 aminoacyl-tRNA synthetases)"
+  },
+  {
+   "sid": "gene-expression-central-dogma#14",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-translation",
+   "quote": "It proceeds downstream (5' -> 3') until it encounters the start codon AUG."
+  },
+  {
+   "sid": "gene-expression-central-dogma#15",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-translation",
+   "quote": "There are no tRNA molecules with anticodons for STOP codons."
+  },
+  {
+   "sid": "gene-expression-central-dogma#16",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-translation",
+   "quote": "A single mRNA molecule usually has many ribosomes traveling along it, in various stages of synthesizing the protein."
+  },
+  {
+   "sid": "gene-expression-central-dogma#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-transcription",
+   "quote": "taken together non-coding RNAs probably account for three-quarters of the transcription going on in the nucleus."
+  },
+  {
+   "sid": "gene-expression-central-dogma#18",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-ests",
+   "quote": "ESTs are short (200–500 nucleotides) DNA sequences that can be used to identify a gene that is being expressed"
+  },
+  {
+   "sid": "gene-expression-central-dogma#19",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "gene-expression-central-dogma#20",
+   "v": "FIX",
+   "new": "Most genes code for specific proteins or segments of proteins, and the RNA and protein products of many genes regulate the expression of other genes.",
+   "src": "nhgri-glossary",
+   "quote": "The RNA and protein products of many genes serve to regulate the expression of other genes.",
+   "why": "trait-from-interaction and environment claim goes beyond pages"
+  },
+  {
+   "sid": "mendelian-inheritance#1",
+   "v": "FIX",
+   "new": "Alleles separate into different gametes (segregation), and Mendel found that the inheritance of one trait can be independent of another (independent assortment); his crosses approached a 3:1 ratio.",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "the factors separate and are distributed as units to each gamete",
+   "why": "9:3:3:1 not on pages"
+  },
+  {
+   "sid": "mendelian-inheritance#2",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "The organism inherits these factors from its parents, one from each."
+  },
+  {
+   "sid": "mendelian-inheritance#3",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "If an organism has two unlike factors (we call them alleles) for a characteristic"
+  },
+  {
+   "sid": "mendelian-inheritance#4",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "one may be expressed to the total exclusion of the other (dominant vs recessive)"
+  },
+  {
+   "sid": "mendelian-inheritance#5",
+   "v": "DROP",
+   "why": "eye colour example not on cited pages"
+  },
+  {
+   "sid": "mendelian-inheritance#6",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "Random union of equal numbers of R and r gametes produced an F2 generation with 25% RR and 50% Rr"
+  },
+  {
+   "sid": "mendelian-inheritance#7",
+   "v": "FIX",
+   "new": "Law of independent assortment: in crosses of peas that differed in two traits, the inheritance of one trait was independent of that of the other.",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "He found that the inheritance of one trait was independent of that of the other",
+   "why": "chromosome condition and 9:3:3:1 not on pages"
+  },
+  {
+   "sid": "mendelian-inheritance#8",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "Because the round trait is dominant, the phenotype of all the seeds was round."
+  },
+  {
+   "sid": "mendelian-inheritance#9",
+   "v": "DROP",
+   "why": "meiosis I / metaphase I mechanism not on cited pages"
+  },
+  {
+   "sid": "mendelian-inheritance#10",
+   "v": "FIX",
+   "new": "Dominance does not always hold: in many allele pairs both alleles affect the phenotype, so neither is fully dominant.",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "both members of many allelic pairs affect the phenotype; that is, neither is fully dominant",
+   "why": "incomplete dominance/codominance names not on page"
+  },
+  {
+   "sid": "mendelian-inheritance#11",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "The discovery of chromosomes — and their behavior during meiosis (2n -> n) and fertilization (n + n -> 2n)"
+  },
+  {
+   "sid": "mendelian-inheritance#12",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "Random union of equal numbers of R and r gametes produced an F2 generation with 25% RR and 50% Rr"
+  },
+  {
+   "sid": "mendelian-inheritance#13",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "two-thirds (372/565) of them produced both types of seeds in the F3"
+  },
+  {
+   "sid": "mendelian-inheritance#14",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "It \"tests\" the genotype in those cases where two different genotypes (like RR and Rr) produce the same phenotype."
+  },
+  {
+   "sid": "mendelian-inheritance#15",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "He crossed heterozygous round peas (Rr) with wrinkled (homozygous, rr) ones."
+  },
+  {
+   "sid": "mendelian-inheritance#16",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "He performed the cross and harvested 106 round peas and 101 wrinkled peas."
+  },
+  {
+   "sid": "mendelian-inheritance#17",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "The union of sperm and eggs is random."
+  },
+  {
+   "sid": "mendelian-inheritance#18",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "While his individual plants deviated widely from the expected 3:1 ratio, the group as a whole approached it quite closely."
+  },
+  {
+   "sid": "mendelian-inheritance#19",
+   "v": "FIX",
+   "new": "The model has exceptions: in many allele pairs neither allele is fully dominant, and several gene pairs can affect a phenotype together.",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "several different pairs of genes — often on different chromosomes — affect a phenotype additively with none being fully dominant",
+   "why": "'assumes ... one gene per trait' wording not on page"
+  },
+  {
+   "sid": "mendelian-inheritance#20",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "many gene loci are not inherited independently but show linkage"
+  },
+  {
+   "sid": "mendelian-inheritance#21",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "Random union of equal numbers of R and r gametes produced an F2 generation with 25% RR and 50% Rr"
+  },
+  {
+   "sid": "mendelian-inheritance#22",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "As the size of the sample gets larger, however, chance deviations become minimized and the ratios approach the theoretical predictions more closely."
+  },
+  {
+   "sid": "mendelian-inheritance#23",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "25% RR and 50% Rr — both with the round phenotype — and 25% rr with the wrinkled phenotype"
+  },
+  {
+   "sid": "mendelian-inheritance#24",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "Random union of equal numbers of R and r gametes"
+  },
+  {
+   "sid": "mendelian-inheritance#25",
+   "v": "SUPPORTED",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "Random union of equal numbers of R and r gametes produced an F2 generation with 25% RR and 50% Rr"
+  },
+  {
+   "sid": "mendelian-inheritance#26",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "mendelian-inheritance#27",
+   "v": "FIX",
+   "new": "Dominance describes how alleles show in a heterozygote: one allele may be expressed to the total exclusion of the other.",
+   "src": "kimball-mendel-monohybrid",
+   "quote": "one may be expressed to the total exclusion of the other (dominant vs recessive)",
+   "why": "population frequency contrast not on pages"
+  },
+  {
+   "sid": "genetic-linkage#1",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-linkage",
+   "quote": "Closely linked genes are less likely to experience recombination or crossing over between them during meiosis"
+  },
+  {
+   "sid": "genetic-linkage#2",
+   "v": "FIX",
+   "new": "Genes that sit near each other on the same chromosome are more likely to be inherited together, like neighbouring words on the same page of a torn-out book.",
+   "src": "nhgri-gg-linkage",
+   "quote": "The closer two genes or sequences are to each other on a chromosome, the greater the probability that they will be inherited together.",
+   "why": "'usually' overstated; page says more likely"
+  },
+  {
+   "sid": "genetic-linkage#3",
+   "v": "FIX",
+   "new": "Crossing over during meiosis swaps DNA between paired homologous chromosomes, giving new combinations of alleles in the gametes.",
+   "src": "nhgri-gg-crossing-over",
+   "quote": "the exchange of DNA between paired homologous chromosomes (one from each parent)",
+   "why": "'occasionally' not on page"
+  },
+  {
+   "sid": "genetic-linkage#4",
+   "v": "FIX",
+   "new": "Mendel's rule of independent assortment holds only if the genes are on separate chromosomes or widely separated on the same chromosome, so closely linked genes do not assort independently.",
+   "src": "kimball-linkage-maps",
+   "quote": "Today we know that this rule holds only if two conditions are met:",
+   "why": "9:3:3:1 claim not stated; condition is"
+  },
+  {
+   "sid": "genetic-linkage#5",
+   "v": "FIX",
+   "new": "The closer two genes are on a chromosome, the less likely crossing over is to separate them, so the fraction of recombinant offspring rises with distance.",
+   "src": "nhgri-gg-linkage",
+   "quote": "Closely linked genes are less likely to experience recombination or crossing over between them during meiosis",
+   "why": "first-genetic-maps claim not on pages"
+  },
+  {
+   "sid": "genetic-linkage#6",
+   "v": "SUPPORTED",
+   "src": "kimball-linkage-maps",
+   "quote": "Such a mating is called a test cross because it exposes the genotype of all the gametes of the strain being evaluated."
+  },
+  {
+   "sid": "genetic-linkage#7",
+   "v": "SUPPORTED",
+   "src": "kimball-linkage-maps",
+   "quote": "Csh, a recombinant"
+  },
+  {
+   "sid": "genetic-linkage#8",
+   "v": "FIX",
+   "new": "The recombination frequency is the percentage of test-cross offspring that are recombinants, and map distance in centimorgans (cM) follows from it; in the corn example, 3.0% recombinants between C and Sh corresponds to 3.0 cM.",
+   "src": "kimball-three-point-cross",
+   "quote": "The percentage of recombinants between C and Sh is 3.0%: 28/1000 of single recombinants plus 2/1000 double recombinants.",
+   "why": "explicit '1% to 1 cM' rule not on page; example is"
+  },
+  {
+   "sid": "genetic-linkage#9",
+   "v": "SUPPORTED",
+   "src": "kimball-three-point-cross",
+   "quote": "The percentage of recombinants between C and Sh is 3.0%: 28/1000 of single recombinants plus 2/1000 double recombinants."
+  },
+  {
+   "sid": "genetic-linkage#10",
+   "v": "SUPPORTED",
+   "src": "kimball-three-point-cross",
+   "quote": "Determine the rarest classes (here, C,sh,Bz and c,Sh,bz) because two crossovers between a pair of loci will be rarer than one."
+  },
+  {
+   "sid": "genetic-linkage#11",
+   "v": "SUPPORTED",
+   "src": "kimball-linkage-maps",
+   "quote": "Thus as the distance between two loci increases, the percentage of recombinants that forms understates the actual distance in centimorgans that separates them."
+  },
+  {
+   "sid": "genetic-linkage#12",
+   "v": "SUPPORTED",
+   "src": "kimball-three-point-cross",
+   "quote": "gives a map distance between C and Bz of 5.0 cM not the 4.6 cM revealed by the data"
+  },
+  {
+   "sid": "genetic-linkage#13",
+   "v": "SUPPORTED",
+   "src": "kimball-linkage-maps",
+   "quote": "So we cannot tell by simply counting recombinants whether a pair of gene loci is located far apart on the same chromosome"
+  },
+  {
+   "sid": "genetic-linkage#14",
+   "v": "FIX",
+   "new": "Recombination frequency: RF = (recombinant offspring ÷ total offspring) × 100%; map distance d is read from it in centimorgans (for C–Sh, 3.0% recombinants gives 3.0 cM).",
+   "src": "kimball-three-point-cross",
+   "quote": "The percentage of recombinants between C and Sh is 3.0%: 28/1000 of single recombinants plus 2/1000 double recombinants.",
+   "why": "general d ≈ RF (1%≈1 cM) rule not stated; example is"
+  },
+  {
+   "sid": "genetic-linkage#15",
+   "v": "SUPPORTED",
+   "src": "kimball-linkage-maps",
+   "quote": "Mapping by linkage analysis is best done with loci that are relatively close together; that is, within a few centimorgans of each other."
+  },
+  {
+   "sid": "genetic-linkage#16",
+   "v": "SUPPORTED",
+   "src": "kimball-linkage-maps",
+   "quote": "In fact, the recombination frequency is 2.0%"
+  },
+  {
+   "sid": "genetic-linkage#17",
+   "v": "SUPPORTED",
+   "src": "kimball-linkage-maps",
+   "quote": "Csh, a recombinant"
+  },
+  {
+   "sid": "genetic-linkage#18",
+   "v": "SUPPORTED",
+   "src": "kimball-three-point-cross",
+   "quote": "28/1000 of single recombinants plus 2/1000 double recombinants"
+  },
+  {
+   "sid": "genetic-linkage#19",
+   "v": "SUPPORTED",
+   "src": "kimball-three-point-cross",
+   "quote": "gives a more accurate measurement of the distance in cM separating the outermost loci"
+  },
+  {
+   "sid": "hardy-weinberg#1",
+   "v": "FIX",
+   "new": "So long as certain conditions are met, allele frequencies and genotype frequencies in a randomly breeding population stay constant from generation to generation, with genotype fractions p², 2pq and q².",
+   "src": "kimball-hardy-weinberg",
+   "quote": "So long as certain conditions are met (discussed below), gene frequencies and genotype ratios in a randomly-breeding population remain constant from generation to generation.",
+   "why": "'null model' wording not on page"
+  },
+  {
+   "sid": "hardy-weinberg#2",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "The total number of genes in a population is its gene pool."
+  },
+  {
+   "sid": "hardy-weinberg#3",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "gene frequencies and genotype ratios in a randomly-breeding population remain constant from generation to generation"
+  },
+  {
+   "sid": "hardy-weinberg#4",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "This is known as the Hardy-Weinberg law."
+  },
+  {
+   "sid": "hardy-weinberg#5",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Evolution involves changes in the gene pool. A population in Hardy-Weinberg equilibrium shows no change."
+  },
+  {
+   "sid": "hardy-weinberg#6",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "To see what forces lead to evolutionary change, we must examine the circumstances in which the Hardy-Weinberg law may fail to apply."
+  },
+  {
+   "sid": "hardy-weinberg#7",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Since p + q = 1, p = 0.8 and allele B makes up 80% of the gene pool."
+  },
+  {
+   "sid": "hardy-weinberg#8",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "80% of all the gametes in the population carry a dominant allele for black coat (B) and 20% carry the recessive allele for gray coat"
+  },
+  {
+   "sid": "hardy-weinberg#9",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "So we have duplicated the initial situation exactly."
+  },
+  {
+   "sid": "hardy-weinberg#10",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "we must examine the circumstances in which the Hardy-Weinberg law may fail to apply. There are five:"
+  },
+  {
+   "sid": "hardy-weinberg#11",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "To see what forces lead to evolutionary change, we must examine the circumstances in which the Hardy-Weinberg law may fail to apply."
+  },
+  {
+   "sid": "hardy-weinberg#12",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "The algebraic method enables us to work backward as well as forward."
+  },
+  {
+   "sid": "hardy-weinberg#13",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "q2 = 0.04, so q = 0.2, the frequency of the b allele in the gene pool."
+  },
+  {
+   "sid": "hardy-weinberg#14",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "So, recessive genes do not tend to be lost from a population no matter how small their representation."
+  },
+  {
+   "sid": "hardy-weinberg#15",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Under Hardy-Weinberg conditions, genes that have no present selective value will nonetheless be retained."
+  },
+  {
+   "sid": "hardy-weinberg#16",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Since p + q = 1, p = 0.8 and allele B makes up 80% of the gene pool."
+  },
+  {
+   "sid": "hardy-weinberg#17",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "represent the frequency of one gene in the pool"
+  },
+  {
+   "sid": "hardy-weinberg#18",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "the frequency of its single allele"
+  },
+  {
+   "sid": "hardy-weinberg#19",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Now let us look at an algebraic analysis of the same problem using the expansion of the binomial (p+q)2."
+  },
+  {
+   "sid": "hardy-weinberg#20",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "One of the cornerstones of the Hardy-Weinberg equilibrium is that mating in the population must be random."
+  },
+  {
+   "sid": "hardy-weinberg#21",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "64% homozygous for BB (0.8 x 0.8 = 0.64)"
+  },
+  {
+   "sid": "hardy-weinberg#22",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "32% Bb heterozygotes (0.8 x 0.2 x 2 = 0.32)"
+  },
+  {
+   "sid": "hardy-weinberg#23",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "4% homozygous (bb) for gray coat (0.2 x 0.2 = 0.04)"
+  },
+  {
+   "sid": "hardy-weinberg#24",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "hardy-weinberg#25",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "The heterozygous hamsters ensure that each generation will contain 4% gray hamsters."
+  },
+  {
+   "sid": "genetic-drift#1",
+   "v": "FIX",
+   "new": "Chance alone changes allele frequencies, mainly in small, isolated populations.",
+   "src": "nhgri-gg-genetic-drift",
+   "quote": "random fluctuations in the frequency of a particular version of a gene (allele) in a population",
+   "why": "bottleneck/founder events not on page"
+  },
+  {
+   "sid": "genetic-drift#2",
+   "v": "FIX",
+   "new": "Genetic drift is change in the frequency of a gene variant in a population caused by random chance.",
+   "src": "nhgri-gg-genetic-drift",
+   "quote": "Genetic drift is the change in frequency of an existing gene variant in the population due to random chance.",
+   "why": "survive-and-reproduce / no-advantage gloss not on page"
+  },
+  {
+   "sid": "genetic-drift#3",
+   "v": "FRAMING",
+   "why": "hypothetical illustration, not a claim about a real system"
+  },
+  {
+   "sid": "genetic-drift#4",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-genetic-drift",
+   "quote": "Genetic drift may cause gene variants to disappear completely and thereby reduce genetic variation."
+  },
+  {
+   "sid": "genetic-drift#5",
+   "v": "FIX",
+   "new": "Drift primarily affects small, isolated populations.",
+   "src": "nhgri-gg-genetic-drift",
+   "quote": "Though it primarily affects small, isolated populations, the effects of genetic drift can be strong",
+   "why": "'stronger in smaller' comparison not stated; 'primarily affects' is"
+  },
+  {
+   "sid": "genetic-drift#6",
+   "v": "DROP",
+   "why": "bottleneck and founder effect not on cited page"
+  },
+  {
+   "sid": "genetic-drift#7",
+   "v": "DROP",
+   "why": "bottleneck and founder effect not on cited page"
+  },
+  {
+   "sid": "genetic-drift#8",
+   "v": "DROP",
+   "why": "bottleneck and founder effect not on cited page"
+  },
+  {
+   "sid": "genetic-drift#9",
+   "v": "DROP",
+   "why": "Wright-Fisher / effective size content not on cited page"
+  },
+  {
+   "sid": "genetic-drift#10",
+   "v": "DROP",
+   "why": "Wright-Fisher / effective size content not on cited page"
+  },
+  {
+   "sid": "genetic-drift#11",
+   "v": "DROP",
+   "why": "Wright-Fisher / effective size content not on cited page"
+  },
+  {
+   "sid": "genetic-drift#12",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "genetic-drift#13",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "genetic-drift#14",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "genetic-drift#15",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "genetic-drift#16",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "genetic-drift#17",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "genetic-drift#18",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "genetic-drift#19",
+   "v": "FIX",
+   "new": "Drift changes allele frequencies by random chance and can make an allele disappear or become overwhelmingly frequent, especially in small populations.",
+   "src": "nhgri-gg-genetic-drift",
+   "quote": "sometimes causing traits to become overwhelmingly frequent or to disappear from a population",
+   "why": "'beneficial alleles' not on page"
+  },
+  {
+   "sid": "sources-of-genetic-variation#1",
+   "v": "FIX",
+   "new": "Mutation creates new alleles, gene flow can introduce new genes or alter existing gene frequencies, and nonrandom mating can alter gene frequencies.",
+   "src": "kimball-hardy-weinberg",
+   "quote": "This can introduce new genes or alter existing gene frequencies in the residents.",
+   "why": "'changes genotype proportions' wording not on page"
+  },
+  {
+   "sid": "sources-of-genetic-variation#2",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "these provide the raw material on which natural selection can act."
+  },
+  {
+   "sid": "sources-of-genetic-variation#3",
+   "v": "SUPPORTED",
+   "src": "kimball-mutation-evolution",
+   "quote": "Evolution absolutely depends on mutations because this is the only way that new alleles and new regulatory regions are created."
+  },
+  {
+   "sid": "sources-of-genetic-variation#4",
+   "v": "FIX",
+   "new": "Gene flow, when members of one population breed with immigrants from an adjacent population, can introduce new genes or alter existing gene frequencies.",
+   "src": "kimball-hardy-weinberg",
+   "quote": "members of one population may breed with occasional immigrants from an adjacent population of the same species.",
+   "why": "pollen movement not on page"
+  },
+  {
+   "sid": "sources-of-genetic-variation#5",
+   "v": "FIX",
+   "new": "Who mates with whom also matters: if individuals (usually females) are choosy in selecting mates, gene frequencies may become altered.",
+   "src": "kimball-hardy-weinberg",
+   "quote": "If individuals (usually females) are choosy in their selection of mates, the gene frequencies may become altered.",
+   "why": "peahen example not on page"
+  },
+  {
+   "sid": "sources-of-genetic-variation#6",
+   "v": "FIX",
+   "new": "Mutations are the raw materials of evolution: they are the only way new alleles are created, though most mutations we observe are harmful or, at best, neutral.",
+   "src": "kimball-mutation-evolution",
+   "quote": "Mutations are the raw materials of evolution.",
+   "why": "'most common source' and selection removal/spread not on page"
+  },
+  {
+   "sid": "sources-of-genetic-variation#7",
+   "v": "FIX",
+   "new": "Gene flow can introduce new genes or alter existing gene frequencies, and it increases the variability of the gene pool.",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Whether within a species or between species, gene flow increases the variability of the gene pool.",
+   "why": "'makes populations more similar' not on page"
+  },
+  {
+   "sid": "sources-of-genetic-variation#8",
+   "v": "FIX",
+   "new": "Nonrandom mating, such as choosy mate selection or assortative mating (preferring similar phenotypes), breaks a cornerstone of Hardy–Weinberg equilibrium and can alter gene frequencies.",
+   "src": "kimball-hardy-weinberg",
+   "quote": "One of the cornerstones of the Hardy-Weinberg equilibrium is that mating in the population must be random.",
+   "why": "geographic separation item not on page"
+  },
+  {
+   "sid": "sources-of-genetic-variation#9",
+   "v": "DROP",
+   "why": "meiosis and fertilisation reshuffling not on cited pages"
+  },
+  {
+   "sid": "sources-of-genetic-variation#10",
+   "v": "SUPPORTED",
+   "src": "kimball-mutation-evolution",
+   "quote": "Evolution absolutely depends on mutations because this is the only way that new alleles and new regulatory regions are created."
+  },
+  {
+   "sid": "sources-of-genetic-variation#11",
+   "v": "SUPPORTED",
+   "src": "kimball-mutation-causes",
+   "quote": "Most of these changes are quickly repaired. Those that are not result in a mutation. Thus, mutation is a failure of DNA repair."
+  },
+  {
+   "sid": "sources-of-genetic-variation#12",
+   "v": "SUPPORTED",
+   "src": "kimball-mutation-causes",
+   "quote": "With a missense mutation, the new nucleotide alters the codon so as to produce an altered amino acid in the protein product."
+  },
+  {
+   "sid": "sources-of-genetic-variation#13",
+   "v": "SUPPORTED",
+   "src": "kimball-mutation-evolution",
+   "quote": "most mutations that we observe are harmful (e.g., many missense mutations) or, at best, neutral"
+  },
+  {
+   "sid": "sources-of-genetic-variation#14",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-mutation",
+   "quote": "Germline mutations (that occur in eggs and sperm) can be passed on to offspring, while somatic mutations (that occur in body cells)"
+  },
+  {
+   "sid": "sources-of-genetic-variation#15",
+   "v": "SUPPORTED",
+   "src": "kimball-mutation-causes",
+   "quote": "They derived these numbers from comparing the complete genome sequence of two children and their parents."
+  },
+  {
+   "sid": "sources-of-genetic-variation#16",
+   "v": "SUPPORTED",
+   "src": "kimball-mutation-causes",
+   "quote": "that works out to some 70 new mutations in each child"
+  },
+  {
+   "sid": "sources-of-genetic-variation#17",
+   "v": "SUPPORTED",
+   "src": "kimball-mutation-causes",
+   "quote": "yielding a rate of 2.1 x 10-8 mutations per base pair per generation."
+  },
+  {
+   "sid": "sources-of-genetic-variation#18",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "By itself, this type of mutation probably plays only a minor role in evolution; the rates are simply too low."
+  },
+  {
+   "sid": "sources-of-genetic-variation#19",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "from 1–3% of our genes were acquired by introgression following mating between members of the two populations"
+  },
+  {
+   "sid": "sources-of-genetic-variation#20",
+   "v": "SUPPORTED",
+   "src": "kimball-hardy-weinberg",
+   "quote": "Inbreeding can alter the gene pool. This is because it predisposes to homozygosity."
+  },
+  {
+   "sid": "sources-of-genetic-variation#21",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "sources-of-genetic-variation#22",
+   "v": "FIX",
+   "new": "Mutations are the raw materials of evolution, providing the raw material on which natural selection can act.",
+   "src": "kimball-hardy-weinberg",
+   "quote": "these provide the raw material on which natural selection can act.",
+   "why": "'without regard to need' not on page"
+  },
+  {
+   "sid": "natural-selection#1",
+   "v": "FIX",
+   "new": "Mutations produce genomic variation, and individuals best at adapting to their surroundings leave behind more offspring, so over successive generations a species can change.",
+   "src": "nhgri-gg-evolution",
+   "quote": "Those individuals who are best at adapting to their surroundings leave behind more offspring than less well-adapted individuals.",
+   "why": "overproduction and heritability steps not on page"
+  },
+  {
+   "sid": "natural-selection#2",
+   "v": "DROP",
+   "why": "overproduction not on cited page"
+  },
+  {
+   "sid": "natural-selection#3",
+   "v": "DROP",
+   "why": "inherited variation claim not on cited page"
+  },
+  {
+   "sid": "natural-selection#4",
+   "v": "FIX",
+   "new": "Individuals best at adapting to their surroundings leave behind more offspring than less well-adapted individuals, so over successive generations a species may change.",
+   "src": "nhgri-gg-evolution",
+   "quote": "Those individuals who are best at adapting to their surroundings leave behind more offspring than less well-adapted individuals.",
+   "why": "'survive and reproduce' wording and 'become more common' go beyond page"
+  },
+  {
+   "sid": "natural-selection#5",
+   "v": "DROP",
+   "why": "antibiotic resistance example not on cited page"
+  },
+  {
+   "sid": "natural-selection#6",
+   "v": "DROP",
+   "why": "Darwin/Wallace and four-part list not on cited page"
+  },
+  {
+   "sid": "natural-selection#7",
+   "v": "DROP",
+   "why": "'descent with modification' not on cited page"
+  },
+  {
+   "sid": "natural-selection#8",
+   "v": "DROP",
+   "why": "populations-not-individuals claim not on cited page"
+  },
+  {
+   "sid": "natural-selection#9",
+   "v": "DROP",
+   "why": "phenotype/allele-frequency claim not on cited page"
+  },
+  {
+   "sid": "natural-selection#10",
+   "v": "DROP",
+   "why": "selection model details not on cited page"
+  },
+  {
+   "sid": "natural-selection#11",
+   "v": "DROP",
+   "why": "selection model details not on cited page"
+  },
+  {
+   "sid": "natural-selection#12",
+   "v": "DROP",
+   "why": "selection model details not on cited page"
+  },
+  {
+   "sid": "natural-selection#13",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "natural-selection#14",
+   "v": "FIX",
+   "new": "A sieve only lets variants through, whereas selection depends on which individuals leave behind more offspring.",
+   "src": "nhgri-gg-evolution",
+   "quote": "Those individuals who are best at adapting to their surroundings leave behind more offspring than less well-adapted individuals.",
+   "why": "claims about environments changing not on page"
+  },
+  {
+   "sid": "natural-selection#15",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "natural-selection#16",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "natural-selection#17",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "natural-selection#18",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "natural-selection#19",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "natural-selection#20",
+   "v": "DROP",
+   "why": "equation not on cited page"
+  },
+  {
+   "sid": "natural-selection#21",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "natural-selection#22",
+   "v": "FIX",
+   "new": "Evolution is the process by which living organisms change over time through changes in the genome, over successive generations.",
+   "src": "nhgri-gg-evolution",
+   "quote": "refers to the process by which living organisms change over time through changes in the genome",
+   "why": "'individuals develop and change' not on page"
+  },
+  {
+   "sid": "natural-selection#23",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "natural-selection#24",
+   "v": "FIX",
+   "new": "Evolution works through mutations that produce genomic variation; individuals best at adapting to their surroundings leave behind more offspring.",
+   "src": "nhgri-gg-evolution",
+   "quote": "Such evolutionary changes result from mutations that produce genomic variation",
+   "why": "'not goal-directed' not on page"
+  },
+  {
+   "sid": "natural-selection#25",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "natural-selection#26",
+   "v": "DROP",
+   "why": "meaning of 'theory' not on cited page"
+  },
+  {
+   "sid": "evidence-for-evolution#1",
+   "v": "DROP",
+   "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+  },
+  {
+   "sid": "evidence-for-evolution#2",
+   "v": "DROP",
+   "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+  },
+  {
+   "sid": "evidence-for-evolution#3",
+   "v": "DROP",
+   "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+  },
+  {
+   "sid": "evidence-for-evolution#4",
+   "v": "DROP",
+   "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+  },
+  {
+   "sid": "evidence-for-evolution#5",
+   "v": "DROP",
+   "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+  },
+  {
+   "sid": "evidence-for-evolution#6",
+   "v": "DROP",
+   "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+  },
+  {
+   "sid": "evidence-for-evolution#7",
+   "v": "DROP",
+   "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+  },
+  {
+   "sid": "evidence-for-evolution#8",
+   "v": "DROP",
+   "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+  },
+  {
+   "sid": "evidence-for-evolution#9",
+   "v": "DROP",
+   "why": "fossil/anatomy/embryology/biogeography/DNA-similarity claims not on cited pages"
+  },
+  {
+   "sid": "evidence-for-evolution#10",
+   "v": "DROP",
+   "why": "NCBI page lists code variants; 'near-universal' and DNA similarity not stated"
+  },
+  {
+   "sid": "evidence-for-evolution#11",
+   "v": "FIX",
+   "new": "Fossil ages are often found indirectly, by radiometric dating of nearby volcanic ash.",
+   "src": "nps-old-dog-in-the-sand-2022",
+   "quote": "We can then indirectly date fossils by determining the age range for a fossil relative to the dated ash in the same area.",
+   "why": "fossils are not dated directly in most cases"
+  },
+  {
+   "sid": "evidence-for-evolution#12",
+   "v": "SUPPORTED",
+   "src": "nps-radiometric-age-dating",
+   "quote": "the length of time it takes for one-half of the original atom of the radioactive isotope to decay into an atom of a new isotope."
+  },
+  {
+   "sid": "evidence-for-evolution#13",
+   "v": "SUPPORTED",
+   "src": "nps-radiometric-age-dating",
+   "quote": "Depending on the half-life and the material being dated, various methods are used."
+  },
+  {
+   "sid": "evidence-for-evolution#14",
+   "v": "SUPPORTED",
+   "src": "nps-radiometric-age-dating",
+   "quote": "Uranium-238 Lead-206 4.5 billion Zircon"
+  },
+  {
+   "sid": "evidence-for-evolution#15",
+   "v": "SUPPORTED",
+   "src": "nps-old-dog-in-the-sand-2022",
+   "quote": "the process of becoming a fossil often causes all the organic matter to be replaced with minerals and elements like calcite, iron, and silica."
+  },
+  {
+   "sid": "evidence-for-evolution#16",
+   "v": "SUPPORTED",
+   "src": "nps-old-dog-in-the-sand-2022",
+   "quote": "We used this to date fossil sites as either younger than (found above) or older than (found below) the suspected elevation of bed G."
+  },
+  {
+   "sid": "evidence-for-evolution#17",
+   "v": "SUPPORTED",
+   "src": "nps-old-dog-in-the-sand-2022",
+   "quote": "The fossil jaw and an associated foot bone were found well below the 3.84-million-year-old bed G ash layer."
+  },
+  {
+   "sid": "evidence-for-evolution#18",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "Here, then was natural selection at work. But did it produce evolution? The answer turned out to be yes."
+  },
+  {
+   "sid": "evidence-for-evolution#19",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "the average body size and beak depth of their offspring was greater than before (an increase of 4–5% for beak depth)"
+  },
+  {
+   "sid": "evidence-for-evolution#20",
+   "v": "SUPPORTED",
+   "src": "kimball-evolution-adaptation",
+   "quote": "In 1849, a coal-black mutant was found near Manchester, England. Within a century, this black form had increased to 90% of the population"
+  },
+  {
+   "sid": "speciation#1",
+   "v": "FIX",
+   "new": "New species often form when subpopulations are geographically isolated (allopatric); some evidence suggests they can also form without geographic separation (sympatric).",
+   "src": "kimball-speciation",
+   "quote": "The formation of two or more species often (some workers think always!) requires geographical isolation of subpopulations of the species.",
+   "why": "'usually' and 'reproductively isolated' wording go beyond page"
+  },
+  {
+   "sid": "speciation#2",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "A species is an actually or potentially interbreeding population that does not interbreed with other such populations when there is opportunity to do so."
+  },
+  {
+   "sid": "speciation#3",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "sometimes breeding may take place (as it can between a horse and a donkey)"
+  },
+  {
+   "sid": "speciation#4",
+   "v": "FIX",
+   "new": "New species often form when part of a population is geographically isolated, as Darwin's finches are on different islands.",
+   "src": "kimball-speciation",
+   "quote": "The formation of two or more species often (some workers think always!) requires geographical isolation of subpopulations of the species.",
+   "why": "'usually' overstated; page says 'often'"
+  },
+  {
+   "sid": "speciation#5",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "Only then can natural selection or perhaps genetic drift produce distinctive gene pools."
+  },
+  {
+   "sid": "speciation#6",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "If, on the other hand, two subspecies reunite but fail to resume breeding, speciation has occurred and they have become separate species."
+  },
+  {
+   "sid": "speciation#7",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "In isolation, changes in the gene pool can occur through some combination of natural selection, genetic drift, and founder effect."
+  },
+  {
+   "sid": "speciation#8",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "Where one immigrant species gave rise to at least 13 on the scattered Galapagos Islands"
+  },
+  {
+   "sid": "speciation#9",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "provide an intriguing example that is best explained by sympatric speciation."
+  },
+  {
+   "sid": "speciation#10",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "the resulting hybrids are less viable or less fertile than the parental types."
+  },
+  {
+   "sid": "speciation#11",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "The formation of a number of diverse species from a single ancestral one is called an adaptive radiation."
+  },
+  {
+   "sid": "speciation#12",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "The resulting polyploids are now fully fertile with each other although unable to breed with either parental type"
+  },
+  {
+   "sid": "speciation#13",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "are each the product of an ancient hybridization between Helianthus annuus and H. petiolaris."
+  },
+  {
+   "sid": "speciation#14",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "their prezygotic and postzygotic isolating mechanisms may become more stringent than those between the same species existing apart from each other."
+  },
+  {
+   "sid": "speciation#15",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "This phenomenon is called reinforcement."
+  },
+  {
+   "sid": "speciation#16",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "There is another possible way for new species to arise in the absence of geographical barriers."
+  },
+  {
+   "sid": "speciation#17",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "If a cline bends around so that the ends meet, and the populations reunited at the junction cannot interbreed"
+  },
+  {
+   "sid": "speciation#18",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "speciation#19",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "A species is an actually or potentially interbreeding population that does not interbreed with other such populations when there is opportunity to do so."
+  },
+  {
+   "sid": "speciation#20",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "Because they do coexist and maintain their separate identity on Floreana, we know that speciation has occurred."
+  },
+  {
+   "sid": "speciation#21",
+   "v": "SUPPORTED",
+   "src": "kimball-speciation",
+   "quote": "But there is some compelling (albeit indirect) evidence that sympatric speciation can occur."
+  },
+  {
+   "sid": "exponential-population-growth#1",
+   "v": "FIX",
+   "new": "A population whose growth rate is proportional to its size, dN/dt = rN with r positive, grows exponentially.",
+   "src": "kimball-human-population",
+   "quote": "as long as r is positive, a plot of population as time elapses will produce an exponential growth curve",
+   "why": "'unlimited resources' and 'J-shaped' not on pages"
+  },
+  {
+   "sid": "exponential-population-growth#2",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "The product of growth grows itself. So the growth of populations is a problem in \"compound interest\"."
+  },
+  {
+   "sid": "exponential-population-growth#3",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "Plotting the results gives this exponential growth curve"
+  },
+  {
+   "sid": "exponential-population-growth#4",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "Exponential growth cannot continue indefinitely."
+  },
+  {
+   "sid": "exponential-population-growth#5",
+   "v": "SUPPORTED",
+   "src": "chasnov-logistic-equation",
+   "quote": "Eventually, growth will be checked by the over-consumption of resources."
+  },
+  {
+   "sid": "exponential-population-growth#6",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "the population grew exponentially at first and then leveled off."
+  },
+  {
+   "sid": "exponential-population-growth#7",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "The rate of population growth at any instant is given by the equation"
+  },
+  {
+   "sid": "exponential-population-growth#8",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "Birth rate (b) − death rate (d) = rate of natural increase (r)"
+  },
+  {
+   "sid": "exponential-population-growth#9",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "as long as r is positive, a plot of population as time elapses will produce an exponential growth curve"
+  },
+  {
+   "sid": "exponential-population-growth#10",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "So by 2012 the population was increasing at an annual rate of 1.2% (12/1000/year)."
+  },
+  {
+   "sid": "exponential-population-growth#11",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "But a compensating decline in birth rates has come more slowly (18/1000 in 2012)."
+  },
+  {
+   "sid": "exponential-population-growth#12",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "The algebraic solution of this differential equation is"
+  },
+  {
+   "sid": "exponential-population-growth#13",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "rt = ln (natural logarithm) of 2 = 0.69"
+  },
+  {
+   "sid": "exponential-population-growth#14",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "So Sri Lanka with an r of 1.2% (0.012) has a doubling time"
+  },
+  {
+   "sid": "exponential-population-growth#15",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "the assumption that r will remain unchanged (which is surely false)"
+  },
+  {
+   "sid": "exponential-population-growth#16",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "The algebraic solution of this differential equation is"
+  },
+  {
+   "sid": "exponential-population-growth#17",
+   "v": "SUPPORTED",
+   "src": "chasnov-logistic-equation",
+   "quote": "The exponential growth law for population size is unrealistic over long times."
+  },
+  {
+   "sid": "exponential-population-growth#18",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "N is the number of individuals in the population at a given instant."
+  },
+  {
+   "sid": "exponential-population-growth#19",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "N0 is the starting population"
+  },
+  {
+   "sid": "exponential-population-growth#20",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "Birth rate (b) − death rate (d) = rate of natural increase (r)"
+  },
+  {
+   "sid": "exponential-population-growth#21",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "N is the population after a certain time, t, has elapsed"
+  },
+  {
+   "sid": "exponential-population-growth#22",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "rt = ln (natural logarithm) of 2 = 0.69"
+  },
+  {
+   "sid": "exponential-population-growth#23",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "the assumption that r will remain unchanged (which is surely false)"
+  },
+  {
+   "sid": "exponential-population-growth#24",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "When a population has doubled,"
+  },
+  {
+   "sid": "exponential-population-growth#25",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "Birth rate (b) − death rate (d) = rate of natural increase (r)"
+  },
+  {
+   "sid": "exponential-population-growth#26",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "exponential-population-growth#27",
+   "v": "SUPPORTED",
+   "src": "kimball-human-population",
+   "quote": "The product of growth grows itself. So the growth of populations is a problem in \"compound interest\"."
+  },
+  {
+   "sid": "exponential-population-growth#28",
+   "v": "FIX",
+   "new": "As long as r is positive the population follows an exponential growth curve, because at the end of each period the base against which the rate is applied has grown.",
+   "src": "kimball-human-population",
+   "quote": "At the end of each year (or whatever period you choose to use), the base against which the rate is applied has grown.",
+   "why": "'small r slow at first' not on page"
+  },
+  {
+   "sid": "logistic-growth#1",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "But as N begins to approach K, the growth realization factor approaches zero, and the rate of population growth drops to zero"
+  },
+  {
+   "sid": "logistic-growth#2",
+   "v": "FIX",
+   "new": "Real populations cannot grow forever: eventually growth is checked by the over-consumption of resources.",
+   "src": "chasnov-logistic-equation",
+   "quote": "Eventually, growth will be checked by the over-consumption of resources.",
+   "why": "'food, space' specifics not on page"
+  },
+  {
+   "sid": "logistic-growth#3",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "The limiting value of the population that can be supported in a particular environment is called its carrying capacity and is designated K."
+  },
+  {
+   "sid": "logistic-growth#4",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "This graph shows the growth of a yeast population in culture."
+  },
+  {
+   "sid": "logistic-growth#5",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "The causes: running out of food accumulation of ethanol."
+  },
+  {
+   "sid": "logistic-growth#6",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "Introducing this factor into our original (exponential) growth equation, we get"
+  },
+  {
+   "sid": "logistic-growth#7",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "the growth realization factor will be close to 1, and the population will show exponential growth."
+  },
+  {
+   "sid": "logistic-growth#8",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "At this size, the population is able to grow most rapidly. The value K/2 is known as the maximum sustainable yield."
+  },
+  {
+   "sid": "logistic-growth#9",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "Although actual populations are unlikely to follow the theoretical logistic growth curve exactly"
+  },
+  {
+   "sid": "logistic-growth#10",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "Why the population on St. Paul Island went through so much more severe a boom-and-bust cycle than that on St. George Island is unknown."
+  },
+  {
+   "sid": "logistic-growth#11",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "drought, freezes, hurricane, floods, and forest fires are often check population growth."
+  },
+  {
+   "sid": "logistic-growth#12",
+   "v": "SUPPORTED",
+   "src": "chasnov-logistic-equation",
+   "quote": "N(t)=\\frac{N_{0}}{N_{0} / K+\\left(1-N_{0} / K\\right) e^{-r t}}"
+  },
+  {
+   "sid": "logistic-growth#13",
+   "v": "SUPPORTED",
+   "src": "chasnov-logistic-equation",
+   "quote": "I considered if it was easy to observe the following limiting results:"
+  },
+  {
+   "sid": "logistic-growth#14",
+   "v": "SUPPORTED",
+   "src": "chasnov-logistic-equation",
+   "quote": "Again we conclude that \\(N_{*}=0\\) is unstable and \\(N_{*}=K\\) is stable."
+  },
+  {
+   "sid": "logistic-growth#15",
+   "v": "SUPPORTED",
+   "src": "chasnov-logistic-equation",
+   "quote": "We assume that the environment has an intrinsic carrying capacity"
+  },
+  {
+   "sid": "logistic-growth#16",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "If we add fresh culture medium to the container, exponential growth resumes until a new, higher plateau is reached."
+  },
+  {
+   "sid": "logistic-growth#17",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "With a sharply-reduced K, their population will decline."
+  },
+  {
+   "sid": "logistic-growth#18",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "Introducing this factor into our original (exponential) growth equation, we get"
+  },
+  {
+   "sid": "logistic-growth#19",
+   "v": "SUPPORTED",
+   "src": "chasnov-logistic-equation",
+   "quote": "satisfying these conditions is linear and given by"
+  },
+  {
+   "sid": "logistic-growth#20",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "Although actual populations are unlikely to follow the theoretical logistic growth curve exactly"
+  },
+  {
+   "sid": "logistic-growth#21",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "If the size of the population (N) is far below the carrying capacity of the environment (K)"
+  },
+  {
+   "sid": "logistic-growth#22",
+   "v": "SUPPORTED",
+   "src": "chasnov-logistic-equation",
+   "quote": "the population grows exponentially with growth rate"
+  },
+  {
+   "sid": "logistic-growth#23",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "The limiting value of the population that can be supported in a particular environment is called its carrying capacity and is designated K."
+  },
+  {
+   "sid": "logistic-growth#24",
+   "v": "SUPPORTED",
+   "src": "chasnov-logistic-equation",
+   "quote": "the appropriate unit of time to be"
+  },
+  {
+   "sid": "logistic-growth#25",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "logistic-growth#26",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "Although actual populations are unlikely to follow the theoretical logistic growth curve exactly"
+  },
+  {
+   "sid": "logistic-growth#27",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "With a sharply-reduced K, their population will decline."
+  },
+  {
+   "sid": "predator-prey#1",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "Notice how the predator population lags the prey population: an increase in prey numbers results in a delayed increase in predator numbers"
+  },
+  {
+   "sid": "predator-prey#2",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "The prey eaten is then converted into newborn predators (view this as a conversion of biomass)"
+  },
+  {
+   "sid": "predator-prey#3",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "prey numbers increase when predator numbers are minimal, and prey numbers decrease when predator numbers are maximal."
+  },
+  {
+   "sid": "predator-prey#4",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "The phase portraits clearly show the periodicity of the oscillation."
+  },
+  {
+   "sid": "predator-prey#5",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "predator-prey populations-as typified by the hare and the lynx-can oscillate over time."
+  },
+  {
+   "sid": "predator-prey#6",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "10-year cyclical fluctuations in the populations (measured by counting the hides offered for sale at the Hudson Bay trading posts in Canada)"
+  },
+  {
+   "sid": "predator-prey#7",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "an increase in prey numbers results in a delayed increase in predator numbers as the predators eat more prey."
+  },
+  {
+   "sid": "predator-prey#8",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "the lemming population rises and falls with a cycle of 4 years."
+  },
+  {
+   "sid": "predator-prey#9",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "but predation by lynxes was probably only one factor."
+  },
+  {
+   "sid": "predator-prey#10",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "When Korpimäki and Norrdahl removed all their predators (both mammals and birds) from their test areas, the cycles ceased."
+  },
+  {
+   "sid": "predator-prey#11",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "The factors causing the hare population to go through its boom-and-bust cycles are still debated, but predation by lynxes was probably only one factor."
+  },
+  {
+   "sid": "predator-prey#12",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "Lotka and Volterra independently proposed in the 1920 s a mathematical model for the population dynamics of a predator and prey"
+  },
+  {
+   "sid": "predator-prey#13",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "We assume that the number of prey grow exponentially in the absence of predators"
+  },
+  {
+   "sid": "predator-prey#14",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "the number of predators decay exponentially in the absence of prey"
+  },
+  {
+   "sid": "predator-prey#15",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "The prey eaten is then converted into newborn predators (view this as a conversion of biomass), with conversion factor"
+  },
+  {
+   "sid": "predator-prey#16",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "Evidently the only two possible solutions are"
+  },
+  {
+   "sid": "predator-prey#17",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "the fixed point is called a center and the perturbation neither grows nor decays, but oscillates."
+  },
+  {
+   "sid": "predator-prey#18",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "This asymptotic dependence on the initial conditions is usually considered a flaw of the model."
+  },
+  {
+   "sid": "predator-prey#19",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "Notice how the predator population lags the prey population"
+  },
+  {
+   "sid": "predator-prey#20",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "we obtain the well-known Lotka-Volterra predator-prey equations"
+  },
+  {
+   "sid": "predator-prey#21",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "(predators must eat prey or starve)"
+  },
+  {
+   "sid": "predator-prey#22",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "the long-time solution of the Lotka-Volterra equations depends on the initial conditions."
+  },
+  {
+   "sid": "predator-prey#23",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "be the number of prey and predators at time"
+  },
+  {
+   "sid": "predator-prey#24",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "be the number of prey and predators at time"
+  },
+  {
+   "sid": "predator-prey#25",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "are the average per capita birthrate of the prey and the deathrate of the predators, in the absence of the other species."
+  },
+  {
+   "sid": "predator-prey#26",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "is the fraction of prey caught per predator per unit time"
+  },
+  {
+   "sid": "predator-prey#27",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "with conversion factor"
+  },
+  {
+   "sid": "predator-prey#28",
+   "v": "SUPPORTED",
+   "src": "chasnov-lotka-volterra",
+   "quote": "are the average per capita birthrate of the prey and the deathrate of the predators, in the absence of the other species."
+  },
+  {
+   "sid": "predator-prey#29",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "predator-prey#30",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "Tribolium continued to expand its numbers while the Oryzaephilus population declined and was eventually driven to extinction"
+  },
+  {
+   "sid": "predator-prey#31",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "This reduction in the intensity of predation permitted the two populations to coexist indefinitely"
+  },
+  {
+   "sid": "predator-prey#32",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "This graph shows the 10-year cyclical fluctuations in the populations"
+  },
+  {
+   "sid": "predator-prey#33",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "The factors causing the hare population to go through its boom-and-bust cycles are still debated, but predation by lynxes was probably only one factor."
+  },
+  {
+   "sid": "species-interactions#1",
+   "v": "FIX",
+   "new": "Species compete for food, prey on one another, or live in close association (symbiosis); a keystone species dramatically affects the structure and complexity of its environment.",
+   "src": "nps-sean-sea-otters",
+   "quote": "A keystone species dramatically affects the structure and complexity of their environment.",
+   "why": "'hold whole communities together' wording not on pages"
+  },
+  {
+   "sid": "species-interactions#2",
+   "v": "DROP",
+   "why": "general statement not on cited pages"
+  },
+  {
+   "sid": "species-interactions#3",
+   "v": "SUPPORTED",
+   "src": "kimball-symbiosis",
+   "quote": "Most of the interactions between species involve food, i.e., competing for the same food supply, eating (predation) and avoiding being eaten (avoiding predation)."
+  },
+  {
+   "sid": "species-interactions#4",
+   "v": "SUPPORTED",
+   "src": "kimball-symbiosis",
+   "quote": "Mutualistic relations between plants and fungi are very common."
+  },
+  {
+   "sid": "species-interactions#5",
+   "v": "FIX",
+   "new": "A keystone species dramatically affects the structure and complexity of its environment.",
+   "src": "nps-sean-sea-otters",
+   "quote": "A keystone species dramatically affects the structure and complexity of their environment.",
+   "why": "'whole community' wording not on page; environment is"
+  },
+  {
+   "sid": "species-interactions#6",
+   "v": "SUPPORTED",
+   "src": "nps-sean-sea-otters",
+   "quote": "when sea otters are present in rocky habitats, they eat sea urchins and urchin density decreases as a result."
+  },
+  {
+   "sid": "species-interactions#7",
+   "v": "FIX",
+   "new": "When two species' niches overlap, they may be forced into competition for the resources of that niche.",
+   "src": "kimball-population-growth",
+   "quote": "When two species share overlapping ecological niches, they may be forced into competition for the resource(s) of that niche.",
+   "why": "'they compete' stated as certain; page says 'may be forced'"
+  },
+  {
+   "sid": "species-interactions#8",
+   "v": "FRAMING",
+   "why": "fragment of the name 'G. F. Gause' split by the sentence splitter; the claim is in #10"
+  },
+  {
+   "sid": "species-interactions#9",
+   "v": "FRAMING",
+   "why": "fragment of the name 'G. F. Gause' split by the sentence splitter; the claim is in #10"
+  },
+  {
+   "sid": "species-interactions#10",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "After a brief phase of exponential growth, its population began to decline and ultimately it became extinct."
+  },
+  {
+   "sid": "species-interactions#11",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "So, in a natural setting, the less effective competitor is usually not driven to extinction."
+  },
+  {
+   "sid": "species-interactions#12",
+   "v": "SUPPORTED",
+   "src": "kimball-symbiosis",
+   "quote": "In symbiosis, at least one member of the pair benefits from the relationship."
+  },
+  {
+   "sid": "species-interactions#13",
+   "v": "SUPPORTED",
+   "src": "chasnov-species-competition",
+   "quote": "A reasonable modification that couples the two logistic equations is"
+  },
+  {
+   "sid": "species-interactions#14",
+   "v": "SUPPORTED",
+   "src": "chasnov-species-competition",
+   "quote": "species that occupy the same niche and consume resources at the same rate cannot coexist"
+  },
+  {
+   "sid": "species-interactions#15",
+   "v": "SUPPORTED",
+   "src": "chasnov-species-competition",
+   "quote": "The stable coexistence of two species within our model is possible only if"
+  },
+  {
+   "sid": "species-interactions#16",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "have been able to observe character displacement as it occurred between two species of Darwin's finches."
+  },
+  {
+   "sid": "species-interactions#17",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "sharply reduced the available food including the large seeds that magnirostris and the larger-beaked members of the fortis population competed intensely for."
+  },
+  {
+   "sid": "species-interactions#18",
+   "v": "SUPPORTED",
+   "src": "kimball-population-growth",
+   "quote": "The offspring of the fortis survivors, born in 2005, had beaks that averaged over 5% smaller than the average of the parental population."
+  },
+  {
+   "sid": "species-interactions#19",
+   "v": "SUPPORTED",
+   "src": "kimball-symbiosis",
+   "quote": "The mutual evolutionary adaptations of parasite and host may lead to the parasite becoming less damaging"
+  },
+  {
+   "sid": "species-interactions#20",
+   "v": "SUPPORTED",
+   "src": "kimball-symbiosis",
+   "quote": "At the same time, the virus circulating in the wild rabbits has become less virulent."
+  },
+  {
+   "sid": "species-interactions#21",
+   "v": "SUPPORTED",
+   "src": "kimball-symbiosis",
+   "quote": "What started as parasitism had evolved into mutualism"
+  },
+  {
+   "sid": "species-interactions#22",
+   "v": "FRAMING",
+   "why": "fragment of the name 'K. W. Jeon' split by the sentence splitter; the claim is in #21 and #23"
+  },
+  {
+   "sid": "species-interactions#23",
+   "v": "SUPPORTED",
+   "src": "kimball-symbiosis",
+   "quote": "the amoebas — or at least their nuclei — had become dependent on the bacteria."
+  },
+  {
+   "sid": "species-interactions#24",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "species-interactions#25",
+   "v": "DROP",
+   "why": "claim about communities losing a keystone species not on cited pages"
+  },
+  {
+   "sid": "species-interactions#26",
+   "v": "FIX",
+   "new": "When sea otters are present, they eat sea urchins, which lowers grazing pressure on kelp and gives a more diverse nearshore ecosystem.",
+   "src": "nps-sean-sea-otters",
+   "quote": "Lower urchin density reduces grazing pressure on kelps, resulting in a more diverse nearshore ecosystem.",
+   "why": "page describes the otters-present case, not the otters-absent case"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#1",
+   "v": "FIX",
+   "new": "Energy enters food chains through producers (mainly photosynthesis), and at each link a substantial portion is dissipated back to the environment, ultimately as heat.",
+   "src": "kimball-food-chains",
+   "quote": "is dissipated back to the environment (ultimately as heat)",
+   "why": "'limits chains to a few links' not on page"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#2",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "Grass → Grasshopper → Toad → Snake → Hawk"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#3",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "Each level of consumption in a food chain is called a trophic level."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#4",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "This decrease in the total available energy at each higher trophic level is called the pyramid of energy."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#5",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "Predators are usually larger than their prey. Occupying a higher trophic level, their biomass must be smaller."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#6",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "The source of all food is the activity of autotrophs, mainly photosynthesis by plants."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#7",
+   "v": "SUPPORTED",
+   "src": "kimball-symbiosis",
+   "quote": "manufacture food from carbon dioxide using the energy provided by oxidizing inorganic substances (H2S, H2)"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#8",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "This food feeds herbivores, called primary consumers. Carnivores that feed on herbivores are called secondary consumers."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#9",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "Most food chains are interconnected."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#10",
+   "v": "SUPPORTED",
+   "src": "kimball-ecosystem-productivity",
+   "quote": "Gross productivity is the amount of energy trapped in organic matter during a specified interval at a given trophic level."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#11",
+   "v": "SUPPORTED",
+   "src": "kimball-ecosystem-productivity",
+   "quote": "Net productivity is the amount of energy trapped in organic matter during a specified interval at a given trophic level less that lost"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#12",
+   "v": "SUPPORTED",
+   "src": "kimball-ecosystem-productivity",
+   "quote": "The plants have trapped only 2.2% of the energy falling on them."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#13",
+   "v": "FIX",
+   "new": "Conversion efficiency compares net production at one trophic level with the next; at Silver Springs, 1478/8833 = 17% from producers to primary consumers.",
+   "src": "kimball-food-chains",
+   "quote": "The ratio of net production at one level to net production at the next higher level is called the conversion efficiency.",
+   "why": "original wording could be read as the reverse ratio; page words it 'one level to next higher level'"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#14",
+   "v": "FRAMING",
+   "why": "fragment of the name 'H. T. Odum' split by the sentence splitter; the claim is in #16"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#15",
+   "v": "FRAMING",
+   "why": "fragment of the name 'H. T. Odum' split by the sentence splitter; the claim is in #16"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#16",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "17% from producers to primary consumers (1478/8833) to 4.5% from primary to secondary consumers (67/1478)."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#17",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "Conversion efficiencies from primary consumers to secondary consumers (herbivores to carnivores) tend to be much lower, averaging about 1%."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#18",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "Note that the difference between gross and net production is greater for animals than for the producers - reflecting their greater activity."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#19",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "This decrease in the total available energy at each higher trophic level is called the pyramid of energy."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#20",
+   "v": "SUPPORTED",
+   "src": "kimball-ecosystem-productivity",
+   "quote": "One gram of plant material (e.g., stems and leaves), which is largely carbohydrate, yields about 4.25 kcal of energy when burned (or respired)."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#21",
+   "v": "SUPPORTED",
+   "src": "kimball-ecosystem-productivity",
+   "quote": "Sugar cane, Hawaii 25,000"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#22",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "So there was no storage of energy from one year to the next. This is typical of mature ecosystems, such as a mature forest."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#23",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "all the gross production of the producers (20,810) ultimately disappeared in respiration (14,198) and downstream export and decay (6612)."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#24",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "The slow rate of decay in bogs causes peat to accumulate"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#25",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#26",
+   "v": "FIX",
+   "new": "Energy passes along a food chain and is dissipated back to the environment at each link, ultimately as heat.",
+   "src": "kimball-food-chains",
+   "quote": "is dissipated back to the environment (ultimately as heat)",
+   "why": "'not recycled' not stated as such"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#27",
+   "v": "SUPPORTED",
+   "src": "kimball-ecosystem-productivity",
+   "quote": "Because all of the light trapped in photosynthesis is ultimately released as heat"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#28",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "trophic-levels-energy-flow#29",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "From similar studies in other ecosystems, we can take 10% as the average conversion efficiency from producers to primary consumers."
+  },
+  {
+   "sid": "trophic-levels-energy-flow#30",
+   "v": "SUPPORTED",
+   "src": "kimball-food-chains",
+   "quote": "17% from producers to primary consumers (1478/8833) to 4.5% from primary to secondary consumers (67/1478)."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#1",
+   "v": "SUPPORTED",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "Four processes participate in the cycling of nitrogen through the biosphere: (1) nitrogen fixation, (2) decay, (3) nitrification, and (4) denitrification."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#2",
+   "v": "FIX",
+   "new": "Carbon flows between reservoirs in an exchange called the carbon cycle, which has slow and fast components.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "Carbon flows between each reservoir in an exchange called the carbon cycle, which has slow and fast components.",
+   "why": "'atoms used again and again' and energy contrast not on pages"
+  },
+  {
+   "sid": "nutrient-cycles-ecology#3",
+   "v": "FIX",
+   "new": "Plants and phytoplankton take carbon dioxide from the atmosphere into their cells, and animals, including people, eat the plants or plankton.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "Phytoplankton (microscopic organisms in the ocean) and plants take carbon dioxide from the atmosphere by absorbing it into their cells.",
+   "why": "'carbon in your body' claim not stated directly"
+  },
+  {
+   "sid": "nutrient-cycles-ecology#4",
+   "v": "FIX",
+   "new": "Nitrogen, needed for proteins and nucleic acids, is abundant in air but most organisms cannot use it in that form; certain bacteria and archaea fix it, some living in symbiosis with legumes.",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "But most organisms cannot use nitrogen in this form.",
+   "why": "root nodules not mentioned on page"
+  },
+  {
+   "sid": "nutrient-cycles-ecology#5",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "In all four processes, the carbon dioxide released in the reaction usually ends up in the atmosphere."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#6",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "The slow cycle returns carbon to the atmosphere through volcanoes."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#7",
+   "v": "FIX",
+   "new": "Nitrogen fixation: N₂ is turned into usable forms by certain bacteria and archaea, some living free in the soil and some in symbiosis with plants such as legumes.",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "The ability to fix nitrogen is found only in certain bacteria and archaea.",
+   "why": "'root nodules' not on page"
+  },
+  {
+   "sid": "nutrient-cycles-ecology#8",
+   "v": "FIX",
+   "new": "Decay: microorganisms of decay break down the molecules in excretions and dead organisms into ammonia.",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "They break down the molecules in excretions and dead organisms into ammonia.",
+   "why": "page names microorganisms of decay and ammonia, not 'bacteria and fungi' and ammonium"
+  },
+  {
+   "sid": "nutrient-cycles-ecology#9",
+   "v": "FIX",
+   "new": "Nitrification: bacteria oxidise ammonia to nitrite (NO₂⁻), and others oxidise nitrite to nitrate (NO₃⁻).",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "Bacteria of the genus Nitrobacter oxidize the nitrites to nitrates",
+   "why": "page says ammonia (NH3), not NH4+"
+  },
+  {
+   "sid": "nutrient-cycles-ecology#10",
+   "v": "SUPPORTED",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "Denitrification reduces nitrates and nitrites to nitrogen gas, thus replenishing the atmosphere."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#11",
+   "v": "SUPPORTED",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "To break it apart so that its atoms can combine with other atoms requires the input of substantial amounts of energy."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#12",
+   "v": "SUPPORTED",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "Biological nitrogen fixation requires a complex set of enzymes and a huge expenditure of ATP."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#13",
+   "v": "SUPPORTED",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "Atmospheric nitrogen fixation probably contributes some 5– 8% of the total nitrogen fixed."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#14",
+   "v": "SUPPORTED",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "Bacteria of the genus Nitrobacter oxidize the nitrites to nitrates"
+  },
+  {
+   "sid": "nutrient-cycles-ecology#15",
+   "v": "SUPPORTED",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "The anammox reaction may account for as much as 50% of the denitrification occurring in the oceans."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#16",
+   "v": "SUPPORTED",
+   "src": "kimball-nitrogen-cycle",
+   "quote": "nitrous oxide (N2O)(a greenhouse gas 300 times as potent as CO2)"
+  },
+  {
+   "sid": "nutrient-cycles-ecology#17",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "Carbon flows between each reservoir in an exchange called the carbon cycle, which has slow and fast components."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#18",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "Between 1015 and 1017 grams (1,000 to 100,000 million metric tons) of carbon move through the fast carbon cycle every year."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#19",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "human emissions of carbon to the atmosphere are on the order of 1015 grams"
+  },
+  {
+   "sid": "nutrient-cycles-ecology#20",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "the atmospheric carbon dioxide concentration measured at Mauna Loa Volcano, Hawaii, shows a steady increase since 1957."
+  },
+  {
+   "sid": "nutrient-cycles-ecology#21",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "The Moderate Resolution Imaging Spectroradiometer (MODIS) instruments, flying on NASA’s Terra and Aqua satellites, measure the amount of carbon plants and phytoplankton turn into matter"
+  },
+  {
+   "sid": "homeostasis#1",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-feedback",
+   "quote": "If the variable is changed in a way that brings it back towards set point, we call it negative feedback."
+  },
+  {
+   "sid": "homeostasis#2",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-explained",
+   "quote": "the ability of the body to maintain relatively stable internal conditions (internal environment) even though the outside world (external environment) is changing."
+  },
+  {
+   "sid": "homeostasis#3",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-explained",
+   "quote": "then blood vessels in the skin dilate, allowing more blood closer to the surface of the body."
+  },
+  {
+   "sid": "homeostasis#4",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-explained",
+   "quote": "Once a receptor detects a change, it then communicates this change to a control center."
+  },
+  {
+   "sid": "homeostasis#5",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-explained",
+   "quote": "the control center is located in the hypothalamus, a small region in the brain, and the effectors would include skeletal muscle (shivering), sweat glands (sweating)"
+  },
+  {
+   "sid": "homeostasis#6",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-feedback",
+   "quote": "If the variable is changed in a way that brings it back towards set point, we call it negative feedback."
+  },
+  {
+   "sid": "homeostasis#7",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-human-hormones",
+   "quote": "Insulin causes the level of blood sugar (glucose) to drop when it has risen. Glucagon causes it to rise when it has fallen."
+  },
+  {
+   "sid": "homeostasis#8",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-feedback",
+   "quote": "Sometimes the response to a stimulus results in a change to the variable that increases the deviation from the set point."
+  },
+  {
+   "sid": "homeostasis#9",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-feedback",
+   "quote": "this positive feedback system continues until birth is accomplished."
+  },
+  {
+   "sid": "homeostasis#10",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-explained",
+   "quote": "the human body can change a set point for a particular variable."
+  },
+  {
+   "sid": "homeostasis#11",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-explained",
+   "quote": "the set point for body temperature can change to a higher value in response to infections, call a fever."
+  },
+  {
+   "sid": "homeostasis#12",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "homeostasis#13",
+   "v": "FIX",
+   "new": "Bodies use a variety of organs and organ systems to keep variables near their set points, and set points themselves can change.",
+   "src": "byui-homeostasis-explained",
+   "quote": "The body uses a variety of organs and organ systems to help ensure that certain variables remain as close to their set point value",
+   "why": "'not a single on/off switch' not stated as such"
+  },
+  {
+   "sid": "homeostasis#14",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "homeostasis#15",
+   "v": "SUPPORTED",
+   "src": "seer-body-functions",
+   "quote": "homeostasis does not mean something set and immobile that stays exactly the same all the time."
+  },
+  {
+   "sid": "homeostasis#16",
+   "v": "SUPPORTED",
+   "src": "byui-homeostasis-explained",
+   "quote": "was observed and defined by Claude Bernard in 1854. Then in 1926 Walter Cannon named this process homeostasis."
+  },
+  {
+   "sid": "resting-membrane-potential#1",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#2",
+   "v": "FRAMING",
+   "why": "pedagogical analogy (cell as battery)"
+  },
+  {
+   "sid": "resting-membrane-potential#3",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#4",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#5",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#6",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#7",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#8",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#9",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#10",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#11",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#12",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#13",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#14",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#15",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#16",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#17",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#18",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#19",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#20",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#21",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#22",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#23",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#24",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#25",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "resting-membrane-potential#26",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "resting-membrane-potential#27",
+   "v": "NO-PAGE",
+   "src": "hodgkin-katz-1949",
+   "why": "cited page is only the Internet Archive volume landing page (Journal of Physiology 1949, vol 108); no article text to check against"
+  },
+  {
+   "sid": "action-potential#1",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#3",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#4",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#5",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#7",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#8",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#9",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#10",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#11",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#12",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#15",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#16",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#17",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#18",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#19",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#20",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#21",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#22",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#23",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#24",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#25",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#27",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#29",
+   "v": "NO-PAGE",
+   "src": "hodgkin-huxley-1952",
+   "why": "only candidate page (Hodgkin-Huxley 1952) is an Internet Archive volume landing page with no article text; SEER page covers neuron structure only"
+  },
+  {
+   "sid": "action-potential#2",
+   "v": "FIX",
+   "new": "Neurons conduct nerve impulses, and the axon, which is usually elongated, carries impulses away from the cell body.",
+   "src": "seer-nerve-tissue",
+   "quote": "It is usually elongated and because it carries impulses away from the cell body, it is called an efferent process.",
+   "why": "'brief flip in voltage' not on SEER page; impulse conduction by the axon is"
+  },
+  {
+   "sid": "action-potential#6",
+   "v": "FRAMING",
+   "why": "transition label"
+  },
+  {
+   "sid": "action-potential#13",
+   "v": "FIX",
+   "new": "In myelinated axons the myelin is in segments, and the unmyelinated regions between the segments are called nodes of Ranvier.",
+   "src": "seer-nerve-tissue",
+   "quote": "The unmyelinated regions between the myelin segments are called the nodes of Ranvier.",
+   "why": "saltatory conduction, speed and energy claims not on SEER page"
+  },
+  {
+   "sid": "action-potential#14",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "action-potential#26",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "action-potential#28",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "synaptic-transmission#1",
+   "v": "SUPPORTED",
+   "src": "kimball-synapses",
+   "quote": "The influx of Ca2+ triggers the exocytosis of some of the vesicles."
+  },
+  {
+   "sid": "synaptic-transmission#2",
+   "v": "FIX",
+   "new": "Neurons pass signals across a small gap, the synapse, between the axon of one cell and a neighboring cell's dendrites.",
+   "src": "nigms-biobeat-nerve-2022",
+   "quote": "it triggers the release of neurotransmitters into the small gap, or synapse, between the axon and a neighboring cell’s dendrites.",
+   "why": "'do not quite touch' wording not on page"
+  },
+  {
+   "sid": "synaptic-transmission#3",
+   "v": "SUPPORTED",
+   "src": "nigms-biobeat-nerve-2022",
+   "quote": "it triggers the release of neurotransmitters into the small gap, or synapse, between the axon and a neighboring cell’s dendrites."
+  },
+  {
+   "sid": "synaptic-transmission#4",
+   "v": "SUPPORTED",
+   "src": "nigms-biobeat-nerve-2022",
+   "quote": "it triggers the release of neurotransmitters into the small gap, or synapse, between the axon and a neighboring cell’s dendrites."
+  },
+  {
+   "sid": "synaptic-transmission#5",
+   "v": "FIX",
+   "new": "The human body contains billions of interconnected nerve cells that carry information to, within, and from the brain.",
+   "src": "nigms-biobeat-nerve-2022",
+   "quote": "The human body contains billions of interconnected nerve cells that carry information to, within, and from the brain.",
+   "why": "brain-specific count not on a readable page (Azevedo 2009 returned 403)"
+  },
+  {
+   "sid": "synaptic-transmission#6",
+   "v": "FRAMING",
+   "why": "transition label"
+  },
+  {
+   "sid": "synaptic-transmission#7",
+   "v": "FIX",
+   "new": "An action potential travels down the axon to the axon terminal (synaptic knob).",
+   "src": "kimball-synapses",
+   "quote": "Action potentials travel down the axon of the neuron to its end(s), the axon terminal(s).",
+   "why": "'depolarises the terminal' not stated"
+  },
+  {
+   "sid": "synaptic-transmission#8",
+   "v": "FIX",
+   "new": "Arrival of the action potential at the synaptic knob opens Ca²⁺ channels in the plasma membrane, and calcium enters.",
+   "src": "kimball-synapses",
+   "quote": "Arrival of an action potential at the synaptic knob opens Ca2+ channels in the plasma membrane.",
+   "why": "'voltage-gated' not stated"
+  },
+  {
+   "sid": "synaptic-transmission#9",
+   "v": "SUPPORTED",
+   "src": "kimball-synapses",
+   "quote": "Their neurotransmitter is released into the synaptic cleft."
+  },
+  {
+   "sid": "synaptic-transmission#10",
+   "v": "SUPPORTED",
+   "src": "kimball-synapses",
+   "quote": "These receptors are ligand-gated ion channels."
+  },
+  {
+   "sid": "synaptic-transmission#11",
+   "v": "FIX",
+   "new": "The neurotransmitter is removed from the cleft: most are taken back into the presynaptic knob by active transport, and acetylcholine is broken down by the enzyme acetylcholinesterase.",
+   "src": "kimball-synapses",
+   "quote": "the neurotransmitter must be removed from the synaptic cleft to prepare the synapse for the arrival of the next action potential.",
+   "why": "'diffuses away' not on page"
+  },
+  {
+   "sid": "synaptic-transmission#12",
+   "v": "SUPPORTED",
+   "src": "kimball-synapses",
+   "quote": "the space between them being much smaller (~2 nm) than that at chemical synapses (~20 nm)."
+  },
+  {
+   "sid": "synaptic-transmission#13",
+   "v": "SUPPORTED",
+   "src": "kimball-synapses",
+   "quote": "This is a fast response - taking only about 1 millisecond."
+  },
+  {
+   "sid": "synaptic-transmission#14",
+   "v": "SUPPORTED",
+   "src": "kimball-synapses",
+   "quote": "As you might expect, this is a slower response, taking as long as 1 second."
+  },
+  {
+   "sid": "synaptic-transmission#15",
+   "v": "SUPPORTED",
+   "src": "kimball-synapses",
+   "quote": "Acetylcholine is removed from the synapse by enzymatic breakdown into inactive fragments. The enzyme used is acetylcholinesterase."
+  },
+  {
+   "sid": "synaptic-transmission#16",
+   "v": "SUPPORTED",
+   "src": "kimball-neurons",
+   "quote": "The receiving cell is able to integrate these signals."
+  },
+  {
+   "sid": "synaptic-transmission#17",
+   "v": "SUPPORTED",
+   "src": "kimball-neurons",
+   "quote": "EPSPs created in quick succession, however, add together (\"summation\")."
+  },
+  {
+   "sid": "synaptic-transmission#18",
+   "v": "SUPPORTED",
+   "src": "kimball-neurons",
+   "quote": "has few or no synapses of its own and a lower threshold than elsewhere on the cell."
+  },
+  {
+   "sid": "synaptic-transmission#19",
+   "v": "SUPPORTED",
+   "src": "kimball-synapses",
+   "quote": "Transmission between neurons is as much as ten times faster than in chemical synapses."
+  },
+  {
+   "sid": "synaptic-transmission#20",
+   "v": "SUPPORTED",
+   "src": "kimball-neurons",
+   "quote": "traced these changes on the oscilloscope as the impulse swept past the intracellular electrode"
+  },
+  {
+   "sid": "synaptic-transmission#21",
+   "v": "SUPPORTED",
+   "src": "ju-patch-clamp",
+   "quote": "Patch clamp requires the initial formation of a Giga-ohm (GΩ) seal between the plasma membrane and the blunt tip"
+  },
+  {
+   "sid": "synaptic-transmission#22",
+   "v": "SUPPORTED",
+   "src": "ju-patch-clamp",
+   "quote": "this configuration permits direct measurements of the cell’s membrane potential (via current-clamp) and its manipulation (via voltage-clamp)."
+  },
+  {
+   "sid": "synaptic-transmission#23",
+   "v": "SUPPORTED",
+   "src": "ju-patch-clamp",
+   "quote": "can be used to measure single channel currents, spontaneous neuronal cell firing and synaptic potentials"
+  },
+  {
+   "sid": "synaptic-transmission#24",
+   "v": "SUPPORTED",
+   "src": "ju-patch-clamp",
+   "quote": "this physical continuity between the pipette lumen and cytosol may also dialyze out and/or alter the activity of endogenous second messenger systems."
+  },
+  {
+   "sid": "synaptic-transmission#25",
+   "v": "FIX",
+   "new": "Acetylcholine (released at neuromuscular junctions), dopamine, serotonin, the amino acids glutamate and GABA, and peptides such as the enkephalins.",
+   "src": "kimball-synapses",
+   "quote": "The two enkephalins are released at synapses on neurons involved in transmitting pain signals back to the brain.",
+   "why": "'biogenic amines' and 'endorphins' labels not on page"
+  },
+  {
+   "sid": "synaptic-transmission#26",
+   "v": "FRAMING",
+   "why": "misconception statement; label for the correction"
+  },
+  {
+   "sid": "synaptic-transmission#27",
+   "v": "FIX",
+   "new": "The effect depends on the channels the receptors open: acetylcholine opens sodium channels (excitatory), while GABA's receptors let chloride in or open potassium channels (inhibitory).",
+   "src": "kimball-synapses",
+   "quote": "The neurotransmitter at inhibitory synapses hyperpolarizes the postsynaptic membrane.",
+   "why": "'same transmitter can excite one cell and inhibit another' not on page"
+  }
+ ]
+}
