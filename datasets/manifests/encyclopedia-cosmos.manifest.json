@@ -1,0 +1,139 @@
+{
+  "dataset": "encyclopedia-cosmos",
+  "version": "1.0.0",
+  "records": 22,
+  "sources": [
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-sun-facts"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-galaxies-basics"
+    },
+    {
+      "institution": "NASA Goddard Space Flight Center",
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-imagine-milky-way"
+    },
+    {
+      "institution": "NASA Goddard Space Flight Center",
+      "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-star-clusters/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-hubble-star-clusters"
+    },
+    {
+      "institution": "NASA / Jet Propulsion Laboratory",
+      "url": "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-spitzer-milky-way-2017"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+      "license": "U.S. Government work (public domain)",
+      "notes": "nasa-large-scale-structures"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "license": "U.S. Government work (public domain)",
+      "notes": "nasa-galaxy-basics"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+      "license": "U.S. Government work (public domain)",
+      "notes": "nasa-hubble-messier-87"
+    },
+    {
+      "institution": "ESA/Hubble",
+      "url": "https://esahubble.org/news/heic0813/",
+      "license": "Creative Commons Attribution 4.0 International (esahubble.org/copyright: \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\")",
+      "notes": "esa-hubble-heic0813"
+    },
+    {
+      "institution": "NSF NOIRLab",
+      "url": "https://noirlab.edu/public/news/noirlab2117/",
+      "license": "Creative Commons Attribution 4.0 International License (noirlab.edu/public/copyright: texts of press releases)",
+      "notes": "noirlab-2117-desi-begins"
+    },
+    {
+      "institution": "NSF NOIRLab",
+      "url": "https://noirlab.edu/public/news/noirlab2610/",
+      "license": "Creative Commons Attribution 4.0 International License (noirlab.edu/public/copyright: texts of press releases)",
+      "notes": "noirlab-2610-desi-complete"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/mission/voyager/interstellar-mission/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-voyager-interstellar-mission"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-heliosphere"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-kuiper-belt-facts"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-oort-cloud-facts"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-webb-gsz14-2024"
+    },
+    {
+      "institution": "ESA/Webb (esawebb.org)",
+      "url": "https://esawebb.org/news/weic2603/",
+      "license": "CC BY 4.0 — \"ESA/Webb images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esawebb.org/copyright/)",
+      "notes": "esawebb-weic2603"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-webb-first-deep-field-2022"
+    },
+    {
+      "institution": "ESA/Hubble (esahubble.org)",
+      "url": "https://esahubble.org/science/deep_fields/",
+      "license": "CC BY 4.0 — \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esahubble.org/copyright/)",
+      "notes": "esahubble-deep-fields"
+    },
+    {
+      "institution": "ESA/Hubble (esahubble.org)",
+      "url": "https://esahubble.org/science/black_holes/",
+      "license": "CC BY 4.0 — \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esahubble.org/copyright/)",
+      "notes": "esahubble-black-holes"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-takes-the-closest-ever-look-at-a-quasar/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-hubble-3c273-2024"
+    }
+  ],
+  "adapter": "scripts/ingestion/curated-cosmos.ts",
+  "warnings": [],
+  "output": "datasets/encyclopedia/cosmos.json",
+  "retrievedAt": "2026-12-13T15:23:12.346Z",
+  "bytes": 45163,
+  "sha256": "f418ab28044e88173b6abee43926249b4d827025d241819f897e6d571e07784b"
+}

@@ -29,7 +29,7 @@ import planck from '@datasets/astronomical/planck-2018-params.json';
 export const AU = CONSTANTS.au.value;
 export const PC = 3.0856775814913673e16;
 export const LY = 9.4607304725808e15;
-export type Kind = 'sun' | 'planet' | 'spacecraft' | 'star' | 'nebula' | 'compact' | 'galactic-centre' | 'local-group' | 'galaxy' | 'cmb';
+export type Kind = 'sun' | 'planet' | 'spacecraft' | 'star' | 'nebula' | 'compact' | 'galactic-centre' | 'local-group' | 'galaxy' | 'cmb' | 'boundary' | 'arm' | 'globular' | 'cluster' | 'distant';
 export interface MapObject {
   id: string; name: string; kind: Kind; pos: Vec3;   // metres, Galactic, Sun at the origin
   distance: number;                                   // metres from the Sun

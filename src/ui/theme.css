@@ -428,3 +428,6 @@ svg g[role="button"]:focus-visible { outline: 1px dashed var(--accent); }
 .depth-switch { vertical-align: middle; padding: 2px; }
 .depth-switch button { padding: 4px 10px; font-size: 10.5px; }
 .atlas-globe { position: absolute; inset: 0; }
+
+/* Universe map tour card (Phase 28): on phones the panels fill the bottom of the screen, so the card sits under the top bar */
+@media (max-width: 900px) { .map-tour { top: 62px !important; bottom: auto !important; max-height: 40vh; overflow-y: auto; } }

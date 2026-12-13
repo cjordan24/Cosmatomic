@@ -1,0 +1,25 @@
+{
+  "dataset": "universe-map-survey",
+  "version": "1.0.0",
+  "records": 73524,
+  "sources": [
+    {
+      "institution": "Huchra et al. (2012) ApJS 199, 26 — the 2MASS Redshift Survey, via VizieR J/ApJS/199/26 (CfA mirror)",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/ApJS/199/26",
+      "notes": "J2000 positions and heliocentric cz of galaxies with Ks ≤ 11.75"
+    },
+    {
+      "institution": "Lyke et al. (2020) ApJS 250, 8 — SDSS DR16 quasar catalogue, via VizieR VII/289 (CfA mirror)",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=VII/289",
+      "notes": "every 25th row: J2000 position and redshift"
+    }
+  ],
+  "adapter": "scripts/ingestion/universe-map-deep.ts",
+  "warnings": [
+    "DR16Q is subsampled (every 25th row) to keep the map light"
+  ],
+  "output": "datasets/astronomical/universe-map-survey.json",
+  "retrievedAt": "2026-12-13T15:22:32.458Z",
+  "bytes": 1501162,
+  "sha256": "8f0d93a363cd1077e7cf70bf350d0771d4ce8e5770a83f9f5e7030917855279c"
+}

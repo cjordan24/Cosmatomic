@@ -1,0 +1,26 @@
+{
+  "dataset": "universe-map-deep",
+  "version": "1.0.0",
+  "records": 181,
+  "sources": [
+    {
+      "institution": "Baumgardt, Hilker, Sollima & Bellini (2019) MNRAS 482, 5138, via VizieR J/MNRAS/482/5138 (CfA mirror)",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/MNRAS/482/5138",
+      "notes": "Milky Way globular clusters: J2000 positions and heliocentric distances (kpc)"
+    },
+    {
+      "institution": "SIMBAD (Wenger et al. 2000) via the Sesame name resolver on the VizieR CfA mirror",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/nph-sesame",
+      "notes": "J2000 positions of named clusters, groups and distant objects; distances come from research/phase28"
+    }
+  ],
+  "adapter": "scripts/ingestion/universe-map-deep.ts",
+  "warnings": [
+    "GHZ2: not resolved by Sesame; not drawn",
+    "MACS0647-JD: not resolved by Sesame; not drawn"
+  ],
+  "output": "datasets/astronomical/universe-map-deep.json",
+  "retrievedAt": "2026-12-13T15:22:24.442Z",
+  "bytes": 14979,
+  "sha256": "4ec2c7cf8c0cbef97bac677035e4640b65e0388bb7d28114b348546cf9abd216"
+}

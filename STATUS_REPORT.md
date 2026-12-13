@@ -57,7 +57,7 @@ Four portals: ATOMIC, COSMIC, SPECTRAL, **BIOLOGIC** (new in Phase 11; shows the
 - `#/atomic/molecules` molecule viewer · `#/atomic/reactions` reactions · `#/atomic/materials` crystals and materials · `#/atomic/phases` phase diagrams · `#/atomic/lab` molecular laboratory
 
 ### COSMIC (violet)
-- `#/cosmic` solar system · `#/cosmic/map` universe map (zoom from planets to the cosmic microwave background)
+- `#/cosmic` solar system · `#/cosmic/map` universe map (zoom from planets to the cosmic microwave background; **Phase 28:** heliosphere crossings, Kuiper Belt and Oort Cloud, spiral arms, bar, globular clusters, galaxy clusters, Laniakea, the 2MRS cosmic web, SDSS quasars, the most distant galaxies, a 13-stop tour `?tour=0`, and readings per scale)
 - Stars: `#/cosmic/stars`, `#/cosmic/stars/hr`, `#/cosmic/stars/planets`
 - Gravity: `#/cosmic/relativity`, `#/cosmic/compact` (black holes), `#/cosmic/lensing`, `#/cosmic/sandbox` (N-body)
 - `#/cosmic/galaxies` · `#/cosmic/nebulae` (now under Galaxies ▾)

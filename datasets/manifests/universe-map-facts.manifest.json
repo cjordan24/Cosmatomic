@@ -1,0 +1,382 @@
+{
+  "dataset": "universe-map-facts",
+  "version": "1.0.0",
+  "records": 208,
+  "sources": [
+    {
+      "institution": "BeSSeL Survey / VERA (Center for Astrophysics | Harvard & Smithsonian et al.)",
+      "url": "https://arxiv.org/abs/1910.03357",
+      "license": "Not openly licensed (journal © publisher; arXiv.org perpetual, non-exclusive licence to distribute). Numeric values with short quotes only.",
+      "notes": "reid-2019-arms"
+    },
+    {
+      "institution": "University of Sydney; Max-Planck-Institut für extraterrestrische Physik",
+      "url": "https://arxiv.org/abs/1602.07702",
+      "license": "Not openly licensed (journal © publisher; arXiv.org perpetual, non-exclusive licence to distribute). Numeric values with short quotes only.",
+      "notes": "bland-hawthorn-gerhard-2016"
+    },
+    {
+      "institution": "McMaster University / CDS VizieR",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/195/catalog&-out.max=unlimited&-out=ID,Name,RA2000,DE2000,Rsun",
+      "license": "VizieR/CDS terms of use (rights_uri https://cds.unistra.fr/vizier-org/licences_vizier.html, as stated in the VizieR ASU metadata); cite the original paper and catalogue. Numbers only.",
+      "notes": "harris-1996-gc-vii-195"
+    },
+    {
+      "institution": "McMaster University / CDS VizieR",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/202/catalog&-out.max=unlimited&-out=ID,Name,RAJ2000,DEJ2000,Rsun",
+      "license": "VizieR/CDS terms of use (rights_uri https://cds.unistra.fr/vizier-org/licences_vizier.html, as stated in the VizieR ASU metadata); cite the original paper and catalogue. Numbers only.",
+      "notes": "harris-1997-gc-vii-202"
+    },
+    {
+      "institution": "University of Queensland / CDS VizieR",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/MNRAS/482/5138/table1&-out.max=unlimited&-out=Name,RAJ2000,DEJ2000,Rsun,e_Rsun",
+      "license": "VizieR/CDS terms of use (rights_uri https://cds.unistra.fr/vizier-org/licences_vizier.html, as stated in the VizieR ASU metadata); cite the original paper and catalogue. Numbers only.",
+      "notes": "baumgardt-2019-gc-vizier"
+    },
+    {
+      "institution": "University of Cambridge; University of Queensland / CDS VizieR",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/MNRAS/505/5978/tablea1&-out.max=unlimited&-out=Name,RAJ2000,DEJ2000,plx,e_plx",
+      "license": "VizieR/CDS terms of use (rights_uri https://cds.unistra.fr/vizier-org/licences_vizier.html, as stated in the VizieR ASU metadata); cite the original paper and catalogue. Numbers only.",
+      "notes": "vasiliev-baumgardt-2021-gc-vizier"
+    },
+    {
+      "institution": "University of Queensland; University of Cambridge",
+      "url": "https://arxiv.org/abs/2105.09526",
+      "license": "Not openly licensed (journal © publisher; arXiv.org perpetual, non-exclusive licence to distribute). Numeric values with short quotes only. NOTE: this paper's distance table is NOT available on VizieR (J/MNRAS/505/5957 returns 'Table or Catalog not found' on the CfA mirror).",
+      "notes": "baumgardt-vasiliev-2021"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-sun-facts"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-galaxies-basics"
+    },
+    {
+      "institution": "NASA Goddard Space Flight Center",
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-imagine-milky-way"
+    },
+    {
+      "institution": "NASA Goddard Space Flight Center",
+      "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-star-clusters/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-hubble-star-clusters"
+    },
+    {
+      "institution": "NASA / Jet Propulsion Laboratory",
+      "url": "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-spitzer-milky-way-2017"
+    },
+    {
+      "institution": "ApJ / arXiv:astro-ph/0702510",
+      "url": "https://arxiv.org/abs/astro-ph/0702510",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "mei-2007-virgo-sbf"
+    },
+    {
+      "institution": "ApJ / arXiv:0901.1138",
+      "url": "https://arxiv.org/abs/0901.1138",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "blakeslee-2009-fornax-sbf"
+    },
+    {
+      "institution": "ApJL / arXiv:astro-ph/9704121",
+      "url": "https://arxiv.org/abs/astro-ph/9704121",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "thomsen-1997-coma-sbf"
+    },
+    {
+      "institution": "A&A / arXiv:astro-ph/0503647",
+      "url": "https://arxiv.org/abs/astro-ph/0503647",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "mieske-2005-hydra-centaurus-sbf"
+    },
+    {
+      "institution": "MNRAS / arXiv:1401.7478",
+      "url": "https://arxiv.org/abs/1401.7478",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "mutabazi-2014-norma-fp"
+    },
+    {
+      "institution": "AJ / arXiv:astro-ph/0410065",
+      "url": "https://arxiv.org/abs/astro-ph/0410065",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "karachentsev-2005-nearby-groups"
+    },
+    {
+      "institution": "NASA/IPAC, Caltech/JPL",
+      "url": "https://ned.ipac.caltech.edu/",
+      "license": "NED data (numbers only per project rules); acknowledgement requested by NED",
+      "notes": "ned-object-lookup"
+    },
+    {
+      "institution": "Nature / arXiv:1409.0880",
+      "url": "https://arxiv.org/abs/1409.0880",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "tully-2014-laniakea"
+    },
+    {
+      "institution": "ApJ / arXiv:0705.4139",
+      "url": "https://arxiv.org/abs/0705.4139",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "tully-2008-local-void"
+    },
+    {
+      "institution": "ESA Planck Collaboration / A&A / arXiv:1807.06205",
+      "url": "https://arxiv.org/abs/1807.06205",
+      "license": "Read on arXiv; numbers with short quotes only (licence of the A&A version not checked)",
+      "notes": "planck-2018-i"
+    },
+    {
+      "institution": "ApJ / arXiv:astro-ph/0310571",
+      "url": "https://arxiv.org/abs/astro-ph/0310571",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "gott-2005-map-universe"
+    },
+    {
+      "institution": "ApJS / arXiv:1108.0669",
+      "url": "https://arxiv.org/abs/1108.0669",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "notes": "huchra-2012-2mrs"
+    },
+    {
+      "institution": "CDS VizieR (CfA mirror)",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJS/199/26/table3&-out.max=5",
+      "license": "VizieR licence as linked: https://cds.unistra.fr/vizier-org/licences_vizier.html (not fetched; host blocked by rules)",
+      "notes": "vizier-2mrs-j-apjs-199-26"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+      "license": "U.S. Government work (public domain)",
+      "notes": "nasa-large-scale-structures"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "license": "U.S. Government work (public domain)",
+      "notes": "nasa-galaxy-basics"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+      "license": "U.S. Government work (public domain)",
+      "notes": "nasa-hubble-messier-87"
+    },
+    {
+      "institution": "ESA/Hubble",
+      "url": "https://esahubble.org/news/heic0813/",
+      "license": "Creative Commons Attribution 4.0 International (esahubble.org/copyright: \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\")",
+      "notes": "esa-hubble-heic0813"
+    },
+    {
+      "institution": "NSF NOIRLab",
+      "url": "https://noirlab.edu/public/news/noirlab2117/",
+      "license": "Creative Commons Attribution 4.0 International License (noirlab.edu/public/copyright: texts of press releases)",
+      "notes": "noirlab-2117-desi-begins"
+    },
+    {
+      "institution": "NSF NOIRLab",
+      "url": "https://noirlab.edu/public/news/noirlab2610/",
+      "license": "Creative Commons Attribution 4.0 International License (noirlab.edu/public/copyright: texts of press releases)",
+      "notes": "noirlab-2610-desi-complete"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/mission/voyager/interstellar-mission/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-voyager-interstellar-mission"
+    },
+    {
+      "institution": "NASA Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/",
+      "license": "Public domain (U.S. Government work; NASA/JPL web content — NASA should be acknowledged)",
+      "notes": "jpl-voyager1-interstellar-2013"
+    },
+    {
+      "institution": "NASA Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/news/nasas-voyager-2-probe-enters-interstellar-space/",
+      "license": "Public domain (U.S. Government work; NASA/JPL web content — NASA should be acknowledged)",
+      "notes": "jpl-voyager2-interstellar-2018"
+    },
+    {
+      "institution": "NASA Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/news/voyager-2-proves-solar-system-is-squashed/",
+      "license": "Public domain (U.S. Government work; NASA/JPL web content — NASA should be acknowledged)",
+      "notes": "jpl-voyager2-termination-shock-2007"
+    },
+    {
+      "institution": "North-West University (Nature Astronomy News & Views)",
+      "url": "https://arxiv.org/abs/1912.02476",
+      "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+      "notes": "strauss-2019-voyager2"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-heliosphere"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-kuiper-belt-facts"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-oort-cloud-facts"
+    },
+    {
+      "institution": "JADES collaboration",
+      "url": "https://arxiv.org/abs/2405.18485",
+      "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+      "notes": "carniani-2024-z14"
+    },
+    {
+      "institution": "ALMA follow-up team",
+      "url": "https://arxiv.org/abs/2409.20549",
+      "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/); journal version ApJ (AAS)",
+      "notes": "schouws-2025-gsz14"
+    },
+    {
+      "institution": "Mirage or Miracle (MoM) survey",
+      "url": "https://arxiv.org/abs/2505.11263",
+      "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/)",
+      "notes": "naidu-2026-momz14"
+    },
+    {
+      "institution": "JADES collaboration",
+      "url": "https://arxiv.org/abs/2302.07256",
+      "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/); A&A open access",
+      "notes": "bunker-2023-gnz11"
+    },
+    {
+      "institution": "GLASS-JWST",
+      "url": "https://arxiv.org/abs/2403.10238",
+      "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+      "notes": "castellano-2024-ghz2"
+    },
+    {
+      "institution": "JADES collaboration",
+      "url": "https://arxiv.org/abs/2212.04568",
+      "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/) (arXiv version)",
+      "notes": "curtis-lake-2023-z13"
+    },
+    {
+      "institution": "CANUCS / GO 1433 team",
+      "url": "https://arxiv.org/abs/2305.03042",
+      "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/) (arXiv version)",
+      "notes": "hsiao-2024-macs0647jd"
+    },
+    {
+      "institution": "Keck/MOSFIRE team",
+      "url": "https://arxiv.org/abs/1507.02679",
+      "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+      "notes": "zitrin-2015-egsy8p7"
+    },
+    {
+      "institution": "University of Arizona / Steward Observatory et al.",
+      "url": "https://arxiv.org/abs/2101.03179",
+      "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+      "notes": "wang-2021-j0313"
+    },
+    {
+      "institution": "Carnegie Observatories et al.",
+      "url": "https://arxiv.org/abs/1712.01860",
+      "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+      "notes": "banados-2018-j1342"
+    },
+    {
+      "institution": "SDSS-IV / eBOSS",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/289/dr16q&-out.max=5",
+      "license": "SDSS public data: \"All SDSS data released in our public data releases are considered in the public domain.\" (SDSS Image Use Policy, https://www.sdss.org/collaboration/image-use-policy/); cite Lyke et al. 2020 and include the SDSS-IV acknowledgement",
+      "notes": "lyke-2020-dr16q"
+    },
+    {
+      "institution": "Sloan Digital Sky Survey / Astrophysical Research Consortium",
+      "url": "https://www.sdss.org/collaboration/image-use-policy/",
+      "license": "Policy page (SDSS images CC BY; public data releases public domain)",
+      "notes": "sdss-image-use-policy"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-webb-gsz14-2024"
+    },
+    {
+      "institution": "ESA/Webb (esawebb.org)",
+      "url": "https://esawebb.org/news/weic2603/",
+      "license": "CC BY 4.0 — \"ESA/Webb images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esawebb.org/copyright/)",
+      "notes": "esawebb-weic2603"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-webb-momz14-2026"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-webb-first-deep-field-2022"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-hubble-deep-fields"
+    },
+    {
+      "institution": "ESA/Hubble (esahubble.org)",
+      "url": "https://esahubble.org/science/deep_fields/",
+      "license": "CC BY 4.0 — \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esahubble.org/copyright/)",
+      "notes": "esahubble-deep-fields"
+    },
+    {
+      "institution": "ESA/Hubble (esahubble.org)",
+      "url": "https://esahubble.org/science/black_holes/",
+      "license": "CC BY 4.0 — \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esahubble.org/copyright/)",
+      "notes": "esahubble-black-holes"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov)",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-takes-the-closest-ever-look-at-a-quasar/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-hubble-3c273-2024"
+    },
+    {
+      "institution": "NASA Science (science.nasa.gov; redirected from map.gsfc.nasa.gov)",
+      "url": "https://map.gsfc.nasa.gov/universe/uni_age.html",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "notes": "nasa-wmap-overview"
+    },
+    {
+      "institution": "IPAC, Caltech / NASA (via Sesame on vizier.cfa.harvard.edu)",
+      "url": "https://ned.ipac.caltech.edu/",
+      "license": "NED data: numbers only (acknowledge NED per its usage terms)",
+      "notes": "nasa-ipac-ned"
+    }
+  ],
+  "adapter": "scripts/ingestion/curated-cosmos.ts",
+  "warnings": [
+    "Journal papers without an open licence (and arXiv preprints) are used for short numeric quotes only.",
+    "Planck 2018 Table 2 quotes match the PDF text only after dot leaders are removed."
+  ],
+  "output": "datasets/astronomical/universe-map-facts.json",
+  "retrievedAt": "2026-12-13T15:23:12.347Z",
+  "bytes": 86349,
+  "sha256": "708a486dbff21060450572d563ca51b0408d0f078e227f04c81ffb28737e77e8"
+}
