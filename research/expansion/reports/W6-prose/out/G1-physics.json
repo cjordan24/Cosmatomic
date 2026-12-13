@@ -1,0 +1,4524 @@
+{
+ "group": "G1-physics",
+ "pages": [
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Newt.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/conser.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www.iau.org/Iau/Publications/List-of-Resolutions",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/cu31924072676756",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Kinetic/idegas.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/thermo/seclaw.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/bub_gb_QX9iIWF3yOMC",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/theoryofheatradi00planrich",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://science.nasa.gov/universe/glossary/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://doi.org/10.1088/0004-637X/707/2/916",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Waves/wavsol.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/in.ernet.dli.2015.162701",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/geoopt/refr.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/principlesmethod00soutuoft",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/treatiseonlight031310mbp",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://science.nasa.gov/ems/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://vtechworks.lib.vt.edu/handle/10919/84164",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elefie.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/diegalvanischeke00ohmg",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+   "status": "failed",
+   "note": "ERROR pdf (not extractable here)"
+  },
+  {
+   "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+   "status": "failed",
+   "note": "ERROR pdf (not extractable here)"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elecur.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elevol.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/resis.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmmic.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/miccur.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/elepow.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/watcir.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/watcir3.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/restmp.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/movcoil.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/solids/diod.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/gesammelteabhan00unkngoog",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+   "status": "failed",
+   "note": "ERROR pdf (not extractable here)"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/dcex3.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capdis.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/84f4b553fc6a1ddd7007465041c4e213_6002_l12.pdf",
+   "status": "failed",
+   "note": "ERROR pdf (not extractable here)"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capac.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/pplate.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/dielec.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capchg.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/capeng.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/powerac.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/Biosav.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/magcur.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/magnetic/solenoid.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/farlaw.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/philtrans01461252",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/philtrans00549808",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/mod2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/uncer.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/outlineofwavemec0000nfmo",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/in.ernet.dli.2015.220691",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/introductiontoth032904mbp",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/quantummechanics00cond",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/sim_nature-uk_1928-09-22_122_3073",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/halfli2.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://www-nds.iaea.org/amdc/",
+   "status": "failed",
+   "note": "ERROR HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.energy.gov/sites/default/files/2026-05/DOE-STD-1128-2008.pdf",
+   "status": "failed",
+   "note": "ERROR pdf (not extractable here)"
+  },
+  {
+   "url": "https://www.fourmilab.ch/etexts/einstein/specrel/www/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/sim_annalen-der-physik_1916_49_7",
+   "status": "read",
+   "note": ""
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "newtons-laws-of-motion#1",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "an object will remain at rest or in uniform motion in a straight line unless acted upon by an external force",
+   "new": "Three rules linking force and motion: an object keeps its motion unless an external force acts on it, the second law uses the net external force, and forces come in equal and opposite pairs.",
+   "why": "F = ma not in page text; page gives net external force and equal/opposite pairs"
+  },
+  {
+   "sid": "newtons-laws-of-motion#2",
+   "v": "DROP",
+   "why": "page never defines force as push or pull"
+  },
+  {
+   "sid": "newtons-laws-of-motion#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "an object will remain at rest or in uniform motion in a straight line unless acted upon by an external force"
+  },
+  {
+   "sid": "newtons-laws-of-motion#4",
+   "v": "DROP",
+   "why": "bus example not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#5",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "Newton's 2nd Law enables us to compare the results of the same force exerted on objects of different mass",
+   "new": "The second law applies to the net external force, and it lets us compare the results of the same force exerted on objects of different mass.",
+   "why": "page does not say bigger force gives bigger change or heavier needs more force"
+  },
+  {
+   "sid": "newtons-laws-of-motion#6",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "there is a force of equal magnitude but opposite direction which acts back on the object which exerted that external force",
+   "new": "The third law says forces come in pairs: for every force on an object there is a force of equal size and opposite direction acting back on the object that exerted it.",
+   "why": "wall example absent; pair wording from page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#7",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "measurements are being made in a reference frame which is not itself accelerating",
+   "new": "The first and second laws as stated presume a reference frame that is not itself accelerating, often called an inertial frame.",
+   "why": "page says laws presume the frame; does not say first law defines it"
+  },
+  {
+   "sid": "newtons-laws-of-motion#8",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "objects will remain in their state of motion unless a force acts to change the motion",
+   "new": "Inertia is the idea that objects remain in their state of motion unless a force acts to change the motion.",
+   "why": "page links inertia to staying in state of motion, no mass/velocity wording"
+  },
+  {
+   "sid": "newtons-laws-of-motion#9",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "It is applicable only if the force is the net external force",
+   "new": "The second law applies only if the force is the net external force.",
+   "why": "vector sum not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#10",
+   "v": "DROP",
+   "why": "acceleration direction not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#11",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "Newtons = kg * m/s2"
+  },
+  {
+   "sid": "newtons-laws-of-motion#12",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "a force of equal magnitude but opposite direction which acts back on the object which exerted that external force",
+   "new": "Each third-law force acts back on the object that exerted the first force, so the two forces of a pair act on different objects.",
+   "why": "page says internal reaction forces net to zero on a system; 'never cancel' overreaches"
+  },
+  {
+   "sid": "newtons-laws-of-motion#13",
+   "v": "DROP",
+   "why": "Earth weight example not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#14",
+   "v": "FRAMING",
+   "why": "instruction step, no factual claim"
+  },
+  {
+   "sid": "newtons-laws-of-motion#15",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "It is applicable only if the force is the net external force",
+   "new": "Find the net external force on the body, since the second law applies only to the net external force.",
+   "why": "list of force types and vector addition not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#16",
+   "v": "DROP",
+   "why": "vector addition not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#17",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "Specifying any two of the quantities determines the third.",
+   "new": "Given the net force and the mass, the acceleration is determined.",
+   "why": "page says any two of the three quantities fix the third"
+  },
+  {
+   "sid": "newtons-laws-of-motion#18",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "It does not apply directly to situations where the mass is changing, either from loss or gain of material",
+   "new": "The second law does not apply directly where the mass is changing, from loss or gain of material.",
+   "why": "F = dp/dt not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#19",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "an isolated system cannot by any means exert a net force on the system as a whole",
+   "new": "Because of the third law, an isolated system cannot by any means exert a net force on itself as a whole.",
+   "why": "momentum conservation not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#20",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "It does not apply directly on the very small scale of the atom where quantum mechanics must be used.",
+   "new": "The second law presumes a non-accelerating frame and does not apply directly on the very small scale of the atom, where quantum mechanics must be used, or close to the speed of light.",
+   "why": "adjusted to page conditions"
+  },
+  {
+   "sid": "newtons-laws-of-motion#21",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "The statement of these laws must be generalized if you are dealing with a rotating reference frame or any frame which is accelerating.",
+   "new": "The statement of the laws must be generalized for a rotating or accelerating frame; close to the speed of light relativistic effects must be included, and for atoms quantum mechanics must be used.",
+   "why": "fictitious forces named not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#22",
+   "v": "DROP",
+   "why": "measurement methods not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#23",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "newtons-laws-of-motion#24",
+   "v": "DROP",
+   "why": "friction claim not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#25",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-newton",
+   "why": "F = ma formula is an image; page text lacks it"
+  },
+  {
+   "sid": "newtons-laws-of-motion#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "It does not apply directly to situations where the mass is changing"
+  },
+  {
+   "sid": "newtons-laws-of-motion#27",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "It is applicable only if the force is the net external force",
+   "new": "F_net = net external force [N]",
+   "why": "vector sum wording not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#28",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "Newtons = kg * m/s2"
+  },
+  {
+   "sid": "newtons-laws-of-motion#29",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "Newtons = kg * m/s2"
+  },
+  {
+   "sid": "newtons-laws-of-motion#30",
+   "v": "DROP",
+   "why": "dp/dt form not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#31",
+   "v": "DROP",
+   "why": "p not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#32",
+   "v": "DROP",
+   "why": "t not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#33",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "newtons-laws-of-motion#34",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "objects will remain in their state of motion unless a force acts to change the motion"
+  },
+  {
+   "sid": "newtons-laws-of-motion#35",
+   "v": "DROP",
+   "why": "friction and drag not on page"
+  },
+  {
+   "sid": "newtons-laws-of-motion#36",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "newtons-laws-of-motion#37",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-newton",
+   "quote": "a force of equal magnitude but opposite direction which acts back on the object which exerted that external force"
+  },
+  {
+   "sid": "conservation-of-energy#1",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "may be transformed from one type of energy to another",
+   "new": "Energy can neither be created nor destroyed; it may be transformed from one type of energy to another.",
+   "why": "'moves between objects' not on page"
+  },
+  {
+   "sid": "conservation-of-energy#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "the total energy of an isolated system remains constant"
+  },
+  {
+   "sid": "conservation-of-energy#3",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "Energy can be defined as the capacity for doing work.",
+   "new": "Energy can be defined as the capacity for doing work.",
+   "why": "'move, heat or light' not on page"
+  },
+  {
+   "sid": "conservation-of-energy#4",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "It may exist in a variety of forms",
+   "new": "Energy may exist in a variety of forms.",
+   "why": "named forms (kinetic, potential, thermal) not on page"
+  },
+  {
+   "sid": "conservation-of-energy#5",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "Energy can neither be created nor destroyed"
+  },
+  {
+   "sid": "conservation-of-energy#6",
+   "v": "DROP",
+   "why": "swing example not on page"
+  },
+  {
+   "sid": "conservation-of-energy#7",
+   "v": "DROP",
+   "why": "swing and heat not on page"
+  },
+  {
+   "sid": "conservation-of-energy#8",
+   "v": "DROP",
+   "why": "work definition not on page"
+  },
+  {
+   "sid": "conservation-of-energy#9",
+   "v": "DROP",
+   "why": "power not on page"
+  },
+  {
+   "sid": "conservation-of-energy#10",
+   "v": "DROP",
+   "why": "conservative forces not on page"
+  },
+  {
+   "sid": "conservation-of-energy#11",
+   "v": "DROP",
+   "why": "friction not on page"
+  },
+  {
+   "sid": "conservation-of-energy#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "the total energy of an isolated system remains constant"
+  },
+  {
+   "sid": "conservation-of-energy#13",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "primary equations which can be seen to be just an appropriate reformulation of the principle of conservation of energy",
+   "new": "In thermodynamics the first law is one reformulation of the conservation of energy principle.",
+   "why": "delta U = Q - W not on page"
+  },
+  {
+   "sid": "conservation-of-energy#14",
+   "v": "DROP",
+   "why": "E = mc2 not on page"
+  },
+  {
+   "sid": "conservation-of-energy#15",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "The conservation laws are exact for an isolated system",
+   "new": "The conservation laws are exact for an isolated system, though there are really no perfectly isolated systems.",
+   "why": "'every tested regime' not on page"
+  },
+  {
+   "sid": "conservation-of-energy#16",
+   "v": "DROP",
+   "why": "general relativity not on page"
+  },
+  {
+   "sid": "conservation-of-energy#17",
+   "v": "DROP",
+   "why": "measurement methods not on page"
+  },
+  {
+   "sid": "conservation-of-energy#18",
+   "v": "DROP",
+   "why": "KE formula not on page"
+  },
+  {
+   "sid": "conservation-of-energy#19",
+   "v": "DROP",
+   "why": "KE validity not on page"
+  },
+  {
+   "sid": "conservation-of-energy#20",
+   "v": "DROP",
+   "why": "m not defined on page"
+  },
+  {
+   "sid": "conservation-of-energy#21",
+   "v": "DROP",
+   "why": "v not defined on page"
+  },
+  {
+   "sid": "conservation-of-energy#22",
+   "v": "DROP",
+   "why": "PE formula not on page"
+  },
+  {
+   "sid": "conservation-of-energy#23",
+   "v": "DROP",
+   "why": "PE validity not on page"
+  },
+  {
+   "sid": "conservation-of-energy#24",
+   "v": "DROP",
+   "why": "g not on page"
+  },
+  {
+   "sid": "conservation-of-energy#25",
+   "v": "DROP",
+   "why": "h not on page"
+  },
+  {
+   "sid": "conservation-of-energy#26",
+   "v": "DROP",
+   "why": "first-law equation not on page"
+  },
+  {
+   "sid": "conservation-of-energy#27",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "conservation-of-energy#28",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "conservation-of-energy#29",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "conservation-of-energy#30",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "conservation-of-energy#31",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "may be transformed from one type of energy to another",
+   "new": "It is not used up; it is transformed from one type of energy to another.",
+   "why": "thermal spreading not on page"
+  },
+  {
+   "sid": "conservation-of-energy#32",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "the total energy of an isolated system remains constant"
+  },
+  {
+   "sid": "conservation-of-momentum#1",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "The momentum of an isolated system is a constant",
+   "new": "The momentum (mass × velocity) of an isolated system stays constant.",
+   "why": "recoil, collisions, rockets not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#2",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "The vector sum of the momenta mv of all the objects of a system",
+   "new": "Momentum is mass times velocity (mv).",
+   "why": "'mass in motion' and 'speed in a given direction' not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "cannot be changed by interactions within the system"
+  },
+  {
+   "sid": "conservation-of-momentum#4",
+   "v": "DROP",
+   "why": "skateboard example not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#5",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "some other part or parts of the system must simultaneously be given exactly the same momentum in the opposite direction",
+   "new": "If one part of a system is given a momentum in some direction, another part must simultaneously be given exactly the same momentum in the opposite direction.",
+   "why": "ball and skateboard not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "The vector sum of the momenta mv of all the objects of a system"
+  },
+  {
+   "sid": "conservation-of-momentum#7",
+   "v": "FIX",
+   "src": "hyperphysics-newton",
+   "quote": "a force on one part of a system will be countered by a reaction force on another part of the system",
+   "new": "Internal forces come in third-law pairs: a force on one part of a system is countered by a reaction force on another part, so interactions within the system cannot change the total momentum.",
+   "why": "'equal and opposite amounts' per part not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#8",
+   "v": "DROP",
+   "why": "collisions not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#9",
+   "v": "DROP",
+   "why": "elastic/inelastic collisions not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#10",
+   "v": "DROP",
+   "why": "dp/dt derivation not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#11",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "conservation of momentum is an absolute symmetry of nature",
+   "new": "As far as we can tell, conservation of momentum is an absolute symmetry of nature.",
+   "why": "uniformity of space / translation symmetry not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#12",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "we do not know of anything in nature that violates it",
+   "new": "We do not know of anything in nature that violates conservation of momentum.",
+   "why": "relativistic p and field momentum not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#13",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "the momenta mv of all the objects of a system"
+  },
+  {
+   "sid": "conservation-of-momentum#14",
+   "v": "DROP",
+   "why": "speed limit and gamma not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#15",
+   "v": "DROP",
+   "why": "p units not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#16",
+   "v": "DROP",
+   "why": "m not defined on page"
+  },
+  {
+   "sid": "conservation-of-momentum#17",
+   "v": "DROP",
+   "why": "v not defined on page"
+  },
+  {
+   "sid": "conservation-of-momentum#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "The momentum of an isolated system is a constant"
+  },
+  {
+   "sid": "conservation-of-momentum#19",
+   "v": "FIX",
+   "src": "hyperphysics-conservation",
+   "quote": "If a system does not interact with its environment in any way",
+   "new": "The system must be isolated: it does not interact with its environment in any way.",
+   "why": "page says isolated, not 'no net external force'"
+  },
+  {
+   "sid": "conservation-of-momentum#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-conservation",
+   "quote": "The vector sum of the momenta mv of all the objects of a system"
+  },
+  {
+   "sid": "conservation-of-momentum#21",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "conservation-of-momentum#22",
+   "v": "DROP",
+   "why": "rockets not on page"
+  },
+  {
+   "sid": "conservation-of-momentum#23",
+   "v": "DROP",
+   "why": "vacuum not on page"
+  },
+  {
+   "sid": "universal-gravitation#1",
+   "v": "NO-PAGE",
+   "src": "moulton-1914",
+   "why": "inverse-square law only in Moulton book scan, not readable here"
+  },
+  {
+   "sid": "universal-gravitation#2",
+   "v": "DROP",
+   "why": "no readable page text on gravity"
+  },
+  {
+   "sid": "universal-gravitation#3",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#4",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#5",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#6",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#7",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#8",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#9",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#10",
+   "v": "NO-PAGE",
+   "src": "codata-2018",
+   "why": "G value sits behind NIST landing page; page lists 2022 values, not 2018 G"
+  },
+  {
+   "sid": "universal-gravitation#11",
+   "v": "DROP",
+   "why": "not on any readable page"
+  },
+  {
+   "sid": "universal-gravitation#12",
+   "v": "NO-PAGE",
+   "src": "iau-2015-b3",
+   "why": "IAU resolutions page is only a PDF list; GM nominal value not in text"
+  },
+  {
+   "sid": "universal-gravitation#13",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#14",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#15",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#16",
+   "v": "NO-PAGE",
+   "src": "moulton-1914",
+   "why": "formula only in book scan, not readable here"
+  },
+  {
+   "sid": "universal-gravitation#17",
+   "v": "DROP",
+   "why": "no readable page text"
+  },
+  {
+   "sid": "universal-gravitation#18",
+   "v": "NO-PAGE",
+   "src": "moulton-1914",
+   "why": "formula variables only in book scan"
+  },
+  {
+   "sid": "universal-gravitation#19",
+   "v": "NO-PAGE",
+   "src": "codata-2018",
+   "why": "G definition on NIST constants table, not on landing page"
+  },
+  {
+   "sid": "universal-gravitation#20",
+   "v": "NO-PAGE",
+   "src": "moulton-1914",
+   "why": "book scan not readable"
+  },
+  {
+   "sid": "universal-gravitation#21",
+   "v": "NO-PAGE",
+   "src": "moulton-1914",
+   "why": "book scan not readable"
+  },
+  {
+   "sid": "universal-gravitation#22",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "universal-gravitation#23",
+   "v": "DROP",
+   "why": "ISS explanation not on any readable page"
+  },
+  {
+   "sid": "universal-gravitation#24",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "universal-gravitation#25",
+   "v": "DROP",
+   "why": "free fall claim not on any readable page"
+  },
+  {
+   "sid": "universal-gravitation#26",
+   "v": "DROP",
+   "why": "dark matter debate not on any cited page"
+  },
+  {
+   "sid": "ideal-gas-law#1",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "An ideal gas can be characterized by three state variables: absolute pressure (P), volume (V), and absolute temperature (T)",
+   "new": "An ideal gas can be characterized by three state variables: absolute pressure (P), volume (V) and absolute temperature (T), with n the number of moles and R the universal gas constant.",
+   "why": "formula PV = nRT is an image; proportionality wording not in text"
+  },
+  {
+   "sid": "ideal-gas-law#2",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "The ideal gas law can be viewed as arising from the kinetic pressure of gas molecules colliding with the walls of a container",
+   "new": "The ideal gas law can be viewed as arising from the pressure of gas molecules colliding with the walls of a container.",
+   "why": "'tiny particles flying about' not on page"
+  },
+  {
+   "sid": "ideal-gas-law#3",
+   "v": "DROP",
+   "why": "pressure per square metre not on page"
+  },
+  {
+   "sid": "ideal-gas-law#4",
+   "v": "DROP",
+   "why": "squeezing example not on page"
+  },
+  {
+   "sid": "ideal-gas-law#5",
+   "v": "DROP",
+   "why": "heating claim not on page"
+  },
+  {
+   "sid": "ideal-gas-law#6",
+   "v": "DROP",
+   "why": "bicycle tyre not on page"
+  },
+  {
+   "sid": "ideal-gas-law#7",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "If the temperature is constrained to be constant, this becomes",
+   "new": "If the temperature is held constant, the ideal gas law takes the form called Boyle's law.",
+   "why": "inverse proportion is in a formula image"
+  },
+  {
+   "sid": "ideal-gas-law#8",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "which has been historically called Charles' Law",
+   "new": "If the pressure is held constant, the ideal gas law takes the form historically called Charles' law.",
+   "why": "proportional-to-temperature wording is in a formula image"
+  },
+  {
+   "sid": "ideal-gas-law#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "If the temperature is constrained to be constant, this becomes"
+  },
+  {
+   "sid": "ideal-gas-law#10",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "it must be converted to absolute pressure for applications like the ideal gas law",
+   "new": "Pressure and temperature must be absolute; gauge pressure must be converted to absolute pressure for the ideal gas law, and 0°C = 273.15 K.",
+   "why": "kelvin rule: page gives 273.15 K elsewhere"
+  },
+  {
+   "sid": "ideal-gas-law#11",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "n = number of moles R = universal gas constant = 8.3145 J/mol K N = number of molecules"
+  },
+  {
+   "sid": "ideal-gas-law#12",
+   "v": "FRAMING",
+   "why": "instruction step"
+  },
+  {
+   "sid": "ideal-gas-law#13",
+   "v": "FRAMING",
+   "why": "instruction step"
+  },
+  {
+   "sid": "ideal-gas-law#14",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "where the subscripts i and f refer to the initial and final states of some process",
+   "new": "Choose which quantity is constrained to be constant; the subscripts i and f refer to the initial and final states of a process.",
+   "why": "PV/(nT) = R claim not in text"
+  },
+  {
+   "sid": "ideal-gas-law#15",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "The relationship between them may be deduced from kinetic theory",
+   "new": "The relationship between pressure, volume and temperature may be deduced from kinetic theory.",
+   "why": "point particles, PV = NkT and (3/2)kT not in text"
+  },
+  {
+   "sid": "ideal-gas-law#16",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "Departure from an ideal gas: van der Waals equation of state",
+   "new": "Real gases depart from the ideal gas law; the van der Waals equation of state describes the departure.",
+   "why": "high-pressure and low-temperature conditions not on page"
+  },
+  {
+   "sid": "ideal-gas-law#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "Departure from an ideal gas: van der Waals equation of state"
+  },
+  {
+   "sid": "ideal-gas-law#18",
+   "v": "DROP",
+   "why": "measurement methods not on page"
+  },
+  {
+   "sid": "ideal-gas-law#19",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "ideal-gas-law#20",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "a collection of perfectly hard spheres which collide but which otherwise do not interact with each other",
+   "new": "The ideal gas model treats molecules as perfectly hard spheres that collide but otherwise do not interact with each other.",
+   "why": "failure for dense or cold gases not on page"
+  },
+  {
+   "sid": "ideal-gas-law#21",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-ideal-gas",
+   "why": "formula is an image; page text lacks it"
+  },
+  {
+   "sid": "ideal-gas-law#22",
+   "v": "DROP",
+   "why": "validity conditions not on page"
+  },
+  {
+   "sid": "ideal-gas-law#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "absolute pressure (P), volume (V), and absolute temperature (T)"
+  },
+  {
+   "sid": "ideal-gas-law#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "absolute pressure (P), volume (V), and absolute temperature (T)"
+  },
+  {
+   "sid": "ideal-gas-law#25",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "n = number of moles"
+  },
+  {
+   "sid": "ideal-gas-law#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "R = universal gas constant = 8.3145 J/mol K"
+  },
+  {
+   "sid": "ideal-gas-law#27",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "absolute pressure (P), volume (V), and absolute temperature (T)"
+  },
+  {
+   "sid": "ideal-gas-law#28",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-ideal-gas",
+   "why": "formula is an image; page text lacks it"
+  },
+  {
+   "sid": "ideal-gas-law#29",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "N = number of molecules"
+  },
+  {
+   "sid": "ideal-gas-law#30",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "k = Boltzmann constant = 1.38066 x 10-23 J/K",
+   "new": "k_B = Boltzmann constant, 1.38066 × 10⁻²³ J/K [J/K]",
+   "why": "page gives 1.38066e-23, not 1.380649e-23 'exact'"
+  },
+  {
+   "sid": "ideal-gas-law#31",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "ideal-gas-law#32",
+   "v": "FIX",
+   "src": "hyperphysics-ideal-gas",
+   "quote": "Standard temperature: 0°C = 273.15 K",
+   "new": "Temperatures must be absolute (kelvin), not Celsius: 0°C = 273.15 K.",
+   "why": "283 K to 293 K and 3.5 % not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#1",
+   "v": "FIX",
+   "src": "hyperphysics-second-law",
+   "quote": "In any cyclic process the entropy will either increase or remain the same.",
+   "new": "Heat does not flow from a colder body to a warmer one without work, no engine can turn all the heat it takes from a hot reservoir into work, and in any cyclic process entropy increases or stays the same.",
+   "why": "'never decreases' limited to cyclic processes on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-second-law",
+   "quote": "but the net transfer will be from the hot object to the cold object in any spontaneous process"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#3",
+   "v": "DROP",
+   "why": "drink example not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#4",
+   "v": "FIX",
+   "src": "hyperphysics-second-law",
+   "quote": "Work is required to transfer net energy to the hot object.",
+   "new": "Net energy moves to a hot object only if work is done; this is why refrigerators need work.",
+   "why": "'energy from the plug' not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#5",
+   "v": "FIX",
+   "src": "hyperphysics-second-law",
+   "quote": "a measure of the amount of energy which is unavailable to do work",
+   "new": "Entropy is described as a measure of the amount of energy which is unavailable to do work, and in any cyclic process it either increases or stays the same.",
+   "why": "'spread out' wording and 'closed system' not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-second-law",
+   "quote": "It is impossible to extract an amount of heat QH from a hot reservoir and use it all to do work W."
+  },
+  {
+   "sid": "second-law-of-thermodynamics#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-second-law",
+   "quote": "It is not possible for heat to flow from a colder body to a warmer body without any work having been done"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#8",
+   "v": "DROP",
+   "why": "equivalence of the statements not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#9",
+   "v": "FIX",
+   "src": "hyperphysics-second-law",
+   "quote": "The maximum efficiency which can be achieved is the Carnot efficiency.",
+   "new": "The maximum efficiency a heat engine can achieve is the Carnot efficiency.",
+   "why": "dependence only on hot and cold temperatures not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#10",
+   "v": "FIX",
+   "src": "hyperphysics-second-law",
+   "quote": "a state variable whose change is defined for a reversible process at T where Q is the heat absorbed",
+   "new": "Entropy is a state variable whose change is defined for a reversible process at temperature T, where Q is the heat absorbed.",
+   "why": "dS = dQ/T formula is an image"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#11",
+   "v": "FIX",
+   "src": "hyperphysics-second-law",
+   "quote": "For an isolated system, the natural course of events takes the system to a more disordered (higher entropy) state.",
+   "new": "For an isolated system, the natural course of events takes the system to a more disordered (higher entropy) state.",
+   "why": "equality-for-reversible condition not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#12",
+   "v": "FIX",
+   "src": "hyperphysics-second-law",
+   "quote": "a measure of the multiplicity of a system",
+   "new": "Entropy is a measure of the multiplicity of a system.",
+   "why": "S = k ln Omega formula not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#13",
+   "v": "DROP",
+   "why": "statistical validity and fluctuations not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#14",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-second-law",
+   "why": "page names Carnot efficiency but formula not in text; Carnot 1824 scan unreadable"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#15",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#16",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#17",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#18",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#19",
+   "v": "DROP",
+   "why": "Boltzmann formula not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#20",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#21",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#22",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#24",
+   "v": "DROP",
+   "why": "page only poses the question about biological systems"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#25",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#26",
+   "v": "FIX",
+   "src": "hyperphysics-second-law",
+   "quote": "a measure of the multiplicity of a system",
+   "new": "Entropy is described in several ways: a measure of the disorder of a system, of its multiplicity, and of the energy unavailable to do work.",
+   "why": "'loose picture' not on page; page itself calls entropy a measure of disorder"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#27",
+   "v": "FIX",
+   "src": "hyperphysics-second-law",
+   "quote": "a measure of the multiplicity of a system",
+   "new": "Entropy is a measure of the multiplicity of a system.",
+   "why": "crystallisation example not on page"
+  },
+  {
+   "sid": "second-law-of-thermodynamics#28",
+   "v": "DROP",
+   "why": "early-universe entropy not on page"
+  },
+  {
+   "sid": "blackbody-radiation#1",
+   "v": "FIX",
+   "src": "nasa-glossary",
+   "quote": "As temperature rises, the peak of the radiant energy shifts toward shorter wavelengths (higher frequency and energy).",
+   "new": "A blackbody gives off light that depends only on its temperature: as temperature rises, the peak of its radiant energy shifts toward shorter wavelengths.",
+   "why": "'brighter and bluer' and 'every object' not worded on page"
+  },
+  {
+   "sid": "blackbody-radiation#2",
+   "v": "FIX",
+   "src": "nasa-glossary",
+   "quote": "that is given off by an object, material, surface, or region of space as a result of its temperature",
+   "new": "Objects give off a pattern of light, a thermal emission spectrum, as a result of their temperature.",
+   "why": "'warmer than absolute zero' not on page"
+  },
+  {
+   "sid": "blackbody-radiation#3",
+   "v": "DROP",
+   "why": "people glowing in infrared not on page"
+  },
+  {
+   "sid": "blackbody-radiation#4",
+   "v": "DROP",
+   "why": "stove ring colours not on page"
+  },
+  {
+   "sid": "blackbody-radiation#5",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "An idealized opaque, non-reflective object that both emits and absorbs all forms of light perfectly"
+  },
+  {
+   "sid": "blackbody-radiation#6",
+   "v": "FIX",
+   "src": "nasa-glossary",
+   "quote": "An idealized opaque, non-reflective object that both emits and absorbs all forms of light perfectly",
+   "new": "A black body is an idealized object that both emits and absorbs all forms of light perfectly.",
+   "why": "'best possible emitter at each temperature' not on page"
+  },
+  {
+   "sid": "blackbody-radiation#7",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "will peak at different wavelengths that are inversely proportional to the temperature"
+  },
+  {
+   "sid": "blackbody-radiation#8",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The total radiation emitted by a blackbody is proportional to the radiating surface area and the fourth power of its absolute temperature."
+  },
+  {
+   "sid": "blackbody-radiation#9",
+   "v": "NO-PAGE",
+   "src": "planck-1914",
+   "why": "Kirchhoff law is in Planck book scan; archive page text unreadable"
+  },
+  {
+   "sid": "blackbody-radiation#10",
+   "v": "FIX",
+   "src": "nasa-glossary",
+   "quote": "formulated as part of his work to mathematically describe the frequency pattern emitted by a blackbody",
+   "new": "Planck's law comes from Max Planck's work to mathematically describe the frequency pattern emitted by a blackbody; the constant h relates photon energy to frequency (E = hν).",
+   "why": "'required quanta' and 'start of quantum physics' not on page"
+  },
+  {
+   "sid": "blackbody-radiation#11",
+   "v": "DROP",
+   "why": "emissivity not on any readable page"
+  },
+  {
+   "sid": "blackbody-radiation#12",
+   "v": "FIX",
+   "src": "nasa-glossary",
+   "quote": "The CMB exhibits a perfect blackbody spectrum with an average temperature of about -454.765 F (-270.425 C or 2.725 K)",
+   "new": "The cosmic microwave background has a blackbody spectrum with an average temperature of about 2.725 K.",
+   "why": "'most perfect measured' not on page"
+  },
+  {
+   "sid": "blackbody-radiation#13",
+   "v": "FIX",
+   "src": "nasa-glossary",
+   "quote": "The thermal emission spectrum is used to determine temperature",
+   "new": "A thermal emission spectrum is used to determine temperature, and stars and planets are described by their blackbody temperature.",
+   "why": "radiometer/spectrometer methods not on page"
+  },
+  {
+   "sid": "blackbody-radiation#14",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "will peak at different wavelengths that are inversely proportional to the temperature"
+  },
+  {
+   "sid": "blackbody-radiation#15",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "will peak at different wavelengths that are inversely proportional to the temperature"
+  },
+  {
+   "sid": "blackbody-radiation#16",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The total radiation emitted by a blackbody is proportional to the radiating surface area and the fourth power of its absolute temperature."
+  },
+  {
+   "sid": "blackbody-radiation#17",
+   "v": "NO-PAGE",
+   "src": "planck-1914",
+   "why": "constant b only in Planck book scan"
+  },
+  {
+   "sid": "blackbody-radiation#18",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The total radiation emitted by a blackbody is proportional to the radiating surface area and the fourth power of its absolute temperature."
+  },
+  {
+   "sid": "blackbody-radiation#19",
+   "v": "DROP",
+   "why": "emissivity not on any readable page"
+  },
+  {
+   "sid": "blackbody-radiation#20",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The total radiation emitted by a blackbody is proportional to the radiating surface area and the fourth power of its absolute temperature."
+  },
+  {
+   "sid": "blackbody-radiation#21",
+   "v": "SUPPORTED",
+   "src": "nasa-glossary",
+   "quote": "The proportionality constant, σ, equals 5.670374419 x 10-8 watts per square meter x K-4"
+  },
+  {
+   "sid": "blackbody-radiation#22",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "blackbody-radiation#23",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "blackbody-radiation#24",
+   "v": "DROP",
+   "why": "Sun as blackbody not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#1",
+   "v": "FIX",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wave velocity = frequency x wavelength",
+   "new": "The wave speed equals frequency times wavelength (v = fλ).",
+   "why": "energy-not-matter claim not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#2",
+   "v": "DROP",
+   "why": "definition of wave not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#3",
+   "v": "DROP",
+   "why": "pond example not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#4",
+   "v": "DROP",
+   "why": "wavelength definition not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#5",
+   "v": "DROP",
+   "why": "frequency definition not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wave velocity = frequency x wavelength"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#7",
+   "v": "DROP",
+   "why": "transverse/longitudinal not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "The wave velocity is determined by the properties of the medium and is independent of the other parameters"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#9",
+   "v": "DROP",
+   "why": "new medium not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#10",
+   "v": "FIX",
+   "src": "hyperphysics-wave-relation",
+   "quote": "The wave velocity is determined by the properties of the medium and is independent of the other parameters",
+   "new": "The wave speed is set by the medium and does not depend on the other wave parameters, such as amplitude.",
+   "why": "energy carried by amplitude not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#11",
+   "v": "DROP",
+   "why": "superposition not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#12",
+   "v": "FIX",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wave number k = 2π/λ",
+   "new": "The wave parameters include wave number k = 2π/λ, angular frequency ω = 2πf and the wave relationship v = fλ.",
+   "why": "y = A sin(kx - wt) form not in text"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#13",
+   "v": "FIX",
+   "src": "hyperphysics-wave-relation",
+   "quote": "A solution to the wave equation for an ideal string can take the form of a traveling wave",
+   "new": "A traveling wave is a solution to the wave equation for an ideal string.",
+   "why": "wave equation itself not in text"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#14",
+   "v": "NO-PAGE",
+   "src": "rayleigh-1894-vol1",
+   "why": "string speed formula only in Rayleigh scan or formula image"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#15",
+   "v": "DROP",
+   "why": "dispersion not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#16",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#17",
+   "v": "DROP",
+   "why": "analogy limits not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wave relationship v = fλ"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#19",
+   "v": "FIX",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Propagation speed v",
+   "new": "v = propagation speed [m/s]",
+   "why": "'phase' wording not applied to v in parameter list"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Frequency f = 1/T"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wavelength λ"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Period T = 1/f"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Period T = 1/f"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Wave number k = 2π/λ"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#25",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wave-relation",
+   "quote": "Angular frequency ω = 2πf"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#26",
+   "v": "NO-PAGE",
+   "src": "rayleigh-1894-vol1",
+   "why": "formula only in Rayleigh scan or formula image"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#27",
+   "v": "FIX",
+   "src": "hyperphysics-wave-relation",
+   "quote": "A solution to the wave equation for an ideal string",
+   "new": "Ideal string.",
+   "why": "small amplitudes not on page"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#28",
+   "v": "NO-PAGE",
+   "src": "rayleigh-1894-vol1",
+   "why": "variable definitions only in scan"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#29",
+   "v": "NO-PAGE",
+   "src": "rayleigh-1894-vol1",
+   "why": "variable definitions only in scan"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#30",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "wave-speed-frequency-wavelength#31",
+   "v": "DROP",
+   "why": "sound speed vs frequency in air not on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "The amount of bending depends on the indices of refraction of the two media and is described quantitatively by Snell's Law."
+  },
+  {
+   "sid": "refraction-and-snells-law#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "Refraction is the bending of a wave when it enters a medium where its speed is different."
+  },
+  {
+   "sid": "refraction-and-snells-law#3",
+   "v": "DROP",
+   "why": "straw example not on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#4",
+   "v": "FIX",
+   "src": "hyperphysics-refraction",
+   "quote": "The index of refraction is defined as the speed of light in vacuum divided by the speed of light in the medium.",
+   "new": "The index of refraction is the speed of light in vacuum divided by its speed in the medium; water is 4/3 and crown glass 1.50-1.62, so light travels slower in them than in vacuum.",
+   "why": "'slows down' not stated; inferred from index values"
+  },
+  {
+   "sid": "refraction-and-snells-law#5",
+   "v": "FIX",
+   "src": "hyperphysics-refraction",
+   "quote": "bends the light ray toward the normal to the boundary between the two media",
+   "new": "When light passes from a fast medium into a slow medium, it bends toward the normal to the boundary between the two media.",
+   "why": "air-to-water example not on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "The index of refraction is defined as the speed of light in vacuum divided by the speed of light in the medium."
+  },
+  {
+   "sid": "refraction-and-snells-law#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "Water 4/3 Ice 1.31 Carbon disulfide 1.63 Polystyrene 1.59 Methylene iodide 1.74 Crown glass 1.50-1.62 Diamond 2.417"
+  },
+  {
+   "sid": "refraction-and-snells-law#8",
+   "v": "FIX",
+   "src": "hyperphysics-refraction",
+   "quote": "bends the light ray toward the normal to the boundary between the two media",
+   "new": "Passing into a slower, higher-index medium, light bends toward the normal, so the refracted angle is smaller than the incident angle.",
+   "why": "page states fast-to-slow bending toward the normal"
+  },
+  {
+   "sid": "refraction-and-snells-law#9",
+   "v": "FIX",
+   "src": "hyperphysics-refraction",
+   "quote": "all of it will reflect for angles of incidence greater than the angle which gives refraction at 90°",
+   "new": "Light cannot be refracted by more than 90°, so all of it reflects for angles of incidence greater than the angle that gives refraction at 90° (total internal reflection).",
+   "why": "optical fibres not on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#10",
+   "v": "FIX",
+   "src": "hyperphysics-refraction",
+   "quote": "do not account for the small variation of index with light wavelength which is called dispersion",
+   "new": "The index of refraction varies slightly with the wavelength of light; this variation is called dispersion.",
+   "why": "prisms splitting white light not on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#11",
+   "v": "FIX",
+   "src": "hyperphysics-refraction",
+   "quote": "Snell's law can be derived from Fermat's Principle or from the Fresnel Equations.",
+   "new": "Snell's law can be derived from Fermat's Principle or from the Fresnel Equations.",
+   "why": "'least time' and 'boundary conditions' not worded on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#12",
+   "v": "FIX",
+   "src": "hyperphysics-refraction",
+   "quote": "You can calculate the condition for total internal reflection by setting the refracted angle = 90° and calculating the incident angle.",
+   "new": "The condition for total internal reflection is found by setting the refracted angle to 90° and calculating the incident angle.",
+   "why": "arcsin formula not in text"
+  },
+  {
+   "sid": "refraction-and-snells-law#13",
+   "v": "DROP",
+   "why": "geometric optics validity not on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#14",
+   "v": "NO-PAGE",
+   "src": "southall-1910",
+   "why": "minimum-deviation prism method only in book scan"
+  },
+  {
+   "sid": "refraction-and-snells-law#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "The index of refraction is defined as the speed of light in vacuum divided by the speed of light in the medium."
+  },
+  {
+   "sid": "refraction-and-snells-law#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "The index of refraction is defined as the speed of light in vacuum divided by the speed of light in the medium."
+  },
+  {
+   "sid": "refraction-and-snells-law#17",
+   "v": "FIX",
+   "src": "hyperphysics-refraction",
+   "quote": "The index of refraction is defined as the speed of light in vacuum divided by the speed of light in the medium.",
+   "new": "c = speed of light in vacuum [m/s]",
+   "why": "299 792 458 m/s not on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "The index of refraction is defined as the speed of light in vacuum divided by the speed of light in the medium."
+  },
+  {
+   "sid": "refraction-and-snells-law#19",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-refraction",
+   "why": "formula is an image; page text lacks it"
+  },
+  {
+   "sid": "refraction-and-snells-law#20",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "refraction-and-snells-law#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "Snell's Law relates the indices of refraction n of the two media to the directions of propagation in terms of the angles to the normal."
+  },
+  {
+   "sid": "refraction-and-snells-law#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-refraction",
+   "quote": "Snell's Law relates the indices of refraction n of the two media to the directions of propagation in terms of the angles to the normal."
+  },
+  {
+   "sid": "refraction-and-snells-law#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "refraction-and-snells-law#24",
+   "v": "DROP",
+   "why": "normal incidence not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#1",
+   "v": "FIX",
+   "src": "nasa-tour-ems",
+   "quote": "Electromagnetic energy travels in waves and spans a broad spectrum from very long radio waves to very short gamma rays.",
+   "new": "Electromagnetic energy travels in waves and spans a broad spectrum from very long radio waves to very short gamma rays; light waves across the spectrum behave in similar ways.",
+   "why": "'same kind of wave at different wavelengths' not worded on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#2",
+   "v": "FIX",
+   "src": "nasa-tour-ems",
+   "quote": "An electromagnetic wave is made up of changing electric and magnetic fields",
+   "new": "An electromagnetic wave is made up of changing electric and magnetic fields.",
+   "why": "'travel through empty space' and 'light is one member' not on page; page says all EM radiation is light"
+  },
+  {
+   "sid": "electromagnetic-spectrum#3",
+   "v": "SUPPORTED",
+   "src": "nasa-tour-ems",
+   "quote": "spans a broad spectrum from very long radio waves to very short gamma rays"
+  },
+  {
+   "sid": "electromagnetic-spectrum#4",
+   "v": "FIX",
+   "src": "nasa-tour-ems",
+   "quote": "Light waves across the electromagnetic spectrum behave in similar ways",
+   "new": "Light waves across the electromagnetic spectrum behave in similar ways.",
+   "why": "'differ only in wavelength' not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#5",
+   "v": "FIX",
+   "src": "nasa-tour-ems",
+   "quote": "Microwaves penetrate through clouds, dust, smoke, snow, and rain making them ideal for communications satellites",
+   "new": "Radio waves can carry tunes from a radio station, and microwaves, which penetrate clouds, dust, smoke, snow and rain, are ideal for communications satellites.",
+   "why": "phone, oven, hospital X-ray and equal speed not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#6",
+   "v": "FIX",
+   "src": "nasa-tour-ems",
+   "quote": "Gamma rays have the most energy of any wave in the electromagnetic spectrum",
+   "new": "X-rays have much higher energy, and gamma rays have the most energy of any wave in the spectrum.",
+   "why": "frequency and per-photon wording not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#7",
+   "v": "FIX",
+   "src": "nasa-tour-ems",
+   "quote": "X-rays have much higher energy and the Earth's atmosphere protects us from these harmful rays",
+   "new": "X-rays have much higher energy, and the Earth's atmosphere protects us from these harmful rays.",
+   "why": "skin damage, soft tissue, chemical bonds not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#8",
+   "v": "FIX",
+   "src": "nasa-tour-ems",
+   "quote": "Scientists use satellites to observe x-ray radiation coming from galaxies and stars like our Sun",
+   "new": "The atmosphere blocks most ultraviolet radiation and protects us from X-rays; scientists use satellites to observe X-rays from galaxies and stars.",
+   "why": "infrared astronomy and causal link not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#9",
+   "v": "NO-PAGE",
+   "src": "codata-2018",
+   "why": "c value not on NIST landing page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#10",
+   "v": "NO-PAGE",
+   "src": "codata-2018",
+   "why": "E = hf not on NIST landing page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#11",
+   "v": "DROP",
+   "why": "band boundaries as conventions not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#12",
+   "v": "DROP",
+   "why": "c = f lambda not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#13",
+   "v": "NO-PAGE",
+   "src": "codata-2018",
+   "why": "c value not on NIST landing page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#14",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#15",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#16",
+   "v": "DROP",
+   "why": "E = hf not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#17",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#18",
+   "v": "NO-PAGE",
+   "src": "codata-2018",
+   "why": "h value not on NIST landing page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#19",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "electromagnetic-spectrum#20",
+   "v": "FIX",
+   "src": "nasa-tour-ems",
+   "quote": "All electromagnetic radiation is light, but we can only see a small portion of this radiation",
+   "new": "All electromagnetic radiation is light, but we can see only a small portion of it, the portion we call visible light.",
+   "why": "'same phenomenon at different wavelengths' not worded on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#21",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "electromagnetic-spectrum#22",
+   "v": "DROP",
+   "why": "meaning of radiation not on page"
+  },
+  {
+   "sid": "electromagnetic-spectrum#23",
+   "v": "DROP",
+   "why": "ionising radiation not on page"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#1",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#2",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#3",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#4",
+   "v": "DROP",
+   "why": "balloon example not on any readable page"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#5",
+   "v": "DROP",
+   "why": "balloon/hair example not on any readable page"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#6",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#7",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#8",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#9",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#10",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#11",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#12",
+   "v": "DROP",
+   "why": "historical torsion balance and epsilon0 CODATA status not on readable page"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#13",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#14",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#15",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#16",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#17",
+   "v": "NO-PAGE",
+   "src": "codata-2018",
+   "why": "epsilon0 value not on NIST landing page"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#18",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#19",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "electric-charge-and-coulombs-law#20",
+   "v": "NO-PAGE",
+   "src": "ellingson-2018-vol1",
+   "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+  },
+  {
+   "sid": "electric-field#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-field",
+   "quote": "Electric field is defined as the electric force per unit charge."
+  },
+  {
+   "sid": "electric-field#2",
+   "v": "DROP",
+   "why": "region around a charge not on page"
+  },
+  {
+   "sid": "electric-field#3",
+   "v": "FIX",
+   "src": "hyperphysics-electric-field",
+   "quote": "The direction of the field is taken to be the direction of the force it would exert on a positive test charge.",
+   "new": "The direction of the field is the direction of the force it would exert on a positive test charge.",
+   "why": "field-line drawing not on page"
+  },
+  {
+   "sid": "electric-field#4",
+   "v": "DROP",
+   "why": "comb example not on page"
+  },
+  {
+   "sid": "electric-field#5",
+   "v": "FIX",
+   "src": "hyperphysics-electric-field",
+   "quote": "Electric field is defined as the electric force per unit charge.",
+   "new": "Electric field is defined as the electric force per unit charge, E = F/q.",
+   "why": "units N/C and V/m not on page"
+  },
+  {
+   "sid": "electric-field#6",
+   "v": "FIX",
+   "src": "hyperphysics-electric-field",
+   "quote": "The electric field is radially outward from a positive charge and radially in toward a negative point charge.",
+   "new": "The electric field is radially outward from a positive charge and radially in toward a negative point charge.",
+   "why": "field-line spacing not on page"
+  },
+  {
+   "sid": "electric-field#7",
+   "v": "DROP",
+   "why": "voltage and V = Ed not on page"
+  },
+  {
+   "sid": "electric-field#8",
+   "v": "FIX",
+   "src": "hyperphysics-electric-field",
+   "quote": "The electric field from any number of point charges can be obtained from a vector sum of the individual fields.",
+   "new": "The electric field from any number of point charges can be obtained from a vector sum of the individual fields.",
+   "why": "name 'superposition' not on page"
+  },
+  {
+   "sid": "electric-field#9",
+   "v": "FIX",
+   "src": "hyperphysics-electric-field",
+   "quote": "The electric field of a point charge can be obtained from Coulomb's law",
+   "new": "The electric field of a point charge can be obtained from Coulomb's law, and is radially outward from a positive point charge.",
+   "why": "formula is an image"
+  },
+  {
+   "sid": "electric-field#10",
+   "v": "FIX",
+   "src": "hyperphysics-electric-field",
+   "quote": "This electric field expression can also be obtained by applying Gauss' law.",
+   "new": "The point-charge field expression can also be obtained by applying Gauss' law.",
+   "why": "flux equation not on page"
+  },
+  {
+   "sid": "electric-field#11",
+   "v": "DROP",
+   "why": "validity not on page"
+  },
+  {
+   "sid": "electric-field#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-field",
+   "quote": "Electric field is defined as the electric force per unit charge."
+  },
+  {
+   "sid": "electric-field#13",
+   "v": "FIX",
+   "src": "hyperphysics-electric-field",
+   "quote": "Electric field is defined as the electric force per unit charge.",
+   "new": "E = electric field",
+   "why": "units not on page"
+  },
+  {
+   "sid": "electric-field#14",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-field",
+   "quote": "The direction of the field is taken to be the direction of the force it would exert on a positive test charge."
+  },
+  {
+   "sid": "electric-field#15",
+   "v": "FIX",
+   "src": "hyperphysics-electric-field",
+   "quote": "The direction of the field is taken to be the direction of the force it would exert on a positive test charge.",
+   "new": "q = positive test charge [C]",
+   "why": "'small' not on page"
+  },
+  {
+   "sid": "electric-field#16",
+   "v": "DROP",
+   "why": "V = Ed not on page"
+  },
+  {
+   "sid": "electric-field#17",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "electric-field#18",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "electric-field#19",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "electric-field#20",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "electric-field#21",
+   "v": "DROP",
+   "why": "field lines as drawing aid not on page"
+  },
+  {
+   "sid": "current-voltage-resistance#1",
+   "v": "FIX",
+   "src": "hyperphysics-ohm",
+   "quote": "the electric current which will flow through them is directly proportional to the voltage applied to them",
+   "new": "For many conductors, current is directly proportional to the applied voltage, and the ratio of voltage to current is called the resistance.",
+   "why": "'ohmic conductors' qualifier only; voltage 'pushes' not on this page"
+  },
+  {
+   "sid": "current-voltage-resistance#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-current",
+   "quote": "Electric current is the rate of charge flow past a given point in an electric circuit, measured in Coulombs/second which is named Amperes"
+  },
+  {
+   "sid": "current-voltage-resistance#3",
+   "v": "FIX",
+   "src": "hyperphysics-water-analogy",
+   "quote": "the voltage (V in volts) is an expression of the available energy per unit charge which drives the electric current",
+   "new": "Voltage, measured in volts, is the available energy per unit charge that drives the electric current around a closed circuit.",
+   "why": "'push' wording not on page"
+  },
+  {
+   "sid": "current-voltage-resistance#4",
+   "v": "FIX",
+   "src": "hyperphysics-resistance",
+   "quote": "defined as the ratio of the voltage applied to the electric current which flows through it",
+   "new": "Resistance, in ohms, is defined as the ratio of the voltage applied to the electric current that flows through it.",
+   "why": "'how hard it is to flow' not on page"
+  },
+  {
+   "sid": "current-voltage-resistance#5",
+   "v": "DROP",
+   "why": "torch battery example not on page"
+  },
+  {
+   "sid": "current-voltage-resistance#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "the electric current which will flow through them is directly proportional to the voltage applied to them"
+  },
+  {
+   "sid": "current-voltage-resistance#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-resistance",
+   "quote": "then Ohm's law, I = V/R, can be used to predict the behavior of the material"
+  },
+  {
+   "sid": "current-voltage-resistance#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "if the ratio is constant over a wide range of voltages, the material is said to be an \"ohmic\" material"
+  },
+  {
+   "sid": "current-voltage-resistance#9",
+   "v": "FIX",
+   "src": "hyperphysics-diode",
+   "quote": "it will conduct current in the forward direction but not in the reverse direction",
+   "new": "A p-n junction diode conducts current in the forward direction but not in the reverse direction.",
+   "why": "non-ohmic classification and filament not stated on diode page"
+  },
+  {
+   "sid": "current-voltage-resistance#10",
+   "v": "FIX",
+   "src": "hyperphysics-electric-power",
+   "quote": "For a resistor in a DC Circuit the power is given by the product of applied voltage and the electric current",
+   "new": "For a resistor in a DC circuit the power is the product of applied voltage and current, P = V·I.",
+   "why": "page states it for a resistor, not any component"
+  },
+  {
+   "sid": "current-voltage-resistance#11",
+   "v": "FIX",
+   "src": "hyperphysics-electric-power",
+   "quote": "the rate at which energy is converted from the electrical energy of the moving charges to some other form, e.g., heat",
+   "new": "Electric power is the rate at which electrical energy is converted to some other form, for example heat.",
+   "why": "'in a resistor it becomes heat' stated generally as 'e.g., heat'"
+  },
+  {
+   "sid": "current-voltage-resistance#12",
+   "v": "FIX",
+   "src": "hyperphysics-water-analogy",
+   "quote": "which drives the electric current (I in amperes) around a closed circuit",
+   "new": "The voltage drives the electric current around a closed circuit.",
+   "why": "'needs a complete loop' not stated as such"
+  },
+  {
+   "sid": "current-voltage-resistance#13",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-current",
+   "quote": "it has long been the convention to take the direction of electric current as if it were the positive charges which are moving"
+  },
+  {
+   "sid": "current-voltage-resistance#14",
+   "v": "FIX",
+   "src": "hyperphysics-ohm",
+   "quote": "the drift velocity of charges through the material is proportional to the electric field in the conductor",
+   "new": "Microscopically, Ohm's law depends on the drift velocity of charges being proportional to the electric field in the conductor; conductivity is σ = 1/ρ.",
+   "why": "J = sigma E form not in text"
+  },
+  {
+   "sid": "current-voltage-resistance#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-resistance",
+   "quote": "Resistance = resistivity x length/area"
+  },
+  {
+   "sid": "current-voltage-resistance#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm-microscopic",
+   "quote": "the speed of transmission of an electrical signal down a wire, which is on the order of the speed of light"
+  },
+  {
+   "sid": "current-voltage-resistance#17",
+   "v": "FIX",
+   "src": "hyperphysics-ohm",
+   "quote": "if the ratio is constant over a wide range of voltages, the material is said to be an \"ohmic\" material",
+   "new": "Ohm's law holds for many conductors, and a material is called ohmic if the ratio of voltage to current is constant over a wide range of voltages.",
+   "why": "'not a universal law' not stated"
+  },
+  {
+   "sid": "current-voltage-resistance#18",
+   "v": "FIX",
+   "src": "hyperphysics-resistance-temperature",
+   "quote": "the resistance could be expected to increase with temperature since there will be more collisions, and that is borne out by experiment",
+   "new": "The resistance of a conductor such as a copper wire increases with temperature, as shown by experiment.",
+   "why": "'V = IR holds only at constant T' not stated"
+  },
+  {
+   "sid": "current-voltage-resistance#19",
+   "v": "FIX",
+   "src": "hyperphysics-meters",
+   "quote": "for the voltmeter to have a very high resistance so that it does not have an appreciable affect on the current or voltage",
+   "new": "A voltmeter is connected in parallel and must have very high resistance, and an ammeter is connected in series and must have very low resistance, so neither appreciably changes the circuit.",
+   "why": "'ideal' meters wording not on page"
+  },
+  {
+   "sid": "current-voltage-resistance#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-water-analogy",
+   "quote": "The resistance to flow represented by a severe constriction in a water pipe is analogous to the resistance to electric current"
+  },
+  {
+   "sid": "current-voltage-resistance#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-water-analogy-limits",
+   "quote": "water flow in a pipe and electric current in a wire are profoundly different physical phenomena, so the analogy must break down at some point"
+  },
+  {
+   "sid": "current-voltage-resistance#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-water-analogy-limits",
+   "quote": "it fails to take into account the magnetic field energy produced around all current bearing wires"
+  },
+  {
+   "sid": "current-voltage-resistance#23",
+   "v": "FIX",
+   "src": "hyperphysics-charge-carriers",
+   "quote": "copper provides about one free electron per atom to the electrical conduction process",
+   "new": "In copper the charge carriers are the mobile electrons, and copper provides about one free electron per atom to conduction.",
+   "why": "'not poured in from the battery' not on page"
+  },
+  {
+   "sid": "current-voltage-resistance#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Amperes = volts / ohms"
+  },
+  {
+   "sid": "current-voltage-resistance#25",
+   "v": "FIX",
+   "src": "hyperphysics-ohm",
+   "quote": "if the ratio is constant over a wide range of voltages, the material is said to be an \"ohmic\" material",
+   "new": "Ohmic materials, where the ratio of voltage to current is constant over a wide range of voltages.",
+   "why": "'constant temperature' not stated here"
+  },
+  {
+   "sid": "current-voltage-resistance#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage",
+   "quote": "Voltage is electric potential energy per unit charge, measured in joules per coulomb ( = volts)"
+  },
+  {
+   "sid": "current-voltage-resistance#27",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-current",
+   "quote": "Electric current is the rate of charge flow past a given point in an electric circuit, measured in Coulombs/second which is named Amperes"
+  },
+  {
+   "sid": "current-voltage-resistance#28",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-resistance",
+   "quote": "defined as the ratio of the voltage applied to the electric current which flows through it"
+  },
+  {
+   "sid": "current-voltage-resistance#29",
+   "v": "FIX",
+   "src": "hyperphysics-electric-power",
+   "quote": "P = VI Power = Voltage x Current",
+   "new": "Electrical power for a resistor in a DC circuit: P = V·I.",
+   "why": "I squared R form not in text"
+  },
+  {
+   "sid": "current-voltage-resistance#30",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "watts = volts x amperes"
+  },
+  {
+   "sid": "current-voltage-resistance#31",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "the power is given by the product of applied voltage and the electric current"
+  },
+  {
+   "sid": "current-voltage-resistance#32",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "the power is given by the product of applied voltage and the electric current"
+  },
+  {
+   "sid": "current-voltage-resistance#33",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-power",
+   "quote": "Convenient expressions for the power dissipated in a resistor can be obtained by the use of Ohm's Law."
+  },
+  {
+   "sid": "current-voltage-resistance#34",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-resistance",
+   "quote": "Resistance = resistivity x length/area"
+  },
+  {
+   "sid": "current-voltage-resistance#35",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-resistance",
+   "quote": "The factor in the resistance which takes into account the nature of the material is the resistivity"
+  },
+  {
+   "sid": "current-voltage-resistance#36",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-resistance",
+   "quote": "would be expected to be greater for a longer wire, less for a wire of larger cross sectional area"
+  },
+  {
+   "sid": "current-voltage-resistance#37",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-resistance",
+   "quote": "would be expected to be greater for a longer wire, less for a wire of larger cross sectional area"
+  },
+  {
+   "sid": "current-voltage-resistance#38",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "current-voltage-resistance#39",
+   "v": "FIX",
+   "src": "hyperphysics-ohm",
+   "quote": "the total current in any cross-section of the circuit is the same",
+   "new": "The current is the same in any cross-section of the circuit, because no charge is lost during the flow around the circuit.",
+   "why": "'energy is transferred to components' not stated here"
+  },
+  {
+   "sid": "current-voltage-resistance#40",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "current-voltage-resistance#41",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm-microscopic",
+   "quote": "For ordinary currents, this drift velocity is on the order of millimeters per second"
+  },
+  {
+   "sid": "current-voltage-resistance#42",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-charge-carriers",
+   "quote": "It is the change or \"signal\" which propagates along wires at essentially the speed of light."
+  },
+  {
+   "sid": "current-voltage-resistance#43",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "current-voltage-resistance#44",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-electric-current",
+   "quote": "treating current as positive charge motion or negative charge motion gives identical results"
+  },
+  {
+   "sid": "current-voltage-resistance#45",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-charge-carriers",
+   "quote": "the Hall effect, which gives a different polarity for the Hall voltage for positive and negative charge carriers"
+  },
+  {
+   "sid": "current-voltage-resistance#46",
+   "v": "FIX",
+   "src": "ohm-1827",
+   "quote": "Ohm, Georg Simon, 1789-1854; Kniestädt, J. G. F., printer; Kiesel, former owner. DSI; Burndy Library, donor. DSI Publication date 1827",
+   "new": "Georg Simon Ohm published Die galvanische Kette in 1827.",
+   "why": "'mathematical treatment' not in catalogue record"
+  },
+  {
+   "sid": "current-voltage-resistance#47",
+   "v": "FRAMING",
+   "why": "contrast between the physics and engineering pages"
+  },
+  {
+   "sid": "current-voltage-resistance#48",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT lecture PDF not extractable"
+  },
+  {
+   "sid": "current-voltage-resistance#49",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT lecture PDF not extractable"
+  },
+  {
+   "sid": "current-voltage-resistance#50",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "MIT chapter PDF not extractable; resistor tolerance codes"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#1",
+   "v": "FIX",
+   "src": "hyperphysics-ohm",
+   "quote": "the voltage law can be seen to be a consequence of conservation of energy",
+   "new": "The current law is a statement of conservation of charge and the voltage law is a consequence of conservation of energy; together they are tools for analysing circuits.",
+   "why": "'explain series and parallel circuits' not stated"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#2",
+   "v": "FIX",
+   "src": "hyperphysics-dc-series-parallel",
+   "quote": "For the series circuit the entire current flows through each resistor.",
+   "new": "In a series circuit the entire current flows through each resistor.",
+   "why": "'single loop' wording not on page"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#3",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-dc-series-parallel",
+   "quote": "For the parallel circuit the entire battery voltage is applied to each resistor."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#4",
+   "v": "DROP",
+   "why": "bulb string example not on any readable page"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#5",
+   "v": "FIX",
+   "src": "hyperphysics-household-wiring",
+   "quote": "Parallel wiring is the standard for 120 volt circuits in the entire house, making possible the independent use of all appliances",
+   "new": "Household 120 volt circuits are wired in parallel, which makes possible the independent use of all appliances.",
+   "why": "'switching off one lamp' not on page"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The electric current in amperes that flows into any junction in an electric circuit is equal to the current which flows out."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#7",
+   "v": "FIX",
+   "src": "hyperphysics-ohm",
+   "quote": "The voltage changes around any closed loop must sum to zero.",
+   "new": "Around any closed loop the voltage changes must sum to zero, which is a consequence of conservation of energy.",
+   "why": "'voltage rises equal drops' wording not on page"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#8",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#9",
+   "v": "FRAMING",
+   "why": "instruction step"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#10",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#11",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#12",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#13",
+   "v": "FIX",
+   "src": "hyperphysics-ohm",
+   "quote": "This can be seen to be just a statement of conservation of charge.",
+   "new": "The current law is a statement of conservation of charge, and the voltage law can be seen as a consequence of conservation of energy.",
+   "why": "conservative electrostatic field not on a readable page"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#14",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l3-thevenin",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#15",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#16",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#17",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The electric current in amperes that flows into any junction in an electric circuit is equal to the current which flows out."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The electric current in amperes that flows into any junction in an electric circuit is equal to the current which flows out."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The voltage changes around any closed loop must sum to zero."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#21",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The voltage changes around any closed loop must sum to zero."
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#23",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#24",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#25",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#26",
+   "v": "FIX",
+   "src": "hyperphysics-batteries-bulbs",
+   "quote": "For an ideal voltage source, one bulb could be unscrewed without affecting the brightness of the other.",
+   "new": "For an ideal voltage source, one parallel bulb could be unscrewed without affecting the brightness of the other.",
+   "why": "'supply delivers more total current' not on page"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#27",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-batteries-bulbs",
+   "quote": "it is found that the single bulb is noticeably brighter than the two bulbs when they are supplied with voltage in parallel by the batteries"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#28",
+   "v": "NO-PAGE",
+   "src": "kirchhoff-1845",
+   "why": "archive page is a catalogue record of Gesammelte Abhandlungen (1882), no readable text; 1845 not on it"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#29",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#30",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#31",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#32",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "MIT PDF not extractable"
+  },
+  {
+   "sid": "kirchhoffs-circuit-rules#33",
+   "v": "FRAMING",
+   "why": "pointer to other pages"
+  },
+  {
+   "sid": "rc-circuit-time-constant#1",
+   "v": "FIX",
+   "src": "hyperphysics-capacitor-charging",
+   "quote": "The rate of charging is typically described in terms of a time constant RC.",
+   "new": "A capacitor stores charge; when it is charged from a battery through a resistor, the rate of charging is described by the time constant RC.",
+   "why": "'discharges exponentially' not stated in text"
+  },
+  {
+   "sid": "rc-circuit-time-constant#2",
+   "v": "FIX",
+   "src": "hyperphysics-dielectric",
+   "quote": "The dielectric must be a good electric insulator so as to minimize any DC leakage current through a capacitor",
+   "new": "The dielectric between the plates of a capacitor must be a good electric insulator, to minimize any DC leakage current through the capacitor.",
+   "why": "page says parallel-plate arrangement; 'insulating layer' = dielectric"
+  },
+  {
+   "sid": "rc-circuit-time-constant#3",
+   "v": "FIX",
+   "src": "hyperphysics-capacitance",
+   "quote": "A battery will transport charge from one plate to the other until the voltage produced by the charge buildup is equal to the battery voltage.",
+   "new": "A battery transports charge from one plate to the other until the voltage produced by the charge buildup equals the battery voltage.",
+   "why": "'equal and opposite charges' and field energy not in this passage"
+  },
+  {
+   "sid": "rc-circuit-time-constant#4",
+   "v": "DROP",
+   "why": "transistor gate example not on any readable page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#5",
+   "v": "FIX",
+   "src": "hyperphysics-capacitor-charging",
+   "quote": "The rate of charging is typically described in terms of a time constant RC.",
+   "new": "The rate of charging is typically described in terms of a time constant RC, the product of the resistance and the capacitance.",
+   "why": "'more resistance or capacitance slows it' not stated in words"
+  },
+  {
+   "sid": "rc-circuit-time-constant#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-parallel-plate",
+   "quote": "The Farad, F, is the SI unit for capacitance, and from the definition of capacitance is seen to be equal to a Coulomb/Volt."
+  },
+  {
+   "sid": "rc-circuit-time-constant#7",
+   "v": "DROP",
+   "why": "discharge shape not on readable page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitor-discharge",
+   "quote": "RC = s = time constant"
+  },
+  {
+   "sid": "rc-circuit-time-constant#9",
+   "v": "DROP",
+   "why": "1/e and 37 % not on page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#10",
+   "v": "FIX",
+   "src": "hyperphysics-capacitor-discharge",
+   "quote": "circuit with a battery, a resistor and a capacitor is governed by Ohm's law, the voltage law and the definition of capacitance",
+   "new": "The transient behavior of a circuit with a battery, a resistor and a capacitor is governed by Ohm's law, the voltage law and the definition of capacitance, and leads to a differential equation.",
+   "why": "explicit RC dV/dt + V = 0 not in text"
+  },
+  {
+   "sid": "rc-circuit-time-constant#11",
+   "v": "FIX",
+   "src": "hyperphysics-capacitor-charging",
+   "quote": "The charging current asymptotically approaches zero as the capacitor becomes charged up to the battery voltage.",
+   "new": "When a battery charges a capacitor through a resistor, the current is high at first and asymptotically approaches zero as the capacitor charges up to the battery voltage.",
+   "why": "charging formula is an image"
+  },
+  {
+   "sid": "rc-circuit-time-constant#12",
+   "v": "FIX",
+   "src": "hyperphysics-capacitor-energy",
+   "quote": "just half of that work appears as energy stored in the capacitor",
+   "new": "Of the work QV done moving charge from one plate to the other, just half appears as energy stored in the capacitor.",
+   "why": "1/2 CV^2 formula is an image"
+  },
+  {
+   "sid": "rc-circuit-time-constant#13",
+   "v": "FIX",
+   "src": "hyperphysics-dielectric",
+   "quote": "The dielectric must be a good electric insulator so as to minimize any DC leakage current through a capacitor",
+   "new": "The dielectric must be a good electric insulator to minimize any DC leakage current through a capacitor.",
+   "why": "'ideal R and C constant' not on page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#14",
+   "v": "DROP",
+   "why": "log plot method not on page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#15",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-capacitance",
+   "why": "formula is an image; page text lacks it"
+  },
+  {
+   "sid": "rc-circuit-time-constant#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitance",
+   "quote": "Q = magnitude of charge stored on each plate."
+  },
+  {
+   "sid": "rc-circuit-time-constant#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-parallel-plate",
+   "quote": "The Farad, F, is the SI unit for capacitance, and from the definition of capacitance is seen to be equal to a Coulomb/Volt."
+  },
+  {
+   "sid": "rc-circuit-time-constant#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitance",
+   "quote": "V = voltage applied to the plates."
+  },
+  {
+   "sid": "rc-circuit-time-constant#19",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-capacitor-discharge",
+   "why": "discharge formula is an image; page text lacks it"
+  },
+  {
+   "sid": "rc-circuit-time-constant#20",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#21",
+   "v": "DROP",
+   "why": "V0 not defined as initial voltage on page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#22",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitor-discharge",
+   "quote": "RC = s = time constant"
+  },
+  {
+   "sid": "rc-circuit-time-constant#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-capacitor-discharge",
+   "quote": "R = Ω, V0 = V"
+  },
+  {
+   "sid": "rc-circuit-time-constant#25",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-capacitor-charging",
+   "why": "charging formula is an image; page text lacks it"
+  },
+  {
+   "sid": "rc-circuit-time-constant#26",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#27",
+   "v": "DROP",
+   "why": "general step form not on page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#28",
+   "v": "DROP",
+   "why": "V_s not defined on page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#29",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "rc-circuit-time-constant#30",
+   "v": "DROP",
+   "why": "not on any readable page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#31",
+   "v": "FRAMING",
+   "why": "label for the engineering page"
+  },
+  {
+   "sid": "rc-circuit-time-constant#32",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "MIT lecture PDF not extractable"
+  },
+  {
+   "sid": "rc-circuit-time-constant#33",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l3-thevenin",
+   "why": "MIT lecture PDF not extractable"
+  },
+  {
+   "sid": "rc-circuit-time-constant#34",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "MIT lecture PDF not extractable"
+  },
+  {
+   "sid": "rc-circuit-time-constant#35",
+   "v": "FRAMING",
+   "why": "pointer to the engineering page"
+  },
+  {
+   "sid": "alternating-and-direct-current#1",
+   "v": "FIX",
+   "src": "hyperphysics-ac-power",
+   "quote": "where V and I are understood to be the effective or rms values of the voltage and current",
+   "new": "In an AC circuit the average power is computed from the effective or rms values of the voltage and current.",
+   "why": "DC/AC direction behaviour not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#2",
+   "v": "DROP",
+   "why": "DC definition not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#3",
+   "v": "DROP",
+   "why": "AC definition not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#4",
+   "v": "DROP",
+   "why": "mains and transformers not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#5",
+   "v": "DROP",
+   "why": "chargers not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#6",
+   "v": "DROP",
+   "why": "peak swing not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#7",
+   "v": "DROP",
+   "why": "rms definition not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#8",
+   "v": "FIX",
+   "src": "hyperphysics-ac-power",
+   "quote": "where V and I are understood to be the effective or rms values of the voltage and current",
+   "new": "In AC power calculations the voltage and current are understood to be the effective or rms values.",
+   "why": "household voltage quoting not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#9",
+   "v": "DROP",
+   "why": "transformers not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#10",
+   "v": "FIX",
+   "src": "hyperphysics-ac-power",
+   "quote": "reduces the integral to the value 1/2 since the second term on the right has an integral of zero over the full period",
+   "new": "For sinusoidal voltages, the average power integral reduces to the value 1/2 because the second term has an integral of zero over the full period.",
+   "why": "V_rms = V_peak/sqrt2 not stated"
+  },
+  {
+   "sid": "alternating-and-direct-current#11",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "where φ is the phase angle between the current and the voltage"
+  },
+  {
+   "sid": "alternating-and-direct-current#12",
+   "v": "DROP",
+   "why": "impedance and phasors not on page as claimed"
+  },
+  {
+   "sid": "alternating-and-direct-current#13",
+   "v": "DROP",
+   "why": "rms = peak/sqrt2 not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#14",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#15",
+   "v": "DROP",
+   "why": "V_peak not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "frequency f = x10^ Hz = kHz = MHz"
+  },
+  {
+   "sid": "alternating-and-direct-current#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "the instantaneous power at any time t can be expressed as"
+  },
+  {
+   "sid": "alternating-and-direct-current#18",
+   "v": "DROP",
+   "why": "formula not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#19",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "alternating-and-direct-current#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "where V and I are understood to be the effective or rms values of the voltage and current"
+  },
+  {
+   "sid": "alternating-and-direct-current#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "Pavg = VI cosφ"
+  },
+  {
+   "sid": "alternating-and-direct-current#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "where V and I are understood to be the effective or rms values of the voltage and current"
+  },
+  {
+   "sid": "alternating-and-direct-current#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ac-power",
+   "quote": "φ is the phase angle between the current and the voltage"
+  },
+  {
+   "sid": "alternating-and-direct-current#24",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "alternating-and-direct-current#25",
+   "v": "DROP",
+   "why": "current squared claim not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#1",
+   "v": "FIX",
+   "src": "hyperphysics-wire-field",
+   "quote": "The magnetic field lines around a long wire which carries an electric current form concentric circles around the wire.",
+   "new": "The magnetic field lines around a long current-carrying wire form concentric circles around the wire, and the Biot-Savart law relates the field to the currents that are its sources.",
+   "why": "'every current' and 'each bit' wording not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#2",
+   "v": "DROP",
+   "why": "definition of magnetic field not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#3",
+   "v": "FIX",
+   "src": "hyperphysics-biot-savart",
+   "quote": "The Biot-Savart Law relates magnetic fields to the currents which are their sources.",
+   "new": "Currents are the sources of magnetic fields; the Biot-Savart law relates the fields to those currents.",
+   "why": "moving charge wording not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#4",
+   "v": "DROP",
+   "why": "compass example not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#5",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wire-field",
+   "quote": "The magnetic field lines around a long wire which carries an electric current form concentric circles around the wire."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wire-field",
+   "quote": "the fingers of your right hand would curl if you wrapped them around the wire with your thumb in the direction of the current"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#7",
+   "v": "DROP",
+   "why": "1/r dependence not stated in text"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#8",
+   "v": "DROP",
+   "why": "loop only a link on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#9",
+   "v": "FIX",
+   "src": "hyperphysics-biot-savart",
+   "quote": "Each infinitesmal current element makes a contribution to the magnetic field at point P which is perpendicular to the current element",
+   "new": "Each small current element contributes to the magnetic field at a point P a field perpendicular to the current element and to the radius vector from the element to P.",
+   "why": "dB formula is an image"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#10",
+   "v": "FIX",
+   "src": "hyperphysics-wire-field",
+   "quote": "The magnetic field of an infinitely long straight wire can be obtained by applying Ampere's law.",
+   "new": "The magnetic field of an infinitely long straight wire can be obtained by applying Ampere's law.",
+   "why": "B = mu0 I/(2 pi r) formula is an image"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#11",
+   "v": "NO-PAGE",
+   "src": "codata-2018",
+   "why": "mu0 value not on NIST landing page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#12",
+   "v": "DROP",
+   "why": "validity not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#13",
+   "v": "DROP",
+   "why": "measurement not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#14",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#15",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#16",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-biot-savart",
+   "why": "formula is an image; page text lacks it"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#17",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-biot-savart",
+   "quote": "Each infinitesmal current element makes a contribution to the magnetic field at point P"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wire-field",
+   "quote": "The constant μ0 is the permeability of free space."
+  },
+  {
+   "sid": "magnetic-field-of-a-current#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wire-field",
+   "quote": "For a current I = Amperes and"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#21",
+   "v": "DROP",
+   "why": "dl not defined on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#22",
+   "v": "DROP",
+   "why": "unit vector not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-biot-savart",
+   "quote": "when the distance from the current to the field point is continuously changing"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#24",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-wire-field",
+   "why": "formula is an image; page text lacks it"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#25",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#26",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#27",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-wire-field",
+   "quote": "radial distance r = m"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#28",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "magnetic-field-of-a-current#29",
+   "v": "DROP",
+   "why": "closed loops of field lines not on page"
+  },
+  {
+   "sid": "solenoid-magnetic-field#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "A long straight coil of wire can be used to generate a nearly uniform magnetic field similar to that of a bar magnet."
+  },
+  {
+   "sid": "solenoid-magnetic-field#2",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "Such coils, called solenoids, have an enormous number of practical applications.",
+   "new": "A solenoid is a long straight coil of wire.",
+   "why": "wire 'wound' wording from first sentence"
+  },
+  {
+   "sid": "solenoid-magnetic-field#3",
+   "v": "DROP",
+   "why": "turns adding together not on page"
+  },
+  {
+   "sid": "solenoid-magnetic-field#4",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "The field can be greatly strengthened by the addition of an iron core. Such cores are typical in electromagnets.",
+   "new": "An iron core greatly strengthens the field of a solenoid, and such cores are typical in electromagnets.",
+   "why": "cranes and door locks not on page"
+  },
+  {
+   "sid": "solenoid-magnetic-field#5",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "Magnetic field = permeability x turn density x current",
+   "new": "The field at the centre of a long solenoid equals permeability times turn density (n = N/L, turns per unit length) times current.",
+   "why": "'not on the coil's width' not stated"
+  },
+  {
+   "sid": "solenoid-magnetic-field#6",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "A long straight coil of wire can be used to generate a nearly uniform magnetic field similar to that of a bar magnet.",
+   "new": "The field of a long solenoid is similar to that of a bar magnet.",
+   "why": "'outside weak' and north/south ends not stated"
+  },
+  {
+   "sid": "solenoid-magnetic-field#7",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "The field can be greatly strengthened by the addition of an iron core.",
+   "new": "The field can be greatly strengthened by the addition of an iron core.",
+   "why": "'iron becomes magnetised' not stated"
+  },
+  {
+   "sid": "solenoid-magnetic-field#8",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "The expression is an idealization to an infinite length solenoid, but provides a good approximation to the field of a long solenoid.",
+   "new": "Applying Ampere's law to a rectangular path gives the field of an idealized infinite solenoid, with n = N/L turns per unit length, a good approximation for a long solenoid.",
+   "why": "formula is an image"
+  },
+  {
+   "sid": "solenoid-magnetic-field#9",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "The relative permeability of magnetic iron is around 200.",
+   "new": "A core is included through its relative permeability; for magnetic iron it is around 200.",
+   "why": "saturation not on page"
+  },
+  {
+   "sid": "solenoid-magnetic-field#10",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "At the center of a long solenoid",
+   "new": "The expression gives the field at the center of a long solenoid and is a good approximation for a long solenoid.",
+   "why": "'field falls to about half near ends' not on page"
+  },
+  {
+   "sid": "solenoid-magnetic-field#11",
+   "v": "DROP",
+   "why": "saturation and hysteresis not on page"
+  },
+  {
+   "sid": "solenoid-magnetic-field#12",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "Magnetic field = permeability x turn density x current"
+  },
+  {
+   "sid": "solenoid-magnetic-field#13",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "If the end is taken so far from the coil that the field is negligible, then the length inside the coil is the dominant contribution.",
+   "new": "The Ampere's-law derivation takes the field outside the coil as negligible and treats the field inside a long coil.",
+   "why": "'air core' not on page"
+  },
+  {
+   "sid": "solenoid-magnetic-field#14",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "In the above expression for the magnetic field B"
+  },
+  {
+   "sid": "solenoid-magnetic-field#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "Magnetic field = permeability x turn density x current"
+  },
+  {
+   "sid": "solenoid-magnetic-field#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "n = N/L is the number of turns per unit length"
+  },
+  {
+   "sid": "solenoid-magnetic-field#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-solenoid",
+   "quote": "The magnetic field B is proportional to the current I in the coil."
+  },
+  {
+   "sid": "solenoid-magnetic-field#18",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "solenoid-magnetic-field#19",
+   "v": "FIX",
+   "src": "hyperphysics-solenoid",
+   "quote": "Magnetic field = permeability x turn density x current",
+   "new": "For a long solenoid the field at the center equals permeability times turn density times current.",
+   "why": "diameter independence not stated"
+  },
+  {
+   "sid": "faradays-law-of-induction#1",
+   "v": "FIX",
+   "src": "hyperphysics-faraday",
+   "quote": "Any change in the magnetic environment of a coil of wire will cause a voltage (emf) to be \"induced\" in the coil.",
+   "new": "Any change in the magnetic environment of a coil of wire will cause a voltage (emf) to be induced in the coil.",
+   "why": "'every generator and transformer' not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#2",
+   "v": "FIX",
+   "src": "hyperphysics-faraday",
+   "quote": "a voltage will be generated in the coil according to Faraday's Law",
+   "new": "When a magnet is moved into or out of a coil of wire, the changing flux generates a voltage in the coil.",
+   "why": "'current only while moving' not stated"
+  },
+  {
+   "sid": "faradays-law-of-induction#3",
+   "v": "FRAMING",
+   "why": "name label"
+  },
+  {
+   "sid": "faradays-law-of-induction#4",
+   "v": "DROP",
+   "why": "power stations not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#5",
+   "v": "DROP",
+   "why": "dynamo not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#6",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "The induced emf in a coil is equal to the negative of the rate of change of magnetic flux times the number of turns"
+  },
+  {
+   "sid": "faradays-law-of-induction#7",
+   "v": "DROP",
+   "why": "flux definition not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#8",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "the polarity of the induced emf is such that it produces a current whose magnetic field opposes the change which produces it"
+  },
+  {
+   "sid": "faradays-law-of-induction#9",
+   "v": "DROP",
+   "why": "generator effort not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#10",
+   "v": "FIX",
+   "src": "hyperphysics-faraday",
+   "quote": "The induced emf in a coil is equal to the negative of the rate of change of magnetic flux times the number of turns",
+   "new": "The induced emf equals the negative of the rate of change of magnetic flux times the number of turns.",
+   "why": "flux integral not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#11",
+   "v": "FIX",
+   "src": "hyperphysics-faraday",
+   "quote": "the polarity of the induced emf is such that it produces a current whose magnetic field opposes the change which produces it",
+   "new": "The negative sign reflects that the induced emf produces a current whose magnetic field opposes the change that produces it (Lenz's law).",
+   "why": "'energy conservation' not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#12",
+   "v": "FIX",
+   "src": "hyperphysics-faraday",
+   "quote": "Faraday's law is a fundamental relationship which comes from Maxwell's equations.",
+   "new": "Faraday's law is a fundamental relationship which comes from Maxwell's equations.",
+   "why": "integral form and circulating E field not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#13",
+   "v": "DROP",
+   "why": "validity not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#14",
+   "v": "DROP",
+   "why": "applications not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "The induced emf in a coil is equal to the negative of the rate of change of magnetic flux times the number of turns"
+  },
+  {
+   "sid": "faradays-law-of-induction#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "Any change in the magnetic environment of a coil of wire will cause a voltage (emf) to be \"induced\" in the coil."
+  },
+  {
+   "sid": "faradays-law-of-induction#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "The induced emf in a coil is equal to the negative of the rate of change of magnetic flux times the number of turns"
+  },
+  {
+   "sid": "faradays-law-of-induction#18",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-faraday",
+   "quote": "The induced emf in a coil is equal to the negative of the rate of change of magnetic flux times the number of turns"
+  },
+  {
+   "sid": "faradays-law-of-induction#19",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#20",
+   "v": "DROP",
+   "why": "flux formula not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#21",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#22",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "faradays-law-of-induction#24",
+   "v": "FIX",
+   "src": "hyperphysics-faraday",
+   "quote": "Any change in the magnetic environment of a coil of wire will cause a voltage (emf) to be \"induced\" in the coil.",
+   "new": "Any change in the magnetic environment of a coil induces an emf in it.",
+   "why": "'only' not stated on page"
+  },
+  {
+   "sid": "faradays-law-of-induction#25",
+   "v": "FIX",
+   "src": "faraday-1832",
+   "quote": "Experimental Researches in Electricity by Faraday, M. Publication date 1832-01-01",
+   "new": "Faraday's Experimental Researches in Electricity, in the Philosophical Transactions of the Royal Society, is dated 1832.",
+   "why": "'induction experiments' not shown in catalogue record"
+  },
+  {
+   "sid": "photoelectric-effect#1",
+   "v": "FIX",
+   "src": "hyperphysics-photoelectric",
+   "quote": "radiant energy could exist only in discrete quanta which were proportional to the frequency",
+   "new": "Planck proposed that radiant energy can exist only in discrete quanta proportional to frequency, and this quantum idea was soon used to explain the photoelectric effect.",
+   "why": "threshold-frequency statement not worded on page"
+  },
+  {
+   "sid": "photoelectric-effect#2",
+   "v": "FIX",
+   "src": "hyperphysics-photoelectric",
+   "quote": "Electrons ejected from a sodium metal surface were measured as an electric current.",
+   "new": "Electrons can be ejected from a metal surface, such as sodium, and measured as an electric current.",
+   "why": "general 'shine light' wording not on page"
+  },
+  {
+   "sid": "photoelectric-effect#3",
+   "v": "DROP",
+   "why": "dim blue vs bright red not on page"
+  },
+  {
+   "sid": "photoelectric-effect#4",
+   "v": "FIX",
+   "src": "hyperphysics-photoelectric",
+   "quote": "radiant energy could exist only in discrete quanta which were proportional to the frequency",
+   "new": "The idea is that radiant energy exists in discrete quanta proportional to the frequency.",
+   "why": "'photons' wording not on this page"
+  },
+  {
+   "sid": "photoelectric-effect#5",
+   "v": "DROP",
+   "why": "one photon per electron not on page"
+  },
+  {
+   "sid": "photoelectric-effect#6",
+   "v": "DROP",
+   "why": "solar panels and sensors not on page"
+  },
+  {
+   "sid": "photoelectric-effect#7",
+   "v": "FIX",
+   "src": "hyperphysics-photoelectric",
+   "quote": "Quantum energy hυ = hf =",
+   "new": "The energy of a quantum is hf, proportional to frequency.",
+   "why": "brightness comparison not on page"
+  },
+  {
+   "sid": "photoelectric-effect#8",
+   "v": "DROP",
+   "why": "brightness and electron count not on page"
+  },
+  {
+   "sid": "photoelectric-effect#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-photoelectric",
+   "quote": "The minimum energy required to eject an electron from the surface is called the photoelectric work function."
+  },
+  {
+   "sid": "photoelectric-effect#10",
+   "v": "FIX",
+   "src": "hyperphysics-photoelectric",
+   "quote": "The threshold for this element corresponds to a wavelength of 683 nm.",
+   "new": "For sodium the threshold corresponds to a wavelength of 683 nm, a photon energy of 1.82 eV.",
+   "why": "general threshold formula and 'no electrons however bright' not on page"
+  },
+  {
+   "sid": "photoelectric-effect#11",
+   "v": "DROP",
+   "why": "equation not on page"
+  },
+  {
+   "sid": "photoelectric-effect#12",
+   "v": "FIX",
+   "src": "hyperphysics-photoelectric",
+   "quote": "Finding the opposing voltage it took to stop all the electrons gave a measure of the maximum kinetic energy of the electrons in electron volts.",
+   "new": "Finding the opposing voltage needed to stop all the electrons gives a measure of their maximum kinetic energy.",
+   "why": "straight-line plot of slope h/e not on page"
+  },
+  {
+   "sid": "photoelectric-effect#13",
+   "v": "DROP",
+   "why": "wave/particle statement not on page"
+  },
+  {
+   "sid": "photoelectric-effect#14",
+   "v": "DROP",
+   "why": "multi-photon not on page"
+  },
+  {
+   "sid": "photoelectric-effect#15",
+   "v": "DROP",
+   "why": "equation not on page"
+  },
+  {
+   "sid": "photoelectric-effect#16",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "photoelectric-effect#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-photoelectric",
+   "quote": "a measure of the maximum kinetic energy of the electrons in electron volts"
+  },
+  {
+   "sid": "photoelectric-effect#18",
+   "v": "DROP",
+   "why": "h not defined on page"
+  },
+  {
+   "sid": "photoelectric-effect#19",
+   "v": "DROP",
+   "why": "f not defined on page"
+  },
+  {
+   "sid": "photoelectric-effect#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-photoelectric",
+   "quote": "The minimum energy required to eject an electron from the surface is called the photoelectric work function."
+  },
+  {
+   "sid": "photoelectric-effect#21",
+   "v": "DROP",
+   "why": "equation not on page"
+  },
+  {
+   "sid": "photoelectric-effect#22",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "photoelectric-effect#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-photoelectric",
+   "quote": "Finding the opposing voltage it took to stop all the electrons"
+  },
+  {
+   "sid": "photoelectric-effect#24",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "photoelectric-effect#25",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#1",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-uncertainty",
+   "quote": "The position and momentum of a particle cannot be simultaneously measured with arbitrarily high precision."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-uncertainty",
+   "quote": "It no longer makes sense to say that you have precisely determined both the position and momentum of such a particle."
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#3",
+   "v": "DROP",
+   "why": "more precise/fuzzier trade-off not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-uncertainty",
+   "quote": "This is not a statement about the inaccuracy of measurement instruments, nor a reflection on the quality of experimental methods"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#5",
+   "v": "FIX",
+   "src": "hyperphysics-uncertainty",
+   "quote": "A perfect sinewave for the electron wave spreads that probability throughout all of space",
+   "new": "It arises from the wave properties of the quantum description: a perfect sine wave for the electron spreads its probability throughout all of space, so its position is completely uncertain.",
+   "why": "'many wavelengths' and momentum spread not stated"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#6",
+   "v": "DROP",
+   "why": "momentum definition not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#7",
+   "v": "FIX",
+   "src": "hyperphysics-uncertainty",
+   "quote": "along with the constraint embodied in the value of Planck's constant determine the scales of the atom and the nucleus",
+   "new": "The uncertainty principle has implications for the energy needed to contain a particle, and Planck's constant together with the forces sets the scale of the atom and the nucleus.",
+   "why": "'electrons cannot sit still' not stated"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#8",
+   "v": "FIX",
+   "src": "hyperphysics-uncertainty",
+   "quote": "There is likewise a minimum for the product of the uncertainties of the energy and time.",
+   "new": "There is likewise a minimum for the product of the uncertainties of the energy and time.",
+   "why": "line broadening not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#9",
+   "v": "FIX",
+   "src": "hyperphysics-uncertainty",
+   "quote": "There is a minimum for the product of the uncertainties of these two measurements.",
+   "new": "There is a minimum for the product of the uncertainties of position and momentum.",
+   "why": "hbar/2 and standard-deviation reading not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#10",
+   "v": "DROP",
+   "why": "commutator not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#11",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#12",
+   "v": "DROP",
+   "why": "operator remark not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#13",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-uncertainty",
+   "why": "formula is an image; page text lacks the hbar/2 value"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#14",
+   "v": "FIX",
+   "src": "hyperphysics-uncertainty",
+   "quote": "There is a minimum for the product of the uncertainties of these two measurements.",
+   "new": "Δx = uncertainty in the position measurement",
+   "why": "'standard deviation' not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#15",
+   "v": "FIX",
+   "src": "hyperphysics-uncertainty",
+   "quote": "There is a minimum for the product of the uncertainties of these two measurements.",
+   "new": "Δp = uncertainty in the momentum measurement",
+   "why": "'standard deviation' not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#16",
+   "v": "DROP",
+   "why": "hbar definition not on page"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#17",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#18",
+   "v": "FIX",
+   "src": "hyperphysics-uncertainty",
+   "quote": "Even with perfect instruments and technique, the uncertainty is inherent in the nature of things.",
+   "new": "Even with perfect instruments and technique, the uncertainty is inherent in the nature of things.",
+   "why": "'disturbance happens' not stated"
+  },
+  {
+   "sid": "heisenberg-uncertainty-principle#19",
+   "v": "DROP",
+   "why": "interpretation debate not on page"
+  },
+  {
+   "sid": "particle-in-a-box#1",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#2",
+   "v": "NO-PAGE",
+   "src": "debroglie-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#3",
+   "v": "NO-PAGE",
+   "src": "debroglie-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#4",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#5",
+   "v": "DROP",
+   "why": "atomic line colours not on any readable page"
+  },
+  {
+   "sid": "particle-in-a-box#6",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#7",
+   "v": "NO-PAGE",
+   "src": "debroglie-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#8",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#9",
+   "v": "DROP",
+   "why": "quantum dots not on any readable page"
+  },
+  {
+   "sid": "particle-in-a-box#10",
+   "v": "NO-PAGE",
+   "src": "schrodinger-1928",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#11",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#12",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "particle-in-a-box#13",
+   "v": "DROP",
+   "why": "probability amplitude comparison not on any readable page"
+  },
+  {
+   "sid": "particle-in-a-box#14",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#15",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#16",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#17",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#18",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#19",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#20",
+   "v": "NO-PAGE",
+   "src": "mott-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#21",
+   "v": "NO-PAGE",
+   "src": "debroglie-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#22",
+   "v": "NO-PAGE",
+   "src": "debroglie-1930",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "particle-in-a-box#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "particle-in-a-box#24",
+   "v": "NO-PAGE",
+   "src": "schrodinger-1928",
+   "why": "only a catalogue record of the book scan is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#1",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#2",
+   "v": "FRAMING",
+   "why": "classical contrast / pedagogical illustration"
+  },
+  {
+   "sid": "quantum-tunnelling#3",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#4",
+   "v": "NO-PAGE",
+   "src": "gurney-condon-1928",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#5",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#6",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#7",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#8",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#9",
+   "v": "NO-PAGE",
+   "src": "gurney-condon-1928",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#10",
+   "v": "DROP",
+   "why": "attribution of the analogy to Gurney and Condon not on any readable page"
+  },
+  {
+   "sid": "quantum-tunnelling#11",
+   "v": "DROP",
+   "why": "not on any readable page"
+  },
+  {
+   "sid": "quantum-tunnelling#12",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#13",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#14",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#15",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#16",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#17",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#18",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#19",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#20",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "quantum-tunnelling#21",
+   "v": "NO-PAGE",
+   "src": "condon-morse-1929",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "quantum-tunnelling#22",
+   "v": "NO-PAGE",
+   "src": "gurney-condon-1928",
+   "why": "only a catalogue record of the book or journal issue is readable; no text"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#1",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "The decay process and the observed half-life dependence of radioactivity can be predicted by assuming that individual nuclear decays are purely random events.",
+   "new": "Radioactive decay is a statistical process; the decay of any given nucleus is unpredictable, and treating decays as purely random events leads to exponential decay.",
+   "why": "'half decay each half-life' not stated as such"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#2",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "Radioactive decay is a statistical process which depends upon the instability of the particular radioisotope",
+   "new": "Radioactive decay depends upon the instability of the particular radioisotope.",
+   "why": "'unstable nuclei (cores)' wording not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#3",
+   "v": "DROP",
+   "why": "daughter nucleus and radiation not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "for any given nucleus in a sample is completely unpredictable"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#5",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "the number ΔN which would decay in any given time interval Δt would be proportional to N",
+   "new": "The number decaying in any given time interval is proportional to the number N of radioactive nuclei present.",
+   "why": "'fixed fraction' stated as proportionality"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#6",
+   "v": "DROP",
+   "why": "half-life definition as time for half not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#7",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#8",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "where λ is a constant of proportionality (decay constant)",
+   "new": "The number decaying in a time interval is proportional to N, with the decay constant λ as the constant of proportionality.",
+   "why": "'same chance regardless of age' not stated"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#9",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "Without any further assumptions, this leads to the exponential radioactive decay result",
+   "new": "The proportionality of decays to N leads to exponential radioactive decay.",
+   "why": "fractions 1/2, 1/4, 1/8 not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#10",
+   "v": "DROP",
+   "why": "decay types not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#11",
+   "v": "NO-PAGE",
+   "src": "doe-std-1128",
+   "why": "DOE PDF not extractable; Pu-238 half-life only there"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#12",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "the half-life being 0.693 times the average lifetime",
+   "new": "The half-life is 0.693 times the average lifetime, and the average lifetime is the reciprocal of the decay constant.",
+   "why": "N(t) formula is an image"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#13",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "implies that the decay rate and amount of emitted radiation also follow the same type of relationship",
+   "new": "The decay rate and the amount of emitted radiation follow the same exponential relationship as the number of nuclei.",
+   "why": "A = lambda N and becquerels not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#14",
+   "v": "DROP",
+   "why": "binomial/Poisson fluctuations not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#15",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "The half-life is independent of the physical state (solid, liquid, gas), temperature, pressure, the chemical compound in which the nucleus finds itself",
+   "new": "The half-life is independent of the physical state, temperature, pressure and chemical compound, and only direct nuclear interaction with an outside particle can alter it.",
+   "why": "electron-capture exceptions not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#16",
+   "v": "DROP",
+   "why": "measurement methods not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#17",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#18",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "The half-life is independent of the physical state (solid, liquid, gas), temperature, pressure, the chemical compound in which the nucleus finds itself",
+   "new": "The half-life does not depend on the physical state, temperature, pressure or chemical compound of the nucleus.",
+   "why": "popcorn comparison and 'age' not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#19",
+   "v": "NO-PAGE",
+   "src": "hyperphysics-half-life",
+   "why": "standard-form decay equation is an image; page text lacks it"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#20",
+   "v": "DROP",
+   "why": "not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "If there are N radioactive nuclei at some time t"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#22",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "you would not have access to the value N0 of the parent isotope"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#23",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "where λ is a constant of proportionality (decay constant)",
+   "new": "λ = decay constant (the constant of proportionality between the number decaying and N)",
+   "why": "'probability per unit time' not stated"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#24",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "If there are N radioactive nuclei at some time t"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#25",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "the half-life being 0.693 times the average lifetime",
+   "new": "Half-life = 0.693 × average lifetime.",
+   "why": "ln 2 / lambda form is an image"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#26",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "the half-life being 0.693 times the average lifetime"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#27",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-half-life",
+   "quote": "The average lifetime is the reciprocal of the decay constant"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#28",
+   "v": "DROP",
+   "why": "activity formula not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#29",
+   "v": "DROP",
+   "why": "becquerel not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#30",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#31",
+   "v": "DROP",
+   "why": "quarter remaining not on page"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#32",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "radioactive-decay-and-half-life#33",
+   "v": "FIX",
+   "src": "hyperphysics-half-life",
+   "quote": "is based purely upon that probability",
+   "new": "The half-life is based purely upon the probability of decay and is independent of outside influences such as temperature and chemical compound.",
+   "why": "'whatever its age' not stated"
+  },
+  {
+   "sid": "special-relativity-time-dilation#1",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "the time marked by the clock (viewed in the stationary system) is slow by",
+   "new": "Light always travels in empty space with a definite velocity c independent of the motion of the emitting body; a clock moving with speed v is viewed as slow, and a moving body is shortened along its direction of motion.",
+   "why": "'same for every observer' is stronger than the postulate stated"
+  },
+  {
+   "sid": "special-relativity-time-dilation#2",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "light is always propagated in empty space with a definite velocity c which is independent of the state of motion of the emitting body",
+   "new": "Einstein's second postulate is that light is always propagated in empty space with a definite velocity c, independent of the state of motion of the emitting body.",
+   "why": "'everyone measures the same speed' is wider than the paper's statement"
+  },
+  {
+   "sid": "special-relativity-time-dilation#3",
+   "v": "SUPPORTED",
+   "src": "einstein-1905",
+   "quote": "the time marked by the clock (viewed in the stationary system) is slow by"
+  },
+  {
+   "sid": "special-relativity-time-dilation#4",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "the clock moved from A to B lags behind the other which has remained at B",
+   "new": "A clock moved from A to B lags behind a stationary clock at B when they are compared on arrival.",
+   "why": "atomic clocks on aircraft and satellites not in the paper"
+  },
+  {
+   "sid": "special-relativity-time-dilation#5",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "the same laws of electrodynamics and optics will be valid for all frames of reference for which the equations of mechanics hold good",
+   "new": "Einstein's two postulates are that the same laws of electrodynamics and optics hold for all frames of reference for which the equations of mechanics hold good, and that light always travels in empty space with a definite velocity c independent of the motion of the emitting body.",
+   "why": "wording differs from 'every inertial frame'"
+  },
+  {
+   "sid": "special-relativity-time-dilation#6",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "we cannot attach any absolute signification to the concept of simultaneity",
+   "new": "The postulates lead to the result that simultaneity has no absolute meaning: events simultaneous in one system are not simultaneous when viewed from a system moving relative to it.",
+   "why": "'time and space measurements depend on motion' broader than page"
+  },
+  {
+   "sid": "special-relativity-time-dilation#7",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "the X dimension appears shortened in the ratio",
+   "new": "Moving clocks run slow, a body moving with velocity v appears shortened along the direction of motion, and simultaneity is relative.",
+   "why": "'effects grow with speed' only for contraction: the greater v, the greater the shortening"
+  },
+  {
+   "sid": "special-relativity-time-dilation#8",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "the velocity of light in our theory plays the part, physically, of an infinitely great velocity",
+   "new": "In the theory, the velocity of light plays the part of an infinitely great velocity, and for velocities greater than light the deliberations become meaningless.",
+   "why": "'nothing with mass' not stated"
+  },
+  {
+   "sid": "special-relativity-time-dilation#9",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "tau=t\\sqrt{1-v^2/c^2}",
+   "new": "A clock moving with velocity v marks the time τ = t√(1 − v²/c²) as seen from the stationary system.",
+   "why": "'= t/gamma' and 'proper time' wording not in paper"
+  },
+  {
+   "sid": "special-relativity-time-dilation#10",
+   "v": "DROP",
+   "why": "p = gamma m v and E = gamma m c2 not in this paper text"
+  },
+  {
+   "sid": "special-relativity-time-dilation#11",
+   "v": "DROP",
+   "why": "gravity/general relativity not on page"
+  },
+  {
+   "sid": "special-relativity-time-dilation#12",
+   "v": "DROP",
+   "why": "tests with accelerators and aircraft not on page"
+  },
+  {
+   "sid": "special-relativity-time-dilation#13",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "tau=t\\sqrt{1-v^2/c^2}",
+   "new": "Time dilation: τ = t · √(1 − v²/c²)",
+   "why": "'= t/gamma' not in paper"
+  },
+  {
+   "sid": "special-relativity-time-dilation#14",
+   "v": "DROP",
+   "why": "flat spacetime not on page"
+  },
+  {
+   "sid": "special-relativity-time-dilation#15",
+   "v": "SUPPORTED",
+   "src": "einstein-1905",
+   "quote": "when at rest relatively to the moving system"
+  },
+  {
+   "sid": "special-relativity-time-dilation#16",
+   "v": "SUPPORTED",
+   "src": "einstein-1905",
+   "quote": "mark the time t when at rest relatively to the stationary system"
+  },
+  {
+   "sid": "special-relativity-time-dilation#17",
+   "v": "SUPPORTED",
+   "src": "einstein-1905",
+   "quote": "sphere moving relatively to the system K with velocity v"
+  },
+  {
+   "sid": "special-relativity-time-dilation#18",
+   "v": "SUPPORTED",
+   "src": "einstein-1905",
+   "quote": "light is always propagated in empty space with a definite velocity c which is independent of the state of motion of the emitting body"
+  },
+  {
+   "sid": "special-relativity-time-dilation#19",
+   "v": "DROP",
+   "why": "Lorentz factor not in paper"
+  },
+  {
+   "sid": "special-relativity-time-dilation#20",
+   "v": "DROP",
+   "why": "E = gamma m c2 not in paper"
+  },
+  {
+   "sid": "special-relativity-time-dilation#21",
+   "v": "DROP",
+   "why": "not in paper"
+  },
+  {
+   "sid": "special-relativity-time-dilation#22",
+   "v": "DROP",
+   "why": "not in paper"
+  },
+  {
+   "sid": "special-relativity-time-dilation#23",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "special-relativity-time-dilation#24",
+   "v": "FIX",
+   "src": "einstein-1905",
+   "quote": "the clock moved from A to B lags behind the other which has remained at B",
+   "new": "A clock moved from A to B really does lag behind the stationary clock at B when they are compared on arrival.",
+   "why": "'after correcting light travel time' not stated"
+  }
+ ]
+}

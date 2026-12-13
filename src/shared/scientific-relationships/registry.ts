@@ -36,7 +36,8 @@ export type RelationshipType =
   | 'produces' | 'consumes'
   | 'emits' | 'absorbs'  // matter ↔ radiation
   | 'has-spectrum' | 'has-property'
-  | 'observed-with' | 'located-in' | 'part-of' | 'drives' | 'explains';
+  | 'observed-with' | 'located-in' | 'part-of' | 'drives' | 'explains'
+  | 'builds-on' | 'related-to';  // editorial concept→concept links from the knowledge index (no external source)
 
 export interface Relationship { from: string; to: string; type: RelationshipType; context?: string; source: string }
 

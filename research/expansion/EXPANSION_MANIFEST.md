@@ -9,6 +9,7 @@ simulation engine, concept content). Handoffs (`HANDOFF_EXPANSION_W<n>.md`) are 
 ## 0. Location and isolation
 - Worktree: `/Users/astro-man/Desktop/voyager ventures/Cosmatomic-expansion`, branch `expansion/knowledge-index-librarian`, base `b05166d`. `node_modules` is a symlink to `../Cosmatomic/node_modules`.
 - A parallel session (cosmic/universe map, "Phase 28") has **uncommitted** edits in the main `Cosmatomic` tree to `registry.ts`, `sources.ts`, `encyclopedia.ts`, `Encyclopedia.tsx`, `tests/science/encyclopedia.test.ts`, and `universe-map/*`. **Never edit the main tree from this work.**
+- **Docs location (user decision 2026-12-13):** this manifest, `EXPANSION_AGENT_BRIEFS.md` and every `HANDOFF_EXPANSION_W<n>.md` live in `research/expansion/` (moved from the worktree root in W6, so main's root keeps only its own handoffs). Handoffs written before W6 still say "root"; read that as `research/expansion/`.
 - Shared files we must touch are edited only with **small append-only hooks** (see §3) so a later merge is clean.
 
 ## 1. Architectural decisions (Wave 1)
@@ -128,8 +129,17 @@ Already covered; list in the directory with `existingRoute` and **do not rebuild
 | 2026-12-13 | W5 | Relations "kind filter" item turned out to be misdescribed: no entity-kind filter exists, only relationship types. Real defect fixed: concepts and sims showed "Environment: Spectral"; new 'index' EntityMode ("Index & simulations") | VERIFIED (knowledge-w5 test + browser) |
 | 2026-12-13 | W5 | Merge plan written (read-only): main 817c369 (Phase 28), 3 commits since b05166d; merge-tree with 2386d8b clean | VERIFIED (orchestrator re-ran merge-tree) |
 | 2026-12-13 | W5 | Counts: 146 concepts (0 unsourced, 0 without advanced), 265 terms, 32 sims, 206 knowledge sources, 805 Source-index ids with no duplicates; tsc app/node 0; full suite 106 files 1466/1466; main bundle index-*.js 848,899 B unchanged; browser pass 0 console errors | VERIFIED |
+| 2026-12-13 | W6 | User decisions: land on main after Phase 29 commits; main-tree session merges; merge commit; docs under research/expansion/; no entity-kind filter; weak concepts: fix sources first, then apply | VERIFIED (user answers) |
+| 2026-12-13 | W6 | `main` 817c369 merged into the branch (edfd4d0, clean). tsc app/node 0; full suite 107 files 1480; `data:validate` OK; no source-id collisions with W5's 206 ids or Phase 29's 163 uncommitted ids | VERIFIED |
+| 2026-12-13 | W6 | Concept `prerequisites`/`related` registered as editorial edges (`builds-on` 137, `related-to` 268; label "Knowledge index (editorial link)", no Source id); every concept now has ≥ 1 relationship | VERIFIED (knowledge-w6 test + browser) |
+| 2026-12-13 | W6 | Sentence-level audit of all 3,515 sentences by 8 auditors: 1309 supported, 275 framing, 640 fix, 718 drop, 573 no-page. All quotes re-checked by the orchestrator (0 failures) | VERIFIED (quotes) / REPORTED (that a quote carries its whole sentence); see reports/W6-prose/W6-prose-summary.md |
+| 2026-12-13 | W6 | FIX/DROP applied to the 62 concepts ≥ 50% supported (304 edits); 84 weaker concepts deferred to W7 source repair | VERIFIED (diff, tsc, tests) |
+| 2026-12-13 | W6 | Docs moved to research/expansion/; Playwright phase28, phase10, phase8 pass (incl. phone test 150 with the new TopBar buttons) | VERIFIED |
 
-## 6. Known limitations / open defects (after W5)
+## 6. Known limitations / open defects (after W6)
+- **Prose vs sources (W6):** 84 of 146 concepts have under 50% of their sentences supported by a *readable* cited page (PDF, catalogue, front-page sources). Their text is unchanged pending source repair (W7). List: reports/W6-prose/W6-prose-summary.md.
+- **Hand-edit leftovers (W6):** 38 equation/validity verdicts in applied concepts, in `reports/W6-prose/out/_left.json`.
+- **Resolved in W6:** concept prerequisites/related are graph edges (editorial, unsourced by design).
 - **Resolved in W5:** all 32 missing advanced levels (146/146 now have all three levels); the 3 source judgement calls; the physics-pair body re-check; the Relationships environment label.
 - **Verification depth:** the orchestrator re-fetched every new source and checked each `usedFor` line, plus every number in the 35 rewritten concepts against their cited pages (see W5-refetch.md). Agreement between the agents' prose and the sources, sentence by sentence, is still REPORTED, apart from the numeric check.
 - **Relationships:** a concept links into the graph only through a simulation's `explains` edge, so concepts with no simulation (e.g. photosynthesis) show 0 relationships. `prerequisites`/`related` are not registered as edges. There is still no entity-kind filter; one could be added if wanted.

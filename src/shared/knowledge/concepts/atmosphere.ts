@@ -280,17 +280,17 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Weather maps show highs and lows: areas of higher and lower air pressure. Around a low, near the ground, air spirals inward and rises; rising air cools and forms clouds and rain. Around a high, air sinks and spreads out; sinking air warms and dries, so highs usually bring settled weather. Think of a low as a slow drain where air gathers and is pushed up.',
+          'Weather maps show highs and lows: a low marks an air column that weighs less than the columns around it, a high a column on the heavy side. Around a low, near the ground, air spirals inward and rises; the uplifted air cools, clouds form, and it might rain or snow. Around a high, air sinks and spreads out; sinking air warms and dries, which tends to clear clouds and bring dry, bright weather. Think of a low as a slow drain where air gathers and is pushed up.',
         ],
       },
       intermediate: {
         body: [
-          'In the Northern Hemisphere air circulates anticlockwise around lows (cyclonic) and clockwise around highs (anticyclonic); the directions reverse in the Southern Hemisphere. Surface friction makes the wind cross the isobars, converging into lows and diverging out of highs. Converging air must go up, diverging air is replaced from above, which links surface pressure patterns to vertical motion and cloud.',
+          'In the Northern Hemisphere surface winds blow counterclockwise around lows and clockwise around highs. Surface friction makes the wind cross the isobars, converging into lows and diverging out of highs. Converging air must go up, diverging air is replaced from above, which links surface pressure patterns to vertical motion and cloud.',
         ],
       },
       advanced: {
         body: [
-          'Above the boundary layer, turbulent drag is small and geostrophic or gradient balance describes the wind well, so it blows nearly along the isobars. In the boundary layer, turbulent drag (usually called friction) opposes the wind; because the Coriolis force depends on wind speed, the slowed wind is turned across the isobars toward low pressure, typically at about 30°.',
+          'Above the boundary layer, turbulent drag is not generally important and geostrophic and gradient flows describe the wind well. In the boundary layer, turbulent drag (usually called friction) opposes the wind; because the Coriolis force depends on wind speed, the slowed wind is turned across the isobars toward low pressure, typically at about 30°.',
           'Mass conservation ties this to vertical motion. Density at a given height changes little with time, so the flow is nearly non-divergent and horizontal convergence must be balanced by vertical stretching (equation below). Vertical velocity is close to zero at the ground and at the tropopause, so surface convergence into a low goes with rising air and divergence aloft, and surface divergence out of a high goes with sinking air and convergence aloft.',
           'Rising air does not by itself lower surface pressure, because that air is still in the column. A low deepens only while divergence aloft removes more mass than low-level convergence adds; a high strengthens while convergence aloft exceeds surface divergence. Composites of surface analysis, satellite and radar show the result: precipitation mainly with lows, and highs largely free of significant cloud.',
         ],
@@ -307,9 +307,9 @@ export const CONCEPTS: Concept[] = [
         validity: 'From mass conservation, assuming the density at each height does not change with time (which Penn State notes is a good approximation), and w ≈ 0 at the ground and the tropopause.',
       },
     ],
-    analogy: { text: 'A low is like a drain where air gathers and is forced upward.', limits: 'A drain pulls water down; in a low, converging air is forced up, and the inflow happens only in the friction layer near the ground.' },
+    analogy: { text: 'A low is like a drain where air gathers and is forced upward.', limits: 'A drain pulls water down; in a low, converging air cannot go down, so it goes up.' },
     misconceptions: [
-      { claim: 'High pressure means hot weather.', correction: 'Highs usually mean sinking, drier air and few clouds; that can give hot summer days but also very cold, clear winter nights.' },
+      { claim: 'High pressure means hot weather.', correction: 'Highs usually mean sinking air that warms as it descends, so clouds evaporate and skies become clear.' },
     ],
     prerequisites: ['geostrophic-wind'],
     related: ['mid-latitude-cyclones', 'weather-fronts', 'global-circulation-cells'],
@@ -509,22 +509,22 @@ export const CONCEPTS: Concept[] = [
     aliases: ['parcel theory', 'air parcel', 'rising parcel', 'adiabatic process'],
     discipline: 'atmosphere',
     taxonomy: [...MOIST, 'humidity-stability'],
-    summary: 'An air parcel is an imaginary bubble of air followed as it rises or sinks; it cools as it expands and warms as it is compressed.',
+    summary: 'An air parcel is an idealised bubble of air that does not mix with its surroundings; rising, its pressure matches the air around it and its temperature changes.',
     levels: {
       foundational: {
         body: [
-          'Meteorologists imagine a “parcel”: a bubble of air, like an invisible balloon, that moves up or down without mixing with the air around it. As a parcel rises, pressure around it drops, so it expands, and expanding air cools. As it sinks it is squeezed and warms. A bicycle pump gets warm when you compress air in it for the same reason.',
+          'Meteorologists imagine a “parcel”: a bubble of air, like an invisible balloon, that moves up or down without mixing with the air around it. As a parcel rises, the pressure around it falls and its temperature falls through adiabatic expansion. As it sinks it is squeezed and warms.',
         ],
       },
       intermediate: {
         body: [
-          'Because air is a poor conductor and the motion is fast, a parcel exchanges little heat with its surroundings: its temperature changes adiabatically (without heat exchange). Unsaturated parcels cool at the dry adiabatic lapse rate. Once cooled to their dew point, vapour condenses (at the lifting condensation level, roughly cloud base) and the released latent heat slows the cooling. Comparing the parcel with its environment decides whether it keeps rising.',
+          'In the adiabatic assumption a parcel exchanges no energy with its surroundings (Q = 0), so its temperature changes adiabatically. Unsaturated parcels cool at the dry adiabatic lapse rate. Once cooled to their dew point, vapour condenses (at the lifting condensation level, roughly cloud base) and the released latent heat slows the cooling. A parcel that becomes cooler than its surroundings is negatively buoyant and slows to a halt.',
         ],
       },
       advanced: {
         body: [
           'Parcel theory applies the first law of thermodynamics with no energy exchange (Q = 0), while the parcel’s pressure adjusts at once to that of its surroundings. With the ideal-gas law this gives Poisson’s relation, T·p^(−Rd/cp) = constant, usually written as the potential temperature θ: the temperature the parcel would have if brought to 1000 hPa. θ is unchanged in dry adiabatic motion; adding hydrostatic balance gives the dry adiabatic lapse rate Γd = g/cp ≈ 9.8 K per km.',
-          'Below cloud a rising parcel keeps its water-vapour mixing ratio, so on a thermodynamic diagram its temperature follows a dry adiabat and its dew point a line of constant mixing ratio; where they meet is the lifting condensation level. Above it the parcel follows a moist adiabat, cooling more slowly because condensation releases latent heat. The equivalent potential temperature θe, which counts that latent heat (about 2.5 K per g kg⁻¹ of vapour), is conserved through both stages.',
+          'Below cloud a rising parcel keeps its water-vapour mixing ratio, so on a thermodynamic diagram its temperature follows a dry adiabat and its dew point a line of constant mixing ratio; where they meet is the lifting condensation level. Above it the parcel follows a moist adiabat, cooling more slowly because condensation releases latent heat.',
           'Simplifications: real updrafts mix with surrounding drier air (entrainment); evaporating cloud drops then cool the mixture and reduce its buoyancy, which pure parcel theory leaves out. A cloud also needs a relative humidity a few tenths of a percent above 100 %, which parcel calculations usually round to 100 %. In practice parcels are lifted on skew-T diagrams plotted from radiosonde soundings of temperature and dew point.',
         ],
       },
@@ -618,19 +618,19 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Stability is about what happens to air that gets a nudge upward. If, after rising a little, it is cooler and heavier than the air around it, it sinks back: the air is stable, and you get flat clouds or clear skies. If it is warmer and lighter, it keeps going up: the air is unstable, and towering clouds and thunderstorms can grow. Like a ball in a bowl (stable) versus a ball balanced on a hill (unstable).',
+          'Stability is about what happens to air that gets a nudge upward. If, after being nudged upward, a parcel is colder and denser than the air around it, it sinks back to where it started: the layer is stable. If it is warmer and lighter than its surroundings, it keeps accelerating upward: the layer is unstable, and thunderstorms need parcels like this. Like a ball in a bowl (stable) versus a ball balanced on a hill (unstable).',
         ],
       },
       intermediate: {
         body: [
-          'Compare the environmental lapse rate with the parcel rates. Environment cooling faster than the dry rate: absolutely unstable. Slower than the moist rate: absolutely stable. In between: conditionally unstable, meaning unstable only once the parcel is saturated, which is the usual set-up for afternoon thunderstorms. Inversions (temperature rising with height) are very stable and trap haze and pollution.',
+          'Compare the environmental lapse rate with the parcel rates. Environment cooling faster than the dry rate: absolutely unstable. Slower than the moist rate: absolutely stable. In between: conditionally unstable, because the fate of a rising parcel depends on whether it cools to the point of net condensation. Inversions are layers where temperature rises with height; a morning inversion forms when night-time radiation loss cools the surface.',
         ],
       },
       advanced: {
         body: [
-          'Stability describes the response to a small vertical displacement from equilibrium. A dry parcel lifted by Δz cools along the dry adiabat while the environment cools at its own rate Γenv; the difference in virtual temperature (temperature corrected for humidity) sets the buoyant acceleration B (equation below). If Γenv < Γd, B opposes the displacement and the layer is statically stable; if Γenv > Γd it reinforces it and the layer is unstable. Equivalently, a layer is stable where potential temperature increases with height and neutral where it is constant. A displaced stable parcel overshoots and oscillates about its level until friction damps it.',
-          'Saturated parcels cool more slowly, at a rate that depends on how much vapour condenses (about 6 °C per km is a typical average), so layers whose lapse rate lies between the moist and dry rates are conditionally unstable. Warming the bottom of a layer or cooling its top steepens its lapse rate and destabilises it. The stratosphere acts as a permanent capping inversion over the troposphere.',
-          'Stability is measured from radiosonde soundings plotted on skew-T diagrams: lifting a parcel gives its level of free convection, the positive area above it (CAPE) up to the equilibrium level, and the negative area (convective inhibition). Limits: soundings are generally available twice a day (00Z and 12Z), the balloon drifts downwind and takes several minutes to rise, and many stability indices assume the parcel starts at the surface.',
+          'Stability describes the response to a small vertical displacement from equilibrium. A dry parcel lifted by Δz cools along the dry adiabat while the environment cools at its own rate Γenv; the difference in virtual temperature (temperature corrected for humidity) sets the buoyant acceleration B (equation below). If Γenv < Γd, B opposes the displacement and the layer is statically stable; if Γenv > Γd it reinforces it and the layer is unstable. The stability of a layer depends on how the environmental potential temperature changes with height. A displaced stable parcel overshoots and oscillates about its level until friction damps it.',
+          'Saturated parcels cool more slowly, at a rate that depends on how much vapour condenses (about 6 °C per km is a typical average), so layers whose lapse rate lies between the moist and dry rates are conditionally unstable. Warming the bottom of a layer or cooling its top steepens its lapse rate and destabilises it. The troposphere always has a capping temperature inversion: the stratosphere.',
+          'Skew-T soundings are used to lift a parcel; CAPE is the positive area on a sounding, between the parcel and environmental temperature. Soundings are generally available only twice a day (00Z and 12Z), the weather can change a lot between them, and the wind blows the balloon downstream.',
         ],
       },
     },
@@ -645,10 +645,10 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'Δz', meaning: 'vertical displacement of the parcel', unit: 'm' },
           { symbol: 'Tv', meaning: 'virtual temperature of the environment', unit: 'K' },
         ],
-        validity: 'Small displacement of an unsaturated parcel moving adiabatically, with the parcel at the same pressure as a hydrostatic environment. It does not apply once the parcel is saturated and condensing.',
+        validity: 'Small displacement of an unsaturated parcel moving adiabatically, with the parcel at the same pressure as a hydrostatic environment. The derivation applies to a dry parcel moving along the dry adiabatic lapse rate.',
       },
     ],
-    analogy: { text: 'A ball in a bowl returns when nudged (stable); a ball on a hilltop rolls away (unstable).', limits: 'The ball’s stability does not depend on moisture; an air parcel’s does, because condensation releases heat partway up.' },
+    analogy: { text: 'A ball in a bowl returns when nudged (stable); a ball on a hilltop rolls away (unstable).', limits: 'Unlike a ball, an air parcel\'s stability depends on moisture, because condensation releases energy that offsets some of the cooling as the parcel rises.' },
     prerequisites: ['lapse-rates'],
     related: ['thunderstorms', 'atmospheric-convection', 'cloud-formation'],
     simulations: ['parcel-lifting'],
@@ -713,18 +713,18 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A cloud is a crowd of tiny water droplets or ice crystals floating in the air. They form when air cools enough that its invisible water vapour turns into liquid, the same thing that happens when your breath makes a little cloud on a cold day. Air usually cools by rising: over a warm patch of ground, up a mountain, or over a wedge of colder air at a front.',
+          'A cloud is a crowd of tiny water droplets or ice crystals floating in the air. Clouds form when air is cooled enough that its water vapour condenses into droplets or ice crystals. Air usually cools by rising: over a warm patch of ground, up a mountain, or over a wedge of colder air at a front.',
         ],
       },
       intermediate: {
         body: [
-          'Lifting mechanisms: convection (heated ground), orographic lift (mountains), frontal lift and convergence into lows. Water vapour condenses onto small particles (condensation nuclei). Cloud droplets are too small to fall; precipitation needs growth, either by droplets colliding and merging (coalescence) or by ice crystals growing at the expense of droplets in mixed clouds (the ice-crystal process). Cloud genera are named by height and shape (cumulus heaped, stratus layered, cirrus wispy).',
+          'Lifting mechanisms: convection (heated ground), orographic lift (mountains), frontal lift and convergence into lows. Water vapour condenses onto small particles (condensation nuclei). Cloud droplets are too small to fall; precipitation needs growth, either by droplets colliding and merging (coalescence) or by ice crystals growing at the expense of droplets in mixed clouds (the ice-crystal process).',
         ],
       },
       advanced: {
         body: [
           'A cloud forms only when air becomes supersaturated, with relative humidity slightly above 100 %. Air gets there by radiative cooling or mixing (both at constant pressure) or by adiabatic uplift. Drops form on aerosol particles because two effects compete in the equilibrium vapour pressure over a small solution drop: surface curvature raises it (Kelvin effect, ∝ 1/r) and dissolved solute lowers it (Raoult effect, ∝ 1/r³). Combining them gives each particle a Köhler curve, whose peak is the critical supersaturation, reached at the critical radius for activation into a cloud drop.',
-          'Condensation alone yields cloud drops of about 20 µm radius or less, which fall only about 1.3 cm s⁻¹. Precipitation needs faster growth. In warm (all-liquid) clouds, larger drops sweep up smaller ones by collision–coalescence (equation below). In mixed-phase clouds the vapour pressure over supercooled water exceeds that over ice, so ice crystals grow by vapour diffusion while the drops evaporate (the Bergeron–Findeisen process), which can make precipitation-sized particles in about 40 minutes. Supercooled drops need ice nuclei to freeze until about −40 °C, where they freeze on their own.',
+          'Condensation alone yields cloud drops of about 20 µm radius or less, which fall only about 1.3 cm s⁻¹. Precipitation needs faster growth. In warm (all-liquid) clouds, larger drops sweep up smaller ones by collision–coalescence (equation below). In mixed-phase clouds the vapour pressure over supercooled water exceeds that over ice, so ice crystals grow while the drops evaporate (the Bergeron-Findeisen process). Supercooled drops need ice nuclei to freeze until about −40 °C, where they freeze on their own.',
           'Clouds are observed by satellite in reflected visible light and in the 10.2–11.2 µm infrared window, where higher, colder cloud tops emit less and appear brighter. For cloud formed by forced ascent, the lifting condensation level computed from a sounding is a reasonable estimate of cloud base.',
         ],
       },
@@ -762,7 +762,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'An air mass is a huge body of air, often covering much of a continent, that has roughly the same temperature and humidity throughout. It takes on the character of where it sat: air that sits over a cold, snowy land becomes cold and dry; air over a warm sea becomes warm and humid. When a new air mass arrives, the weather changes, like opening a door from a heated room onto a winter street.',
+          'An air mass is a large body of air, several hundred to a couple of thousand miles across, with fairly uniform temperature and humidity. An air mass takes on the character of the surface where it formed: the longer it stays over its source region, the more likely it acquires the properties of the surface below. When a new air mass arrives, the weather changes, like opening a door from a heated room onto a winter street.',
         ],
       },
       intermediate: {
@@ -773,7 +773,7 @@ export const CONCEPTS: Concept[] = [
       advanced: {
         body: [
           'Air masses span several hundred to a couple of thousand miles, with small horizontal gradients of temperature and dew point. To take on the character of a source region the air must stay over it long enough for the surface to modify it, which needs light winds; broad light winds surround surface highs, so high-pressure centres mark the cores of air masses (for example the Siberian high over a source region of continental-Arctic air). Boundaries between air masses therefore lie in troughs of lower pressure.',
-          'The wet-bulb potential temperature θw and the equivalent potential temperature θe do not change when air rises or sinks adiabatically, so a whole air mass can share nearly one θw value, and a map of θw at 850 hPa is one way to pick out air masses and the fronts between them. These values change only through diabatic processes, such as a cold air mass warming over warmer land or air cooling by radiation at night, which can take days. Because air masses acquire new attributes as they move, a label such as cP describes where the air came from rather than a fixed state.',
+          'The wet-bulb potential temperature θw does not change when air rises or sinks adiabatically, so a whole air mass can share nearly one θw value, and an 850 hPa map of θw is one indicator of air masses and the fronts between them. These values change only through diabatic processes, such as a cold air mass warming over warmer land or air cooling by radiation at night, which can take days. Because air masses acquire new attributes as they move, a label such as cP describes where the air came from rather than a fixed state.',
         ],
       },
     },
@@ -790,27 +790,27 @@ export const CONCEPTS: Concept[] = [
     aliases: ['front', 'fronts', 'cold front', 'warm front', 'stationary front', 'occluded front', 'dry line'],
     discipline: 'atmosphere',
     taxonomy: [...WX, 'air-masses-fronts'],
-    summary: 'A front is the boundary between air masses; cold fronts are steep and bring short, sharp showers, warm fronts are gentle and bring long, layered rain.',
+    summary: 'A front is the boundary between air masses: cold fronts are steep with narrow showery bands; warm fronts are gentle with widespread layered cloud.',
     levels: {
       foundational: {
         body: [
-          'A front is the boundary where two different air masses meet. At a cold front, cold air pushes in under warm air and shoves it up quickly, often bringing a short burst of heavy rain or thunder and then cooler, clearer weather. At a warm front, warm air slides gently up over retreating cold air, giving a long spell of grey cloud and steady rain. A front that is not moving is stationary.',
+          'A front is the boundary where two different air masses meet. At a cold front, cold air undercuts warm air and forces it upward abruptly, which can bring a narrow band of showers and thunderstorms. At a warm front, warm air glides gently up over the retreating cold air, typically giving layered cloud and light but widespread precipitation. A front that is not moving is stationary.',
         ],
       },
       intermediate: {
         body: [
-          'Denser cold air always wedges underneath. Cold fronts have steep slopes, so lifting is concentrated: narrow bands of showers and thunderstorms. Warm fronts have shallow slopes, so lifting is spread out: broad, layered clouds and precipitation well ahead of the surface front. An occluded front forms late in a mid-latitude cyclone’s life when the cold front catches up with the warm front and the warm air is lifted off the ground. A dry line separates moist and dry air of similar temperature, as on the U.S. Plains.',
+          'Denser cold air always wedges underneath. Cold fronts have steep slopes, so lifting is concentrated: narrow bands of showers and thunderstorms. Warm fronts have gentle slopes, so lifting is spread out: widespread layered clouds and precipitation along and to the north of the front. A dry line separates moist air from dry air, as in the central and southern U.S. Plains. Plains.',
         ],
         steps: [
-          'Warm front approaches: high cirrus, then lowering, thickening layered cloud and steady rain.',
-          'Warm sector: milder, moister air.',
+          'Warm front approaches: high cirrostratus, then lowering altostratus, then nimbostratus with precipitation.',
+          'Warm sector: after the warm front passes, temperatures tend to increase and the steady rain typically ends.',
           'Cold front passes: brief heavy showers or storms, wind shift, falling temperature and dew point.',
           'Behind the front: cooler, drier, often clearer air.',
         ],
       },
       advanced: {
         body: [
-          'On a surface analysis a front is placed from several signatures together. Fronts lie in pressure troughs, so pressure falls to a minimum as one passes; the wind shifts and converges across it; and temperature and dew point change across a narrow frontal zone (the line on the map is a simplification of that zone). A cold front usually lies just west of a thermal ridge of warmer air. The type is judged from the wind on the cold side: cold air advancing means a cold front, retreating a warm front, and by convention a front moving at less than 5 knots is stationary. Gradients of equivalent potential temperature are another indicator.',
+          'On a surface analysis a front is placed from several signatures together. Fronts lie in pressure troughs, so pressure falls to a minimum as one passes; the wind shifts and converges across it; and temperature and dew point change across a narrow frontal zone (the line on the map is a simplification of that zone). A cold front usually lies just west of a thermal ridge of warmer air. The type is judged from the wind on the cold side: cold air advancing means a cold front, retreating a warm front, and by convention a front moving at less than 5 knots is stationary. Gradients of wet-bulb potential temperature are another indicator of fronts.',
           'Fronts are sloping zones. A cold front is steepest in the lowest few hundred metres, about 1 km of rise per 100 km, relaxing to about 1 in 300 higher up, and its frontal zone can reach about 5 km. A warm front has a fairly uniform slope of about 1 in 300: warm air overruns the cold wedge at several centimetres per second, giving layered cloud and light, widespread precipitation, compared with several to tens of metres per second in thunderstorms along a fast-moving cold front. Fronts with rising air on their cold side are anafronts (all conventional warm and stationary fronts); most cold fronts are katafronts, with sinking air behind them.',
         ],
       },
@@ -895,7 +895,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'A tropical cyclone can be viewed as a heat engine: heat is taken in from the ocean surface and given out at the cold storm top. Its winds are close to gradient-wind balance (pressure gradient, Coriolis and centrifugal effects) above the boundary layer. Intensity is estimated from aircraft reconnaissance, satellite cloud patterns and microwave data.',
+          'A tropical cyclone can be pictured as a heat engine fuelled by large evaporation from the warm sea. The centre of a tropical cyclone is located using reconnaissance aircraft, satellite, radar or synoptic data.',
         ],
       },
     },
@@ -919,11 +919,11 @@ export const CONCEPTS: Concept[] = [
     aliases: ['thunderstorm', 'cumulonimbus', 'storm cell', 'lightning storm'],
     discipline: 'atmosphere',
     taxonomy: [...WX, 'thunderstorms'],
-    summary: 'Thunderstorms grow from moisture, unstable air and a lift, passing through developing, mature and dissipating stages.',
+    summary: 'Thunderstorms tend to form when air parcels turn positively buoyant after an upward nudge; a cell passes through three stages: developing, mature, dissipating.',
     levels: {
       foundational: {
         body: [
-          'A thunderstorm is a tall cloud (a cumulonimbus) that produces lightning and thunder. It needs three things: moist air, unstable air that keeps rising once it starts, and something to give it a first push up, such as hot ground, a hill or a front. It is a bit like a pot boiling over: once the heat builds, the rising bubbles run away with themselves.',
+          'A thunderstorm cell is a tall storm cloud, often 12 to 18 km deep, that can bring hail, heavy rain, frequent lightning and strong winds. It needs air that keeps rising once nudged (positively buoyant air) and something to give it that first push upward, such as low-level convergence along a cold front. It is a bit like a pot boiling over: once the heat builds, the rising bubbles run away with themselves.',
         ],
       },
       intermediate: {
@@ -934,8 +934,8 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'Over large areas the atmosphere is usually close to hydrostatic balance, but not over the small areas of strong thunderstorm updrafts, which need positive buoyancy. The energy available is measured by convective available potential energy (CAPE), the positive area on a sounding between the lifted parcel’s temperature and the environment, from the level of free convection (LFC) up to the equilibrium level (EL). Turning all of it into kinetic energy gives an upper limit on updraft speed (equation below). Updrafts reach roughly 10 m s⁻¹ in the developing stage and can approach 50 m s⁻¹ in the strongest cumulonimbus.',
-          'Below the LFC lies the negative area, convective inhibition (CIN), which must be overcome by daytime heating and warm, moist advection or by forced lifting at fronts, dry lines and similar features; if the cap or CIN is large, no amount of CAPE will produce storms. CAPE grows with low-level warm and moist advection, daytime heating and cooling aloft. Inside the cloud, entrainment of drier air evaporates drops and reduces buoyancy, and downdrafts form from the drag of falling precipitation and evaporative cooling. Vertical wind shear controls organisation: weak shear gives short-lived single cells, while stronger shear favours longer-lived multicells and supercells.',
+          'Over large areas the atmosphere is usually close to hydrostatic balance, but not over the small areas of strong thunderstorm updrafts, which need positive buoyancy. The energy available is measured by convective available potential energy (CAPE), the positive area on a sounding between the parcel\'s temperature and the environment. Turning all of it into kinetic energy gives an upper limit on updraft speed (equation below). Updrafts accelerate to roughly 10 m/s in the developing (towering cumulus) stage, and the strongest thunderstorm updrafts can be near 100 miles per hour.',
+          'A cap (measured in degrees Celsius) has to be broken before storms can form; cap values above 2 indicate convection will not occur within at least the next couple of hours. Layers become less stable when the bottom of the layer is warmed, as by afternoon sun, or the top is cooled. Inside the cloud, entrainment of drier air evaporates drops and reduces buoyancy, and downdrafts form from the drag of falling precipitation and evaporative cooling. Vertical wind shear controls organisation: weak shear gives short-lived single cells, while stronger shear favours longer-lived multicells and supercells.',
           'CAPE and CIN are computed from radiosonde soundings, which are generally launched twice a day (00Z and 12Z), so conditions can change a great deal between soundings.',
         ],
       },
@@ -1070,7 +1070,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'A zero-dimensional balance (below) sets the effective emitting temperature. It is a simplification: it ignores the vertical structure of the atmosphere, the distribution of heating with latitude, and the transport of heat by winds and oceans.',
+          'Earth\'s effective temperature, the temperature it appears when viewed from space, is -20 °C.',
         ],
       },
     },
@@ -1086,7 +1086,7 @@ export const CONCEPTS: Concept[] = [
         validity: 'Global, annual average in equilibrium; treats Earth as a single-temperature emitter.',
       },
     ],
-    analogy: { text: 'A bathtub with the tap on and the plug out settles at a level where inflow equals outflow.', limits: 'Outflow from the tub depends on water depth in a simple way; Earth’s outgoing infrared depends on temperature, clouds, water vapour and greenhouse gases together.' },
+    analogy: { text: 'A bathtub with the tap on and the plug out settles at a level where inflow equals outflow.', limits: 'Earth\'s outgoing infrared is not a simple outflow: the heat a surface radiates is proportional to the fourth power of its temperature, and clouds and greenhouse gases also change how much heat escapes.' },
     prerequisites: ['insolation'],
     related: ['greenhouse-effect', 'seasons'],
     simulations: [],
@@ -1104,18 +1104,18 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Sunlight passes through the air and warms the ground. The warm ground gives off invisible infrared heat. Some gases in the air, such as water vapour and carbon dioxide, absorb that infrared and send part of it back down, so the surface stays warmer than it otherwise would, a bit like a blanket slowing the loss of body heat. This natural greenhouse effect makes Earth habitable; adding more of these gases strengthens it.',
+          'Sunlight passes through the air and warms the ground. The warm ground gives off invisible infrared heat. Some gases in the air, such as water vapour and carbon dioxide, absorb that infrared and radiate it in all directions, so part of it comes back down to the surface and the surface stays warmer than it would otherwise be. The natural greenhouse effect raises Earth\'s average surface temperature to about 15 °C, more than 30 degrees warmer than it would be without an atmosphere; rising greenhouse gas concentrations decrease the heat radiated to space.',
         ],
       },
       intermediate: {
         body: [
-          'Greenhouse gases absorb infrared at particular wavelengths because their molecules can bend and stretch in ways that respond to it; the main gases of air, nitrogen and oxygen, do not. Because the atmosphere cools with height, the infrared that finally escapes to space comes from higher, colder levels and is weaker; adding greenhouse gas raises that level and reduces outgoing energy until the surface and lower atmosphere warm. The extra energy imbalance from a change is called radiative forcing; for CO₂ it grows roughly with the logarithm of concentration (ΔF = 5.35 ln(C/C₀) W m⁻²).',
+          'Water vapour, carbon dioxide, methane and other trace gases are opaque to many wavelengths of thermal infrared; the main gases of air, oxygen and nitrogen, are transparent to it. Heat radiated upward keeps being absorbed by greenhouse gas molecules; at roughly 5-6 km the overlying greenhouse gas concentration is so small that heat can radiate freely to space. The extra energy imbalance from a change is called radiative forcing; for CO₂ it grows roughly with the logarithm of concentration (ΔF = 5.35 ln(C/C₀) W m⁻²).',
         ],
       },
       advanced: {
         body: [
           'Simple layer models show the size of the effect. Balancing absorbed sunlight against σT⁴ emitted from the whole sphere gives an effective radiating temperature of about 255 K (−18 °C) for a solar irradiance of 1361 W m⁻² and albedo 0.294, against an observed mean surface temperature of about 288 K: the greenhouse effect warms the surface by about 33 °C. With no atmosphere the surface would sit at 255 K; under two layers opaque to all infrared it would be about 336 K. The real atmosphere lies in between because it absorbs strongly in some bands and only weakly in “window” bands.',
-          'The mechanism is downward infrared emission. Good absorbers are good emitters, and the troposphere emits down as well as up, adding to the energy reaching the surface; being cooler than the surface, it emits less upward than it absorbs from below. In one analysis cited by Penn State (Kiehl and Trenberth, 1997), gases provide 81 % of the effect and clouds 19 %; of the gases, water vapour gives 60 %, CO₂ 26 % and ozone, nitrous oxide and methane 14 %. Water vapour, though the largest contributor, stays in the air only about 8 days, and its amount falls or rises with temperature (Clausius–Clapeyron), so the long-lived gases, especially CO₂, have the bigger lasting impact; the amplification is the water-vapour feedback.',
+          'The mechanism is downward infrared emission. Good absorbers of infrared are also good emitters, so the absorbing atmospheric layers radiate infrared back down toward the surface as well as up.',
           'Satellites observe the outgoing infrared directly: in the 10.2–11.2 µm window the cloud-free atmosphere is transparent and the surface and cloud tops are seen, whereas in the 6.5–7.0 µm water-vapour band the radiation reaching space comes from the top of the highest moist layer, at least a kilometre up. Limits: the layer models are flat, radiation-only slabs of uniform temperature with emissivity 1, so they bracket the real surface temperature rather than reproduce it.',
         ],
       },
@@ -1139,13 +1139,13 @@ export const CONCEPTS: Concept[] = [
           { symbol: 'C', meaning: 'CO₂ concentration', unit: 'ppm' },
           { symbol: 'C₀', meaning: 'reference CO₂ concentration', unit: 'ppm' },
         ],
-        validity: 'Simplified fit for CO₂ over the range of recent and projected concentrations; it does not include feedbacks.',
+        validity: 'The radiative forcing due to a given increase in CO2 concentration can be approximated by this expression.',
       },
     ],
-    analogy: { text: 'A blanket slows the loss of body heat.', limits: 'A blanket mainly stops convection and conduction; greenhouse gases act on infrared radiation. Real greenhouses (glass houses) also warm mainly by blocking convection, so the name is itself an imperfect analogy.' },
+    analogy: { text: 'A blanket slows the loss of body heat.', limits: 'Real greenhouses (glass houses) also warm mainly by blocking convection, so the name is itself an imperfect analogy.' },
     misconceptions: [
-      { claim: 'The greenhouse effect is caused by the ozone hole.', correction: 'They are separate issues: the ozone layer absorbs ultraviolet; the greenhouse effect involves infrared absorbed by gases such as CO₂ and water vapour.' },
-      { claim: 'Greenhouse gases trap heat by reflecting it back like a mirror.', correction: 'They absorb infrared and re-emit it in all directions; they do not reflect it.' },
+      { claim: 'The greenhouse effect is caused by the ozone hole.', correction: 'The greenhouse effect involves thermal infrared energy absorbed by gases such as water vapour, carbon dioxide and methane.' },
+      { claim: 'Greenhouse gases trap heat by reflecting it back like a mirror.', correction: 'Greenhouse gas molecules absorb thermal infrared energy, and then radiate an increased amount of thermal infrared energy in all directions.' },
     ],
     prerequisites: ['earth-energy-budget'],
     related: ['atmosphere-layers', 'milankovitch-cycles'],
@@ -1169,7 +1169,7 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'Three cycles, with periods given by NASA: eccentricity (how far the orbit departs from a circle), about 100,000 years; obliquity (axial tilt, which has varied between 22.1° and 24.5° over the last million years), about 41,000 years; and precession, about 23,000 years on average. The theory that they drive the timing of glacial–interglacial cycles is well accepted. They redistribute sunlight by season and latitude much more than they change the yearly global total; feedbacks from ice, CO₂ and oceans amplify the effect.',
+          'Three cycles, with periods given by NASA: eccentricity (how far the orbit departs from a circle), about 100,000 years; obliquity (axial tilt, which has varied between 22.1° and 24.5° over the last million years), about 41,000 years; and precession, about 23,000 years on average. The theory that they drive the timing of glacial–interglacial cycles is well accepted. The cycles redistribute sunlight by latitude and season, while the change in global annual insolation from eccentricity is very small; changes in ice-sheet extent and atmospheric CO2 also played important roles in the temperature changes.',
         ],
       },
       advanced: {

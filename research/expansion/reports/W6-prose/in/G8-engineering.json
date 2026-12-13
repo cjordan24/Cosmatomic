@@ -1,0 +1,2008 @@
+[
+ {
+  "slug": "ohms-law-engineering",
+  "title": "Ohm’s law in circuit design",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "ohm-1827",
+    "title": "Die galvanische Kette, mathematisch bearbeitet",
+    "url": "https://archive.org/details/diegalvanischeke00ohmg",
+    "usedFor": [
+     "S = A/L and its statement in words (p. 36)"
+    ]
+   },
+   {
+    "id": "hyperphysics-ohm",
+    "title": "Ohm’s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+    "usedFor": [
+     "for many conductors current is proportional to applied voltage; holds for “ohmic” materials whose V/I ratio is constant over a wide voltage range",
+     "W5: the same page states the voltage law (voltage changes around any closed loop sum to zero, a consequence of energy conservation) and the current law (current into a junction equals current out)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "ohms-law-engineering#1",
+    "field": "summary",
+    "text": "For an ohmic component, voltage equals current times resistance — the first tool for sizing any circuit."
+   },
+   {
+    "sid": "ohms-law-engineering#2",
+    "field": "foundational.body",
+    "text": "Voltage (the electrical “push”, in volts) drives current (the flow of charge, in amperes) through a component."
+   },
+   {
+    "sid": "ohms-law-engineering#3",
+    "field": "foundational.body",
+    "text": "Resistance (in ohms) is how strongly the component opposes that flow."
+   },
+   {
+    "sid": "ohms-law-engineering#4",
+    "field": "foundational.body",
+    "text": "Ohm’s law links them: voltage = current × resistance."
+   },
+   {
+    "sid": "ohms-law-engineering#5",
+    "field": "foundational.body",
+    "text": "A torch bulb connected to a stronger battery glows brighter because more current flows through the same resistance."
+   },
+   {
+    "sid": "ohms-law-engineering#6",
+    "field": "intermediate.body",
+    "text": "Engineers use V = IR three ways: to find the current a load will draw, to choose a resistor that limits current (for example to protect an LED), and to find the voltage dropped across a part."
+   },
+   {
+    "sid": "ohms-law-engineering#7",
+    "field": "intermediate.body",
+    "text": "Example arithmetic: 12 V across 4 Ω gives 3 A."
+   },
+   {
+    "sid": "ohms-law-engineering#8",
+    "field": "intermediate.body",
+    "text": "Components that obey this straight-line relation are called ohmic; those that do not — such as diodes — are nonohmic."
+   },
+   {
+    "sid": "ohms-law-engineering#9",
+    "field": "intermediate.steps",
+    "text": "Identify the two known quantities."
+   },
+   {
+    "sid": "ohms-law-engineering#10",
+    "field": "intermediate.steps",
+    "text": "Rearrange: I = V/R, R = V/I, or V = IR."
+   },
+   {
+    "sid": "ohms-law-engineering#11",
+    "field": "intermediate.steps",
+    "text": "Check units: volts, amperes, ohms."
+   },
+   {
+    "sid": "ohms-law-engineering#12",
+    "field": "advanced.body",
+    "text": "Ohm’s law is empirical, not fundamental: resistance of real conductors changes with temperature, and many devices (diodes, transistors, gas discharges) have curved current–voltage characteristics."
+   },
+   {
+    "sid": "ohms-law-engineering#13",
+    "field": "advanced.body",
+    "text": "For those, engineers linearise around an operating point using the small-signal resistance dV/dI."
+   },
+   {
+    "sid": "ohms-law-engineering#14",
+    "field": "advanced.body",
+    "text": "Resistance is measured with an ohmmeter (which drives a known current) or, for low values, a four-wire (Kelvin) measurement that excludes lead resistance."
+   },
+   {
+    "sid": "ohms-law-engineering#15",
+    "field": "analogy.text",
+    "text": "Water pressure pushes water through a narrow pipe; a narrower pipe (more resistance) lets less water through at the same pressure."
+   },
+   {
+    "sid": "ohms-law-engineering#16",
+    "field": "analogy.limits",
+    "text": "Water flow in pipes is not linear in pressure once flow turns turbulent, and electric charge does not “fill up” a wire the way water fills a pipe."
+   },
+   {
+    "sid": "ohms-law-engineering#17",
+    "field": "equations.expr",
+    "text": "Ohm’s law: V = I·R"
+   },
+   {
+    "sid": "ohms-law-engineering#18",
+    "field": "equations.validity",
+    "text": "Ohmic components at constant temperature; not diodes, transistors or other nonlinear devices."
+   },
+   {
+    "sid": "ohms-law-engineering#19",
+    "field": "equations.variable",
+    "text": "V = voltage across the component [V]"
+   },
+   {
+    "sid": "ohms-law-engineering#20",
+    "field": "equations.variable",
+    "text": "I = current through it [A]"
+   },
+   {
+    "sid": "ohms-law-engineering#21",
+    "field": "equations.variable",
+    "text": "R = resistance [Ω]"
+   },
+   {
+    "sid": "ohms-law-engineering#22",
+    "field": "misconceptions.claim",
+    "text": "Ohm’s law applies to every electrical component."
+   },
+   {
+    "sid": "ohms-law-engineering#23",
+    "field": "misconceptions.correction",
+    "text": "Only to ohmic ones."
+   },
+   {
+    "sid": "ohms-law-engineering#24",
+    "field": "misconceptions.correction",
+    "text": "A diode’s current rises exponentially with voltage, so it has no single resistance."
+   },
+   {
+    "sid": "ohms-law-engineering#25",
+    "field": "misconceptions.claim",
+    "text": "A battery supplies a fixed current."
+   },
+   {
+    "sid": "ohms-law-engineering#26",
+    "field": "misconceptions.correction",
+    "text": "A battery supplies a (roughly) fixed voltage; the current depends on the resistance connected to it."
+   },
+   {
+    "sid": "ohms-law-engineering#27",
+    "field": "history (cites ohm-1827)",
+    "text": "Georg Ohm published his mathematical treatment of the galvanic circuit in 1827."
+   },
+   {
+    "sid": "ohms-law-engineering#28",
+    "field": "crossField.physics",
+    "text": "The physics page explains what current, voltage and resistance are and treats Ohm’s law as a property of materials: a material is called ohmic when the ratio V/I stays constant over a wide range of voltages."
+   },
+   {
+    "sid": "ohms-law-engineering#29",
+    "field": "crossField.physics",
+    "text": "It asks why charge flows and when the straight-line relation holds."
+   },
+   {
+    "sid": "ohms-law-engineering#30",
+    "field": "crossField.physics",
+    "text": "Here the same relation is a design rule."
+   },
+   {
+    "sid": "ohms-law-engineering#31",
+    "field": "crossField.physics",
+    "text": "In circuit courses such as MIT’s 6.002 the resistor is one of a few ideal lumped elements — resistor V = IR, voltage source V = V₀, current source I = I₀ — and current is counted positive flowing into an element’s + terminal, so the power v·i it consumes comes out positive (6.002 calls this the associated variables discipline)."
+   },
+   {
+    "sid": "ohms-law-engineering#32",
+    "field": "crossField.physics",
+    "text": "Engineers also allow for parts that are not ideal: a real battery has internal resistance, so its terminal voltage drops as it delivers current, and resistors are made to a stated tolerance, marked on colour-coded resistors as 5 % (gold band) or 10 % (silver)."
+   }
+  ]
+ },
+ {
+  "slug": "kirchhoff-circuit-laws",
+  "title": "Kirchhoff’s circuit laws",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "kirchhoff-1845",
+    "title": "Ueber den Durchgang eines elektrischen Stromes durch eine Ebene",
+    "url": "https://archive.org/details/gesammelteabhan00unkngoog",
+    "usedFor": [
+     "the junction and loop laws; the bridge balance (AC):(BC) = (AD):(BD)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "kirchhoff-circuit-laws#1",
+    "field": "summary",
+    "text": "Current into a junction equals current out; voltages around any closed loop sum to zero."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#2",
+    "field": "summary",
+    "text": "Together they solve any circuit."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#3",
+    "field": "foundational.body",
+    "text": "Two simple rules let you work out any circuit."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#4",
+    "field": "foundational.body",
+    "text": "First: at a junction where wires meet, all the current flowing in must flow out — charge is not lost or created."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#5",
+    "field": "foundational.body",
+    "text": "Second: going round any closed loop, the voltage gains (from batteries) equal the voltage drops (across parts)."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#6",
+    "field": "foundational.body",
+    "text": "Like cars at a road junction: every car that arrives must leave by some road."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#7",
+    "field": "intermediate.body",
+    "text": "The junction rule (Kirchhoff’s current law) follows from conservation of charge."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#8",
+    "field": "intermediate.body",
+    "text": "The loop rule (Kirchhoff’s voltage law) follows from conservation of energy: a charge that goes round a loop returns to the same potential."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#9",
+    "field": "intermediate.body",
+    "text": "To analyse a circuit, label an unknown current in each branch with an assumed direction, write one junction equation per independent node and one loop equation per independent loop, and solve the simultaneous equations."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#10",
+    "field": "intermediate.body",
+    "text": "A negative answer just means the current flows opposite to the guess."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#11",
+    "field": "intermediate.steps",
+    "text": "Label branch currents and choose directions."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#12",
+    "field": "intermediate.steps",
+    "text": "Write junction equations: Σ I_in = Σ I_out."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#13",
+    "field": "intermediate.steps",
+    "text": "Write loop equations: Σ ΔV = 0, with sign rules for sources and resistors."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#14",
+    "field": "intermediate.steps",
+    "text": "Solve the linear system."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#15",
+    "field": "advanced.body",
+    "text": "Nodal analysis — writing the current law at every node in terms of node voltages — gives a linear system G·v = i (conductance matrix G) that circuit simulators solve directly."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#16",
+    "field": "advanced.body",
+    "text": "The laws assume lumped elements: they break down when the circuit is comparable in size to the wavelength of the signals, or when changing magnetic flux threads a loop (then the loop integral of E is not zero)."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#17",
+    "field": "equations.expr",
+    "text": "Junction (current) law: Σ I_in = Σ I_out"
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#18",
+    "field": "equations.validity",
+    "text": "Steady or slowly varying currents; no charge accumulates at the node."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#19",
+    "field": "equations.variable",
+    "text": "I = branch currents at one junction [A]"
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#20",
+    "field": "equations.expr",
+    "text": "Loop (voltage) law: Σ ΔV = 0 around any closed loop"
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#21",
+    "field": "equations.validity",
+    "text": "Lumped circuits; no significant changing magnetic flux through the loop."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#22",
+    "field": "equations.variable",
+    "text": "ΔV = potential change across each element in the loop [V]"
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#23",
+    "field": "misconceptions.claim",
+    "text": "Current gets used up as it passes through a bulb."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#24",
+    "field": "misconceptions.correction",
+    "text": "The same current leaves a bulb as enters it (junction rule); it is energy that is transferred, not charge."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#25",
+    "field": "history (cites kirchhoff-1845)",
+    "text": "Gustav Kirchhoff stated the junction and loop laws in 1845."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#26",
+    "field": "crossField.physics",
+    "text": "The physics page derives the two rules from conservation."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#27",
+    "field": "crossField.physics",
+    "text": "The junction rule holds because otherwise charge would build up at the junction; the loop rule holds because the electrostatic force is conservative, so no net work is done carrying a charge round a closed loop."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#28",
+    "field": "crossField.physics",
+    "text": "It then uses them to explain series and parallel circuits."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#29",
+    "field": "crossField.physics",
+    "text": "MIT’s 6.002 course shows how engineering inherits these laws: under the lumped matter discipline — no changing magnetic flux outside the elements and no net charge building up inside them — Maxwell’s equations reduce to the algebraic KVL and KCL."
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#30",
+    "field": "crossField.physics",
+    "text": "Engineers then organise the work with the node method: choose a ground node, take the other node voltages as unknowns, write KCL at every node except ground, and solve the resulting linear system."
+   }
+  ]
+ },
+ {
+  "slug": "series-parallel-resistors",
+  "title": "Series and parallel circuits",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (∂φ_B/∂t = 0 outside elements, ∂q/∂t = 0 inside) lets Maxwell’s equations simplify to algebraic KVL (Σv = 0 round a loop) and KCL (Σi = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V₀, current source I = I₀",
+     "combination rules: series resistances add; parallel conductances add, G = G₁ + G₂ + …, Gᵢ = 1/Rᵢ",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "series-parallel-resistors#1",
+    "field": "summary",
+    "text": "In series the current is shared and resistances add; in parallel the voltage is shared and conductances add."
+   },
+   {
+    "sid": "series-parallel-resistors#2",
+    "field": "foundational.body",
+    "text": "In a series circuit, parts are connected one after another with no branches, so the same current passes through each."
+   },
+   {
+    "sid": "series-parallel-resistors#3",
+    "field": "foundational.body",
+    "text": "A break anywhere opens the only path, and an open circuit carries no current."
+   },
+   {
+    "sid": "series-parallel-resistors#4",
+    "field": "foundational.body",
+    "text": "In a parallel circuit, each part is connected across the same two points, so each has the same voltage across it."
+   },
+   {
+    "sid": "series-parallel-resistors#5",
+    "field": "foundational.body",
+    "text": "Loads such as lamps and heaters are generally connected in parallel across the power supply."
+   },
+   {
+    "sid": "series-parallel-resistors#6",
+    "field": "intermediate.body",
+    "text": "Series: because charge is conserved, the current is the same in each resistor; the voltage drops add up to the supply voltage, and the equivalent resistance is the sum R₁ + R₂ + … If one resistance is much larger than the others, it sets most of the total."
+   },
+   {
+    "sid": "series-parallel-resistors#7",
+    "field": "intermediate.body",
+    "text": "Parallel: the voltage across each branch is the same, the supply current divides among the branches, and the equivalent resistance follows from 1/R = 1/R₁ + 1/R₂ + …."
+   },
+   {
+    "sid": "series-parallel-resistors#8",
+    "field": "intermediate.body",
+    "text": "Every branch adds a term, so an extra branch lowers the total."
+   },
+   {
+    "sid": "series-parallel-resistors#9",
+    "field": "intermediate.body",
+    "text": "If one branch has a much smaller resistance than the rest, almost all the current takes it — which is why a short circuit draws nearly all the current."
+   },
+   {
+    "sid": "series-parallel-resistors#10",
+    "field": "intermediate.body",
+    "text": "Circuit engineers often work with conductance G = 1/R."
+   },
+   {
+    "sid": "series-parallel-resistors#11",
+    "field": "intermediate.body",
+    "text": "In parallel, conductances simply add: G = G₁ + G₂ + …"
+   },
+   {
+    "sid": "series-parallel-resistors#12",
+    "field": "advanced.body",
+    "text": "Real networks are reduced step by step, replacing series and parallel groups by their equivalents."
+   },
+   {
+    "sid": "series-parallel-resistors#13",
+    "field": "advanced.body",
+    "text": "A network that is not made only of such groups, such as a bridge, is solved with Kirchhoff’s laws or the node method."
+   },
+   {
+    "sid": "series-parallel-resistors#14",
+    "field": "advanced.body",
+    "text": "Sources and meters have resistance of their own."
+   },
+   {
+    "sid": "series-parallel-resistors#15",
+    "field": "advanced.body",
+    "text": "A real battery has internal resistance, so its terminal voltage falls as it delivers current; an ideal ammeter would have zero resistance and an ideal voltmeter infinite resistance."
+   },
+   {
+    "sid": "series-parallel-resistors#16",
+    "field": "advanced.body",
+    "text": "When these resistances are not negligible, they must be included in the network."
+   },
+   {
+    "sid": "series-parallel-resistors#17",
+    "field": "equations.expr",
+    "text": "Series: R_s = R₁ + R₂ + … + R_N"
+   },
+   {
+    "sid": "series-parallel-resistors#18",
+    "field": "equations.variable",
+    "text": "R_s = equivalent series resistance [Ω]"
+   },
+   {
+    "sid": "series-parallel-resistors#19",
+    "field": "equations.variable",
+    "text": "Rᵢ = individual resistances [Ω]"
+   },
+   {
+    "sid": "series-parallel-resistors#20",
+    "field": "equations.expr",
+    "text": "Parallel: 1/R_p = 1/R₁ + 1/R₂ + … + 1/R_N"
+   },
+   {
+    "sid": "series-parallel-resistors#21",
+    "field": "equations.validity",
+    "text": "Ohmic resistors; ideal connecting wires."
+   },
+   {
+    "sid": "series-parallel-resistors#22",
+    "field": "equations.variable",
+    "text": "R_p = equivalent parallel resistance [Ω]"
+   },
+   {
+    "sid": "series-parallel-resistors#23",
+    "field": "equations.variable",
+    "text": "Rᵢ = individual resistances [Ω]"
+   },
+   {
+    "sid": "series-parallel-resistors#24",
+    "field": "misconceptions.claim",
+    "text": "Adding more resistors always increases total resistance."
+   },
+   {
+    "sid": "series-parallel-resistors#25",
+    "field": "misconceptions.correction",
+    "text": "Only in series."
+   },
+   {
+    "sid": "series-parallel-resistors#26",
+    "field": "misconceptions.correction",
+    "text": "In parallel, each extra branch gives current another path, so total resistance falls."
+   }
+  ]
+ },
+ {
+  "slug": "voltage-divider",
+  "title": "The voltage divider",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-voltage-divider",
+    "title": "Voltage Divider",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/voldiv.html",
+    "usedFor": [
+     "the two-resistor divider is often used to supply a voltage different from that of an available battery; output voltage depends on the load it drives",
+     "loaded output uses the parallel resistance of R₂ and the load R_L; a larger R₂ compared with R₁ gives a larger output; a load smaller than R₂ diminishes the output and requires a larger current and total power from the supply"
+    ]
+   },
+   {
+    "id": "mit-6002-l3-thevenin",
+    "title": "Lecture 3: Superposition, Thévenin and Norton",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+    "usedFor": [
+     "node equations of a linear network written as G·e = S (conductance matrix × node voltages = linear sum of sources)",
+     "example: source V through R₁ to a node with R₂ to ground and current I injected gives e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂); with I = 0, e_V = V·R₂/(R₁ + R₂)",
+     "Thévenin equivalent v = v_TH + R_TH·i: v_TH is the open-circuit voltage at the port, R_TH the resistance seen from the port with sources set to zero",
+     "summary slide: lumped matter discipline → lumped circuit abstraction, “Physics → EE”"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "voltage-divider#1",
+    "field": "summary",
+    "text": "Two resistors in series split a voltage in proportion to their resistances — the basis of sensors and level shifting."
+   },
+   {
+    "sid": "voltage-divider#2",
+    "field": "foundational.body",
+    "text": "Put two resistors one after the other across a battery and the battery’s voltage is shared between them."
+   },
+   {
+    "sid": "voltage-divider#3",
+    "field": "foundational.body",
+    "text": "The bigger resistor gets the bigger share."
+   },
+   {
+    "sid": "voltage-divider#4",
+    "field": "foundational.body",
+    "text": "Dividers are often used to get a voltage different from the one the available battery gives."
+   },
+   {
+    "sid": "voltage-divider#5",
+    "field": "intermediate.body",
+    "text": "The same current flows through both series resistors, I = V_in/(R₁ + R₂), so the output taken across R₂ is V_out = I·R₂ = V_in·R₂/(R₁ + R₂)."
+   },
+   {
+    "sid": "voltage-divider#6",
+    "field": "intermediate.body",
+    "text": "The ratio V_out/V_in is fixed by the two resistors alone."
+   },
+   {
+    "sid": "voltage-divider#7",
+    "field": "intermediate.body",
+    "text": "Making R₂ larger compared with R₁ gives a larger output voltage."
+   },
+   {
+    "sid": "voltage-divider#8",
+    "field": "advanced.body",
+    "text": "The formula assumes nothing draws current from the output."
+   },
+   {
+    "sid": "voltage-divider#9",
+    "field": "advanced.body",
+    "text": "A load R_L connected across R₂ is in parallel with it, so the output is set by R₂ and R_L in parallel."
+   },
+   {
+    "sid": "voltage-divider#10",
+    "field": "advanced.body",
+    "text": "A load smaller than R₂ pulls the output down and makes the supply deliver more current and power."
+   },
+   {
+    "sid": "voltage-divider#11",
+    "field": "advanced.body",
+    "text": "Circuit analysis makes this precise."
+   },
+   {
+    "sid": "voltage-divider#12",
+    "field": "advanced.body",
+    "text": "If a current I is fed into the output node, the node voltage is e = V·R₂/(R₁ + R₂) + I·R₁R₂/(R₁ + R₂)."
+   },
+   {
+    "sid": "voltage-divider#13",
+    "field": "advanced.body",
+    "text": "Seen from its output, the divider therefore behaves like a source of V·R₂/(R₁ + R₂) behind a resistance R₁R₂/(R₁ + R₂) — its Thévenin equivalent — and that internal resistance is why loading lowers the output."
+   },
+   {
+    "sid": "voltage-divider#14",
+    "field": "equations.expr",
+    "text": "Unloaded divider: V_out = V_in · R₂ / (R₁ + R₂)"
+   },
+   {
+    "sid": "voltage-divider#15",
+    "field": "equations.validity",
+    "text": "No current drawn at the output."
+   },
+   {
+    "sid": "voltage-divider#16",
+    "field": "equations.validity",
+    "text": "A load across R₂ is in parallel with it and lowers V_out."
+   },
+   {
+    "sid": "voltage-divider#17",
+    "field": "equations.variable",
+    "text": "V_in = voltage across the pair [V]"
+   },
+   {
+    "sid": "voltage-divider#18",
+    "field": "equations.variable",
+    "text": "V_out = voltage across R₂ [V]"
+   },
+   {
+    "sid": "voltage-divider#19",
+    "field": "equations.variable",
+    "text": "R₁, R₂ = the two series resistances [Ω]"
+   }
+  ]
+ },
+ {
+  "slug": "electrical-power-dissipation",
+  "title": "Electrical power and heating",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "eia-td-losses",
+    "title": "How much electricity is lost in transmission and distribution?",
+    "url": "https://www.eia.gov/tools/faqs/faq.php?id=105&t=3",
+    "usedFor": [
+     "T&D losses about 5 %"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electrical-power-dissipation#1",
+    "field": "summary",
+    "text": "Power delivered to a component is current times voltage; in a resistor it all becomes heat, rising with the square of current."
+   },
+   {
+    "sid": "electrical-power-dissipation#2",
+    "field": "foundational.body",
+    "text": "Power is how fast energy is transferred, measured in watts."
+   },
+   {
+    "sid": "electrical-power-dissipation#3",
+    "field": "foundational.body",
+    "text": "For an electrical device it equals voltage × current."
+   },
+   {
+    "sid": "electrical-power-dissipation#4",
+    "field": "foundational.body",
+    "text": "A kettle draws a large current to deliver a lot of power as heat."
+   },
+   {
+    "sid": "electrical-power-dissipation#5",
+    "field": "foundational.body",
+    "text": "Every wire and resistor turns some electrical energy into heat."
+   },
+   {
+    "sid": "electrical-power-dissipation#6",
+    "field": "foundational.body",
+    "text": "That is useful in a toaster, and wasteful in a power line."
+   },
+   {
+    "sid": "electrical-power-dissipation#7",
+    "field": "intermediate.body",
+    "text": "P = IV holds for any device."
+   },
+   {
+    "sid": "electrical-power-dissipation#8",
+    "field": "intermediate.body",
+    "text": "For a resistor, substituting Ohm’s law gives P = I²R = V²/R."
+   },
+   {
+    "sid": "electrical-power-dissipation#9",
+    "field": "intermediate.body",
+    "text": "Because heating grows with the square of current, doubling the current through the same resistance quadruples the heat."
+   },
+   {
+    "sid": "electrical-power-dissipation#10",
+    "field": "intermediate.body",
+    "text": "This is why electricity is transmitted at high voltage: for the same power, a higher voltage needs a lower current, and the I²R loss in the lines falls."
+   },
+   {
+    "sid": "electrical-power-dissipation#11",
+    "field": "advanced.body",
+    "text": "Components carry a power rating; exceeding it raises temperature until the part fails, so designs include a margin and heat-sinking."
+   },
+   {
+    "sid": "electrical-power-dissipation#12",
+    "field": "advanced.body",
+    "text": "For AC, the formulas use root-mean-square values, and with reactive loads the average power is I_rms·V_rms·cos φ."
+   },
+   {
+    "sid": "electrical-power-dissipation#13",
+    "field": "equations.expr",
+    "text": "Electric power: P = I·V"
+   },
+   {
+    "sid": "electrical-power-dissipation#14",
+    "field": "equations.variable",
+    "text": "P = power [W]"
+   },
+   {
+    "sid": "electrical-power-dissipation#15",
+    "field": "equations.variable",
+    "text": "I = current [A]"
+   },
+   {
+    "sid": "electrical-power-dissipation#16",
+    "field": "equations.variable",
+    "text": "V = voltage across the device [V]"
+   },
+   {
+    "sid": "electrical-power-dissipation#17",
+    "field": "equations.expr",
+    "text": "Power in a resistor: P = I²·R = V²/R"
+   },
+   {
+    "sid": "electrical-power-dissipation#18",
+    "field": "equations.validity",
+    "text": "Ohmic resistors (DC, or AC with rms values and purely resistive loads)."
+   },
+   {
+    "sid": "electrical-power-dissipation#19",
+    "field": "equations.variable",
+    "text": "R = resistance [Ω]"
+   },
+   {
+    "sid": "electrical-power-dissipation#20",
+    "field": "misconceptions.claim",
+    "text": "A higher-resistance bulb always glows brighter."
+   },
+   {
+    "sid": "electrical-power-dissipation#21",
+    "field": "misconceptions.correction",
+    "text": "It depends on the circuit."
+   },
+   {
+    "sid": "electrical-power-dissipation#22",
+    "field": "misconceptions.correction",
+    "text": "In parallel at fixed voltage, P = V²/R, so the lower-resistance bulb is brighter; in series, P = I²R favours the higher resistance."
+   }
+  ]
+ },
+ {
+  "slug": "rc-time-constant",
+  "title": "Capacitor charging and the RC time constant",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "§7.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "§7.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage ε − Ir; source power equals the power dissipated (energy conservation)",
+     "§7.3: by current conservation the same current flows through series resistors, R_eq = ΣRᵢ, dominated by a much larger resistor; parallel 1/R_eq = Σ1/Rᵢ, dominated by a much smaller resistor, which carries almost all the current",
+     "§7.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule ΣΔV = 0 with sign conventions; voltage divider V_out = V_in·R₂/(R₁ + R₂)",
+     "§7.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "§7.6: RC charging q(t) = Q(1 − e^(−t/RC)), Q = Cε, current falls because charge already present makes it harder to add more; I(t) = (ε/R)e^(−t/RC); τ = RC in seconds; after one τ the current falls by e⁻¹ = 0.368 and V_C reaches (1 − e⁻¹) = 0.632 of its final value; discharging q(t) = Qe^(−t/RC)",
+     "§7.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "mit-6002-l12-rc",
+    "title": "Lecture 12: Capacitors and First-Order Systems",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/84f4b553fc6a1ddd7007465041c4e213_6002_l12.pdf",
+    "usedFor": [
+     "motivation: the gate–source capacitance of a MOSFET makes the output of a chain of gates rise and fall gradually, causing delay",
+     "ideal linear capacitor q = Cv, i = C·dv/dt, energy ½Cv²; a capacitor is an energy-storage, hence memory, device (“history matters”)",
+     "node method on a Thévenin source v_I, R and C gives RC·dv_C/dt + v_C = v_I; RC has units of time and is called the time constant τ",
+     "solution by particular + homogeneous parts: v_C = V_I + (V₀ − V_I)e^(−t/RC); i_C = −((V₀ − V_I)/R)e^(−t/RC)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "rc-time-constant#1",
+    "field": "summary",
+    "text": "A capacitor charged through a resistor fills quickly at first, then slowly; the time scale is τ = RC."
+   },
+   {
+    "sid": "rc-time-constant#2",
+    "field": "foundational.body",
+    "text": "A capacitor stores electric charge."
+   },
+   {
+    "sid": "rc-time-constant#3",
+    "field": "foundational.body",
+    "text": "Connected to a battery through a resistor, it charges quickly at first and then more and more slowly as it nears full."
+   },
+   {
+    "sid": "rc-time-constant#4",
+    "field": "foundational.body",
+    "text": "The charge already on the capacitor makes it harder to add more, so the charging current keeps falling and drops to zero once the capacitor is full."
+   },
+   {
+    "sid": "rc-time-constant#5",
+    "field": "intermediate.body",
+    "text": "As the capacitor charges, the voltage across it (q/C) rises and less of the supply voltage is left across the resistor, so the current — and the rate of charging — falls."
+   },
+   {
+    "sid": "rc-time-constant#6",
+    "field": "intermediate.body",
+    "text": "The charge approaches its final value Q = C·V exponentially."
+   },
+   {
+    "sid": "rc-time-constant#7",
+    "field": "intermediate.body",
+    "text": "The time constant τ = RC sets the pace and is measured in seconds."
+   },
+   {
+    "sid": "rc-time-constant#8",
+    "field": "intermediate.body",
+    "text": "After one τ the capacitor voltage has reached 1 − e⁻¹ ≈ 0.632 of its final value; in each τ the charging current falls by a factor e⁻¹ ≈ 0.368, and so does the voltage of a discharging capacitor."
+   },
+   {
+    "sid": "rc-time-constant#9",
+    "field": "intermediate.body",
+    "text": "Larger R or larger C means slower charging."
+   },
+   {
+    "sid": "rc-time-constant#10",
+    "field": "advanced.body",
+    "text": "In circuit analysis the capacitor is an ideal lumped element with q = C·v and i = C·dv/dt."
+   },
+   {
+    "sid": "rc-time-constant#11",
+    "field": "advanced.body",
+    "text": "It stores energy ½C·v², so its voltage carries a memory of what happened before."
+   },
+   {
+    "sid": "rc-time-constant#12",
+    "field": "advanced.body",
+    "text": "Applying the node method to a source v_I driving R and C in series gives RC·dv_C/dt + v_C = v_I."
+   },
+   {
+    "sid": "rc-time-constant#13",
+    "field": "advanced.body",
+    "text": "For a step input V_I and a starting voltage V₀, the solution is v_C = V_I + (V₀ − V_I)·e^(−t/RC), which covers both charging and discharging."
+   },
+   {
+    "sid": "rc-time-constant#14",
+    "field": "advanced.body",
+    "text": "This is why digital circuits have delays: the gate of a MOSFET behaves as a capacitor, so a logic signal driven through a resistance rises and falls along these exponentials instead of switching instantly."
+   },
+   {
+    "sid": "rc-time-constant#15",
+    "field": "equations.expr",
+    "text": "Charging: q(t) = Q·(1 − e^(−t/τ)),  τ = R·C"
+   },
+   {
+    "sid": "rc-time-constant#16",
+    "field": "equations.validity",
+    "text": "Ideal capacitor and resistor, constant supply voltage."
+   },
+   {
+    "sid": "rc-time-constant#17",
+    "field": "equations.variable",
+    "text": "q(t) = charge on the capacitor at time t [C]"
+   },
+   {
+    "sid": "rc-time-constant#18",
+    "field": "equations.variable",
+    "text": "Q = final charge, C·V [C]"
+   },
+   {
+    "sid": "rc-time-constant#19",
+    "field": "equations.variable",
+    "text": "t = time since the switch closed [s]"
+   },
+   {
+    "sid": "rc-time-constant#20",
+    "field": "equations.variable",
+    "text": "τ = time constant [s]"
+   },
+   {
+    "sid": "rc-time-constant#21",
+    "field": "equations.variable",
+    "text": "R = series resistance [Ω]"
+   },
+   {
+    "sid": "rc-time-constant#22",
+    "field": "equations.variable",
+    "text": "C = capacitance [F]"
+   },
+   {
+    "sid": "rc-time-constant#23",
+    "field": "equations.expr",
+    "text": "Discharging: q(t) = Q·e^(−t/τ)"
+   },
+   {
+    "sid": "rc-time-constant#24",
+    "field": "equations.variable",
+    "text": "Q = initial charge [C]"
+   },
+   {
+    "sid": "rc-time-constant#25",
+    "field": "misconceptions.claim",
+    "text": "A capacitor is fully charged after one time constant."
+   },
+   {
+    "sid": "rc-time-constant#26",
+    "field": "misconceptions.correction",
+    "text": "After one τ it is about 63 % charged; in principle it approaches full charge only asymptotically."
+   },
+   {
+    "sid": "rc-time-constant#27",
+    "field": "crossField.physics",
+    "text": "The physics page starts from what a capacitor is — charge stored on two plates, so much charge per volt — and derives the exponential charging and discharging from Kirchhoff’s loop rule."
+   },
+   {
+    "sid": "rc-time-constant#28",
+    "field": "crossField.physics",
+    "text": "Its interest is the exponential itself: τ = RC has units of seconds, and each τ shrinks the discharge by the same factor e⁻¹ ≈ 0.368."
+   },
+   {
+    "sid": "rc-time-constant#29",
+    "field": "crossField.physics",
+    "text": "This page uses the same first-order equation, RC·dv/dt + v = v_I, as a working tool."
+   },
+   {
+    "sid": "rc-time-constant#30",
+    "field": "crossField.physics",
+    "text": "Engineers usually reach it with the node method, solve it once in the general form v_C = V_I + (V₀ − V_I)·e^(−t/RC), and read τ as the delay a circuit introduces — for example, why a logic gate cannot switch instantly when its input behaves like a capacitor."
+   }
+  ]
+ },
+ {
+  "slug": "bernoulli-and-continuity",
+  "title": "Flow in pipes: continuity and Bernoulli’s equation",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "nasa-grc-bernoulli",
+    "title": "Beginners Guide to Aeronautics — Bernoulli’s Equation",
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoullis-equation/",
+    "usedFor": [
+     "p_t = p_s + ρV²/2 and its restrictions: steady, incompressible, inviscid, no heat added, along one streamline, negligible height change"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "bernoulli-and-continuity#1",
+    "field": "summary",
+    "text": "Fluid speeds up where a pipe narrows, and where it flows faster its pressure is lower — under stated ideal conditions."
+   },
+   {
+    "sid": "bernoulli-and-continuity#2",
+    "field": "foundational.body",
+    "text": "Put your thumb over the end of a garden hose and the water shoots out faster: the same amount of water must get through a smaller opening each second."
+   },
+   {
+    "sid": "bernoulli-and-continuity#3",
+    "field": "foundational.body",
+    "text": "Bernoulli’s idea adds that, in smooth flow, where a fluid moves faster its pressure is lower."
+   },
+   {
+    "sid": "bernoulli-and-continuity#4",
+    "field": "foundational.body",
+    "text": "Engineers use this to measure flow speed and to design nozzles and carburettors."
+   },
+   {
+    "sid": "bernoulli-and-continuity#5",
+    "field": "intermediate.body",
+    "text": "Continuity: for a fluid that cannot be compressed, the volume flow rate Q = A·v is the same everywhere along a pipe, so A₁v₁ = A₂v₂ — halve the area and the speed doubles."
+   },
+   {
+    "sid": "bernoulli-and-continuity#6",
+    "field": "intermediate.body",
+    "text": "Bernoulli: along a streamline, p + ½ρv² + ρgh stays constant."
+   },
+   {
+    "sid": "bernoulli-and-continuity#7",
+    "field": "intermediate.body",
+    "text": "At constant height, a rise in speed means a fall in pressure."
+   },
+   {
+    "sid": "bernoulli-and-continuity#8",
+    "field": "intermediate.body",
+    "text": "A Venturi meter uses the pressure drop in a narrow throat to measure flow rate."
+   },
+   {
+    "sid": "bernoulli-and-continuity#9",
+    "field": "advanced.body",
+    "text": "Bernoulli’s equation is an energy balance per unit volume and holds only under restrictive assumptions: steady flow, incompressible fluid (flow speed well below the speed of sound for gases), no viscous losses, no heat or work added, and along one streamline."
+   },
+   {
+    "sid": "bernoulli-and-continuity#10",
+    "field": "advanced.body",
+    "text": "Real pipes lose pressure to friction; engineers add head-loss terms (and pumps add head)."
+   },
+   {
+    "sid": "bernoulli-and-continuity#11",
+    "field": "advanced.body",
+    "text": "In terms of measurement, a Pitot tube reads total pressure p_t = p_s + ½ρV², so the difference from static pressure gives the speed."
+   },
+   {
+    "sid": "bernoulli-and-continuity#12",
+    "field": "analogy.text",
+    "text": "Traffic on a motorway speeds up where lanes merge so the same number of cars per minute gets through."
+   },
+   {
+    "sid": "bernoulli-and-continuity#13",
+    "field": "analogy.limits",
+    "text": "Cars do not exert pressure on each other the way fluid parcels do, and real traffic often jams instead — the analogy only illustrates continuity, not Bernoulli’s pressure–speed link."
+   },
+   {
+    "sid": "bernoulli-and-continuity#14",
+    "field": "equations.expr",
+    "text": "Continuity (incompressible): A₁·v₁ = A₂·v₂"
+   },
+   {
+    "sid": "bernoulli-and-continuity#15",
+    "field": "equations.validity",
+    "text": "Constant-density fluid; apply with caution to gases that are compressed or expanded."
+   },
+   {
+    "sid": "bernoulli-and-continuity#16",
+    "field": "equations.variable",
+    "text": "A = pipe cross-sectional area [m²]"
+   },
+   {
+    "sid": "bernoulli-and-continuity#17",
+    "field": "equations.variable",
+    "text": "v = average flow speed [m/s]"
+   },
+   {
+    "sid": "bernoulli-and-continuity#18",
+    "field": "equations.expr",
+    "text": "Bernoulli’s equation: p + ½ρv² + ρgh = constant"
+   },
+   {
+    "sid": "bernoulli-and-continuity#19",
+    "field": "equations.validity",
+    "text": "Steady, incompressible, inviscid flow along a streamline with no heat or work added."
+   },
+   {
+    "sid": "bernoulli-and-continuity#20",
+    "field": "equations.variable",
+    "text": "p = static pressure [Pa]"
+   },
+   {
+    "sid": "bernoulli-and-continuity#21",
+    "field": "equations.variable",
+    "text": "ρ = fluid density [kg/m³]"
+   },
+   {
+    "sid": "bernoulli-and-continuity#22",
+    "field": "equations.variable",
+    "text": "v = flow speed [m/s]"
+   },
+   {
+    "sid": "bernoulli-and-continuity#23",
+    "field": "equations.variable",
+    "text": "g = gravitational acceleration [m/s²]"
+   },
+   {
+    "sid": "bernoulli-and-continuity#24",
+    "field": "equations.variable",
+    "text": "h = height above a reference level [m]"
+   },
+   {
+    "sid": "bernoulli-and-continuity#25",
+    "field": "misconceptions.claim",
+    "text": "Bernoulli’s equation holds everywhere in any flow."
+   },
+   {
+    "sid": "bernoulli-and-continuity#26",
+    "field": "misconceptions.correction",
+    "text": "It holds along a streamline in steady, incompressible, frictionless flow; viscous, turbulent or compressible flows need corrections."
+   },
+   {
+    "sid": "bernoulli-and-continuity#27",
+    "field": "misconceptions.claim",
+    "text": "Fast-moving fluid always has low pressure, so it pulls things in."
+   },
+   {
+    "sid": "bernoulli-and-continuity#28",
+    "field": "misconceptions.correction",
+    "text": "Pressure is lower relative to slower parts of the same streamline; a jet of air blown into still room air is not at lower pressure than the room."
+   }
+  ]
+ },
+ {
+  "slug": "buoyancy-flotation",
+  "title": "Buoyancy and flotation",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "archimedes-heath",
+    "title": "The Works of Archimedes",
+    "url": "https://archive.org/details/worksofarchimede00arch",
+    "usedFor": [
+     "the law of the lever"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "buoyancy-flotation#1",
+    "field": "summary",
+    "text": "A fluid pushes up on an immersed object with a force equal to the weight of fluid it displaces; average density decides float or sink."
+   },
+   {
+    "sid": "buoyancy-flotation#2",
+    "field": "foundational.body",
+    "text": "Water pushes up on anything placed in it."
+   },
+   {
+    "sid": "buoyancy-flotation#3",
+    "field": "foundational.body",
+    "text": "That upward push, called buoyancy, equals the weight of the water the object moves out of the way."
+   },
+   {
+    "sid": "buoyancy-flotation#4",
+    "field": "foundational.body",
+    "text": "A steel ship floats because its hollow hull displaces a lot of water, so its average density (steel plus the air inside) is less than water’s."
+   },
+   {
+    "sid": "buoyancy-flotation#5",
+    "field": "foundational.body",
+    "text": "A solid steel bar of the same weight sinks."
+   },
+   {
+    "sid": "buoyancy-flotation#6",
+    "field": "intermediate.body",
+    "text": "Pressure increases with depth, so the fluid pushes harder on the bottom of an object than on its top; the net upward force is the buoyant force."
+   },
+   {
+    "sid": "buoyancy-flotation#7",
+    "field": "intermediate.body",
+    "text": "Archimedes’ principle: F_B equals the weight of displaced fluid, ρ_fluid·V_displaced·g."
+   },
+   {
+    "sid": "buoyancy-flotation#8",
+    "field": "intermediate.body",
+    "text": "An object floats if its average density is less than the fluid’s."
+   },
+   {
+    "sid": "buoyancy-flotation#9",
+    "field": "intermediate.body",
+    "text": "A floating object sinks until it displaces its own weight; the fraction submerged equals its density divided by the fluid’s density."
+   },
+   {
+    "sid": "buoyancy-flotation#10",
+    "field": "advanced.body",
+    "text": "Naval architects must also ensure stability: the centre of buoyancy (centroid of the displaced volume) shifts as the hull tilts, and the ship rights itself when the resulting torque opposes the tilt."
+   },
+   {
+    "sid": "buoyancy-flotation#11",
+    "field": "advanced.body",
+    "text": "Submarines and fish change average density with ballast tanks or swim bladders; hot-air balloons apply the same principle in air."
+   },
+   {
+    "sid": "buoyancy-flotation#12",
+    "field": "advanced.body",
+    "text": "Density of an irregular object can be measured by weighing it in air and submerged: the apparent loss of weight equals the buoyant force."
+   },
+   {
+    "sid": "buoyancy-flotation#13",
+    "field": "equations.expr",
+    "text": "Archimedes’ principle: F_B = ρ_f · V_d · g"
+   },
+   {
+    "sid": "buoyancy-flotation#14",
+    "field": "equations.validity",
+    "text": "Fluid at rest in uniform gravity."
+   },
+   {
+    "sid": "buoyancy-flotation#15",
+    "field": "equations.variable",
+    "text": "F_B = buoyant force [N]"
+   },
+   {
+    "sid": "buoyancy-flotation#16",
+    "field": "equations.variable",
+    "text": "ρ_f = fluid density [kg/m³]"
+   },
+   {
+    "sid": "buoyancy-flotation#17",
+    "field": "equations.variable",
+    "text": "V_d = volume of fluid displaced [m³]"
+   },
+   {
+    "sid": "buoyancy-flotation#18",
+    "field": "equations.variable",
+    "text": "g = gravitational acceleration [m/s²]"
+   },
+   {
+    "sid": "buoyancy-flotation#19",
+    "field": "equations.expr",
+    "text": "Fraction submerged (floating): V_sub / V = ρ_obj / ρ_f"
+   },
+   {
+    "sid": "buoyancy-flotation#20",
+    "field": "equations.validity",
+    "text": "Floating objects only (ρ_obj < ρ_f)."
+   },
+   {
+    "sid": "buoyancy-flotation#21",
+    "field": "equations.variable",
+    "text": "V_sub / V = fraction of the object’s volume below the surface"
+   },
+   {
+    "sid": "buoyancy-flotation#22",
+    "field": "equations.variable",
+    "text": "ρ_obj = average density of the object [kg/m³]"
+   },
+   {
+    "sid": "buoyancy-flotation#23",
+    "field": "misconceptions.claim",
+    "text": "Heavy things sink and light things float."
+   },
+   {
+    "sid": "buoyancy-flotation#24",
+    "field": "misconceptions.correction",
+    "text": "Average density, not weight, decides it: a large ship floats and a small pebble sinks."
+   },
+   {
+    "sid": "buoyancy-flotation#25",
+    "field": "misconceptions.claim",
+    "text": "Buoyancy depends on how deep the object is."
+   },
+   {
+    "sid": "buoyancy-flotation#26",
+    "field": "misconceptions.correction",
+    "text": "For a fully submerged object in an incompressible fluid, the buoyant force does not change with depth; it depends on displaced volume."
+   }
+  ]
+ },
+ {
+  "slug": "heat-engine-efficiency",
+  "title": "Heat engines and the Carnot limit",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "carnot-1824",
+    "title": "Réflexions sur la puissance motrice du feu",
+    "url": "https://archive.org/details/bub_gb_QX9iIWF3yOMC",
+    "usedFor": [
+     "the motive power of heat fixed only by the temperatures (p. 38)"
+    ]
+   },
+   {
+    "id": "rankine-1859",
+    "title": "A Manual of the Steam Engine and Other Prime Movers",
+    "url": "https://archive.org/details/amanualsteameng01rankgoog",
+    "usedFor": [
+     "efficiency (τ₁ − τ₂)/τ₁, eq. (2), p. 343"
+    ]
+   },
+   {
+    "id": "nasa-grc-otto",
+    "title": "Beginner’s Guide to Aeronautics — the Otto cycle",
+    "url": "https://www.grc.nasa.gov/www/k-12/airplane/otto.html",
+    "usedFor": [
+     "compression ratio r; T₃/T₂ = r^(γ−1); real cycles do less work"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "heat-engine-efficiency#1",
+    "field": "summary",
+    "text": "A heat engine turns part of the heat flowing from hot to cold into work; no engine can beat the Carnot efficiency 1 − T_c/T_h."
+   },
+   {
+    "sid": "heat-engine-efficiency#2",
+    "field": "foundational.body",
+    "text": "A heat engine — a car engine, a steam turbine, a jet engine — uses heat flowing from something hot to something cold to do useful work."
+   },
+   {
+    "sid": "heat-engine-efficiency#3",
+    "field": "foundational.body",
+    "text": "Some heat must always be thrown away to the cold side, which is why car engines need radiators."
+   },
+   {
+    "sid": "heat-engine-efficiency#4",
+    "field": "foundational.body",
+    "text": "The hotter the hot side compared with the cold side, the larger the share of heat that can become work."
+   },
+   {
+    "sid": "heat-engine-efficiency#5",
+    "field": "intermediate.body",
+    "text": "Efficiency is the work out divided by the heat taken in from the hot reservoir, e = W/Q_h."
+   },
+   {
+    "sid": "heat-engine-efficiency#6",
+    "field": "intermediate.body",
+    "text": "Sadi Carnot (1824) showed that the best possible efficiency depends only on the two temperatures."
+   },
+   {
+    "sid": "heat-engine-efficiency#7",
+    "field": "intermediate.body",
+    "text": "A petrol engine follows (roughly) the Otto cycle: intake, compression, combustion at nearly constant volume, power stroke, exhaust."
+   },
+   {
+    "sid": "heat-engine-efficiency#8",
+    "field": "intermediate.body",
+    "text": "The real engine’s pressure–volume loop has a similar shape to the ideal one, but encloses less area, so it does less work."
+   },
+   {
+    "sid": "heat-engine-efficiency#9",
+    "field": "intermediate.steps",
+    "text": "Take in heat Q_h from the hot source."
+   },
+   {
+    "sid": "heat-engine-efficiency#10",
+    "field": "intermediate.steps",
+    "text": "Convert part of it to work W."
+   },
+   {
+    "sid": "heat-engine-efficiency#11",
+    "field": "intermediate.steps",
+    "text": "Reject the rest, Q_c = Q_h − W, to the cold sink."
+   },
+   {
+    "sid": "heat-engine-efficiency#12",
+    "field": "intermediate.steps",
+    "text": "Return to the starting state and repeat."
+   },
+   {
+    "sid": "heat-engine-efficiency#13",
+    "field": "advanced.body",
+    "text": "Carnot’s principle: no engine working between two reservoirs at fixed temperatures can be more efficient than a reversible engine, whose efficiency is 1 − T_c/T_h with temperatures in kelvin."
+   },
+   {
+    "sid": "heat-engine-efficiency#14",
+    "field": "advanced.body",
+    "text": "It follows from the second law of thermodynamics."
+   },
+   {
+    "sid": "heat-engine-efficiency#15",
+    "field": "advanced.body",
+    "text": "Real engines fall short because of friction, finite-rate heat transfer, and combustion and exhaust losses."
+   },
+   {
+    "sid": "heat-engine-efficiency#16",
+    "field": "advanced.body",
+    "text": "Efficiency is measured as shaft (brake) power divided by the fuel’s rate of heat release."
+   },
+   {
+    "sid": "heat-engine-efficiency#17",
+    "field": "equations.expr",
+    "text": "Thermal efficiency: e = W / Q_h"
+   },
+   {
+    "sid": "heat-engine-efficiency#18",
+    "field": "equations.variable",
+    "text": "e = efficiency (dimensionless)"
+   },
+   {
+    "sid": "heat-engine-efficiency#19",
+    "field": "equations.variable",
+    "text": "W = net work per cycle [J]"
+   },
+   {
+    "sid": "heat-engine-efficiency#20",
+    "field": "equations.variable",
+    "text": "Q_h = heat taken from the hot reservoir per cycle [J]"
+   },
+   {
+    "sid": "heat-engine-efficiency#21",
+    "field": "equations.expr",
+    "text": "Carnot efficiency: e_C = 1 − T_c / T_h"
+   },
+   {
+    "sid": "heat-engine-efficiency#22",
+    "field": "equations.validity",
+    "text": "Upper limit for any engine between two fixed temperatures; reached only by a reversible engine."
+   },
+   {
+    "sid": "heat-engine-efficiency#23",
+    "field": "equations.variable",
+    "text": "T_c = absolute temperature of the cold reservoir [K]"
+   },
+   {
+    "sid": "heat-engine-efficiency#24",
+    "field": "equations.variable",
+    "text": "T_h = absolute temperature of the hot reservoir [K]"
+   },
+   {
+    "sid": "heat-engine-efficiency#25",
+    "field": "misconceptions.claim",
+    "text": "A perfect engine with no friction would be 100 % efficient."
+   },
+   {
+    "sid": "heat-engine-efficiency#26",
+    "field": "misconceptions.correction",
+    "text": "Even a frictionless reversible engine must reject heat; its efficiency is capped at 1 − T_c/T_h."
+   },
+   {
+    "sid": "heat-engine-efficiency#27",
+    "field": "misconceptions.claim",
+    "text": "The Carnot formula works with temperatures in °C."
+   },
+   {
+    "sid": "heat-engine-efficiency#28",
+    "field": "misconceptions.correction",
+    "text": "It requires absolute temperatures in kelvin."
+   },
+   {
+    "sid": "heat-engine-efficiency#29",
+    "field": "history (cites carnot-1824)",
+    "text": "Carnot argued in 1824 that the motive power of heat is fixed only by the temperatures of the bodies between which it is transferred."
+   },
+   {
+    "sid": "heat-engine-efficiency#30",
+    "field": "history (cites rankine-1859)",
+    "text": "Rankine wrote the efficiency as (τ₁ − τ₂)/τ₁ in his 1859 steam-engine manual."
+   }
+  ]
+ },
+ {
+  "slug": "logic-gates",
+  "title": "Logic gates",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "shannon-1938",
+    "title": "A Symbolic Analysis of Relay and Switching Circuits",
+    "url": "https://archive.org/details/per_transactions-american-institute-of-electrical_1938_57",
+    "usedFor": [
+     "the analogy between switching circuits and Boolean logic; his hindrance convention and its dual (Table I and footnote, p. 714)"
+    ]
+   },
+   {
+    "id": "boole-1854",
+    "title": "An Investigation of the Laws of Thought",
+    "url": "https://archive.org/details/aninvestigation00boolgoog",
+    "usedFor": [
+     "the law x² = x, eq. (2), p. 31"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "logic-gates#1",
+    "field": "summary",
+    "text": "Small circuits that compute AND, OR, NOT and their combinations on 1/0 signals — the building blocks of every computer."
+   },
+   {
+    "sid": "logic-gates#2",
+    "field": "foundational.body",
+    "text": "A logic gate is a tiny electronic circuit that takes on/off signals (1 or 0) and produces an on/off answer."
+   },
+   {
+    "sid": "logic-gates#3",
+    "field": "foundational.body",
+    "text": "An AND gate outputs 1 only if both inputs are 1; an OR gate outputs 1 if either is; a NOT gate flips its input."
+   },
+   {
+    "sid": "logic-gates#4",
+    "field": "foundational.body",
+    "text": "Example: a car’s seat-belt warning — “ignition on AND belt NOT fastened” — is a two-gate circuit."
+   },
+   {
+    "sid": "logic-gates#5",
+    "field": "intermediate.body",
+    "text": "Each gate is described by a truth table listing its output for every input combination."
+   },
+   {
+    "sid": "logic-gates#6",
+    "field": "intermediate.body",
+    "text": "Common gates: AND, OR, NOT, NAND (NOT-AND), NOR (NOT-OR), XOR (1 when inputs differ) and XNOR."
+   },
+   {
+    "sid": "logic-gates#7",
+    "field": "intermediate.body",
+    "text": "Gates combine into larger circuits: an XOR and an AND make a half adder that adds two bits; chains of adders add whole binary numbers."
+   },
+   {
+    "sid": "logic-gates#8",
+    "field": "intermediate.body",
+    "text": "NAND on its own can build every other gate."
+   },
+   {
+    "sid": "logic-gates#9",
+    "field": "advanced.body",
+    "text": "In hardware a gate is a few transistors acting as switches."
+   },
+   {
+    "sid": "logic-gates#10",
+    "field": "advanced.body",
+    "text": "Real gates take a finite time to switch (propagation delay), which limits clock speed, and they recognise a range of voltages as 0 or 1, giving noise margins."
+   },
+   {
+    "sid": "logic-gates#11",
+    "field": "advanced.body",
+    "text": "Circuit designers minimise gate count with Boolean identities and Karnaugh maps, and verify timing across the slowest path."
+   },
+   {
+    "sid": "logic-gates#12",
+    "field": "analogy.text",
+    "text": "Two light switches wired in series to one bulb make an AND gate; wired in parallel, an OR gate."
+   },
+   {
+    "sid": "logic-gates#13",
+    "field": "analogy.limits",
+    "text": "Mechanical switches are operated by hand; electronic gates are switched by other gates’ outputs, billions of times a second, and their output is regenerated to a clean level."
+   },
+   {
+    "sid": "logic-gates#14",
+    "field": "equations.expr",
+    "text": "Half adder: S = A ⊕ B;  C = A·B"
+   },
+   {
+    "sid": "logic-gates#15",
+    "field": "equations.variable",
+    "text": "A, B = input bits"
+   },
+   {
+    "sid": "logic-gates#16",
+    "field": "equations.variable",
+    "text": "S = sum bit (XOR)"
+   },
+   {
+    "sid": "logic-gates#17",
+    "field": "equations.variable",
+    "text": "C = carry bit (AND)"
+   },
+   {
+    "sid": "logic-gates#18",
+    "field": "misconceptions.claim",
+    "text": "XOR and OR are the same."
+   },
+   {
+    "sid": "logic-gates#19",
+    "field": "misconceptions.correction",
+    "text": "OR gives 1 when both inputs are 1; XOR gives 0 in that case."
+   },
+   {
+    "sid": "logic-gates#20",
+    "field": "history (cites shannon-1938)",
+    "text": "Shannon (1938) showed that relay switching circuits can be analysed with Boolean algebra."
+   }
+  ]
+ },
+ {
+  "slug": "semiconductor-doping",
+  "title": "Semiconductors and doping",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "tudelft-ocw-solar",
+    "title": "Solar Energy — 12.1 Crystalline silicon",
+    "url": "https://ocw.tudelft.nl/courses/solar-energy/",
+    "usedFor": [
+     "silicon’s band gap 1.12 eV, 1107 nm, indirect"
+    ]
+   },
+   {
+    "id": "shockley-1949",
+    "title": "The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors",
+    "url": "https://archive.org/details/bstj28-3-435",
+    "usedFor": [
+     "n- and p-type silicon and germanium, the rectifying p-n junction; the junction current, eq. (4.13), p. 460"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "semiconductor-doping#1",
+    "field": "summary",
+    "text": "Semiconductors like silicon conduct a little; adding tiny amounts of impurity (doping) controls whether electrons or holes carry current."
+   },
+   {
+    "sid": "semiconductor-doping#2",
+    "field": "foundational.body",
+    "text": "A semiconductor is a material, such as silicon, that conducts electricity better than an insulator but much worse than a metal."
+   },
+   {
+    "sid": "semiconductor-doping#3",
+    "field": "foundational.body",
+    "text": "Crucially, its conductivity can be changed on purpose."
+   },
+   {
+    "sid": "semiconductor-doping#4",
+    "field": "foundational.body",
+    "text": "Doping means adding a tiny trace of another element."
+   },
+   {
+    "sid": "semiconductor-doping#5",
+    "field": "foundational.body",
+    "text": "Some impurities add spare electrons that can move (n-type); others leave gaps, called holes, that behave like moving positive charges (p-type)."
+   },
+   {
+    "sid": "semiconductor-doping#6",
+    "field": "foundational.body",
+    "text": "Every computer chip is built from such regions."
+   },
+   {
+    "sid": "semiconductor-doping#7",
+    "field": "intermediate.body",
+    "text": "In a semiconductor the valence band is full and the conduction band is empty, separated by a fairly small energy gap — for silicon 1.12 eV — so heat or light can lift some electrons across."
+   },
+   {
+    "sid": "semiconductor-doping#8",
+    "field": "intermediate.body",
+    "text": "Silicon has four valence electrons."
+   },
+   {
+    "sid": "semiconductor-doping#9",
+    "field": "intermediate.body",
+    "text": "Adding an impurity with one more (arsenic) gives a donor: its extra electron becomes a carrier, making n-type material."
+   },
+   {
+    "sid": "semiconductor-doping#10",
+    "field": "intermediate.body",
+    "text": "Adding one with one fewer (aluminium) gives an acceptor: it leaves a hole, making p-type material where holes are the main carriers."
+   },
+   {
+    "sid": "semiconductor-doping#11",
+    "field": "advanced.body",
+    "text": "Donor levels lie just below the conduction band and acceptor levels just above the valence band, close enough that room-temperature thermal energy ionises them."
+   },
+   {
+    "sid": "semiconductor-doping#12",
+    "field": "advanced.body",
+    "text": "Carrier density, and hence conductivity, is set by the dopant concentration rather than by temperature over a useful range."
+   },
+   {
+    "sid": "semiconductor-doping#13",
+    "field": "advanced.body",
+    "text": "Doping is measured with Hall-effect and resistivity measurements."
+   },
+   {
+    "sid": "semiconductor-doping#14",
+    "field": "misconceptions.claim",
+    "text": "Holes are positively charged particles."
+   },
+   {
+    "sid": "semiconductor-doping#15",
+    "field": "misconceptions.correction",
+    "text": "A hole is a missing electron in the valence band; it moves as nearby electrons shift into it, and behaves like a positive carrier."
+   },
+   {
+    "sid": "semiconductor-doping#16",
+    "field": "misconceptions.claim",
+    "text": "n-type material is negatively charged."
+   },
+   {
+    "sid": "semiconductor-doping#17",
+    "field": "misconceptions.correction",
+    "text": "Doped material is electrically neutral overall; each free electron is balanced by a positive donor ion."
+   }
+  ]
+ },
+ {
+  "slug": "pn-junction-diode",
+  "title": "The p-n junction diode",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "shockley-1949",
+    "title": "The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors",
+    "url": "https://archive.org/details/bstj28-3-435",
+    "usedFor": [
+     "n- and p-type silicon and germanium, the rectifying p-n junction; the junction current, eq. (4.13), p. 460"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "pn-junction-diode#1",
+    "field": "summary",
+    "text": "Where p-type meets n-type silicon a barrier forms that lets current flow easily one way and almost not at all the other."
+   },
+   {
+    "sid": "pn-junction-diode#2",
+    "field": "foundational.body",
+    "text": "A diode is an electrical one-way valve."
+   },
+   {
+    "sid": "pn-junction-diode#3",
+    "field": "foundational.body",
+    "text": "It lets current pass in one direction and blocks it in the other."
+   },
+   {
+    "sid": "pn-junction-diode#4",
+    "field": "foundational.body",
+    "text": "It is made by joining p-type and n-type semiconductor."
+   },
+   {
+    "sid": "pn-junction-diode#5",
+    "field": "foundational.body",
+    "text": "Phone chargers use diodes to turn the back-and-forth (AC) mains current into one-way (DC) current."
+   },
+   {
+    "sid": "pn-junction-diode#6",
+    "field": "intermediate.body",
+    "text": "At the junction, electrons from the n-side diffuse across and fill holes on the p-side, leaving a thin depletion layer with fixed charges on each side."
+   },
+   {
+    "sid": "pn-junction-diode#7",
+    "field": "intermediate.body",
+    "text": "Its electric field stops further diffusion."
+   },
+   {
+    "sid": "pn-junction-diode#8",
+    "field": "intermediate.body",
+    "text": "Forward bias (positive terminal to the p-side) narrows the layer and current flows easily."
+   },
+   {
+    "sid": "pn-junction-diode#9",
+    "field": "intermediate.body",
+    "text": "Reverse bias (positive to the n-side) widens it and only a tiny current flows — until breakdown, when it rises sharply."
+   },
+   {
+    "sid": "pn-junction-diode#10",
+    "field": "advanced.body",
+    "text": "The ideal-diode (Shockley) equation describes the current: it rises exponentially with forward voltage and saturates at −I₀ in reverse."
+   },
+   {
+    "sid": "pn-junction-diode#11",
+    "field": "advanced.body",
+    "text": "The diode is nonohmic, so it is characterised by its I–V curve rather than a resistance."
+   },
+   {
+    "sid": "pn-junction-diode#12",
+    "field": "advanced.body",
+    "text": "Real diodes add series resistance, recombination current and breakdown, which the ideal equation omits."
+   },
+   {
+    "sid": "pn-junction-diode#13",
+    "field": "equations.expr",
+    "text": "Ideal diode equation: I = I₀·(e^(eV/k_BT) − 1)"
+   },
+   {
+    "sid": "pn-junction-diode#14",
+    "field": "equations.validity",
+    "text": "Ideal junction; excludes series resistance, high injection and reverse breakdown."
+   },
+   {
+    "sid": "pn-junction-diode#15",
+    "field": "equations.variable",
+    "text": "I = net current [A]"
+   },
+   {
+    "sid": "pn-junction-diode#16",
+    "field": "equations.variable",
+    "text": "I₀ = saturation current [A]"
+   },
+   {
+    "sid": "pn-junction-diode#17",
+    "field": "equations.variable",
+    "text": "e = elementary charge [C]"
+   },
+   {
+    "sid": "pn-junction-diode#18",
+    "field": "equations.variable",
+    "text": "V = bias voltage (positive = forward) [V]"
+   },
+   {
+    "sid": "pn-junction-diode#19",
+    "field": "equations.variable",
+    "text": "k_B = Boltzmann constant [J/K]"
+   },
+   {
+    "sid": "pn-junction-diode#20",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]"
+   },
+   {
+    "sid": "pn-junction-diode#21",
+    "field": "misconceptions.claim",
+    "text": "A diode has zero current in reverse."
+   },
+   {
+    "sid": "pn-junction-diode#22",
+    "field": "misconceptions.correction",
+    "text": "A small reverse saturation current flows, and large reverse voltages cause breakdown."
+   },
+   {
+    "sid": "pn-junction-diode#23",
+    "field": "history (cites shockley-1949)",
+    "text": "Shockley published the theory of the p-n junction and its current equation in 1949."
+   }
+  ]
+ },
+ {
+  "slug": "transistor-switch",
+  "title": "The transistor as amplifier and switch",
+  "discipline": "engineering",
+  "file": "src/shared/knowledge/concepts/engineering.ts",
+  "sources": [
+   {
+    "id": "shockley-1949",
+    "title": "The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors",
+    "url": "https://archive.org/details/bstj28-3-435",
+    "usedFor": [
+     "n- and p-type silicon and germanium, the rectifying p-n junction; the junction current, eq. (4.13), p. 460"
+    ]
+   },
+   {
+    "id": "kilby-us3138743",
+    "title": "Miniaturized Electronic Circuits (US 3,138,743)",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3138743",
+    "usedFor": [
+     "“all components of the electronic circuit are completely integrated into the body of semiconductor material” (col. 2)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "transistor-switch#1",
+    "field": "summary",
+    "text": "A small current or voltage at one terminal controls a much larger current — enough to amplify signals or switch logic on and off."
+   },
+   {
+    "sid": "transistor-switch#2",
+    "field": "foundational.body",
+    "text": "A transistor is an electrically controlled valve."
+   },
+   {
+    "sid": "transistor-switch#3",
+    "field": "foundational.body",
+    "text": "A small signal at its control terminal turns a much larger current on, off, or anywhere in between."
+   },
+   {
+    "sid": "transistor-switch#4",
+    "field": "foundational.body",
+    "text": "Used partly open, it amplifies — a microphone’s tiny signal drives a loudspeaker."
+   },
+   {
+    "sid": "transistor-switch#5",
+    "field": "foundational.body",
+    "text": "Used fully on or off, it is a switch, and billions of these switches make up a computer chip."
+   },
+   {
+    "sid": "transistor-switch#6",
+    "field": "intermediate.body",
+    "text": "A junction transistor has three regions: emitter, a thin base, and collector."
+   },
+   {
+    "sid": "transistor-switch#7",
+    "field": "intermediate.body",
+    "text": "A small base current I_B controls a larger collector current I_C ≈ β·I_B, where β is the current gain."
+   },
+   {
+    "sid": "transistor-switch#8",
+    "field": "intermediate.body",
+    "text": "In digital circuits the transistor is driven hard on or fully off, acting as an on-off switch."
+   },
+   {
+    "sid": "transistor-switch#9",
+    "field": "intermediate.body",
+    "text": "Logic gates are made from a few such switches."
+   },
+   {
+    "sid": "transistor-switch#10",
+    "field": "advanced.body",
+    "text": "β varies between devices and with temperature, so amplifier designs use feedback to make gain depend on resistor ratios instead."
+   },
+   {
+    "sid": "transistor-switch#11",
+    "field": "advanced.body",
+    "text": "Most modern digital chips use field-effect transistors (MOSFETs), controlled by gate voltage rather than base current; the integrated circuit puts all components into one piece of semiconductor."
+   },
+   {
+    "sid": "transistor-switch#12",
+    "field": "equations.expr",
+    "text": "Current gain: I_C = β·I_B"
+   },
+   {
+    "sid": "transistor-switch#13",
+    "field": "equations.validity",
+    "text": "Bipolar transistor in its active (amplifying) region; not when saturated or cut off."
+   },
+   {
+    "sid": "transistor-switch#14",
+    "field": "equations.variable",
+    "text": "I_C = collector current [A]"
+   },
+   {
+    "sid": "transistor-switch#15",
+    "field": "equations.variable",
+    "text": "I_B = base current [A]"
+   },
+   {
+    "sid": "transistor-switch#16",
+    "field": "equations.variable",
+    "text": "β = current gain (dimensionless)"
+   },
+   {
+    "sid": "transistor-switch#17",
+    "field": "misconceptions.claim",
+    "text": "A transistor creates energy when it amplifies."
+   },
+   {
+    "sid": "transistor-switch#18",
+    "field": "misconceptions.correction",
+    "text": "The extra power comes from the power supply; the transistor only controls how much flows."
+   },
+   {
+    "sid": "transistor-switch#19",
+    "field": "history (cites kilby-us3138743)",
+    "text": "Kilby’s patent described a circuit with all components integrated into the body of semiconductor material."
+   }
+  ]
+ }
+]

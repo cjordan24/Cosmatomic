@@ -1,0 +1,2822 @@
+{
+ "group": "G3-biology-a",
+ "pages": [
+  {
+   "url": "https://archive.org/details/londonedinburghp10maga",
+   "status": "failed",
+   "note": "Internet Archive landing page only; no readable text of the work"
+  },
+  {
+   "url": "https://archive.org/details/sim_biochemische-zeitschrift-beitraege-zur-chemischen_1913_49",
+   "status": "failed",
+   "note": "Internet Archive landing page only; no readable text of the work"
+  },
+  {
+   "url": "https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1",
+   "status": "failed",
+   "note": "Internet Archive landing page only; no readable text of the work"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.02%3A_Cell_Membranes",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.03%3A_The_Nucleus",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.04%3A_Ribosomes",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.05%3A_Endoplasmic_Reticulum",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.23%3A_Diffusion_Active_Transport_and_Membrane_Channels",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.04%3A_Glycolysis",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.05%3A_Cellular_Respiration",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.06%3A_ATP_Synthase",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.07%3A_Photosynthesis_-_Pathway_of_Carbon_Fixation",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.08%3A_Photosynthesis_-_The_Role_of_Light",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/07%3A_Cell_Division/7.02%3A_The_Cell_Cycle",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/12%3A_Cancer/12.04%3A_Tumor_Suppressor_Genes",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/14%3A_Embryonic_Development_and_its_Regulation/14.07%3A_Stem_Cells",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.11%3A_Endosymbiosis",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://nigms.nih.gov/biobeat/2021/12/science-snippet-the-marvels-of-membranes",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://nigms.nih.gov/education/glossary",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://press.asimov.com/articles/cell-size",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://stemcells.nih.gov/info/basics/stc-basics",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Cell-Membrane",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Crossing-Over",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Double-Helix",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Meiosis",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://www.genome.gov/genetics-glossary/Mitosis",
+   "status": "read",
+   "note": "read"
+  },
+  {
+   "url": "https://www.macmillanlearning.com/college/us/product/Biochemistry/p/1319114679",
+   "status": "read",
+   "note": "Publisher product page; contains no scientific content"
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "cell-types-prokaryote-eukaryote#1",
+   "v": "DROP",
+   "why": "No cited page says all life is made of cells"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#2",
+   "v": "DROP",
+   "why": "Pages never define prokaryote/eukaryote"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#3",
+   "v": "FIX",
+   "new": "A cell is enclosed by a plasma membrane and filled with gel-like cytoplasm; ribosomes are where proteins are built.",
+   "src": "seer-cell-structure",
+   "quote": "The cytoplasm is the gel-like fluid inside the cell.",
+   "why": "Smallest-unit-alive, DNA and ribosome claims not on SEER; reduced to supported parts"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#4",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#5",
+   "v": "DROP",
+   "why": "Neither page defines prokaryotes or eukaryotes or says it"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#6",
+   "v": "DROP",
+   "why": "Neither page defines prokaryotes or eukaryotes or says it"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#7",
+   "v": "DROP",
+   "why": "No page lists four shared parts; SEER lists membrane, nucleus, cytoplasm"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#8",
+   "v": "DROP",
+   "why": "Neither page defines prokaryotes or eukaryotes or says it (nucleoid, cell wall, etc.)"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#9",
+   "v": "DROP",
+   "why": "Linear chromosomes and eukaryote definition not on pages"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#10",
+   "v": "DROP",
+   "why": "No size comparison on pages"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#11",
+   "v": "FIX",
+   "new": "Materials inside a cell must reach the cell membrane for exchange, and diffusion within the cytoplasm works only over short distances.",
+   "src": "seer-cell-structure",
+   "quote": "All materials within a cell must have access to the cell membrane (the cell's boundary) for the needed exchange.",
+   "why": "Demand-scales-with-volume not on page; kept membrane-access and short-distance diffusion"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#12",
+   "v": "DROP",
+   "why": "Compartmentalisation vs diffusion in eukaryotes not on pages"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#13",
+   "v": "DROP",
+   "why": "Three-domain view and archaeal lipids not on pages"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#14",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#15",
+   "v": "DROP",
+   "why": "Claims about prokaryote internal organisation are unsupported"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#16",
+   "v": "DROP",
+   "why": "Example organisms not on pages"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#17",
+   "v": "FRAMING",
+   "why": "states the misconception being corrected"
+  },
+  {
+   "sid": "cell-types-prokaryote-eukaryote#18",
+   "v": "DROP",
+   "why": "Not on pages"
+  },
+  {
+   "sid": "eukaryotic-organelles#1",
+   "v": "SUPPORTED",
+   "src": "nigms-biobeat-organelles-2021",
+   "quote": "helps them mature and become functional, then packs them up and sends them to their final destinations"
+  },
+  {
+   "sid": "eukaryotic-organelles#2",
+   "v": "FIX",
+   "new": "An organelle (“little organ”) is a specialized structure inside a cell with a defined function, the way a kitchen, office and post room each do one job in a building.",
+   "src": "nigms-glossary",
+   "quote": "A specialized structure that has a defined function in the cell.",
+   "why": "Page says specialised structure with defined function, not compartment"
+  },
+  {
+   "sid": "eukaryotic-organelles#3",
+   "v": "SUPPORTED",
+   "src": "nigms-biobeat-organelles-2021",
+   "quote": "It contains the equivalent of the cell's genetic material, or DNA."
+  },
+  {
+   "sid": "eukaryotic-organelles#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-ribosomes",
+   "quote": "Ribosomes are the protein-synthesizing machines of the cell."
+  },
+  {
+   "sid": "eukaryotic-organelles#5",
+   "v": "SUPPORTED",
+   "src": "nigms-biobeat-organelles-2021",
+   "quote": "mitochondria convert energy from your food into ATP"
+  },
+  {
+   "sid": "eukaryotic-organelles#6",
+   "v": "SUPPORTED",
+   "src": "nigms-biobeat-organelles-2021",
+   "quote": "helps them mature and become functional, then packs them up and sends them to their final destinations"
+  },
+  {
+   "sid": "eukaryotic-organelles#7",
+   "v": "SUPPORTED",
+   "src": "nigms-glossary",
+   "quote": "Lysosomes also break apart waste and transport the waste to the outside of the cell."
+  },
+  {
+   "sid": "eukaryotic-organelles#8",
+   "v": "DROP",
+   "why": "Chloroplasts, cell wall, central vacuole not on any cited page"
+  },
+  {
+   "sid": "eukaryotic-organelles#9",
+   "v": "SUPPORTED",
+   "src": "nhgri-glossary",
+   "quote": "The nucleolus is a spherical structure found in the cell’s nucleus whose primary function is to produce and assemble the cell’s ribosomes."
+  },
+  {
+   "sid": "eukaryotic-organelles#10",
+   "v": "FIX",
+   "new": "Rough ER (studded with ribosomes) makes proteins destined for secretion or for the membranes of the cell and other organelles; the Golgi helps them mature, packs them up and sends them to their final destinations.",
+   "src": "kimball-bio-endoplasmic-reticulum",
+   "quote": "The cytosolic surface of the RER is studded with ribosomes engaged in protein synthesis.",
+   "why": "Golgi sorting into vesicles not on pages; reworded to what pages say"
+  },
+  {
+   "sid": "eukaryotic-organelles#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endoplasmic-reticulum",
+   "quote": "A major function of the SER is the synthesis of lipids from which various cell membranes are made"
+  },
+  {
+   "sid": "eukaryotic-organelles#12",
+   "v": "DROP",
+   "why": "Peroxisomes not on cited pages"
+  },
+  {
+   "sid": "eukaryotic-organelles#13",
+   "v": "FIX",
+   "new": "Lysosomes use powerful enzymes and acids to chip molecules into their component parts, which the cell mostly recycles.",
+   "src": "nigms-biobeat-organelles-2021",
+   "quote": "Lysosomes use powerful enzymes and acids to precisely chip molecules into their component parts",
+   "why": "Worn-out organelles and macromolecules not stated"
+  },
+  {
+   "sid": "eukaryotic-organelles#14",
+   "v": "FIX",
+   "new": "Mitochondria are the organelles where ATP, the main energy source in the body, is made.",
+   "src": "nigms-biobeat-organelles-2021",
+   "quote": "The main energy source in your body is a small molecule called adenosine triphosphate (ATP), and it’s made in organelles called mitochondria.",
+   "why": "Cristae and aerobic respiration share not on pages"
+  },
+  {
+   "sid": "eukaryotic-organelles#15",
+   "v": "DROP",
+   "why": "Plant organelles and absence of centrosomes/lysosomes not on pages"
+  },
+  {
+   "sid": "eukaryotic-organelles#16",
+   "v": "FIX",
+   "new": "Passage of molecules in and out of the nucleus is controlled by nuclear pore complexes.",
+   "src": "kimball-bio-nucleus",
+   "quote": "nuclear pore complexes (NPCs) that control the passage of molecules in and out of the nucleus",
+   "why": "General claim about all compartments not on pages; narrowed to the nucleus"
+  },
+  {
+   "sid": "eukaryotic-organelles#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-nucleus",
+   "quote": "The nucleus is enveloped by a pair of membranes enclosing a lumen that is continuous with that of the endoplasmic reticulum."
+  },
+  {
+   "sid": "eukaryotic-organelles#18",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-nucleus",
+   "quote": "The nuclear envelope is perforated by thousands of nuclear pore complexes (NPCs)"
+  },
+  {
+   "sid": "eukaryotic-organelles#19",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-nucleus",
+   "quote": "Transport through the nuclear pore complexes is active; that is, it requires energy"
+  },
+  {
+   "sid": "eukaryotic-organelles#20",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-ribosomes",
+   "quote": "ribosomes that synthesize proteins for use within the cytosol (e.g., enzymes of glycolysis) are suspended in the cytosol"
+  },
+  {
+   "sid": "eukaryotic-organelles#21",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-ribosomes",
+   "quote": "As the polypeptide is synthesized, it is extruded into the interior (lumen) of the endoplasmic reticulum."
+  },
+  {
+   "sid": "eukaryotic-organelles#22",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endoplasmic-reticulum",
+   "quote": "subject to extensive glycosylation (primarily N-linked)"
+  },
+  {
+   "sid": "eukaryotic-organelles#23",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endoplasmic-reticulum",
+   "quote": "The SER differs from the RER in lacking attached ribosomes"
+  },
+  {
+   "sid": "eukaryotic-organelles#24",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-ribosomes",
+   "quote": "Ribosomes are roughly spherical with a diameter of ~20 nm, they can be seen only with the electron microscope."
+  },
+  {
+   "sid": "eukaryotic-organelles#25",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-ribosomes",
+   "quote": "S values are the sedimentation coefficient: a measure of the rate at which the particles are spun down in the ultracentrifuge."
+  },
+  {
+   "sid": "eukaryotic-organelles#26",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-ribosomes",
+   "quote": "S values are not additive."
+  },
+  {
+   "sid": "eukaryotic-organelles#27",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-nucleus",
+   "quote": "You can see why the arrangement of nucleosomes has been likened to \"beads on a string\"."
+  },
+  {
+   "sid": "eukaryotic-organelles#28",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "eukaryotic-organelles#29",
+   "v": "DROP",
+   "why": "Dynamic exchange, changing number/shape and no manager not on pages"
+  },
+  {
+   "sid": "eukaryotic-organelles#30",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "eukaryotic-organelles#31",
+   "v": "DROP",
+   "why": "Plant chloroplast/mitochondria roles not on pages"
+  },
+  {
+   "sid": "cell-size-surface-volume#1",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "One major limitation on a cell’s size is surface area-to-volume ratio."
+  },
+  {
+   "sid": "cell-size-surface-volume#2",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "The cell’s membrane funnels nutrients into the cell and secretes waste."
+  },
+  {
+   "sid": "cell-size-surface-volume#3",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "In other words, a cell’s volume grows much more swiftly than its surface area."
+  },
+  {
+   "sid": "cell-size-surface-volume#4",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "the same protein would take around four minutes to move one millimeter and more than six hours to move one centimeter"
+  },
+  {
+   "sid": "cell-size-surface-volume#5",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "Two physical constraints help explain why cells are so tiny"
+  },
+  {
+   "sid": "cell-size-surface-volume#6",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "volume of a spherical cell is proportional to the cube of its radius, whereas its surface area is proportional to the square of its radius."
+  },
+  {
+   "sid": "cell-size-surface-volume#7",
+   "v": "FIX",
+   "new": "Elongated or donut-shaped cells have a higher surface-to-volume ratio than a roughly spherical cell.",
+   "src": "mccarty-2025-cell-size",
+   "quote": "Elongated or donut-shaped cells have a higher surface area-to-volume ratio.",
+   "why": "Dropped 'of the same volume'; page does not say volume is equal"
+  },
+  {
+   "sid": "cell-size-surface-volume#8",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "A typical protein takes just 0.01 seconds to traverse a bacterium’s diameter (about 1 micrometer)"
+  },
+  {
+   "sid": "cell-size-surface-volume#9",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "cell-size-surface-volume#10",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "they increase their surface area without compromising their compact volume"
+  },
+  {
+   "sid": "cell-size-surface-volume#11",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "by modularizing specific functions into organelles, they bring molecules closer together to help get the job done"
+  },
+  {
+   "sid": "cell-size-surface-volume#12",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "filling between 65-80 percent of its internal volume with an empty vacuole"
+  },
+  {
+   "sid": "cell-size-surface-volume#13",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "cell-size-surface-volume#14",
+   "v": "FIX",
+   "new": "Cell sizes are not fixed, even within a single species, and cells use internal compartments, so the limit is soft, not a fixed maximum size.",
+   "src": "mccarty-2025-cell-size",
+   "quote": "Cell sizes are not fixed, however, even within a single species.",
+   "why": "Page says sizes vary; shape change not stated"
+  },
+  {
+   "sid": "cell-size-surface-volume#15",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "Their small size (just 8 micrometers across)"
+  },
+  {
+   "sid": "cell-size-surface-volume#16",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "a giant bacterium called Thiomargarita magnifica can exceed one centimeter in diameter"
+  },
+  {
+   "sid": "cell-size-surface-volume#17",
+   "v": "FIX",
+   "new": "Sphere: surface area A is proportional to r² and volume V to r³, so A/V is proportional to 1/r",
+   "src": "mccarty-2025-cell-size",
+   "quote": "volume of a spherical cell is proportional to the cube of its radius, whereas its surface area is proportional to the square of its radius.",
+   "why": "Page gives proportionalities only, not the exact formulas"
+  },
+  {
+   "sid": "cell-size-surface-volume#18",
+   "v": "FIX",
+   "new": "Holds only for roughly spherical cells; elongated or donut-shaped cells have a higher surface area-to-volume ratio.",
+   "src": "mccarty-2025-cell-size",
+   "quote": "This relationship only holds for roughly spherical cells.",
+   "why": "'Exact for a sphere' not on page; reworded"
+  },
+  {
+   "sid": "cell-size-surface-volume#19",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "volume of a spherical cell is proportional to the cube of its radius, whereas its surface area is proportional to the square of its radius."
+  },
+  {
+   "sid": "cell-size-surface-volume#20",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "volume of a spherical cell is proportional to the cube of its radius, whereas its surface area is proportional to the square of its radius."
+  },
+  {
+   "sid": "cell-size-surface-volume#21",
+   "v": "SUPPORTED",
+   "src": "mccarty-2025-cell-size",
+   "quote": "volume of a spherical cell is proportional to the cube of its radius, whereas its surface area is proportional to the square of its radius."
+  },
+  {
+   "sid": "endosymbiotic-theory#1",
+   "v": "FIX",
+   "new": "Mitochondria and chloroplasts are thought to descend from bacteria that came to live inside ancestral host cells.",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "evolved from an aerobic bacterium (probably related to the rickettsias) living within an archaeal host cell",
+   "why": "'Engulfed and kept alive' not stated for the primary events"
+  },
+  {
+   "sid": "endosymbiotic-theory#2",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "Both mitochondria and chloroplasts have their own genome, and it resembles that of bacteria not that of the nuclear genome."
+  },
+  {
+   "sid": "endosymbiotic-theory#3",
+   "v": "FIX",
+   "new": "The endosymbiosis theory says mitochondria evolved from an aerobic bacterium living within a host cell, and chloroplasts from a cyanobacterium living within a host cell that already had mitochondria.",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "The endosymbiosis theory postulates that the mitochondria of eukaryotes evolved from an aerobic bacterium",
+   "why": "'Became permanent parts' and 'long ago' are not stated"
+  },
+  {
+   "sid": "endosymbiotic-theory#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "chloroplasts of red algae, green algae, and plants evolved from an endosymbiotic cyanobacterium living within a mitochondria-containing eukaryotic host cell"
+  },
+  {
+   "sid": "endosymbiotic-theory#5",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "Both mitochondria and chloroplasts can arise only from preexisting mitochondria and chloroplasts."
+  },
+  {
+   "sid": "endosymbiotic-theory#6",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "A number of antibiotics (e.g., streptomycin) that act by blocking protein synthesis in bacteria also block protein synthesis within mitochondria and chloroplasts."
+  },
+  {
+   "sid": "endosymbiotic-theory#7",
+   "v": "FIX",
+   "new": "Nuclear genes encode some of the proteins that mitochondria and chloroplasts are made of.",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "nuclear genes encode only some of the proteins of which they are made.",
+   "why": "'Many genes have moved' (a history) not stated"
+  },
+  {
+   "sid": "endosymbiotic-theory#8",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "These encode 2 ribosomal RNA (rRNA), molecules, 22 transfer RNA (tRNA) molecules, and 13 polypeptides."
+  },
+  {
+   "sid": "endosymbiotic-theory#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "the chloroplasts of some algae have not been derived by engulfing cyanobacteria in a primary endosymbiosis"
+  },
+  {
+   "sid": "endosymbiotic-theory#10",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-endosymbiosis",
+   "quote": "its nucleomorph - only a vestige of its original nucleus"
+  },
+  {
+   "sid": "endosymbiotic-theory#11",
+   "v": "DROP",
+   "why": "Open research question about order of events is not on the cited pages"
+  },
+  {
+   "sid": "cell-membrane-structure#1",
+   "v": "FIX",
+   "new": "The cell membrane is a semi-fluid double layer of phospholipids, with proteins and cholesterol, and sugar chains (glycans) attached to some lipids and proteins.",
+   "src": "nigms-biobeat-membranes-2021",
+   "quote": "Membranes are semi-fluid barriers composed mainly of lipids and proteins.",
+   "why": "'Fluid mosaic' name not on pages; reworded to what they say"
+  },
+  {
+   "sid": "cell-membrane-structure#2",
+   "v": "SUPPORTED",
+   "src": "nigms-biobeat-membranes-2021",
+   "quote": "this alignment makes a bilayer barrier that is two lipid molecules deep"
+  },
+  {
+   "sid": "cell-membrane-structure#3",
+   "v": "FIX",
+   "new": "Each molecule, a phospholipid, has a head that likes water and a tail that avoids it, so in water they line up with their tails facing one another and their heads pointing outward, like soap forming a bubble.",
+   "src": "nigms-biobeat-membranes-2021",
+   "quote": "they line up so that their tails face one another and their heads point outward",
+   "why": "Pages do not say 'two tails'"
+  },
+  {
+   "sid": "cell-membrane-structure#4",
+   "v": "FIX",
+   "new": "Proteins in this oily sheet act as channels and pumps that move ions and other molecules, and some carry sugar chains that help with cell communication.",
+   "src": "nigms-biobeat-membranes-2021",
+   "quote": "these transmembrane proteins are tasked with an important role of pumping ions into or out of the cell",
+   "why": "'Gates' and 'name tags' loosely stated; reworded"
+  },
+  {
+   "sid": "cell-membrane-structure#5",
+   "v": "FIX",
+   "new": "The membrane is semi-fluid: some proteins float about freely, while others are tethered in place.",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "For others, however, their mobility is limited",
+   "why": "Dance-floor image dropped; semi-fluid and protein mobility from pages"
+  },
+  {
+   "sid": "cell-membrane-structure#6",
+   "v": "FIX",
+   "new": "Membranes are semi-fluid barriers made mainly of lipids and proteins; cholesterol helps regulate stiffness, and attached carbohydrate chains (glycans) take part in communication.",
+   "src": "nigms-biobeat-membranes-2021",
+   "quote": "Membranes are semi-fluid barriers composed mainly of lipids and proteins.",
+   "why": "'Fluid mosaic model' not named on pages"
+  },
+  {
+   "sid": "cell-membrane-structure#7",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "its phospholipids accommodate this by forming a phospholipid bilayer with the hydrophobic tails facing each other."
+  },
+  {
+   "sid": "cell-membrane-structure#8",
+   "v": "FIX",
+   "new": "Transmembrane proteins cross the lipid bilayer; peripheral proteins are more loosely attached, usually noncovalently to protruding parts of integral membrane proteins.",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "They are usually attached noncovalently to the protruding portions of integral membrane proteins",
+   "why": "'Sit within' and 'surfaces' not stated"
+  },
+  {
+   "sid": "cell-membrane-structure#9",
+   "v": "FIX",
+   "new": "Cholesterol is a lipid often present in membranes that helps regulate their stiffness.",
+   "src": "nigms-biobeat-membranes-2021",
+   "quote": "Cholesterol is another lipid often present in membranes that helps regulate their stiffness.",
+   "why": "Temperature buffering not stated"
+  },
+  {
+   "sid": "cell-membrane-structure#10",
+   "v": "FIX",
+   "new": "Some lipids and many membrane proteins have attached glycans, carbohydrate chains that stick out from the cell surface and play a role in protection and communication.",
+   "src": "nigms-biobeat-membranes-2021",
+   "quote": "carbohydrate molecules that stick out from the cell’s surface and play a role in protection and communication",
+   "why": "'Glycocalyx' and 'form a coat' not stated"
+  },
+  {
+   "sid": "cell-membrane-structure#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "The lipids in the plasma membrane are chiefly phospholipids like phosphatidyl ethanolamine."
+  },
+  {
+   "sid": "cell-membrane-structure#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "All G-protein-coupled receptors (e.g., receptors of peptide hormones, and odors) each span the plasma membrane 7 times."
+  },
+  {
+   "sid": "cell-membrane-structure#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "usually arranged in an alpha helix so that the polar -C=O and -NH groups at the peptide bonds can interact with each other"
+  },
+  {
+   "sid": "cell-membrane-structure#14",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "those that project into the aqueous surroundings of the cell are usually glycoproteins"
+  },
+  {
+   "sid": "cell-membrane-structure#15",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "They are usually attached noncovalently to the protruding portions of integral membrane proteins"
+  },
+  {
+   "sid": "cell-membrane-structure#16",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "Membrane proteins are often restricted in their movements."
+  },
+  {
+   "sid": "cell-membrane-structure#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-membranes",
+   "quote": "Integral membrane proteins cannot pass through the tight junctions found between some kinds of cells (e.g., epithelial cells)."
+  },
+  {
+   "sid": "cell-membrane-structure#18",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "The lipid bilayer is permeable to water molecules and a few other small, uncharged, molecules like oxygen (O2) and carbon dioxide (CO2)."
+  },
+  {
+   "sid": "cell-membrane-structure#19",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "A very fine pipette (with an opening of about 0.5 µm) is pressed against the plasma membrane"
+  },
+  {
+   "sid": "cell-membrane-structure#20",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cell-membrane-structure#21",
+   "v": "FIX",
+   "new": "It is a semi-fluid layer; plants and microbes such as bacteria and algae have a cell wall outside the membrane that is much tougher than the membrane.",
+   "src": "nhgri-gg-cell-membrane",
+   "quote": "they have a cell wall outside of them, and that cell wall is much tougher and is structurally more sound than a plasma membrane is",
+   "why": "Page says the wall is tougher, not that the membrane is non-rigid or that it is separate rigid"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#1",
+   "v": "DROP",
+   "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#2",
+   "v": "DROP",
+   "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#3",
+   "v": "DROP",
+   "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#4",
+   "v": "DROP",
+   "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#5",
+   "v": "DROP",
+   "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#8",
+   "v": "DROP",
+   "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#9",
+   "v": "DROP",
+   "why": "Cited SEER page does not mention concentration-gradient diffusion, osmosis or tonicity"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#6",
+   "v": "FIX",
+   "new": "The cell membrane controls the passage of materials into and out of the cell.",
+   "src": "seer-cell-structure",
+   "quote": "It maintains the integrity of a cell and controls passage of materials into and out of the cell.",
+   "why": "'Selectively permeable' not on SEER; reworded"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#7",
+   "v": "FIX",
+   "new": "Proteins in the cell membrane form channels for the passage of materials and act as carrier molecules.",
+   "src": "seer-cell-structure",
+   "quote": "Proteins in the cell membrane provide structural support, form channels for passage of materials, act as receptor sites, function as carrier molecules",
+   "why": "Nonpolar/ion split, gating, aquaporins, saturation not on page"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#10",
+   "v": "NO-PAGE",
+   "src": "fick-1855",
+   "why": "Archive.org pages are landing pages with no readable text of Fick or van 't Hoff"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#11",
+   "v": "DROP",
+   "why": "Idealisation caveats not on any readable cited page"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#12",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#13",
+   "v": "DROP",
+   "why": "Claims about molecules and equilibrium not on readable pages"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#14",
+   "v": "NO-PAGE",
+   "src": "fick-1855",
+   "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#15",
+   "v": "NO-PAGE",
+   "src": "fick-1855",
+   "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#16",
+   "v": "NO-PAGE",
+   "src": "fick-1855",
+   "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#17",
+   "v": "NO-PAGE",
+   "src": "fick-1855",
+   "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#18",
+   "v": "NO-PAGE",
+   "src": "fick-1855",
+   "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#19",
+   "v": "NO-PAGE",
+   "src": "fick-1855",
+   "why": "Fick 1855 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#20",
+   "v": "NO-PAGE",
+   "src": "van-t-hoff-1887",
+   "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#21",
+   "v": "NO-PAGE",
+   "src": "van-t-hoff-1887",
+   "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#22",
+   "v": "NO-PAGE",
+   "src": "van-t-hoff-1887",
+   "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#23",
+   "v": "NO-PAGE",
+   "src": "van-t-hoff-1887",
+   "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#24",
+   "v": "NO-PAGE",
+   "src": "van-t-hoff-1887",
+   "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#25",
+   "v": "NO-PAGE",
+   "src": "van-t-hoff-1887",
+   "why": "van 't Hoff 1887 on archive.org not readable as text (landing page only)"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#26",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#27",
+   "v": "DROP",
+   "why": "Dynamic equilibrium not on readable pages"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#28",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "membrane-diffusion-osmosis#29",
+   "v": "DROP",
+   "why": "Osmosis not described on readable pages"
+  },
+  {
+   "sid": "active-transport#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "Active transport is the pumping of molecules or ions through a membrane against their concentration gradient."
+  },
+  {
+   "sid": "active-transport#2",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "active-transport#3",
+   "v": "FIX",
+   "new": "That costs energy, so cells use transporter proteins that get their energy from ATP.",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "It requires a transmembrane protein (usually a complex of them) called a transporter and energy. The source of this energy is ATP.",
+   "why": "'Energy currency' phrase not on page"
+  },
+  {
+   "sid": "active-transport#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "actively transport 3 Na+ ions out of the cell for each 2 K+ ions pumped into the cell"
+  },
+  {
+   "sid": "active-transport#5",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "This resting potential prepares nerve and muscle cells for the propagation of action potentials"
+  },
+  {
+   "sid": "active-transport#6",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "Active transport is the pumping of molecules or ions through a membrane against their concentration gradient."
+  },
+  {
+   "sid": "active-transport#7",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "It requires a transmembrane protein (usually a complex of them) called a transporter and energy."
+  },
+  {
+   "sid": "active-transport#8",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "actively transport 3 Na+ ions out of the cell for each 2 K+ ions pumped into the cell"
+  },
+  {
+   "sid": "active-transport#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "Other transporters use the energy already stored in the gradient of a directly-pumped ion."
+  },
+  {
+   "sid": "active-transport#10",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "Ca2+ ions are pumped out of cells by sodium-driven antiport pumps."
+  },
+  {
+   "sid": "active-transport#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "as much as 20 times higher than that in the extracellular fluid"
+  },
+  {
+   "sid": "active-transport#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "The accumulation of sodium ions outside of the cell draws water out of the cell and thus enables it to maintain osmotic balance"
+  },
+  {
+   "sid": "active-transport#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "almost one-third of all the energy generated by the mitochondria in animal cells is used just to run this pump"
+  },
+  {
+   "sid": "active-transport#14",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "ABC transporters that pump chemotherapeutic drugs out of cancer cells thus reducing their effectiveness."
+  },
+  {
+   "sid": "active-transport#15",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "active-transport#16",
+   "v": "FIX",
+   "new": "The stored energy is the concentration gradient of an ion across the membrane.",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "use the energy already stored in the gradient of a directly-pumped ion",
+   "why": "Closed-circuit contrast not on page"
+  },
+  {
+   "sid": "active-transport#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "The Na+/glucose transporter is used to actively transport glucose out of the intestine and also out of the kidney tubules and back into the blood."
+  },
+  {
+   "sid": "active-transport#18",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "The human genome contains 48 genes for ABC transporters."
+  },
+  {
+   "sid": "active-transport#19",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "active-transport#20",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-membrane-transport",
+   "quote": "Other transporters use the energy already stored in the gradient of a directly-pumped ion."
+  },
+  {
+   "sid": "enzyme-function#1",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#2",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#3",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#4",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#5",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#6",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#7",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#8",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#9",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#10",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#15",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#23",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#25",
+   "v": "DROP",
+   "why": "Only cited source is a 1913 kinetics paper (archive.org landing page, unreadable); general enzyme facts need a textbook source"
+  },
+  {
+   "sid": "enzyme-function#11",
+   "v": "NO-PAGE",
+   "src": "michaelis-menten-1913",
+   "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+  },
+  {
+   "sid": "enzyme-function#12",
+   "v": "NO-PAGE",
+   "src": "michaelis-menten-1913",
+   "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+  },
+  {
+   "sid": "enzyme-function#13",
+   "v": "NO-PAGE",
+   "src": "michaelis-menten-1913",
+   "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+  },
+  {
+   "sid": "enzyme-function#16",
+   "v": "NO-PAGE",
+   "src": "michaelis-menten-1913",
+   "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+  },
+  {
+   "sid": "enzyme-function#17",
+   "v": "NO-PAGE",
+   "src": "michaelis-menten-1913",
+   "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+  },
+  {
+   "sid": "enzyme-function#18",
+   "v": "NO-PAGE",
+   "src": "michaelis-menten-1913",
+   "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+  },
+  {
+   "sid": "enzyme-function#19",
+   "v": "NO-PAGE",
+   "src": "michaelis-menten-1913",
+   "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+  },
+  {
+   "sid": "enzyme-function#20",
+   "v": "NO-PAGE",
+   "src": "michaelis-menten-1913",
+   "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+  },
+  {
+   "sid": "enzyme-function#21",
+   "v": "NO-PAGE",
+   "src": "michaelis-menten-1913",
+   "why": "Michaelis-Menten 1913 on archive.org is a landing page with no readable text"
+  },
+  {
+   "sid": "enzyme-function#14",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "enzyme-function#22",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "enzyme-function#24",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cellular-respiration#1",
+   "v": "FIX",
+   "new": "Cells break down sugar with oxygen, releasing carbon dioxide, water and energy.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "In each case, oxygen combines with sugar to release water, carbon dioxide, and energy.",
+   "why": "Three-stage structure and ATP capture not on cited pages"
+  },
+  {
+   "sid": "cellular-respiration#2",
+   "v": "FIX",
+   "new": "Cellular respiration is how plants and animals break down sugar to get the energy they need.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "Plants break down the sugar to get the energy they need to grow.",
+   "why": "'Energy stored in food' narrowed to sugar as NASA states"
+  },
+  {
+   "sid": "cellular-respiration#3",
+   "v": "DROP",
+   "why": "Not on NASA page; Berg page is only a publisher description"
+  },
+  {
+   "sid": "cellular-respiration#4",
+   "v": "DROP",
+   "why": "Not on NASA page; Berg page is only a publisher description (ATP, step-by-step breakdown)"
+  },
+  {
+   "sid": "cellular-respiration#5",
+   "v": "FIX",
+   "new": "Respiration, decay and fire all involve the same overall reaction: oxygen combines with sugar to release water, carbon dioxide and energy.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "but all involve the same chemical reaction",
+   "why": "'Slow, controlled' not stated; page says same reaction as fire"
+  },
+  {
+   "sid": "cellular-respiration#6",
+   "v": "FIX",
+   "new": "Overall: CH₂O (sugar) + O₂ → CO₂ + H₂O + energy.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "CH2O + O2 = CO2 + H2O + energy",
+   "why": "NASA gives sugar as CH2O; glucose formula and 6:6:6 ratio not on page"
+  },
+  {
+   "sid": "cellular-respiration#7",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "cellular-respiration#13",
+   "v": "DROP",
+   "why": "Not on NASA page; Berg page is only a publisher description"
+  },
+  {
+   "sid": "cellular-respiration#14",
+   "v": "DROP",
+   "why": "Not on NASA page; Berg page is only a publisher description"
+  },
+  {
+   "sid": "cellular-respiration#16",
+   "v": "DROP",
+   "why": "Not on NASA page; Berg page is only a publisher description"
+  },
+  {
+   "sid": "cellular-respiration#18",
+   "v": "DROP",
+   "why": "Not on NASA page; Berg page is only a publisher description"
+  },
+  {
+   "sid": "cellular-respiration#24",
+   "v": "DROP",
+   "why": "Not on NASA page; Berg page is only a publisher description"
+  },
+  {
+   "sid": "cellular-respiration#28",
+   "v": "DROP",
+   "why": "Not on NASA page; Berg page is only a publisher description"
+  },
+  {
+   "sid": "cellular-respiration#8",
+   "v": "DROP",
+   "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+  },
+  {
+   "sid": "cellular-respiration#9",
+   "v": "DROP",
+   "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+  },
+  {
+   "sid": "cellular-respiration#10",
+   "v": "DROP",
+   "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+  },
+  {
+   "sid": "cellular-respiration#11",
+   "v": "DROP",
+   "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+  },
+  {
+   "sid": "cellular-respiration#12",
+   "v": "DROP",
+   "why": "Not on cited pages (NASA, Berg blurb); kimball-bio-respiration has it but this concept does not cite it"
+  },
+  {
+   "sid": "cellular-respiration#15",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "cellular-respiration#17",
+   "v": "FIX",
+   "new": "Net equation of respiration: CH₂O + O₂ → CO₂ + H₂O",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "CH2O + O2 = CO2 + H2O + energy",
+   "why": "Page gives CH2O (sugar), not glucose C6H12O6"
+  },
+  {
+   "sid": "cellular-respiration#19",
+   "v": "FIX",
+   "new": "CH₂O = sugar",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen",
+   "why": "Page gives sugar as CH2O, not glucose"
+  },
+  {
+   "sid": "cellular-respiration#20",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen"
+  },
+  {
+   "sid": "cellular-respiration#21",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen"
+  },
+  {
+   "sid": "cellular-respiration#22",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen"
+  },
+  {
+   "sid": "cellular-respiration#23",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cellular-respiration#25",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cellular-respiration#27",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cellular-respiration#26",
+   "v": "FIX",
+   "new": "Plants also break down the sugar they make to get the energy they need to grow.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "Plants break down the sugar to get the energy they need to grow.",
+   "why": "Mitochondria and 'all the time' not on page"
+  },
+  {
+   "sid": "glycolysis#1",
+   "v": "FIX",
+   "new": "In the cytosol of eukaryotes, glucose is converted into 2 molecules of pyruvic acid, which captures some of the energy in 2 ATP; the process is anaerobic.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "In eukaryotes, it occurs in the cytosol, where it converts a molecule of glucose into 2 molecules of pyruvic acid.",
+   "why": "'Net gain' of ATP and NADH wording not on page; stated amounts instead"
+  },
+  {
+   "sid": "glycolysis#2",
+   "v": "DROP",
+   "why": "Meaning of the word 'glycolysis' not on pages"
+  },
+  {
+   "sid": "glycolysis#3",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "In eukaryotes, it occurs in the cytosol, where it converts a molecule of glucose into 2 molecules of pyruvic acid."
+  },
+  {
+   "sid": "glycolysis#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "some of this difference is captured in 2 molecules of ATP"
+  },
+  {
+   "sid": "glycolysis#5",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Glycolysis is the anaerobic catabolism of glucose and occurs in virtually all cells"
+  },
+  {
+   "sid": "glycolysis#6",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_6H_{12}O_6 + 2NAD^+ \\rightarrow 2C_3H_4O_3 + 2NADH + 2H^+"
+  },
+  {
+   "sid": "glycolysis#7",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "at two steps in glycolysis yielding 2 ATPs for each glucose molecule."
+  },
+  {
+   "sid": "glycolysis#8",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "glycolysis#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "In Mitochondria, Pyruvic acid is oxidized completely to form carbon dioxide and water via a process called cellular respiration."
+  },
+  {
+   "sid": "glycolysis#10",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "In Red Blood Cells and active Muscles, Pyruvic acid is reduced by NADH forming a molecule of lactic acid."
+  },
+  {
+   "sid": "glycolysis#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "The process is energetically wasteful because so much of the free energy of glucose (some 95%) remains in the alcohol"
+  },
+  {
+   "sid": "glycolysis#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Approximately 40% of the energy in the original glucose molecule is trapped in molecules of ATP."
+  },
+  {
+   "sid": "glycolysis#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_6H_{12}O_6 + 2NAD^+ \\rightarrow 2C_3H_4O_3 + 2NADH + 2H^+"
+  },
+  {
+   "sid": "glycolysis#14",
+   "v": "FIX",
+   "new": "The equation does not show the 2 ATP that are captured.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "some of this difference is captured in 2 molecules of ATP",
+   "why": "'Carbon and NAD balance' claim not on page"
+  },
+  {
+   "sid": "glycolysis#15",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "it converts a molecule of glucose into 2 molecules of pyruvic acid"
+  },
+  {
+   "sid": "glycolysis#16",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "it converts a molecule of glucose into 2 molecules of pyruvic acid"
+  },
+  {
+   "sid": "glycolysis#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "is removed and transferred to NAD+ reducing it to NADH + H+."
+  },
+  {
+   "sid": "glycolysis#18",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "is removed and transferred to NAD+ reducing it to NADH + H+."
+  },
+  {
+   "sid": "glycolysis#19",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "pumping of protons (H+) from the matrix to the intermembrane space"
+  },
+  {
+   "sid": "citric-acid-cycle#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "a 2-carbon fragment of acetate bound to coenzyme A forming acetyl-CoA"
+  },
+  {
+   "sid": "citric-acid-cycle#2",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "In eukaryotes, glycolysis occurs in the cytosol and the remaining processes take place in mitochondria."
+  },
+  {
+   "sid": "citric-acid-cycle#3",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "Each of the 3 carbon atoms present in the pyruvate that entered the mitochondrion leaves as a molecule of carbon dioxide (CO2)."
+  },
+  {
+   "sid": "citric-acid-cycle#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "oxidized by NAD+ producing NADH + H+"
+  },
+  {
+   "sid": "citric-acid-cycle#5",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The final step regenerates a molecule of oxaloacetic acid and the cycle is ready to turn again."
+  },
+  {
+   "sid": "citric-acid-cycle#6",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "At one step, a pair of electrons is removed from succinic acid and reduces the prosthetic group flavin adenine dinucleotide (FAD) to FADH2."
+  },
+  {
+   "sid": "citric-acid-cycle#7",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The electrons of NADH and FADH2 are transferred to the electron transport chain."
+  },
+  {
+   "sid": "citric-acid-cycle#8",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "This step is the conversion of alpha-ketoglutaric acid to succinic acid."
+  },
+  {
+   "sid": "citric-acid-cycle#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "Most of the ATP is generated by the proton gradient that develops across the inner mitochondrial membrane."
+  },
+  {
+   "sid": "oxidative-phosphorylation#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The stepwise transfer of electrons from NADH (and FADH2) to oxygen molecules to form (with the aid of protons) water molecules (H2O)."
+  },
+  {
+   "sid": "oxidative-phosphorylation#2",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "Most of the ATP is generated by the proton gradient that develops across the inner mitochondrial membrane."
+  },
+  {
+   "sid": "oxidative-phosphorylation#3",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The electrons of NADH and FADH2 are transferred to the electron transport chain."
+  },
+  {
+   "sid": "oxidative-phosphorylation#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "pumping of protons (H+) from the matrix to the intermembrane space"
+  },
+  {
+   "sid": "oxidative-phosphorylation#5",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The protons can flow back down this gradient only by reentering the matrix through ATP synthase"
+  },
+  {
+   "sid": "oxidative-phosphorylation#6",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The stepwise transfer of electrons from NADH (and FADH2) to oxygen molecules to form (with the aid of protons) water molecules (H2O)."
+  },
+  {
+   "sid": "oxidative-phosphorylation#7",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "and two freely-diffusible molecules ubiquinone, cytochrome c, that shuttle electrons from one complex to the next."
+  },
+  {
+   "sid": "oxidative-phosphorylation#8",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "Approximately 20 protons are pumped into the intermembrane space as the 4 electrons needed to reduce oxygen to water pass through the respiratory chain."
+  },
+  {
+   "sid": "oxidative-phosphorylation#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The only exit for these protons is through the ATP synthase complex."
+  },
+  {
+   "sid": "oxidative-phosphorylation#10",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "The process is called chemiosmosis"
+  },
+  {
+   "sid": "oxidative-phosphorylation#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-atp-synthase",
+   "quote": "3 to 4 protons moving through this machine is enough to convert a molecule of ADP and Pi"
+  },
+  {
+   "sid": "oxidative-phosphorylation#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-atp-synthase",
+   "quote": "rotates Fo and its stalk (at ~6000 rpm) in a clockwise direction"
+  },
+  {
+   "sid": "oxidative-phosphorylation#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "Add to this the 4 ATPs that are generated by the 3 exceptions and one arrives at 38."
+  },
+  {
+   "sid": "oxidative-phosphorylation#14",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "So the actual yield of ATP as mitochondria respire varies with conditions and probably seldom exceeds 30."
+  },
+  {
+   "sid": "oxidative-phosphorylation#15",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "oxidative-phosphorylation#16",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "Each of the 3 carbon atoms present in the pyruvate that entered the mitochondrion leaves as a molecule of carbon dioxide (CO2)."
+  },
+  {
+   "sid": "oxidative-phosphorylation#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "One-half of the 1997 Nobel Prize in Chemistry was awarded to Paul D. Boyer and John E. Walker"
+  },
+  {
+   "sid": "oxidative-phosphorylation#18",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "was awarded to Paul D. Boyer and John E. Walker for their discovery of how ATP synthase works."
+  },
+  {
+   "sid": "oxidative-phosphorylation#19",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-respiration",
+   "quote": "John E. Walker for their discovery of how ATP synthase works."
+  },
+  {
+   "sid": "fermentation#1",
+   "v": "FIX",
+   "new": "Pyruvic acid made by glycolysis can be reduced by NADH to lactic acid (in red blood cells and active muscle) or to carbon dioxide and ethanol (in yeast), which gives back NAD⁺.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "In Red Blood Cells and active Muscles, Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+   "why": "Oxygen-shortage and 'keeps glycolysis making ATP' reasoning not on page"
+  },
+  {
+   "sid": "fermentation#2",
+   "v": "DROP",
+   "why": "Cited pages do not say this (glycolysis page covers only pyruvic acid to lactic acid/ethanol; Berg page is a publisher blurb)"
+  },
+  {
+   "sid": "fermentation#3",
+   "v": "DROP",
+   "why": "Cited pages do not say this (glycolysis page covers only pyruvic acid to lactic acid/ethanol; Berg page is a publisher blurb)"
+  },
+  {
+   "sid": "fermentation#4",
+   "v": "FIX",
+   "new": "Active muscle makes lactic acid; yeast makes ethanol and carbon dioxide, the bubbles and alcohol in beer and champagne.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "This accounts for the bubbles and alcohol in, for examples, beer and champagne",
+   "why": "Bread rising not on page"
+  },
+  {
+   "sid": "fermentation#5",
+   "v": "DROP",
+   "why": "Cited pages do not say this (glycolysis page covers only pyruvic acid to lactic acid/ethanol; Berg page is a publisher blurb)"
+  },
+  {
+   "sid": "fermentation#6",
+   "v": "DROP",
+   "why": "Cited pages do not say this (glycolysis page covers only pyruvic acid to lactic acid/ethanol; Berg page is a publisher blurb)"
+  },
+  {
+   "sid": "fermentation#7",
+   "v": "FIX",
+   "new": "Lactic acid fermentation reduces pyruvic acid with NADH to lactic acid, in red blood cells and active muscles.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "The process is called lactic acid fermentation.",
+   "why": "Low-oxygen and yogurt bacteria not on page"
+  },
+  {
+   "sid": "fermentation#8",
+   "v": "FIX",
+   "new": "In yeast, pyruvic acid is decarboxylated and reduced by NADH to form carbon dioxide and ethanol.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "In Yeasts, Pyruvic acid is decarboxylated and reduced by NADH to form a molecule of carbon dioxide and one of ethanol.",
+   "why": "Acetaldehyde intermediate not on page"
+  },
+  {
+   "sid": "fermentation#9",
+   "v": "DROP",
+   "why": "Cited pages do not say this (glycolysis page covers only pyruvic acid to lactic acid/ethanol; Berg page is a publisher blurb)"
+  },
+  {
+   "sid": "fermentation#10",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "fermentation#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_6H_{12}O_6 + 2NAD^+ \\rightarrow 2C_3H_4O_3 + 2NADH + 2H^+"
+  },
+  {
+   "sid": "fermentation#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_3H_4O_3 + NADH + H^+ → C_3H_6O_3 + NAD^+"
+  },
+  {
+   "sid": "fermentation#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "The process is energetically wasteful because so much of the free energy of glucose (some 95%) remains in the alcohol"
+  },
+  {
+   "sid": "fermentation#14",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Approximately 40% of the energy in the original glucose molecule is trapped in molecules of ATP."
+  },
+  {
+   "sid": "fermentation#15",
+   "v": "FRAMING",
+   "why": "label about the equations"
+  },
+  {
+   "sid": "fermentation#16",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "It can also be debilitating because of the drop in pH as the lactic acid produced in overworked muscles is transported out into the blood."
+  },
+  {
+   "sid": "fermentation#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_6H_{12}O_6 + 2NAD^+ \\rightarrow 2C_3H_4O_3 + 2NADH + 2H^+"
+  },
+  {
+   "sid": "fermentation#18",
+   "v": "FIX",
+   "new": "Net reaction; the 2 ATP captured per glucose are not written in.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "some of this difference is captured in 2 molecules of ATP",
+   "why": "ADP not on page"
+  },
+  {
+   "sid": "fermentation#19",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "it converts a molecule of glucose into 2 molecules of pyruvic acid"
+  },
+  {
+   "sid": "fermentation#20",
+   "v": "FIX",
+   "new": "NAD⁺ = the form regenerated when NADH reduces pyruvic acid.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+   "why": "Full name and 'electron carrier' not on page"
+  },
+  {
+   "sid": "fermentation#30",
+   "v": "FIX",
+   "new": "NAD⁺ = the form regenerated when NADH reduces pyruvic acid.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+   "why": "Full name and 'electron carrier' not on page"
+  },
+  {
+   "sid": "fermentation#38",
+   "v": "FIX",
+   "new": "NAD⁺ = the form regenerated when NADH reduces pyruvic acid.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+   "why": "Full name and 'electron carrier' not on page"
+  },
+  {
+   "sid": "fermentation#21",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "it converts a molecule of glucose into 2 molecules of pyruvic acid"
+  },
+  {
+   "sid": "fermentation#22",
+   "v": "FIX",
+   "new": "NADH = the molecule that reduces pyruvic acid.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+   "why": "Full name not on page"
+  },
+  {
+   "sid": "fermentation#27",
+   "v": "FIX",
+   "new": "NADH = the molecule that reduces pyruvic acid.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+   "why": "Full name not on page"
+  },
+  {
+   "sid": "fermentation#34",
+   "v": "FIX",
+   "new": "NADH = the molecule that reduces pyruvic acid.",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid.",
+   "why": "Full name not on page"
+  },
+  {
+   "sid": "fermentation#23",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_6H_{12}O_6 + 2NAD^+ \\rightarrow 2C_3H_4O_3 + 2NADH + 2H^+"
+  },
+  {
+   "sid": "fermentation#28",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_3H_4O_3 + NADH + H^+ → C_3H_6O_3 + NAD^+"
+  },
+  {
+   "sid": "fermentation#35",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_3H_4O_3 + NADH + H^+ → CO_2 + C_2H_5OH + NAD^+"
+  },
+  {
+   "sid": "fermentation#24",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_3H_4O_3 + NADH + H^+ → C_3H_6O_3 + NAD^+"
+  },
+  {
+   "sid": "fermentation#25",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_3H_4O_3 + NADH + H^+ → C_3H_6O_3 + NAD^+"
+  },
+  {
+   "sid": "fermentation#26",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_3H_4O_3 + NADH + H^+ → C_3H_6O_3 + NAD^+"
+  },
+  {
+   "sid": "fermentation#33",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_3H_4O_3 + NADH + H^+ → CO_2 + C_2H_5OH + NAD^+"
+  },
+  {
+   "sid": "fermentation#29",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is reduced by NADH forming a molecule of lactic acid."
+  },
+  {
+   "sid": "fermentation#31",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "C_3H_4O_3 + NADH + H^+ → CO_2 + C_2H_5OH + NAD^+"
+  },
+  {
+   "sid": "fermentation#32",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is decarboxylated and reduced by NADH to form a molecule of carbon dioxide and one of ethanol."
+  },
+  {
+   "sid": "fermentation#36",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is decarboxylated and reduced by NADH to form a molecule of carbon dioxide and one of ethanol."
+  },
+  {
+   "sid": "fermentation#37",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-glycolysis",
+   "quote": "Pyruvic acid is decarboxylated and reduced by NADH to form a molecule of carbon dioxide and one of ethanol."
+  },
+  {
+   "sid": "fermentation#39",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "fermentation#40",
+   "v": "DROP",
+   "why": "Cited pages do not say this (glycolysis page covers only pyruvic acid to lactic acid/ethanol; Berg page is a publisher blurb)"
+  },
+  {
+   "sid": "photosynthesis#1",
+   "v": "FIX",
+   "new": "Plants, algae and some bacteria use light to turn carbon dioxide and water into sugar and oxygen, with light reactions in the thylakoid membranes and the Calvin cycle in the stroma.",
+   "src": "nigms-glossary",
+   "quote": "green plants, algae, and some bacteria use the sun's energy to make carbohydrates from carbon dioxide and water",
+   "why": "Page says 'some bacteria', not cyanobacteria alone"
+  },
+  {
+   "sid": "photosynthesis#2",
+   "v": "SUPPORTED",
+   "src": "nigms-glossary",
+   "quote": "The carbohydrates are then broken down to produce energy, allowing the plant to grow."
+  },
+  {
+   "sid": "photosynthesis#3",
+   "v": "FIX",
+   "new": "Using light energy, plants combine carbon dioxide from the air with water to build sugar, and release oxygen.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "Using energy from the Sun, both plants and plankton combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen.",
+   "why": "'Water from the soil' and 'by-product' not on page"
+  },
+  {
+   "sid": "photosynthesis#4",
+   "v": "DROP",
+   "why": "Food and oxygen supply claim not on cited pages"
+  },
+  {
+   "sid": "photosynthesis#5",
+   "v": "FIX",
+   "new": "It happens in chloroplasts, which contain thylakoid membranes surrounded by a fluid stroma.",
+   "src": "kimball-bio-light-reactions",
+   "quote": "Chloroplasts contain a system of thylakoid membranes surrounded by a fluid stroma.",
+   "why": "'Green compartments in leaf cells' not on page"
+  },
+  {
+   "sid": "photosynthesis#6",
+   "v": "FIX",
+   "new": "Overall: 6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 H₂O + 6 O₂, driven by light.",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "6CO2 + 12H2O -> C6H12O6 + 6H2O + 6O2",
+   "why": "Page writes the equation with 12 H2O in and 6 H2O out"
+  },
+  {
+   "sid": "photosynthesis#7",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "photosynthesis#8",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "Light provides the energy to transfer electrons from water to nicotinamide adenine dinucleotide phosphate"
+  },
+  {
+   "sid": "photosynthesis#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "All of these reactions occur in the stroma of the chloroplast."
+  },
+  {
+   "sid": "photosynthesis#10",
+   "v": "DROP",
+   "why": "Not on cited pages: nothing says the Calvin cycle uses no light directly or about light-activated enzymes"
+  },
+  {
+   "sid": "photosynthesis#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "The absorbed energy is transferred to the reaction center chlorophylls, P680 in photosystem II, P700 in photosystem I."
+  },
+  {
+   "sid": "photosynthesis#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "When these steps have occurred 4 times, requiring 2 molecules of water, 1 molecule of oxygen and 4 protons (H+) are released"
+  },
+  {
+   "sid": "photosynthesis#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "Activation of P700 in photosystem I enables it to pick up electrons from the cytochrome b6/f complex (by way of plastocyanin"
+  },
+  {
+   "sid": "photosynthesis#14",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "The only exit for these protons is through the ATP synthase complex."
+  },
+  {
+   "sid": "photosynthesis#15",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "CO2 combines with the phosphorylated 5-carbon sugar ribulose bisphosphate."
+  },
+  {
+   "sid": "photosynthesis#16",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "The resulting 6-carbon compound breaks down into two molecules of 3-phosphoglyceric acid (PGA)."
+  },
+  {
+   "sid": "photosynthesis#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "requires 2 NADPH molecules and 3 ATP molecules"
+  },
+  {
+   "sid": "photosynthesis#18",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "One likely answer: cyclic photophosphorylation."
+  },
+  {
+   "sid": "photosynthesis#19",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "The dark spots show the radioactive compounds produced after 10 secs (left) and 2 minutes (right) of photosynthesis by the green alga Scenedesmus."
+  },
+  {
+   "sid": "photosynthesis#20",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "At 10 seconds, most of the radioactivity is found in 3-phosphoglyceric acid"
+  },
+  {
+   "sid": "photosynthesis#21",
+   "v": "FIX",
+   "new": "Net equation of photosynthesis: 6 CO₂ + 12 H₂O + light → C₆H₁₂O₆ + 6 H₂O + 6 O₂",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "6CO2 + 12H2O -> C6H12O6 + 6H2O + 6O2",
+   "why": "Page gives the 12-water form (same as equation 27); six-water form not on page"
+  },
+  {
+   "sid": "photosynthesis#22",
+   "v": "FIX",
+   "new": "Net stoichiometry; O₂ is released when water molecules are split in the light reactions.",
+   "src": "kimball-bio-light-reactions",
+   "quote": "When these steps have occurred 4 times, requiring 2 molecules of water, 1 molecule of oxygen and 4 protons (H+) are released",
+   "why": "'Not from CO2' not stated on page"
+  },
+  {
+   "sid": "photosynthesis#23",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen"
+  },
+  {
+   "sid": "photosynthesis#24",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen"
+  },
+  {
+   "sid": "photosynthesis#25",
+   "v": "FIX",
+   "new": "C₆H₁₂O₆ = glucose, a sugar",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "For the sugar glucose (one of the most abundant products of photosynthesis) the equation is:",
+   "why": "'Hexose' not on page"
+  },
+  {
+   "sid": "photosynthesis#26",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen"
+  },
+  {
+   "sid": "photosynthesis#27",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "6CO2 + 12H2O -> C6H12O6 + 6H2O + 6O2"
+  },
+  {
+   "sid": "photosynthesis#28",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "When these steps have occurred 4 times, requiring 2 molecules of water, 1 molecule of oxygen and 4 protons (H+) are released"
+  },
+  {
+   "sid": "photosynthesis#29",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen"
+  },
+  {
+   "sid": "photosynthesis#30",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen"
+  },
+  {
+   "sid": "photosynthesis#31",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-calvin-cycle",
+   "quote": "For the sugar glucose (one of the most abundant products of photosynthesis) the equation is:"
+  },
+  {
+   "sid": "photosynthesis#32",
+   "v": "SUPPORTED",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "combine carbon dioxide (CO2) and water to form sugar (CH2O) and oxygen"
+  },
+  {
+   "sid": "photosynthesis#33",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "Each molecule of oxygen released by the light reactions supplies the 4 electrons needed to make 2 NADPH molecules."
+  },
+  {
+   "sid": "photosynthesis#34",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "Absorption of 1 photon of light by Photosystem II removes 1 electron from P680."
+  },
+  {
+   "sid": "photosynthesis#35",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "When these steps have occurred 4 times, requiring 2 molecules of water, 1 molecule of oxygen and 4 protons (H+) are released"
+  },
+  {
+   "sid": "photosynthesis#36",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "The electrons (e−) and protons (H+) that make up hydrogen atoms are stripped away separately from water molecules."
+  },
+  {
+   "sid": "photosynthesis#37",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "The electrons (e−) and protons (H+) that make up hydrogen atoms are stripped away separately from water molecules."
+  },
+  {
+   "sid": "photosynthesis#38",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "When these steps have occurred 4 times, requiring 2 molecules of water, 1 molecule of oxygen and 4 protons (H+) are released"
+  },
+  {
+   "sid": "photosynthesis#39",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "photosynthesis#40",
+   "v": "FIX",
+   "new": "Plants take carbon dioxide from the air and use it to make glucose and other sugars for building plant structures.",
+   "src": "nasa-carbon-cycle-2011",
+   "quote": "During photosynthesis, plants absorb carbon dioxide and sunlight to create fuel—glucose and other sugars—for building plant structures.",
+   "why": "'Most of dry mass' and soil supplying water/minerals not on page"
+  },
+  {
+   "sid": "photosynthesis#41",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "photosynthesis#42",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-light-reactions",
+   "quote": "When these steps have occurred 4 times, requiring 2 molecules of water, 1 molecule of oxygen and 4 protons (H+) are released"
+  },
+  {
+   "sid": "cell-cycle#1",
+   "v": "FIX",
+   "new": "The cell cycle has four stages: in G1 the cell prepares to divide, in S it copies all its DNA, in G2 it prepares further to divide, and in M (mitosis) it partitions the two copies into two daughter cells.",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "Cell cycle has different stages called G1, S, G2, and M.",
+   "why": "G0 and cytokinesis detail not on page"
+  },
+  {
+   "sid": "cell-cycle#2",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "Cell cycle is the name we give the process through which cells replicate and make two new cells."
+  },
+  {
+   "sid": "cell-cycle#3",
+   "v": "FIX",
+   "new": "The cell cycle is the repeating routine: grow, copy the DNA, prepare to divide, then split into two.",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "during this time it grows, replicates its chromosomes, and prepares for cell division.",
+   "why": "'Check everything' not on page"
+  },
+  {
+   "sid": "cell-cycle#4",
+   "v": "DROP",
+   "why": "Skin and gut replacement not on cited page"
+  },
+  {
+   "sid": "cell-cycle#5",
+   "v": "DROP",
+   "why": "Nerve cells leaving the cycle not on cited page"
+  },
+  {
+   "sid": "cell-cycle#6",
+   "v": "FIX",
+   "new": "Interphase is when the cell grows, replicates its chromosomes and prepares for division: G1 is preparing to divide, S is DNA synthesis (copying all the DNA), and G2 is where the cell condenses its genetic material and prepares to divide.",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "A cell spends most of its time in what is called interphase",
+   "why": "Sister chromatids, centrosome and chromosome-movement proteins not on page"
+  },
+  {
+   "sid": "cell-cycle#7",
+   "v": "FIX",
+   "new": "M phase is mitosis, where the cell partitions the two copies of the genetic material into the two daughter cells; after M phase, cell division occurs and two cells are left.",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "This is where the cell actually partitions the two copies of the genetic material into the two daughter cells.",
+   "why": "Karyokinesis term and 'usually cytokinesis' not on page"
+  },
+  {
+   "sid": "cell-cycle#8",
+   "v": "DROP",
+   "why": "G0 not on cited page"
+  },
+  {
+   "sid": "cell-cycle#9",
+   "v": "DROP",
+   "why": "Checkpoints and cyclin-Cdk not on cited page"
+  },
+  {
+   "sid": "cell-cycle#10",
+   "v": "DROP",
+   "why": "Phase-duration estimation not on cited page"
+  },
+  {
+   "sid": "cell-cycle#11",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cell-cycle#12",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "during this time it grows, replicates its chromosomes, and prepares for cell division."
+  },
+  {
+   "sid": "mitosis#1",
+   "v": "FIX",
+   "new": "Mitosis is the process by which a cell replicates its chromosomes and then segregates them, producing two identical nuclei; it is generally followed by equal division of the cell's content into two daughter cells.",
+   "src": "nhgri-gg-mitosis",
+   "quote": "Mitosis is the process by which a cell replicates its chromosomes and then segregates them, producing two identical nuclei in preparation for cell division.",
+   "why": "Prophase-to-telophase stages and named cytokinesis not on page"
+  },
+  {
+   "sid": "mitosis#2",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-mitosis",
+   "quote": "Mitosis is generally followed by equal division of the cell’s content into two daughter cells that have identical genomes."
+  },
+  {
+   "sid": "mitosis#3",
+   "v": "FIX",
+   "new": "In mitosis a cell copies each chromosome, then gives one copy to each of two daughter cells.",
+   "src": "nhgri-gg-mitosis",
+   "quote": "In mitosis, a cell copies each chromosome, then gives one copy to each of two daughter cells.",
+   "why": "The X shape not on page"
+  },
+  {
+   "sid": "mitosis#4",
+   "v": "DROP",
+   "why": "Fibres/spindle and pinching not on cited pages"
+  },
+  {
+   "sid": "mitosis#5",
+   "v": "DROP",
+   "why": "Wound-healing example not on cited pages"
+  },
+  {
+   "sid": "mitosis#6",
+   "v": "FRAMING",
+   "why": "transition"
+  },
+  {
+   "sid": "mitosis#7",
+   "v": "DROP",
+   "why": "Mitosis stages not described on cited pages"
+  },
+  {
+   "sid": "mitosis#8",
+   "v": "DROP",
+   "why": "Mitosis stages not described on cited pages"
+  },
+  {
+   "sid": "mitosis#9",
+   "v": "DROP",
+   "why": "Mitosis stages not described on cited pages"
+  },
+  {
+   "sid": "mitosis#10",
+   "v": "DROP",
+   "why": "Mitosis stages not described on cited pages"
+  },
+  {
+   "sid": "mitosis#11",
+   "v": "DROP",
+   "why": "Mitosis stages not described on cited pages"
+  },
+  {
+   "sid": "mitosis#12",
+   "v": "DROP",
+   "why": "Mitosis stages not described on cited pages"
+  },
+  {
+   "sid": "mitosis#13",
+   "v": "DROP",
+   "why": "Bi-orientation and spindle checkpoint not on cited pages"
+  },
+  {
+   "sid": "mitosis#14",
+   "v": "FIX",
+   "new": "Very rarely, mistakes in copying or dividing chromosomes are made, and these mistakes can have negative consequences for cells and for people.",
+   "src": "nhgri-gg-mitosis",
+   "quote": "very rarely mistakes in copying or dividing chromosomes are made, and these mistakes can have negative consequences for cells and for people",
+   "why": "'Aneuploid' not on page"
+  },
+  {
+   "sid": "mitosis#15",
+   "v": "DROP",
+   "why": "Prokaryotic division not on cited pages"
+  },
+  {
+   "sid": "mitosis#16",
+   "v": "FRAMING",
+   "why": "pedagogical analogy (the page uses the same analogy)"
+  },
+  {
+   "sid": "mitosis#17",
+   "v": "FIX",
+   "new": "Copying happens in the S phase of the cell cycle, before M phase (mitosis) partitions the two copies into the two daughter cells.",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "This is where the cell actually partitions the two copies of the genetic material into the two daughter cells.",
+   "why": "Motor proteins and microtubules not on page"
+  },
+  {
+   "sid": "mitosis#18",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "mitosis#19",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-cell-cycle",
+   "quote": "it then moves into the S phase where the cell copies all the DNA."
+  },
+  {
+   "sid": "mitosis#20",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "mitosis#21",
+   "v": "FIX",
+   "new": "Each daughter cell gets exactly one copy of each chromosome, so the two daughter cells have identical genomes.",
+   "src": "nhgri-gg-mitosis",
+   "quote": "We need each of our cells to receive exactly one copy of each chromosome",
+   "why": "Meiosis comparison not on cited pages"
+  },
+  {
+   "sid": "cell-cycle-control#1",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "These sense DNA damage both before the cell enters S phase (a G1 checkpoint) as well as after S phase (a G2 checkpoint)."
+  },
+  {
+   "sid": "cell-cycle-control#2",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "The cell has several systems for interrupting the cell cycle if something goes wrong."
+  },
+  {
+   "sid": "cell-cycle-control#3",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "These sense DNA damage both before the cell enters S phase (a G1 checkpoint) as well as after S phase (a G2 checkpoint)."
+  },
+  {
+   "sid": "cell-cycle-control#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "checkpoint failures allow the cell to continue dividing despite damage to its integrity"
+  },
+  {
+   "sid": "cell-cycle-control#5",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "Mutations in the genes encoding some of these have been associated with cancer"
+  },
+  {
+   "sid": "cell-cycle-control#6",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "Damage to DNA before the cell enters S phase inhibits the action of Cdk2 thus stopping the progression of the cell cycle"
+  },
+  {
+   "sid": "cell-cycle-control#7",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "If the damage is so severe that it cannot be repaired, the cell self-destructs by apoptosis."
+  },
+  {
+   "sid": "cell-cycle-control#8",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "arrest the cell in metaphase until all the kinetochores are attached correctly"
+  },
+  {
+   "sid": "cell-cycle-control#9",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "must bind the appropriate cyclin (whose levels fluctuate) in order to be activated. They add phosphate groups"
+  },
+  {
+   "sid": "cell-cycle-control#10",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-tumor-suppressors",
+   "quote": "The unphosphorylated Rb protein prevents cells from entering S phase of the cell cycle."
+  },
+  {
+   "sid": "cell-cycle-control#11",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "Translocation of M-phase promoting factor (the complex of mitotic [B] cyclins with the M-phase Cdk [Cdk1]) into the nucleus initiates"
+  },
+  {
+   "sid": "cell-cycle-control#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "Anaphase begins when the anaphase promoting complex (APC/C) destroys securin"
+  },
+  {
+   "sid": "cell-cycle-control#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "Both copies of the p53 gene must be mutated for this to fail so mutations in p53 are recessive"
+  },
+  {
+   "sid": "cell-cycle-control#14",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-cell-cycle",
+   "quote": "More than half of all human cancers do, in fact, harbor p53 mutations and have no functioning p53 protein."
+  },
+  {
+   "sid": "cell-cycle-control#15",
+   "v": "DROP",
+   "why": "Open research question not on cited pages"
+  },
+  {
+   "sid": "meiosis#1",
+   "v": "FIX",
+   "new": "Meiosis makes four haploid cells from one diploid cell, and crossing over gives new combinations of alleles in the gametes.",
+   "src": "nhgri-gg-meiosis",
+   "quote": "each diploid cell undergoes two rounds of division to yield four haploid daughter cells — the gametes.",
+   "why": "Independent assortment not on cited pages"
+  },
+  {
+   "sid": "meiosis#2",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-meiosis",
+   "quote": "cell division in sexually reproducing organisms that reduces the number of chromosomes in gametes (the sex cells, or egg and sperm)"
+  },
+  {
+   "sid": "meiosis#3",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-meiosis",
+   "quote": "body (or somatic) cells are diploid, containing two sets of chromosomes (one from each parent)"
+  },
+  {
+   "sid": "meiosis#4",
+   "v": "FIX",
+   "new": "It also exchanges DNA between paired chromosomes (crossing over), which gives new combinations of alleles and so genetic variation in offspring.",
+   "src": "nhgri-gg-crossing-over",
+   "quote": "This process results in new combinations of alleles in the gametes (egg or sperm) formed, which ensures genomic variation in any offspring produced.",
+   "why": "Siblings-not-identical comparison not on page"
+  },
+  {
+   "sid": "meiosis#5",
+   "v": "FIX",
+   "new": "During meiosis, each diploid cell undergoes two rounds of division.",
+   "src": "nhgri-gg-meiosis",
+   "quote": "During meiosis, each diploid cell undergoes two rounds of division to yield four haploid daughter cells",
+   "why": "One round of DNA replication not on cited pages"
+  },
+  {
+   "sid": "meiosis#6",
+   "v": "FIX",
+   "new": "Crossing over: paired homologous chromosomes (one from each parent) exchange DNA during meiosis.",
+   "src": "nhgri-gg-crossing-over",
+   "quote": "refers to the exchange of DNA between paired homologous chromosomes (one from each parent) that occurs during the development of egg and sperm cells (meiosis)",
+   "why": "Prophase I labelling, synaptonemal complex, chiasmata, non-sister chromatids not on page"
+  },
+  {
+   "sid": "meiosis#7",
+   "v": "DROP",
+   "why": "Meiotic stages not described on cited pages"
+  },
+  {
+   "sid": "meiosis#8",
+   "v": "DROP",
+   "why": "Meiotic stages not described on cited pages"
+  },
+  {
+   "sid": "meiosis#9",
+   "v": "DROP",
+   "why": "Meiotic stages not described on cited pages"
+  },
+  {
+   "sid": "meiosis#10",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-meiosis",
+   "quote": "each diploid cell undergoes two rounds of division to yield four haploid daughter cells"
+  },
+  {
+   "sid": "meiosis#11",
+   "v": "DROP",
+   "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+  },
+  {
+   "sid": "meiosis#12",
+   "v": "DROP",
+   "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+  },
+  {
+   "sid": "meiosis#13",
+   "v": "DROP",
+   "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+  },
+  {
+   "sid": "meiosis#14",
+   "v": "DROP",
+   "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+  },
+  {
+   "sid": "meiosis#15",
+   "v": "DROP",
+   "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+  },
+  {
+   "sid": "meiosis#16",
+   "v": "DROP",
+   "why": "2^n counting and chiasma/nondisjunction detail not on cited pages"
+  },
+  {
+   "sid": "meiosis#17",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "meiosis#18",
+   "v": "FIX",
+   "new": "Meiosis involves crossing over between paired homologous chromosomes and two rounds of division that yield four haploid cells.",
+   "src": "nhgri-gg-meiosis",
+   "quote": "each diploid cell undergoes two rounds of division to yield four haploid daughter cells",
+   "why": "Sister-chromatid and replication-once detail not on cited pages"
+  },
+  {
+   "sid": "meiosis#19",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "meiosis#20",
+   "v": "FIX",
+   "new": "Crossing over is an exchange of DNA between paired homologous chromosomes, one from each parent.",
+   "src": "nhgri-gg-crossing-over",
+   "quote": "refers to the exchange of DNA between paired homologous chromosomes (one from each parent)",
+   "why": "Non-sister chromatid detail not on page"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#1",
+   "v": "SUPPORTED",
+   "src": "nih-stem-cell-basics",
+   "quote": "Stem cells have unique abilities to self-renew and to recreate functional tissues."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#2",
+   "v": "DROP",
+   "why": "Not on cited pages"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#3",
+   "v": "FIX",
+   "new": "In differentiation, a cell usually goes through several stages, becoming more specialized at each step.",
+   "src": "nih-stem-cell-basics",
+   "quote": "While differentiating, the cell usually goes through several stages, becoming more specialized at each step.",
+   "why": "Page describes the stages rather than defining the term as written"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#4",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-stem-cells",
+   "quote": "the bone marrow contains multipotent stem cells that give rise to all the cells of the blood but not to other types of cells."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#5",
+   "v": "SUPPORTED",
+   "src": "nih-stem-cell-basics",
+   "quote": "may be: 1) both stem cells, 2) a stem cell and a more differentiated cell, or 3) both more differentiated cells"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#6",
+   "v": "SUPPORTED",
+   "src": "nih-stem-cell-basics",
+   "quote": "varying degrees of potency; that is, the number of different cell types that they can form."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#7",
+   "v": "SUPPORTED",
+   "src": "nih-stem-cell-basics",
+   "quote": "Pluripotent stem cells have the ability to differentiate into all of the cells of the adult body."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#8",
+   "v": "SUPPORTED",
+   "src": "nih-stem-cell-basics",
+   "quote": "Adult stem cells are found in a tissue or organ and can differentiate to yield the specialized cell types of that tissue or organ."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#9",
+   "v": "SUPPORTED",
+   "src": "nih-stem-cell-basics",
+   "quote": "Reprogramming is achieved over several weeks by forced expression of genes that are known to be master regulators of pluripotency."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#10",
+   "v": "SUPPORTED",
+   "src": "nih-stem-cell-basics",
+   "quote": "Signals for cell differentiation include factors secreted by other cells, physical contact with neighboring cells, and certain molecules in the microenvironment."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#11",
+   "v": "SUPPORTED",
+   "src": "nih-stem-cell-basics",
+   "quote": "Different types of stems cells have varying degrees of potency"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#12",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-stem-cells",
+   "quote": "The only totipotent cells are the fertilized egg and the first 4 or so cells produced by its cleavage"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#13",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-stem-cells",
+   "quote": "In mammals, the expression totipotent stem cells is a misnomer — totipotent cells cannot make more of themselves."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#14",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-stem-cells",
+   "quote": "with the potential to make any differentiated cell in the body (but probably not those of the placenta which is derived from the trophoblast)"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#15",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-stem-cells",
+   "quote": "introducing extra copies of only 4 genes into adult mouse skin cells (fibroblasts) enables them to regain the properties of ES cells"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#16",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-stem-cells",
+   "quote": "And the Thomson lab in Wisconsin accomplished the same thing using SOX2, OCT4, NANOG, and LIN28."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#17",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-stem-cells",
+   "quote": "human iPSCs contain mutations as well as epigenetic patterns (e.g., methylation of their DNA) that are not found in embryonic stem cells"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#18",
+   "v": "SUPPORTED",
+   "src": "nih-stem-cell-basics",
+   "quote": "Demonstrating the differentiation potential of the cells"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#19",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-stem-cells",
+   "quote": "develop into teratomas when injected into immunodeficient (SCID) mice."
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#20",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#21",
+   "v": "FIX",
+   "new": "Differentiated cells such as skin cells can be reprogrammed into a pluripotent state by forced expression of master-regulator genes, which remodels the expression of a whole network of genes.",
+   "src": "nih-stem-cell-basics",
+   "quote": "these master regulators will remodel the expression of an entire network of genes.",
+   "why": "'Keep the full genome' not stated; page says expression is remodelled"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#22",
+   "v": "FIX",
+   "new": "Stem-cell therapy is not yet a reality; for example, rejection of transplanted cells by the host's immune system still has to be solved.",
+   "src": "kimball-bio-stem-cells",
+   "quote": "One major problem that must be solved before human stem cell therapy becomes a reality is the threat of rejection",
+   "why": "iPSC safety wording not on page; reworded"
+  },
+  {
+   "sid": "cell-differentiation-stem-cells#23",
+   "v": "SUPPORTED",
+   "src": "kimball-bio-stem-cells",
+   "quote": "How the choice is made is still unknown."
+  },
+  {
+   "sid": "dna-structure#1",
+   "v": "FIX",
+   "new": "DNA is two linked strands that wind around each other into a double helix, connected by chemical bonds between bases: A with T, and C with G.",
+   "src": "nhgri-gg-double-helix",
+   "quote": "The two strands are connected by chemical bonds between the bases: adenine bonds with thymine, and cytosine bonds with guanine.",
+   "why": "Antiparallel and 'nucleotide strands' not on page"
+  },
+  {
+   "sid": "dna-structure#2",
+   "v": "SUPPORTED",
+   "src": "nhgri-glossary",
+   "quote": "Deoxyribonucleic acid (abbreviated DNA) is the molecule that carries genetic information for the development and functioning of an organism."
+  },
+  {
+   "sid": "dna-structure#3",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-double-helix",
+   "quote": "wind around each other to resemble a twisted ladder in a helix-like shape"
+  },
+  {
+   "sid": "dna-structure#4",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-double-helix",
+   "quote": "Each strand has a backbone made of alternating sugar (deoxyribose) and phosphate groups."
+  },
+  {
+   "sid": "dna-structure#5",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-double-helix",
+   "quote": "adenine bonds with thymine, and cytosine bonds with guanine."
+  },
+  {
+   "sid": "dna-structure#6",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-double-helix",
+   "quote": "two complementary strands of DNA that each provide the template for making the other strand"
+  },
+  {
+   "sid": "dna-structure#7",
+   "v": "SUPPORTED",
+   "src": "nhgri-glossary",
+   "quote": "A nucleotide consists of a sugar molecule (either ribose in RNA or deoxyribose in DNA) attached to a phosphate group and a nitrogen-containing base."
+  },
+  {
+   "sid": "dna-structure#8",
+   "v": "DROP",
+   "why": "Phosphodiester bonds and 5'/3' direction not on cited pages"
+  },
+  {
+   "sid": "dna-structure#9",
+   "v": "DROP",
+   "why": "Antiparallel, right-handed and backbone-outside layout not on cited pages"
+  },
+  {
+   "sid": "dna-structure#10",
+   "v": "DROP",
+   "why": "Hydrogen-bond counts not on cited pages"
+  },
+  {
+   "sid": "dna-structure#11",
+   "v": "DROP",
+   "why": "Purine/pyrimidine width argument not on cited pages"
+  },
+  {
+   "sid": "dna-structure#12",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-double-helix",
+   "quote": "two complementary strands of DNA that each provide the template for making the other strand"
+  },
+  {
+   "sid": "dna-structure#13",
+   "v": "DROP",
+   "why": "Major and minor grooves not on cited pages"
+  },
+  {
+   "sid": "dna-structure#14",
+   "v": "FIX",
+   "new": "The double-helical structure of DNA was discovered in the 1950s.",
+   "src": "nhgri-gg-double-helix",
+   "quote": "The discovery of DNA's double-helical structure in the 1950s",
+   "why": "X-ray diffraction evidence not on page"
+  },
+  {
+   "sid": "dna-structure#15",
+   "v": "FRAMING",
+   "why": "states the misconception"
+  },
+  {
+   "sid": "dna-structure#16",
+   "v": "SUPPORTED",
+   "src": "nhgri-gg-double-helix",
+   "quote": "two complementary strands of DNA that each provide the template for making the other strand"
+  }
+ ]
+}

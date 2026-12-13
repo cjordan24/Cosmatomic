@@ -55,7 +55,7 @@ export const CONCEPTS: Concept[] = [
     aliases: ['rock types', 'what rocks are made of'],
     discipline: 'earth',
     taxonomy: [...STRUCT, 'minerals-rocks'],
-    summary: 'Minerals are natural crystalline solids with a definite chemistry; rocks are aggregates of minerals (or of organic material) grouped by how they formed.',
+    summary: 'A mineral is a naturally occurring inorganic element or compound with an orderly internal structure; a rock is an aggregate of one or more minerals.',
     levels: {
       foundational: {
         body: [
@@ -66,7 +66,7 @@ export const CONCEPTS: Concept[] = [
       intermediate: {
         body: [
           'A mineral is defined by both its chemistry and its structure. Diamond is one crystalline form of carbon, with a density of 3.51 g/cm³; graphite is another form of carbon, with a density of only 2.26 g/cm³. Diamond is the hardest substance, rating 10 on the hardness scale.',
-          'Rocks are grouped by origin and then described by texture and minerals. Igneous rock that cools slowly underground is coarse-grained, while lava that cools quickly at the surface makes fine-grained or glassy rock. Clastic sedimentary rocks are named by grain size, and many metamorphic rocks show foliation, a layering made by aligned flat minerals.',
+          'Rocks are grouped by how they formed; igneous rocks, for example, are split into intrusive and extrusive by where the molten rock solidifies. Igneous rock that cools slowly underground is coarse-grained, while lava that cools quickly at the surface makes fine-grained or glassy rock. Clastic sedimentary rocks are named by grain size, and many metamorphic rocks show foliation, a layering made by aligned flat minerals.',
         ],
       },
       advanced: {
@@ -89,38 +89,38 @@ export const CONCEPTS: Concept[] = [
     aliases: ['rock cycle', 'cycle of rocks'],
     discipline: 'earth',
     taxonomy: [...STRUCT, 'rock-cycle'],
-    summary: 'The rock cycle is the set of processes (melting, cooling, weathering, burial, heat and pressure) that turn any rock type into any other.',
+    summary: 'The rock cycle slowly recycles Earth material: rock weathers into sediment, which subduction carries down to feed volcanoes that make new granite.',
     levels: {
       foundational: {
         body: [
-          'Rocks are not permanent. Over very long times they are broken down, buried, squeezed, heated, melted and cooled again. These changes link the three rock families in a loop called the rock cycle.',
-          'Example: a pebble on a beach was once part of a cliff. Ground into sand and buried, it can become sandstone; buried deeper and heated, it can become a different rock; melted, it can cool into a new igneous rock.',
+          'Rocks are not permanent. Over very long times they are broken down, buried, squeezed, heated, melted and cooled again. These changes form a loop: granite breaks down, its pieces go down subduction zones, and new granite forms.',
+          'Ground into sand and buried, it can become sandstone; buried deeper and heated, it can become a different rock; melted, it can cool into a new igneous rock.',
         ],
       },
       intermediate: {
         body: [
-          'The cycle has no fixed order: any rock type can become any other. The main pathways are melting then crystallisation (to igneous), weathering, erosion, deposition, compaction and cementation (to sedimentary), and heat and pressure without melting (to metamorphic). Uplift brings buried rock back to the surface to be weathered again.',
-          'Plate tectonics drives much of the cycle: subduction carries rock down to be heated and melted, and collisions raise mountains that are then eroded.',
+          'The cycle has no fixed order: a metamorphic rock can come from igneous, sedimentary or earlier metamorphic rock. The main pathways are melting then crystallisation (to igneous), weathering, erosion, deposition, compaction and cementation (to sedimentary), and heat and pressure without melting (to metamorphic). Uplift brings buried rock back to the surface to be weathered again.',
+          'Subduction carries sediment down to feed volcanoes that make granite, which is why the material loops back.',
         ],
         steps: [
           'Molten rock cools and crystallises into igneous rock.',
           'Weathering and erosion break surface rock into sediment, which is transported and deposited.',
           'Burial compacts and cements sediment into sedimentary rock.',
-          'Deeper burial or collision applies heat and pressure: the rock recrystallises as metamorphic rock.',
-          'Enough heat melts it; uplift returns any rock to the surface to start again.',
+          'Deep burial or plate collisions can apply the heat and pressure that change rock into metamorphic rock.',
+          'A metamorphic rock that got hot enough to melt would become an igneous rock.',
         ],
       },
       advanced: {
         body: [
-          'Seen through plate tectonics, the cycle is a loop of materials. Weathering of granite by weak carbonic acid leaves quartz sand, clay and iron oxide as soil, while calcium, sodium and magnesium dissolve and are carried to the sea. Sediment and shells, with some trapped seawater, are carried down subduction zones; the water lowers the melting temperature of the rocks there, and the melt rises to feed arc volcanoes and to make new granite at depth. One trip round this loop takes at least millions of years, and possibly much longer.',
+          'Seen through plate tectonics, the cycle is a loop of materials. Weathering of granite by weak carbonic acid leaves quartz sand, clay and rust in the soil, while calcium, sodium and magnesium dissolve and wash away to the sea. Sediment and shells, with some trapped seawater, are carried down subduction zones; the water lowers the melting temperature of the rocks there, and the melt rises to feed arc volcanoes and to make new granite at depth. One trip round this loop takes at least millions of years, and possibly much longer.',
           'Uplift is largely isostatic: thickened crust floats on the denser mantle, so as erosion strips a mountain range, its root rises and rocks that were heated and squeezed deep down reach the surface. The engine is Earth’s internal heat, from radioactive decay and heat left over from the planet’s formation, which keeps the mantle convecting. Once the interior stops convecting, mountain building, erosion, sedimentation and soil formation will cease.',
-          'How it is measured: the time scales come from dating rocks. Isotopic clocks use the radioactive decay of a parent isotope into a daughter isotope. They show that almost all sea floor is younger than 160 million years while continents hold rocks almost 4 billion years old, so ocean crust is recycled quickly and continental crust survives. Simplification: this is the general pattern; which minerals survive and how much is removed depend on climate, with hotter, wetter climates removing more.',
+          'How it is measured: the time scales come from dating rocks. Isotopic clocks use the radioactive decay of a parent isotope into a daughter isotope. Almost all sea floor is younger than 160 million years while continents contain rocks almost 4 billion years old, so the sea floor is consumed before it gets very old. Simplification: this is the general pattern; which minerals survive and how much is removed depend on climate, with hotter, wetter climates removing more.',
         ],
       },
     },
-    analogy: { text: 'Recycling: the same material is broken down and remade into new products.', limits: 'Recycling is done on purpose in a fixed order; the rock cycle has no goal, any step can be skipped or reversed, and one loop can take hundreds of millions of years.' },
+    analogy: { text: 'Recycling: the same material is broken down and remade into new products.', limits: 'Recycling is done on purpose in a fixed order; the rock cycle has no goal or fixed order, and one loop may take hundreds of millions of years.' },
     misconceptions: [
-      { claim: 'Rocks always go igneous → sedimentary → metamorphic in that order.', correction: 'There is no fixed order: any rock type can become any other. A metamorphic rock can be weathered straight into sediment, for instance.' },
+      { claim: 'Rocks always go igneous → sedimentary → metamorphic in that order.', correction: 'There is no fixed order: a metamorphic rock can come from igneous, sedimentary or earlier metamorphic rock. A metamorphic rock can be weathered at the surface, for instance.' },
     ],
     prerequisites: ['minerals-and-rocks'],
     related: ['igneous-rock', 'sedimentary-rock', 'metamorphic-rock', 'weathering-and-erosion', 'plate-tectonics'],
@@ -139,7 +139,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Igneous rock (from the Latin for “fire”) forms when molten rock cools and turns solid, much as melted wax hardens. If it cools slowly deep underground it is called intrusive; if it erupts and cools at the surface it is extrusive. Granite is intrusive; basalt, the dark rock of Hawaiian lava flows, is extrusive.',
+          'Igneous rock (from the Latin for “fire”) forms when molten rock cools and turns solid. If it cools slowly deep underground it is called intrusive; if it erupts and cools at the surface it is extrusive. Granite is intrusive; basalt, the dark rock of Hawaiian lava flows, is extrusive.',
         ],
       },
       intermediate: {
@@ -151,7 +151,7 @@ export const CONCEPTS: Concept[] = [
         body: [
           'Composition is given as weight per cent silica (SiO₂), which ranges from about 45 to 78 in igneous rocks. By convention, mafic rocks have 45–52 %, intermediate 52–66 % and silicic more than 66 %. Low-silica rocks are richer in iron and magnesium; high-silica rocks have more sodium and potassium. Each composition has an intrusive and an extrusive member: gabbro and basalt (mafic), diorite and andesite (intermediate), granite and rhyolite (silicic). Mafic magmas melt at about 1200 °C and have low viscosity. Silicic magmas melt at about 700–900 °C and are highly viscous. Quartz cannot form in a mafic magma.',
           'The setting decides the melt. A small amount of melting of the mantle gives basalt, as at spreading ridges and oceanic hot spots. At subduction zones, basalt melts together with ocean sediment and seawater to give andesite, which has more silica and less iron and magnesium. Wet rock melts at a lower temperature than dry rock. Where a hot spot rises through a continent, as at Yellowstone, the melt picks up silica from continental rock.',
-          'How it is measured: plutonic rocks are classified by the proportions of their main minerals: quartz, alkali feldspar and plagioclase. Volcanic rocks are often too fine-grained or glassy for that, so they are classified by bulk chemical analysis. Large crystals (phenocrysts) in a fine groundmass usually grew in the magma chamber before eruption, so they record crystallisation before the lava was quenched. Simplification: the silica boundaries are naming conventions on a continuum, with in-between names such as granodiorite and dacite.',
+          'How it is measured: plutonic rocks are classified by the proportions of their main minerals: quartz, alkali feldspar and plagioclase. Volcanic rocks cannot be classified by their minerals the way plutonic rocks are, so they are classified by chemical analysis. Large crystals (phenocrysts) in a fine groundmass usually grew in the magma chamber before eruption, so they record crystallisation before the lava was quenched. Simplification: the chart shows only six named rocks; in-between compositions have their own names, such as granodiorite and dacite.',
         ],
       },
     },
@@ -172,19 +172,19 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Sedimentary rock is made from sediment: loose grains such as sand, mud, shell pieces or minerals left behind by evaporating water. Layer upon layer piles up, the weight squeezes the lower layers, and minerals glue the grains together. Sandstone is cemented sand. Because it forms in layers at the surface, sedimentary rock is where most fossils are found.',
+          'Sedimentary rock is made from sediment: loose material such as pieces of older rock or once-living organisms, or minerals left behind when water evaporates. Sediment piles up on the Earth\'s surface; if it is buried deeply, it is compacted and cemented into rock. Sandstone is made of sand-sized clasts that are compacted and cemented. Sedimentary rocks can contain fossils, which help show the environment where the sediment was deposited.',
         ],
       },
       intermediate: {
         body: [
-          'Three routes are recognised: clastic (fragments of other rocks, sorted by grain size: conglomerate, sandstone, shale), biologic (accumulated remains of living things, e.g. chert and some limestones) and chemical (minerals precipitated directly from water, e.g. some limestones and rock salt). Layering (bedding) and features such as ripple marks record the environment of deposition.',
+          'Three groups are recognised: clastic (pieces of older rocks, named by grain size: conglomerate, sandstone, shale), biologic (e.g. chert and some limestones) and chemical (minerals precipitated from water, e.g. some limestones and evaporites). Layering (bedding) is typical of sedimentary rock, and features such as dune and ripple slopes record which way the current flowed.',
         ],
       },
       advanced: {
         body: [
           'Lithification turns loose sediment into rock. Compaction squeezes the grains together, cement (minerals precipitated from water) fills the pore spaces between grains, and crystallisation binds them. Chemical sedimentary rocks form when water that has dissolved minerals from rock precipitates them again, for example as it evaporates. Evaporites, the rocks left when salty water evaporates, form this way.',
           'How it is read: a sedimentary rock records how its grains travelled. Grain size measures the energy of the transporting current, since clay will not settle out of a swift stream. Angular grains have not travelled far, because transport knocks the corners off. Wind and water sort grains by size, while landslides and glacier ice do not. Composition points to the source: olivine breaks down quickly, so olivine sand means a nearby basaltic source and only a short trip in wet conditions. The slopes of fossil dunes and ripples show which way the current flowed, mud cracks show the sediment dried out and which way was up, and fossils indicate the environment.',
-          'Simplification: interpreting these clues assumes that the processes making sediments today also operated in the past (uniformitarianism). The clastic-versus-chemical classification is also imperfect: a limestone made of broken shells is chemical in origin but clastic in texture.',
+          'Simplification: interpreting these clues assumes that the processes making sediments today also operated in the past (uniformitarianism). The clastic-versus-chemical classification is also imperfect: a limestone made up of sea shells might be called clastic even though a shell is a chemical precipitate.',
         ],
       },
     },
@@ -205,19 +205,19 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Metamorphic rock (“changed form”) is rock that has been transformed by great heat or pressure while staying solid, the way clay becomes harder and different when fired in a kiln. Limestone can become marble; shale can become slate.',
+          'Metamorphic rock (“changed form”) is rock changed by high temperature and pressure while it stays solid. Common metamorphic rocks include phyllite, schist, gneiss, quartzite and marble.',
         ],
       },
       intermediate: {
         body: [
-          'Under new temperature and pressure conditions, minerals recrystallise into forms stable under those conditions. Directed pressure lines up flat minerals into parallel layers (foliation, as in slate, schist and gneiss); without strong directed pressure the rock is nonfoliated (marble, quartzite). Metamorphism is common where plates collide and mountain roots are buried deep.',
+          'Under new temperature and pressure conditions, minerals change, grow and form new types. Pressure aligns platy or elongated minerals into foliation (slate, schist, gneiss); rocks whose minerals are not platy or elongated stay non-foliated (marble, quartzite). Metamorphism is common where plates collide and mountain roots are buried deep.',
         ],
       },
       advanced: {
         body: [
           'Metamorphism happens because a mineral stable in one environment is not stable in another. The clays in a shale are stable at the surface. Deep inside a mountain range, where it is hotter and pressure is higher, they are not, so new minerals grow without the rock melting. Some or all of the original minerals are replaced atom by atom. Hot, mineral-rich fluids that enter the rock can drive the reactions too. Pressure applied during recrystallisation aligns platy or elongated minerals, giving foliation that shows the direction of squeezing.',
           'There are two broad settings. Regional metamorphism affects an extensive region, for example deep inside a mountain range or where tectonic plates meet. Contact metamorphism is local and mainly thermal: rock next to an intruding body of magma is baked without added pressure.',
-          'How it is observed: rocks metamorphosed many kilometres down reach the surface when erosion removes the mountains above and the buoyant root rises in compensation. The deeply eroded roots of old ranges, such as the rocks at the bottom of the Grand Canyon, expose them. Simplification: “heat and pressure” is shorthand, since fluids also matter, and a rock can be metamorphosed more than once, so already-metamorphosed rock can change again into new types.',
+          'Rocks metamorphosed far down reach the surface when erosion removes the mountains above and the root rises. Metamorphic rocks are exposed at the bottom of the Grand Canyon. Simplification: “heat and pressure” is shorthand, since fluids also matter, and a rock can be metamorphosed more than once, so already-metamorphosed rock can change again into new types.',
         ],
       },
     },
@@ -289,18 +289,18 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Look at a world map and South America’s east coast seems to fit into Africa’s west coast like jigsaw pieces. That is not a coincidence: the continents were once joined in a single huge landmass called Pangaea, which began breaking up about 225–200 million years ago. The pieces have been drifting apart ever since, far too slowly to notice in a lifetime.',
+          'Look at a world map and South America’s east coast seems to fit into Africa’s west coast like jigsaw pieces. That is not a coincidence: the continents were once joined in a single huge landmass called Pangaea, which began breaking up about 225–200 million years ago. The pieces have been drifting apart ever since; the Mid-Atlantic Ridge spreads at about 2.5 cm a year.',
         ],
       },
       intermediate: {
         body: [
-          'Evidence for past connections includes matching coastlines, the same rock formations and mountain belts on now-separated continents, identical fossil species on both sides of oceans they could not have crossed, and signs of ancient glaciation in places that are now tropical. The idea of drifting continents was initially rejected because no mechanism was known; plate tectonics later supplied it.',
+          'Evidence for past connections includes matching coastlines, matching geologic structures and fossils on now-separated continents, and glacial deposits in now-arid regions. The idea of drifting continents was initially rejected because no one could say what forces could move such large masses of rock over such distances.',
         ],
       },
       advanced: {
         body: [
           'Wegener proposed continental drift in 1912. His evidence included matching fossils and rock structures on opposite sides of the Atlantic, coal from tropical plants in Antarctica, and glacial deposits in now-arid southern Africa. Fitting the continents back together also joins glacial scratches that run from Africa into the Atlantic and out again onto South America. His proposed mechanism failed: Harold Jeffreys argued, correctly, that continents could not plough through solid ocean floor without breaking up.',
-          'The mechanism came from the sea floor. Basalt contains magnetite, whose grains lock in the polarity of Earth’s magnetic field as the rock cools. Magnetometer surveys in the 1950s found stripes of normal and reversed polarity laid out symmetrically on both sides of mid-ocean ridges. This is explained by seafloor spreading: new crust forms at the ridge crest and moves away, so rocks get progressively older with distance from the ridge. Drill cores collected by the Glomar Challenger from 1968 and dated by fossils and isotopes confirmed it. Continents do not plough through the sea floor; they ride on plates whose oceanic parts are made at ridges and consumed at trenches.',
+          'New evidence from the ocean floor later revived interest in Wegener\'s theory. Basalt contains magnetite, whose grains lock in the polarity of Earth’s magnetic field as the rock cools. Magnetometer surveys in the 1950s found stripes of normal and reversed polarity laid out symmetrically on both sides of mid-ocean ridges. This is explained by seafloor spreading: new crust forms at the ridge crest and moves away, so rocks get progressively older with distance from the ridge. Drill cores collected by the Glomar Challenger from 1968 and dated by fossils and isotopes confirmed it. Continents do not plough through the sea floor; they ride on plates whose oceanic parts are made at ridges and consumed at trenches.',
           'How drift is measured: past rates come from the widths of magnetic stripes, using the known durations of field reversals, and from the offset of matching rock formations across a boundary. Present motion is measured directly by space geodesy (VLBI, satellite laser ranging and especially GPS). Rates averaged over a few years agree well with rates averaged over millions of years. The oldest Atlantic sea floor is about 150 million years old, so the modern Atlantic began spreading at about that time.',
         ],
       },
@@ -309,7 +309,7 @@ export const CONCEPTS: Concept[] = [
       { text: 'Pangaea began to break up about 225–200 million years ago.', source: 'usgs-dynamic-earth' },
     ],
     misconceptions: [
-      { claim: 'Continents plough through the ocean floor like ships.', correction: 'Continents are carried as part of plates; the ocean floor moves with them rather than being pushed aside.' },
+      { claim: 'Continents plough through the ocean floor like ships.', correction: 'Continents do not plow through the ocean floor; a large mass of solid rock could not do so without breaking up.' },
     ],
     prerequisites: [],
     related: ['plate-tectonics', 'fossils'],
@@ -324,27 +324,27 @@ export const CONCEPTS: Concept[] = [
     aliases: ['divergent boundary', 'convergent boundary', 'transform boundary', 'transform fault', 'subduction zone', 'rift'],
     discipline: 'earth',
     taxonomy: [...TECTONIC, 'plate-motion'],
-    summary: 'Plates meet at divergent (pulling apart), convergent (coming together) and transform (sliding past) boundaries, each with its own landforms and hazards.',
+    summary: 'Plates meet at divergent (pulling apart), convergent (moving toward each other) and transform (sliding past) boundaries, plus broad plate boundary zones.',
     levels: {
       foundational: {
         body: [
-          'Plates meet in three ways. They can pull apart (divergent), letting hot rock rise and make new crust, as along the middle of the Atlantic Ocean. They can push together (convergent), where one plate may dive under another or the edges crumple into mountains. Or they can grind sideways past each other (transform), like California’s San Andreas Fault.',
+          'Most plate movement happens along narrow zones between plates, which meet in three main ways. They can pull apart (divergent), letting hot rock rise and make new crust, as along the middle of the Atlantic Ocean. They can push together (convergent), where one plate may dive under another or the edges crumple into mountains. Or they can grind sideways past each other (transform), like California’s San Andreas Fault.',
         ],
       },
       intermediate: {
         body: [
-          'Divergent: rifts on land and mid-ocean ridges at sea; shallow earthquakes and basaltic volcanism. Convergent: where oceanic lithosphere meets another plate, the denser one subducts, forming a deep trench, a line of volcanoes and earthquakes down to great depth; where two continents meet, neither subducts easily and a mountain belt forms. Transform: lithosphere is neither created nor destroyed; mainly shallow earthquakes.',
+          'Divergent: rifts on land and spreading ridges at sea, where magma rises and sometimes erupts to form volcanoes. Convergent: where oceanic lithosphere meets another plate, the denser one subducts, forming a deep trench, a line of volcanoes and earthquakes down to great depth; where two continents meet, neither subducts easily and a mountain belt forms. Transform: lithosphere is neither created nor destroyed; mainly shallow earthquakes.',
         ],
         steps: [
           'Divergent → new lithosphere forms (ridges, rift valleys).',
           'Convergent, ocean–ocean or ocean–continent → subduction, trench, volcanic arc.',
           'Convergent, continent–continent → collision mountains.',
-          'Transform → plates slide past; earthquakes, little volcanism.',
+          'Transform: plates slide past each other, producing earthquakes without mountain ranges.',
         ],
       },
       advanced: {
         body: [
-          'Divergent: spreading rates vary widely. The Mid-Atlantic Ridge averages about 2.5 cm per year. The Arctic Ridge is slowest, at less than 2.5 cm per year, and the East Pacific Rise near Easter Island is fastest, at more than 15 cm per year. Convergent: the outcome depends on the lithosphere involved. Old sea floor is cold and dense enough to sink, but continental rock is too light to subduct, so two colliding continents buckle and thicken instead. Water carried down with the slab lowers the melting temperature of the deep rocks, and the melt feeds the volcanic arc. Transform: these faults usually link two segments of spreading ridge, or less commonly trenches. Most lie on the ocean floor; the San Andreas is one of the few on land, with the Pacific Plate moving past the North American Plate at an average of about 5 cm per year for 10 million years.',
+          'Divergent: spreading rates vary widely. The Mid-Atlantic Ridge averages about 2.5 cm per year. The Arctic Ridge is slowest, at less than 2.5 cm per year, and the East Pacific Rise near Easter Island is fastest, at more than 15 cm per year. Convergent: the outcome depends on the lithosphere involved. Continental rock is too light to subduct, so when two continents collide the crust buckles and is pushed upward or sideways. Water carried down with the slab lowers the melting temperature of the deep rocks, and the melt feeds the volcanic arc. Transform: these faults usually link two segments of spreading ridge, or less commonly trenches. Most lie on the ocean floor; the San Andreas is one of the few on land, with the Pacific Plate moving past the North American Plate at an average of about 5 cm per year for 10 million years.',
           'How boundaries are mapped: global seismograph networks show earthquakes concentrated along ridges and trenches. Beneath trenches, earthquakes lie along zones inclined about 40–60° that reach several hundred kilometres deep (Wadati-Benioff zones), tracing the descending slab. Seismic waves also travel faster through the cold slab than through the hotter mantle around it, so wave travel times reveal slabs at depth. Present-day relative motion across a boundary is measured with GPS.',
           'Simplification: the three types are idealisations. Motion can be oblique. A bend in a transform fault produces local squeezing (the mountains north of Los Angeles) or stretching (the Salton Sea basin), depending on its direction. In some regions, such as the Mediterranean–Alpine belt, deformation is spread over a broad plate-boundary zone containing small microplates rather than a single line.',
         ],
@@ -363,23 +363,23 @@ export const CONCEPTS: Concept[] = [
     aliases: ['orogeny', 'orogenesis', 'how mountains form'],
     discipline: 'earth',
     taxonomy: [...TECTONIC, 'mountain-building'],
-    summary: 'Most great mountain ranges form where plates converge: crust is folded, faulted, thickened and uplifted, then worn down by erosion.',
+    summary: 'Ranges form at plate boundaries: pull-apart margins build fault-block ranges, subduction builds volcanic arcs, collisions build folded, thrust-faulted ranges.',
     levels: {
       foundational: {
         body: [
-          'Push a tablecloth across a table and it wrinkles into folds. Something similar, but in solid rock and over millions of years, happens where two plates push together: the crust crumples, stacks up and is pushed upward into mountain ranges. At the same time rain, ice and rivers wear the mountains down.',
+          'Push a tablecloth across a table and it wrinkles into folds. Where plates push together, the crust is crunched from long and thin to short and thick, and the range floats on the mantle. At the same time rivers and glaciers erode the mountains.',
         ],
       },
       intermediate: {
         body: [
-          'Collisions shorten and thicken the crust by folding and by thrust faults that stack slices of rock on top of each other. Thickened crust also has a deep root and is buoyed up by the mantle beneath. Volcanic arcs above subduction zones build mountains by eruption instead. The height of a range reflects a balance between uplift and erosion; old ranges whose uplift has stopped are lower and rounder.',
+          'Collisions shorten and thicken the crust by folding and by thrust faults that stack slices of rock on top of each other. Thickened crust also has a deep root and is buoyed up by the mantle beneath. Volcanic arcs above subduction zones build mountains by eruption instead. Old ranges such as the Appalachians have been deeply eroded, yet are still high because they still have a root.',
         ],
       },
       advanced: {
         body: [
-          'Collision shortens and thickens the crust in two main ways. It folds the layers, and it moves slices along thrust faults that put older rock on top of younger rock. In the Great Smoky Mountains, older rocks were shoved as much as 110 km over younger ones. In the field, thrusts show up as older-over-younger layering and as fault surfaces scratched by the slip, and where squeezing is still active, thrust faulting has been observed during earthquakes. Continents are too buoyant to subduct, so continued convergence keeps building the range. India hit Asia about 50 million years ago, and most of the growth of the Himalaya and the Tibetan Plateau has occurred in the past 10 million years.',
+          'Collision pushes rocks together, producing squeeze-together folds and faults. It folds the layers, and it moves slices along thrust faults that put older rock on top of younger rock. In the Great Smoky Mountains, older rocks were shoved as much as 110 km over younger ones. In the field, thrusts show up as older-over-younger layering and as fault surfaces scratched by the slip, and where squeezing is still active, thrust faulting has been observed during earthquakes. Continental rocks are too light to subduct, so when two continents meet the crust buckles and is pushed upward or sideways. India hit Asia about 50 million years ago, and most of the growth of the Himalaya and the Tibetan Plateau has occurred in the past 10 million years.',
           'Isostasy: a range floats on the denser mantle like an iceberg in water. Because the density contrast between crust and mantle is larger than between ice and water, only about 1/7 of the thickened crust stands above the surroundings, and about 6/7 forms a deep root. When erosion removes the top, the root rises and the peaks are partly restored, so wiping a range out takes erosion of roughly seven times its height. That is why old ranges such as the Appalachians still stand high, and why rocks once heated and squeezed deep in the root are now exposed. The rebound takes thousands of years because the mantle flows slowly.',
-          'Mountain types match boundary types. Fault-block ranges form at pull-apart margins over hot, upwelling mantle. Volcanic-arc ranges form over subducting slabs, smaller ranges are built from sediment scraped off the down-going slab, and folded and thrust-faulted ranges form in collisions. Simplification: the 1/7 to 6/7 split is approximate, and some ranges do not fit the simple scheme. The Front Range of the Rockies lies almost 1,600 km from the coast; the most likely explanation is a subducted slab that sank unusually slowly for a while and rumpled the overlying plate.',
+          'Mountain types match boundary types. Fault-block ranges form at pull-apart margins over hot, upwelling mantle. Volcanic-arc ranges form over subducting slabs, smaller ranges are built from sediment scraped off the down-going slab, and folded and thrust-faulted ranges form in collisions. Simplification: the 6/7 to 1/7 split is a simple estimate, and some ranges, such as the Rockies, are not the direct result of obduction. The Front Range of the Rockies lies almost 1,600 km from the coast; the most likely explanation is a subducted slab that sank unusually slowly for a while and rumpled the overlying plate.',
         ],
       },
     },
@@ -409,28 +409,28 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'The point underground where slip starts is the hypocenter (focus); the point on the surface directly above it is the epicenter. Most earthquakes happen on faults at plate boundaries, where plate edges catch and then release. Energy radiates as seismic waves, which seismographs record.',
+          'The point underground where the earthquake starts is the hypocenter; the point on the surface directly above it is the epicenter. Most earthquakes happen on faults at plate boundaries, where plate edges catch and then release. Energy radiates as seismic waves, which seismographs record.',
           'Magnitude measures the size of the earthquake itself (one value per quake). Intensity measures the shaking at a particular place and differs from place to place.',
         ],
         steps: [
           'Plate motion loads stress onto a locked fault.',
-          'Rock deforms elastically, storing energy.',
+          'The rock on either side stays stuck while the rest of the block keeps moving, and the energy is stored up.',
           'Stress exceeds the friction: the fault slips suddenly.',
-          'Stored energy radiates as seismic waves; the fault locks again and the cycle restarts.',
+          'The stored energy radiates outward as seismic waves.',
         ],
       },
       advanced: {
         body: [
-          'The stick–slip loading cycle above is the elastic-rebound picture. Size is measured by the seismic moment (rigidity × fault area × average slip) and expressed as moment magnitude Mw; see Earthquake magnitude. Locations come from the arrival times of P and S waves at several stations.',
+          'Locations come from the arrival times of P and S waves at several stations.',
         ],
       },
     },
-    analogy: { text: 'Snapping your fingers: force builds while friction holds, then a sudden slip.', limits: 'A finger snap takes no years to load and has one surface; faults load over decades to millennia, can slip in many smaller events, and the slip zone can be hundreds of kilometres long.' },
+    analogy: { text: 'Snapping your fingers: force builds while friction holds, then a sudden slip.', limits: 'A finger snap is a single event; a fault\'s main earthquake is always followed by smaller aftershocks.' },
     misconceptions: [
-      { claim: 'Magnitude and shaking strength are the same thing.', correction: 'An earthquake has one magnitude, but the shaking intensity depends on where you are: distance, depth and local ground all matter.' },
-      { claim: 'The ground opens up and swallows things.', correction: 'Faults slip along their surface; they do not open as gaping chasms. Surface cracks and landslides can occur, but the fault itself is held closed by pressure.' },
+      { claim: 'Magnitude and shaking strength are the same thing.', correction: 'An earthquake has one magnitude, but the shaking intensity depends on where you are.' },
+      { claim: 'The ground opens up and swallows things.', correction: 'Surface cracks and landslides can occur, but the fault itself is held closed by pressure.' },
     ],
-    openQuestions: ['Reliable short-term prediction of when a particular fault will slip is not possible with current science; forecasts are given as probabilities.'],
+    openQuestions: ['Scientists cannot predict when a particular fault will slip: they know there will be another earthquake on it sometime, but have no way of telling when.'],
     prerequisites: ['plate-tectonics'],
     related: ['seismic-waves', 'earthquake-magnitude', 'plate-boundaries'],
     simulations: [],
@@ -532,11 +532,11 @@ export const CONCEPTS: Concept[] = [
     aliases: ['volcano', 'volcanism', 'eruption', 'Ring of Fire'],
     discipline: 'earth',
     taxonomy: [...TECTONIC, 'earthquakes-volcanoes'],
-    summary: 'Volcanoes are vents where magma reaches the surface as lava, tephra and gas; most lie at plate boundaries or over hot spots.',
+    summary: 'Volcanoes are vents where lava, tephra and steam erupt onto the surface; many lie around the Pacific \'Ring of Fire\' and others over hot spots.',
     levels: {
       foundational: {
         body: [
-          'A volcano is an opening in the ground where molten rock, broken rock and gas come out. Underground the molten rock is called magma; once it reaches the surface it is lava. Magma rises because it is lighter than the solid rock around it, like a cork rising in water, and because gas inside it pushes it up, like the fizz in a shaken bottle.',
+          'A volcano is an opening, or vent, where lava, tephra (small rocks) and steam erupt onto the Earth\'s surface. Underground the molten rock is called magma; once it reaches the surface it is lava. Magma rises because it is lighter than the solid rock around it, like a cork rising in water, and because gas inside it pushes it up, like the fizz in a shaken bottle.',
         ],
       },
       intermediate: {
@@ -544,15 +544,15 @@ export const CONCEPTS: Concept[] = [
           'Many volcanoes ring the Pacific Ocean (the “Ring of Fire”) above subduction zones; others sit on divergent boundaries or over hot spots such as Hawaii and Yellowstone. Eruptions range from fluid lava flows pouring from a vent to explosive blasts of rock shards (tephra) and gas. Stickier, gas-rich magma tends to erupt explosively; runnier magma lets gas escape and flows.',
         ],
         steps: [
-          'Rock partially melts at depth (by decompression, added water at subduction zones, or heating).',
-          'Buoyant magma rises and collects in a magma chamber.',
+          'Rock partially melts at depth, for example where water from sinking wet sediment promotes melting at subduction zones.',
+          'Buoyant magma rises toward linked storage areas of molten or partially molten rock beneath the volcano.',
           'Dissolved gas comes out of solution as pressure drops, driving magma upward.',
           'Magma erupts as lava flows or is fragmented into tephra.',
         ],
       },
       advanced: {
         body: [
-          'Eruption style is controlled mainly by melt viscosity and volatile content. In a silicate melt, silicon–oxygen tetrahedra link up (polymerise) into chains and clumps that make the melt flow poorly. High temperature, plenty of iron and magnesium, and dissolved volatiles all hinder that linking. Hot, iron- and magnesium-rich basalt therefore flows easily and erupts quietly, building gently sloping shield volcanoes or flood basalts. Water, carbon dioxide and other volatiles stay dissolved only under high pressure and bubble out as magma nears the surface. Silica-rich magmas usually carry many volatiles. Once degassed, they are so viscous that they can form a dome that plugs the vent; gas from below then builds pressure until the plug fails and the foaming magma blasts out as ash made of glass shards from broken bubble walls. The andesitic stratovolcanoes of the Ring of Fire alternate thick lava flows with layers of this fragmented debris.',
+          'The type of volcano depends on many factors; the most important are probably the composition of the melt and its volatile content. In a silicate melt, silicon–oxygen tetrahedra link up (polymerise) into chains and clumps that make the melt flow poorly. High temperature, plenty of iron and magnesium, and dissolved volatiles all hinder that linking. Hot, iron- and magnesium-rich basalt therefore flows easily and erupts quietly, building gently sloping shield volcanoes or flood basalts. Water, carbon dioxide and other volatiles stay dissolved only under high pressure and bubble out as magma nears the surface. Silica-rich magmas usually carry many volatiles. Once degassed, they are so viscous that they can form a dome that plugs the vent; gas from below then builds pressure until the plug fails and the foaming magma blasts out as ash made of glass shards from broken bubble walls. The andesitic stratovolcanoes of the Ring of Fire alternate thick lava flows with layers of this fragmented debris.',
           'How volcanoes are monitored: volcanoes usually give signals before erupting. The ground swells as magma rises, there are earthquakes and harmonic tremor, small eruptions occur, and gas emissions increase, then may stop if the system becomes plugged. Monitoring therefore combines seismographs, repeated surveys of reflectors on the volcano, satellite measurements of ground deformation, and gas sampling. The 1991 eruption of Pinatubo was forecast accurately enough for a timely evacuation. Dating past deposits gives recurrence intervals for hazard maps.',
           'Simplification: the type of volcano depends on many factors, including melt temperature, composition and supply rate; composition and volatile content are probably the most important. Eruption sizes are skewed: an eruption ten times as large as the 1980 Mount St. Helens eruption is perhaps five times rarer, not ten times, so a few large eruptions do most of the work. There are about 1,350 potentially active volcanoes worldwide, not counting those under the oceans.',
         ],
@@ -575,7 +575,7 @@ export const CONCEPTS: Concept[] = [
     aliases: ['hot spot', 'hotspot', 'mantle plume', 'Hawaii hot spot', 'Yellowstone hot spot'],
     discipline: 'earth',
     taxonomy: [...TECTONIC, 'earthquakes-volcanoes'],
-    summary: 'Hot spots are areas of long-lived volcanism that are not tied to plate boundaries, such as Hawaii and Yellowstone.',
+    summary: 'Hot spots are long-lived volcanic sources, such as Hawaii and Yellowstone; most lie under plate interiors, but some are near spreading plate boundaries.',
     levels: {
       foundational: {
         body: [
@@ -584,7 +584,7 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'In the Hawaiian chain, active volcanoes are at one end and islands become progressively older, more eroded and lower toward the other, recording the plate’s motion over a relatively fixed source of melt.',
+          'In the Hawaiian chain, volcanoes get progressively older and more eroded the farther they travel beyond the hotspot; new volcanic rock is still forming on the Big Island, over the hotspot.',
         ],
       },
       advanced: {
@@ -595,8 +595,8 @@ export const CONCEPTS: Concept[] = [
         ],
       },
     },
-    analogy: { text: 'Paper moved slowly over a candle flame leaves a line of scorch marks.', limits: 'The candle is truly fixed; hot spots may themselves drift, and the source is rising rock, not a flame.' },
-    openQuestions: ['Whether all hot spots are fed by deep mantle plumes, and how stationary they are, is an active research question.'],
+    analogy: { text: 'Paper moved slowly over a candle flame leaves a line of scorch marks.', limits: 'A candle is truly fixed, but hot spots may not be fixed in position over geologic time.' },
+    openQuestions: ['Whether hot spots are deep, fixed plumes is still debated: vigorous scientific debate has ensued about volcanism at hot spots.'],
     prerequisites: ['volcanoes', 'plate-tectonics'],
     related: ['plate-boundaries'],
     simulations: ['plate-tectonics'],
@@ -612,17 +612,17 @@ export const CONCEPTS: Concept[] = [
     aliases: ['weathering', 'erosion', 'deposition', 'mechanical weathering', 'chemical weathering'],
     discipline: 'earth',
     taxonomy: ['earth', 'hydrosphere', 'surface-processes'],
-    summary: 'Weathering breaks rock down in place, erosion carries the pieces away, and deposition drops them where the carrying agent slows.',
+    summary: 'Weathering loosens pieces of rock, which are then transported to a basin where sediment is trapped.',
     levels: {
       foundational: {
         body: [
-          'Weathering breaks rock into smaller pieces where it sits: water freezing in a crack and prising it open, or rainwater slowly dissolving limestone. Erosion moves the pieces away, carried by rivers, wind, ice or gravity. Deposition is where they are dropped, for example sand settling where a river slows as it enters the sea.',
-          'Everyday example: a pavement cracked by tree roots and frost, with grit washed into the gutter.',
+          'Weathering turns big pieces into little ones by cracking them; ice growing in cracks is probably the most important way. Pieces of rock can be carried away by streams, wind or glaciers. The pieces are eventually carried to the oceans and deposited as sediment on the seafloor.',
+          'Everyday example: tree roots breaking pavement.',
         ],
       },
       intermediate: {
         body: [
-          'Mechanical (physical) weathering breaks rock without changing its chemistry (frost wedging, root growth, abrasion). Chemical weathering changes the minerals: dissolution, oxidation (rusting of iron-bearing minerals) and the conversion of feldspar to clay. Climate controls which dominates. The ability of water or wind to carry sediment rises with speed, so sediment is sorted as the flow slows: coarse grains drop first, fine mud last.',
+          'Mechanical weathering cracks rock into smaller pieces; things growing in cracks include tree roots, minerals and especially ice. Chemical weathering changes the minerals: iron rusts, aluminum, potassium and silica rearrange into clays, and calcium, sodium and magnesium dissolve. Wind and water sort sediments by size, and tiny clay particles will not settle out of a swift mountain stream.',
         ],
       },
       advanced: {
@@ -651,7 +651,7 @@ export const CONCEPTS: Concept[] = [
     aliases: ['fossil', 'fossilisation', 'fossilization', 'body fossil', 'trace fossil', 'paleontology', 'palaeontology'],
     discipline: 'earth',
     taxonomy: [...HISTORY, 'fossils'],
-    summary: 'Fossils are the preserved remains or traces of ancient organisms; quick burial and hard parts make preservation more likely.',
+    summary: 'Fossils are evidence of life preserved in a geologic context; rapid burial and hard parts greatly raise the odds of preservation.',
     levels: {
       foundational: {
         body: [
@@ -693,7 +693,7 @@ export const CONCEPTS: Concept[] = [
     aliases: ['stratigraphy', 'law of superposition', 'superposition', 'index fossils'],
     discipline: 'earth',
     taxonomy: [...HISTORY, 'geologic-time'],
-    summary: 'Relative dating puts rock layers and events in order (older below, younger above) without giving ages in years.',
+    summary: 'Relative dating puts rock layers in order: each bed is older than the one above it and younger than the one below it.',
     levels: {
       foundational: {
         body: [

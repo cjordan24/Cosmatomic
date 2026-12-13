@@ -1,0 +1,1619 @@
+[
+ {
+  "slug": "derivative",
+  "title": "The derivative (rate of change)",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "cauchy-1847",
+    "title": "Méthode générale pour la résolution des systèmes d’équations simultanées",
+    "url": "https://archive.org/details/ComptesRendusAcademieDesSciences0025",
+    "usedFor": [
+     "the method of steepest descent: α = −θX, …; eq. (3), p. 537"
+    ]
+   },
+   {
+    "id": "d2l",
+    "title": "Dive into Deep Learning",
+    "url": "https://d2l.ai/",
+    "usedFor": [
+     "gradient descent x ← x − η∇f(x); backpropagation as reverse-mode differentiation"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "derivative#1",
+    "field": "summary",
+    "text": "How fast one quantity changes as another changes, at a single instant: the slope of a curve at a point."
+   },
+   {
+    "sid": "derivative#2",
+    "field": "foundational.body",
+    "text": "A derivative tells you how quickly something is changing right now."
+   },
+   {
+    "sid": "derivative#3",
+    "field": "foundational.body",
+    "text": "A car’s speedometer is an everyday example: it shows how fast the distance you have travelled is changing at this moment, not your average over the whole trip."
+   },
+   {
+    "sid": "derivative#4",
+    "field": "foundational.body",
+    "text": "On a graph, the derivative is the steepness (slope) of the curve at one point."
+   },
+   {
+    "sid": "derivative#5",
+    "field": "foundational.body",
+    "text": "A steep upward curve has a large positive derivative; a flat curve has a derivative of zero."
+   },
+   {
+    "sid": "derivative#6",
+    "field": "intermediate.body",
+    "text": "Average rate of change between two points is the change in output divided by the change in input — the slope of the straight line (a secant) joining them."
+   },
+   {
+    "sid": "derivative#7",
+    "field": "intermediate.body",
+    "text": "Shrink the gap between the two points and the secant approaches the tangent line; the limiting slope is the derivative."
+   },
+   {
+    "sid": "derivative#8",
+    "field": "intermediate.body",
+    "text": "Key terms: the difference quotient [f(a + h) − f(a)]/h; the limit as h → 0; a function is differentiable at a point when that limit exists."
+   },
+   {
+    "sid": "derivative#9",
+    "field": "intermediate.body",
+    "text": "Velocity is the derivative of position with respect to time, and acceleration is the derivative of velocity."
+   },
+   {
+    "sid": "derivative#10",
+    "field": "intermediate.steps",
+    "text": "Pick the point a and a small step h."
+   },
+   {
+    "sid": "derivative#11",
+    "field": "intermediate.steps",
+    "text": "Compute the average rate [f(a + h) − f(a)]/h."
+   },
+   {
+    "sid": "derivative#12",
+    "field": "intermediate.steps",
+    "text": "Let h shrink toward zero; if the values settle on one number, that number is f′(a)."
+   },
+   {
+    "sid": "derivative#13",
+    "field": "advanced.body",
+    "text": "The derivative is defined as a limit (below)."
+   },
+   {
+    "sid": "derivative#14",
+    "field": "advanced.body",
+    "text": "It exists only where the limit exists: at a corner (|x| at 0), a jump, or a vertical tangent, the function is not differentiable."
+   },
+   {
+    "sid": "derivative#15",
+    "field": "advanced.body",
+    "text": "Differentiability implies continuity, but not the reverse."
+   },
+   {
+    "sid": "derivative#16",
+    "field": "advanced.body",
+    "text": "In practice a derivative of measured data is estimated by finite differences, which amplify noise; smaller steps reduce truncation error but increase the effect of measurement noise."
+   },
+   {
+    "sid": "derivative#17",
+    "field": "advanced.body",
+    "text": "Gradient descent, used to train neural networks, moves parameters against the derivative (gradient) of an error function."
+   },
+   {
+    "sid": "derivative#18",
+    "field": "analogy.text",
+    "text": "A speedometer reading is the derivative of the odometer reading with respect to time."
+   },
+   {
+    "sid": "derivative#19",
+    "field": "analogy.limits",
+    "text": "A real speedometer averages over a short interval and has a response delay; the mathematical derivative is an exact instantaneous limit."
+   },
+   {
+    "sid": "derivative#20",
+    "field": "examples",
+    "text": "Velocity is the derivative of position; acceleration is the derivative of velocity."
+   },
+   {
+    "sid": "derivative#21",
+    "field": "examples",
+    "text": "The current into a capacitor is proportional to the derivative of its voltage."
+   },
+   {
+    "sid": "derivative#22",
+    "field": "examples",
+    "text": "Training a neural network follows the derivative of its loss downhill."
+   },
+   {
+    "sid": "derivative#23",
+    "field": "equations.expr",
+    "text": "Definition of the derivative: f′(a) = lim(h→0) [f(a + h) − f(a)] / h"
+   },
+   {
+    "sid": "derivative#24",
+    "field": "equations.validity",
+    "text": "Defined only where the limit exists (from both sides and with the same value)."
+   },
+   {
+    "sid": "derivative#25",
+    "field": "equations.variable",
+    "text": "f = the function being differentiated"
+   },
+   {
+    "sid": "derivative#26",
+    "field": "equations.variable",
+    "text": "a = the input value at which the rate is taken"
+   },
+   {
+    "sid": "derivative#27",
+    "field": "equations.variable",
+    "text": "h = a small change in the input"
+   },
+   {
+    "sid": "derivative#28",
+    "field": "equations.variable",
+    "text": "f′(a) = the derivative of f at a (units of f per unit of input)"
+   },
+   {
+    "sid": "derivative#29",
+    "field": "misconceptions.claim",
+    "text": "The derivative is the average rate of change."
+   },
+   {
+    "sid": "derivative#30",
+    "field": "misconceptions.correction",
+    "text": "The average rate is over an interval; the derivative is the limit of that average as the interval shrinks to zero."
+   },
+   {
+    "sid": "derivative#31",
+    "field": "misconceptions.claim",
+    "text": "Every continuous curve has a derivative everywhere."
+   },
+   {
+    "sid": "derivative#32",
+    "field": "misconceptions.correction",
+    "text": "A curve can be continuous but have a corner, such as |x| at x = 0, where no single slope exists."
+   }
+  ]
+ },
+ {
+  "slug": "definite-integral",
+  "title": "The integral (accumulation)",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "lamar-definite-integral",
+    "title": "Calculus I - Definition of the Definite Integral",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDefiniteIntegral.aspx",
+    "usedFor": [
+     "for f continuous on [a, b]: divide into n subintervals of width Δx, choose x_i* in each, ∫ₐᵇ f(x) dx = lim(n→∞) Σ f(x_i*) Δx",
+     "one interpretation: the net area between the graph of f(x) and the x-axis on [a, b]",
+     "properties: swapping limits flips the sign; ∫ₐᵃ = 0; ∫ₐᵇ c dx = c(b − a); f ≥ 0 on [a, b] gives a non-negative integral"
+    ]
+   },
+   {
+    "id": "lamar-area-problem",
+    "title": "Calculus I - Area Problem",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcI/AreaProblem.aspx",
+    "usedFor": [
+     "area under a curve approximated by n rectangles of width Δx = (b − a)/n, heights from the function at a chosen point",
+     "increasing the number of rectangles improved the estimate; letting n go to infinity gives the exact area; the summation is called a Riemann sum",
+     "the technique gives the net area, with areas below the x-axis negative and areas above positive"
+    ]
+   },
+   {
+    "id": "lamar-approximating-integrals",
+    "title": "Calculus II - Approximating Definite Integrals",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/ApproximatingDefIntegrals.aspx",
+    "usedFor": [
+     "not all integrals can be computed, so they are estimated: Midpoint Rule, Trapezoid Rule, Simpson’s Rule",
+     "error bounds K(b−a)³/(24n²) midpoint, K(b−a)³/(12n²) trapezoid, M(b−a)⁵/(180n⁴) Simpson: largest possible error, shrinking as n grows; a better estimate needs a larger n"
+    ]
+   },
+   {
+    "id": "lamar-work",
+    "title": "Calculus I - Work",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcI/Work.aspx",
+    "usedFor": [
+     "work done by a force F(x) moving an object from x = a to x = b is W = ∫ₐᵇ F(x) dx"
+    ]
+   },
+   {
+    "id": "lamar-probability",
+    "title": "Calculus II - Probability",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/Probability.aspx",
+    "usedFor": [
+     "every continuous random variable has a probability density function f(x) ≥ 0 with ∫ f(x) dx over all x = 1",
+     "P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "definite-integral#1",
+    "field": "summary",
+    "text": "Adding up a quantity that changes continuously — for example, the work done by a varying force — as the net area under a curve."
+   },
+   {
+    "sid": "definite-integral#2",
+    "field": "foundational.body",
+    "text": "An integral adds up many thin pieces to find a total."
+   },
+   {
+    "sid": "definite-integral#3",
+    "field": "foundational.body",
+    "text": "To find the area under a curve, you can cover it with narrow rectangles and add their areas; using more, thinner rectangles gives a better estimate."
+   },
+   {
+    "sid": "definite-integral#4",
+    "field": "foundational.body",
+    "text": "On a graph, the integral is the net area between the curve and the horizontal axis: areas above the axis count as positive and areas below it count as negative."
+   },
+   {
+    "sid": "definite-integral#5",
+    "field": "intermediate.body",
+    "text": "Split the interval [a, b] into n strips of width Δx = (b − a)/n, take the function’s height at a point in each strip, multiply by Δx, and add the rectangles: this sum is called a Riemann sum."
+   },
+   {
+    "sid": "definite-integral#6",
+    "field": "intermediate.body",
+    "text": "Letting n go to infinity gives the exact value, the definite integral."
+   },
+   {
+    "sid": "definite-integral#7",
+    "field": "intermediate.body",
+    "text": "Some simple rules follow from the definition: swapping the limits a and b flips the sign, an integral from a to a is 0, and the integral of a constant c from a to b is c(b − a)."
+   },
+   {
+    "sid": "definite-integral#8",
+    "field": "advanced.body",
+    "text": "For a function continuous on [a, b], the definite integral is defined as the limit of Riemann sums (below)."
+   },
+   {
+    "sid": "definite-integral#9",
+    "field": "advanced.body",
+    "text": "Not every integral can be worked out exactly, so numerical rules (midpoint, trapezoid, Simpson’s) estimate it with a finite number of strips; their error bounds shrink as n grows (as 1/n² for midpoint and trapezoid, 1/n⁴ for Simpson’s)."
+   },
+   {
+    "sid": "definite-integral#10",
+    "field": "advanced.body",
+    "text": "Physical and statistical uses: the work done by a force F(x) moving an object from x = a to x = b is ∫ₐᵇ F(x) dx, and the probability that a continuous random variable lies between a and b is the integral of its probability density from a to b."
+   },
+   {
+    "sid": "definite-integral#11",
+    "field": "analogy.text",
+    "text": "Estimating the area of an oddly shaped field by laying narrow strips of carpet across it and adding up the area of each strip."
+   },
+   {
+    "sid": "definite-integral#12",
+    "field": "analogy.limits",
+    "text": "Real strips have a finite width, so the total is only an estimate; the integral is the exact value reached as the strips become infinitely thin."
+   },
+   {
+    "sid": "definite-integral#13",
+    "field": "examples",
+    "text": "Work done by a varying force F(x) from x = a to x = b: W = ∫ₐᵇ F(x) dx."
+   },
+   {
+    "sid": "definite-integral#14",
+    "field": "examples",
+    "text": "Probability that a continuous random variable lies between a and b: P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx, where f is its probability density."
+   },
+   {
+    "sid": "definite-integral#15",
+    "field": "equations.expr",
+    "text": "Definite integral as a limit of Riemann sums: ∫ₐᵇ f(x) dx = lim(n→∞) Σᵢ₌₁ⁿ f(xᵢ*) Δx"
+   },
+   {
+    "sid": "definite-integral#16",
+    "field": "equations.validity",
+    "text": "Stated here for a function continuous on [a, b]."
+   },
+   {
+    "sid": "definite-integral#17",
+    "field": "equations.variable",
+    "text": "f(x) = the function (rate) being accumulated"
+   },
+   {
+    "sid": "definite-integral#18",
+    "field": "equations.variable",
+    "text": "a, b = lower and upper limits of the interval"
+   },
+   {
+    "sid": "definite-integral#19",
+    "field": "equations.variable",
+    "text": "n = number of strips"
+   },
+   {
+    "sid": "definite-integral#20",
+    "field": "equations.variable",
+    "text": "Δx = strip width, (b − a)/n"
+   },
+   {
+    "sid": "definite-integral#21",
+    "field": "equations.variable",
+    "text": "xᵢ* = a sample point inside the i-th strip"
+   },
+   {
+    "sid": "definite-integral#22",
+    "field": "misconceptions.claim",
+    "text": "An integral is always a positive area."
+   },
+   {
+    "sid": "definite-integral#23",
+    "field": "misconceptions.correction",
+    "text": "It is a net area: areas below the axis count as negative, so parts of the curve below the axis subtract."
+   }
+  ]
+ },
+ {
+  "slug": "fundamental-theorem-of-calculus",
+  "title": "The Fundamental Theorem of Calculus",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "nist-dlmf",
+    "title": "NIST Digital Library of Mathematical Functions",
+    "url": "https://dlmf.nist.gov/",
+    "usedFor": [
+     "Bessel functions: power series 10.2.2, J₋ₙ = (−1)ⁿJₙ 10.4.1, generating function (Jacobi–Anger) 10.12.1, J₀² + 2ΣJₖ² = 1 10.23.3",
+     "complementary error function 7.2.2 (Q(x) = ½ erfc(x/√2))"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "fundamental-theorem-of-calculus#1",
+    "field": "summary",
+    "text": "Differentiation and integration undo each other, so an area can be found from any antiderivative."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#2",
+    "field": "foundational.body",
+    "text": "The theorem links the two halves of calculus."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#3",
+    "field": "foundational.body",
+    "text": "Finding a rate (a derivative) and adding up a total (an integral) are opposite operations, like walking forward and walking back."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#4",
+    "field": "foundational.body",
+    "text": "Example: if you know your position at every moment, you can find your speed; if you know your speed at every moment and where you started, you can find your position."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#5",
+    "field": "intermediate.body",
+    "text": "Part 1: if you define a running total F(x) = ∫ₐˣ f(t) dt, then the rate at which that total grows is f itself: F′(x) = f(x)."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#6",
+    "field": "intermediate.body",
+    "text": "Part 2: to evaluate ∫ₐᵇ f(x) dx you do not need a Riemann sum."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#7",
+    "field": "intermediate.body",
+    "text": "Find any antiderivative F (a function whose derivative is f) and subtract: F(b) − F(a)."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#8",
+    "field": "advanced.body",
+    "text": "Both parts require f to be continuous on [a, b]."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#9",
+    "field": "advanced.body",
+    "text": "Part 2 turns the limit of a sum into a subtraction, which is why closed-form integration is possible; where no elementary antiderivative exists (for example e^(−x²)), integrals are evaluated numerically or through special functions such as the error function."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#10",
+    "field": "equations.expr",
+    "text": "FTC Part 1: d/dx ∫ₐˣ f(t) dt = f(x)"
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#11",
+    "field": "equations.validity",
+    "text": "f continuous on [a, b]."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#12",
+    "field": "equations.variable",
+    "text": "f = a continuous function on [a, b]"
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#13",
+    "field": "equations.variable",
+    "text": "t = dummy integration variable"
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#14",
+    "field": "equations.variable",
+    "text": "x = variable upper limit, a < x < b"
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#15",
+    "field": "equations.expr",
+    "text": "FTC Part 2: ∫ₐᵇ f(x) dx = F(b) − F(a)"
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#16",
+    "field": "equations.validity",
+    "text": "f continuous on [a, b]."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#17",
+    "field": "equations.variable",
+    "text": "F = any antiderivative of f, i.e."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#18",
+    "field": "equations.variable",
+    "text": "F′ = f"
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#19",
+    "field": "equations.variable",
+    "text": "a, b = limits of integration"
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#20",
+    "field": "misconceptions.claim",
+    "text": "You must choose a particular antiderivative to use Part 2."
+   },
+   {
+    "sid": "fundamental-theorem-of-calculus#21",
+    "field": "misconceptions.correction",
+    "text": "Any antiderivative works: the constant of integration cancels in F(b) − F(a)."
+   }
+  ]
+ },
+ {
+  "slug": "differential-equations",
+  "title": "Differential equations",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "maxwell-1868",
+    "title": "On Governors",
+    "url": "https://archive.org/details/philtrans07756741",
+    "usedFor": [
+     "what a governor is; four kinds of disturbance; stability when all roots are negative"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "differential-equations#1",
+    "field": "summary",
+    "text": "Equations that state how a quantity changes; solving one predicts how the quantity evolves from a starting value."
+   },
+   {
+    "sid": "differential-equations#2",
+    "field": "foundational.body",
+    "text": "A differential equation is a rule about change."
+   },
+   {
+    "sid": "differential-equations#3",
+    "field": "foundational.body",
+    "text": "Instead of saying what a quantity is, it says how fast it changes — for example, “a hot drink cools faster the hotter it is compared with the room.”"
+   },
+   {
+    "sid": "differential-equations#4",
+    "field": "foundational.body",
+    "text": "Given the rule and a starting value, you can work out the whole future of the quantity."
+   },
+   {
+    "sid": "differential-equations#5",
+    "field": "foundational.body",
+    "text": "Most of physics, engineering and population biology is written this way."
+   },
+   {
+    "sid": "differential-equations#6",
+    "field": "intermediate.body",
+    "text": "A differential equation involves an unknown function and one or more of its derivatives."
+   },
+   {
+    "sid": "differential-equations#7",
+    "field": "intermediate.body",
+    "text": "Its order is the highest derivative that appears."
+   },
+   {
+    "sid": "differential-equations#8",
+    "field": "intermediate.body",
+    "text": "A solution is a function that makes the equation true when substituted in."
+   },
+   {
+    "sid": "differential-equations#9",
+    "field": "intermediate.body",
+    "text": "A differential equation plus starting values is an initial-value problem."
+   },
+   {
+    "sid": "differential-equations#10",
+    "field": "intermediate.body",
+    "text": "A first-order equation needs one initial value; a second-order equation (like Newton’s second law for position) needs two, such as initial position and velocity."
+   },
+   {
+    "sid": "differential-equations#11",
+    "field": "advanced.body",
+    "text": "Linear equations with constant coefficients have closed-form solutions (exponentials and sinusoids); most nonlinear equations, such as the gravitational N-body problem, are solved numerically by stepping forward in small time steps (Euler, Runge–Kutta, symplectic integrators)."
+   },
+   {
+    "sid": "differential-equations#12",
+    "field": "advanced.body",
+    "text": "Numerical error depends on step size and method; long integrations of chaotic systems lose accuracy regardless."
+   },
+   {
+    "sid": "differential-equations#13",
+    "field": "advanced.steps",
+    "text": "Write the rate law, e.g. dy/dt = k·y."
+   },
+   {
+    "sid": "differential-equations#14",
+    "field": "advanced.steps",
+    "text": "Supply initial conditions (one per order)."
+   },
+   {
+    "sid": "differential-equations#15",
+    "field": "advanced.steps",
+    "text": "Solve analytically if possible; otherwise integrate numerically and check convergence by halving the step."
+   },
+   {
+    "sid": "differential-equations#16",
+    "field": "examples",
+    "text": "dy/dt = k·y: exponential growth or decay."
+   },
+   {
+    "sid": "differential-equations#17",
+    "field": "examples",
+    "text": "dq/dt = (V − q/C)/R: a capacitor charging through a resistor."
+   },
+   {
+    "sid": "differential-equations#18",
+    "field": "examples",
+    "text": "Newton’s second law: m·d²x/dt² = F."
+   },
+   {
+    "sid": "differential-equations#19",
+    "field": "equations.expr",
+    "text": "First-order linear rate law: dy/dt = k·y,  y(0) = y₀"
+   },
+   {
+    "sid": "differential-equations#20",
+    "field": "equations.validity",
+    "text": "Only when the rate is exactly proportional to the amount present."
+   },
+   {
+    "sid": "differential-equations#21",
+    "field": "equations.variable",
+    "text": "y = the quantity that changes"
+   },
+   {
+    "sid": "differential-equations#22",
+    "field": "equations.variable",
+    "text": "t = time"
+   },
+   {
+    "sid": "differential-equations#23",
+    "field": "equations.variable",
+    "text": "k = rate constant (per unit time); positive for growth, negative for decay"
+   },
+   {
+    "sid": "differential-equations#24",
+    "field": "equations.variable",
+    "text": "y₀ = initial value"
+   },
+   {
+    "sid": "differential-equations#25",
+    "field": "misconceptions.claim",
+    "text": "A differential equation has one solution."
+   },
+   {
+    "sid": "differential-equations#26",
+    "field": "misconceptions.correction",
+    "text": "It has a family of solutions; the initial values pick out one."
+   }
+  ]
+ },
+ {
+  "slug": "exponential-growth-decay",
+  "title": "Exponential growth and decay",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "lamar-exp-log-applications",
+    "title": "Algebra - Applications of Exponential and Logarithm Functions",
+    "url": "https://tutorial.math.lamar.edu/Classes/Alg/ExpLogApplications.aspx",
+    "usedFor": [
+     "Q = Q₀e^(kt): k > 0 grows without bound (exponential growth), k < 0 decays toward zero (exponential decay)",
+     "compound interest A = P(1 + r/m)^(tm); continuous compounding A = Pe^(rt)",
+     "Carbon-14 example Q = Q₀e^(−0.000124t): about 5589.897 years for half to decay, the half-life of Carbon 14"
+    ]
+   },
+   {
+    "id": "lamar-de-modeling",
+    "title": "Differential Equations - Modeling with First Order Differential Equations",
+    "url": "https://tutorial.math.lamar.edu/Classes/DE/Modeling.aspx",
+    "usedFor": [
+     "population growing at a rate proportional to the current population, birth rate rP; without outside factors P(t) = c·e^(rt)",
+     "model assumptions do not accurately depict reality in most cases"
+    ]
+   },
+   {
+    "id": "lamar-equilibrium-solutions",
+    "title": "Differential Equations - Equilibrium Solutions",
+    "url": "https://tutorial.math.lamar.edu/Classes/DE/EquilibriumSolutions.aspx",
+    "usedFor": [
+     "a population cannot grow forever at the same rate / without bound; logistic equation P′ = r(1 − P/K)P",
+     "r intrinsic growth rate; carrying capacity K is the maximum sustainable population for an area"
+    ]
+   },
+   {
+    "id": "hyperphysics-half-life",
+    "title": "Radioactive Half-Life",
+    "url": "https://hyperphysics.gsu.edu/hbase/Nuclear/halfli2.html",
+    "usedFor": [
+     "radioactive decay is a statistical process; the decay of any given nucleus is completely unpredictable; random decays lead to exponential decay; half-life = 0.693 × mean lifetime; mean lifetime = 1/λ"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "exponential-growth-decay#1",
+    "field": "summary",
+    "text": "When a quantity changes at a rate proportional to its size, it doubles (or halves) in equal time steps."
+   },
+   {
+    "sid": "exponential-growth-decay#2",
+    "field": "foundational.body",
+    "text": "Exponential change means a quantity is multiplied by the same factor in every equal time step."
+   },
+   {
+    "sid": "exponential-growth-decay#3",
+    "field": "foundational.body",
+    "text": "Money earning compound interest is an everyday example."
+   },
+   {
+    "sid": "exponential-growth-decay#4",
+    "field": "foundational.body",
+    "text": "Growth: the amount keeps doubling every “doubling time.” Decay: the amount keeps halving every “half-life,” shrinking toward zero."
+   },
+   {
+    "sid": "exponential-growth-decay#5",
+    "field": "intermediate.body",
+    "text": "If a quantity grows at a rate proportional to its current size, the solution is y = y₀e^(kt)."
+   },
+   {
+    "sid": "exponential-growth-decay#6",
+    "field": "intermediate.body",
+    "text": "With k > 0 it grows without bound; with k < 0 it decays toward zero."
+   },
+   {
+    "sid": "exponential-growth-decay#7",
+    "field": "intermediate.body",
+    "text": "Setting y = 2y₀ in y = y₀e^(kt) gives a doubling time T = ln 2 / k; the starting amount y₀ cancels, so T does not depend on how much you start with."
+   },
+   {
+    "sid": "exponential-growth-decay#8",
+    "field": "intermediate.body",
+    "text": "For decay the half-life is ln 2 times the mean lifetime 1/λ, about 0.693/λ."
+   },
+   {
+    "sid": "exponential-growth-decay#9",
+    "field": "intermediate.body",
+    "text": "A worked example that models carbon-14 decay as Q = Q₀e^(−0.000124t), t in years, gives a half-life of about 5,590 years."
+   },
+   {
+    "sid": "exponential-growth-decay#10",
+    "field": "advanced.body",
+    "text": "The model holds only while the growth rate stays proportional to the amount."
+   },
+   {
+    "sid": "exponential-growth-decay#11",
+    "field": "advanced.body",
+    "text": "A population cannot grow forever without bound; the logistic equation P′ = r(1 − P/K)P adds a carrying capacity K, the maximum population an area can sustain."
+   },
+   {
+    "sid": "exponential-growth-decay#12",
+    "field": "advanced.body",
+    "text": "Radioactive decay is a statistical process: when any given nucleus decays is unpredictable, yet many random decays give exponential decay."
+   },
+   {
+    "sid": "exponential-growth-decay#13",
+    "field": "advanced.body",
+    "text": "Integrating the decay law gives ln N = −λt + C, so a plot of ln N against time is a straight line of slope −λ."
+   },
+   {
+    "sid": "exponential-growth-decay#14",
+    "field": "analogy.text",
+    "text": "Folding a sheet of paper doubles its thickness with every fold."
+   },
+   {
+    "sid": "exponential-growth-decay#15",
+    "field": "analogy.limits",
+    "text": "Folding happens in whole steps; the exponential function changes smoothly and continuously."
+   },
+   {
+    "sid": "exponential-growth-decay#16",
+    "field": "equations.expr",
+    "text": "Exponential model: y(t) = y₀·e^(kt)"
+   },
+   {
+    "sid": "exponential-growth-decay#17",
+    "field": "equations.validity",
+    "text": "Rate of change exactly proportional to the amount present."
+   },
+   {
+    "sid": "exponential-growth-decay#18",
+    "field": "equations.variable",
+    "text": "y(t) = amount at time t"
+   },
+   {
+    "sid": "exponential-growth-decay#19",
+    "field": "equations.variable",
+    "text": "y₀ = initial amount"
+   },
+   {
+    "sid": "exponential-growth-decay#20",
+    "field": "equations.variable",
+    "text": "k = growth (k > 0) or decay (k < 0) constant, per unit time"
+   },
+   {
+    "sid": "exponential-growth-decay#21",
+    "field": "equations.variable",
+    "text": "t = time"
+   },
+   {
+    "sid": "exponential-growth-decay#22",
+    "field": "equations.expr",
+    "text": "Doubling time / half-life: T = ln 2 / |k|"
+   },
+   {
+    "sid": "exponential-growth-decay#23",
+    "field": "equations.variable",
+    "text": "T = doubling time (growth) or half-life (decay)"
+   },
+   {
+    "sid": "exponential-growth-decay#24",
+    "field": "equations.variable",
+    "text": "k = rate constant"
+   },
+   {
+    "sid": "exponential-growth-decay#25",
+    "field": "misconceptions.claim",
+    "text": "After two half-lives everything has gone."
+   },
+   {
+    "sid": "exponential-growth-decay#26",
+    "field": "misconceptions.correction",
+    "text": "After each half-life half of what remains is left: one quarter remains after two, one eighth after three."
+   },
+   {
+    "sid": "exponential-growth-decay#27",
+    "field": "misconceptions.claim",
+    "text": "Exponential growth can continue forever."
+   },
+   {
+    "sid": "exponential-growth-decay#28",
+    "field": "misconceptions.correction",
+    "text": "A real population cannot grow forever at the same rate; the logistic model levels off at a carrying capacity, the largest population an area can sustain."
+   }
+  ]
+ },
+ {
+  "slug": "vectors",
+  "title": "Vectors",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "hyperphysics-vectors",
+    "title": "Basic Vector Operations",
+    "url": "https://hyperphysics.gsu.edu/hbase/vect.html",
+    "usedFor": [
+     "a vector quantity needs both a magnitude and a direction, unlike a scalar, which is just a number",
+     "graphical addition: the beginning of B is placed at the end of A; the sum runs from the beginning to the end point",
+     "components found from right triangles can simply be added to give the components of the resultant"
+    ]
+   },
+   {
+    "id": "lamar-vectors-basics",
+    "title": "Calculus II - Vectors - The Basics",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/Vectors_Basics.aspx",
+    "usedFor": [
+     "vectors represent quantities that have both a magnitude and a direction; they give no information about where the quantity is applied",
+     "components a_i; 3-D form ⟨a₁, a₂, a₃⟩; magnitude ‖v‖ = √(a₁² + a₂² + a₃²), 2-D version by dropping the third component",
+     "any vector with magnitude 1 is a unit vector"
+    ]
+   },
+   {
+    "id": "lamar-vector-arithmetic",
+    "title": "Calculus II - Vector Arithmetic",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/VectorArithmetic.aspx",
+    "usedFor": [
+     "add vectors by adding corresponding components; geometrically the parallelogram law or triangle law",
+     "scalar multiplication multiplies every component by c; c > 1 stretches, c < 1 shrinks; a negative scalar makes the vector point in exactly the opposite direction"
+    ]
+   },
+   {
+    "id": "lamar-dot-product",
+    "title": "Calculus II - Dot Product",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/DotProduct.aspx",
+    "usedFor": [
+     "a·b = a₁b₁ + a₂b₂ + a₃b₃; a·b = ‖a‖‖b‖cos θ; orthogonal vectors (90°) have a·b = 0"
+    ]
+   },
+   {
+    "id": "lamar-cross-product",
+    "title": "Calculus II - Cross Product",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/CrossProduct.aspx",
+    "usedFor": [
+     "provided a×b ≠ 0, a×b is orthogonal to both a and b; ‖a×b‖ = ‖a‖‖b‖ sin θ"
+    ]
+   },
+   {
+    "id": "hyperphysics-scalar-product",
+    "title": "Scalar Product of Vectors",
+    "url": "https://hyperphysics.gsu.edu/hbase/vsca.html",
+    "usedFor": [
+     "scalar product formed from the component of one vector in the direction of the other; the angle between vectors can be found from it",
+     "one important physical application of the scalar product is the calculation of work",
+     "equals the sum of the products of corresponding components"
+    ]
+   },
+   {
+    "id": "hyperphysics-vector-product",
+    "title": "Vector Product of Vectors",
+    "url": "https://hyperphysics.gsu.edu/hbase/vvec.html",
+    "usedFor": [
+     "magnitude = product of the magnitudes times the sine of the angle; always perpendicular to both vectors; right-hand rule gives direction",
+     "appears in the calculation of torque and of the magnetic force on a moving charge"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "vectors#1",
+    "field": "summary",
+    "text": "A vector is a quantity with both size (magnitude) and direction, such as a velocity or a force."
+   },
+   {
+    "sid": "vectors#2",
+    "field": "foundational.body",
+    "text": "Some quantities need a direction as well as a size: to describe them you must give both a magnitude and a direction."
+   },
+   {
+    "sid": "vectors#3",
+    "field": "foundational.body",
+    "text": "These are vectors."
+   },
+   {
+    "sid": "vectors#4",
+    "field": "foundational.body",
+    "text": "Quantities that can be given by just a number are called scalars."
+   },
+   {
+    "sid": "vectors#5",
+    "field": "foundational.body",
+    "text": "A vector is drawn as an arrow: its length shows the size and it points in the direction."
+   },
+   {
+    "sid": "vectors#6",
+    "field": "foundational.body",
+    "text": "To add two vectors graphically, start the second arrow at the end of the first; the sum runs from the start of the first to the end of the second."
+   },
+   {
+    "sid": "vectors#7",
+    "field": "intermediate.body",
+    "text": "In a plane, a vector can be written by its components ⟨x, y⟩ — how far it goes along each axis."
+   },
+   {
+    "sid": "vectors#8",
+    "field": "intermediate.body",
+    "text": "Its magnitude (length) is √(x² + y²)."
+   },
+   {
+    "sid": "vectors#9",
+    "field": "intermediate.body",
+    "text": "To add vectors in components, add x to x and y to y; geometrically this is the triangle (or parallelogram) law."
+   },
+   {
+    "sid": "vectors#10",
+    "field": "intermediate.body",
+    "text": "Multiplying by a number multiplies every component: it stretches or shrinks the arrow, and a negative number also makes it point the opposite way."
+   },
+   {
+    "sid": "vectors#11",
+    "field": "intermediate.body",
+    "text": "A unit vector has magnitude 1."
+   },
+   {
+    "sid": "vectors#12",
+    "field": "advanced.body",
+    "text": "In three dimensions v = ⟨x, y, z⟩ with ‖v‖ = √(x² + y² + z²)."
+   },
+   {
+    "sid": "vectors#13",
+    "field": "advanced.body",
+    "text": "The dot product u·v = u₁v₁ + u₂v₂ + u₃v₃ = ‖u‖‖v‖cos θ is zero for perpendicular vectors; one important use is calculating work."
+   },
+   {
+    "sid": "vectors#14",
+    "field": "advanced.body",
+    "text": "The cross product u×v is perpendicular to both u and v, with magnitude ‖u‖‖v‖sin θ and direction given by the right-hand rule; it appears in torque and in the magnetic force on a moving charge."
+   },
+   {
+    "sid": "vectors#15",
+    "field": "advanced.body",
+    "text": "A vector carries only magnitude and direction, not the place where the quantity acts."
+   },
+   {
+    "sid": "vectors#16",
+    "field": "analogy.text",
+    "text": "Directions given as “3 blocks east, then 4 blocks north” are the components of a displacement vector of 5 blocks."
+   },
+   {
+    "sid": "vectors#17",
+    "field": "analogy.limits",
+    "text": "City blocks restrict you to a grid; a vector’s straight-line length is the 5-block diagonal you could not actually walk."
+   },
+   {
+    "sid": "vectors#18",
+    "field": "equations.expr",
+    "text": "Magnitude of a plane vector: ‖v‖ = √(x² + y²)"
+   },
+   {
+    "sid": "vectors#19",
+    "field": "equations.validity",
+    "text": "Perpendicular (Cartesian) axes."
+   },
+   {
+    "sid": "vectors#20",
+    "field": "equations.variable",
+    "text": "v = the vector ⟨x, y⟩"
+   },
+   {
+    "sid": "vectors#21",
+    "field": "equations.variable",
+    "text": "x, y = components along the two perpendicular axes"
+   },
+   {
+    "sid": "vectors#22",
+    "field": "equations.variable",
+    "text": "‖v‖ = magnitude (length), same unit as the components"
+   },
+   {
+    "sid": "vectors#23",
+    "field": "misconceptions.claim",
+    "text": "Adding two vectors of 3 and 4 always gives 7."
+   },
+   {
+    "sid": "vectors#24",
+    "field": "misconceptions.correction",
+    "text": "Only if they point the same way."
+   },
+   {
+    "sid": "vectors#25",
+    "field": "misconceptions.correction",
+    "text": "At right angles they give 5; opposite, they give 1."
+   }
+  ]
+ },
+ {
+  "slug": "probability-basics",
+  "title": "Probability",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "mit-1805-s22-probability-basics",
+    "title": "Probability: Terminology and Examples (18.05 Class 2 slides)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_lec02.pdf",
+    "usedFor": [
+     "experiment: a repeatable procedure; sample space: set of all possible outcomes S; event: a subset of the sample space",
+     "probability of each outcome between 0 and 1; total probability of all outcomes is 1; P(A) = Σ P(ω) over ω in A",
+     "fair coin: S = {H, T}, P(H) = P(T) = 0.5",
+     "complements P(Aᶜ) = 1 − P(A); disjoint events P(L ∪ R) = P(L) + P(R); inclusion–exclusion"
+    ]
+   },
+   {
+    "id": "mit-1805-s22-independence",
+    "title": "Conditional Probability, Independence, Bayes’ Theorem (18.05 Class 3 slides)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_lec03.pdf",
+    "usedFor": [
+     "A and B independent if the probability that one occurred is not affected by knowledge that the other occurred",
+     "independence ⇔ P(A|B) = P(A) ⇔ P(A ∩ B) = P(A)P(B); multiplication rule P(A ∩ B) = P(A|B)P(B)"
+    ]
+   },
+   {
+    "id": "mit-1805-s22-clt-lln",
+    "title": "Central Limit Theorem and the Law of Large Numbers (18.05 Class 6)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class06-prep-b.pdf",
+    "usedFor": [
+     "average of many measurements tends to give a better estimate than one, because random errors cancel",
+     "a defective or poorly calibrated device makes the average a highly accurate estimate of the wrong thing: systematic error, not controlled by the LoLN",
+     "LoLN for i.i.d. samples: as n grows the probability that the average is close to μ goes to 1; fair-coin example (1000 heads in 1000 flips possible but very unlikely)",
+     "CLT: for large n the average X̄ₙ ≈ N(μ, σ²/n), σ_X̄ = σ/√n; applies whenever Xᵢ has a mean and a variance",
+     "often n need not be large; asymmetric (exponential) densities take more terms to converge than uniform ones",
+     "normal: within 1, 2, 3 standard deviations ≈ 0.68, 0.95, 0.997; polling margin of error ±1/√n"
+    ]
+   },
+   {
+    "id": "lamar-probability",
+    "title": "Calculus II - Probability",
+    "url": "https://tutorial.math.lamar.edu/Classes/CalcII/Probability.aspx",
+    "usedFor": [
+     "every continuous random variable has a probability density function f(x) ≥ 0 with ∫ f(x) dx over all x = 1",
+     "P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "probability-basics#1",
+    "field": "summary",
+    "text": "A number from 0 to 1 describing how likely an outcome is; over many repeats, observed frequencies approach it."
+   },
+   {
+    "sid": "probability-basics#2",
+    "field": "foundational.body",
+    "text": "Probability measures how likely something is, as a number between 0 and 1; the probabilities of all the possible outcomes add up to 1."
+   },
+   {
+    "sid": "probability-basics#3",
+    "field": "foundational.body",
+    "text": "A fair coin lands heads with probability 0.5."
+   },
+   {
+    "sid": "probability-basics#4",
+    "field": "foundational.body",
+    "text": "You cannot predict one coin toss, but the more times you toss a fair coin, the more likely it is that the fraction of heads is close to one half."
+   },
+   {
+    "sid": "probability-basics#5",
+    "field": "intermediate.body",
+    "text": "An experiment is a repeatable procedure; the set of all its possible outcomes is the sample space S; an event is a subset of the sample space."
+   },
+   {
+    "sid": "probability-basics#6",
+    "field": "intermediate.body",
+    "text": "The probability of an event is the sum of the probabilities of its outcomes, so when all n(S) outcomes are equally likely, P(A) = n(A)/n(S)."
+   },
+   {
+    "sid": "probability-basics#7",
+    "field": "intermediate.body",
+    "text": "For disjoint events (no outcomes in common), P(A or B) = P(A) + P(B), and P(not A) = 1 − P(A)."
+   },
+   {
+    "sid": "probability-basics#8",
+    "field": "intermediate.body",
+    "text": "Events are independent when knowing that one happened does not change the probability of the other; then P(A and B) = P(A)·P(B)."
+   },
+   {
+    "sid": "probability-basics#9",
+    "field": "advanced.body",
+    "text": "The law of large numbers: for independent repeats with mean μ, the probability that the average of n results is within any small distance of μ goes to 1 as n grows."
+   },
+   {
+    "sid": "probability-basics#10",
+    "field": "advanced.body",
+    "text": "It is a statement about probability, not a guarantee: 1000 heads in 1000 fair tosses is possible, just very unlikely."
+   },
+   {
+    "sid": "probability-basics#11",
+    "field": "advanced.body",
+    "text": "A continuous random variable has a probability density f(x) ≥ 0 with total integral 1, and P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx."
+   },
+   {
+    "sid": "probability-basics#12",
+    "field": "advanced.body",
+    "text": "In polling, the rule of thumb is that a sample of n people gives a margin of error of about ±1/√n."
+   },
+   {
+    "sid": "probability-basics#13",
+    "field": "equations.expr",
+    "text": "Equally likely outcomes: P(A) = n(A) / n(S)"
+   },
+   {
+    "sid": "probability-basics#14",
+    "field": "equations.validity",
+    "text": "Only when every outcome is equally likely."
+   },
+   {
+    "sid": "probability-basics#15",
+    "field": "equations.variable",
+    "text": "P(A) = probability of event A (dimensionless, 0–1)"
+   },
+   {
+    "sid": "probability-basics#16",
+    "field": "equations.variable",
+    "text": "n(A) = number of outcomes in A"
+   },
+   {
+    "sid": "probability-basics#17",
+    "field": "equations.variable",
+    "text": "n(S) = number of outcomes in the sample space"
+   },
+   {
+    "sid": "probability-basics#18",
+    "field": "equations.expr",
+    "text": "Independent events: P(A and B) = P(A)·P(B)"
+   },
+   {
+    "sid": "probability-basics#19",
+    "field": "equations.validity",
+    "text": "Only for independent events."
+   },
+   {
+    "sid": "probability-basics#20",
+    "field": "equations.variable",
+    "text": "A, B = independent events"
+   },
+   {
+    "sid": "probability-basics#21",
+    "field": "misconceptions.claim",
+    "text": "After five heads in a row, tails is “due”."
+   },
+   {
+    "sid": "probability-basics#22",
+    "field": "misconceptions.correction",
+    "text": "Independent tosses do not affect each other: knowing the earlier results does not change the probability of the next one, so for a fair coin tails is still 1/2."
+   }
+  ]
+ },
+ {
+  "slug": "mean-and-standard-deviation",
+  "title": "Mean and standard deviation",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "nist-ehandbook-location",
+    "title": "1.3.5.1. Measures of Location",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "usedFor": [
+     "mean = sum of the data points divided by the number of data points, Ȳ = ΣYᵢ/N; median splits the data in half",
+     "extreme values in the tails distort the mean but not the median; for such data the median is a better estimate of location"
+    ]
+   },
+   {
+    "id": "nist-ehandbook-scale",
+    "title": "1.3.5.6. Measures of Scale",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+    "usedFor": [
+     "variance s² = Σ(Yᵢ − Ȳ)²/(N − 1), roughly the average squared distance from the mean; standard deviation is its square root and restores the original data units",
+     "variance and standard deviation can be greatly affected by tail behaviour / extreme values (lack robustness of validity)",
+     "interquartile range = 75th minus 25th percentile; it and the median absolute deviation have robustness of validity"
+    ]
+   },
+   {
+    "id": "mit-1805-s22-clt-lln",
+    "title": "Central Limit Theorem and the Law of Large Numbers (18.05 Class 6)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class06-prep-b.pdf",
+    "usedFor": [
+     "average of many measurements tends to give a better estimate than one, because random errors cancel",
+     "a defective or poorly calibrated device makes the average a highly accurate estimate of the wrong thing: systematic error, not controlled by the LoLN",
+     "LoLN for i.i.d. samples: as n grows the probability that the average is close to μ goes to 1; fair-coin example (1000 heads in 1000 flips possible but very unlikely)",
+     "CLT: for large n the average X̄ₙ ≈ N(μ, σ²/n), σ_X̄ = σ/√n; applies whenever Xᵢ has a mean and a variance",
+     "often n need not be large; asymmetric (exponential) densities take more terms to converge than uniform ones",
+     "normal: within 1, 2, 3 standard deviations ≈ 0.68, 0.95, 0.997; polling margin of error ±1/√n"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mean-and-standard-deviation#1",
+    "field": "summary",
+    "text": "The mean is the typical value of a data set; the standard deviation says how far values usually are from it."
+   },
+   {
+    "sid": "mean-and-standard-deviation#2",
+    "field": "foundational.body",
+    "text": "The mean (average) is the sum of the values divided by the number of values."
+   },
+   {
+    "sid": "mean-and-standard-deviation#3",
+    "field": "foundational.body",
+    "text": "The standard deviation tells you how spread out the values are around the mean: small means they cluster close to it, large means they are scattered."
+   },
+   {
+    "sid": "mean-and-standard-deviation#4",
+    "field": "foundational.body",
+    "text": "Two classes can both average 70 % on a test; one where everyone scored 68–72 has a small standard deviation, one where scores ran from 40 to 100 has a large one."
+   },
+   {
+    "sid": "mean-and-standard-deviation#5",
+    "field": "intermediate.body",
+    "text": "The sample mean is x̄ = Σx / n."
+   },
+   {
+    "sid": "mean-and-standard-deviation#6",
+    "field": "intermediate.body",
+    "text": "The variance is the sum of squared distances from the mean divided by n − 1, roughly the average squared distance from the mean."
+   },
+   {
+    "sid": "mean-and-standard-deviation#7",
+    "field": "intermediate.body",
+    "text": "The standard deviation s is its square root, which puts the spread back into the same units as the data."
+   },
+   {
+    "sid": "mean-and-standard-deviation#8",
+    "field": "intermediate.body",
+    "text": "The average of many measurements of the same quantity tends to be a better estimate than a single measurement, because the random errors of the individual measurements partly cancel."
+   },
+   {
+    "sid": "mean-and-standard-deviation#9",
+    "field": "advanced.body",
+    "text": "The mean and standard deviation are not robust: extreme values in the tails of the data can distort both."
+   },
+   {
+    "sid": "mean-and-standard-deviation#10",
+    "field": "advanced.body",
+    "text": "The median (the middle value) and the interquartile range (75th percentile minus 25th percentile) are not thrown off in this way, so for data with extreme values the median is a better measure of the centre."
+   },
+   {
+    "sid": "mean-and-standard-deviation#11",
+    "field": "equations.expr",
+    "text": "Sample mean: x̄ = (Σ xᵢ) / n"
+   },
+   {
+    "sid": "mean-and-standard-deviation#12",
+    "field": "equations.variable",
+    "text": "x̄ = sample mean"
+   },
+   {
+    "sid": "mean-and-standard-deviation#13",
+    "field": "equations.variable",
+    "text": "xᵢ = the i-th data value"
+   },
+   {
+    "sid": "mean-and-standard-deviation#14",
+    "field": "equations.variable",
+    "text": "n = number of values"
+   },
+   {
+    "sid": "mean-and-standard-deviation#15",
+    "field": "equations.expr",
+    "text": "Sample standard deviation: s = √[ Σ (xᵢ − x̄)² / (n − 1) ]"
+   },
+   {
+    "sid": "mean-and-standard-deviation#16",
+    "field": "equations.validity",
+    "text": "Describes spread for any data, but extreme values in the tails can distort it."
+   },
+   {
+    "sid": "mean-and-standard-deviation#17",
+    "field": "equations.variable",
+    "text": "s = sample standard deviation (units of the data)"
+   },
+   {
+    "sid": "mean-and-standard-deviation#18",
+    "field": "equations.variable",
+    "text": "xᵢ = data values"
+   },
+   {
+    "sid": "mean-and-standard-deviation#19",
+    "field": "equations.variable",
+    "text": "x̄ = sample mean"
+   },
+   {
+    "sid": "mean-and-standard-deviation#20",
+    "field": "equations.variable",
+    "text": "n = sample size"
+   },
+   {
+    "sid": "mean-and-standard-deviation#21",
+    "field": "misconceptions.claim",
+    "text": "The mean is always a value that actually occurs in the data."
+   },
+   {
+    "sid": "mean-and-standard-deviation#22",
+    "field": "misconceptions.correction",
+    "text": "The mean of 1 and 2 is 1.5, which is not in the data."
+   }
+  ]
+ },
+ {
+  "slug": "central-limit-theorem",
+  "title": "The central limit theorem",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "nist-ehandbook-normal",
+    "title": "1.3.6.6.1. Normal Distribution",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm",
+    "usedFor": [
+     "CLT: as N becomes large the sampling distribution of the mean becomes approximately normal regardless of the original distribution, is centred at μ, and its standard deviation approaches σ/√N"
+    ]
+   },
+   {
+    "id": "mit-1805-s22-clt-lln",
+    "title": "Central Limit Theorem and the Law of Large Numbers (18.05 Class 6)",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class06-prep-b.pdf",
+    "usedFor": [
+     "average of many measurements tends to give a better estimate than one, because random errors cancel",
+     "a defective or poorly calibrated device makes the average a highly accurate estimate of the wrong thing: systematic error, not controlled by the LoLN",
+     "LoLN for i.i.d. samples: as n grows the probability that the average is close to μ goes to 1; fair-coin example (1000 heads in 1000 flips possible but very unlikely)",
+     "CLT: for large n the average X̄ₙ ≈ N(μ, σ²/n), σ_X̄ = σ/√n; applies whenever Xᵢ has a mean and a variance",
+     "often n need not be large; asymmetric (exponential) densities take more terms to converge than uniform ones",
+     "normal: within 1, 2, 3 standard deviations ≈ 0.68, 0.95, 0.997; polling margin of error ±1/√n"
+    ]
+   },
+   {
+    "id": "nist-ehandbook-gauge-remedies",
+    "title": "2.4.5.6. Remedial actions and strategies",
+    "url": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc456.htm",
+    "usedFor": [
+     "the standard deviation of the average is reduced by a factor of 1/√n when n measurements are averaged"
+    ]
+   },
+   {
+    "id": "nist-ehandbook-bias",
+    "title": "2.1.1.3. Bias and Accuracy",
+    "url": "https://www.itl.nist.gov/div898/handbook/mpc/section1/mpc113.htm",
+    "usedFor": [
+     "bias: difference between the average of measurements made on the same object and its true value",
+     "bias can be eliminated or reduced by calibration of standards and/or instruments"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "central-limit-theorem#1",
+    "field": "summary",
+    "text": "Averages of large samples follow a bell-shaped (normal) distribution whose width shrinks as 1/√n."
+   },
+   {
+    "sid": "central-limit-theorem#2",
+    "field": "foundational.body",
+    "text": "If you take many samples and work out the average of each, those averages pile up in a bell shape (a normal distribution) around the true average — even if the original data were not bell-shaped."
+   },
+   {
+    "sid": "central-limit-theorem#3",
+    "field": "foundational.body",
+    "text": "Bigger samples give averages that cluster more tightly."
+   },
+   {
+    "sid": "central-limit-theorem#4",
+    "field": "foundational.body",
+    "text": "This is why averaging repeated measurements makes a result more precise."
+   },
+   {
+    "sid": "central-limit-theorem#5",
+    "field": "intermediate.body",
+    "text": "The distribution of sample means is called the sampling distribution."
+   },
+   {
+    "sid": "central-limit-theorem#6",
+    "field": "intermediate.body",
+    "text": "As the sample size n increases, it approaches a normal distribution centred on the population mean μ, and its standard deviation approaches σ/√n, called the standard error."
+   },
+   {
+    "sid": "central-limit-theorem#7",
+    "field": "intermediate.body",
+    "text": "Because the standard error goes as 1/√n, quadrupling the sample size halves it."
+   },
+   {
+    "sid": "central-limit-theorem#8",
+    "field": "intermediate.body",
+    "text": "For a normal distribution about 68 %, 95 % and 99.7 % of values lie within 1, 2 and 3 standard deviations of the mean."
+   },
+   {
+    "sid": "central-limit-theorem#9",
+    "field": "advanced.body",
+    "text": "The theorem is about independent samples from the same distribution, and it applies whenever that distribution has a mean and a variance."
+   },
+   {
+    "sid": "central-limit-theorem#10",
+    "field": "advanced.body",
+    "text": "Often n need not be very large, but lopsided (asymmetric) distributions need more terms before the average looks normal than symmetric ones do."
+   },
+   {
+    "sid": "central-limit-theorem#11",
+    "field": "advanced.body",
+    "text": "It does not remove systematic error: if the measuring device is defective or poorly calibrated, the average of many measurements is a highly accurate estimate of the wrong thing."
+   },
+   {
+    "sid": "central-limit-theorem#12",
+    "field": "advanced.body",
+    "text": "That difference between the average and the true value is called bias, and it is reduced by calibration, not by more averaging."
+   },
+   {
+    "sid": "central-limit-theorem#13",
+    "field": "equations.expr",
+    "text": "Standard error of the mean: σ_x̄ = σ / √n"
+   },
+   {
+    "sid": "central-limit-theorem#14",
+    "field": "equations.validity",
+    "text": "Independent samples from one distribution that has a mean and a variance; σ/√n is approached as n becomes large."
+   },
+   {
+    "sid": "central-limit-theorem#15",
+    "field": "equations.variable",
+    "text": "σ_x̄ = standard deviation of the sample mean (standard error)"
+   },
+   {
+    "sid": "central-limit-theorem#16",
+    "field": "equations.variable",
+    "text": "σ = population standard deviation"
+   },
+   {
+    "sid": "central-limit-theorem#17",
+    "field": "equations.variable",
+    "text": "n = sample size"
+   },
+   {
+    "sid": "central-limit-theorem#18",
+    "field": "misconceptions.claim",
+    "text": "The CLT says the data themselves become normal with more samples."
+   },
+   {
+    "sid": "central-limit-theorem#19",
+    "field": "misconceptions.correction",
+    "text": "It is the distribution of the sample means that becomes approximately normal, regardless of the distribution of the original data."
+   },
+   {
+    "sid": "central-limit-theorem#20",
+    "field": "misconceptions.claim",
+    "text": "Averaging more readings fixes any measurement error."
+   },
+   {
+    "sid": "central-limit-theorem#21",
+    "field": "misconceptions.correction",
+    "text": "Averaging controls random error only; systematic error from a defective or poorly calibrated instrument stays."
+   }
+  ]
+ },
+ {
+  "slug": "boolean-algebra",
+  "title": "Boolean algebra",
+  "discipline": "mathematics",
+  "file": "src/shared/knowledge/concepts/mathematics.ts",
+  "sources": [
+   {
+    "id": "boole-1854",
+    "title": "An Investigation of the Laws of Thought",
+    "url": "https://archive.org/details/aninvestigation00boolgoog",
+    "usedFor": [
+     "the law x² = x, eq. (2), p. 31"
+    ]
+   },
+   {
+    "id": "shannon-1938",
+    "title": "A Symbolic Analysis of Relay and Switching Circuits",
+    "url": "https://archive.org/details/per_transactions-american-institute-of-electrical_1938_57",
+    "usedFor": [
+     "the analogy between switching circuits and Boolean logic; his hindrance convention and its dual (Table I and footnote, p. 714)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "boolean-algebra#1",
+    "field": "summary",
+    "text": "An algebra of true/false (1/0) values with AND, OR and NOT; the mathematics behind every digital circuit."
+   },
+   {
+    "sid": "boolean-algebra#2",
+    "field": "foundational.body",
+    "text": "Boolean algebra works with only two values: true and false, written 1 and 0."
+   },
+   {
+    "sid": "boolean-algebra#3",
+    "field": "foundational.body",
+    "text": "Instead of adding and multiplying ordinary numbers, it combines statements with AND, OR and NOT."
+   },
+   {
+    "sid": "boolean-algebra#4",
+    "field": "foundational.body",
+    "text": "Example: “the alarm sounds if the door is open AND the system is armed.” That rule is a Boolean expression, and a circuit can be built to follow it exactly."
+   },
+   {
+    "sid": "boolean-algebra#5",
+    "field": "intermediate.body",
+    "text": "AND gives 1 only when both inputs are 1; OR gives 1 when at least one input is 1; NOT swaps 1 and 0."
+   },
+   {
+    "sid": "boolean-algebra#6",
+    "field": "intermediate.body",
+    "text": "A truth table lists the output for every combination of inputs."
+   },
+   {
+    "sid": "boolean-algebra#7",
+    "field": "intermediate.body",
+    "text": "George Boole (1854) wrote the law x² = x: “x and x” is just x, true only for the values 0 and 1."
+   },
+   {
+    "sid": "boolean-algebra#8",
+    "field": "intermediate.body",
+    "text": "Claude Shannon (1938) showed that relay and switching circuits obey the same algebra, so logic could be designed with equations."
+   },
+   {
+    "sid": "boolean-algebra#9",
+    "field": "advanced.body",
+    "text": "Useful identities: De Morgan’s laws ¬(A∧B) = ¬A∨¬B and ¬(A∨B) = ¬A∧¬B; distributivity in both directions."
+   },
+   {
+    "sid": "boolean-algebra#10",
+    "field": "advanced.body",
+    "text": "Any Boolean function can be written as a sum of products from its truth table and then simplified."
+   },
+   {
+    "sid": "boolean-algebra#11",
+    "field": "advanced.body",
+    "text": "NAND alone (or NOR alone) is functionally complete — it can build every other function."
+   },
+   {
+    "sid": "boolean-algebra#12",
+    "field": "equations.expr",
+    "text": "Boole’s idempotent law: x² = x  (x·x = x)"
+   },
+   {
+    "sid": "boolean-algebra#13",
+    "field": "equations.validity",
+    "text": "Holds only for the values 0 and 1."
+   },
+   {
+    "sid": "boolean-algebra#14",
+    "field": "equations.variable",
+    "text": "x = a Boolean variable, 0 or 1"
+   },
+   {
+    "sid": "boolean-algebra#15",
+    "field": "equations.expr",
+    "text": "De Morgan’s laws: ¬(A ∧ B) = ¬A ∨ ¬B;  ¬(A ∨ B) = ¬A ∧ ¬B"
+   },
+   {
+    "sid": "boolean-algebra#16",
+    "field": "equations.variable",
+    "text": "A, B = Boolean variables"
+   },
+   {
+    "sid": "boolean-algebra#17",
+    "field": "equations.variable",
+    "text": "∧, ∨, ¬ = AND, OR, NOT"
+   },
+   {
+    "sid": "boolean-algebra#18",
+    "field": "misconceptions.claim",
+    "text": "In Boolean algebra 1 + 1 = 2."
+   },
+   {
+    "sid": "boolean-algebra#19",
+    "field": "misconceptions.correction",
+    "text": "With + read as OR, 1 + 1 = 1."
+   },
+   {
+    "sid": "boolean-algebra#20",
+    "field": "misconceptions.correction",
+    "text": "Binary arithmetic (where 1 + 1 = 10₂) is a different operation built from XOR and AND."
+   },
+   {
+    "sid": "boolean-algebra#21",
+    "field": "history (cites boole-1854)",
+    "text": "Boole stated the law x² = x as a law of thought in 1854."
+   },
+   {
+    "sid": "boolean-algebra#22",
+    "field": "history (cites shannon-1938)",
+    "text": "Shannon’s 1938 paper drew the analogy between relay switching circuits and Boolean logic."
+   }
+  ]
+ }
+]

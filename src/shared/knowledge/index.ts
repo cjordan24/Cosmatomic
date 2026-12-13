@@ -4,6 +4,7 @@
  * concepts/*.ts, glossary/*.ts and src/modes/sim/registry.ts; this file adds no content of its own.
  */
 import { registerEntity, registerRelationship } from '@/shared/scientific-relationships/registry';
+import { EDITORIAL_SOURCE_TEXT } from '@/shared/scientific-relationships/graph';
 import { SIMULATIONS as SIMS } from '@/modes/sim/registry';
 import type { Concept, GlossaryTerm, SimulationSpec, Slug, TaxonomyNode } from './schema';
 import { conceptRoute, simulationRoute } from './schema';
@@ -85,6 +86,9 @@ let registered = false;
  * Registers every concept (`concept:<slug>`) and simulation (`simulation:<slug>`) in the relationship
  * registry, plus one `explains` edge from each simulation to each concept it demonstrates. The edge's
  * source is the concept's first source; edges are skipped when the concept has none (no unsourced edges).
+ * Each concept's `prerequisites` become `builds-on` edges (concept → prerequisite) and its `related` list
+ * becomes `related-to` edges, one per unordered pair. These two types are editorial (see EDITORIAL_TYPES in
+ * graph.ts): they carry the label EDITORIAL_SOURCE_TEXT, not a Source id, because no cited source makes them.
  * Safe to call more than once.
  */
 export function registerKnowledgeEntities(): void {
@@ -99,6 +103,18 @@ export function registerKnowledgeEntities(): void {
       const source = getConcept(slug)?.sources[0];
       if (!source) continue;
       registerRelationship({ from: `simulation:${s.slug}`, to: `concept:${slug}`, type: 'explains', source });
+    }
+  }
+  const relatedPairs = new Set<string>();
+  for (const c of CONCEPTS) {
+    for (const p of c.prerequisites) {
+      if (getConcept(p)) registerRelationship({ from: `concept:${c.slug}`, to: `concept:${p}`, type: 'builds-on', source: EDITORIAL_SOURCE_TEXT });
+    }
+    for (const r of c.related) {
+      const key = [c.slug, r].sort().join('|');
+      if (r === c.slug || relatedPairs.has(key) || !getConcept(r)) continue;
+      relatedPairs.add(key);
+      registerRelationship({ from: `concept:${c.slug}`, to: `concept:${r}`, type: 'related-to', source: EDITORIAL_SOURCE_TEXT });
     }
   }
 }

@@ -602,25 +602,25 @@ export const CONCEPTS: Concept[] = [
     aliases: ['Ohm’s law', 'V = IR', 'electric current', 'resistance', 'potential difference'],
     discipline: 'physics',
     taxonomy: [...EM, 'electric-circuits'],
-    summary: 'Voltage pushes charge around a circuit, current is the flow rate of charge, and resistance limits it: V = I·R for ohmic conductors.',
+    summary: 'For many conductors, current is directly proportional to the applied voltage, and the ratio of voltage to current is called the resistance.',
     levels: {
       foundational: {
         body: [
-          'Electric current is the rate at which charge flows past a point, measured in amperes (amps). Voltage is the “push” that drives it, measured in volts. Resistance, in ohms, is how hard it is for current to flow.',
-          'A torch battery provides voltage; current flows through the bulb’s filament, and the energy given up in its resistance heats the filament until it glows. For an ordinary (ohmic) resistor, more voltage across it means proportionally more current.',
+          'Electric current is the rate at which charge flows past a point, measured in amperes (amps). Voltage, measured in volts, is the available energy per unit charge that drives the electric current around a closed circuit. Resistance, in ohms, is defined as the ratio of the voltage applied to the electric current that flows through it.',
+          'For an ordinary (ohmic) resistor, more voltage across it means proportionally more current.',
         ],
       },
       intermediate: {
         body: [
-          'Ohm’s law: for many conductors the current is proportional to the applied voltage, I = V/R. Materials for which V/I stays constant over a wide voltage range are called ohmic. A diode, which conducts current in one direction but not the other, is not ohmic; nor is a lamp filament, whose resistance rises as it heats up.',
-          'Power delivered to a component is P = V·I. In a resistor it becomes heat.',
-          'Current needs a complete loop (circuit). In a metal wire the moving charges are electrons; by convention current is drawn as if positive charges moved, from high voltage to low (from + to − through the external circuit), opposite to the electrons.',
+          'Ohm’s law: for many conductors the current is proportional to the applied voltage, I = V/R. Materials for which V/I stays constant over a wide voltage range are called ohmic. A p-n junction diode conducts current in the forward direction but not in the reverse direction.',
+          'For a resistor in a DC circuit the power is the product of applied voltage and current, P = V·I. Electric power is the rate at which electrical energy is converted to some other form, for example heat.',
+          'The voltage drives the electric current around a closed circuit. In a metal wire the moving charges are electrons; by convention current is drawn as if positive charges moved, from high voltage to low (from + to − through the external circuit), opposite to the electrons.',
         ],
       },
       advanced: {
         body: [
-          'Microscopically J = σE: current density is proportional to field, with conductivity σ = 1/ρ. Resistance of a uniform wire carrying direct current is R = ρL/A. Electron drift speeds in wires are small, of the order of millimetres per second, while the electrical signal travels along the wire at a speed of the order of the speed of light.',
-          'Validity: Ohm’s law is not a universal law but a property that many materials show: a material is ohmic only if V/I stays constant over a wide range of voltage. Resistance also depends on temperature (a copper wire’s resistance rises as it warms), so V = IR with a fixed R holds only at constant temperature. Measurement: an ammeter goes in series with the branch, a voltmeter in parallel with the element; every meter disturbs the circuit a little, so an ideal ammeter would have zero resistance and an ideal voltmeter infinite resistance.',
+          'Microscopically, Ohm\'s law depends on the drift velocity of charges being proportional to the electric field in the conductor; conductivity is σ = 1/ρ. Resistance of a uniform wire carrying direct current is R = ρL/A. Electron drift speeds in wires are small, of the order of millimetres per second, while the electrical signal travels along the wire at a speed of the order of the speed of light.',
+          'Ohm\'s law holds for many conductors, and a material is called ohmic if the ratio of voltage to current is constant over a wide range of voltages. The resistance of a conductor such as a copper wire increases with temperature, as shown by experiment. A voltmeter is connected in parallel and must have very high resistance, and an ammeter is connected in series and must have very low resistance, so neither appreciably changes the circuit.',
         ],
       },
     },
@@ -628,20 +628,20 @@ export const CONCEPTS: Concept[] = [
       { expr: 'V = I · R', name: 'Ohm’s law', variables: [
         { symbol: 'V', meaning: 'potential difference across the component', unit: 'V' },
         { symbol: 'I', meaning: 'current', unit: 'A' },
-        { symbol: 'R', meaning: 'resistance', unit: 'Ω' }], validity: 'Ohmic conductors at constant temperature.' },
+        { symbol: 'R', meaning: 'resistance', unit: 'Ω' }], validity: 'Ohmic materials, where the ratio of voltage to current is constant over a wide range of voltages.' },
       { expr: 'P = V · I = I²R', name: 'Electrical power', variables: [
         { symbol: 'P', meaning: 'power', unit: 'W' }, { symbol: 'V', meaning: 'potential difference across the component', unit: 'V' },
         { symbol: 'I', meaning: 'current', unit: 'A' }, { symbol: 'R', meaning: 'resistance (I²R form: resistors only)', unit: 'Ω' }] },
       { expr: 'R = ρ · L / A', name: 'Resistance of a uniform conductor', variables: [
         { symbol: 'ρ', meaning: 'resistivity', unit: 'Ω·m' }, { symbol: 'L', meaning: 'length', unit: 'm' }, { symbol: 'A', meaning: 'cross-sectional area', unit: 'm²' }] },
     ],
-    analogy: { text: 'Water in pipes: voltage is like pressure difference, current like flow rate, resistance like a narrow section of pipe.', limits: 'Water flow in a pipe and electric current in a wire are physically very different, so the analogy breaks down at some point. It leaves out the magnetic field around every current-carrying wire and the energy that field holds. And the charges that move are the free electrons already present throughout the metal (about one per atom in copper), not something poured in from the battery.' },
+    analogy: { text: 'Water in pipes: voltage is like pressure difference, current like flow rate, resistance like a narrow section of pipe.', limits: 'Water flow in a pipe and electric current in a wire are physically very different, so the analogy breaks down at some point. It leaves out the magnetic field around every current-carrying wire and the energy that field holds. In copper the charge carriers are the mobile electrons, and copper provides about one free electron per atom to conduction.' },
     misconceptions: [
-      { claim: 'Current is used up as it goes round a circuit.', correction: 'Current is the same all the way round a single loop; it is energy that is transferred to components.' },
+      { claim: 'Current is used up as it goes round a circuit.', correction: 'The current is the same in any cross-section of the circuit, because no charge is lost during the flow around the circuit.' },
       { claim: 'Electrons rush from the battery to the bulb at the speed of light.', correction: 'Electrons drift slowly, millimetres per second for ordinary currents. What travels at about the speed of light is the electrical signal, which is why a lamp lights as soon as the switch is flipped.' },
       { claim: 'Conventional current is “wrong”.', correction: 'It is a consistent convention that most references follow: in common applications, treating current as positive charge moving one way or negative charge moving the other gives identical results. (The Hall effect is an exception: its voltage has opposite polarity for positive and negative carriers.)' },
     ],
-    history: [{ text: 'Georg Simon Ohm published his mathematical treatment of the galvanic circuit in 1827.', source: 'ohm-1827' }],
+    history: [{ text: 'Georg Simon Ohm published Die galvanische Kette in 1827.', source: 'ohm-1827' }],
     prerequisites: ['electric-charge-and-coulombs-law'],
     related: ['kirchhoffs-circuit-rules', 'alternating-and-direct-current', 'rc-circuit-time-constant', 'ohms-law-engineering'],
     simulations: ['circuit-builder'],

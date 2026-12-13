@@ -1,0 +1,2835 @@
+[
+ {
+  "slug": "cell-types-prokaryote-eukaryote",
+  "title": "Prokaryotic and eukaryotic cells",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-glossary",
+    "title": "Talking Glossary of Genomic and Genetic Terms",
+    "url": "https://www.genome.gov/genetics-glossary",
+    "usedFor": [
+     "quoted definitions of amino acids, base pairs, codons, the genetic code, nucleotides, proteins, translation and uracil",
+     "quoted definitions of the cell, nucleus, mitochondria, ribosome, cell membrane, organelle and cytoplasm"
+    ]
+   },
+   {
+    "id": "seer-cell-structure",
+    "title": "SEER Training Modules: Cell Structure",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+    "usedFor": [
+     "plasma membrane as phospholipid bilayer with channel, carrier and receptor proteins; organelles; diffusion works only over short distances"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-types-prokaryote-eukaryote#1",
+    "field": "summary",
+    "text": "All life is made of cells."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#2",
+    "field": "summary",
+    "text": "Prokaryotes (bacteria, archaea) lack a nucleus; eukaryotes keep DNA in a nucleus and have membrane-bound organelles."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#3",
+    "field": "foundational.body",
+    "text": "A cell is the smallest unit that is alive: a tiny bag of watery fluid (cytoplasm) wrapped in a thin skin (the plasma membrane), carrying DNA instructions and ribosomes, the machines that build proteins."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#4",
+    "field": "foundational.body",
+    "text": "There are two basic designs."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#5",
+    "field": "foundational.body",
+    "text": "Prokaryotes, such as the bacteria in yogurt, have no nucleus (no inner compartment for their DNA)."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#6",
+    "field": "foundational.body",
+    "text": "Eukaryotes, including every plant, animal and fungus, keep their DNA in a nucleus and have many other inner compartments."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#7",
+    "field": "intermediate.body",
+    "text": "All cells share four parts: plasma membrane, cytoplasm, DNA and ribosomes."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#8",
+    "field": "intermediate.body",
+    "text": "Prokaryotes (domains Bacteria and Archaea) keep their DNA in a nucleoid region, not a membrane-bound nucleus, and many have a cell wall, a capsule, flagella or pili."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#9",
+    "field": "intermediate.body",
+    "text": "Eukaryotic cells have a nucleus, membrane-bound organelles and linear chromosomes."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#10",
+    "field": "intermediate.body",
+    "text": "They are usually much larger."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#11",
+    "field": "advanced.body",
+    "text": "Size differences matter because exchange happens across the surface while demand scales with volume (see surface-area-to-volume)."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#12",
+    "field": "advanced.body",
+    "text": "Internal membranes let eukaryotes compartmentalise reactions and transport materials internally rather than relying on diffusion alone."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#13",
+    "field": "advanced.body",
+    "text": "The two-category split is a simplification of the three-domain view: Archaea and Bacteria are both prokaryotic but differ deeply in membrane lipids and molecular machinery."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#14",
+    "field": "analogy.text",
+    "text": "A prokaryote is a one-room workshop with the blueprints on the bench; a eukaryote is a factory with a locked archive (nucleus) and separate departments (organelles)."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#15",
+    "field": "analogy.limits",
+    "text": "Cells are not designed and have no managers; “rooms” are dynamic membranes, and many prokaryotes are highly organised internally without membranes."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#16",
+    "field": "examples",
+    "text": "Escherichia coli (a prokaryote) beside a human cheek cell (a eukaryote)."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#17",
+    "field": "misconceptions.claim",
+    "text": "Bacteria are just small, simple versions of our cells."
+   },
+   {
+    "sid": "cell-types-prokaryote-eukaryote#18",
+    "field": "misconceptions.correction",
+    "text": "Prokaryotes are a different architecture with their own sophisticated machinery, not a miniature eukaryote."
+   }
+  ]
+ },
+ {
+  "slug": "eukaryotic-organelles",
+  "title": "Organelles of the eukaryotic cell",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "seer-cell-structure",
+    "title": "SEER Training Modules: Cell Structure",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+    "usedFor": [
+     "plasma membrane as phospholipid bilayer with channel, carrier and receptor proteins; organelles; diffusion works only over short distances"
+    ]
+   },
+   {
+    "id": "nigms-biobeat-organelles-2021",
+    "title": "Take a Tour of Your Cells’ Organelles!",
+    "url": "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+    "usedFor": [
+     "organelle size table (cell 30 µm, nucleus 5 µm, mitochondrion 1–2 µm, lysosome 50–3000 nm, ribosome 20–30 nm)"
+    ]
+   },
+   {
+    "id": "nhgri-glossary",
+    "title": "Talking Glossary of Genomic and Genetic Terms",
+    "url": "https://www.genome.gov/genetics-glossary",
+    "usedFor": [
+     "quoted definitions of amino acids, base pairs, codons, the genetic code, nucleotides, proteins, translation and uracil",
+     "quoted definitions of the cell, nucleus, mitochondria, ribosome, cell membrane, organelle and cytoplasm"
+    ]
+   },
+   {
+    "id": "nigms-glossary",
+    "title": "NIGMS Glossary",
+    "url": "https://nigms.nih.gov/education/glossary",
+    "usedFor": [
+     "quoted definitions of cells and organelles",
+     "quoted definitions of photosynthesis, viruses, microbes, microorganisms, fungi, yeast and pathogens"
+    ]
+   },
+   {
+    "id": "kimball-bio-nucleus",
+    "title": "The Nucleus (Biology, Kimball §3.3)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.03%3A_The_Nucleus",
+    "usedFor": [
+     "nuclear envelope: two membranes whose lumen is continuous with the ER; thousands of nuclear pore complexes built from nucleoporins; active transport needing energy and cargo-specific carriers; nuclear localization sequence (import) and nuclear export sequence (export)",
+     "nucleolus makes 28S, 18S and 5.8S rRNA",
+     "electron micrograph of chromatin shows nucleosomes as “beads on a string”; chromosome-specific fluorescent stains label two nuclear regions (chromosome territories)"
+    ]
+   },
+   {
+    "id": "kimball-bio-ribosomes",
+    "title": "Ribosomes (Biology, Kimball §3.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.04%3A_Ribosomes",
+    "usedFor": [
+     "ribosomes about 20 nm, resolved only by electron microscope",
+     "free ribosomes make cytosolic proteins; ER-bound ribosomes make proteins for secretion, plasma membrane and lysosomes, pushed into the ER lumen as made, then processed in the Golgi",
+     "S value = sedimentation coefficient, the rate at which particles are spun down in the ultracentrifuge; S values not additive; bacterial 70S (50S + 30S), eukaryotic 80S (60S + 40S), mitochondrial 55S; mitochondrial ribosomes make 13 inner-membrane proteins"
+    ]
+   },
+   {
+    "id": "kimball-bio-endoplasmic-reticulum",
+    "title": "Endoplasmic Reticulum (Biology, Kimball §3.5)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.05%3A_Endoplasmic_Reticulum",
+    "usedFor": [
+     "growing polypeptide inserted into the RER membrane; secreted proteins enter the lumen, transmembrane proteins stay in the membrane; extensive (mainly N-linked) glycosylation in the lumen",
+     "SER lacks ribosomes; major function lipid synthesis, including steroids"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "eukaryotic-organelles#1",
+    "field": "summary",
+    "text": "Organelles are compartments with set jobs: the nucleus stores DNA, mitochondria make ATP, the ER and Golgi build and ship proteins and lipids."
+   },
+   {
+    "sid": "eukaryotic-organelles#2",
+    "field": "foundational.body",
+    "text": "An organelle (“little organ”) is a compartment inside a cell that does one job, the way a kitchen, office and post room each do one job in a building."
+   },
+   {
+    "sid": "eukaryotic-organelles#3",
+    "field": "foundational.body",
+    "text": "The nucleus stores the DNA instructions."
+   },
+   {
+    "sid": "eukaryotic-organelles#4",
+    "field": "foundational.body",
+    "text": "Ribosomes build proteins."
+   },
+   {
+    "sid": "eukaryotic-organelles#5",
+    "field": "foundational.body",
+    "text": "Mitochondria release energy from food."
+   },
+   {
+    "sid": "eukaryotic-organelles#6",
+    "field": "foundational.body",
+    "text": "The endoplasmic reticulum (ER) and Golgi apparatus build, package and ship products."
+   },
+   {
+    "sid": "eukaryotic-organelles#7",
+    "field": "foundational.body",
+    "text": "Lysosomes break down waste."
+   },
+   {
+    "sid": "eukaryotic-organelles#8",
+    "field": "foundational.body",
+    "text": "Plant cells also have chloroplasts for photosynthesis, a cell wall and a large central vacuole."
+   },
+   {
+    "sid": "eukaryotic-organelles#9",
+    "field": "intermediate.body",
+    "text": "The nucleus holds chromosomes and its nucleolus assembles ribosomal subunits."
+   },
+   {
+    "sid": "eukaryotic-organelles#10",
+    "field": "intermediate.body",
+    "text": "Rough ER (studded with ribosomes) makes proteins destined for membranes or export; the Golgi modifies and sorts them into vesicles."
+   },
+   {
+    "sid": "eukaryotic-organelles#11",
+    "field": "intermediate.body",
+    "text": "Smooth ER makes lipids."
+   },
+   {
+    "sid": "eukaryotic-organelles#12",
+    "field": "intermediate.body",
+    "text": "Peroxisomes break down fatty acids and neutralise hydrogen peroxide."
+   },
+   {
+    "sid": "eukaryotic-organelles#13",
+    "field": "intermediate.body",
+    "text": "Lysosomes digest macromolecules and worn-out organelles."
+   },
+   {
+    "sid": "eukaryotic-organelles#14",
+    "field": "intermediate.body",
+    "text": "Mitochondria have a folded inner membrane (cristae) where aerobic respiration makes most ATP."
+   },
+   {
+    "sid": "eukaryotic-organelles#15",
+    "field": "intermediate.body",
+    "text": "Plant cells add chloroplasts, a cellulose wall and a central vacuole, and generally lack centrosomes and lysosomes."
+   },
+   {
+    "sid": "eukaryotic-organelles#16",
+    "field": "advanced.body",
+    "text": "Traffic between compartments is controlled."
+   },
+   {
+    "sid": "eukaryotic-organelles#17",
+    "field": "advanced.body",
+    "text": "The nuclear envelope is two membranes whose lumen is continuous with that of the ER, so the “rooms” are not fully separate."
+   },
+   {
+    "sid": "eukaryotic-organelles#18",
+    "field": "advanced.body",
+    "text": "Thousands of nuclear pore complexes, built from proteins called nucleoporins, perforate it."
+   },
+   {
+    "sid": "eukaryotic-organelles#19",
+    "field": "advanced.body",
+    "text": "Transport through them needs energy and cargo-specific carriers: proteins bound for the nucleus carry a nuclear localization sequence, and molecules leaving carry a nuclear export sequence."
+   },
+   {
+    "sid": "eukaryotic-organelles#20",
+    "field": "advanced.body",
+    "text": "Free ribosomes make proteins used in the cytosol."
+   },
+   {
+    "sid": "eukaryotic-organelles#21",
+    "field": "advanced.body",
+    "text": "Ribosomes on the rough ER make proteins for secretion, the plasma membrane and lysosomes, pushing them into the ER as they are made."
+   },
+   {
+    "sid": "eukaryotic-organelles#22",
+    "field": "advanced.body",
+    "text": "There the proteins are extensively glycosylated (mainly N-linked) before processing in the Golgi."
+   },
+   {
+    "sid": "eukaryotic-organelles#23",
+    "field": "advanced.body",
+    "text": "The smooth ER lacks ribosomes; its major job is making lipids, including steroids."
+   },
+   {
+    "sid": "eukaryotic-organelles#24",
+    "field": "advanced.body",
+    "text": "Ribosomes, about 20 nm across, can be resolved only with an electron microscope."
+   },
+   {
+    "sid": "eukaryotic-organelles#25",
+    "field": "advanced.body",
+    "text": "They are classed by how fast they sediment in an ultracentrifuge, by their S value (sedimentation coefficient): 80S in the eukaryotic cytosol (60S + 40S subunits), 70S in bacteria and 55S in mitochondria."
+   },
+   {
+    "sid": "eukaryotic-organelles#26",
+    "field": "advanced.body",
+    "text": "S values are not additive, which is why the subunits do not sum to the whole."
+   },
+   {
+    "sid": "eukaryotic-organelles#27",
+    "field": "advanced.body",
+    "text": "Electron micrographs also show chromatin as nucleosome “beads on a string”, and chromosome-specific fluorescent stains show each chromosome occupying its own territory in the nucleus."
+   },
+   {
+    "sid": "eukaryotic-organelles#28",
+    "field": "analogy.text",
+    "text": "Organelles are departments of a factory: archive (nucleus), assembly lines (ribosomes, ER), shipping (Golgi), power plant (mitochondria), recycling (lysosomes)."
+   },
+   {
+    "sid": "eukaryotic-organelles#29",
+    "field": "analogy.limits",
+    "text": "Organelles constantly exchange membrane and material, change number and shape, and are not fixed rooms; there is no central manager."
+   },
+   {
+    "sid": "eukaryotic-organelles#30",
+    "field": "misconceptions.claim",
+    "text": "Plant cells do not have mitochondria because they have chloroplasts."
+   },
+   {
+    "sid": "eukaryotic-organelles#31",
+    "field": "misconceptions.correction",
+    "text": "Plant cells have both: chloroplasts make sugar, mitochondria break it down to make ATP."
+   }
+  ]
+ },
+ {
+  "slug": "cell-size-surface-volume",
+  "title": "Why cells are small: surface area to volume",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "mccarty-2025-cell-size",
+    "title": "What Limits a Cell’s Size?",
+    "url": "https://press.asimov.com/articles/cell-size",
+    "usedFor": [
+     "for a roughly spherical cell volume grows with the cube of the radius and surface with the square, so volume outgrows surface; elongated or donut shapes have higher ratios",
+     "diffusion: a typical protein crosses a ~1 µm bacterium in ~0.01 s but takes more than six hours to move 1 cm",
+     "red blood cells ~8 µm biconcave discs; Thiomargarita magnifica exceeds 1 cm by filling 65–80 % of its volume with a vacuole; compartmentalisation in eukaryotes"
+    ]
+   },
+   {
+    "id": "kimball-bio-membrane-transport",
+    "title": "Diffusion, Active Transport and Membrane Channels (Biology, Kimball §3.23)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.23%3A_Diffusion_Active_Transport_and_Membrane_Channels",
+    "usedFor": [
+     "all cells acquire the molecules and ions they need from the extracellular fluid across the plasma membrane",
+     "active transport moves molecules or ions against their concentration gradient, needs a transporter and energy, usually ATP; direct vs indirect active transport",
+     "Na⁺/K⁺ ATPase pumps 3 Na⁺ out for 2 K⁺ in; cytosolic K⁺ up to 20× ECF, ECF Na⁺ up to 10× cytosol; helps make the interior negative; almost one-third of mitochondrial energy in animal cells runs this pump",
+     "symport (Na⁺/glucose transporter in intestine and kidney) and antiport pumps driven by the Na⁺ gradient",
+     "W5: lipid bilayer permeable to water and a few small uncharged molecules (O₂, CO₂) but not to ions or small hydrophilic molecules like glucose; patch clamp with a ~0.5 µm pipette shows channels open and close all-or-none; Neher and Sakmann, Nobel Prize 1991"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-size-surface-volume#1",
+    "field": "summary",
+    "text": "As a cell grows its volume rises faster than its surface, so the membrane eventually cannot supply it; this limits cell size."
+   },
+   {
+    "sid": "cell-size-surface-volume#2",
+    "field": "foundational.body",
+    "text": "Everything a cell takes in or gets rid of must cross its surface, the membrane."
+   },
+   {
+    "sid": "cell-size-surface-volume#3",
+    "field": "foundational.body",
+    "text": "As a cell grows, its volume (the part that needs supplying) grows faster than its surface, so a big cell has less surface for its size."
+   },
+   {
+    "sid": "cell-size-surface-volume#4",
+    "field": "foundational.body",
+    "text": "Inside the cell, molecules mostly get around by diffusion, which is fast over tiny distances and very slow over long ones."
+   },
+   {
+    "sid": "cell-size-surface-volume#5",
+    "field": "foundational.body",
+    "text": "Both facts help explain why cells are so small."
+   },
+   {
+    "sid": "cell-size-surface-volume#6",
+    "field": "intermediate.body",
+    "text": "For a roughly spherical cell, volume grows with the cube of the radius and surface area with its square, so the surface-to-volume ratio falls as the cell gets bigger."
+   },
+   {
+    "sid": "cell-size-surface-volume#7",
+    "field": "intermediate.body",
+    "text": "Elongated or donut-shaped cells have a higher ratio than a sphere of the same volume."
+   },
+   {
+    "sid": "cell-size-surface-volume#8",
+    "field": "intermediate.body",
+    "text": "Diffusion sets a second limit: a typical protein crosses a bacterium about 1 µm wide in roughly 0.01 s, but would take more than six hours to move 1 cm."
+   },
+   {
+    "sid": "cell-size-surface-volume#9",
+    "field": "advanced.body",
+    "text": "Shapes and structures show the trade-off."
+   },
+   {
+    "sid": "cell-size-surface-volume#10",
+    "field": "advanced.body",
+    "text": "Red blood cells, about 8 µm across, are biconcave discs, which gives them more surface without more volume."
+   },
+   {
+    "sid": "cell-size-surface-volume#11",
+    "field": "advanced.body",
+    "text": "Eukaryotic cells can be larger partly because organelles split them into compartments that keep reacting molecules close together."
+   },
+   {
+    "sid": "cell-size-surface-volume#12",
+    "field": "advanced.body",
+    "text": "The giant bacterium Thiomargarita magnifica can exceed 1 cm by filling 65–80 % of its volume with an empty vacuole, which pushes its working molecules to the edge and keeps diffusion distances short."
+   },
+   {
+    "sid": "cell-size-surface-volume#13",
+    "field": "analogy.text",
+    "text": "A town supplied only by roads at its boundary: as the town grows, the population to feed grows faster than the border."
+   },
+   {
+    "sid": "cell-size-surface-volume#14",
+    "field": "analogy.limits",
+    "text": "Cells also change shape and use internal compartments, so the limit is soft, not a fixed maximum size."
+   },
+   {
+    "sid": "cell-size-surface-volume#15",
+    "field": "examples",
+    "text": "Red blood cells: ~8 µm biconcave discs."
+   },
+   {
+    "sid": "cell-size-surface-volume#16",
+    "field": "examples",
+    "text": "Thiomargarita magnifica: a bacterium over 1 cm wide, mostly vacuole."
+   },
+   {
+    "sid": "cell-size-surface-volume#17",
+    "field": "equations.expr",
+    "text": "Sphere surface area, volume and ratio: A = 4πr²,  V = 4πr³/3,  A/V = 3/r"
+   },
+   {
+    "sid": "cell-size-surface-volume#18",
+    "field": "equations.validity",
+    "text": "Exact for a sphere; real cells only approximate this shape, and elongated or donut shapes have a higher ratio."
+   },
+   {
+    "sid": "cell-size-surface-volume#19",
+    "field": "equations.variable",
+    "text": "A = surface area [m²]"
+   },
+   {
+    "sid": "cell-size-surface-volume#20",
+    "field": "equations.variable",
+    "text": "V = volume [m³]"
+   },
+   {
+    "sid": "cell-size-surface-volume#21",
+    "field": "equations.variable",
+    "text": "r = radius [m]"
+   }
+  ]
+ },
+ {
+  "slug": "endosymbiotic-theory",
+  "title": "Endosymbiotic origin of mitochondria and chloroplasts",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-bio-endosymbiosis",
+    "title": "Endosymbiosis (Biology, Kimball §18.11)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/18%3A_Evolution/18.11%3A_Endosymbiosis",
+    "usedFor": [
+     "theory: mitochondria from an aerobic bacterium (probably related to rickettsias) in an archaeal host; chloroplasts from an endosymbiotic cyanobacterium in a mitochondria-containing host",
+     "evidence: organelles arise only from preexisting ones; own bacteria-like circular genome without histones; bacteria-like protein synthesis (fMet start, streptomycin sensitivity)",
+     "human mtDNA 16,569 bp encoding 2 rRNAs, 22 tRNAs, 13 polypeptides; >900 nuclear-encoded proteins imported",
+     "secondary endosymbiosis: eukaryotes engulfing photosynthetic eukaryotes"
+    ]
+   },
+   {
+    "id": "kimball-bio-respiration",
+    "title": "Cellular Respiration (Biology, Kimball §4.5)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.05%3A_Cellular_Respiration",
+    "usedFor": [
+     "pyruvate → acetyl-CoA + CO₂ + NADH; each pyruvate carbon leaves as CO₂; NAD⁺ reduced at 4 steps and FAD at 1 per turn of the cycle; 2 ATP per glucose in the cycle",
+     "matrix holds the soluble enzymes that respire pyruvic acid; the inner membrane holds the electron-transport complexes and ATP synthase",
+     "electrons from NADH/FADH₂ to O₂ forming water",
+     "theoretical 34 + 4 = 38 ATP; actual yield “probably seldom exceeds 30”"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "endosymbiotic-theory#1",
+    "field": "summary",
+    "text": "Mitochondria and chloroplasts are thought to descend from bacteria that were engulfed by ancestral cells and kept alive inside them."
+   },
+   {
+    "sid": "endosymbiotic-theory#2",
+    "field": "foundational.body",
+    "text": "Mitochondria and chloroplasts carry their own DNA, and it resembles the DNA of bacteria."
+   },
+   {
+    "sid": "endosymbiotic-theory#3",
+    "field": "foundational.body",
+    "text": "The endosymbiosis theory (one organism living inside another) says that long ago bacteria came to live inside ancestral cells and, over a very long time, became permanent parts of them."
+   },
+   {
+    "sid": "endosymbiotic-theory#4",
+    "field": "intermediate.body",
+    "text": "The theory traces mitochondria to an aerobic bacterium, probably related to the rickettsias, and the chloroplasts of red algae, green algae and plants to a cyanobacterium living inside a host cell that already had mitochondria."
+   },
+   {
+    "sid": "endosymbiotic-theory#5",
+    "field": "intermediate.body",
+    "text": "Evidence: both organelles arise only from pre-existing ones; each has its own genome, a single circular DNA molecule without histones, like a bacterium’s; and each has its own protein-making machinery that resembles bacteria’s more than the eukaryotic cytoplasm’s."
+   },
+   {
+    "sid": "endosymbiotic-theory#6",
+    "field": "advanced.body",
+    "text": "Antibiotics such as streptomycin that block bacterial protein synthesis also block it inside mitochondria and chloroplasts but not in the cytoplasm, and organelle proteins start with fMet as bacterial proteins do."
+   },
+   {
+    "sid": "endosymbiotic-theory#7",
+    "field": "advanced.body",
+    "text": "Many genes have moved to the nucleus."
+   },
+   {
+    "sid": "endosymbiotic-theory#8",
+    "field": "advanced.body",
+    "text": "Human mitochondrial DNA has 16,569 base pairs coding for 2 rRNAs, 22 tRNAs and 13 polypeptides, while more than 900 proteins made from nuclear genes are imported."
+   },
+   {
+    "sid": "endosymbiotic-theory#9",
+    "field": "advanced.body",
+    "text": "Some algae got their chloroplasts by secondary endosymbiosis, engulfing an already photosynthetic eukaryote."
+   },
+   {
+    "sid": "endosymbiotic-theory#10",
+    "field": "examples",
+    "text": "Cryptomonad algae keep a nucleomorph, the shrunken nucleus of an engulfed red alga (secondary endosymbiosis)."
+   },
+   {
+    "sid": "endosymbiotic-theory#11",
+    "field": "openQuestions",
+    "text": "The order of events in early eukaryote origin (which host, and whether mitochondria came before or after other eukaryotic features) is an active research question."
+   }
+  ]
+ },
+ {
+  "slug": "cell-membrane-structure",
+  "title": "Cell membrane structure (fluid mosaic model)",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-cell-membrane",
+    "title": "Talking Glossary: Cell Membrane (Plasma Membrane)",
+    "url": "https://www.genome.gov/genetics-glossary/Cell-Membrane",
+    "usedFor": [
+     "semipermeable lipid bilayer in all cells; controls what enters and leaves; carries proteins; plant and microbe cell walls"
+    ]
+   },
+   {
+    "id": "nigms-biobeat-membranes-2021",
+    "title": "Science Snippet: The Marvels of Membranes",
+    "url": "https://nigms.nih.gov/biobeat/2021/12/science-snippet-the-marvels-of-membranes",
+    "usedFor": [
+     "phospholipid bilayer “two lipid molecules deep”; ion gradients; 20–30 % of proteins in membranes"
+    ]
+   },
+   {
+    "id": "kimball-bio-cell-membranes",
+    "title": "Cell Membranes (Biology, Kimball §3.2)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.02%3A_Cell_Membranes",
+    "usedFor": [
+     "membrane lipids mainly phospholipids (e.g. phosphatidyl ethanolamine) in a bilayer, tails facing each other; substantial cholesterol among the tails",
+     "transmembrane proteins cross the bilayer once or several times; G-protein-coupled receptors (peptide-hormone and odor receptors) cross seven times; in-bilayer segment mainly hydrophobic amino acids, usually an α-helix so peptide C=O and N–H bond to each other; outward-facing parts usually glycoproteins",
+     "peripheral proteins attached noncovalently to exposed parts of integral proteins",
+     "some membrane proteins move freely, others are tethered to cytoskeleton (actin) or extracellular matrix (collagen); integral proteins cannot pass tight junctions"
+    ]
+   },
+   {
+    "id": "kimball-bio-membrane-transport",
+    "title": "Diffusion, Active Transport and Membrane Channels (Biology, Kimball §3.23)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.23%3A_Diffusion_Active_Transport_and_Membrane_Channels",
+    "usedFor": [
+     "all cells acquire the molecules and ions they need from the extracellular fluid across the plasma membrane",
+     "active transport moves molecules or ions against their concentration gradient, needs a transporter and energy, usually ATP; direct vs indirect active transport",
+     "Na⁺/K⁺ ATPase pumps 3 Na⁺ out for 2 K⁺ in; cytosolic K⁺ up to 20× ECF, ECF Na⁺ up to 10× cytosol; helps make the interior negative; almost one-third of mitochondrial energy in animal cells runs this pump",
+     "symport (Na⁺/glucose transporter in intestine and kidney) and antiport pumps driven by the Na⁺ gradient",
+     "W5: lipid bilayer permeable to water and a few small uncharged molecules (O₂, CO₂) but not to ions or small hydrophilic molecules like glucose; patch clamp with a ~0.5 µm pipette shows channels open and close all-or-none; Neher and Sakmann, Nobel Prize 1991"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-membrane-structure#1",
+    "field": "summary",
+    "text": "The cell membrane is a double layer of phospholipids with proteins, cholesterol and sugars embedded in it — a fluid mosaic."
+   },
+   {
+    "sid": "cell-membrane-structure#2",
+    "field": "foundational.body",
+    "text": "Every cell is wrapped in a membrane, a skin only two molecules thick."
+   },
+   {
+    "sid": "cell-membrane-structure#3",
+    "field": "foundational.body",
+    "text": "Each molecule, a phospholipid, has a head that likes water and two tails that avoid it, so in water they line up tail-to-tail, like soap forming a bubble."
+   },
+   {
+    "sid": "cell-membrane-structure#4",
+    "field": "foundational.body",
+    "text": "Proteins float in this oily sheet acting as gates, pumps and name tags."
+   },
+   {
+    "sid": "cell-membrane-structure#5",
+    "field": "foundational.body",
+    "text": "The membrane is fluid: its parts drift around, like a crowd on a dance floor."
+   },
+   {
+    "sid": "cell-membrane-structure#6",
+    "field": "intermediate.body",
+    "text": "The fluid mosaic model describes the membrane as phospholipids, cholesterol, proteins and carbohydrates behaving as a fluid."
+   },
+   {
+    "sid": "cell-membrane-structure#7",
+    "field": "intermediate.body",
+    "text": "Phospholipids are amphiphilic: hydrophilic heads face the water inside and outside the cell, hydrophobic tails face each other."
+   },
+   {
+    "sid": "cell-membrane-structure#8",
+    "field": "intermediate.body",
+    "text": "Integral proteins span or sit within the bilayer; peripheral proteins attach to its surfaces."
+   },
+   {
+    "sid": "cell-membrane-structure#9",
+    "field": "intermediate.body",
+    "text": "Cholesterol buffers fluidity across temperatures."
+   },
+   {
+    "sid": "cell-membrane-structure#10",
+    "field": "intermediate.body",
+    "text": "Glycoproteins and glycolipids form an outer sugar coat (glycocalyx) used in cell recognition."
+   },
+   {
+    "sid": "cell-membrane-structure#11",
+    "field": "advanced.body",
+    "text": "Membrane lipids are mainly phospholipids, such as phosphatidyl ethanolamine, with substantial cholesterol tucked among the tails."
+   },
+   {
+    "sid": "cell-membrane-structure#12",
+    "field": "advanced.body",
+    "text": "A transmembrane protein’s chain crosses the bilayer once or several times; G-protein-coupled receptors, such as many peptide-hormone and odour receptors, cross it seven times."
+   },
+   {
+    "sid": "cell-membrane-structure#13",
+    "field": "advanced.body",
+    "text": "The segment inside the bilayer is mostly hydrophobic amino acids, usually coiled into an α-helix so that the polar C=O and N–H groups of the peptide bonds bond to each other instead of facing the oily core."
+   },
+   {
+    "sid": "cell-membrane-structure#14",
+    "field": "advanced.body",
+    "text": "Parts outside the bilayer are hydrophilic, and outward-facing parts are usually glycoproteins."
+   },
+   {
+    "sid": "cell-membrane-structure#15",
+    "field": "advanced.body",
+    "text": "Peripheral proteins attach noncovalently to the exposed parts of integral proteins."
+   },
+   {
+    "sid": "cell-membrane-structure#16",
+    "field": "advanced.body",
+    "text": "“Fluid” is a simplification."
+   },
+   {
+    "sid": "cell-membrane-structure#17",
+    "field": "advanced.body",
+    "text": "Some membrane proteins drift freely, but others are tethered to the cytoskeleton (for example actin filaments) on the inner face or to extracellular matrix such as collagen on the outer face, and integral proteins cannot pass the tight junctions between epithelial cells."
+   },
+   {
+    "sid": "cell-membrane-structure#18",
+    "field": "advanced.body",
+    "text": "The bare bilayer lets water and a few small uncharged molecules such as O₂ and CO₂ through, but not ions such as Na⁺, K⁺ and Ca²⁺, or glucose; selective channel proteins provide their paths."
+   },
+   {
+    "sid": "cell-membrane-structure#19",
+    "field": "advanced.body",
+    "text": "The patch-clamp technique presses a pipette with an opening of about 0.5 µm against the membrane and measures the current through a single channel, showing that each channel is either fully open or fully closed; Erwin Neher and Bert Sakmann received the 1991 Nobel Prize for it."
+   },
+   {
+    "sid": "cell-membrane-structure#20",
+    "field": "misconceptions.claim",
+    "text": "The membrane is a rigid wall."
+   },
+   {
+    "sid": "cell-membrane-structure#21",
+    "field": "misconceptions.correction",
+    "text": "It is a fluid layer; plants and bacteria have a separate rigid cell wall outside it."
+   }
+  ]
+ },
+ {
+  "slug": "membrane-diffusion-osmosis",
+  "title": "Passive transport: diffusion and osmosis across membranes",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "seer-cell-structure",
+    "title": "SEER Training Modules: Cell Structure",
+    "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+    "usedFor": [
+     "plasma membrane as phospholipid bilayer with channel, carrier and receptor proteins; organelles; diffusion works only over short distances"
+    ]
+   },
+   {
+    "id": "fick-1855",
+    "title": "On liquid diffusion",
+    "url": "https://archive.org/details/londonedinburghp10maga",
+    "usedFor": [
+     "the law of diffusion (p. 30) and equation (2), δy/δt = −k δ²y/δx² (p. 31)"
+    ]
+   },
+   {
+    "id": "van-t-hoff-1887",
+    "title": "Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen",
+    "url": "https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1",
+    "usedFor": [
+     "PV = RT holds for the osmotic pressure of dilute solutions (§V, p. 491), with his numbers for R"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "membrane-diffusion-osmosis#1",
+    "field": "summary",
+    "text": "Substances move down their concentration gradients without energy; water does so by osmosis, which makes cells swell or shrink."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#2",
+    "field": "foundational.body",
+    "text": "Diffusion is the spreading of particles from where they are crowded to where they are sparse, like the smell of toast filling a kitchen."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#3",
+    "field": "foundational.body",
+    "text": "Small molecules such as oxygen slip straight through the membrane this way, with no energy spent."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#4",
+    "field": "foundational.body",
+    "text": "Osmosis is diffusion of water across a membrane toward the side with more dissolved stuff."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#5",
+    "field": "foundational.body",
+    "text": "That is why a red blood cell in pure water swells and can burst, and why a plant wilts in salty soil."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#6",
+    "field": "intermediate.body",
+    "text": "Membranes are selectively permeable."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#7",
+    "field": "intermediate.body",
+    "text": "Small nonpolar molecules (O₂, CO₂) cross the lipid core; ions and polar molecules need facilitated diffusion through channels (highly specific, often gated; aquaporins for water) or carriers (which change shape and can saturate)."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#8",
+    "field": "intermediate.body",
+    "text": "Tonicity describes the effect on a cell: in hypotonic solution water enters (animal cells may lyse; plant cells become turgid), in hypertonic solution water leaves (animal cells crenate; plant cells plasmolyse), and isotonic solutions cause no net flow."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#9",
+    "field": "intermediate.body",
+    "text": "At equilibrium molecules keep moving but net flow stops."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#10",
+    "field": "advanced.body",
+    "text": "Fick’s first law gives the flux down a gradient; the van ’t Hoff relation gives the osmotic pressure of a dilute solution."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#11",
+    "field": "advanced.body",
+    "text": "Both are idealisations: real membranes have finite permeability and real solutions deviate from ideality at high concentration."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#12",
+    "field": "analogy.text",
+    "text": "Diffusion is like people leaving a packed room for an empty corridor simply by wandering at random."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#13",
+    "field": "analogy.limits",
+    "text": "Molecules have no intent; net flow emerges from random motion, and individual molecules keep moving both ways at equilibrium."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#14",
+    "field": "equations.expr",
+    "text": "Fick’s first law: J = −D · dc/dx"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#15",
+    "field": "equations.validity",
+    "text": "Dilute solutions, no bulk flow; for a membrane, replace D·dc/dx by permeability × concentration difference."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#16",
+    "field": "equations.variable",
+    "text": "J = diffusive flux [mol m⁻² s⁻¹]"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#17",
+    "field": "equations.variable",
+    "text": "D = diffusion coefficient [m² s⁻¹]"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#18",
+    "field": "equations.variable",
+    "text": "c = concentration [mol m⁻³]"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#19",
+    "field": "equations.variable",
+    "text": "x = position [m]"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#20",
+    "field": "equations.expr",
+    "text": "van ’t Hoff osmotic pressure: Π = c·R·T"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#21",
+    "field": "equations.validity",
+    "text": "Ideal dilute solutions with a membrane fully impermeable to the solute."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#22",
+    "field": "equations.variable",
+    "text": "Π = osmotic pressure [Pa]"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#23",
+    "field": "equations.variable",
+    "text": "c = molar concentration of solute particles [mol m⁻³]"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#24",
+    "field": "equations.variable",
+    "text": "R = molar gas constant [J mol⁻¹ K⁻¹]"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#25",
+    "field": "equations.variable",
+    "text": "T = absolute temperature [K]"
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#26",
+    "field": "misconceptions.claim",
+    "text": "Diffusion stops at equilibrium."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#27",
+    "field": "misconceptions.correction",
+    "text": "Molecules keep moving in both directions; only the net flow stops (dynamic equilibrium)."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#28",
+    "field": "misconceptions.claim",
+    "text": "In osmosis, the solute moves to dilute the water."
+   },
+   {
+    "sid": "membrane-diffusion-osmosis#29",
+    "field": "misconceptions.correction",
+    "text": "In osmosis it is water that crosses; the solute cannot pass the membrane."
+   }
+  ]
+ },
+ {
+  "slug": "active-transport",
+  "title": "Active transport and the sodium–potassium pump",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-bio-membrane-transport",
+    "title": "Diffusion, Active Transport and Membrane Channels (Biology, Kimball §3.23)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/03%3A_The_Cellular_Basis_of_Life/3.23%3A_Diffusion_Active_Transport_and_Membrane_Channels",
+    "usedFor": [
+     "all cells acquire the molecules and ions they need from the extracellular fluid across the plasma membrane",
+     "active transport moves molecules or ions against their concentration gradient, needs a transporter and energy, usually ATP; direct vs indirect active transport",
+     "Na⁺/K⁺ ATPase pumps 3 Na⁺ out for 2 K⁺ in; cytosolic K⁺ up to 20× ECF, ECF Na⁺ up to 10× cytosol; helps make the interior negative; almost one-third of mitochondrial energy in animal cells runs this pump",
+     "symport (Na⁺/glucose transporter in intestine and kidney) and antiport pumps driven by the Na⁺ gradient",
+     "W5: lipid bilayer permeable to water and a few small uncharged molecules (O₂, CO₂) but not to ions or small hydrophilic molecules like glucose; patch clamp with a ~0.5 µm pipette shows channels open and close all-or-none; Neher and Sakmann, Nobel Prize 1991"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "active-transport#1",
+    "field": "summary",
+    "text": "Cells spend energy (usually ATP) to move substances against their gradients; the Na⁺/K⁺ pump moves Na⁺ out and K⁺ in."
+   },
+   {
+    "sid": "active-transport#2",
+    "field": "foundational.body",
+    "text": "Sometimes a cell needs to collect something that is already more crowded inside than outside, like pumping water uphill."
+   },
+   {
+    "sid": "active-transport#3",
+    "field": "foundational.body",
+    "text": "That costs energy, so cells use pump proteins powered by ATP, the cell’s energy currency."
+   },
+   {
+    "sid": "active-transport#4",
+    "field": "foundational.body",
+    "text": "A key pump swaps sodium and potassium: it pushes sodium out and pulls potassium in."
+   },
+   {
+    "sid": "active-transport#5",
+    "field": "foundational.body",
+    "text": "The gradients it builds prepare nerve and muscle cells to send signals."
+   },
+   {
+    "sid": "active-transport#6",
+    "field": "intermediate.body",
+    "text": "Active transport pumps molecules or ions against their concentration gradient."
+   },
+   {
+    "sid": "active-transport#7",
+    "field": "intermediate.body",
+    "text": "It needs a transmembrane protein, a transporter, and energy, usually from ATP."
+   },
+   {
+    "sid": "active-transport#8",
+    "field": "intermediate.body",
+    "text": "Direct (primary) active transport uses ATP hydrolysis itself: the Na⁺/K⁺ ATPase pumps 3 Na⁺ out for every 2 K⁺ in, which helps make the inside of the cell negative."
+   },
+   {
+    "sid": "active-transport#9",
+    "field": "intermediate.body",
+    "text": "Indirect (secondary) active transport uses the energy stored in a gradient built by a direct pump, usually the Na⁺ gradient."
+   },
+   {
+    "sid": "active-transport#10",
+    "field": "intermediate.body",
+    "text": "In symport, Na⁺ and the pumped molecule cross in the same direction (the Na⁺/glucose transporter); in antiport they cross in opposite directions (Ca²⁺ pumped out by Na⁺-driven antiporters)."
+   },
+   {
+    "sid": "active-transport#11",
+    "field": "advanced.body",
+    "text": "In animal cells cytosolic K⁺ can be up to 20 times higher than in the extracellular fluid, and extracellular Na⁺ up to 10 times higher than in the cytosol."
+   },
+   {
+    "sid": "active-transport#12",
+    "field": "advanced.body",
+    "text": "Pumping Na⁺ out also keeps the cell from swelling with water."
+   },
+   {
+    "sid": "active-transport#13",
+    "field": "advanced.body",
+    "text": "Almost one-third of the energy made by mitochondria in animal cells goes to running the Na⁺/K⁺ pump."
+   },
+   {
+    "sid": "active-transport#14",
+    "field": "advanced.body",
+    "text": "Other ATP-driven pumps include the H⁺/K⁺ ATPase that stomach parietal cells use to make acid gastric juice, Ca²⁺ ATPases, and ABC transporters, some of which pump chemotherapy drugs out of cancer cells."
+   },
+   {
+    "sid": "active-transport#15",
+    "field": "analogy.text",
+    "text": "The Na⁺/K⁺ pump charges a battery; cotransporters then run off that battery."
+   },
+   {
+    "sid": "active-transport#16",
+    "field": "analogy.limits",
+    "text": "The stored energy is an ion gradient across a membrane, not a closed electrical circuit."
+   },
+   {
+    "sid": "active-transport#17",
+    "field": "examples",
+    "text": "The Na⁺/glucose symporter pulls glucose out of the intestine and kidney tubules into the blood."
+   },
+   {
+    "sid": "active-transport#18",
+    "field": "examples",
+    "text": "ABC transporters: the human genome has 48 genes for them, including CFTR."
+   },
+   {
+    "sid": "active-transport#19",
+    "field": "misconceptions.claim",
+    "text": "Secondary active transport does not use energy."
+   },
+   {
+    "sid": "active-transport#20",
+    "field": "misconceptions.correction",
+    "text": "It uses energy indirectly: the gradient it spends was built by ATP-powered pumps."
+   }
+  ]
+ },
+ {
+  "slug": "enzyme-function",
+  "title": "How enzymes work",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "michaelis-menten-1913",
+    "title": "Die Kinetik der Invertinwirkung",
+    "url": "https://archive.org/details/sim_biochemische-zeitschrift-beitraege-zur-chemischen_1913_49",
+    "usedFor": [
+     "equations (2)–(4): bound enzyme and initial rate v = CΦ[S]/([S] + k)",
+     "log k = −1.78 for invertase on sucrose (Fig. 4a)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "enzyme-function#1",
+    "field": "summary",
+    "text": "Enzymes are (mostly protein) catalysts that lower activation energy at an active site; temperature, pH and inhibitors control their rate."
+   },
+   {
+    "sid": "enzyme-function#2",
+    "field": "foundational.body",
+    "text": "An enzyme is a protein that speeds up a chemical reaction without being used up."
+   },
+   {
+    "sid": "enzyme-function#3",
+    "field": "foundational.body",
+    "text": "The molecule it acts on (its substrate) fits into a pocket called the active site."
+   },
+   {
+    "sid": "enzyme-function#4",
+    "field": "foundational.body",
+    "text": "Biological washing powder uses enzymes to break down food stains at low temperatures."
+   },
+   {
+    "sid": "enzyme-function#5",
+    "field": "foundational.body",
+    "text": "Too much heat or the wrong acidity bends the enzyme out of shape so it stops working."
+   },
+   {
+    "sid": "enzyme-function#6",
+    "field": "intermediate.body",
+    "text": "Enzymes lower the activation energy needed to reach the transition state; they do not change the overall free-energy change, so they cannot make an unfavourable reaction favourable."
+   },
+   {
+    "sid": "enzyme-function#7",
+    "field": "intermediate.body",
+    "text": "In the induced-fit model, enzyme and substrate both change shape slightly on binding."
+   },
+   {
+    "sid": "enzyme-function#8",
+    "field": "intermediate.body",
+    "text": "Rates rise with temperature until the enzyme denatures; pH changes disrupt active-site residues."
+   },
+   {
+    "sid": "enzyme-function#9",
+    "field": "intermediate.body",
+    "text": "Competitive inhibitors occupy the active site (overcome by more substrate); noncompetitive inhibitors bind elsewhere and lower maximal activity."
+   },
+   {
+    "sid": "enzyme-function#10",
+    "field": "intermediate.body",
+    "text": "Allosteric regulators and feedback inhibition tune pathways; many enzymes need cofactors (metal ions) or coenzymes (often vitamin-derived)."
+   },
+   {
+    "sid": "enzyme-function#11",
+    "field": "advanced.body",
+    "text": "The Michaelis–Menten equation describes initial rate versus substrate concentration for a single-substrate enzyme."
+   },
+   {
+    "sid": "enzyme-function#12",
+    "field": "advanced.body",
+    "text": "It is measured by recording product formation at several substrate concentrations and fitting Vmax and Km."
+   },
+   {
+    "sid": "enzyme-function#13",
+    "field": "advanced.body",
+    "text": "It assumes the enzyme–substrate complex is at steady state and substrate is in large excess over enzyme."
+   },
+   {
+    "sid": "enzyme-function#14",
+    "field": "analogy.text",
+    "text": "Lock and key: only the right substrate fits the active site."
+   },
+   {
+    "sid": "enzyme-function#15",
+    "field": "analogy.limits",
+    "text": "Enzymes flex (induced fit), some accept several substrates, and the “key” is changed by the reaction."
+   },
+   {
+    "sid": "enzyme-function#16",
+    "field": "equations.expr",
+    "text": "Michaelis–Menten equation: v = Vmax·[S] / (Km + [S])"
+   },
+   {
+    "sid": "enzyme-function#17",
+    "field": "equations.validity",
+    "text": "Initial rates, steady-state complex, [S] ≫ [enzyme], no cooperativity or product inhibition."
+   },
+   {
+    "sid": "enzyme-function#18",
+    "field": "equations.variable",
+    "text": "v = initial reaction rate [mol L⁻¹ s⁻¹]"
+   },
+   {
+    "sid": "enzyme-function#19",
+    "field": "equations.variable",
+    "text": "Vmax = maximum rate at saturating substrate [mol L⁻¹ s⁻¹]"
+   },
+   {
+    "sid": "enzyme-function#20",
+    "field": "equations.variable",
+    "text": "[S] = substrate concentration [mol L⁻¹]"
+   },
+   {
+    "sid": "enzyme-function#21",
+    "field": "equations.variable",
+    "text": "Km = Michaelis constant: [S] at which v = Vmax/2 [mol L⁻¹]"
+   },
+   {
+    "sid": "enzyme-function#22",
+    "field": "misconceptions.claim",
+    "text": "Enzymes are used up in the reaction."
+   },
+   {
+    "sid": "enzyme-function#23",
+    "field": "misconceptions.correction",
+    "text": "Enzymes are catalysts and are released unchanged after each reaction."
+   },
+   {
+    "sid": "enzyme-function#24",
+    "field": "misconceptions.claim",
+    "text": "Enzymes are killed by heat."
+   },
+   {
+    "sid": "enzyme-function#25",
+    "field": "misconceptions.correction",
+    "text": "Enzymes are not alive; heat denatures them by unfolding the protein."
+   }
+  ]
+ },
+ {
+  "slug": "cellular-respiration",
+  "title": "Cellular respiration",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "berg-biochemistry-2019",
+    "title": "Biochemistry",
+    "url": "https://www.macmillanlearning.com/college/us/product/Biochemistry/p/1319114679",
+    "usedFor": [
+     "net equations of photosynthesis, respiration, fermentation, ATP hydrolysis"
+    ]
+   },
+   {
+    "id": "nasa-carbon-cycle-2011",
+    "title": "The Carbon Cycle",
+    "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+    "usedFor": [
+     "photosynthesis: CO2 + H2O + energy = CH2O + O2; respiration and decay: CH2O + O2 = CO2 + H2O + energy"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cellular-respiration#1",
+    "field": "summary",
+    "text": "Cells break glucose down with oxygen to CO₂ and water, capturing energy as ATP in three stages: glycolysis, the citric acid cycle and oxidative phosphorylation."
+   },
+   {
+    "sid": "cellular-respiration#2",
+    "field": "foundational.body",
+    "text": "Cellular respiration is how your cells release energy stored in food."
+   },
+   {
+    "sid": "cellular-respiration#3",
+    "field": "foundational.body",
+    "text": "It is not breathing, though breathing supplies the oxygen it uses and removes the carbon dioxide it makes."
+   },
+   {
+    "sid": "cellular-respiration#4",
+    "field": "foundational.body",
+    "text": "Glucose (a sugar) is broken down step by step, and the energy is stored in small molecules called ATP, which cells spend like coins to power muscles, pumps and building work."
+   },
+   {
+    "sid": "cellular-respiration#5",
+    "field": "foundational.body",
+    "text": "It is a slow, controlled version of burning sugar."
+   },
+   {
+    "sid": "cellular-respiration#6",
+    "field": "intermediate.body",
+    "text": "Overall: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energy."
+   },
+   {
+    "sid": "cellular-respiration#7",
+    "field": "intermediate.body",
+    "text": "The work happens in stages, in this order:"
+   },
+   {
+    "sid": "cellular-respiration#8",
+    "field": "intermediate.steps",
+    "text": "Glycolysis (cytoplasm): glucose → pyruvate, with a small net gain of ATP and NADH; no oxygen used directly."
+   },
+   {
+    "sid": "cellular-respiration#9",
+    "field": "intermediate.steps",
+    "text": "Pyruvate oxidation and the citric acid cycle (mitochondrial matrix): carbons leave as CO₂; electrons are loaded onto NADH and FADH₂."
+   },
+   {
+    "sid": "cellular-respiration#10",
+    "field": "intermediate.steps",
+    "text": "Oxidative phosphorylation (inner mitochondrial membrane): the electron transport chain uses those electrons to pump protons, and ATP synthase makes most of the ATP."
+   },
+   {
+    "sid": "cellular-respiration#11",
+    "field": "intermediate.steps",
+    "text": "Oxygen is the final electron acceptor, forming water."
+   },
+   {
+    "sid": "cellular-respiration#12",
+    "field": "advanced.body",
+    "text": "Most of the ATP comes from chemiosmosis; only part of glucose’s energy is captured and the rest is released as heat."
+   },
+   {
+    "sid": "cellular-respiration#13",
+    "field": "advanced.body",
+    "text": "The total ATP per glucose is not a fixed number: protons pumped per complex differ between species, NADH made in the cytoplasm enters mitochondria by different shuttle systems with different yields, and intermediates are drawn off for biosynthesis."
+   },
+   {
+    "sid": "cellular-respiration#14",
+    "field": "advanced.body",
+    "text": "Respiration rates are measured as oxygen consumption or CO₂ production (respirometry); the ratio CO₂/O₂ indicates which fuel is being used."
+   },
+   {
+    "sid": "cellular-respiration#15",
+    "field": "analogy.text",
+    "text": "Like a hydroelectric dam: electrons fall from food to oxygen, pumping protons up behind a membrane “dam”, and their flow back through ATP synthase turns the turbine."
+   },
+   {
+    "sid": "cellular-respiration#16",
+    "field": "analogy.limits",
+    "text": "Protons cross a membrane rather than fall under gravity, and the “dam” leaks; the energy stored is electrochemical, not gravitational."
+   },
+   {
+    "sid": "cellular-respiration#17",
+    "field": "equations.expr",
+    "text": "Net equation of aerobic respiration of glucose: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O"
+   },
+   {
+    "sid": "cellular-respiration#18",
+    "field": "equations.validity",
+    "text": "Net stoichiometry only; hides dozens of enzyme steps and the variable ATP yield."
+   },
+   {
+    "sid": "cellular-respiration#19",
+    "field": "equations.variable",
+    "text": "C₆H₁₂O₆ = glucose"
+   },
+   {
+    "sid": "cellular-respiration#20",
+    "field": "equations.variable",
+    "text": "O₂ = oxygen"
+   },
+   {
+    "sid": "cellular-respiration#21",
+    "field": "equations.variable",
+    "text": "CO₂ = carbon dioxide"
+   },
+   {
+    "sid": "cellular-respiration#22",
+    "field": "equations.variable",
+    "text": "H₂O = water"
+   },
+   {
+    "sid": "cellular-respiration#23",
+    "field": "misconceptions.claim",
+    "text": "Respiration is the same as breathing."
+   },
+   {
+    "sid": "cellular-respiration#24",
+    "field": "misconceptions.correction",
+    "text": "Breathing is gas exchange in the lungs; cellular respiration is the chemistry inside cells that uses the oxygen."
+   },
+   {
+    "sid": "cellular-respiration#25",
+    "field": "misconceptions.claim",
+    "text": "Plants photosynthesise instead of respiring."
+   },
+   {
+    "sid": "cellular-respiration#26",
+    "field": "misconceptions.correction",
+    "text": "Plants respire all the time in their mitochondria; photosynthesis is an additional process."
+   },
+   {
+    "sid": "cellular-respiration#27",
+    "field": "misconceptions.claim",
+    "text": "Each glucose always yields one fixed number of ATP."
+   },
+   {
+    "sid": "cellular-respiration#28",
+    "field": "misconceptions.correction",
+    "text": "The yield varies with cell type, shuttle and conditions; textbook counts are idealised maxima."
+   }
+  ]
+ },
+ {
+  "slug": "glycolysis",
+  "title": "Glycolysis",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-bio-glycolysis",
+    "title": "Glycolysis (Biology, Kimball §4.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.04%3A_Glycolysis",
+    "usedFor": [
+     "glucose → 2 pyruvic acid + 2 NADH, 2 ATP captured; in eukaryotes glycolysis is in the cytosol",
+     "W5: alcoholic and lactic fermentation (pyruvic acid reduced by NADH); some 95% of glucose free energy remains in ethanol; lactic acid can lower blood pH; respiration traps approximately 40% of glucose energy in ATP"
+    ]
+   },
+   {
+    "id": "kimball-bio-respiration",
+    "title": "Cellular Respiration (Biology, Kimball §4.5)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.05%3A_Cellular_Respiration",
+    "usedFor": [
+     "pyruvate → acetyl-CoA + CO₂ + NADH; each pyruvate carbon leaves as CO₂; NAD⁺ reduced at 4 steps and FAD at 1 per turn of the cycle; 2 ATP per glucose in the cycle",
+     "matrix holds the soluble enzymes that respire pyruvic acid; the inner membrane holds the electron-transport complexes and ATP synthase",
+     "electrons from NADH/FADH₂ to O₂ forming water",
+     "theoretical 34 + 4 = 38 ATP; actual yield “probably seldom exceeds 30”"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "glycolysis#1",
+    "field": "summary",
+    "text": "In the cytoplasm, glucose is split into pyruvate with a small net gain of ATP and NADH, without using oxygen directly."
+   },
+   {
+    "sid": "glycolysis#2",
+    "field": "foundational.body",
+    "text": "Glycolysis means “sugar splitting”."
+   },
+   {
+    "sid": "glycolysis#3",
+    "field": "foundational.body",
+    "text": "In the fluid of the cell (the cytosol), one glucose molecule is broken into two smaller molecules of pyruvic acid (pyruvate)."
+   },
+   {
+    "sid": "glycolysis#4",
+    "field": "foundational.body",
+    "text": "The cell captures a small amount of usable energy as 2 ATP."
+   },
+   {
+    "sid": "glycolysis#5",
+    "field": "foundational.body",
+    "text": "It needs no oxygen, and it happens in virtually all cells."
+   },
+   {
+    "sid": "glycolysis#6",
+    "field": "intermediate.body",
+    "text": "Overall, glucose plus 2 NAD⁺ gives 2 pyruvic acid plus 2 NADH."
+   },
+   {
+    "sid": "glycolysis#7",
+    "field": "intermediate.body",
+    "text": "The two pyruvates hold somewhat less free energy than the glucose did; part of the difference is captured in 2 ATP, which are made directly at two steps of the pathway rather than by a proton gradient."
+   },
+   {
+    "sid": "glycolysis#8",
+    "field": "intermediate.body",
+    "text": "What happens next depends on the cell."
+   },
+   {
+    "sid": "glycolysis#9",
+    "field": "intermediate.body",
+    "text": "In mitochondria, pyruvic acid is oxidised completely to carbon dioxide and water (cellular respiration)."
+   },
+   {
+    "sid": "glycolysis#10",
+    "field": "intermediate.body",
+    "text": "In yeast it becomes ethanol and CO₂, and in red blood cells and hard-working muscle it becomes lactic acid; both of these fermentations use NADH and give back NAD⁺."
+   },
+   {
+    "sid": "glycolysis#11",
+    "field": "advanced.body",
+    "text": "Fermentation is energetically wasteful: in alcoholic fermentation some 95 % of the free energy of glucose stays in the ethanol."
+   },
+   {
+    "sid": "glycolysis#12",
+    "field": "advanced.body",
+    "text": "When pyruvic acid is instead oxidised in mitochondria, about 40 % of the energy in the original glucose is trapped in ATP."
+   },
+   {
+    "sid": "glycolysis#13",
+    "field": "equations.expr",
+    "text": "Net glycolysis (glucose → 2 pyruvic acid): C₆H₁₂O₆ + 2 NAD⁺ → 2 C₃H₄O₃ + 2 NADH + 2 H⁺"
+   },
+   {
+    "sid": "glycolysis#14",
+    "field": "equations.validity",
+    "text": "Carbon and NAD balance only; the 2 ATP gained are not shown."
+   },
+   {
+    "sid": "glycolysis#15",
+    "field": "equations.variable",
+    "text": "C₆H₁₂O₆ = glucose"
+   },
+   {
+    "sid": "glycolysis#16",
+    "field": "equations.variable",
+    "text": "C₃H₄O₃ = pyruvic acid"
+   },
+   {
+    "sid": "glycolysis#17",
+    "field": "equations.variable",
+    "text": "NAD⁺ = oxidised electron carrier"
+   },
+   {
+    "sid": "glycolysis#18",
+    "field": "equations.variable",
+    "text": "NADH = reduced electron carrier"
+   },
+   {
+    "sid": "glycolysis#19",
+    "field": "equations.variable",
+    "text": "H⁺ = hydrogen ion"
+   }
+  ]
+ },
+ {
+  "slug": "citric-acid-cycle",
+  "title": "Pyruvate oxidation and the citric acid cycle",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-bio-respiration",
+    "title": "Cellular Respiration (Biology, Kimball §4.5)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.05%3A_Cellular_Respiration",
+    "usedFor": [
+     "pyruvate → acetyl-CoA + CO₂ + NADH; each pyruvate carbon leaves as CO₂; NAD⁺ reduced at 4 steps and FAD at 1 per turn of the cycle; 2 ATP per glucose in the cycle",
+     "matrix holds the soluble enzymes that respire pyruvic acid; the inner membrane holds the electron-transport complexes and ATP synthase",
+     "electrons from NADH/FADH₂ to O₂ forming water",
+     "theoretical 34 + 4 = 38 ATP; actual yield “probably seldom exceeds 30”"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "citric-acid-cycle#1",
+    "field": "summary",
+    "text": "In the mitochondrial matrix, pyruvate becomes acetyl CoA and is oxidised to CO₂, loading electrons onto NADH and FADH₂."
+   },
+   {
+    "sid": "citric-acid-cycle#2",
+    "field": "foundational.body",
+    "text": "After glycolysis, the pyruvate moves into the mitochondria."
+   },
+   {
+    "sid": "citric-acid-cycle#3",
+    "field": "foundational.body",
+    "text": "There a looping series of reactions (a cycle) releases its carbon as carbon dioxide and loads pairs of electrons onto carrier molecules, NADH and FADH₂, for the final stage."
+   },
+   {
+    "sid": "citric-acid-cycle#4",
+    "field": "intermediate.body",
+    "text": "In the mitochondrial matrix each pyruvic acid is oxidised by NAD⁺ (making NADH) and loses one carbon as CO₂; the remaining 2-carbon acetate is bound to coenzyme A as acetyl-CoA."
+   },
+   {
+    "sid": "citric-acid-cycle#5",
+    "field": "intermediate.body",
+    "text": "The acetyl group is handed to oxaloacetic acid, making citric acid, which gives the cycle its name; the last step regenerates oxaloacetic acid so the cycle can turn again."
+   },
+   {
+    "sid": "citric-acid-cycle#6",
+    "field": "intermediate.body",
+    "text": "Counting from the pyruvate that entered: each of its 3 carbons leaves as CO₂, NAD⁺ is reduced to NADH at 4 steps, and FAD is reduced to FADH₂ at one step (from succinic acid)."
+   },
+   {
+    "sid": "citric-acid-cycle#7",
+    "field": "intermediate.body",
+    "text": "The electrons of NADH and FADH₂ go on to the electron transport chain."
+   },
+   {
+    "sid": "citric-acid-cycle#8",
+    "field": "advanced.body",
+    "text": "Only one step of the cycle makes ATP directly, the conversion of alpha-ketoglutaric acid to succinic acid, giving 2 ATP per glucose."
+   },
+   {
+    "sid": "citric-acid-cycle#9",
+    "field": "advanced.body",
+    "text": "Most of the ATP from glucose comes later, from the proton gradient built by the electron transport chain."
+   }
+  ]
+ },
+ {
+  "slug": "oxidative-phosphorylation",
+  "title": "Electron transport chain and chemiosmosis",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-bio-respiration",
+    "title": "Cellular Respiration (Biology, Kimball §4.5)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.05%3A_Cellular_Respiration",
+    "usedFor": [
+     "pyruvate → acetyl-CoA + CO₂ + NADH; each pyruvate carbon leaves as CO₂; NAD⁺ reduced at 4 steps and FAD at 1 per turn of the cycle; 2 ATP per glucose in the cycle",
+     "matrix holds the soluble enzymes that respire pyruvic acid; the inner membrane holds the electron-transport complexes and ATP synthase",
+     "electrons from NADH/FADH₂ to O₂ forming water",
+     "theoretical 34 + 4 = 38 ATP; actual yield “probably seldom exceeds 30”"
+    ]
+   },
+   {
+    "id": "kimball-bio-atp-synthase",
+    "title": "ATP Synthase (Biology, Kimball §4.6)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.06%3A_ATP_Synthase",
+    "usedFor": [
+     "ATP synthase in the inner mitochondrial membrane; 3 to 4 protons per ATP; >100 ATP per second per complex; protons rotate Fo and its stalk (~6000 rpm), changing the head proteins so they make ATP from ADP and Pi"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "oxidative-phosphorylation#1",
+    "field": "summary",
+    "text": "Electrons from NADH and FADH₂ pass along membrane proteins to oxygen; the energy pumps protons, whose return through ATP synthase makes ATP."
+   },
+   {
+    "sid": "oxidative-phosphorylation#2",
+    "field": "foundational.body",
+    "text": "This is where most of the ATP from food is made."
+   },
+   {
+    "sid": "oxidative-phosphorylation#3",
+    "field": "foundational.body",
+    "text": "Electrons carried by NADH and FADH₂ from earlier stages are passed step by step along protein complexes in the mitochondrion’s inner membrane, like a bucket brigade."
+   },
+   {
+    "sid": "oxidative-phosphorylation#4",
+    "field": "foundational.body",
+    "text": "The energy released pumps protons (hydrogen ions) across the membrane."
+   },
+   {
+    "sid": "oxidative-phosphorylation#5",
+    "field": "foundational.body",
+    "text": "The protons can only flow back through a rotating enzyme, ATP synthase, which uses their flow to make ATP."
+   },
+   {
+    "sid": "oxidative-phosphorylation#6",
+    "field": "foundational.body",
+    "text": "Oxygen takes the electrons at the end, forming water."
+   },
+   {
+    "sid": "oxidative-phosphorylation#7",
+    "field": "intermediate.body",
+    "text": "The chain is made of three protein complexes, NADH dehydrogenase (I), cytochrome c reductase (III) and cytochrome c oxidase (IV), plus two mobile carriers, ubiquinone and cytochrome c, that shuttle electrons between them."
+   },
+   {
+    "sid": "oxidative-phosphorylation#8",
+    "field": "intermediate.body",
+    "text": "Complexes I, III and IV pump protons from the matrix into the intermembrane space; about 20 protons are pumped for the 4 electrons needed to reduce one O₂ to water."
+   },
+   {
+    "sid": "oxidative-phosphorylation#9",
+    "field": "intermediate.body",
+    "text": "The only way back for the protons is through ATP synthase (complex V), and the energy they release flowing down their gradient makes ATP."
+   },
+   {
+    "sid": "oxidative-phosphorylation#10",
+    "field": "intermediate.body",
+    "text": "This is chemiosmosis."
+   },
+   {
+    "sid": "oxidative-phosphorylation#11",
+    "field": "advanced.body",
+    "text": "Three to four protons passing through ATP synthase make one ATP from ADP and phosphate."
+   },
+   {
+    "sid": "oxidative-phosphorylation#12",
+    "field": "advanced.body",
+    "text": "The flow turns the membrane part of the enzyme and its stalk at about 6000 rpm, and one complex can make more than 100 ATP a second."
+   },
+   {
+    "sid": "oxidative-phosphorylation#13",
+    "field": "advanced.body",
+    "text": "In theory each electron pair from NADH yields 3 ATP and each pair from FADH₂ only 2, giving 34 ATP per glucose, or 38 with the 4 made directly in glycolysis and the cycle."
+   },
+   {
+    "sid": "oxidative-phosphorylation#14",
+    "field": "advanced.body",
+    "text": "The gradient also powers other transport and NADH has other uses, so the real yield varies and probably seldom exceeds 30."
+   },
+   {
+    "sid": "oxidative-phosphorylation#15",
+    "field": "misconceptions.claim",
+    "text": "Oxygen is turned into carbon dioxide."
+   },
+   {
+    "sid": "oxidative-phosphorylation#16",
+    "field": "misconceptions.correction",
+    "text": "The O₂ you breathe ends up in water; the CO₂ comes from the carbon of food, released as pyruvate is broken down in the mitochondria."
+   },
+   {
+    "sid": "oxidative-phosphorylation#17",
+    "field": "history (cites kimball-bio-respiration)",
+    "text": "Half of the 1997 Nobel Prize in Chemistry went to Paul D."
+   },
+   {
+    "sid": "oxidative-phosphorylation#18",
+    "field": "history (cites kimball-bio-respiration)",
+    "text": "Boyer and John E."
+   },
+   {
+    "sid": "oxidative-phosphorylation#19",
+    "field": "history (cites kimball-bio-respiration)",
+    "text": "Walker for discovering how ATP synthase works."
+   }
+  ]
+ },
+ {
+  "slug": "fermentation",
+  "title": "Fermentation and anaerobic metabolism",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "berg-biochemistry-2019",
+    "title": "Biochemistry",
+    "url": "https://www.macmillanlearning.com/college/us/product/Biochemistry/p/1319114679",
+    "usedFor": [
+     "net equations of photosynthesis, respiration, fermentation, ATP hydrolysis"
+    ]
+   },
+   {
+    "id": "kimball-bio-glycolysis",
+    "title": "Glycolysis (Biology, Kimball §4.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.04%3A_Glycolysis",
+    "usedFor": [
+     "glucose → 2 pyruvic acid + 2 NADH, 2 ATP captured; in eukaryotes glycolysis is in the cytosol",
+     "W5: alcoholic and lactic fermentation (pyruvic acid reduced by NADH); some 95% of glucose free energy remains in ethanol; lactic acid can lower blood pH; respiration traps approximately 40% of glucose energy in ATP"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "fermentation#1",
+    "field": "summary",
+    "text": "Without oxygen, cells regenerate NAD⁺ by fermentation (to lactate or ethanol + CO₂) so glycolysis can keep making ATP."
+   },
+   {
+    "sid": "fermentation#2",
+    "field": "foundational.body",
+    "text": "When oxygen runs short, cells still need energy."
+   },
+   {
+    "sid": "fermentation#3",
+    "field": "foundational.body",
+    "text": "They keep glycolysis running by fermentation, which turns pyruvate into something else."
+   },
+   {
+    "sid": "fermentation#4",
+    "field": "foundational.body",
+    "text": "Your hard-working muscles make lactate; yeast makes alcohol and carbon dioxide — the bubbles that make bread rise."
+   },
+   {
+    "sid": "fermentation#5",
+    "field": "intermediate.body",
+    "text": "Glycolysis needs NAD⁺."
+   },
+   {
+    "sid": "fermentation#6",
+    "field": "intermediate.body",
+    "text": "Without oxygen the electron transport chain cannot reoxidise NADH, so fermentation uses an organic molecule as the electron acceptor."
+   },
+   {
+    "sid": "fermentation#7",
+    "field": "intermediate.body",
+    "text": "Lactic acid fermentation reduces pyruvate to lactate (skeletal muscle under low O₂, red blood cells, yogurt bacteria)."
+   },
+   {
+    "sid": "fermentation#8",
+    "field": "intermediate.body",
+    "text": "Alcohol fermentation removes CO₂ from pyruvate to give acetaldehyde, then reduces it to ethanol (yeast)."
+   },
+   {
+    "sid": "fermentation#9",
+    "field": "intermediate.body",
+    "text": "Anaerobic respiration is different: it keeps an electron transport chain but uses an inorganic final acceptor — sulfate-reducing bacteria make hydrogen sulfide; methanogens reduce CO₂ to methane."
+   },
+   {
+    "sid": "fermentation#10",
+    "field": "advanced.body",
+    "text": "The bookkeeping shows why fermentation works."
+   },
+   {
+    "sid": "fermentation#11",
+    "field": "advanced.body",
+    "text": "Glycolysis turns one glucose into two pyruvic acid and reduces two NAD⁺ to NADH, capturing two ATP."
+   },
+   {
+    "sid": "fermentation#12",
+    "field": "advanced.body",
+    "text": "Both lactic acid fermentation (red blood cells, active muscle) and alcoholic fermentation (yeast) then use that NADH to reduce pyruvic acid, so NAD⁺ reappears on the product side of each equation, ready to be used by glycolysis again."
+   },
+   {
+    "sid": "fermentation#13",
+    "field": "advanced.body",
+    "text": "Limits: fermentation is energetically wasteful."
+   },
+   {
+    "sid": "fermentation#14",
+    "field": "advanced.body",
+    "text": "About 95 % of glucose’s free energy is still in the ethanol, and much remains in lactic acid, whereas complete oxidation of pyruvic acid in mitochondria puts about 40 % of glucose’s energy into ATP."
+   },
+   {
+    "sid": "fermentation#15",
+    "field": "advanced.body",
+    "text": "The equations below are written per pyruvic acid, in the acid form the source uses."
+   },
+   {
+    "sid": "fermentation#16",
+    "field": "advanced.body",
+    "text": "The products are what we observe: carbon dioxide bubbles and alcohol in beer and champagne, and lactic acid from overworked muscle that is carried into the blood, where it can lower blood pH."
+   },
+   {
+    "sid": "fermentation#17",
+    "field": "equations.expr",
+    "text": "Glycolysis (carbon and electron balance): C₆H₁₂O₆ + 2 NAD⁺ → 2 C₃H₄O₃ + 2 NADH + 2 H⁺"
+   },
+   {
+    "sid": "fermentation#18",
+    "field": "equations.validity",
+    "text": "Net reaction; the ATP and ADP of glycolysis (two ATP captured per glucose) are not written in."
+   },
+   {
+    "sid": "fermentation#19",
+    "field": "equations.variable",
+    "text": "C₆H₁₂O₆ = glucose"
+   },
+   {
+    "sid": "fermentation#20",
+    "field": "equations.variable",
+    "text": "NAD⁺ = oxidised nicotinamide adenine dinucleotide (electron carrier)"
+   },
+   {
+    "sid": "fermentation#21",
+    "field": "equations.variable",
+    "text": "C₃H₄O₃ = pyruvic acid"
+   },
+   {
+    "sid": "fermentation#22",
+    "field": "equations.variable",
+    "text": "NADH = reduced nicotinamide adenine dinucleotide"
+   },
+   {
+    "sid": "fermentation#23",
+    "field": "equations.variable",
+    "text": "H⁺ = hydrogen ion"
+   },
+   {
+    "sid": "fermentation#24",
+    "field": "equations.expr",
+    "text": "Lactic acid fermentation: C₃H₄O₃ + NADH + H⁺ → C₃H₆O₃ + NAD⁺"
+   },
+   {
+    "sid": "fermentation#25",
+    "field": "equations.validity",
+    "text": "Per pyruvic acid; regenerates the NAD⁺ used in glycolysis."
+   },
+   {
+    "sid": "fermentation#26",
+    "field": "equations.variable",
+    "text": "C₃H₄O₃ = pyruvic acid"
+   },
+   {
+    "sid": "fermentation#27",
+    "field": "equations.variable",
+    "text": "NADH = reduced nicotinamide adenine dinucleotide"
+   },
+   {
+    "sid": "fermentation#28",
+    "field": "equations.variable",
+    "text": "H⁺ = hydrogen ion"
+   },
+   {
+    "sid": "fermentation#29",
+    "field": "equations.variable",
+    "text": "C₃H₆O₃ = lactic acid"
+   },
+   {
+    "sid": "fermentation#30",
+    "field": "equations.variable",
+    "text": "NAD⁺ = oxidised nicotinamide adenine dinucleotide"
+   },
+   {
+    "sid": "fermentation#31",
+    "field": "equations.expr",
+    "text": "Alcoholic fermentation: C₃H₄O₃ + NADH + H⁺ → CO₂ + C₂H₅OH + NAD⁺"
+   },
+   {
+    "sid": "fermentation#32",
+    "field": "equations.validity",
+    "text": "Per pyruvic acid; net of the decarboxylation and reduction steps."
+   },
+   {
+    "sid": "fermentation#33",
+    "field": "equations.variable",
+    "text": "C₃H₄O₃ = pyruvic acid"
+   },
+   {
+    "sid": "fermentation#34",
+    "field": "equations.variable",
+    "text": "NADH = reduced nicotinamide adenine dinucleotide"
+   },
+   {
+    "sid": "fermentation#35",
+    "field": "equations.variable",
+    "text": "H⁺ = hydrogen ion"
+   },
+   {
+    "sid": "fermentation#36",
+    "field": "equations.variable",
+    "text": "CO₂ = carbon dioxide"
+   },
+   {
+    "sid": "fermentation#37",
+    "field": "equations.variable",
+    "text": "C₂H₅OH = ethanol"
+   },
+   {
+    "sid": "fermentation#38",
+    "field": "equations.variable",
+    "text": "NAD⁺ = oxidised nicotinamide adenine dinucleotide"
+   },
+   {
+    "sid": "fermentation#39",
+    "field": "misconceptions.claim",
+    "text": "Fermentation and anaerobic respiration are the same thing."
+   },
+   {
+    "sid": "fermentation#40",
+    "field": "misconceptions.correction",
+    "text": "Fermentation has no electron transport chain; anaerobic respiration does, with a non-oxygen final acceptor."
+   }
+  ]
+ },
+ {
+  "slug": "photosynthesis",
+  "title": "Photosynthesis",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "berg-biochemistry-2019",
+    "title": "Biochemistry",
+    "url": "https://www.macmillanlearning.com/college/us/product/Biochemistry/p/1319114679",
+    "usedFor": [
+     "net equations of photosynthesis, respiration, fermentation, ATP hydrolysis"
+    ]
+   },
+   {
+    "id": "nasa-carbon-cycle-2011",
+    "title": "The Carbon Cycle",
+    "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/",
+    "usedFor": [
+     "photosynthesis: CO2 + H2O + energy = CH2O + O2; respiration and decay: CH2O + O2 = CO2 + H2O + energy"
+    ]
+   },
+   {
+    "id": "nigms-glossary",
+    "title": "NIGMS Glossary",
+    "url": "https://nigms.nih.gov/education/glossary",
+    "usedFor": [
+     "quoted definitions of cells and organelles",
+     "quoted definitions of photosynthesis, viruses, microbes, microorganisms, fungi, yeast and pathogens"
+    ]
+   },
+   {
+    "id": "kimball-bio-light-reactions",
+    "title": "Photosynthesis - The Role of Light (Biology, Kimball §4.8)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.08%3A_Photosynthesis_-_The_Role_of_Light",
+    "usedFor": [
+     "water splitting 2H₂O → 4e⁻ + 4H⁺ + O₂",
+     "antenna pigments pass energy to reaction centres P680 (PSII) and P700 (PSI); one photon removes one electron from P680, which then takes electrons from water; four events release one O₂ and four H⁺",
+     "electrons via plastoquinone to cytochrome b6/f (pumps H⁺ into thylakoid interior), plastocyanin to P700, ferredoxin to NADP⁺ → NADPH (Z-scheme); protons leave only through ATP synthase (chemiosmosis)",
+     "each CO₂ fixed needs 2 NADPH and 3 ATP; proton shortfall of linear flow; cyclic photophosphorylation proposed to fill it"
+    ]
+   },
+   {
+    "id": "kimball-bio-calvin-cycle",
+    "title": "Photosynthesis - Pathway of Carbon Fixation (Biology, Kimball §4.7)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/04%3A_Cell_Metabolism/4.07%3A_Photosynthesis_-_Pathway_of_Carbon_Fixation",
+    "usedFor": [
+     "overall equation 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6H₂O + 6O₂",
+     "RuBisCO adds CO₂ to ribulose bisphosphate; six-carbon product splits into two 3-phosphoglyceric acid (PGA); ATP phosphorylates and NADPH reduces PGA to PGAL, starting material for glucose and fructose; all in the stroma (Calvin cycle)",
+     "Calvin group: Scenedesmus given ¹⁴CO₂ for varying times, extracts separated by paper chromatography, labelled compounds found by autoradiography; at 10 s most label in 3-phosphoglyceric acid; ¹⁴C in glucose within 30 s"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "photosynthesis#1",
+    "field": "summary",
+    "text": "Plants, algae and cyanobacteria use light to turn CO₂ and water into sugar and oxygen, in thylakoid light reactions and the stromal Calvin cycle."
+   },
+   {
+    "sid": "photosynthesis#2",
+    "field": "foundational.body",
+    "text": "Photosynthesis is how plants make their own food."
+   },
+   {
+    "sid": "photosynthesis#3",
+    "field": "foundational.body",
+    "text": "Using light energy, they combine carbon dioxide from the air with water from the soil to build sugar, and release oxygen as a by-product."
+   },
+   {
+    "sid": "photosynthesis#4",
+    "field": "foundational.body",
+    "text": "Almost all the food you eat, and the oxygen you breathe, traces back to it."
+   },
+   {
+    "sid": "photosynthesis#5",
+    "field": "foundational.body",
+    "text": "It happens in chloroplasts, green compartments in leaf cells."
+   },
+   {
+    "sid": "photosynthesis#6",
+    "field": "intermediate.body",
+    "text": "Overall: six CO₂ and six H₂O give one sugar (C₆H₁₂O₆) and six O₂, driven by light."
+   },
+   {
+    "sid": "photosynthesis#7",
+    "field": "intermediate.body",
+    "text": "Two linked stages:"
+   },
+   {
+    "sid": "photosynthesis#8",
+    "field": "intermediate.steps",
+    "text": "Light-dependent reactions (thylakoid membranes): chlorophyll absorbs light; water is split and O₂ released; energy is stored in carrier molecules (ATP and NADPH)."
+   },
+   {
+    "sid": "photosynthesis#9",
+    "field": "intermediate.steps",
+    "text": "Calvin cycle (stroma): the carriers’ energy is used to fix CO₂ into sugar."
+   },
+   {
+    "sid": "photosynthesis#10",
+    "field": "intermediate.steps",
+    "text": "It does not use light directly, though some of its enzymes are light-activated."
+   },
+   {
+    "sid": "photosynthesis#11",
+    "field": "advanced.body",
+    "text": "Light reactions (thylakoid membrane): antenna pigments pass absorbed energy to the reaction-centre chlorophylls P680 in photosystem II and P700 in photosystem I."
+   },
+   {
+    "sid": "photosynthesis#12",
+    "field": "advanced.body",
+    "text": "Each photon absorbed removes one electron from P680, which can then take an electron from water; four such events release one O₂ and four H⁺ from two water molecules."
+   },
+   {
+    "sid": "photosynthesis#13",
+    "field": "advanced.body",
+    "text": "The electrons pass through plastoquinone to the cytochrome b6/f complex, which pumps H⁺ into the thylakoid interior, then through plastocyanin to P700 and on through ferredoxin to reduce NADP⁺ to NADPH (the “Z-scheme”)."
+   },
+   {
+    "sid": "photosynthesis#14",
+    "field": "advanced.body",
+    "text": "The protons can leave only through ATP synthase, which uses their flow to make ATP (chemiosmosis)."
+   },
+   {
+    "sid": "photosynthesis#15",
+    "field": "advanced.body",
+    "text": "Calvin cycle (stroma): the enzyme RuBisCO adds CO₂ to ribulose bisphosphate."
+   },
+   {
+    "sid": "photosynthesis#16",
+    "field": "advanced.body",
+    "text": "The six-carbon product splits into two molecules of 3-phosphoglyceric acid (PGA), which ATP phosphorylates and NADPH reduces to phosphoglyceraldehyde (PGAL), the starting material for glucose and fructose."
+   },
+   {
+    "sid": "photosynthesis#17",
+    "field": "advanced.body",
+    "text": "Each CO₂ fixed needs 2 NADPH and 3 ATP."
+   },
+   {
+    "sid": "photosynthesis#18",
+    "field": "advanced.body",
+    "text": "Linear electron flow appears to pump slightly too few protons for that much ATP; cyclic photophosphorylation, in which electrons from photosystem I return through cytochrome b6/f, is the proposed way the shortfall is made up, so this part of the accounting is a model rather than a settled tally."
+   },
+   {
+    "sid": "photosynthesis#19",
+    "field": "advanced.body",
+    "text": "How it was worked out: Melvin Calvin’s group gave the green alga Scenedesmus radioactive ¹⁴CO₂ for different lengths of time, separated the cell extracts by paper chromatography and found the labelled compounds by autoradiography."
+   },
+   {
+    "sid": "photosynthesis#20",
+    "field": "advanced.body",
+    "text": "After 10 seconds most of the label was in 3-phosphoglyceric acid, and ¹⁴C reached glucose within 30 seconds."
+   },
+   {
+    "sid": "photosynthesis#21",
+    "field": "equations.expr",
+    "text": "Net equation of oxygenic photosynthesis: 6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂"
+   },
+   {
+    "sid": "photosynthesis#22",
+    "field": "equations.validity",
+    "text": "Net stoichiometry; the O₂ released comes from water, not from CO₂."
+   },
+   {
+    "sid": "photosynthesis#23",
+    "field": "equations.variable",
+    "text": "CO₂ = carbon dioxide"
+   },
+   {
+    "sid": "photosynthesis#24",
+    "field": "equations.variable",
+    "text": "H₂O = water"
+   },
+   {
+    "sid": "photosynthesis#25",
+    "field": "equations.variable",
+    "text": "C₆H₁₂O₆ = a hexose sugar"
+   },
+   {
+    "sid": "photosynthesis#26",
+    "field": "equations.variable",
+    "text": "O₂ = oxygen"
+   },
+   {
+    "sid": "photosynthesis#27",
+    "field": "equations.expr",
+    "text": "Overall equation with water on both sides: 6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 H₂O + 6 O₂"
+   },
+   {
+    "sid": "photosynthesis#28",
+    "field": "equations.validity",
+    "text": "Same net change as the six-water form; writing 12 H₂O in and 6 H₂O out leaves enough water to supply all six O₂ by water splitting (2 H₂O per O₂)."
+   },
+   {
+    "sid": "photosynthesis#29",
+    "field": "equations.variable",
+    "text": "CO₂ = carbon dioxide"
+   },
+   {
+    "sid": "photosynthesis#30",
+    "field": "equations.variable",
+    "text": "H₂O = water"
+   },
+   {
+    "sid": "photosynthesis#31",
+    "field": "equations.variable",
+    "text": "C₆H₁₂O₆ = glucose"
+   },
+   {
+    "sid": "photosynthesis#32",
+    "field": "equations.variable",
+    "text": "O₂ = oxygen"
+   },
+   {
+    "sid": "photosynthesis#33",
+    "field": "equations.expr",
+    "text": "Water splitting at photosystem II: 2 H₂O → 4 e⁻ + 4 H⁺ + O₂"
+   },
+   {
+    "sid": "photosynthesis#34",
+    "field": "equations.validity",
+    "text": "Needs four photon-driven oxidations of P680 per O₂ released."
+   },
+   {
+    "sid": "photosynthesis#35",
+    "field": "equations.variable",
+    "text": "H₂O = water"
+   },
+   {
+    "sid": "photosynthesis#36",
+    "field": "equations.variable",
+    "text": "e⁻ = electron"
+   },
+   {
+    "sid": "photosynthesis#37",
+    "field": "equations.variable",
+    "text": "H⁺ = hydrogen ion (proton)"
+   },
+   {
+    "sid": "photosynthesis#38",
+    "field": "equations.variable",
+    "text": "O₂ = oxygen"
+   },
+   {
+    "sid": "photosynthesis#39",
+    "field": "misconceptions.claim",
+    "text": "Plants get their mass from the soil."
+   },
+   {
+    "sid": "photosynthesis#40",
+    "field": "misconceptions.correction",
+    "text": "Most of a plant’s dry mass is carbon fixed from atmospheric CO₂; soil supplies water and minerals."
+   },
+   {
+    "sid": "photosynthesis#41",
+    "field": "misconceptions.claim",
+    "text": "The oxygen released comes from carbon dioxide."
+   },
+   {
+    "sid": "photosynthesis#42",
+    "field": "misconceptions.correction",
+    "text": "It comes from splitting water in the light-dependent reactions."
+   }
+  ]
+ },
+ {
+  "slug": "cell-cycle",
+  "title": "The cell cycle",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-cell-cycle",
+    "title": "Talking Glossary: Cell Cycle",
+    "url": "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+    "usedFor": [
+     "cell cycle: interphase (G1, S, G2) then mitosis (M)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-cycle#1",
+    "field": "summary",
+    "text": "A dividing cell grows (G1), copies its DNA (S), prepares (G2), then divides (M: mitosis and cytokinesis); non-dividing cells rest in G0."
+   },
+   {
+    "sid": "cell-cycle#2",
+    "field": "foundational.body",
+    "text": "Cells make more cells by copying themselves."
+   },
+   {
+    "sid": "cell-cycle#3",
+    "field": "foundational.body",
+    "text": "The cell cycle is the repeating routine: grow, copy the DNA, check everything, then split into two."
+   },
+   {
+    "sid": "cell-cycle#4",
+    "field": "foundational.body",
+    "text": "Your skin and gut lining are replaced this way."
+   },
+   {
+    "sid": "cell-cycle#5",
+    "field": "foundational.body",
+    "text": "Some cells, such as most mature nerve cells, stop dividing and leave the cycle."
+   },
+   {
+    "sid": "cell-cycle#6",
+    "field": "intermediate.body",
+    "text": "Interphase: G1 (growth, building up resources), S (DNA replication, making sister chromatids; centrosome duplicated), G2 (final preparation, e.g. proteins for chromosome movement)."
+   },
+   {
+    "sid": "cell-cycle#7",
+    "field": "intermediate.body",
+    "text": "M phase: mitosis (karyokinesis) and usually cytokinesis."
+   },
+   {
+    "sid": "cell-cycle#8",
+    "field": "intermediate.body",
+    "text": "Cells that exit the cycle enter G0 — temporarily (e.g. when growth factors are absent) or permanently (e.g. most mature nerve cells)."
+   },
+   {
+    "sid": "cell-cycle#9",
+    "field": "advanced.body",
+    "text": "Progress is gated by checkpoints driven by cyclin–Cdk complexes (see cell-cycle control)."
+   },
+   {
+    "sid": "cell-cycle#10",
+    "field": "advanced.body",
+    "text": "Phase durations vary widely between cell types and conditions; they are commonly estimated by counting the fraction of cells in each stage of an asynchronous population, which is proportional to the stage’s share of the cycle time if the population is in steady state."
+   },
+   {
+    "sid": "cell-cycle#11",
+    "field": "misconceptions.claim",
+    "text": "Interphase is a resting phase."
+   },
+   {
+    "sid": "cell-cycle#12",
+    "field": "misconceptions.correction",
+    "text": "Interphase is when the cell grows and replicates its DNA; it is very active."
+   }
+  ]
+ },
+ {
+  "slug": "mitosis",
+  "title": "Mitosis and cytokinesis",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-mitosis",
+    "title": "Talking Glossary: Mitosis",
+    "url": "https://www.genome.gov/genetics-glossary/Mitosis",
+    "usedFor": [
+     "mitosis replicates and segregates chromosomes into two identical nuclei, generally followed by division into two daughter cells with identical genomes"
+    ]
+   },
+   {
+    "id": "nhgri-gg-cell-cycle",
+    "title": "Talking Glossary: Cell Cycle",
+    "url": "https://www.genome.gov/genetics-glossary/Cell-Cycle",
+    "usedFor": [
+     "cell cycle: interphase (G1, S, G2) then mitosis (M)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "mitosis#1",
+    "field": "summary",
+    "text": "Mitosis separates copied chromosomes into two identical nuclei (prophase → telophase); cytokinesis then splits the cell."
+   },
+   {
+    "sid": "mitosis#2",
+    "field": "foundational.body",
+    "text": "Mitosis is how one cell divides into two cells with identical DNA."
+   },
+   {
+    "sid": "mitosis#3",
+    "field": "foundational.body",
+    "text": "First each chromosome (a bundle of DNA) has been copied, so it looks like an X of two identical halves."
+   },
+   {
+    "sid": "mitosis#4",
+    "field": "foundational.body",
+    "text": "Then a web of fibres pulls the halves apart to opposite ends, and the cell pinches in two."
+   },
+   {
+    "sid": "mitosis#5",
+    "field": "foundational.body",
+    "text": "It is how a cut on your finger heals: nearby cells divide by mitosis to fill the gap."
+   },
+   {
+    "sid": "mitosis#6",
+    "field": "intermediate.body",
+    "text": "The stages, in order:"
+   },
+   {
+    "sid": "mitosis#7",
+    "field": "intermediate.steps",
+    "text": "Prophase: chromosomes condense; the spindle begins to form; the nuclear envelope breaks down."
+   },
+   {
+    "sid": "mitosis#8",
+    "field": "intermediate.steps",
+    "text": "Prometaphase: kinetochores form at the centromeres and attach to spindle microtubules."
+   },
+   {
+    "sid": "mitosis#9",
+    "field": "intermediate.steps",
+    "text": "Metaphase: chromosomes line up at the metaphase plate."
+   },
+   {
+    "sid": "mitosis#10",
+    "field": "intermediate.steps",
+    "text": "Anaphase: cohesin breaks down; sister chromatids separate and move to opposite poles."
+   },
+   {
+    "sid": "mitosis#11",
+    "field": "intermediate.steps",
+    "text": "Telophase: chromosomes decondense; new nuclear envelopes form."
+   },
+   {
+    "sid": "mitosis#12",
+    "field": "intermediate.steps",
+    "text": "Cytokinesis: an actin ring forms a cleavage furrow (animal cells), or vesicles build a cell plate that becomes a new wall (plant cells)."
+   },
+   {
+    "sid": "mitosis#13",
+    "field": "advanced.body",
+    "text": "Correct segregation depends on bi-orientation: the spindle (M) checkpoint holds anaphase until each sister pair is attached to opposite poles."
+   },
+   {
+    "sid": "mitosis#14",
+    "field": "advanced.body",
+    "text": "Errors give aneuploid daughter cells."
+   },
+   {
+    "sid": "mitosis#15",
+    "field": "advanced.body",
+    "text": "Prokaryotes do not use mitosis; they divide by binary fission."
+   },
+   {
+    "sid": "mitosis#16",
+    "field": "analogy.text",
+    "text": "Like photocopying a recipe book and then dealing one full copy into each of two new kitchens."
+   },
+   {
+    "sid": "mitosis#17",
+    "field": "analogy.limits",
+    "text": "Copying happens in S phase before mitosis begins, and mitosis is a physical sorting by motor proteins and microtubules, not a reading process."
+   },
+   {
+    "sid": "mitosis#18",
+    "field": "misconceptions.claim",
+    "text": "Chromosomes are duplicated during mitosis."
+   },
+   {
+    "sid": "mitosis#19",
+    "field": "misconceptions.correction",
+    "text": "DNA is copied earlier, in S phase; mitosis only separates the copies."
+   },
+   {
+    "sid": "mitosis#20",
+    "field": "misconceptions.claim",
+    "text": "Mitosis makes the cell’s DNA half as much."
+   },
+   {
+    "sid": "mitosis#21",
+    "field": "misconceptions.correction",
+    "text": "Each daughter gets the full set; halving the chromosome number is what meiosis does."
+   }
+  ]
+ },
+ {
+  "slug": "cell-cycle-control",
+  "title": "Cell-cycle checkpoints, cyclins and cancer",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "kimball-bio-cell-cycle",
+    "title": "The Cell Cycle (Biology, Kimball §7.2)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/07%3A_Cell_Division/7.02%3A_The_Cell_Cycle",
+    "usedFor": [
+     "phases G1, S (DNA synthesis), G2 and M; interphase = everything but mitosis",
+     "genome doubled in S and halved in M",
+     "DNA-damage checkpoints in G1 and G2; spindle checkpoint arrests cells in metaphase"
+    ]
+   },
+   {
+    "id": "kimball-bio-tumor-suppressors",
+    "title": "Tumor Suppressor Genes (Biology, Kimball §12.4)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/12%3A_Cancer/12.04%3A_Tumor_Suppressor_Genes",
+    "usedFor": [
+     "unphosphorylated Rb binds E2F and blocks entry into S phase; phosphorylated Rb releases E2F",
+     "p53 halts the cycle when DNA is damaged and triggers apoptosis if the damage cannot be repaired; p16INK4a inhibits Cdk4",
+     "tumor suppressor alleles behave as recessives; oncogenes as dominants"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-cycle-control#1",
+    "field": "summary",
+    "text": "Checkpoints at G1, G2 and M, run by cyclin–Cdk complexes and brakes such as Rb and p53, decide whether a cell may divide."
+   },
+   {
+    "sid": "cell-cycle-control#2",
+    "field": "foundational.body",
+    "text": "Cells do not divide whenever they like."
+   },
+   {
+    "sid": "cell-cycle-control#3",
+    "field": "foundational.body",
+    "text": "At checkpoints the cell checks things such as whether its DNA is damaged before it continues, like a pilot’s pre-flight checklist."
+   },
+   {
+    "sid": "cell-cycle-control#4",
+    "field": "foundational.body",
+    "text": "When the checks fail, for example because genes for the “brakes” are damaged, a cell can keep dividing despite the damage."
+   },
+   {
+    "sid": "cell-cycle-control#5",
+    "field": "foundational.body",
+    "text": "Mutations in checkpoint genes have been linked to cancer."
+   },
+   {
+    "sid": "cell-cycle-control#6",
+    "field": "intermediate.body",
+    "text": "DNA-damage checkpoints act before S phase (G1 checkpoint) and after it (G2 checkpoint): damage before S phase blocks Cdk2, and damage after it blocks Cdk1, stopping the cycle until repair."
+   },
+   {
+    "sid": "cell-cycle-control#7",
+    "field": "intermediate.body",
+    "text": "If the damage cannot be repaired, the cell destroys itself by apoptosis."
+   },
+   {
+    "sid": "cell-cycle-control#8",
+    "field": "intermediate.body",
+    "text": "Spindle checkpoints hold the cell in metaphase until every kinetochore is attached to spindle fibres."
+   },
+   {
+    "sid": "cell-cycle-control#9",
+    "field": "intermediate.body",
+    "text": "Cyclins, whose levels rise and fall through the cycle, bind and activate cyclin-dependent kinases (Cdks), which add phosphate groups to proteins that drive the cycle."
+   },
+   {
+    "sid": "cell-cycle-control#10",
+    "field": "intermediate.body",
+    "text": "Brakes include Rb, which while unphosphorylated binds the transcription factors E2F and keeps the cell out of S phase; p53, which halts the cycle when DNA is damaged; and p16INK4a, which inhibits Cdk4."
+   },
+   {
+    "sid": "cell-cycle-control#11",
+    "field": "advanced.body",
+    "text": "Mitosis is set going when M-phase promoting factor (mitotic B cyclins with Cdk1) enters the nucleus."
+   },
+   {
+    "sid": "cell-cycle-control#12",
+    "field": "advanced.body",
+    "text": "It then activates the anaphase-promoting complex (APC/C), which destroys securin so that separase can cut the cohesin holding sister chromatids together, and also destroys the B cyclins."
+   },
+   {
+    "sid": "cell-cycle-control#13",
+    "field": "advanced.body",
+    "text": "Tumour suppressor genes such as RB and p53 behave as recessives: a cell loses the brake only when both copies fail."
+   },
+   {
+    "sid": "cell-cycle-control#14",
+    "field": "advanced.body",
+    "text": "More than half of all human cancers carry p53 mutations and have no working p53 protein."
+   },
+   {
+    "sid": "cell-cycle-control#15",
+    "field": "openQuestions",
+    "text": "How the many mutations in a given tumour interact to escape checkpoint control differs between cancers and is an active research area."
+   }
+  ]
+ },
+ {
+  "slug": "meiosis",
+  "title": "Meiosis",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-meiosis",
+    "title": "Talking Glossary: Meiosis",
+    "url": "https://www.genome.gov/genetics-glossary/Meiosis",
+    "usedFor": [
+     "meiosis: one diploid cell divides twice to give four haploid gametes; humans have 46 chromosomes, 23 from each parent"
+    ]
+   },
+   {
+    "id": "nhgri-gg-crossing-over",
+    "title": "Talking Glossary: Crossing Over",
+    "url": "https://www.genome.gov/genetics-glossary/Crossing-Over",
+    "usedFor": [
+     "exchange of DNA between paired homologous chromosomes in meiosis; new allele combinations"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "meiosis#1",
+    "field": "summary",
+    "text": "Meiosis makes four genetically different haploid cells from one diploid cell, via crossing over and independent assortment."
+   },
+   {
+    "sid": "meiosis#2",
+    "field": "foundational.body",
+    "text": "Meiosis is the special cell division that makes sex cells (eggs and sperm)."
+   },
+   {
+    "sid": "meiosis#3",
+    "field": "foundational.body",
+    "text": "Your body cells have two sets of chromosomes, one from each parent; meiosis halves this to one set, so that when egg and sperm join the baby has two sets again."
+   },
+   {
+    "sid": "meiosis#4",
+    "field": "foundational.body",
+    "text": "It also shuffles the genes, which is why brothers and sisters are not identical (unless they are identical twins)."
+   },
+   {
+    "sid": "meiosis#5",
+    "field": "intermediate.body",
+    "text": "After one round of DNA replication there are two divisions:"
+   },
+   {
+    "sid": "meiosis#6",
+    "field": "intermediate.steps",
+    "text": "Prophase I: homologous chromosomes pair (synapsis, held by the synaptonemal complex); non-sister chromatids exchange segments (crossing over), visible as chiasmata."
+   },
+   {
+    "sid": "meiosis#7",
+    "field": "intermediate.steps",
+    "text": "Metaphase I: homologous pairs line up; each pair’s orientation is random and independent of the others (independent assortment)."
+   },
+   {
+    "sid": "meiosis#8",
+    "field": "intermediate.steps",
+    "text": "Anaphase I / telophase I: homologues separate — the chromosome-set number is halved (reductional division)."
+   },
+   {
+    "sid": "meiosis#9",
+    "field": "intermediate.steps",
+    "text": "Meiosis II: like mitosis, sister chromatids separate, with no further DNA replication."
+   },
+   {
+    "sid": "meiosis#10",
+    "field": "intermediate.steps",
+    "text": "Result: four haploid cells."
+   },
+   {
+    "sid": "meiosis#11",
+    "field": "advanced.body",
+    "text": "Independent assortment alone gives 2ⁿ chromosome combinations for n homologous pairs; for humans (n = 23) that is 2²³, over eight million, before counting crossing over and random fertilisation."
+   },
+   {
+    "sid": "meiosis#12",
+    "field": "advanced.body",
+    "text": "Each homologous pair needs at least one chiasma to segregate correctly; errors (nondisjunction) produce aneuploid gametes."
+   },
+   {
+    "sid": "meiosis#13",
+    "field": "equations.expr",
+    "text": "Combinations from independent assortment: N = 2ⁿ"
+   },
+   {
+    "sid": "meiosis#14",
+    "field": "equations.validity",
+    "text": "Ignores crossing over (which raises the number enormously) and assumes all homologues differ."
+   },
+   {
+    "sid": "meiosis#15",
+    "field": "equations.variable",
+    "text": "N = number of distinct chromosome combinations in gametes"
+   },
+   {
+    "sid": "meiosis#16",
+    "field": "equations.variable",
+    "text": "n = number of homologous chromosome pairs (haploid number)"
+   },
+   {
+    "sid": "meiosis#17",
+    "field": "misconceptions.claim",
+    "text": "Meiosis is just mitosis twice."
+   },
+   {
+    "sid": "meiosis#18",
+    "field": "misconceptions.correction",
+    "text": "Meiosis I separates homologous chromosomes (not sister chromatids) and includes pairing and crossing over; DNA is replicated only once."
+   },
+   {
+    "sid": "meiosis#19",
+    "field": "misconceptions.claim",
+    "text": "Crossing over happens between sister chromatids."
+   },
+   {
+    "sid": "meiosis#20",
+    "field": "misconceptions.correction",
+    "text": "It occurs between non-sister chromatids of homologous chromosomes; swaps between identical sisters would change nothing."
+   }
+  ]
+ },
+ {
+  "slug": "cell-differentiation-stem-cells",
+  "title": "Cell differentiation and stem cells",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nih-stem-cell-basics",
+    "title": "Stem Cell Basics",
+    "url": "https://stemcells.nih.gov/info/basics/stc-basics",
+    "usedFor": [
+     "self-renewal and differentiation; potency; embryonic vs adult stem cells; induced pluripotent stem cells"
+    ]
+   },
+   {
+    "id": "kimball-bio-stem-cells",
+    "title": "Stem Cells (Biology, Kimball §14.7)",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_(Kimball)/14%3A_Embryonic_Development_and_its_Regulation/14.07%3A_Stem_Cells",
+    "usedFor": [
+     "stem cell divides to two stem cells or one stem cell plus a differentiating daughter; the deciding mechanism is unknown",
+     "totipotent (fertilized egg and about the first four cleavage cells; any cell type plus extraembryonic membranes; “totipotent stem cell” a misnomer), pluripotent (any body cell, probably not trophoblast-derived placenta), multipotent (few types, e.g. bone-marrow blood cells)",
+     "mouse/rat ES cells form chimeras after blastocyst injection, enter the germline, and form teratomas with all three germ layers in SCID mice",
+     "iPSCs: 2007 mouse fibroblasts reprogrammed with c-Myc, Sox2, Oct3/4, Klf4; human 2007 with the same four (Yamanaka lab) or SOX2, OCT4, NANOG, LIN28 (Thomson lab); human iPSCs carry mutations and epigenetic (DNA methylation) differences absent in ES cells, some seen in cancer cells"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "cell-differentiation-stem-cells#1",
+    "field": "summary",
+    "text": "Stem cells self-renew and give rise to specialised cells; differentiation is the step-by-step specialisation guided by signals."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#2",
+    "field": "foundational.body",
+    "text": "You began as a single cell, yet you have skin, muscle and nerve cells."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#3",
+    "field": "foundational.body",
+    "text": "Differentiation is the process by which an unspecialised cell becomes a specialised one."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#4",
+    "field": "foundational.body",
+    "text": "Stem cells are unspecialised cells that can both copy themselves and produce specialised cells, like the cells in bone marrow that keep making new blood cells."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#5",
+    "field": "intermediate.body",
+    "text": "Two defining properties: self-renewal (a division can give two stem cells, one stem and one specialised cell, or two specialised cells) and differentiation."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#6",
+    "field": "intermediate.body",
+    "text": "Potency is the range of cell types a stem cell can form."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#7",
+    "field": "intermediate.body",
+    "text": "Embryonic stem cells (from the inner cell mass of early embryos) are pluripotent: they can form all adult cell types."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#8",
+    "field": "intermediate.body",
+    "text": "Adult (tissue) stem cells generally form the cell types of their own tissue."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#9",
+    "field": "intermediate.body",
+    "text": "Induced pluripotent stem cells (iPSCs) are adult cells reprogrammed to pluripotency by forcing expression of pluripotency genes."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#10",
+    "field": "intermediate.body",
+    "text": "Differentiation is triggered by signals from neighbouring cells, direct contact and molecules in the environment."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#11",
+    "field": "advanced.body",
+    "text": "Potency is graded."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#12",
+    "field": "advanced.body",
+    "text": "In mammals only the fertilised egg and roughly the first four cells produced by cleavage are totipotent: they can form any adult cell type and also the extraembryonic membranes such as the placenta."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#13",
+    "field": "advanced.body",
+    "text": "Because they do not renew themselves, “totipotent stem cell” is a misnomer."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#14",
+    "field": "advanced.body",
+    "text": "Pluripotent stem cells can form any cell of the body but probably not the placenta, which comes from the trophoblast; multipotent stem cells, such as those in bone marrow that make only blood cells, form a few types."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#15",
+    "field": "advanced.body",
+    "text": "Reprogramming: in 2007 extra copies of four genes (c-Myc, Sox2, Oct3/4 and Klf4) turned adult mouse fibroblasts into cells resembling embryonic stem cells."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#16",
+    "field": "advanced.body",
+    "text": "The same year human cells were reprogrammed with those four genes by the Yamanaka lab, and with SOX2, OCT4, NANOG and LIN28 by the Thomson lab."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#17",
+    "field": "advanced.body",
+    "text": "The copy is imperfect: human iPSCs carry mutations and epigenetic differences, such as in DNA methylation, that embryonic stem cells lack, and some of those mutations are also found in cancer cells."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#18",
+    "field": "advanced.body",
+    "text": "Pluripotency is tested by what the cells can build."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#19",
+    "field": "advanced.body",
+    "text": "Mouse and rat embryonic stem cells injected into a blastocyst form chimeric adults and can enter the germ line, and injected into immunodeficient (SCID) mice they form teratomas, tumours containing tissues from all three germ layers."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#20",
+    "field": "misconceptions.claim",
+    "text": "Differentiated cells have lost the genes they do not use."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#21",
+    "field": "misconceptions.correction",
+    "text": "Most specialised cells keep the full genome; they differ in which genes are expressed — which is why reprogramming to iPSCs is possible."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#22",
+    "field": "openQuestions",
+    "text": "Safe and reliable use of stem cells and iPSCs in therapy is still under active research."
+   },
+   {
+    "sid": "cell-differentiation-stem-cells#23",
+    "field": "openQuestions",
+    "text": "What decides whether a stem-cell division gives two stem cells or one stem cell and one daughter that differentiates is not yet known."
+   }
+  ]
+ },
+ {
+  "slug": "dna-structure",
+  "title": "DNA structure: the double helix",
+  "discipline": "biology",
+  "file": "src/shared/knowledge/concepts/biology.ts",
+  "sources": [
+   {
+    "id": "nhgri-gg-double-helix",
+    "title": "Talking Glossary: Double Helix",
+    "url": "https://www.genome.gov/genetics-glossary/Double-Helix",
+    "usedFor": [
+     "two strands with sugar–phosphate backbones; A pairs with T, C with G; each strand is a template for the other; structure discovered in the 1950s"
+    ]
+   },
+   {
+    "id": "nhgri-glossary",
+    "title": "Talking Glossary of Genomic and Genetic Terms",
+    "url": "https://www.genome.gov/genetics-glossary",
+    "usedFor": [
+     "quoted definitions of amino acids, base pairs, codons, the genetic code, nucleotides, proteins, translation and uracil",
+     "quoted definitions of the cell, nucleus, mitochondria, ribosome, cell membrane, organelle and cytoplasm"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "dna-structure#1",
+    "field": "summary",
+    "text": "DNA is two antiparallel strands of nucleotides twisted into a double helix, held together by A–T and G–C base pairs."
+   },
+   {
+    "sid": "dna-structure#2",
+    "field": "foundational.body",
+    "text": "DNA is the molecule that stores genetic instructions."
+   },
+   {
+    "sid": "dna-structure#3",
+    "field": "foundational.body",
+    "text": "It looks like a twisted ladder."
+   },
+   {
+    "sid": "dna-structure#4",
+    "field": "foundational.body",
+    "text": "The rails are sugar and phosphate; each rung is a pair of “letters” called bases: A, T, G and C."
+   },
+   {
+    "sid": "dna-structure#5",
+    "field": "foundational.body",
+    "text": "A always pairs with T, and G with C."
+   },
+   {
+    "sid": "dna-structure#6",
+    "field": "foundational.body",
+    "text": "So if you know one side of the ladder, you can work out the other — the key to copying it."
+   },
+   {
+    "sid": "dna-structure#7",
+    "field": "intermediate.body",
+    "text": "Each nucleotide has a base, a deoxyribose sugar and a phosphate."
+   },
+   {
+    "sid": "dna-structure#8",
+    "field": "intermediate.body",
+    "text": "Phosphodiester bonds link the 5′ carbon of one sugar to the 3′ carbon of the next, giving each strand a direction."
+   },
+   {
+    "sid": "dna-structure#9",
+    "field": "intermediate.body",
+    "text": "The two strands run antiparallel in a right-handed helix, backbones outside, bases inside."
+   },
+   {
+    "sid": "dna-structure#10",
+    "field": "intermediate.body",
+    "text": "A pairs with T through two hydrogen bonds, G with C through three."
+   },
+   {
+    "sid": "dna-structure#11",
+    "field": "intermediate.body",
+    "text": "Pairing a purine (A, G; two rings) with a pyrimidine (C, T; one ring) keeps the width uniform."
+   },
+   {
+    "sid": "dna-structure#12",
+    "field": "advanced.body",
+    "text": "Because the strands are complementary, each can serve as a template for the other — the basis of replication."
+   },
+   {
+    "sid": "dna-structure#13",
+    "field": "advanced.body",
+    "text": "The twist of the helix creates major and minor grooves through which proteins read the sequence."
+   },
+   {
+    "sid": "dna-structure#14",
+    "field": "advanced.body",
+    "text": "The double-helix structure was worked out in the 1950s, largely from X-ray diffraction evidence."
+   },
+   {
+    "sid": "dna-structure#15",
+    "field": "misconceptions.claim",
+    "text": "The two strands of DNA are identical copies."
+   },
+   {
+    "sid": "dna-structure#16",
+    "field": "misconceptions.correction",
+    "text": "They are complementary, not identical: each base on one strand is matched by its partner (A–T, G–C) on the other."
+   }
+  ]
+ }
+]

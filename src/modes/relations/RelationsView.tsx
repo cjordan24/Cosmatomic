@@ -25,6 +25,7 @@ const MODE_LABEL: Record<EntityMode, string> = { atomic: 'Atomic', cosmic: 'Cosm
 const TYPE_COL: Record<RelationshipType, string> = {
   'participates-in': '#5cf2a6', produces: '#9be564', consumes: '#e5c364', emits: '#ffb36b', absorbs: '#ff7a90', 'has-spectrum': '#f5c76b',
   'has-property': '#7df9ff', 'observed-with': '#c38cff', 'located-in': '#8fb5ff', 'part-of': '#6fd6ff', drives: '#ff9fd2', explains: '#b18cff',
+  'builds-on': '#f48fb1', 'related-to': '#c9a0b4',
 };
 const TABS = [['map', 'Neighbourhood'], ['path', 'Path between two'], ['pathways', 'Pathways'], ['links', 'All links'], ['planned', 'Planned']] as const;
 type Tab = (typeof TABS)[number][0];
@@ -142,7 +143,7 @@ function MapTab({ types }: { types: TypeFilter }) {
     <div className="center-stage hr-stage">
       <div className="stage-head">
         <h1>{label(center)}</h1>
-        <p className="note">Entities linked to it within {depth} step{depth > 1 ? 's' : ''}: {(rings[1] ?? []).length} directly{depth > 1 ? `, ${(rings[2] ?? []).length} at two steps` : ''}. Each line is a sourced edge from the registry (arrow = its direction; hover for its context and source). Dots are coloured by the environment that opens the entity; faint dots are planned. Click a dot to centre it.</p>
+        <p className="note">Entities linked to it within {depth} step{depth > 1 ? 's' : ''}: {(rings[1] ?? []).length} directly{depth > 1 ? `, ${(rings[2] ?? []).length} at two steps` : ''}. Each line is an edge from the registry, sourced or marked as an editorial index link (arrow = its direction; hover for its context and source). Dots are coloured by the environment that opens the entity; faint dots are planned. Click a dot to centre it.</p>
       </div>
       <MapSvg center={center} depth={depth} types={types} />
       <p className="note" style={{ display: 'flex', flexWrap: 'wrap', gap: '4px 14px', fontSize: 11 }}>
@@ -185,7 +186,7 @@ function PathTab({ types }: { types: TypeFilter }) {
     <div className="center-stage hr-stage">
       <div className="stage-head">
         <h1>{label(from)} → {label(to)}</h1>
-        <p className="note">The shortest chain of registered relationships between the two, following edges in either direction. Every step is an edge a view already shows, with its own source; the chain is a route through the records, not a new scientific claim.</p>
+        <p className="note">The shortest chain of registered relationships between the two, following edges in either direction. Every step is an edge a view already shows, with its own source or marked as an editorial index link; the chain is a route through the records, not a new scientific claim.</p>
       </div>
       {path === null
         ? <p className="note" role="status">No chain of sourced relationships connects them{types ? ' with the selected relationship types' : ''}.</p>

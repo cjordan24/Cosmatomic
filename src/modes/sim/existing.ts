@@ -1,5 +1,5 @@
 /**
- * Existing views that already ARE simulations (EXPANSION_MANIFEST.md D5, §4). Directory entries only: each has an
+ * Existing views that already ARE simulations (research/expansion/EXPANSION_MANIFEST.md D5, §4). Directory entries only: each has an
  * `existingRoute` handled in src/App.tsx and no `load`. Nothing is rebuilt.
  *
  * Summaries and limitations restate what each view's own header and on-screen notes say (checked 2026-12-13);

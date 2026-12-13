@@ -1,0 +1,1991 @@
+{
+ "group": "G8-engineering",
+ "pages": [
+  {
+   "url": "https://archive.org/details/diegalvanischeke00ohmg",
+   "status": "read",
+   "note": "catalogue/metadata page only (title, author, date); no book text"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+   "status": "failed",
+   "note": "PDF, not extractable by tool"
+  },
+  {
+   "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+   "status": "failed",
+   "note": "PDF, not extractable by tool"
+  },
+  {
+   "url": "https://archive.org/details/gesammelteabhan00unkngoog",
+   "status": "read",
+   "note": "catalogue/metadata page only (title, author, date); no book text"
+  },
+  {
+   "url": "https://hyperphysics.gsu.edu/hbase/electric/voldiv.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+   "status": "failed",
+   "note": "PDF, not extractable by tool"
+  },
+  {
+   "url": "https://www.eia.gov/tools/faqs/faq.php?id=105&t=3",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/84f4b553fc6a1ddd7007465041c4e213_6002_l12.pdf",
+   "status": "failed",
+   "note": "PDF, not extractable by tool"
+  },
+  {
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoullis-equation/",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/worksofarchimede00arch",
+   "status": "read",
+   "note": "catalogue/metadata page only (title, author, date); no book text"
+  },
+  {
+   "url": "https://archive.org/details/bub_gb_QX9iIWF3yOMC",
+   "status": "read",
+   "note": "catalogue/metadata page only (title, author, date); no book text"
+  },
+  {
+   "url": "https://archive.org/details/amanualsteameng01rankgoog",
+   "status": "read",
+   "note": "catalogue/metadata page only (title, author, date); no book text"
+  },
+  {
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/otto.html",
+   "status": "read",
+   "note": ""
+  },
+  {
+   "url": "https://archive.org/details/per_transactions-american-institute-of-electrical_1938_57",
+   "status": "read",
+   "note": "catalogue/metadata page only (title, author, date); no book text"
+  },
+  {
+   "url": "https://archive.org/details/aninvestigation00boolgoog",
+   "status": "read",
+   "note": "catalogue/metadata page only (title, author, date); no book text"
+  },
+  {
+   "url": "https://ocw.tudelft.nl/courses/solar-energy/",
+   "status": "read",
+   "note": "course landing stub; no technical content"
+  },
+  {
+   "url": "https://archive.org/details/bstj28-3-435",
+   "status": "read",
+   "note": "catalogue/metadata page only (title, author, date); no book text"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3138743",
+   "status": "failed",
+   "note": "PDF, not extractable by tool"
+  }
+ ],
+ "verdicts": [
+  {
+   "sid": "ohms-law-engineering#1",
+   "v": "FIX",
+   "new": "For an ohmic component, voltage equals current times resistance.",
+   "src": "hyperphysics-ohm",
+   "quote": "Amperes = volts / ohms",
+   "why": "'first tool for sizing any circuit' not on page"
+  },
+  {
+   "sid": "ohms-law-engineering#2",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Amperes = volts / ohms"
+  },
+  {
+   "sid": "ohms-law-engineering#3",
+   "v": "FIX",
+   "new": "Resistance (in ohms) is the ratio of voltage to current.",
+   "src": "hyperphysics-ohm",
+   "quote": "The ratio of voltage to current is called the resistance",
+   "why": "page defines resistance as the V/I ratio, not as opposition strength"
+  },
+  {
+   "sid": "ohms-law-engineering#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "The ratio of voltage to current is called the resistance"
+  },
+  {
+   "sid": "ohms-law-engineering#5",
+   "v": "FIX",
+   "new": "With the same resistance, a larger applied voltage gives a larger current.",
+   "src": "hyperphysics-ohm",
+   "quote": "the electric current which will flow through them is directly proportional to the voltage applied to them",
+   "why": "bulb brightness and battery strength not on page"
+  },
+  {
+   "sid": "ohms-law-engineering#6",
+   "v": "FIX",
+   "new": "V = IR lets you find any one of voltage, current or resistance when the other two are known.",
+   "src": "hyperphysics-ohm",
+   "quote": "Specifying any two of the quantities determines the third.",
+   "why": "LED and 'three ways' detail not on page"
+  },
+  {
+   "sid": "ohms-law-engineering#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Amperes = volts / ohms"
+  },
+  {
+   "sid": "ohms-law-engineering#8",
+   "v": "FIX",
+   "new": "If the voltage-to-current ratio is constant over a wide range of voltages, the material is called ohmic.",
+   "src": "hyperphysics-ohm",
+   "quote": "if the ratio is constant over a wide range of voltages, the material is said to be an \"ohmic\" material",
+   "why": "diodes/nonohmic naming not on page"
+  },
+  {
+   "sid": "ohms-law-engineering#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Specifying any two of the quantities determines the third."
+  },
+  {
+   "sid": "ohms-law-engineering#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Specifying any two of the quantities determines the third."
+  },
+  {
+   "sid": "ohms-law-engineering#11",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Amperes = volts / ohms"
+  },
+  {
+   "sid": "ohms-law-engineering#12",
+   "v": "FIX",
+   "new": "Ohm's law describes many conductors, those whose voltage-to-current ratio stays constant over a wide range of voltages.",
+   "src": "hyperphysics-ohm",
+   "quote": "For many conductors of electricity, the electric current which will flow through them is directly proportional to the voltage applied to them.",
+   "why": "temperature, devices, 'empirical' not on page"
+  },
+  {
+   "sid": "ohms-law-engineering#13",
+   "v": "DROP",
+   "why": "small-signal resistance/linearisation not on any readable cited page"
+  },
+  {
+   "sid": "ohms-law-engineering#14",
+   "v": "DROP",
+   "why": "ohmmeter and Kelvin measurement not on any readable cited page"
+  },
+  {
+   "sid": "ohms-law-engineering#15",
+   "v": "FRAMING",
+   "why": "pedagogical water analogy"
+  },
+  {
+   "sid": "ohms-law-engineering#16",
+   "v": "DROP",
+   "why": "claims about turbulence and charge not on any cited page"
+  },
+  {
+   "sid": "ohms-law-engineering#17",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Amperes = volts / ohms"
+  },
+  {
+   "sid": "ohms-law-engineering#18",
+   "v": "FIX",
+   "new": "Ohmic materials, whose voltage-to-current ratio is constant over a wide range of voltages.",
+   "src": "hyperphysics-ohm",
+   "quote": "if the ratio is constant over a wide range of voltages, the material is said to be an \"ohmic\" material",
+   "why": "constant temperature and device exclusions not on page"
+  },
+  {
+   "sid": "ohms-law-engineering#19",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Amperes = volts / ohms"
+  },
+  {
+   "sid": "ohms-law-engineering#20",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Amperes = volts / ohms"
+  },
+  {
+   "sid": "ohms-law-engineering#21",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "Amperes = volts / ohms"
+  },
+  {
+   "sid": "ohms-law-engineering#22",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "ohms-law-engineering#23",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-ohm",
+   "quote": "For many conductors of electricity, the electric current which will flow through them is directly proportional to the voltage applied to them."
+  },
+  {
+   "sid": "ohms-law-engineering#24",
+   "v": "DROP",
+   "why": "diode exponential law not on any cited page"
+  },
+  {
+   "sid": "ohms-law-engineering#25",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "ohms-law-engineering#26",
+   "v": "DROP",
+   "why": "battery behaviour not on any cited page"
+  },
+  {
+   "sid": "ohms-law-engineering#27",
+   "v": "FIX",
+   "new": "Georg Ohm's book Die galvanische Kette was published in 1827.",
+   "src": "ohm-1827",
+   "quote": "Ohm, Georg Simon, 1789-1854; Kniestädt, J. G. F., printer; Kiesel, former owner. DSI; Burndy Library, donor. DSI Publication date 1827",
+   "why": "catalogue page gives title, author, 1827; 'mathematical treatment' not shown"
+  },
+  {
+   "sid": "ohms-law-engineering#28",
+   "v": "FIX",
+   "new": "Ohm's law can be treated as a property of materials: a material is called ohmic when the ratio V/I stays constant over a wide range of voltages.",
+   "src": "hyperphysics-ohm",
+   "quote": "if the ratio is constant over a wide range of voltages, the material is said to be an \"ohmic\" material",
+   "why": "claims about the sibling page's contents not checkable; kept the supported part"
+  },
+  {
+   "sid": "ohms-law-engineering#29",
+   "v": "FIX",
+   "new": "Microscopically, Ohm's law depends on the drift velocity of charges in the material being proportional to the electric field in the conductor.",
+   "src": "hyperphysics-ohm",
+   "quote": "the drift velocity of charges through the material is proportional to the electric field in the conductor",
+   "why": "original describes sibling page; page gives the microscopic view"
+  },
+  {
+   "sid": "ohms-law-engineering#30",
+   "v": "FRAMING",
+   "why": "transition sentence"
+  },
+  {
+   "sid": "ohms-law-engineering#31",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "ohms-law-engineering#32",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#1",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable (hyperphysics-ohm states both laws but is not cited here)"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#2",
+   "v": "DROP",
+   "why": "'solve any circuit' overclaims; no readable cited page says it"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#3",
+   "v": "DROP",
+   "why": "'any circuit' overclaim; no readable cited page says it"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#4",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#5",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#6",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#7",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#8",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#9",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#10",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#11",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#12",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#13",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#14",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#15",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "PDF not extractable; 'simulators' also unsupported"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#16",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "PDF not extractable; wavelength comparison also beyond usedFor"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#17",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#18",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#19",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#20",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#21",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#22",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#23",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#24",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#25",
+   "v": "NO-PAGE",
+   "src": "kirchhoff-1845",
+   "why": "catalogue page shows only the 1882 collected works; 1845 and the laws are in unread full text"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#26",
+   "v": "FRAMING",
+   "why": "describes sibling page, not a world claim"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#27",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#28",
+   "v": "FRAMING",
+   "why": "describes sibling page, not a world claim"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#29",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "kirchhoff-circuit-laws#30",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#1",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#2",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#3",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#4",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#5",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#6",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#7",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#8",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#9",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#10",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#11",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#12",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#13",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l2-kvl-kcl",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#14",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#15",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#16",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#17",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#18",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#19",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#20",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#21",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#22",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#23",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#24",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "series-parallel-resistors#25",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "series-parallel-resistors#26",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "voltage-divider#1",
+   "v": "FIX",
+   "new": "A two-resistor voltage divider is used to supply a voltage different from that of an available battery or power supply.",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "The two resistor voltage divider is used often to supply a voltage different from that of an available battery or power supply.",
+   "why": "sensors/level shifting and proportional split not on readable page"
+  },
+  {
+   "sid": "voltage-divider#2",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "voltage-divider#3",
+   "v": "FIX",
+   "new": "The larger R2 is compared with R1, the larger the output voltage across R2.",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "a larger value of R2 compared to R1 will give you a larger output voltage",
+   "why": "page gives R2 vs R1 only"
+  },
+  {
+   "sid": "voltage-divider#4",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "The two resistor voltage divider is used often to supply a voltage different from that of an available battery or power supply."
+  },
+  {
+   "sid": "voltage-divider#5",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable; hyperphysics formula is an image"
+  },
+  {
+   "sid": "voltage-divider#6",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "voltage-divider#7",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "a larger value of R2 compared to R1 will give you a larger output voltage"
+  },
+  {
+   "sid": "voltage-divider#8",
+   "v": "FIX",
+   "new": "The output voltage depends on the resistance of the load the divider drives.",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "In application the output voltage depends upon the resistance of the load it drives.",
+   "why": "'assumes nothing draws current' not stated as such"
+  },
+  {
+   "sid": "voltage-divider#9",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "is the parallel resistance of R2 and the load resistor RL"
+  },
+  {
+   "sid": "voltage-divider#10",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "RL is smaller than R2, you will diminish the output voltage and require a larger current and total power from the power supply"
+  },
+  {
+   "sid": "voltage-divider#11",
+   "v": "FRAMING",
+   "why": "transition sentence"
+  },
+  {
+   "sid": "voltage-divider#12",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l3-thevenin",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "voltage-divider#13",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l3-thevenin",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "voltage-divider#14",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "voltage-divider#15",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "the open circuit output voltage would be Vout"
+  },
+  {
+   "sid": "voltage-divider#16",
+   "v": "SUPPORTED",
+   "src": "hyperphysics-voltage-divider",
+   "quote": "is the parallel resistance of R2 and the load resistor RL"
+  },
+  {
+   "sid": "voltage-divider#17",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable; page symbols are images"
+  },
+  {
+   "sid": "voltage-divider#18",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable; page symbols are images"
+  },
+  {
+   "sid": "voltage-divider#19",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable; page symbols are images"
+  },
+  {
+   "sid": "electrical-power-dissipation#1",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#2",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#3",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#4",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#5",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#6",
+   "v": "FIX",
+   "new": "In the United States, transmission and distribution losses averaged about 5% of the electricity transmitted and distributed in 2018 through 2022.",
+   "src": "eia-td-losses",
+   "quote": "annual electricity transmission and distribution (T&D) losses averaged about 5% of the electricity transmitted and distributed in the United States in 2018 through 2022",
+   "why": "page gives loss figure only; toaster claim not on page"
+  },
+  {
+   "sid": "electrical-power-dissipation#7",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#8",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#9",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#10",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#11",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#12",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#13",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#14",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#15",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#16",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#17",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#18",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#19",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "electrical-power-dissipation#20",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "electrical-power-dissipation#21",
+   "v": "DROP",
+   "why": "no cited page supports it"
+  },
+  {
+   "sid": "electrical-power-dissipation#22",
+   "v": "DROP",
+   "why": "EIA page gives only the ~5% T&D loss figure; nothing on power, heating or I²R"
+  },
+  {
+   "sid": "rc-time-constant#1",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#2",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#3",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#4",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#5",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#6",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#7",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#8",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#9",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#10",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#11",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#12",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#13",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#14",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#15",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#16",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#17",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#18",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#19",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#20",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#21",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#22",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#23",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#24",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#25",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "rc-time-constant#26",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#27",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#28",
+   "v": "NO-PAGE",
+   "src": "mit-802-ch7-dc-circuits",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#29",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "rc-time-constant#30",
+   "v": "NO-PAGE",
+   "src": "mit-6002-l12-rc",
+   "why": "PDF not extractable"
+  },
+  {
+   "sid": "bernoulli-and-continuity#1",
+   "v": "FIX",
+   "new": "Along a streamline, where a fluid flows faster its static pressure is lower, under stated ideal conditions.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "static pressure ps in the flow plus the dynamic pressure, one half of the density rho (ρ) times the velocity V squared",
+   "why": "narrowing-pipe speed-up (continuity) not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#2",
+   "v": "DROP",
+   "why": "hose/continuity example not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#3",
+   "v": "FIX",
+   "new": "Bernoulli's equation says that in steady, inviscid, incompressible flow, static pressure plus dynamic pressure stays constant, so faster flow means lower static pressure.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "static pressure ps in the flow plus the dynamic pressure, one half of the density rho (ρ) times the velocity V squared",
+   "why": "'smooth flow' replaced by the page's stated conditions"
+  },
+  {
+   "sid": "bernoulli-and-continuity#4",
+   "v": "FIX",
+   "new": "Bernoulli's equation is used on aircraft in a pitot-static tube, which measures static and total pressure to compute velocity.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "In a pitot-static tube, we measure the static and total pressure and can then use Bernoulli’s equation to compute the velocity.",
+   "why": "nozzle and carburettor uses not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#5",
+   "v": "DROP",
+   "why": "continuity A1v1=A2v2 not on the page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#6",
+   "v": "FIX",
+   "new": "Along a single streamline, static pressure plus dynamic pressure ½ρV² stays constant when the change in height is negligible.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "the total pressure is a constant along any streamline, but may vary from streamline to streamline",
+   "why": "page's form has no ρgh term in the simple version"
+  },
+  {
+   "sid": "bernoulli-and-continuity#7",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "static pressure ps in the flow plus the dynamic pressure, one half of the density rho (ρ) times the velocity V squared"
+  },
+  {
+   "sid": "bernoulli-and-continuity#8",
+   "v": "DROP",
+   "why": "Venturi meter not on the page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#9",
+   "v": "FIX",
+   "new": "Bernoulli's equation is derived from conservation of energy and holds only under restrictions: the flow must be steady, incompressible (speed much less than the speed of sound), inviscid, without heat addition, and along a single streamline.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "restrictions for this form are that the flow is inviscid, incompressible, steady, without heat addition, and with negligible change in height",
+   "why": "'per unit volume' and 'work added' wording not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#10",
+   "v": "DROP",
+   "why": "head-loss and pumps not on the page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#11",
+   "v": "FIX",
+   "new": "In a pitot-static tube, static and total pressure are measured and Bernoulli's equation then gives the velocity.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "In a pitot-static tube, we measure the static and total pressure and can then use Bernoulli’s equation to compute the velocity.",
+   "why": "page does not give the p_t - p_s speed formula wording"
+  },
+  {
+   "sid": "bernoulli-and-continuity#12",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "bernoulli-and-continuity#13",
+   "v": "FRAMING",
+   "why": "analogy limits, pedagogical"
+  },
+  {
+   "sid": "bernoulli-and-continuity#14",
+   "v": "DROP",
+   "why": "continuity equation not on the page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#15",
+   "v": "DROP",
+   "why": "continuity equation not on the page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#16",
+   "v": "DROP",
+   "why": "continuity equation not on the page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#17",
+   "v": "DROP",
+   "why": "continuity equation not on the page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#18",
+   "v": "FIX",
+   "new": "Bernoulli's equation (simplest form): p_s + ½ρV² = constant along a streamline, with negligible change in height.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "static pressure ps in the flow plus the dynamic pressure, one half of the density rho (ρ) times the velocity V squared",
+   "why": "ρgh term appears only as an added 'buoyancy term' for large height differences"
+  },
+  {
+   "sid": "bernoulli-and-continuity#19",
+   "v": "FIX",
+   "new": "Steady, incompressible, inviscid flow along a streamline, with no heat addition and negligible change in height.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "restrictions for this form are that the flow is inviscid, incompressible, steady, without heat addition, and with negligible change in height",
+   "why": "'no work added' and height condition adjusted to page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#20",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "static pressure ps in the flow plus the dynamic pressure, one half of the density rho (ρ) times the velocity V squared"
+  },
+  {
+   "sid": "bernoulli-and-continuity#21",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "static pressure ps in the flow plus the dynamic pressure, one half of the density rho (ρ) times the velocity V squared"
+  },
+  {
+   "sid": "bernoulli-and-continuity#22",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "static pressure ps in the flow plus the dynamic pressure, one half of the density rho (ρ) times the velocity V squared"
+  },
+  {
+   "sid": "bernoulli-and-continuity#23",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-bernoulli",
+   "quote": "you have to add a buoyancy term {density x gravity x height} to the left side"
+  },
+  {
+   "sid": "bernoulli-and-continuity#24",
+   "v": "FIX",
+   "new": "h = height [m].",
+   "src": "nasa-grc-bernoulli",
+   "quote": "you have to add a buoyancy term {density x gravity x height} to the left side",
+   "why": "'above a reference level' not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#25",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "bernoulli-and-continuity#26",
+   "v": "FIX",
+   "new": "It holds along a single streamline in steady, incompressible, inviscid flow without heat addition; used for a supersonic flow, the answer will be wrong.",
+   "src": "nasa-grc-bernoulli",
+   "quote": "If you use this form for a supersonic flow, the answer will be wrong.",
+   "why": "'turbulent' and 'need corrections' not on page"
+  },
+  {
+   "sid": "bernoulli-and-continuity#27",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "bernoulli-and-continuity#28",
+   "v": "DROP",
+   "why": "relative-pressure claim and air-jet example not on page"
+  },
+  {
+   "sid": "buoyancy-flotation#1",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#2",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#3",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#4",
+   "v": "DROP",
+   "why": "steel ship/bar example not on catalogue page"
+  },
+  {
+   "sid": "buoyancy-flotation#5",
+   "v": "DROP",
+   "why": "steel ship/bar example not on catalogue page"
+  },
+  {
+   "sid": "buoyancy-flotation#6",
+   "v": "DROP",
+   "why": "pressure-depth argument not on catalogue page"
+  },
+  {
+   "sid": "buoyancy-flotation#7",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#8",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#9",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#10",
+   "v": "DROP",
+   "why": "ship stability not on catalogue page"
+  },
+  {
+   "sid": "buoyancy-flotation#11",
+   "v": "DROP",
+   "why": "submarines, fish, balloons not on catalogue page"
+  },
+  {
+   "sid": "buoyancy-flotation#12",
+   "v": "DROP",
+   "why": "weighing method not on catalogue page"
+  },
+  {
+   "sid": "buoyancy-flotation#13",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#14",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#15",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#16",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#17",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#18",
+   "v": "DROP",
+   "why": "gravitational acceleration not on catalogue page"
+  },
+  {
+   "sid": "buoyancy-flotation#19",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#20",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#21",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#22",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#23",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "buoyancy-flotation#24",
+   "v": "NO-PAGE",
+   "src": "archimedes-heath",
+   "why": "catalogue page lists 'On floating bodies, books I-II' only; text unread"
+  },
+  {
+   "sid": "buoyancy-flotation#25",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "buoyancy-flotation#26",
+   "v": "DROP",
+   "why": "depth independence not on catalogue page"
+  },
+  {
+   "sid": "heat-engine-efficiency#1",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#2",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#3",
+   "v": "FIX",
+   "new": "In the Otto cycle, the residual heat in the gas is exchanged with the surroundings when the exhaust valve opens.",
+   "src": "nasa-grc-otto",
+   "quote": "At Stage 5 the exhaust valve is opened and the residual heat in the gas is exchanged with the surroundings.",
+   "why": "'must always' and radiators not on readable page"
+  },
+  {
+   "sid": "heat-engine-efficiency#4",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#5",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#6",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#7",
+   "v": "FIX",
+   "new": "A four-stroke internal combustion engine follows (roughly) the Otto cycle: intake, compression, combustion at constant volume, power stroke, exhaust.",
+   "src": "nasa-grc-otto",
+   "quote": "Stage 3 is the beginning of the combustion of the fuel/air mixture. The combustion occurs very quickly and the volume remains constant.",
+   "why": "'petrol' and 'nearly' not on page; ideal cycle is constant volume"
+  },
+  {
+   "sid": "heat-engine-efficiency#8",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-otto",
+   "quote": "the shape of the p-V diagram is similar to the ideal, but the area (work) is always less than the ideal value"
+  },
+  {
+   "sid": "heat-engine-efficiency#9",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#10",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#11",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#12",
+   "v": "SUPPORTED",
+   "src": "nasa-grc-otto",
+   "quote": "At the end of the exhaust stroke, conditions have returned to Stage 1 and the process repeats itself."
+  },
+  {
+   "sid": "heat-engine-efficiency#13",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#14",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#15",
+   "v": "FIX",
+   "new": "Real engines fall short of the ideal cycle because there are many losses associated with each process.",
+   "src": "nasa-grc-otto",
+   "quote": "In reality, the ideal cycle does not occur and there are many losses associated with each process.",
+   "why": "specific loss list not on page"
+  },
+  {
+   "sid": "heat-engine-efficiency#16",
+   "v": "DROP",
+   "why": "brake-power efficiency measurement not on any cited page"
+  },
+  {
+   "sid": "heat-engine-efficiency#17",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#18",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#19",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#20",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#21",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#22",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#23",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#24",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#25",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "heat-engine-efficiency#26",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#27",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "heat-engine-efficiency#28",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#29",
+   "v": "NO-PAGE",
+   "src": "carnot-1824",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "heat-engine-efficiency#30",
+   "v": "NO-PAGE",
+   "src": "rankine-1859",
+   "why": "catalogue page shows title/date only; text unread"
+  },
+  {
+   "sid": "logic-gates#1",
+   "v": "DROP",
+   "why": "gate and computer claims not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#2",
+   "v": "DROP",
+   "why": "electronic gate definition not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#3",
+   "v": "NO-PAGE",
+   "src": "boole-1854",
+   "why": "catalogue page shows title only; Boole's algebra text unread"
+  },
+  {
+   "sid": "logic-gates#4",
+   "v": "DROP",
+   "why": "seat-belt example not on any page"
+  },
+  {
+   "sid": "logic-gates#5",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#6",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#7",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#8",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#9",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#10",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#11",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#12",
+   "v": "NO-PAGE",
+   "src": "shannon-1938",
+   "why": "catalogue page is the 1938 AIEE volume record; paper text unread"
+  },
+  {
+   "sid": "logic-gates#13",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#14",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#15",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#16",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#17",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#18",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "logic-gates#19",
+   "v": "DROP",
+   "why": "modern gate/hardware claim not on catalogue pages"
+  },
+  {
+   "sid": "logic-gates#20",
+   "v": "NO-PAGE",
+   "src": "shannon-1938",
+   "why": "catalogue page is the 1938 AIEE volume record; Shannon paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#1",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#2",
+   "v": "DROP",
+   "why": "no readable cited page defines semiconductors"
+  },
+  {
+   "sid": "semiconductor-doping#3",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#4",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#5",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#6",
+   "v": "DROP",
+   "why": "computer chip claim not on any cited page"
+  },
+  {
+   "sid": "semiconductor-doping#7",
+   "v": "NO-PAGE",
+   "src": "tudelft-ocw-solar",
+   "why": "course landing page has no band-gap text; content in downloads"
+  },
+  {
+   "sid": "semiconductor-doping#8",
+   "v": "DROP",
+   "why": "valence-electron count not on any readable page"
+  },
+  {
+   "sid": "semiconductor-doping#9",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#10",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#11",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#12",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#13",
+   "v": "DROP",
+   "why": "Hall-effect measurement not on any cited page"
+  },
+  {
+   "sid": "semiconductor-doping#14",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "semiconductor-doping#15",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "semiconductor-doping#16",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "semiconductor-doping#17",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#1",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#2",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#3",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#4",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#5",
+   "v": "DROP",
+   "why": "phone charger example not on catalogue page"
+  },
+  {
+   "sid": "pn-junction-diode#6",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#7",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#8",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#9",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#10",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#11",
+   "v": "DROP",
+   "why": "nonohmic claim not on catalogue page"
+  },
+  {
+   "sid": "pn-junction-diode#12",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#13",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#14",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#15",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#16",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#17",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#18",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#19",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#20",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#21",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "pn-junction-diode#22",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "pn-junction-diode#23",
+   "v": "FIX",
+   "new": "Shockley published 'The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors' in the Bell System Technical Journal in July 1949.",
+   "src": "shockley-1949",
+   "quote": "BSTJ 28: 3. July 1949: The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors. (Shockley, W.)",
+   "why": "'its current equation' not shown on catalogue page"
+  },
+  {
+   "sid": "transistor-switch#1",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "transistor-switch#2",
+   "v": "FRAMING",
+   "why": "pedagogical analogy"
+  },
+  {
+   "sid": "transistor-switch#3",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "transistor-switch#4",
+   "v": "DROP",
+   "why": "microphone example not on any cited page"
+  },
+  {
+   "sid": "transistor-switch#5",
+   "v": "DROP",
+   "why": "billions-of-switches claim not on any cited page"
+  },
+  {
+   "sid": "transistor-switch#6",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "transistor-switch#7",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "transistor-switch#8",
+   "v": "DROP",
+   "why": "not on any cited page"
+  },
+  {
+   "sid": "transistor-switch#9",
+   "v": "DROP",
+   "why": "not on any cited page"
+  },
+  {
+   "sid": "transistor-switch#10",
+   "v": "DROP",
+   "why": "not on any cited page"
+  },
+  {
+   "sid": "transistor-switch#11",
+   "v": "NO-PAGE",
+   "src": "kilby-us3138743",
+   "why": "patent PDF not extractable; MOSFET clause also unsupported"
+  },
+  {
+   "sid": "transistor-switch#12",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "transistor-switch#13",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "transistor-switch#14",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "transistor-switch#15",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "transistor-switch#16",
+   "v": "NO-PAGE",
+   "src": "shockley-1949",
+   "why": "catalogue page shows title/keywords only; paper text unread"
+  },
+  {
+   "sid": "transistor-switch#17",
+   "v": "FRAMING",
+   "why": "misconception statement being corrected"
+  },
+  {
+   "sid": "transistor-switch#18",
+   "v": "DROP",
+   "why": "power-supply claim not on any cited page"
+  },
+  {
+   "sid": "transistor-switch#19",
+   "v": "NO-PAGE",
+   "src": "kilby-us3138743",
+   "why": "patent PDF not extractable"
+  }
+ ]
+}

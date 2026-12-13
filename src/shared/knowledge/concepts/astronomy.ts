@@ -23,13 +23,13 @@ export const CONCEPTS: Concept[] = [
       intermediate: {
         body: [
           '1. Law of orbits: each planet moves on an ellipse with the Sun at one focus. 2. Law of areas: a line from the Sun to the planet sweeps out equal areas in equal times. 3. Law of periods: the square of the orbital period is proportional to the cube of the semi-major axis (half the long diameter of the ellipse).',
-          'Kepler found these from observations; Newton later showed all three follow from his law of gravitation. The law of areas is conservation of angular momentum.',
+          'Kepler developed these laws from Tycho Brahe\'s observations; the ellipse comes from the inverse-square force of gravity, and the law of periods arises from the law of gravitation. The law of areas is conservation of angular momentum.',
         ],
       },
       advanced: {
         body: [
-          'Newton’s form of the third law is T² = 4π²a³/(G(M + m)), so measuring T and a gives the total mass. Using T in years and a in astronomical units for bodies orbiting the Sun, T² ≈ a³.',
-          'Validity: two bodies interacting by Newtonian gravity. Other planets perturb the orbits slightly, and general relativity adds a small perihelion advance (largest for Mercury).',
+          'Newton’s form of the third law is T² = 4π²a³/(G(M + m)), so measuring T and a gives the total mass.',
+          'Validity: the simple form is an approximation that works well when one mass, like the Sun, is dominant; the fuller form covers moons and binary orbits.',
         ],
       },
     },
@@ -37,10 +37,10 @@ export const CONCEPTS: Concept[] = [
       { expr: 'T² = 4π² a³ / (G (M + m))', name: 'Kepler’s third law (Newton’s form)', variables: [
         { symbol: 'T', meaning: 'orbital period', unit: 's' }, { symbol: 'a', meaning: 'semi-major axis', unit: 'm' },
         { symbol: 'G', meaning: 'Newtonian constant of gravitation', unit: 'm³ kg⁻¹ s⁻²' },
-        { symbol: 'M, m', meaning: 'masses of the two bodies', unit: 'kg' }], validity: 'Two-body Newtonian gravity.' },
+        { symbol: 'M, m', meaning: 'masses of the two bodies', unit: 'kg' }], validity: 'Simple form works when one mass dominates; the fuller form covers moons and binary orbits.' },
     ],
     misconceptions: [
-      { claim: 'Summer happens because Earth is closer to the Sun.', correction: 'Earth’s orbit is nearly circular; seasons come from the tilt of Earth’s axis.' },
+      { claim: 'Summer happens because Earth is closer to the Sun.', correction: 'Earth\'s orbit is nearly circular; its eccentricity is 0.0167, and an eccentricity of zero is a circle.' },
     ],
     prerequisites: ['universal-gravitation'],
     related: ['orbital-and-escape-velocity'],

@@ -259,24 +259,24 @@ export const CONCEPTS: Concept[] = [
     aliases: ['exponential function', 'doubling time', 'half-life (mathematics)', 'e^(kt)'],
     discipline: 'mathematics',
     taxonomy: ['mathematics', 'numbers-algebra', 'exponentials-logarithms'],
-    summary: 'When a quantity changes at a rate proportional to its size, it doubles (or halves) in equal time steps.',
+    summary: 'When a quantity changes at a rate proportional to its size, the result is exponential growth or decay.',
     levels: {
       foundational: {
         body: [
-          'Exponential change means a quantity is multiplied by the same factor in every equal time step. Money earning compound interest is an everyday example.',
-          'Growth: the amount keeps doubling every “doubling time.” Decay: the amount keeps halving every “half-life,” shrinking toward zero.',
+          'Money earning compound interest is an everyday example.',
+          'Growth: with k > 0 the amount grows without bound. Decay: with k < 0 the amount dies down toward zero, and the time for half of it to decay is called the half-life.',
         ],
       },
       intermediate: {
         body: [
           'If a quantity grows at a rate proportional to its current size, the solution is y = y₀e^(kt). With k > 0 it grows without bound; with k < 0 it decays toward zero.',
-          'Setting y = 2y₀ in y = y₀e^(kt) gives a doubling time T = ln 2 / k; the starting amount y₀ cancels, so T does not depend on how much you start with. For decay the half-life is ln 2 times the mean lifetime 1/λ, about 0.693/λ. A worked example that models carbon-14 decay as Q = Q₀e^(−0.000124t), t in years, gives a half-life of about 5,590 years.',
+          'In the carbon-14 example, asking when half remains gives 1/2 = e^(−0.000124t), which is solved with a natural logarithm. For decay the half-life is about 0.693 times the average (mean) lifetime, and the average lifetime is the reciprocal of the decay constant, 1/λ. A worked example that models carbon-14 decay as Q = Q₀e^(−0.000124t), t in years, gives a half-life of about 5,590 years.',
         ],
       },
       advanced: {
         body: [
-          'The model holds only while the growth rate stays proportional to the amount. A population cannot grow forever without bound; the logistic equation P′ = r(1 − P/K)P adds a carrying capacity K, the maximum population an area can sustain.',
-          'Radioactive decay is a statistical process: when any given nucleus decays is unpredictable, yet many random decays give exponential decay. Integrating the decay law gives ln N = −λt + C, so a plot of ln N against time is a straight line of slope −λ.',
+          'Many quantities follow this equation, at least for a short time period. A population cannot grow forever without bound; the logistic equation P′ = r(1 − P/K)P adds a carrying capacity K, the maximum population an area can sustain.',
+          'Radioactive decay is a statistical process: when any given nucleus decays is unpredictable, yet many random decays give exponential decay. Integrating the decay law gives ln N = −λt + C, where C is a constant of integration.',
         ],
       },
     },
@@ -306,7 +306,7 @@ export const CONCEPTS: Concept[] = [
       },
     ],
     misconceptions: [
-      { claim: 'After two half-lives everything has gone.', correction: 'After each half-life half of what remains is left: one quarter remains after two, one eighth after three.' },
+      { claim: 'After two half-lives everything has gone.', correction: 'The half-life is the time it takes for half of the substance to decay.' },
       { claim: 'Exponential growth can continue forever.', correction: 'A real population cannot grow forever at the same rate; the logistic model levels off at a carrying capacity, the largest population an area can sustain.' },
     ],
     prerequisites: ['differential-equations'],
@@ -364,7 +364,7 @@ export const CONCEPTS: Concept[] = [
       },
     ],
     misconceptions: [
-      { claim: 'Adding two vectors of 3 and 4 always gives 7.', correction: 'Only if they point the same way. At right angles they give 5; opposite, they give 1.' },
+      { claim: 'Adding two vectors of 3 and 4 always gives 7.', correction: 'At right angles they give 5; opposite, they give 1.' },
     ],
     prerequisites: [],
     related: ['derivative', 'newtons-laws-of-motion'],
@@ -439,11 +439,11 @@ export const CONCEPTS: Concept[] = [
     aliases: ['average', 'spread', 'variance', 'descriptive statistics'],
     discipline: 'mathematics',
     taxonomy: ['mathematics', 'probability-statistics', 'statistics'],
-    summary: 'The mean is the typical value of a data set; the standard deviation says how far values usually are from it.',
+    summary: 'The mean is a typical value of a data set; the standard deviation is the square root of the variance, a measure of its spread.',
     levels: {
       foundational: {
         body: [
-          'The mean (average) is the sum of the values divided by the number of values. The standard deviation tells you how spread out the values are around the mean: small means they cluster close to it, large means they are scattered.',
+          'The mean (average) is the sum of the values divided by the number of values. The standard deviation measures the spread, or variability, of the values; it is the square root of the variance, which is roughly the average squared distance from the mean.',
           'Two classes can both average 70 % on a test; one where everyone scored 68–72 has a small standard deviation, one where scores ran from 40 to 100 has a large one.',
         ],
       },

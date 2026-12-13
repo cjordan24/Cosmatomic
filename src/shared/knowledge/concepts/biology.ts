@@ -57,7 +57,7 @@ export const CONCEPTS: Concept[] = [
     title: 'Prokaryotic and eukaryotic cells',
     aliases: ['cell types', 'prokaryotes vs eukaryotes', 'cell theory'],
     discipline: BIO, taxonomy: T.structure,
-    summary: 'All life is made of cells. Prokaryotes (bacteria, archaea) lack a nucleus; eukaryotes keep DNA in a nucleus and have membrane-bound organelles.',
+    summary: 'All life is made of cells: prokaryotes (bacteria, archaea) lack a nucleus; eukaryotes keep DNA in a nucleus and have membrane-bound organelles.',
     levels: {
       foundational: { body: [
         'A cell is the smallest unit that is alive: a tiny bag of watery fluid (cytoplasm) wrapped in a thin skin (the plasma membrane), carrying DNA instructions and ribosomes, the machines that build proteins.',
@@ -93,15 +93,15 @@ export const CONCEPTS: Concept[] = [
     summary: 'Organelles are compartments with set jobs: the nucleus stores DNA, mitochondria make ATP, the ER and Golgi build and ship proteins and lipids.',
     levels: {
       foundational: { body: [
-        'An organelle (“little organ”) is a compartment inside a cell that does one job, the way a kitchen, office and post room each do one job in a building.',
-        'The nucleus stores the DNA instructions. Ribosomes build proteins. Mitochondria release energy from food. The endoplasmic reticulum (ER) and Golgi apparatus build, package and ship products. Lysosomes break down waste. Plant cells also have chloroplasts for photosynthesis, a cell wall and a large central vacuole.',
+        'An organelle (“little organ”) is a specialized structure inside a cell with a defined function, the way a kitchen, office and post room each do one job in a building.',
+        'The nucleus stores the DNA instructions. Ribosomes build proteins. Mitochondria release energy from food. The endoplasmic reticulum (ER) and Golgi apparatus build, package and ship products. Lysosomes break down waste.',
       ] },
       intermediate: { body: [
-        'The nucleus holds chromosomes and its nucleolus assembles ribosomal subunits. Rough ER (studded with ribosomes) makes proteins destined for membranes or export; the Golgi modifies and sorts them into vesicles. Smooth ER makes lipids. Peroxisomes break down fatty acids and neutralise hydrogen peroxide. Lysosomes digest macromolecules and worn-out organelles.',
-        'Mitochondria have a folded inner membrane (cristae) where aerobic respiration makes most ATP. Plant cells add chloroplasts, a cellulose wall and a central vacuole, and generally lack centrosomes and lysosomes.',
+        'The nucleus holds chromosomes and its nucleolus assembles ribosomal subunits. Rough ER (studded with ribosomes) makes proteins destined for secretion or for the membranes of the cell and other organelles; the Golgi helps them mature, packs them up and sends them to their final destinations. Smooth ER makes lipids. Lysosomes use powerful enzymes and acids to chip molecules into their component parts, which the cell mostly recycles.',
+        'Mitochondria are the organelles where ATP, the main energy source in the body, is made.',
       ] },
       advanced: { body: [
-        'Traffic between compartments is controlled. The nuclear envelope is two membranes whose lumen is continuous with that of the ER, so the “rooms” are not fully separate. Thousands of nuclear pore complexes, built from proteins called nucleoporins, perforate it. Transport through them needs energy and cargo-specific carriers: proteins bound for the nucleus carry a nuclear localization sequence, and molecules leaving carry a nuclear export sequence.',
+        'Passage of molecules in and out of the nucleus is controlled by nuclear pore complexes. The nuclear envelope is two membranes whose lumen is continuous with that of the ER, so the “rooms” are not fully separate. Thousands of nuclear pore complexes, built from proteins called nucleoporins, perforate it. Transport through them needs energy and cargo-specific carriers: proteins bound for the nucleus carry a nuclear localization sequence, and molecules leaving carry a nuclear export sequence.',
         'Free ribosomes make proteins used in the cytosol. Ribosomes on the rough ER make proteins for secretion, the plasma membrane and lysosomes, pushing them into the ER as they are made. There the proteins are extensively glycosylated (mainly N-linked) before processing in the Golgi. The smooth ER lacks ribosomes; its major job is making lipids, including steroids.',
         'Ribosomes, about 20 nm across, can be resolved only with an electron microscope. They are classed by how fast they sediment in an ultracentrifuge, by their S value (sedimentation coefficient): 80S in the eukaryotic cytosol (60S + 40S subunits), 70S in bacteria and 55S in mitochondria. S values are not additive, which is why the subunits do not sum to the whole. Electron micrographs also show chromatin as nucleosome “beads on a string”, and chromosome-specific fluorescent stains show each chromosome occupying its own territory in the nucleus.',
       ] },
@@ -130,7 +130,7 @@ export const CONCEPTS: Concept[] = [
         'Inside the cell, molecules mostly get around by diffusion, which is fast over tiny distances and very slow over long ones. Both facts help explain why cells are so small.',
       ] },
       intermediate: { body: [
-        'For a roughly spherical cell, volume grows with the cube of the radius and surface area with its square, so the surface-to-volume ratio falls as the cell gets bigger. Elongated or donut-shaped cells have a higher ratio than a sphere of the same volume.',
+        'For a roughly spherical cell, volume grows with the cube of the radius and surface area with its square, so the surface-to-volume ratio falls as the cell gets bigger. Elongated or donut-shaped cells have a higher surface-to-volume ratio than a roughly spherical cell.',
         'Diffusion sets a second limit: a typical protein crosses a bacterium about 1 µm wide in roughly 0.01 s, but would take more than six hours to move 1 cm.',
       ] },
       advanced: { body: [
@@ -141,10 +141,10 @@ export const CONCEPTS: Concept[] = [
     equations: [
       { expr: 'A = 4πr²,  V = 4πr³/3,  A/V = 3/r', name: 'Sphere surface area, volume and ratio',
         variables: [{ symbol: 'A', meaning: 'surface area', unit: 'm²' }, { symbol: 'V', meaning: 'volume', unit: 'm³' }, { symbol: 'r', meaning: 'radius', unit: 'm' }],
-        validity: 'Exact for a sphere; real cells only approximate this shape, and elongated or donut shapes have a higher ratio.' },
+        validity: 'Holds only for roughly spherical cells; elongated or donut-shaped cells have a higher surface area-to-volume ratio.' },
     ],
     examples: ['Red blood cells: ~8 µm biconcave discs.', 'Thiomargarita magnifica: a bacterium over 1 cm wide, mostly vacuole.'],
-    analogy: { text: 'A town supplied only by roads at its boundary: as the town grows, the population to feed grows faster than the border.', limits: 'Cells also change shape and use internal compartments, so the limit is soft, not a fixed maximum size.' },
+    analogy: { text: 'A town supplied only by roads at its boundary: as the town grows, the population to feed grows faster than the border.', limits: 'Cell sizes are not fixed, even within a single species, and cells use internal compartments, so the limit is soft, not a fixed maximum size.' },
     prerequisites: ['cell-types-prokaryote-eukaryote'],
     related: ['membrane-diffusion-osmosis', 'cell-cycle'],
     simulations: ['diffusion-osmosis'],
@@ -157,10 +157,10 @@ export const CONCEPTS: Concept[] = [
     title: 'Endosymbiotic origin of mitochondria and chloroplasts',
     aliases: ['endosymbiosis', 'endosymbiotic theory'],
     discipline: BIO, taxonomy: T.structure,
-    summary: 'Mitochondria and chloroplasts are thought to descend from bacteria that were engulfed by ancestral cells and kept alive inside them.',
+    summary: 'Mitochondria and chloroplasts are thought to descend from bacteria that came to live inside ancestral host cells.',
     levels: {
       foundational: { body: [
-        'Mitochondria and chloroplasts carry their own DNA, and it resembles the DNA of bacteria. The endosymbiosis theory (one organism living inside another) says that long ago bacteria came to live inside ancestral cells and, over a very long time, became permanent parts of them.',
+        'Mitochondria and chloroplasts carry their own DNA, and it resembles the DNA of bacteria. The endosymbiosis theory says mitochondria evolved from an aerobic bacterium living within a host cell, and chloroplasts from a cyanobacterium living within a host cell that already had mitochondria.',
       ] },
       intermediate: { body: [
         'The theory traces mitochondria to an aerobic bacterium, probably related to the rickettsias, and the chloroplasts of red algae, green algae and plants to a cyanobacterium living inside a host cell that already had mitochondria.',
@@ -168,7 +168,7 @@ export const CONCEPTS: Concept[] = [
       ] },
       advanced: { body: [
         'Antibiotics such as streptomycin that block bacterial protein synthesis also block it inside mitochondria and chloroplasts but not in the cytoplasm, and organelle proteins start with fMet as bacterial proteins do.',
-        'Many genes have moved to the nucleus. Human mitochondrial DNA has 16,569 base pairs coding for 2 rRNAs, 22 tRNAs and 13 polypeptides, while more than 900 proteins made from nuclear genes are imported. Some algae got their chloroplasts by secondary endosymbiosis, engulfing an already photosynthetic eukaryote.',
+        'Nuclear genes encode some of the proteins that mitochondria and chloroplasts are made of. Human mitochondrial DNA has 16,569 base pairs coding for 2 rRNAs, 22 tRNAs and 13 polypeptides, while more than 900 proteins made from nuclear genes are imported. Some algae got their chloroplasts by secondary endosymbiosis, engulfing an already photosynthetic eukaryote.',
       ] },
     },
     examples: ['Cryptomonad algae keep a nucleomorph, the shrunken nucleus of an engulfed red alga (secondary endosymbiosis).'],
@@ -187,15 +187,15 @@ export const CONCEPTS: Concept[] = [
     title: 'Cell membrane structure (fluid mosaic model)',
     aliases: ['plasma membrane', 'cell membrane', 'fluid mosaic model', 'lipid bilayer'],
     discipline: BIO, taxonomy: T.membranes,
-    summary: 'The cell membrane is a double layer of phospholipids with proteins, cholesterol and sugars embedded in it — a fluid mosaic.',
+    summary: 'The cell membrane is a semi-fluid double layer of phospholipids, with proteins and cholesterol, and sugar chains (glycans) attached to some lipids and proteins.',
     levels: {
       foundational: { body: [
-        'Every cell is wrapped in a membrane, a skin only two molecules thick. Each molecule, a phospholipid, has a head that likes water and two tails that avoid it, so in water they line up tail-to-tail, like soap forming a bubble.',
-        'Proteins float in this oily sheet acting as gates, pumps and name tags. The membrane is fluid: its parts drift around, like a crowd on a dance floor.',
+        'Every cell is wrapped in a membrane, a skin only two molecules thick. Each molecule, a phospholipid, has a head that likes water and a tail that avoids it, so in water they line up with their tails facing one another and their heads pointing outward, like soap forming a bubble.',
+        'Proteins in this oily sheet act as channels and pumps that move ions and other molecules, and some carry sugar chains that help with cell communication. The membrane is semi-fluid: some proteins float about freely, while others are tethered in place.',
       ] },
       intermediate: { body: [
-        'The fluid mosaic model describes the membrane as phospholipids, cholesterol, proteins and carbohydrates behaving as a fluid. Phospholipids are amphiphilic: hydrophilic heads face the water inside and outside the cell, hydrophobic tails face each other.',
-        'Integral proteins span or sit within the bilayer; peripheral proteins attach to its surfaces. Cholesterol buffers fluidity across temperatures. Glycoproteins and glycolipids form an outer sugar coat (glycocalyx) used in cell recognition.',
+        'Membranes are semi-fluid barriers made mainly of lipids and proteins; cholesterol helps regulate stiffness, and attached carbohydrate chains (glycans) take part in communication. Phospholipids are amphiphilic: hydrophilic heads face the water inside and outside the cell, hydrophobic tails face each other.',
+        'Transmembrane proteins cross the lipid bilayer; peripheral proteins are more loosely attached, usually noncovalently to protruding parts of integral membrane proteins. Cholesterol is a lipid often present in membranes that helps regulate their stiffness. Some lipids and many membrane proteins have attached glycans, carbohydrate chains that stick out from the cell surface and play a role in protection and communication.',
       ] },
       advanced: { body: [
         'Membrane lipids are mainly phospholipids, such as phosphatidyl ethanolamine, with substantial cholesterol tucked among the tails. A transmembrane protein’s chain crosses the bilayer once or several times; G-protein-coupled receptors, such as many peptide-hormone and odour receptors, cross it seven times. The segment inside the bilayer is mostly hydrophobic amino acids, usually coiled into an α-helix so that the polar C=O and N–H groups of the peptide bonds bond to each other instead of facing the oily core. Parts outside the bilayer are hydrophilic, and outward-facing parts are usually glycoproteins. Peripheral proteins attach noncovalently to the exposed parts of integral proteins.',
@@ -204,7 +204,7 @@ export const CONCEPTS: Concept[] = [
       ] },
     },
     misconceptions: [
-      { claim: 'The membrane is a rigid wall.', correction: 'It is a fluid layer; plants and bacteria have a separate rigid cell wall outside it.' },
+      { claim: 'The membrane is a rigid wall.', correction: 'It is a semi-fluid layer; plants and microbes such as bacteria and algae have a cell wall outside the membrane that is much tougher than the membrane.' },
     ],
     prerequisites: ['cell-types-prokaryote-eukaryote'],
     related: ['membrane-diffusion-osmosis', 'active-transport', 'resting-membrane-potential'],
@@ -262,7 +262,7 @@ export const CONCEPTS: Concept[] = [
     summary: 'Cells spend energy (usually ATP) to move substances against their gradients; the Na⁺/K⁺ pump moves Na⁺ out and K⁺ in.',
     levels: {
       foundational: { body: [
-        'Sometimes a cell needs to collect something that is already more crowded inside than outside, like pumping water uphill. That costs energy, so cells use pump proteins powered by ATP, the cell’s energy currency.',
+        'Sometimes a cell needs to collect something that is already more crowded inside than outside, like pumping water uphill. That costs energy, so cells use transporter proteins that get their energy from ATP.',
         'A key pump swaps sodium and potassium: it pushes sodium out and pulls potassium in. The gradients it builds prepare nerve and muscle cells to send signals.',
       ] },
       intermediate: { body: [
@@ -275,7 +275,7 @@ export const CONCEPTS: Concept[] = [
       ] },
     },
     examples: ['The Na⁺/glucose symporter pulls glucose out of the intestine and kidney tubules into the blood.', 'ABC transporters: the human genome has 48 genes for them, including CFTR.'],
-    analogy: { text: 'The Na⁺/K⁺ pump charges a battery; cotransporters then run off that battery.', limits: 'The stored energy is an ion gradient across a membrane, not a closed electrical circuit.' },
+    analogy: { text: 'The Na⁺/K⁺ pump charges a battery; cotransporters then run off that battery.', limits: 'The stored energy is the concentration gradient of an ion across the membrane.' },
     misconceptions: [
       { claim: 'Secondary active transport does not use energy.', correction: 'It uses energy indirectly: the gradient it spends was built by ATP-powered pumps.' },
     ],
@@ -373,10 +373,10 @@ export const CONCEPTS: Concept[] = [
     title: 'Glycolysis',
     aliases: ['sugar splitting', 'Embden–Meyerhof pathway'],
     discipline: BIO, taxonomy: T.energy,
-    summary: 'In the cytoplasm, glucose is split into pyruvate with a small net gain of ATP and NADH, without using oxygen directly.',
+    summary: 'In the cytosol of eukaryotes, glucose is converted into 2 molecules of pyruvic acid, which captures some of the energy in 2 ATP; the process is anaerobic.',
     levels: {
       foundational: { body: [
-        'Glycolysis means “sugar splitting”. In the fluid of the cell (the cytosol), one glucose molecule is broken into two smaller molecules of pyruvic acid (pyruvate). The cell captures a small amount of usable energy as 2 ATP.',
+        'In the fluid of the cell (the cytosol), one glucose molecule is broken into two smaller molecules of pyruvic acid (pyruvate). The cell captures a small amount of usable energy as 2 ATP.',
         'It needs no oxygen, and it happens in virtually all cells.',
       ] },
       intermediate: { body: [
@@ -390,7 +390,7 @@ export const CONCEPTS: Concept[] = [
     equations: [
       { expr: 'C₆H₁₂O₆ + 2 NAD⁺ → 2 C₃H₄O₃ + 2 NADH + 2 H⁺', name: 'Net glycolysis (glucose → 2 pyruvic acid)',
         variables: [{ symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NAD⁺', meaning: 'oxidised electron carrier' }, { symbol: 'NADH', meaning: 'reduced electron carrier' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }],
-        validity: 'Carbon and NAD balance only; the 2 ATP gained are not shown.' },
+        validity: 'The equation does not show the 2 ATP that are captured.' },
     ],
     prerequisites: ['enzyme-function'],
     related: ['cellular-respiration', 'citric-acid-cycle', 'fermentation'],
@@ -462,14 +462,13 @@ export const CONCEPTS: Concept[] = [
     title: 'Fermentation and anaerobic metabolism',
     aliases: ['lactic acid fermentation', 'alcoholic fermentation', 'anaerobic respiration'],
     discipline: BIO, taxonomy: T.energy,
-    summary: 'Without oxygen, cells regenerate NAD⁺ by fermentation (to lactate or ethanol + CO₂) so glycolysis can keep making ATP.',
+    summary: 'Pyruvic acid from glycolysis is reduced by NADH to lactic acid (muscle, red blood cells) or to carbon dioxide and ethanol (yeast), regenerating NAD⁺.',
     levels: {
       foundational: { body: [
-        'When oxygen runs short, cells still need energy. They keep glycolysis running by fermentation, which turns pyruvate into something else. Your hard-working muscles make lactate; yeast makes alcohol and carbon dioxide — the bubbles that make bread rise.',
+        'Active muscle makes lactic acid; yeast makes ethanol and carbon dioxide, the bubbles and alcohol in beer and champagne.',
       ] },
       intermediate: { body: [
-        'Glycolysis needs NAD⁺. Without oxygen the electron transport chain cannot reoxidise NADH, so fermentation uses an organic molecule as the electron acceptor. Lactic acid fermentation reduces pyruvate to lactate (skeletal muscle under low O₂, red blood cells, yogurt bacteria). Alcohol fermentation removes CO₂ from pyruvate to give acetaldehyde, then reduces it to ethanol (yeast).',
-        'Anaerobic respiration is different: it keeps an electron transport chain but uses an inorganic final acceptor — sulfate-reducing bacteria make hydrogen sulfide; methanogens reduce CO₂ to methane.',
+        'Lactic acid fermentation reduces pyruvic acid with NADH to lactic acid, in red blood cells and active muscles. In yeast, pyruvic acid is decarboxylated and reduced by NADH to form carbon dioxide and ethanol.',
       ] },
       advanced: { body: [
         'The bookkeeping shows why fermentation works. Glycolysis turns one glucose into two pyruvic acid and reduces two NAD⁺ to NADH, capturing two ATP. Both lactic acid fermentation (red blood cells, active muscle) and alcoholic fermentation (yeast) then use that NADH to reduce pyruvic acid, so NAD⁺ reappears on the product side of each equation, ready to be used by glycolysis again.',
@@ -480,7 +479,7 @@ export const CONCEPTS: Concept[] = [
     equations: [
       { expr: 'C₆H₁₂O₆ + 2 NAD⁺ → 2 C₃H₄O₃ + 2 NADH + 2 H⁺', name: 'Glycolysis (carbon and electron balance)',
         variables: [{ symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'NAD⁺', meaning: 'oxidised nicotinamide adenine dinucleotide (electron carrier)' }, { symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'reduced nicotinamide adenine dinucleotide' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }],
-        validity: 'Net reaction; the ATP and ADP of glycolysis (two ATP captured per glucose) are not written in.' },
+        validity: 'Net reaction; the 2 ATP captured per glucose are not written in.' },
       { expr: 'C₃H₄O₃ + NADH + H⁺ → C₃H₆O₃ + NAD⁺', name: 'Lactic acid fermentation',
         variables: [{ symbol: 'C₃H₄O₃', meaning: 'pyruvic acid' }, { symbol: 'NADH', meaning: 'reduced nicotinamide adenine dinucleotide' }, { symbol: 'H⁺', meaning: 'hydrogen ion' }, { symbol: 'C₃H₆O₃', meaning: 'lactic acid' }, { symbol: 'NAD⁺', meaning: 'oxidised nicotinamide adenine dinucleotide' }],
         validity: 'Per pyruvic acid; regenerates the NAD⁺ used in glycolysis.' },
@@ -504,17 +503,17 @@ export const CONCEPTS: Concept[] = [
     title: 'Photosynthesis',
     aliases: ['light reactions', 'Calvin cycle', 'carbon fixation'],
     discipline: BIO, taxonomy: T.energy,
-    summary: 'Plants, algae and cyanobacteria use light to turn CO₂ and water into sugar and oxygen, in thylakoid light reactions and the stromal Calvin cycle.',
+    summary: 'Plants, algae and some bacteria use light to turn carbon dioxide and water into sugar and oxygen: light reactions in the thylakoids, Calvin cycle in the stroma.',
     levels: {
       foundational: { body: [
-        'Photosynthesis is how plants make their own food. Using light energy, they combine carbon dioxide from the air with water from the soil to build sugar, and release oxygen as a by-product.',
-        'Almost all the food you eat, and the oxygen you breathe, traces back to it. It happens in chloroplasts, green compartments in leaf cells.',
+        'Photosynthesis is how plants make their own food. Using light energy, plants combine carbon dioxide from the air with water to build sugar, and release oxygen.',
+        'It happens in chloroplasts, which contain thylakoid membranes surrounded by a fluid stroma.',
       ] },
       intermediate: { body: [
-        'Overall: six CO₂ and six H₂O give one sugar (C₆H₁₂O₆) and six O₂, driven by light. Two linked stages:',
+        'Overall: 6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 H₂O + 6 O₂, driven by light. Two linked stages:',
       ], steps: [
         'Light-dependent reactions (thylakoid membranes): chlorophyll absorbs light; water is split and O₂ released; energy is stored in carrier molecules (ATP and NADPH).',
-        'Calvin cycle (stroma): the carriers’ energy is used to fix CO₂ into sugar. It does not use light directly, though some of its enzymes are light-activated.',
+        'Calvin cycle (stroma): the carriers’ energy is used to fix CO₂ into sugar.',
       ] },
       advanced: { body: [
         'Light reactions (thylakoid membrane): antenna pigments pass absorbed energy to the reaction-centre chlorophylls P680 in photosystem II and P700 in photosystem I. Each photon absorbed removes one electron from P680, which can then take an electron from water; four such events release one O₂ and four H⁺ from two water molecules. The electrons pass through plastoquinone to the cytochrome b6/f complex, which pumps H⁺ into the thylakoid interior, then through plastocyanin to P700 and on through ferredoxin to reduce NADP⁺ to NADPH (the “Z-scheme”). The protons can leave only through ATP synthase, which uses their flow to make ATP (chemiosmosis).',
@@ -525,7 +524,7 @@ export const CONCEPTS: Concept[] = [
     equations: [
       { expr: '6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂', name: 'Net equation of oxygenic photosynthesis',
         variables: [{ symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'H₂O', meaning: 'water' }, { symbol: 'C₆H₁₂O₆', meaning: 'a hexose sugar' }, { symbol: 'O₂', meaning: 'oxygen' }],
-        validity: 'Net stoichiometry; the O₂ released comes from water, not from CO₂.' },
+        validity: 'Net stoichiometry; O₂ is released when water molecules are split in the light reactions.' },
       { expr: '6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 H₂O + 6 O₂', name: 'Overall equation with water on both sides',
         variables: [{ symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'H₂O', meaning: 'water' }, { symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'O₂', meaning: 'oxygen' }],
         validity: 'Same net change as the six-water form; writing 12 H₂O in and 6 H₂O out leaves enough water to supply all six O₂ by water splitting (2 H₂O per O₂).' },
@@ -534,7 +533,7 @@ export const CONCEPTS: Concept[] = [
         validity: 'Needs four photon-driven oxidations of P680 per O₂ released.' },
     ],
     misconceptions: [
-      { claim: 'Plants get their mass from the soil.', correction: 'Most of a plant’s dry mass is carbon fixed from atmospheric CO₂; soil supplies water and minerals.' },
+      { claim: 'Plants get their mass from the soil.', correction: 'Plants take carbon dioxide from the air and use it to make glucose and other sugars for building plant structures.' },
       { claim: 'The oxygen released comes from carbon dioxide.', correction: 'It comes from splitting water in the light-dependent reactions.' },
     ],
     prerequisites: ['eukaryotic-organelles'],
@@ -692,7 +691,7 @@ export const CONCEPTS: Concept[] = [
     summary: 'Stem cells self-renew and give rise to specialised cells; differentiation is the step-by-step specialisation guided by signals.',
     levels: {
       foundational: { body: [
-        'You began as a single cell, yet you have skin, muscle and nerve cells. Differentiation is the process by which an unspecialised cell becomes a specialised one.',
+        'In differentiation, a cell usually goes through several stages, becoming more specialized at each step.',
         'Stem cells are unspecialised cells that can both copy themselves and produce specialised cells, like the cells in bone marrow that keep making new blood cells.',
       ] },
       intermediate: { body: [
@@ -706,10 +705,10 @@ export const CONCEPTS: Concept[] = [
       ] },
     },
     misconceptions: [
-      { claim: 'Differentiated cells have lost the genes they do not use.', correction: 'Most specialised cells keep the full genome; they differ in which genes are expressed — which is why reprogramming to iPSCs is possible.' },
+      { claim: 'Differentiated cells have lost the genes they do not use.', correction: 'Differentiated cells such as skin cells can be reprogrammed into a pluripotent state by forced expression of master-regulator genes, which remodels the expression of a whole network of genes.' },
     ],
     openQuestions: [
-      'Safe and reliable use of stem cells and iPSCs in therapy is still under active research.',
+      'Stem-cell therapy is not yet a reality; for example, rejection of transplanted cells by the host\'s immune system still has to be solved.',
       'What decides whether a stem-cell division gives two stem cells or one stem cell and one daughter that differentiates is not yet known.',
     ],
     prerequisites: ['cell-cycle', 'gene-expression-central-dogma'],
@@ -726,18 +725,17 @@ export const CONCEPTS: Concept[] = [
     title: 'DNA structure: the double helix',
     aliases: ['double helix', 'DNA', 'base pairing', 'deoxyribonucleic acid'],
     discipline: BIO, taxonomy: T.dna,
-    summary: 'DNA is two antiparallel strands of nucleotides twisted into a double helix, held together by A–T and G–C base pairs.',
+    summary: 'DNA is two linked strands that wind around each other into a double helix, connected by chemical bonds between bases: A with T, and C with G.',
     levels: {
       foundational: { body: [
         'DNA is the molecule that stores genetic instructions. It looks like a twisted ladder. The rails are sugar and phosphate; each rung is a pair of “letters” called bases: A, T, G and C.',
         'A always pairs with T, and G with C. So if you know one side of the ladder, you can work out the other — the key to copying it.',
       ] },
       intermediate: { body: [
-        'Each nucleotide has a base, a deoxyribose sugar and a phosphate. Phosphodiester bonds link the 5′ carbon of one sugar to the 3′ carbon of the next, giving each strand a direction. The two strands run antiparallel in a right-handed helix, backbones outside, bases inside.',
-        'A pairs with T through two hydrogen bonds, G with C through three. Pairing a purine (A, G; two rings) with a pyrimidine (C, T; one ring) keeps the width uniform.',
+        'Each nucleotide has a base, a deoxyribose sugar and a phosphate.',
       ] },
       advanced: { body: [
-        'Because the strands are complementary, each can serve as a template for the other — the basis of replication. The twist of the helix creates major and minor grooves through which proteins read the sequence. The double-helix structure was worked out in the 1950s, largely from X-ray diffraction evidence.',
+        'Because the strands are complementary, each can serve as a template for the other — the basis of replication. The double-helical structure of DNA was discovered in the 1950s.',
       ] },
     },
     misconceptions: [
@@ -800,12 +798,12 @@ export const CONCEPTS: Concept[] = [
     summary: 'Genetic information flows DNA → RNA → protein; mRNA is read in three-letter codons (64 codons: 61 amino acids, 3 stops).',
     levels: {
       foundational: { body: [
-        'A gene is a stretch of DNA that holds the recipe for a protein. The cell does not use the DNA directly: it first makes a working copy in RNA (transcription), then a ribosome reads the copy and strings amino acids together into a protein (translation).',
+        'A gene holds the instructions that tell a cell how to make a specific protein. The cell does not use the DNA directly: it first makes a working copy in RNA (transcription), then a ribosome reads the copy and strings amino acids together into a protein (translation).',
         'The code is read three letters at a time; each three-letter “word” (a codon) means one amino acid or “stop”.',
       ] },
       intermediate: { body: [
-        'There are 64 codons: 61 specify amino acids and 3 are stop codons; AUG is the start codon and also codes for methionine. The code is degenerate (most amino acids have several codons, often differing only in the third base), which softens the effect of many point mutations.',
-        'The code is nearly universal: almost all species use the same table, with a few minor exceptions catalogued by NCBI. This shared code is strong evidence for a common origin of life.',
+        'There are 64 codons: 61 specify amino acids and 3 are stop codons; AUG is the start codon and also codes for methionine. The code is degenerate: most amino acids are encoded by synonymous codons that differ in the third position of the codon.',
+        'A few organisms and organelles use variants of the standard genetic code, which NCBI catalogues as separate translation tables.',
       ] },
       advanced: { body: [
         'Transcription: transcription factors bind promoter sites, usually on the 5′ side of a gene, and recruit RNA polymerase, which reads the template strand 3′→5′ and builds RNA 5′→3′ from ribonucleoside triphosphates, putting U opposite A. Eukaryotes use three polymerases: Pol I for the 28S, 18S and 5.8S rRNA precursor, Pol II for protein-coding genes (mRNA) and snRNAs, and Pol III for 5S rRNA and all tRNAs. Pre-mRNA gets a modified-guanine cap at its 5′ end and a poly(A) tail, and spliceosomes cut out introns and join exons. About 92–94 % of human genes give alternatively spliced pre-mRNAs, so one gene can yield several proteins.',
@@ -814,7 +812,7 @@ export const CONCEPTS: Concept[] = [
       ] },
     },
     misconceptions: [
-      { claim: 'Each gene codes for a trait directly.', correction: 'Genes code for RNA and proteins; traits arise from how many gene products interact with each other and the environment.' },
+      { claim: 'Each gene codes for a trait directly.', correction: 'Most genes code for specific proteins or segments of proteins, and the RNA and protein products of many genes regulate the expression of other genes.' },
     ],
     prerequisites: ['dna-structure'],
     related: ['dna-replication', 'cell-differentiation-stem-cells', 'evidence-for-evolution'],
@@ -831,20 +829,19 @@ export const CONCEPTS: Concept[] = [
     title: 'Mendelian inheritance',
     aliases: ['Mendel’s laws', 'law of segregation', 'law of independent assortment', 'Punnett square'],
     discipline: BIO, taxonomy: T.inheritance,
-    summary: 'Alleles separate into gametes (segregation) and unlinked genes sort independently, giving 3:1 and 9:3:3:1 ratios in classic crosses.',
+    summary: 'Alleles separate into different gametes (segregation), and one trait can be inherited independently of another (independent assortment).',
     levels: {
       foundational: { body: [
         'You inherit two copies of most genes, one from each parent. Different versions of a gene are called alleles. Sometimes one version (dominant) hides the other (recessive), which only shows if you have two copies.',
-        'This is how two brown-eyed parents can have a blue-eyed child — a simplified textbook example, since real eye colour involves several genes.',
       ] },
       intermediate: { body: [
-        'Law of segregation: the two copies of a gene separate into different gametes with equal probability, so a cross of two heterozygotes is predicted to give dominant and recessive phenotypes in a 3:1 ratio (¾ vs ¼). Law of independent assortment: genes on different chromosomes sort independently, so for two such genes the predicted ratio is 9:3:3:1 (the product of two 3:1 ratios). Law of dominance: in a heterozygote the dominant allele’s trait shows.',
-        'Physically, segregation is the separation of homologues in meiosis I, and independent assortment is their random orientation at metaphase I. Dominance does not always hold (incomplete dominance, codominance).',
+        'Law of segregation: the two copies of a gene separate into different gametes with equal probability, so a cross of two heterozygotes is predicted to give dominant and recessive phenotypes in a 3:1 ratio (¾ vs ¼). Law of independent assortment: in crosses of peas that differed in two traits, the inheritance of one trait was independent of that of the other. Law of dominance: in a heterozygote the dominant allele’s trait shows.',
+        'Dominance does not always hold: in many allele pairs both alleles affect the phenotype, so neither is fully dominant.',
       ] },
       advanced: { body: [
         'The structural basis of Mendel’s rules is chromosome behaviour: meiosis halves the chromosome set (2n → n) and fertilisation restores it (n + n → 2n). Crossing two heterozygotes (Rr × Rr) therefore predicts F2 genotypes of 25% RR, 50% Rr and 25% rr. Mendel tested this by growing round F2 seeds on: about one-third (193 of 565) bred true and two-thirds (372 of 565) did not, as the 1 RR : 2 Rr split among round seeds predicts.',
         'A testcross shows the genotype of an individual with the dominant phenotype, because RR and Rr look alike. The individual is crossed with a homozygous recessive (rr). If it is Rr, half the offspring are predicted to show the recessive trait; Mendel’s testcross gave 106 round and 101 wrinkled peas.',
-        'Validity limits: the ratios are probabilities. Mendel’s individual plants deviated widely from 3:1, and the observed ratios approach the prediction only as the sample grows. The model also assumes full dominance and one gene per trait. In many allele pairs neither allele is fully dominant, several gene pairs can affect one phenotype additively, and many loci are linked rather than assorting independently.',
+        'Validity limits: the ratios are probabilities. Mendel’s individual plants deviated widely from 3:1, and the observed ratios approach the prediction only as the sample grows. The model has exceptions: in many allele pairs neither allele is fully dominant, and several gene pairs can affect a phenotype together. In many allele pairs neither allele is fully dominant, several gene pairs can affect one phenotype additively, and many loci are linked rather than assorting independently.',
       ] },
     },
     equations: [
@@ -853,7 +850,7 @@ export const CONCEPTS: Concept[] = [
         validity: 'Expected values for large numbers of offspring; one gene, equal segregation and random fertilisation. With full dominance RR and Rr share a phenotype, giving 3:1.' },
     ],
     misconceptions: [
-      { claim: 'Dominant alleles are more common.', correction: 'Dominance describes how alleles show in a heterozygote, not how frequent they are in a population.' },
+      { claim: 'Dominant alleles are more common.', correction: 'Dominance describes how alleles show in a heterozygote: one allele may be expressed to the total exclusion of the other.' },
     ],
     prerequisites: ['meiosis'],
     related: ['genetic-linkage', 'hardy-weinberg'],
@@ -871,15 +868,15 @@ export const CONCEPTS: Concept[] = [
     summary: 'Genes close together on one chromosome tend to be inherited together; crossing over separates them more often the farther apart they are.',
     levels: {
       foundational: { body: [
-        'Genes that sit near each other on the same chromosome usually travel together into the same egg or sperm, like neighbouring words on the same page of a torn-out book.',
-        'Crossing over during meiosis occasionally swaps pieces between partner chromosomes and splits them up.',
+        'Genes that sit near each other on the same chromosome are more likely to be inherited together, like neighbouring words on the same page of a torn-out book.',
+        'Crossing over during meiosis swaps DNA between paired homologous chromosomes, giving new combinations of alleles in the gametes.',
       ] },
       intermediate: { body: [
-        'Linked genes break Mendel’s law of independent assortment and do not give 9:3:3:1 ratios. The farther apart two genes are, the more often crossing over separates them, so the fraction of recombinant offspring increases with distance; this was used to build the first genetic maps.',
+        'Mendel\'s rule of independent assortment holds only if the genes are on separate chromosomes or widely separated on the same chromosome, so closely linked genes do not assort independently. The closer two genes are on a chromosome, the less likely crossing over is to separate them, so the fraction of recombinant offspring rises with distance.',
       ] },
       advanced: { body: [
         'Linkage is measured with a test cross: the heterozygote is mated with a strain homozygous recessive at every locus studied, so each offspring’s phenotype shows which alleles were in the gamete it got from the heterozygote. Offspring are sorted into parental classes (the allele combinations the heterozygote inherited) and recombinant classes (new combinations made by crossing over).',
-        'The recombination frequency is the number of recombinant offspring divided by the total, and map distance in centimorgans (cM) is read from it, 1% to 1 cM. In a three-point cross in corn, 28 single and 2 double recombinants between the loci C and Sh among 1000 offspring gave (28 + 2)/1000 = 3.0%, or 3.0 cM. In a three-point cross the rarest classes are the double recombinants, and they identify which locus lies in the middle.',
+        'The recombination frequency is the percentage of test-cross offspring that are recombinants, and map distance in centimorgans (cM) follows from it; in the corn example, 3.0% recombinants between C and Sh corresponds to 3.0 cM. In a three-point cross in corn, 28 single and 2 double recombinants between the loci C and Sh among 1000 offspring gave (28 + 2)/1000 = 3.0%, or 3.0 cM. In a three-point cross the rarest classes are the double recombinants, and they identify which locus lies in the middle.',
         'Validity limits: a second crossover between two loci restores the parental combination, so the recombinant percentage understates the true distance more as distance grows. In the corn example, counting C and Bz alone gave 4.6%, against 5.0 cM from adding the two shorter intervals. Recombinants can never exceed 50%, the same value as for genes that assort independently, so counting recombinants alone cannot tell widely separated linked genes from unlinked ones.',
       ] },
     },
@@ -900,7 +897,7 @@ export const CONCEPTS: Concept[] = [
     title: 'Hardy–Weinberg equilibrium',
     aliases: ['Hardy-Weinberg principle', 'HWE', 'p² + 2pq + q²', 'population genetics'],
     discipline: BIO, taxonomy: T.popgen,
-    summary: 'With no evolutionary forces acting, allele frequencies stay constant and genotype frequencies are p², 2pq and q² — a null model for evolution.',
+    summary: 'Under certain conditions, allele and genotype frequencies in a randomly breeding population stay constant: genotype fractions are p², 2pq and q².',
     levels: {
       foundational: { body: [
         'A population’s gene pool is all the genes its members carry. If mating is random and nothing else pushes on it — no mutation, no gene flow from other populations, no genetic drift and no natural selection — the share of each gene version (allele) stays the same generation after generation. This is the Hardy–Weinberg law.',
@@ -973,15 +970,14 @@ export const CONCEPTS: Concept[] = [
     title: 'Mutation, gene flow and nonrandom mating',
     aliases: ['gene flow', 'mutation', 'migration (genetics)', 'assortative mating', 'genetic variation'],
     discipline: BIO, taxonomy: T.popgen,
-    summary: 'Mutation creates new alleles, gene flow moves them between populations, and nonrandom mating changes genotype proportions.',
+    summary: 'Mutation creates new alleles, gene flow can introduce new genes or alter existing gene frequencies, and nonrandom mating can alter gene frequencies.',
     levels: {
       foundational: { body: [
-        'Evolution needs variety to work on. Mutations — changes in DNA — create brand-new versions of genes. Gene flow, when individuals or their pollen move between populations, carries gene versions from one place to another.',
-        'Who mates with whom also matters: peahens, for instance, may prefer peacocks with bigger, brighter tails.',
+        'Evolution needs variety to work on. Mutations — changes in DNA — create brand-new versions of genes. Gene flow, when members of one population breed with immigrants from an adjacent population, can introduce new genes or alter existing gene frequencies.',
+        'Who mates with whom also matters: if individuals (usually females) are choosy in selecting mates, gene frequencies may become altered.',
       ] },
       intermediate: { body: [
-        'New mutations are the most common source of novel genotypic and phenotypic variation; harmful ones are usually removed by selection and beneficial ones can spread. Gene flow (migration of individuals or gametes) makes populations more similar to each other. Nonrandom mating — mate choice, assortative mating (preferring similar partners) or geographic separation — alters genotype frequencies away from Hardy–Weinberg proportions.',
-        'In sexual organisms, meiosis (crossing over and independent assortment) and fertilisation reshuffle existing alleles into new combinations each generation.',
+        'Mutations are the raw materials of evolution: they are the only way new alleles are created, though most mutations we observe are harmful or, at best, neutral. Gene flow can introduce new genes or alter existing gene frequencies, and it increases the variability of the gene pool. Nonrandom mating, such as choosy mate selection or assortative mating (preferring similar phenotypes), breaks a cornerstone of Hardy–Weinberg equilibrium and can alter gene frequencies.',
       ] },
       advanced: { body: [
         'Mutation is the only way new alleles and new regulatory regions are created. Most copying errors are repaired, so a mutation is in effect a failure of DNA repair. Single-base substitutions can be missense (one amino acid changed), nonsense (a STOP codon created) or silent (no change in the product); small insertions or deletions can shift the reading frame, and translocations move chromosome pieces. Most mutations that are observed are harmful or, at best, neutral. Only germline mutations reach the next generation; a somatic mutation disappears with the individual.',
@@ -990,7 +986,7 @@ export const CONCEPTS: Concept[] = [
       ] },
     },
     misconceptions: [
-      { claim: 'Organisms mutate in order to adapt to their environment.', correction: 'Mutations arise without regard to need; selection then acts on the variation that already exists.' },
+      { claim: 'Organisms mutate in order to adapt to their environment.', correction: 'Mutations are the raw materials of evolution, providing the raw material on which natural selection can act.' },
     ],
     prerequisites: ['hardy-weinberg'],
     related: ['genetic-drift', 'natural-selection', 'meiosis', 'dna-replication'],
@@ -1071,11 +1067,11 @@ export const CONCEPTS: Concept[] = [
     title: 'Speciation',
     aliases: ['formation of new species', 'allopatric speciation', 'sympatric speciation', 'adaptive radiation'],
     discipline: BIO, taxonomy: T.diversity,
-    summary: 'New species form when populations become reproductively isolated — usually after geographic separation (allopatric), sometimes without it (sympatric).',
+    summary: 'New species often form when subpopulations are geographically isolated (allopatric); some evidence suggests they can form without separation (sympatric).',
     levels: {
       foundational: { body: [
         'A species is, roughly, a group of populations whose members do or could interbreed, and that do not interbreed with other such groups when they have the chance. A horse and a donkey can mate, but their offspring, the mule, is sterile.',
-        'New species usually form when part of a population is cut off, for example on a separate island. Each part changes in its own way. If they later meet again and no longer interbreed, they have become separate species.',
+        'New species often form when part of a population is geographically isolated, as Darwin\'s finches are on different islands. Each part changes in its own way. If they later meet again and no longer interbreed, they have become separate species.',
       ] },
       intermediate: { body: [
         'Allopatric speciation: geographic isolation of subpopulations lets natural selection, genetic drift and founder effects build distinct gene pools. Darwin’s finches are the classic case: one ancestral species reaching the Galápagos gave rise to at least 13 species. Sympatric speciation happens without geographic separation; some biologists doubt it occurs, but three-spined sticklebacks in British Columbian lakes are best explained by it.',
@@ -1106,7 +1102,7 @@ export const CONCEPTS: Concept[] = [
     title: 'Exponential population growth',
     aliases: ['J-shaped growth', 'unlimited growth', 'intrinsic rate of increase'],
     discipline: BIO, taxonomy: T.populations,
-    summary: 'With unlimited resources a population grows by a constant proportion per unit time, giving a J-shaped curve.',
+    summary: 'A population whose growth rate is proportional to its size, dN/dt = rN with r positive, grows exponentially.',
     levels: {
       foundational: { body: [
         'A population grows like money earning compound interest: new individuals soon have offspring of their own, so the bigger the population, the faster it grows. Plotted over time this gives a steeply rising exponential curve.',
@@ -1129,7 +1125,7 @@ export const CONCEPTS: Concept[] = [
         validity: 'Only while r stays constant.' },
     ],
     misconceptions: [
-      { claim: 'Exponential means simply “very fast”.', correction: 'Exponential means growth in proportion to current size, like compound interest. A small r can mean slow growth at first, but as long as r is positive the growth keeps speeding up.' },
+      { claim: 'Exponential means simply “very fast”.', correction: 'Exponential means growth in proportion to current size, like compound interest. As long as r is positive the population follows an exponential growth curve, because at the end of each period the base against which the rate is applied has grown.' },
     ],
     prerequisites: [],
     related: ['logistic-growth', 'predator-prey'],
@@ -1147,7 +1143,7 @@ export const CONCEPTS: Concept[] = [
     summary: 'As a population nears the environment’s carrying capacity K its growth slows, giving an S-shaped curve that levels off.',
     levels: {
       foundational: { body: [
-        'Real populations cannot grow forever: food, space and other resources run short. Growth is fast at first, then slows, and the population levels off at the most the environment can support — the carrying capacity.',
+        'Real populations cannot grow forever: eventually growth is checked by the over-consumption of resources. Growth is fast at first, then slows, and the population levels off at the most the environment can support — the carrying capacity.',
         'Yeast growing in a culture follows this S-shaped curve. It levels off as the food runs out and the alcohol the yeast make builds up.',
       ] },
       intermediate: { body: [
@@ -1217,14 +1213,14 @@ export const CONCEPTS: Concept[] = [
     title: 'Species interactions: competition, symbiosis and keystone species',
     aliases: ['community ecology', 'competition', 'symbiosis', 'mutualism', 'parasitism', 'keystone species'],
     discipline: BIO, taxonomy: T.populations,
-    summary: 'Species compete, prey on, help or exploit each other; keystone species hold whole communities together.',
+    summary: 'Species compete, prey on one another or live in close association (symbiosis); a keystone species greatly affects its environment\'s structure and complexity.',
     levels: {
       foundational: { body: [
-        'No species lives alone. Most interactions between species are about food: competing for it, eating others and avoiding being eaten. Some species live closely together for a long time: plant roots and fungi help each other, and a tapeworm lives inside a host and harms it.',
-        'A keystone species dramatically affects the structure of its whole community. Sea otters eat sea urchins; with fewer urchins grazing the kelp, the coastal ecosystem is more diverse.',
+        'Most interactions between species are about food: competing for it, eating others and avoiding being eaten. Some species live closely together for a long time: plant roots and fungi help each other, and a tapeworm lives inside a host and harms it.',
+        'A keystone species dramatically affects the structure and complexity of its environment. Sea otters eat sea urchins; with fewer urchins grazing the kelp, the coastal ecosystem is more diverse.',
       ] },
       intermediate: { body: [
-        'Competition: when two species’ niches overlap, they compete. In G. F. Gause’s experiments, two Paramecium species each thrived alone, but grown together P. caudatum declined to extinction. In more varied natural habitats the weaker competitor is usually not driven out, and competition can drive character displacement: the two species evolve apart in the trait they use to share a resource.',
+        'When two species\' niches overlap, they may be forced into competition for the resources of that niche. In G. F. Gause’s experiments, two Paramecium species each thrived alone, but grown together P. caudatum declined to extinction. In more varied natural habitats the weaker competitor is usually not driven out, and competition can drive character displacement: the two species evolve apart in the trait they use to share a resource.',
         'Symbiosis is a long, close association in which at least one partner benefits: mutualism (both benefit, e.g. mycorrhizal fungi helping plant roots absorb nitrogen and phosphorus), commensalism (one benefits, the other is unaffected, e.g. a remora picking up a shark’s scraps) and parasitism (the parasite feeds on the host and harms it).',
       ] },
       advanced: { body: [
@@ -1233,7 +1229,7 @@ export const CONCEPTS: Concept[] = [
         'Hosts and parasites evolve together. After myxoma virus was released against rabbits in Australia in 1950, the rabbits became more resistant and the virus became less virulent. Relationships can also shift over time: amoebas infected with bacteria in K. W. Jeon’s lab became dependent on them within five years, turning parasitism into mutualism.',
       ] },
     },
-    analogy: { text: 'A keystone at the top of an arch: small, but it holds the structure in shape.', limits: 'A community that loses a keystone species changes rather than falling down. Without sea otters, urchins graze down the kelp and the nearshore ecosystem becomes less diverse.' },
+    analogy: { text: 'A keystone at the top of an arch: small, but it holds the structure in shape.', limits: 'When sea otters are present, they eat sea urchins, which lowers grazing pressure on kelp and gives a more diverse nearshore ecosystem.' },
     prerequisites: ['logistic-growth'],
     related: ['predator-prey', 'trophic-levels-energy-flow', 'natural-selection'],
     simulations: ['population-dynamics'],
@@ -1247,7 +1243,7 @@ export const CONCEPTS: Concept[] = [
     title: 'Food webs, trophic levels and energy flow',
     aliases: ['food chain', 'food web', 'energy pyramid', 'ecological efficiency', 'primary productivity'],
     discipline: BIO, taxonomy: T.ecosystems,
-    summary: 'Energy enters ecosystems through producers and is mostly lost as heat at each feeding step, which limits food chains to a few links.',
+    summary: 'Energy enters food chains through producers (mainly photosynthesis); at each link much of it is dissipated to the environment, ultimately as heat.',
     levels: {
       foundational: { body: [
         'Energy flows through living things along food chains: grass is eaten by a grasshopper, the grasshopper by a toad, the toad by a snake and the snake by a hawk. Each feeding step is a trophic level.',
@@ -1256,7 +1252,7 @@ export const CONCEPTS: Concept[] = [
       intermediate: { body: [
         'All food comes from producers (autotrophs), mainly plants doing photosynthesis. Some bacteria, called chemoautotrophs, instead make food from carbon dioxide using energy from oxidizing inorganic substances such as hydrogen sulfide. Herbivores are primary consumers; carnivores are secondary, tertiary or higher consumers. Most food chains interconnect into food webs.',
         'Gross productivity is the energy trapped in organic matter at a trophic level over a set time. Net productivity is what remains after that level’s own respiration. A cattail marsh traps only 2.2% of the visible sunlight falling on it, and at least half of that is used in the plants’ own respiration.',
-        'Conversion efficiency is the ratio of net production at one level to net production at the level below. In H. T. Odum’s study of Silver Springs, Florida, it was 17% from producers to primary consumers and 4.5% from primary to secondary consumers.',
+        'Conversion efficiency compares net production at one trophic level with the next; at Silver Springs, 1478/8833 = 17% from producers to primary consumers. In H. T. Odum’s study of Silver Springs, Florida, it was 17% from producers to primary consumers and 4.5% from primary to secondary consumers.',
       ] },
       advanced: { body: [
         'Across ecosystems, about 10% is a typical average conversion efficiency from producers to herbivores, and herbivores to carnivores averages about 1%. At Silver Springs the gap between gross and net production was larger for animals than for producers, reflecting the animals’ greater activity. The steady loss at each level gives the pyramids of energy, biomass and numbers.',
@@ -1265,7 +1261,7 @@ export const CONCEPTS: Concept[] = [
       ] },
     },
     misconceptions: [
-      { claim: 'Energy is recycled in an ecosystem.', correction: 'Energy is not recycled. At every link of a food chain a large part is dissipated, ultimately as heat, and all the light energy trapped by photosynthesis is eventually released as heat.' },
+      { claim: 'Energy is recycled in an ecosystem.', correction: 'Energy passes along a food chain and is dissipated back to the environment at each link, ultimately as heat. At every link of a food chain a large part is dissipated, ultimately as heat, and all the light energy trapped by photosynthesis is eventually released as heat.' },
       { claim: 'Exactly 10 % of energy passes to each level.', correction: 'About 10% is only an average for producers to herbivores. At Silver Springs it was 17%, the next step was 4.5%, and herbivores to carnivores averages about 1%.' },
     ],
     prerequisites: ['photosynthesis'],
@@ -1284,15 +1280,15 @@ export const CONCEPTS: Concept[] = [
     summary: 'Matter is recycled: photosynthesis and respiration move carbon; bacteria fix, convert and release nitrogen.',
     levels: {
       foundational: { body: [
-        'While energy flows through an ecosystem and is lost, the atoms that make up living things are used again and again. The carbon in your body was once carbon dioxide in the air, captured by a plant.',
-        'Nitrogen, needed for proteins and DNA, is abundant in air but unusable by most life until certain bacteria — some living in the root nodules of peas and beans — “fix” it into usable forms.',
+        'Carbon flows between reservoirs in an exchange called the carbon cycle, which has slow and fast components. Plants and phytoplankton take carbon dioxide from the atmosphere into their cells, and animals, including people, eat the plants or plankton.',
+        'Nitrogen, needed for proteins and nucleic acids, is abundant in air but most organisms cannot use it in that form; certain bacteria and archaea fix it, some living in symbiosis with legumes.',
       ] },
       intermediate: { body: [
         'Carbon: autotrophs take up CO₂ by photosynthesis; respiration by all organisms (and decay) returns it. Slow geological cycling stores carbon in rocks such as limestone and in fossil fuels; volcanoes and fossil-fuel burning release it.',
       ], steps: [
-        'Nitrogen fixation: N₂ → usable forms, by free-living and symbiotic bacteria (some in legume root nodules).',
-        'Ammonification: bacteria and fungi turn wastes and dead matter into ammonium (NH₄⁺).',
-        'Nitrification: bacteria oxidise NH₄⁺ to nitrite (NO₂⁻), and others oxidise nitrite to nitrate (NO₃⁻).',
+        'Nitrogen fixation: N₂ is turned into usable forms by certain bacteria and archaea, some living free in the soil and some in symbiosis with plants such as legumes.',
+        'Decay: microorganisms of decay break down the molecules in excretions and dead organisms into ammonia.',
+        'Nitrification: bacteria oxidise ammonia to nitrite (NO₂⁻), and others oxidise nitrite to nitrate (NO₃⁻).',
         'Denitrification: bacteria convert nitrate back to N₂ gas.',
       ] },
       advanced: { body: [
@@ -1331,7 +1327,7 @@ export const CONCEPTS: Concept[] = [
         'Set points can move. In an infection the set point for body temperature can rise for a while, which is a fever.',
       ] },
     },
-    analogy: { text: 'A home thermostat switching heating on and off to hold a set temperature.', limits: 'Bodies use many overlapping controls, not a single on/off switch, and set points themselves can move.' },
+    analogy: { text: 'A home thermostat switching heating on and off to hold a set temperature.', limits: 'Bodies use a variety of organs and organ systems to keep variables near their set points, and set points themselves can change.' },
     misconceptions: [
       { claim: 'Homeostasis means conditions never change.', correction: 'Walter Cannon stressed that homeostasis “means a condition that may vary, but which is relatively constant”: values are kept within a normal range, not fixed.' },
     ],
@@ -1433,17 +1429,17 @@ export const CONCEPTS: Concept[] = [
     summary: 'At a chemical synapse, an arriving impulse lets Ca²⁺ in, vesicles release neurotransmitter, and it opens channels on the next cell.',
     levels: {
       foundational: { body: [
-        'Neurons do not quite touch. Where one meets the next is a synapse, with a tiny gap. The electrical signal is turned into a chemical one: the first neuron releases a chemical messenger (a neurotransmitter), which drifts across and triggers the next cell.',
-        'Your brain contains billions of interconnected nerve cells signalling this way.',
+        'Neurons pass signals across a small gap, the synapse, between the axon of one cell and a neighboring cell\'s dendrites. Where one meets the next is a synapse, with a tiny gap. The electrical signal is turned into a chemical one: the first neuron releases a chemical messenger (a neurotransmitter), which drifts across and triggers the next cell.',
+        'The human body contains billions of interconnected nerve cells that carry information to, within, and from the brain.',
       ] },
       intermediate: { body: [
         'The steps at a chemical synapse:',
       ], steps: [
-        'An action potential depolarises the axon terminal.',
-        'Voltage-gated Ca²⁺ channels open and calcium enters.',
+        'An action potential travels down the axon to the axon terminal (synaptic knob).',
+        'Arrival of the action potential at the synaptic knob opens Ca²⁺ channels in the plasma membrane, and calcium enters.',
         'Calcium triggers synaptic vesicles to fuse with the membrane, releasing neurotransmitter into the cleft.',
         'Neurotransmitter binds receptors on the postsynaptic membrane, opening ion channels.',
-        'The signal ends when the transmitter is taken back up, broken down by enzymes, or diffuses away.',
+        'The neurotransmitter is removed from the cleft: most are taken back into the presynaptic knob by active transport, and acetylcholine is broken down by the enzyme acetylcholinesterase.',
       ] },
       advanced: { body: [
         'At a chemical synapse the cleft is about 20 nm wide. Fast responses use ligand-gated channels: acetylcholine opens sodium channels, and the Na⁺ influx depolarises the cell (an excitatory postsynaptic potential, EPSP); GABA binding to the GABA_A receptor, itself a chloride channel, lets Cl⁻ in and inhibits, in about 1 ms. Slow responses go through G proteins: GABA at GABA_B receptors activates a G protein that opens nearby K⁺ channels, taking as long as about 1 s. Acetylcholine is removed by the enzyme acetylcholinesterase; other transmitters are taken back into the presynaptic terminal by active transport.',
@@ -1451,9 +1447,9 @@ export const CONCEPTS: Concept[] = [
         'How it is measured: classic recordings use an electrode inside the cell, with voltage changes traced on an oscilloscope. In patch clamp, a glass or quartz micropipette forms a gigaohm seal with the membrane. Current clamp then measures the membrane potential, and voltage clamp lets the experimenter control it. A cell-attached patch can record single-channel currents and synaptic potentials on millisecond timescales. Each configuration has limits: whole-cell recording can wash out intracellular second messengers, and an excised patch loses the intracellular signalling that acts on its channels.',
       ] },
     },
-    examples: ['Acetylcholine (nerve–muscle junctions), dopamine and serotonin (biogenic amines), glutamate and GABA (amino acids), endorphins (neuropeptides).'],
+    examples: ['Acetylcholine (released at neuromuscular junctions), dopamine, serotonin, the amino acids glutamate and GABA, and peptides such as the enkephalins.'],
     misconceptions: [
-      { claim: 'Each neurotransmitter is either “excitatory” or “inhibitory” by nature.', correction: 'The effect depends on the receptor it binds; the same transmitter can excite one cell and inhibit another.' },
+      { claim: 'Each neurotransmitter is either “excitatory” or “inhibitory” by nature.', correction: 'The effect depends on the channels the receptors open: acetylcholine opens sodium channels (excitatory), while GABA\'s receptors let chloride in or open potassium channels (inhibitory).' },
     ],
     prerequisites: ['action-potential'],
     related: ['homeostasis'],

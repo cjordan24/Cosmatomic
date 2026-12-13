@@ -1,5 +1,5 @@
 /**
- * Knowledge layer — shared contract (Expansion Wave 1). See EXPANSION_MANIFEST.md §Contracts.
+ * Knowledge layer — shared contract (Expansion Wave 1). See research/expansion/EXPANSION_MANIFEST.md §Contracts.
  *
  * ONE registry for concepts, glossary terms and simulations. The Index (#/index), the Librarian
  * (command search), the relationship explorer and every concept page read from here; nobody keeps a

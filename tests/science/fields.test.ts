@@ -13,6 +13,7 @@ import { NIST_SPECTRA, allEntities, allRelationships, getEntity, relationshipsFr
 import { MATERIALS } from '@/modes/atomic/materials/materials';
 import nist from '@datasets/atomic/spectra-nist.json';
 import curated from '@datasets/curated/curated-reference.json';
+import { isEditorial } from '@/shared/scientific-relationships/graph';
 
 const c = CONSTANTS.c.value, eps0 = CONSTANTS.eps0.value, G = CONSTANTS.G.value;
 
@@ -182,7 +183,7 @@ describe('scientific relationships (Gate 4.7)', () => {
     for (const r of allRelationships()) {
       expect(getEntity(r.from), r.from).toBeDefined();
       expect(getEntity(r.to), `${r.from} → ${r.to}`).toBeDefined();
-      if (!r.from.startsWith('reaction:')) expect(getSource(r.source), `${r.from} → ${r.to}: ${r.source}`).toBeDefined();
+      if (!r.from.startsWith('reaction:') && !isEditorial(r)) expect(getSource(r.source), `${r.from} → ${r.to}: ${r.source}`).toBeDefined();
     }
     for (const e of allEntities()) expect(e.status === 'available' ? !!e.route : e.route === null, e.id).toBe(true);
   });

@@ -301,6 +301,7 @@ import { registerStars, modelTeff, blackbodyId } from '@/modes/cosmic/star-syste
 import { CLASS_LINES, NIST_SPECTRA, allEntities, allRelationships, getEntity, relationshipsFrom, relationshipsTo, spectrumId } from '@/shared/scientific-relationships/registry';
 import { getSource } from '@/shared/sources/sources';
 import { peakWavelength } from '@/core/physics/em/em';
+import { isEditorial } from '@/shared/scientific-relationships/graph';
 
 describe('stellar spectra and cross-links (Gate 5.4)', () => {
   registerStars(OBJ);
@@ -334,7 +335,7 @@ describe('stellar spectra and cross-links (Gate 5.4)', () => {
     for (const r of allRelationships()) {
       expect(getEntity(r.from), r.from).toBeDefined();
       expect(getEntity(r.to), `${r.from} → ${r.to}`).toBeDefined();
-      if (!r.from.startsWith('reaction:')) expect(getSource(r.source), `${r.from} → ${r.to}: ${r.source}`).toBeDefined();
+      if (!r.from.startsWith('reaction:') && !isEditorial(r)) expect(getSource(r.source), `${r.from} → ${r.to}: ${r.source}`).toBeDefined();
     }
     for (const e of allEntities()) expect(e.status === 'available' ? !!e.route : e.route === null, e.id).toBe(true);
     expect(allEntities().filter((e) => e.kind === 'star').length).toBeGreaterThan(450);

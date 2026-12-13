@@ -110,7 +110,7 @@ export const CONCEPTS: Concept[] = [
       intermediate: {
         body: [
           'Electronegativity is an atom’s ability to draw the electrons in a bond toward itself. When two atoms differ greatly in electronegativity, the bond is ionic; when they are about equal, they share the electrons and the bond is covalent. A common rule of thumb: a difference below about 1.2 is covalent, above about 1.8 ionic, and in between polar covalent. Water (difference 1.24) is polar: its electrons are shared unequally, leaving one end slightly positive and the other slightly negative.',
-          'Atoms bond because the bonded atoms have lower total energy than the separated atoms, so pulling them apart takes energy.',
+          'Atoms bond because a stable compound has lower total energy than the separated atoms.',
         ],
       },
       advanced: {
@@ -188,25 +188,25 @@ export const CONCEPTS: Concept[] = [
     aliases: ['chemical kinetics', 'rate law', 'reaction order', 'collision theory', 'kinetics'],
     discipline: 'chemistry',
     taxonomy: ['chemistry', 'chemical-reactions', 'kinetics'],
-    summary: 'How fast a reaction goes depends on concentrations, temperature, surface area and catalysts; a rate law states the dependence.',
+    summary: 'How fast a reaction goes depends on the concentrations of the reactants; a rate law states that dependence.',
     levels: {
       foundational: {
         body: [
-          'Some reactions are over in a flash, like a firework; others take years, like rusting. The rate is how quickly reactants (starting substances) turn into products.',
-          'Reactions happen when particles collide hard enough and the right way round. Anything that makes useful collisions more frequent speeds things up: more concentrated solutions, higher temperature, finer powders (more surface), or a catalyst. Food keeps longer in a fridge because cold slows the reactions that spoil it.',
+          'How fast a reaction goes depends on the concentrations of the reactants, and a rate law states that dependence.',
+          'A rate law is determined by experiment: measure the initial rate of reaction while changing the starting concentrations.',
         ],
       },
       intermediate: {
         body: [
           'The rate law is found by experiment, for example from initial rates as starting concentrations are varied. For the reaction of hydrogen peroxide with iodide the rate is first order in each: rate = k[H₂O₂][I⁻].',
-          'k is the rate constant; it depends on temperature but not on concentration. The overall order is the sum of the exponents.',
+          'k is the rate constant for the reaction. A reaction that is first order in each of two reactants is second order overall.',
           'Many reactions happen in several elementary steps; the slowest step limits the overall rate.',
         ],
       },
       advanced: {
         body: [
           'Integrated rate laws: first order, ln[A] = ln[A]₀ − kt (a plot of ln[A] against t is straight, and the half-life ln 2/k is constant); second order, 1/[A] = 1/[A]₀ + kt (half-life depends on the starting concentration).',
-          'Validity: orders are empirical and need not match the stoichiometric coefficients except for elementary steps. Measurement: follow a concentration by colour (spectrophotometry), pressure, conductivity or titration of samples.',
+          'Validity: the rate law is found from experimental data, and the rate of an elementary step is proportional to the concentrations of the reactants consumed in that step.',
         ],
       },
     },
@@ -234,24 +234,24 @@ export const CONCEPTS: Concept[] = [
     aliases: ['Arrhenius equation', 'activation energy', 'Ea', 'catalysis', 'catalyst', 'temperature dependence of rate'],
     discipline: 'chemistry',
     taxonomy: ['chemistry', 'chemical-reactions', 'kinetics'],
-    summary: 'Reactions need an energy “hill” (activation energy) to start; rates rise steeply with temperature, and catalysts lower the hill.',
+    summary: 'Reactions must overcome an activation energy to start; rates rise with temperature, and catalysts provide a pathway with a smaller activation energy.',
     levels: {
       foundational: {
         body: [
-          'Most reactions need a push to get going, even if they give out energy overall. This minimum energy is called the activation energy — an energy hill the reacting particles must get over.',
-          'A match does not light by itself, but a little friction heat starts it. Heating makes more particles energetic enough to cross the hill, so reactions speed up. A catalyst is a substance that offers an easier route over a lower hill and is not used up.',
+          'A reaction can have a favourable overall free energy and still must overcome an activation energy before it starts. Molecules need enough kinetic energy to climb the activation energy barrier before they can react.',
+          'Heating makes more particles energetic enough to cross the hill, so reactions speed up. A catalyst is a substance that offers an easier route over a lower hill and is not used up.',
         ],
       },
       intermediate: {
         body: [
-          'The Arrhenius equation links the rate constant k to temperature T and activation energy Ea. Because T appears inside an exponential, even a modest temperature rise can speed a reaction a lot.',
-          'Catalysts work by providing a new mechanism with a smaller activation energy. They speed the forward and reverse reactions equally, so they do not change the equilibrium constant — only how quickly equilibrium is reached. Enzymes are biological catalysts.',
+          'The Arrhenius equation links the rate constant k to temperature T and activation energy Ea. As a rule, the rate of a reaction doubles for every 10 degrees C increase in temperature.',
+          'Catalysts work by providing a new mechanism with a smaller activation energy. They speed the forward and reverse reactions equally, so they do not change the equilibrium constant.',
         ],
       },
       advanced: {
         body: [
-          'k = Z·e^(−Ea/RT). Taking logs: ln k = ln Z − (Ea/R)(1/T), so a plot of ln k against 1/T is a straight line of slope −Ea/R. Ea is the change in potential energy of a pair of molecules needed to begin the reaction; it is not the overall energy change of the reaction.',
-          'Validity: an empirical law that holds well over moderate temperature ranges; Z and Ea can drift with temperature, and transition-state theory gives a more detailed form. Measurement: rate constants at several temperatures → Arrhenius plot.',
+          'k = Z·e^(−Ea/RT). Taking logs: ln k = ln Z − (Ea/R)(1/T), so a plot of ln k against 1/T is a straight line of slope −Ea/R. Ea measures the change in the potential energy of a pair of molecules that is required to begin the reaction; it is not quite the change in the internal energy of the system.',
+          'Measurement: rate constants at several temperatures → Arrhenius plot.',
         ],
       },
     },
@@ -264,7 +264,7 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'T', meaning: 'absolute temperature', unit: 'K' }], validity: 'Moderate temperature ranges; single rate-determining step.' },
       { expr: 'ln k = ln Z − (Ea/R)·(1/T)', name: 'Arrhenius plot', variables: [{ symbol: '1/T', meaning: 'reciprocal temperature', unit: 'K⁻¹' }] },
     ],
-    analogy: { text: 'Pushing a boulder over a ridge into the next valley: even if the far valley is lower, you must first get it over the ridge; a catalyst is a lower pass through the hills.', limits: 'Molecules do not roll along one path; energy is spread statistically among many molecules, and only the fraction with enough energy at the moment of collision reacts.' },
+    analogy: { text: 'Pushing a boulder over a ridge into the next valley: even if the far valley is lower, you must first get it over the ridge; a catalyst is a lower pass through the hills.', limits: 'Not all molecules carry the same kinetic energy, and only collisions with enough energy and the right orientation lead to reaction.' },
     misconceptions: [
       { claim: 'A catalyst shifts the equilibrium toward products.', correction: 'It speeds both directions equally and leaves the equilibrium composition unchanged.' },
       { claim: 'A catalyst is not involved in the reaction.', correction: 'It takes part in intermediate steps but is regenerated at the end.' },

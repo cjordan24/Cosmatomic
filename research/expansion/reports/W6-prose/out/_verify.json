@@ -1,0 +1,174 @@
+{
+ "summary": {
+  "G1-physics": {
+   "sentences": 684,
+   "verdicts": {
+    "FIX": 172,
+    "DROP": 212,
+    "SUPPORTED": 143,
+    "FRAMING": 49,
+    "NO-PAGE": 108
+   },
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "quote_failures": 0
+  },
+  "G2-astro-chem": {
+   "sentences": 338,
+   "verdicts": {
+    "SUPPORTED": 92,
+    "FRAMING": 27,
+    "FIX": 62,
+    "NO-PAGE": 62,
+    "DROP": 95
+   },
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "quote_failures": 0
+  },
+  "G3-biology-a": {
+   "sentences": 440,
+   "verdicts": {
+    "DROP": 96,
+    "FIX": 75,
+    "FRAMING": 39,
+    "SUPPORTED": 208,
+    "NO-PAGE": 22
+   },
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "quote_failures": 0
+  },
+  "G4-biology-b": {
+   "sentences": 488,
+   "verdicts": {
+    "FIX": 65,
+    "SUPPORTED": 278,
+    "DROP": 63,
+    "FRAMING": 34,
+    "NO-PAGE": 48
+   },
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "quote_failures": 0
+  },
+  "G5-earth": {
+   "sentences": 435,
+   "verdicts": {
+    "SUPPORTED": 249,
+    "FIX": 102,
+    "FRAMING": 34,
+    "DROP": 46,
+    "NO-PAGE": 4
+   },
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "quote_failures": 0
+  },
+  "G6-atmosphere": {
+   "sentences": 566,
+   "verdicts": {
+    "NO-PAGE": 84,
+    "DROP": 85,
+    "FRAMING": 42,
+    "FIX": 116,
+    "SUPPORTED": 239
+   },
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "quote_failures": 0
+  },
+  "G7-mathematics": {
+   "sentences": 242,
+   "verdicts": {
+    "DROP": 48,
+    "NO-PAGE": 74,
+    "FRAMING": 24,
+    "SUPPORTED": 76,
+    "FIX": 20
+   },
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "quote_failures": 0
+  },
+  "G8-engineering": {
+   "sentences": 322,
+   "verdicts": {
+    "FIX": 28,
+    "SUPPORTED": 24,
+    "DROP": 73,
+    "FRAMING": 26,
+    "NO-PAGE": 171
+   },
+   "missing": 0,
+   "dup": 0,
+   "extra": 0,
+   "quote_failures": 0
+  }
+ },
+ "problems": [
+  {
+   "group": "G1-physics",
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "G2-astro-chem",
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "G3-biology-a",
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "G4-biology-b",
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "G5-earth",
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "G6-atmosphere",
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "G7-mathematics",
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  },
+  {
+   "group": "G8-engineering",
+   "missing": [],
+   "dup": [],
+   "extra": [],
+   "quote_failures": []
+  }
+ ]
+}
