@@ -1,0 +1,111 @@
+import type { SimulationSpec } from '@/shared/knowledge/schema';
+
+/**
+ * Cell-biology simulations (Expansion T-C2). Source ids must exist in src/shared/sources/sources.ts.
+ * Pending orchestrator merge (verified 2026-12-13, see research/expansion/reports/T-C2.md): kimball-bio-* ,
+ * nickle-barrette-ng-dna-content, nigms-new-genetics-2010, nhgri-glossary-cell-division. Add them here once merged.
+ */
+export const SPECS: SimulationSpec[] = [
+  {
+    slug: 'mitosis',
+    title: 'Mitosis, stage by stage',
+    discipline: 'biology',
+    summary: 'Step through interphase, prophase, prometaphase, metaphase, anaphase, telophase and cytokinesis, with chromosome, chromatid and DNA counts at every stage.',
+    fidelity: 'conceptual',
+    limitations: [
+      'A labelled illustration of the stage sequence, not a model of the spindle or of timing: stage lengths on screen are equal and arbitrary.',
+      'Shows an animal-like cell dividing by pinching; plant cells build a cell plate instead.',
+      'Only up to 4 chromosome pairs are drawn; the counts can be switched to human numbers (2n = 46).',
+      'Chromosome shapes, sizes and positions are schematic, not to scale.',
+    ],
+    concepts: ['mitosis', 'cell-cycle'],
+    keywords: ['prophase', 'metaphase', 'anaphase', 'telophase', 'cytokinesis', 'sister chromatids', 'centromere', 'spindle', 'cell division'],
+    sources: ['nigms-inside-the-cell'],
+    load: () => import('./MitosisView'),
+  },
+  {
+    slug: 'meiosis',
+    title: 'Meiosis: crossing over and independent assortment',
+    discipline: 'biology',
+    summary: 'Two divisions after one round of DNA copying: homologues pair, swap segments and separate, then sister chromatids separate, giving four genetically different haploid cells.',
+    fidelity: 'conceptual',
+    limitations: [
+      'A labelled illustration of the stage sequence; not a model of timing or of the spindle.',
+      'Exactly one crossover per homologous pair when crossing over is on, at a random point; real pairs can have one or more and their positions are not uniform.',
+      'Sex chromosomes, oocyte-specific features (unequal divisions, arrest) and errors such as nondisjunction are not shown.',
+      'Random choices use a seeded generator so a result can be reproduced; press “New meiosis” for another.',
+    ],
+    concepts: ['meiosis', 'mitosis'],
+    keywords: ['crossing over', 'chiasma', 'homologous chromosomes', 'bivalent', 'independent assortment', 'gametes', 'haploid', 'diploid', 'recombination'],
+    sources: ['nigms-inside-the-cell'],
+    load: () => import('./MeiosisView'),
+  },
+  {
+    slug: 'cell-cycle',
+    title: 'The cell cycle and its checkpoints',
+    discipline: 'biology',
+    summary: 'A cell runs G1 → S → G2 → M; switch on DNA damage or an unattached chromosome to see which checkpoint stops it, and how phase durations set the share of cells in each phase.',
+    fidelity: 'qualitative',
+    equations: [
+      { name: 'Age distribution of an asynchronous, exponentially growing population',
+        expr: 'f(a) = (2 ln 2 / T) · 2^(−a/T),   fraction in [a₁, a₂] = 2·(2^(−a₁/T) − 2^(−a₂/T))',
+        variables: [{ symbol: 'a', meaning: 'cell age since its birth', unit: 'h' }, { symbol: 'T', meaning: 'cycle length', unit: 'h' }],
+        validity: 'every cell has the same cycle length, divides into two, and the population grows in steady state with no death' },
+    ],
+    limitations: [
+      'The default split of the cycle between G1, S, G2 and M is illustrative; only the roughly 24 h total for a typical animal cell comes from the source, which notes it ranges from under 8 h to over a year.',
+      'DNA content is drawn rising linearly through S; real replication timing is uneven.',
+      'Checkpoints are on/off switches; the molecular signalling (cyclins, CDKs, p53) is not modelled. The M checkpoint is placed at the middle of M.',
+      'No quiescent (G0) state, cell death or cell-to-cell variation.',
+    ],
+    concepts: ['cell-cycle', 'mitosis', 'dna-replication'],
+    keywords: ['interphase', 'G1', 'S phase', 'G2', 'M phase', 'checkpoint', 'spindle checkpoint', 'DNA damage', 'cell division'],
+    sources: ['nigms-inside-the-cell'],
+    load: () => import('./CellCycleView'),
+  },
+  {
+    slug: 'dna-replication',
+    title: 'DNA replication: forks, Okazaki fragments and Meselson–Stahl',
+    discipline: 'biology',
+    summary: 'Replication bubbles grow from origins until forks meet; one strand is made continuously, the other in fragments; a heavy-to-light labelling run shows why replication is semiconservative.',
+    fidelity: 'qualitative',
+    equations: [
+      { name: 'Time to copy a molecule with evenly spaced origins', expr: 'T = L / (2 k v)',
+        variables: [{ symbol: 'L', meaning: 'molecule length', unit: 'kb' }, { symbol: 'k', meaning: 'number of origins' }, { symbol: 'v', meaning: 'fork speed', unit: 'nt/s' }],
+        validity: 'all origins fire at once, are evenly spaced and every fork moves at the same constant speed' },
+      { name: 'Meselson–Stahl, semiconservative', expr: 'hybrid fraction = 2 / 2^g,  light fraction = 1 − 2 / 2^g  (g ≥ 1)',
+        variables: [{ symbol: 'g', meaning: 'generations in ¹⁴N medium after ¹⁵N labelling' }] },
+    ],
+    limitations: [
+      'Fork speed and Okazaki-fragment length are user inputs, not measured values; defaults are illustrative.',
+      'All origins fire at the same moment and are evenly spaced; in real chromosomes origins fire at different times during S.',
+      'The fork close-up is a schematic: enzymes are labels, not structures, and strand geometry is not to scale.',
+      'Telomere replication, proofreading and repair are not modelled.',
+    ],
+    concepts: ['dna-replication', 'cell-cycle'],
+    keywords: ['replication fork', 'helicase', 'primase', 'primer', 'DNA polymerase', 'leading strand', 'lagging strand', 'Okazaki fragment', 'ligase', 'origin of replication', 'semiconservative', 'Meselson Stahl'],
+    sources: [],
+    load: () => import('./DnaReplicationView'),
+  },
+  {
+    slug: 'cellular-respiration',
+    title: 'Cellular respiration overview',
+    discipline: 'biology',
+    summary: 'Follow one glucose through glycolysis, pyruvate oxidation, the citric acid cycle and the electron transport chain, with a running tally of CO₂, NADH, FADH₂, ATP and O₂.',
+    fidelity: 'conceptual',
+    equations: [
+      { name: 'Net equation of aerobic respiration', expr: 'C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O',
+        variables: [{ symbol: 'C₆H₁₂O₆', meaning: 'glucose' }, { symbol: 'O₂', meaning: 'oxygen' }, { symbol: 'CO₂', meaning: 'carbon dioxide' }, { symbol: 'H₂O', meaning: 'water' }] },
+    ],
+    limitations: [
+      'Bookkeeping of textbook stoichiometry per glucose; no rates, regulation or concentrations.',
+      'ATP from the electron transport chain is not computed: it varies with conditions.',
+      'Fermentation and other anaerobic pathways are not modelled; with oxygen off the diagram simply stops after glycolysis.',
+      'NADH made in the cytosol is shown entering the chain directly; the shuttles that carry its electrons into the mitochondrion are left out.',
+    ],
+    concepts: ['cellular-respiration'],
+    keywords: ['glycolysis', 'Krebs cycle', 'citric acid cycle', 'electron transport chain', 'ATP synthase', 'mitochondria', 'NADH', 'FADH2', 'pyruvate', 'acetyl-CoA', 'oxidative phosphorylation'],
+    sources: ['berg-biochemistry-2019', 'nigms-inside-the-cell'],
+    load: () => import('./RespirationView'),
+  },
+];

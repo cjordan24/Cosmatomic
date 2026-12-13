@@ -1,0 +1,371 @@
+import type { Concept } from '../schema';
+
+/**
+ * Chemistry concepts (T-B1). Text written for Voyager Ventures; see schema.ts for the authorship rules.
+ * Numbers come from the cited sources or from src/core/constants/constants.ts (CODATA).
+ */
+
+export const CONCEPTS: Concept[] = [
+  {
+    slug: 'atomic-energy-levels',
+    title: 'Atomic structure and energy levels',
+    aliases: ['Bohr model', 'electron shells', 'atomic structure', 'spectral lines', 'line spectra'],
+    discipline: 'chemistry',
+    taxonomy: ['chemistry', 'atomic-structure', 'atoms'],
+    summary: 'An atom is a tiny nucleus of protons and neutrons surrounded by electrons that can only have certain energies.',
+    levels: {
+      foundational: {
+        body: [
+          'An atom has a tiny, heavy centre called the nucleus, made of protons (positive charge) and neutrons (no charge), surrounded by much lighter electrons (negative charge).',
+          'Electrons can only have certain fixed energies, like the rungs of a ladder. When an electron drops to a lower rung it gives out light of one exact colour. That is why neon signs and sodium street lamps glow in their own particular colours.',
+        ],
+      },
+      intermediate: {
+        body: [
+          'The number of protons (atomic number Z) defines the element. Atoms of the same element with different numbers of neutrons are isotopes.',
+          'Each element has its own set of energy levels and therefore its own pattern of spectral lines — a fingerprint used to identify elements in a lab sample or a distant star.',
+          'Electrons fill levels (shells and subshells) from the lowest energy upward; the outermost (valence) electrons control chemistry.',
+        ],
+      },
+      advanced: {
+        body: [
+          'Bohr’s 1913 model of hydrogen gave line frequencies ν = R∞c(1/n₂² − 1/n₁²); n₂ = 2 gives the Balmer series. Energy levels are Eₙ = −R∞hc/n², with R∞hc = 13.605 693 122 994 eV (CODATA).',
+          'The Bohr model fails for atoms with more than one electron and for fine structure; quantum mechanics replaces orbits with orbitals (probability distributions) labelled by quantum numbers n, l, m_l, m_s.',
+          'Measurement: emission and absorption spectroscopy; reference wavelengths are compiled in the NIST Atomic Spectra Database.',
+        ],
+      },
+    },
+    equations: [
+      { expr: 'Eₙ = −R∞hc / n²', name: 'Hydrogen energy levels (Bohr)', variables: [
+        { symbol: 'Eₙ', meaning: 'energy of level n', unit: 'eV' }, { symbol: 'R∞hc', meaning: 'Rydberg energy', unit: 'eV' }, { symbol: 'n', meaning: 'principal quantum number 1, 2, 3 …', unit: '1' }],
+        validity: 'Hydrogen-like (one-electron) atoms; ignores fine structure and the finite nuclear mass.' },
+      { expr: 'h·ν = E_upper − E_lower', name: 'Photon emitted in a transition', variables: [
+        { symbol: 'h', meaning: 'Planck constant', unit: 'J·s' }, { symbol: 'ν', meaning: 'photon frequency', unit: 'Hz' }] },
+    ],
+    misconceptions: [
+      { claim: 'Electrons orbit the nucleus like planets.', correction: 'That was Bohr’s early picture. In quantum mechanics electrons occupy orbitals — clouds of probability — not paths.' },
+      { claim: 'Atoms are mostly solid.', correction: 'Almost all of an atom’s mass is in the nucleus, which is tiny compared with the whole atom.' },
+    ],
+    history: [{ text: 'Niels Bohr published his model of the hydrogen atom in 1913, reproducing the Balmer series.', source: 'bohr-1913' }],
+    prerequisites: ['photoelectric-effect'],
+    related: ['periodic-table-organisation', 'particle-in-a-box', 'stellar-spectral-classification'],
+    simulations: ['quantum-wells'],
+    views: [{ label: 'Periodic table', route: '#/atomic' }, { label: 'Spectroscopy', route: '#/spectral/spectroscopy' }],
+    terms: ['atomic-number', 'isotope', 'orbital', 'valence-electron'],
+    sources: ['bohr-1913', 'codata-2018', 'nist-asd'],
+    keywords: ['proton', 'neutron', 'electron', 'shell', 'Balmer', 'emission', 'absorption'],
+  },
+  {
+    slug: 'periodic-table-organisation',
+    title: 'How the periodic table is organised',
+    aliases: ['periodic table', 'groups and periods', 'periodic trends', 'periodic law'],
+    discipline: 'chemistry',
+    taxonomy: ['chemistry', 'atomic-structure', 'periodic-table'],
+    summary: 'Elements are ordered by atomic number; rows (periods) fill electron shells and columns (groups) share outer-electron patterns and chemistry.',
+    levels: {
+      foundational: {
+        body: [
+          'The periodic table lists every chemical element (a substance made of one kind of atom) in order of its number of protons.',
+          'Elements in the same column, called a group, behave alike. Sodium and potassium, in the first column, both react fiercely with water. The far-right column holds the noble gases, such as neon, which hardly react at all.',
+        ],
+      },
+      intermediate: {
+        body: [
+          'Rows (periods) correspond to filling successive electron shells. Columns (groups) share the same number of valence electrons, which is why their chemistry is similar.',
+          'Metals lie to the left and centre, non-metals to the upper right, with semi-metals (metalloids) between. The blocks (s, p, d, f) show which subshell is being filled.',
+        ],
+      },
+      advanced: {
+        body: [
+          'Trends follow from effective nuclear charge and shell number: atomic radius decreases across a period and increases down a group; ionisation energy and electronegativity generally do the opposite. Shielding is estimated by rules such as Slater’s.',
+          'Exceptions occur where subshell energies are close (e.g. chromium and copper electron configurations) and for heavy elements where relativistic effects matter.',
+        ],
+      },
+    },
+    misconceptions: [
+      { claim: 'The table is ordered by atomic mass.', correction: 'It is ordered by atomic number (protons); a few neighbours are out of mass order, such as tellurium and iodine.' },
+    ],
+    prerequisites: ['atomic-energy-levels'],
+    related: ['chemical-bonding'],
+    simulations: [],
+    views: [{ label: 'Periodic table', route: '#/atomic' }],
+    terms: ['group-periodic-table', 'period-periodic-table', 'valence-electron'],
+    sources: ['lanl-periodic-table', 'slater-1930', 'iupac-ciaaw'],
+    keywords: ['Mendeleev', 'element', 'metal', 'non-metal', 'noble gas', 'electronegativity'],
+  },
+  {
+    slug: 'chemical-bonding',
+    title: 'Chemical bonds: ionic, covalent and metallic',
+    aliases: ['covalent bond', 'ionic bond', 'metallic bond', 'bonding'],
+    discipline: 'chemistry',
+    taxonomy: ['chemistry', 'bonding-structure', 'chemical-bonds'],
+    summary: 'Atoms bond by transferring electrons (ionic), sharing them (covalent) or pooling them in a sea (metallic).',
+    levels: {
+      foundational: {
+        body: [
+          'A chemical bond is the attraction that holds atoms together. Atoms bond by moving or sharing their outermost electrons.',
+          'In table salt, sodium gives an electron to chlorine, and the opposite charges hold them together (ionic bond). In water, oxygen and hydrogen share electrons (covalent bond). In metals, electrons roam freely through the whole solid, which is why metals conduct electricity.',
+        ],
+      },
+      intermediate: {
+        body: [
+          'Electronegativity is an atom’s pull on shared electrons. A big difference between two atoms favours ionic bonding; a small one, covalent. Unequal sharing makes a polar covalent bond, as in water.',
+          'Bonds form because the bonded arrangement has lower energy than the separate atoms; breaking a bond always takes energy.',
+        ],
+      },
+      advanced: {
+        body: [
+          'Bonding is a continuum rather than three boxes; quantum mechanics describes covalent bonds with molecular orbitals formed by overlapping atomic orbitals. Bond lengths and energies are measured by spectroscopy and diffraction.',
+          'Weaker intermolecular forces (hydrogen bonds, dipole interactions, dispersion forces) act between molecules and set melting and boiling points.',
+        ],
+      },
+    },
+    misconceptions: [
+      { claim: 'Breaking bonds releases energy.', correction: 'Breaking a bond always absorbs energy; energy is released when new, stronger bonds form.' },
+    ],
+    prerequisites: ['periodic-table-organisation'],
+    related: ['ph-acids-and-bases'],
+    simulations: [],
+    views: [{ label: 'Molecule viewer', route: '#/atomic/molecules' }, { label: 'Molecular laboratory', route: '#/atomic/lab' }, { label: 'Materials', route: '#/atomic/materials' }],
+    terms: ['electronegativity', 'covalent-bond', 'ionic-bond'],
+    sources: [],
+    keywords: ['molecule', 'ion', 'electron sharing', 'polar', 'hydrogen bond'],
+  },
+  {
+    slug: 'mole-and-avogadro-constant',
+    title: 'The mole and the Avogadro constant',
+    aliases: ['mole', 'Avogadro’s number', 'amount of substance', 'stoichiometry', 'molar mass'],
+    discipline: 'chemistry',
+    taxonomy: ['chemistry', 'chemical-reactions', 'reaction-basics'],
+    summary: 'A mole is exactly 6.022 140 76 × 10²³ particles — the chemist’s “dozen” for counting atoms by weighing.',
+    levels: {
+      foundational: {
+        body: [
+          'Atoms are far too small to count one by one, so chemists count them in huge batches called moles, just as eggs are counted in dozens.',
+          'One mole is 6.022 140 76 × 10²³ particles. The handy part: a mole of any element weighs, in grams, about its atomic mass number shown on the periodic table — so weighing a sample tells you how many atoms it contains.',
+        ],
+      },
+      intermediate: {
+        body: [
+          'Molar mass (g/mol) converts mass to amount: n = m/M. Balanced equations give the ratio of moles reacting, which is the basis of stoichiometry (calculating amounts in reactions).',
+          'For gases, equal amounts occupy equal volumes at the same temperature and pressure, as the ideal gas law shows.',
+        ],
+        steps: ['Balance the equation.', 'Convert given masses to moles.', 'Use the mole ratio from the equation.', 'Convert back to the mass or volume asked for.'],
+      },
+      advanced: {
+        body: [
+          'Since the 2019 SI revision the Avogadro constant N_A = 6.022 140 76 × 10²³ mol⁻¹ is exact, and the mole is defined by it. The molar gas constant R = N_A·k_B is therefore exact too.',
+          'Standard atomic weights (IUPAC CIAAW) account for natural isotopic mixtures and for some elements are given as intervals because isotope ratios vary in nature.',
+        ],
+      },
+    },
+    equations: [
+      { expr: 'n = m / M = N / N_A', name: 'Amount of substance', variables: [
+        { symbol: 'n', meaning: 'amount', unit: 'mol' }, { symbol: 'm', meaning: 'mass of sample', unit: 'g' },
+        { symbol: 'M', meaning: 'molar mass', unit: 'g/mol' }, { symbol: 'N', meaning: 'number of particles', unit: '1' },
+        { symbol: 'N_A', meaning: 'Avogadro constant, 6.022 140 76 × 10²³ mol⁻¹ (exact)', unit: 'mol⁻¹' }] },
+    ],
+    misconceptions: [
+      { claim: 'A mole of anything weighs the same.', correction: 'A mole is a number of particles; its mass depends on what the particles are.' },
+    ],
+    prerequisites: ['atomic-energy-levels'],
+    related: ['ideal-gas-law', 'reaction-rates-and-rate-laws'],
+    simulations: ['ideal-gas'],
+    views: [{ label: 'Reactions', route: '#/atomic/reactions' }],
+    terms: ['mole', 'molar-mass'],
+    sources: ['codata-2018', 'iupac-ciaaw'],
+    keywords: ['Avogadro', 'stoichiometry', 'molar', 'amount', 'balancing equations'],
+  },
+  {
+    slug: 'reaction-rates-and-rate-laws',
+    title: 'Reaction rates and rate laws',
+    aliases: ['chemical kinetics', 'rate law', 'reaction order', 'collision theory', 'kinetics'],
+    discipline: 'chemistry',
+    taxonomy: ['chemistry', 'chemical-reactions', 'kinetics'],
+    summary: 'How fast a reaction goes depends on concentrations, temperature, surface area and catalysts; a rate law states the dependence.',
+    levels: {
+      foundational: {
+        body: [
+          'Some reactions are over in a flash, like a firework; others take years, like rusting. The rate is how quickly reactants (starting substances) turn into products.',
+          'Reactions happen when particles collide hard enough and the right way round. Anything that makes useful collisions more frequent speeds things up: more concentrated solutions, higher temperature, finer powders (more surface), or a catalyst. Food keeps longer in a fridge because cold slows the reactions that spoil it.',
+        ],
+      },
+      intermediate: {
+        body: [
+          'The rate law is found by experiment, for example from initial rates as starting concentrations are varied. For the reaction of hydrogen peroxide with iodide the rate is first order in each: rate = k[H₂O₂][I⁻].',
+          'k is the rate constant; it depends on temperature but not on concentration. The overall order is the sum of the exponents.',
+          'Many reactions happen in several elementary steps; the slowest step limits the overall rate.',
+        ],
+      },
+      advanced: {
+        body: [
+          'Integrated rate laws: first order, ln[A] = ln[A]₀ − kt (a plot of ln[A] against t is straight, and the half-life ln 2/k is constant); second order, 1/[A] = 1/[A]₀ + kt (half-life depends on the starting concentration).',
+          'Validity: orders are empirical and need not match the stoichiometric coefficients except for elementary steps. Measurement: follow a concentration by colour (spectrophotometry), pressure, conductivity or titration of samples.',
+        ],
+      },
+    },
+    equations: [
+      { expr: 'rate = k · [A]^m · [B]^n', name: 'General rate law', variables: [
+        { symbol: 'rate', meaning: 'rate of reaction', unit: 'mol L⁻¹ s⁻¹' }, { symbol: 'k', meaning: 'rate constant', unit: 'depends on order' },
+        { symbol: '[A], [B]', meaning: 'molar concentrations', unit: 'mol/L' }, { symbol: 'm, n', meaning: 'reaction orders (found by experiment)', unit: '1' }] },
+      { expr: 'ln[A] = ln[A]₀ − k·t;  t½ = ln 2 / k', name: 'First-order integrated rate law', variables: [
+        { symbol: '[A]₀', meaning: 'initial concentration', unit: 'mol/L' }, { symbol: 't', meaning: 'time', unit: 's' }, { symbol: 't½', meaning: 'half-life', unit: 's' }] },
+    ],
+    misconceptions: [
+      { claim: 'The coefficients in the balanced equation give the rate law.', correction: 'Only for a single elementary step; in general the orders must be measured.' },
+    ],
+    prerequisites: ['mole-and-avogadro-constant'],
+    related: ['arrhenius-equation-activation-energy', 'le-chatelier-principle', 'radioactive-decay-and-half-life'],
+    simulations: ['reaction-kinetics'],
+    views: [{ label: 'Reactions', route: '#/atomic/reactions' }, { label: 'Diffusion, osmosis, enzymes', route: '#/biologic/transport' }],
+    terms: ['rate-constant', 'reaction-order'],
+    sources: ['purdue-kinetics'],
+    keywords: ['rate', 'concentration', 'order', 'half-life', 'mechanism', 'rate-determining step'],
+  },
+  {
+    slug: 'arrhenius-equation-activation-energy',
+    title: 'Activation energy, the Arrhenius equation and catalysts',
+    aliases: ['Arrhenius equation', 'activation energy', 'Ea', 'catalysis', 'catalyst', 'temperature dependence of rate'],
+    discipline: 'chemistry',
+    taxonomy: ['chemistry', 'chemical-reactions', 'kinetics'],
+    summary: 'Reactions need an energy “hill” (activation energy) to start; rates rise steeply with temperature, and catalysts lower the hill.',
+    levels: {
+      foundational: {
+        body: [
+          'Most reactions need a push to get going, even if they give out energy overall. This minimum energy is called the activation energy — an energy hill the reacting particles must get over.',
+          'A match does not light by itself, but a little friction heat starts it. Heating makes more particles energetic enough to cross the hill, so reactions speed up. A catalyst is a substance that offers an easier route over a lower hill and is not used up.',
+        ],
+      },
+      intermediate: {
+        body: [
+          'The Arrhenius equation links the rate constant k to temperature T and activation energy Ea. Because T appears inside an exponential, even a modest temperature rise can speed a reaction a lot.',
+          'Catalysts work by providing a new mechanism with a smaller activation energy. They speed the forward and reverse reactions equally, so they do not change the equilibrium constant — only how quickly equilibrium is reached. Enzymes are biological catalysts.',
+        ],
+      },
+      advanced: {
+        body: [
+          'k = Z·e^(−Ea/RT). Taking logs: ln k = ln Z − (Ea/R)(1/T), so a plot of ln k against 1/T is a straight line of slope −Ea/R. Ea is the change in potential energy of a pair of molecules needed to begin the reaction; it is not the overall energy change of the reaction.',
+          'Validity: an empirical law that holds well over moderate temperature ranges; Z and Ea can drift with temperature, and transition-state theory gives a more detailed form. Measurement: rate constants at several temperatures → Arrhenius plot.',
+        ],
+      },
+    },
+    equations: [
+      { expr: 'k = Z · e^(−Ea / (R·T))', name: 'Arrhenius equation', variables: [
+        { symbol: 'k', meaning: 'rate constant', unit: 'depends on order' },
+        { symbol: 'Z', meaning: 'pre-exponential (frequency) factor, specific to each reaction', unit: 'same as k' },
+        { symbol: 'Ea', meaning: 'activation energy', unit: 'J/mol' },
+        { symbol: 'R', meaning: 'molar gas constant', unit: 'J mol⁻¹ K⁻¹' },
+        { symbol: 'T', meaning: 'absolute temperature', unit: 'K' }], validity: 'Moderate temperature ranges; single rate-determining step.' },
+      { expr: 'ln k = ln Z − (Ea/R)·(1/T)', name: 'Arrhenius plot', variables: [{ symbol: '1/T', meaning: 'reciprocal temperature', unit: 'K⁻¹' }] },
+    ],
+    analogy: { text: 'Pushing a boulder over a ridge into the next valley: even if the far valley is lower, you must first get it over the ridge; a catalyst is a lower pass through the hills.', limits: 'Molecules do not roll along one path; energy is spread statistically among many molecules, and only the fraction with enough energy at the moment of collision reacts.' },
+    misconceptions: [
+      { claim: 'A catalyst shifts the equilibrium toward products.', correction: 'It speeds both directions equally and leaves the equilibrium composition unchanged.' },
+      { claim: 'A catalyst is not involved in the reaction.', correction: 'It takes part in intermediate steps but is regenerated at the end.' },
+    ],
+    prerequisites: ['reaction-rates-and-rate-laws'],
+    related: ['le-chatelier-principle', 'second-law-of-thermodynamics'],
+    simulations: ['reaction-kinetics'],
+    views: [{ label: 'Reactions', route: '#/atomic/reactions' }, { label: 'Diffusion, osmosis, enzymes', route: '#/biologic/transport' }],
+    terms: ['activation-energy', 'catalyst'],
+    sources: ['purdue-activation-energy'],
+    keywords: ['Arrhenius', 'temperature', 'enzyme', 'transition state', 'energy barrier'],
+  },
+  {
+    slug: 'le-chatelier-principle',
+    title: 'Chemical equilibrium and Le Chatelier’s principle',
+    aliases: ['Le Chatelier’s principle', 'chemical equilibrium', 'dynamic equilibrium', 'equilibrium constant', 'Haber process equilibrium'],
+    discipline: 'chemistry',
+    taxonomy: ['chemistry', 'chemical-reactions', 'equilibrium'],
+    summary: 'A reversible reaction settles where forward and reverse rates match; disturb it and the equilibrium shifts to counteract the change.',
+    levels: {
+      foundational: {
+        body: [
+          'Many reactions can run both forwards and backwards. When both directions run at the same speed, the amounts stop changing. This balance is called equilibrium — but reactions are still happening both ways.',
+          'Le Chatelier’s principle says that if you disturb a system at equilibrium, it shifts to partly undo the disturbance. Like a crowded room: open a new door and people spread out into the extra space until it evens out.',
+        ],
+      },
+      intermediate: {
+        body: [
+          'Adding a reactant shifts the equilibrium toward products; adding a product shifts it toward reactants. Raising the pressure of a gas reaction shifts it toward the side with fewer gas molecules.',
+          'Temperature is different: it changes the value of the equilibrium constant K itself. For an exothermic (heat-releasing) reaction, raising the temperature lowers K, shifting it toward reactants.',
+          'Catalysts do not shift equilibrium; they only help it be reached faster.',
+        ],
+      },
+      advanced: {
+        body: [
+          'For aA + bB ⇌ cC + dD, K = [C]^c[D]^d / ([A]^a[B]^b) at equilibrium (strictly in activities). The reaction quotient Q has the same form at any moment: if Q < K the reaction runs forward, if Q > K it runs backward.',
+          'K is related to the standard Gibbs energy change by ΔG° = −RT ln K, and its temperature dependence is given by the van ’t Hoff equation. Le Chatelier’s principle is a qualitative guide; it does not explain the molecular mechanism, and quantitative predictions come from K.',
+        ],
+      },
+    },
+    equations: [
+      { expr: 'K = [C]^c [D]^d / ([A]^a [B]^b)', name: 'Equilibrium constant', variables: [
+        { symbol: 'K', meaning: 'equilibrium constant (temperature-dependent)', unit: '1 (activities)' },
+        { symbol: '[X]', meaning: 'equilibrium concentration of species X', unit: 'mol/L' },
+        { symbol: 'a, b, c, d', meaning: 'stoichiometric coefficients', unit: '1' }], validity: 'Ideal (dilute) solutions or ideal gases; otherwise use activities.' },
+      { expr: 'ΔG° = −R·T·ln K', name: 'Link to thermodynamics', variables: [
+        { symbol: 'ΔG°', meaning: 'standard Gibbs energy change of reaction', unit: 'J/mol' }, { symbol: 'R', meaning: 'molar gas constant', unit: 'J mol⁻¹ K⁻¹' }, { symbol: 'T', meaning: 'temperature', unit: 'K' }] },
+    ],
+    misconceptions: [
+      { claim: 'At equilibrium the reaction has stopped.', correction: 'Forward and reverse reactions continue at equal rates (dynamic equilibrium).' },
+      { claim: 'At equilibrium there are equal amounts of reactants and products.', correction: 'Only the rates are equal; the amounts can be very different, as set by K.' },
+    ],
+    history: [{ text: 'Henry-Louis Le Chatelier stated the principle in 1884.', source: 'purdue-le-chatelier' }],
+    prerequisites: ['reaction-rates-and-rate-laws'],
+    related: ['arrhenius-equation-activation-energy', 'ph-acids-and-bases', 'second-law-of-thermodynamics'],
+    simulations: ['reaction-kinetics'],
+    views: [{ label: 'Reactions', route: '#/atomic/reactions' }],
+    terms: ['equilibrium-constant', 'dynamic-equilibrium', 'exothermic-endothermic'],
+    sources: ['purdue-le-chatelier', 'purdue-activation-energy', 'greenwood-earnshaw-1997'],
+    keywords: ['reversible', 'Haber', 'ammonia', 'pressure', 'temperature', 'equilibrium shift'],
+  },
+  {
+    slug: 'ph-acids-and-bases',
+    title: 'Acids, bases and pH',
+    aliases: ['pH', 'acid', 'base', 'alkali', 'pH scale', 'Brønsted–Lowry'],
+    discipline: 'chemistry',
+    taxonomy: ['chemistry', 'chemical-reactions', 'acids-bases'],
+    summary: 'Acids donate hydrogen ions, bases accept them; pH is a logarithmic scale of hydrogen-ion concentration.',
+    levels: {
+      foundational: {
+        body: [
+          'Acids taste sour, like lemon juice and vinegar. Bases (alkalis) feel slippery, like soap. When they meet, they cancel each other out — this is neutralisation.',
+          'The pH scale measures how acidic a solution is. Low pH is acidic, high pH is basic, and pure water at 25 °C is close to the neutral middle, pH 7. Each step of one on the scale is a tenfold change.',
+        ],
+      },
+      intermediate: {
+        body: [
+          'In the Brønsted–Lowry picture an acid is a proton (H⁺) donor and a base is a proton acceptor. Strong acids give up their protons almost completely in water; weak acids only partly, setting up an equilibrium.',
+          'pH = −log₁₀[H⁺]. Because the scale is logarithmic, a solution at pH 4 has ten times the hydrogen-ion concentration of one at pH 5.',
+          'Example: surface ocean pH has fallen by about 0.11 since the Industrial Revolution as the ocean absorbs CO₂ (NOAA PMEL) — a rise of roughly 30 % in hydrogen-ion concentration.',
+        ],
+      },
+      advanced: {
+        body: [
+          'Water self-ionises: K_w = [H⁺][OH⁻]; pK_w = 13.99 at 25 °C and 0.1 MPa (Bandura & Lvov 2006), so neutral pH is temperature-dependent. For a weak acid, K_a = [H⁺][A⁻]/[HA]; buffers resist pH change near pH = pK_a (Henderson–Hasselbalch).',
+          'Validity: strictly, pH is defined by hydrogen-ion activity, not concentration; the two differ in concentrated solutions. Measurement: glass-electrode pH meters calibrated with standard buffers, or indicator dyes.',
+        ],
+      },
+    },
+    equations: [
+      { expr: 'pH = −log₁₀ [H⁺]', name: 'pH', variables: [{ symbol: '[H⁺]', meaning: 'hydrogen-ion concentration (strictly activity)', unit: 'mol/L' }],
+        validity: 'Dilute aqueous solutions.' },
+      { expr: 'K_w = [H⁺][OH⁻]', name: 'Ionic product of water', variables: [{ symbol: 'K_w', meaning: 'ion product of water (temperature-dependent)', unit: 'mol² L⁻²' }] },
+      { expr: 'pH = pK_a + log₁₀([A⁻]/[HA])', name: 'Henderson–Hasselbalch', variables: [
+        { symbol: 'pK_a', meaning: '−log₁₀ of the acid dissociation constant', unit: '1' },
+        { symbol: '[A⁻], [HA]', meaning: 'concentrations of conjugate base and acid', unit: 'mol/L' }], validity: 'Buffers with comparable [A⁻] and [HA].' },
+    ],
+    misconceptions: [
+      { claim: 'pH 7 is always neutral.', correction: 'Neutral means [H⁺] = [OH⁻]; since K_w changes with temperature, neutral pH does too.' },
+      { claim: 'Strong acid means concentrated acid.', correction: '“Strong” refers to how completely it ionises; a strong acid can be very dilute.' },
+    ],
+    prerequisites: ['le-chatelier-principle'],
+    related: ['chemical-bonding'],
+    simulations: [],
+    views: [{ label: 'Reactions', route: '#/atomic/reactions' }, { label: 'Oceans, ice and biomes', route: '#/meteorology/oceans' }],
+    terms: ['ph', 'buffer'],
+    sources: ['noaa-pmel-ph', 'bandura-lvov-2006'],
+    keywords: ['acidity', 'alkaline', 'neutralisation', 'buffer', 'ocean acidification', 'indicator'],
+  },
+];

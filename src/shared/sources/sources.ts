@@ -12,6 +12,8 @@
  * tests/science/sources.test.ts checks that every dataset manifest and every record citation maps to
  * an entry here.
  */
+import { KNOWLEDGE_SOURCES } from '@/shared/knowledge/sources';
+
 export type SourceKind = 'journal-article' | 'book' | 'database' | 'standard' | 'software' | 'report';
 
 export interface Source {
@@ -1923,6 +1925,9 @@ export const SOURCES: Source[] = [
   {"id": "amdahl-1967", "kind": "journal-article", "citation": "Amdahl, G. M. (1967). Validity of the single processor approach to achieving large scale computing capabilities. In Proceedings of the April 18-20, 1967, Spring Joint Computer Conference (AFIPS '67 Spring), pp. 483–485. https://doi.org/10.1145/1465482.1465560", "title": "Validity of the single processor approach to achieving large scale computing capabilities", "authors": "Gene M. Amdahl", "year": 1967, "institution": "AFIPS Spring Joint Computer Conference", "url": "https://doi.org/10.1145/1465482.1465560", "doi": "10.1145/1465482.1465560", "license": "Citation only (not fetched, no text used)", "authorBio": null, "usedFor": ["Amdahl's law citation"], "datasets": ["production"]},
   {"id": "moore-1965", "kind": "journal-article", "citation": "Moore, G. E. (1965). Cramming more components onto integrated circuits. Electronics, 38(8), 114–117.", "title": "Cramming more components onto integrated circuits", "authors": "Gordon E. Moore", "year": 1965, "institution": "Electronics magazine", "url": "https://doi.org/10.1109/N-SSC.2006.4785860", "doi": "10.1109/N-SSC.2006.4785860", "license": "Citation only (not fetched, no text used); DOI is the 2006 IEEE SSCS Newsletter reprint", "authorBio": null, "usedFor": ["Moore's law citation"], "datasets": ["production"]},
 ];
+
+// Expansion hook (T-INT): knowledge-layer sources (manifest D3), merged before the lookup map is built.
+SOURCES.push(...KNOWLEDGE_SOURCES);
 
 const BY_ID = new Map(SOURCES.map((s) => [s.id, s]));
 export const getSource = (id: string) => BY_ID.get(id);

@@ -19,7 +19,7 @@ import curated from '@datasets/curated/curated-reference.json';
 import compactData from '@datasets/astronomical/compact-objects.json';
 import nebulaData from '@datasets/astronomical/nebulae.json';
 
-export type EntityKind = 'element' | 'molecule' | 'reaction' | 'material' | 'body' | 'wave' | 'process' | 'context' | 'structure' | 'instrument' | 'spectrum' | 'field' | 'star' | 'stellar-class' | 'compact-object' | 'galaxy' | 'nebula';
+export type EntityKind = 'element' | 'molecule' | 'reaction' | 'material' | 'body' | 'wave' | 'process' | 'context' | 'structure' | 'instrument' | 'spectrum' | 'field' | 'star' | 'stellar-class' | 'compact-object' | 'galaxy' | 'nebula' | 'concept' | 'simulation';
 
 export interface Entity {
   id: string; // "kind:local-id"

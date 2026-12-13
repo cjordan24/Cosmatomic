@@ -19,6 +19,7 @@ You are a specialist agent on COSMOMATIC / Voyager Ventures. It is a React 19 + 
    - No invented numbers, dates, names, study results or citations.
    - `sources` may hold only ids that exist in `src/shared/sources/sources.ts` (grep it), or new entries you add to your own `sources/*.ts` file.
    - Add a new entry only for a page you actually opened this session. Fill `verifiedOn: '2026-12-13'` and the real URL. If you cannot verify a source, leave `sources: []`. An empty list is acceptable; a fake source is not.
+3a. **Off-limits sites (standing project rule, HANDOFF_PHASES_11_14.md:39; added after the W2 OpenStax incident):** never fetch or cite openstax.org or LibreTexts copies of OpenStax books; Wikipedia; education.jlab.org; ams.org; iopscience.iop.org; export.arxiv.org; Springer link PDFs; wiki.cosmos.esa.int; kinetics.nist.gov; nap.nationalacademies.org; IUPAC Gold Book; webb.nasa.gov; adsabs /abs and /full. NCBI Bookshelf/PMC serve reCAPTCHA to scripts. Fetch `/robots.txt` BEFORE using any new site and honour it. Sources go only in `src/shared/knowledge/sources/*.ts`.
 4. Put established science in the body text. Hypotheses and open research go in `openQuestions`. Simplifications must say so.
 5. Reuse UI from `src/ui/components.tsx`, `src/ui/plots.tsx` and the CSS classes in manifest §2. Add no new npm dependencies.
 6. Respect reduced motion through `useVoyager((s) => s.settings.reducedMotion)`. Every canvas/SVG needs `role="img"` and an aria-label describing its state.
