@@ -1108,3 +1108,11 @@ Requested by the user: "apply the same scaling that we use for the cosmic scale 
 
 ### Phase 29, stage 10 — real shapes
 Organ sprites rendered from BodyParts3D (`scripts/ingestion/body-sprites.ts`), drawing kit and ~90 cell/tissue/organ glyphs in `src/modes/biologic/zoom/`, human organs placed at true model positions, aspect and label corrections in `curated-life.ts`. Regression: tsc clean, vitest 1,252, Playwright 23 passed.
+
+## Phase 30: atoms and molecules to the everyday object (`#/atomic/scale`), 2026-12-13
+Requested: the cosmic-scale zoom technique applied to every element and major molecule, out to the real-world object each is best known for. User decisions: "most common object" = dominant end use (USGS etc.); about 30 core molecules; object sizes via a second research wave, then build with gaps; arXiv preprint radii excluded.
+- Research (`research/phase30/`, rules in `RULES.md`, `RULES-SIZES.md`): wave 1 = 8 agents (elements 1–20, 21–40, 41–60, 61–80, 81–98, 99–118, molecules, radii); wave 2 = 5 agents for object sizes from standards. Blocked hosts (usmint, nrc, fhwa, IAEA NDS, RSC) were not bypassed; a subagent's request for `dangerouslyDisableSandbox` was not granted.
+- `scripts/ingestion/curated-scale.ts` → `datasets/atomic/scale-chain.json` (145 items, 395 facts), manifest, 109 sources appended as a Phase 30 block in `sources.ts`.
+- View `src/modes/atomic/scale/` (`ScaleView.tsx`, `scaleChain.ts`), route `#/atomic/scale`, menu entry Matter → Atom to object.
+- Tests: `tests/science/scaleChain.test.ts` (6; drawn size = quoted size, no mass/volume/count drawn), `tests/e2e/phase30.spec.ts` (155–157, screenshots in `screenshots/phase-30/`).
+- Gate: tsc clean; vitest 1,258 passed; data:validate 0 failures; build ok; Playwright phase10/12/27/28/29/30 = 27 passed.

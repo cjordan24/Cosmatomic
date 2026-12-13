@@ -1,0 +1,175 @@
+{
+ "sources": [
+  {
+   "id": "nist-ps-20-20",
+   "kind": "report",
+   "citation": "National Institute of Standards and Technology. (2020). Voluntary Product Standard PS 20-20: American Softwood Lumber Standard. U.S. Department of Commerce.",
+   "title": "Voluntary Product Standard PS 20-20 American Softwood Lumber Standard",
+   "authors": "NIST / American Lumber Standard Committee",
+   "year": 2020,
+   "institution": "NIST",
+   "url": "https://www.nist.gov/system/files/documents/2019/12/11/PS%2020-20%20final%20WERB%20approved.pdf",
+   "license": "U.S. Government work, public domain",
+   "authorBio": null,
+   "usedFor": [
+    "Z33 object size"
+   ]
+  },
+  {
+   "id": "nbs-handbook-100-copper-wire",
+   "kind": "report",
+   "citation": "National Bureau of Standards. (1966). Copper Wire Tables, NBS Handbook 100. U.S. Department of Commerce.",
+   "title": "Copper Wire Tables (Handbook 100)",
+   "authors": "National Bureau of Standards",
+   "year": 1966,
+   "institution": "National Bureau of Standards",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/hb/nbshandbook100.pdf",
+   "license": "U.S. Government work, public domain",
+   "authorBio": null,
+   "usedFor": [
+    "Z29 object size"
+   ]
+  },
+  {
+   "id": "nbs-bss-7-organic-coatings",
+   "kind": "report",
+   "citation": "Roberts, A. G. (1968). Organic Coatings: Properties, Selection, and Use. NBS Building Science Series 7. National Bureau of Standards.",
+   "title": "Organic Coatings: Properties, Selection, and Use",
+   "authors": "Aaron Gene Roberts",
+   "year": 1968,
+   "institution": "National Bureau of Standards",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience7.pdf",
+   "license": "U.S. Government work, public domain",
+   "authorBio": null,
+   "usedFor": [
+    "Z22 object size"
+   ]
+  },
+  {
+   "id": "nist-jres-98-2-1993",
+   "kind": "report",
+   "citation": "National Institute of Standards and Technology. (1993). Journal of Research of the National Institute of Standards and Technology, Volume 98, Number 2, March-April 1993.",
+   "title": "Journal of Research of NIST, Vol. 98, No. 2",
+   "authors": "NIST",
+   "year": 1993,
+   "institution": "NIST",
+   "url": "https://nvlpubs.nist.gov/nistpubs/jres/098/2/V98-2.pdf",
+   "license": "U.S. Government work, public domain",
+   "authorBio": null,
+   "usedFor": [
+    "Z32 object size"
+   ]
+  },
+  {
+   "id": "nasa-zaretsky-hpt-blade-2012",
+   "kind": "report",
+   "citation": "Zaretsky, E. V., Litt, J. S., Hendricks, R. C., & Soditus, S. M. (2012). Determination of Turbine Blade Life from Engine Field Data. NASA Glenn Research Center (NTRS 20120007098).",
+   "title": "Determination of Turbine Blade Life from Engine Field Data",
+   "authors": "Zaretsky, Litt, Hendricks, Soditus",
+   "year": 2012,
+   "institution": "NASA Glenn Research Center",
+   "url": "https://ntrs.nasa.gov/api/citations/20120007098/downloads/20120007098.pdf",
+   "license": "NASA technical report on NTRS; one coauthor from United Airlines, check reuse terms",
+   "authorBio": null,
+   "usedFor": [
+    "Z27 object size"
+   ]
+  }
+ ],
+ "entries": [],
+ "facts": [
+  {
+   "id": "z22-object-thickness",
+   "item": "Z22",
+   "level": "object",
+   "structure": "exterior wood house paint film (titanium dioxide pigmented paint)",
+   "parent": null,
+   "quantity": "thickness",
+   "value": null,
+   "range": [
+    4,
+    5
+   ],
+   "unit": "mil",
+   "uncertainty": null,
+   "quote": "For commonly used paints on exterior wood surfaces, the optimum total dry film thickness is 4 to 5 mils (0.004 to 0.005 inch).",
+   "where": "Chapter on application of coatings (wood surfaces), p. not numbered in OCR",
+   "source": "nbs-bss-7-organic-coatings",
+   "basis": "best-sourced-use",
+   "specimen": null,
+   "note": "Recommended total dry film thickness of a paint system (one primer, two finish coats), not a measured film on a wall. Same embodied use (paint)."
+  },
+  {
+   "id": "z27-object-length",
+   "item": "Z27",
+   "level": "object",
+   "structure": "high-pressure turbine blade of an aircraft gas turbine engine",
+   "parent": null,
+   "quantity": "length",
+   "value": 118,
+   "range": null,
+   "unit": "mm",
+   "uncertainty": null,
+   "quote": "The height from the blade root to the blade tip is approximately 118 mm (4.65 in.).",
+   "where": "Section B. HPT T-1 Blades",
+   "source": "nasa-zaretsky-hpt-blade-2012",
+   "basis": "dominant-end-use",
+   "specimen": null,
+   "note": "Blade is stated to be single-crystal nickel-based alloy (a superalloy); cobalt content not stated in this source. Embodies the superalloy/aircraft gas turbine use."
+  },
+  {
+   "id": "z29-object-diameter",
+   "item": "Z29",
+   "level": "object",
+   "structure": "12 AWG solid copper electrical wire",
+   "parent": null,
+   "quantity": "diameter",
+   "value": 80.8,
+   "range": null,
+   "unit": "mil",
+   "uncertainty": null,
+   "quote": "12 80.8 6530 .005 13 1.59 629 19.8 50.6 .0804 12.4",
+   "where": "Copper wire tables, standard annealed copper wire (Gage 12 row, column Diameter in mils), PDF p. 22",
+   "source": "nbs-handbook-100-copper-wire",
+   "basis": "dominant-end-use",
+   "specimen": null,
+   "note": "Bare conductor diameter; 80.8 mil is the table value in mils (the same table lists 2.05 mm in its metric section). Wire is a copper end-use product; building wire is within the quoted building-construction use."
+  },
+  {
+   "id": "z32-object-diameter",
+   "item": "Z32",
+   "level": "object",
+   "structure": "telecommunication optical fibre (cladding)",
+   "parent": null,
+   "quantity": "diameter",
+   "value": 125,
+   "range": null,
+   "unit": "µm",
+   "uncertainty": null,
+   "quote": "nominal cladding diameter is 125",
+   "where": "News item on standards for fiber geometry (J. Baines and K. Raine, NPL), NIST J. Res. 98(2), 1993",
+   "source": "nist-jres-98-2-1993",
+   "basis": "dominant-end-use",
+   "specimen": null,
+   "note": "Unit is printed as micrometres (OCR of the scan reads 'jim'); quote truncated at the number for that reason. Nominal value for standard glass optical fibre."
+  },
+  {
+   "id": "z33-object-thickness",
+   "item": "Z33",
+   "level": "object",
+   "structure": "nominal 2 by 4 softwood lumber (dressed size)",
+   "parent": null,
+   "quantity": "thickness",
+   "value": 38.1,
+   "range": null,
+   "unit": "mm",
+   "uncertainty": null,
+   "quote": "a dry 2 by 4 is surfaced to 38.1 mm by 88.9 mm (1 1/2 by 3 1/2 inches)",
+   "where": "Section 2.16 Nominal size",
+   "source": "nist-ps-20-20",
+   "basis": "best-sourced-use",
+   "specimen": null,
+   "note": "Width is 88.9 mm. Standard describes untreated dimension lumber; wood preservative (CCA) treatment is applied to such lumber, treatment does not change the standard dressed size as stated here. Same embodied use (wood preservation) is inferred from lumber, flagged here."
+  }
+ ]
+}
