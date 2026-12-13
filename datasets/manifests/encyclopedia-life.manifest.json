@@ -1,0 +1,67 @@
+{
+  "dataset": "encyclopedia-life",
+  "version": "1.0.0",
+  "records": 15,
+  "sources": [
+    {
+      "institution": "see Source index",
+      "url": "#/sources/seer-training",
+      "license": "see Source index",
+      "notes": "seer-training"
+    },
+    {
+      "institution": "McGovern Medical School, The University of Texas Health Science Center at Houston",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6505484/",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0) ('This is an Open Access article distributed under the terms of the Creative Commons Attribution License')",
+      "notes": "blackburn-miller-2019-xenopus-kidney"
+    },
+    {
+      "institution": "Genetics Society of America / WormBook (co-published)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492366/",
+      "license": "Creative Commons Attribution Unported License (http://creativecommons.org/licenses/by/3.0/)",
+      "notes": "corsi-2015-celegans-primer"
+    },
+    {
+      "institution": "Genetics Society of America / Oxford University Press",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11457947/",
+      "license": "Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "jurgens-2024-drosophila-anatomical-atlas"
+    },
+    {
+      "institution": "Genetics Society of America",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6216580/",
+      "license": "Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/)",
+      "notes": "miguel-aliaga-2018-drosophila-digestive"
+    },
+    {
+      "institution": "Frontiers Media",
+      "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2019.01637/full",
+      "license": "Creative Commons Attribution License (CC BY)",
+      "notes": "hanke-kelber-2020-octopus-eye"
+    },
+    {
+      "institution": "National Human Genome Research Institute (NIH)",
+      "url": "https://www.genome.gov/10005834/background-on-mouse-as-a-model-organism",
+      "license": "Public domain (NHGRI copyright policy: \"Text, graphics, videos, illustrations and other information on National Human Genome Research Institute (NHGRI) websites are in the public domain, unless otherwise indicated.\")",
+      "notes": "nhgri-mouse-model-organism"
+    },
+    {
+      "institution": "National Human Genome Research Institute (NIH)",
+      "url": "https://www.genome.gov/11510730/2004-release-chicken-genome-assembled",
+      "license": "Public domain (NHGRI copyright policy: \"Text, graphics, videos, illustrations and other information on National Human Genome Research Institute (NHGRI) websites are in the public domain, unless otherwise indicated.\")",
+      "notes": "nhgri-chicken-genome-assembled-2004"
+    },
+    {
+      "institution": "National Institute of General Medical Sciences (NIH)",
+      "url": "https://www.nigms.nih.gov/biobeat/2017/12/zebrafish-scrapbook",
+      "license": "NIGMS disclaimer: \"Most of the information on this website is not copyrighted so you are free to use it with proper attribution.\" (U.S. Government work)",
+      "notes": "nigms-biobeat-zebrafish-scrapbook-2017"
+    }
+  ],
+  "adapter": "scripts/ingestion/curated-life.ts",
+  "warnings": [],
+  "output": "datasets/encyclopedia/life.json",
+  "retrievedAt": "2026-12-13T19:45:04.053Z",
+  "bytes": 34179,
+  "sha256": "3d26ea2f952b1c663284e77ce931e7137cbc6456b6bec458a290b58b336bef85"
+}

@@ -17,7 +17,7 @@ merge of those four files later (both sides are append-only blocks).
 ## Verification block (run before trusting anything below)
 ```sh
 cd "/Users/astro-man/Desktop/voyager ventures/Cosmatomic" && export PATH=~/.local/bin:$PATH
-git log --oneline -1                     # expect 85829eb Phase 28 … (or later)
+git log --oneline -1                     # expect 817c369 Handoff … (or later)
 npx tsc -b                               # expect no output
 npx vitest run --maxWorkers=4            # expect 96 files, 1234 tests passed
 npm run data:validate                    # expect all OK
@@ -51,6 +51,7 @@ committed and pushed as `85829eb` and deployed to production.
 | 9. Full regression | **Done** — VERIFIED | `tsc -b` clean; vitest 96 files / 1,234 tests; `data:validate` OK; build OK; Playwright phase10 + phase27 + phase28 = 14 passed. Unrelated screenshot churn restored with `git checkout` |
 | 10. Commit / push | **Done** — VERIFIED | commit `85829eb` pushed to `origin/main` (`b05166d..85829eb`) |
 | 11. Deploy | **Done** — VERIFIED | `vercel deploy --prod` 2026-12-13; live bundle contains the Phase 28 map (tour text found in `UniverseMapView-*.js` on voyager-ventures.vercel.app) |
+| 12. Post-deploy re-check | **Done** — VERIFIED (2026-12-13, at `817c369`) | Verification block re-run: tsc clean, vitest 96/1,234, data OK, 208 facts / 22 entries; fresh build + Playwright phase28 148–150 pass (3/3). Live bundle on voyager-ventures.vercel.app contains heliopause / Laniakea / MoM-z14. All 9 screenshots reviewed; re-run changed 148a/148g by a few bytes only (visually identical) → restored with `git checkout`. Findings below, none blocking |
 
 ## What the map now draws (by scale, log₁₀ R in metres)
 - 12–15: Voyager trajectories + 4 boundary markers (termination shock, heliopause; NASA dates evaluated on JPL Horizons
@@ -75,10 +76,21 @@ committed and pushed as `85829eb` and deployed to production.
 - 5 JPL quotes were verified against cached copies (jpl.nasa.gov began returning empty 202 responses).
 - `universe-map-deep.ts` resolver tag (SIMBAD vs NED) is inferred from the Sesame XML; double-check if positions look off.
 
+## Post-deploy review findings (VERIFIED by viewing `screenshots/phase-28/*.png`, 2026-12-13) — polish backlog, not started
+1. **Scale panel "light-travel time across it" at cosmological zoom** (148g): shows 5.94 × 10¹⁰ years for a
+   59.4 Gly radius, which is longer than the age of the Universe. Stage 7 fixed this for *objects* ("comoving distance ÷ c")
+   but not for the scale panel. Suggest the same relabel once view radius passes ~1 Gpc.
+2. **MoM-z14 label unreadable** (148g): the tour's final focus object sits on the quasar cloud; its label and
+   "Sun — you are here" are drowned by DR16Q points. Consider a label backdrop/halo or drawing labels above points.
+3. **Label collisions**: 148c (Perseus arm / Cygnus X / Sun / Galactic Centre stacked at centre), 148d (Omega Centauri
+   over the Perseus arm label), 148f (Perseus Cluster over Fornax Cluster). 148a: "Voyager 1 crosses the heliopause"
+   is cut off by the info panel.
+4. **Phone** (150): the selected "Norma Cluster" label runs off the right edge, and a second "Norma Cluster (Abell 3627)"
+   chip floats just above the scale panel (probably the selection tooltip). Check whether that's intended.
+5. Carried over from Known gaps: GHZ2 / MACS0647-JD positions, Great Attractor centroid, arm widths, resolver-tag check.
+
 ## How to resume
-1. `git status` — confirm the files above are present and uncommitted.
-2. `npx tsc -b && npx vitest run --maxWorkers=4 && npm run data:validate`
-3. `npx playwright test --config tests/e2e/playwright.config.ts phase28` then look at `screenshots/phase-28/*.png`.
-   Restore unrelated screenshot churn with `git checkout -- screenshots/phase-07 screenshots/phase-08` (project habit).
-4. Also re-run phase10 test 93 (old map test; presets changed but names it uses still exist).
-5. Then docs (stage 8) and regression (stage 9). Update the table above as stages finish.
+Phase 28 is committed, pushed and deployed. To continue: run the Verification block, then pick items from the review
+findings above (ask the user which). After any map change: `npm run build` before Playwright (it serves `dist/`), view
+`screenshots/phase-28/*.png`, re-run phase10 test 93 (old map), and restore unrelated screenshot churn with
+`git checkout -- screenshots/` for phases you didn't touch. Update the stage table as stages finish.

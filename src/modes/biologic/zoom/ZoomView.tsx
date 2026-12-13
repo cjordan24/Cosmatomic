@@ -8,6 +8,7 @@
  * shapes are schematic: the main chain (body, kidney, cell, nucleus, DNA, water) is nested at the centre; the
  * mitochondrion and ribosome sit in the cytoplasm beside the nucleus, and choosing one moves the view there (c=). The log-scaled view radius is the universe map's technique (Gate 10.8).
  */
+import Gallery from './Gallery';
 import { useEffect, useRef, useState } from 'react';
 import { navigate, setQuery, useRoute } from '@/shared/router';
 import { Panel, ProvenanceBadge } from '@/ui/components';
@@ -16,6 +17,8 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { useVoyager } from '@/shared/store';
 import { formatLen, lifeSize, reportSpan } from '@/modes/biologic/atlas/lifeSizes';
 import { ORGANS } from '@/modes/biologic/body/BodyView';
+import AnimalZoom, { AnimalPicker } from './AnimalZoom';
+import { isAnimal } from './lifeZoom';
 
 interface Stop { id: string; label: string; w: number; h: number; size: number; pos: [number, number]; shape: 'rect' | 'ellipse'; color: string; quote: string; source: string; to: string }
 const skel = ORGANS.find((o) => o.id === 'skeleton')!.model.extentMm, mito = reportSpan(lifeSize('mitochondrion')!.reports[0]), ribo = reportSpan(lifeSize('ribosome')!.reports[0]);
@@ -34,7 +37,15 @@ export const STOPS: Stop[] = [
 export const Z_MAX = Math.log10(2.4), Z_MIN = Math.log10(4e-10);
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
 
+/** #/biologic/zoom: the classic human path (Phase 12) by default; ?animal=<id> opens the Phase 29 life zoom for that animal. */
 export default function ZoomView() {
+  const { query } = useRoute();
+  const animal = query.get('animal');
+  if (query.get('gallery')) return <Gallery />;
+  return isAnimal(animal) ? <AnimalZoom key={animal} animal={animal} /> : <ClassicZoom />;
+}
+
+function ClassicZoom() {
   const { query } = useRoute();
   const z = clamp(Number(query.get('z') ?? Z_MAX) || Z_MAX, Z_MIN, Z_MAX);
   const centre = STOPS.find((s) => s.id === query.get('c'))?.pos ?? [0, 0];
@@ -61,6 +72,7 @@ export default function ZoomView() {
   return (
     <>
       <Panel id="zoom-controls" className="left-panel" title="Zoom">
+        <AnimalPicker animal={null} />
         <label className="slider-row"><span style={{ minWidth: 70 }}>view width</span><input type="range" min={Z_MIN} max={Z_MAX} step={0.01} value={z} aria-label="Zoom (log view width)" onChange={(e) => { setPlaying(false); setQuery({ z: e.target.value }); }} /><span>{formatLen(W)}</span></label>
         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', margin: '6px 0' }}>
           <button className="chip" aria-pressed={playing} disabled={reduced} onClick={() => { setQuery({ c: null, ...(z <= Z_MIN + 0.01 ? { z: Z_MAX.toFixed(2) } : {}) }); setPlaying((p) => !p); }}>{playing ? '❚❚ Pause' : '▶ Zoom in'}</button>
