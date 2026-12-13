@@ -1,0 +1,1002 @@
+{
+  "dataset": "life-zoom",
+  "version": "1.0.0",
+  "records": 293,
+  "sources": [
+    {
+      "institution": "Weizmann Institute of Science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/",
+      "license": "Creative Commons Attribution License (as stated: \"This is an open access article distributed under the terms of the Creative Commons Attribution License\")",
+      "notes": "sender-2016-cell-number"
+    },
+    {
+      "institution": "University of Bologna",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23829164/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "bianconi-2013-cell-number"
+    },
+    {
+      "institution": "see Source index",
+      "url": "#/sources/seer-training",
+      "license": "see Source index",
+      "notes": "seer-training"
+    },
+    {
+      "institution": "Bexar County Medical Examiner's Office",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22182984/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "molina-dimaio-2012-organs"
+    },
+    {
+      "institution": "Bexar County Medical Examiner's Office",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26108038/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "molina-dimaio-2015-organs-women"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100689",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-blinkov-glezer-1968-brain"
+    },
+    {
+      "institution": "Karolinska Institutet",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28066322/",
+      "license": "Frontiers open-access article (CC BY per publisher); quoted here from the PubMed abstract",
+      "notes": "frostell-2016-spinal-cord"
+    },
+    {
+      "institution": "Tel Aviv University",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4238270/",
+      "license": "Creative Commons Attribution License (as stated: \"This is an open access article distributed under the Creative Commons Attribution License\")",
+      "notes": "bekerman-2014-eyeball"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109680",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-riordan-eva-eye"
+    },
+    {
+      "institution": "Bexar County Medical Examiner's Office",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22182983/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "molina-dimaio-2012-heart"
+    },
+    {
+      "institution": "Bexar County Medical Examiner's Office",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26153896/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "molina-dimaio-2015-heart-women"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=113203",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-vunjak-novakovic-2010-myocardium"
+    },
+    {
+      "institution": "Deutsches Herzzentrum München",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12063451/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "hager-2002-aorta"
+    },
+    {
+      "institution": "see Source index",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12016360/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "prince-stark-2002-thyroid-trachea"
+    },
+    {
+      "institution": "see Source index",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6609569/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "breatnach-1984-trachea"
+    },
+    {
+      "institution": "see Source index",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7103258/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "crapo-1982-lung-cells"
+    },
+    {
+      "institution": "University of Ulm",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14620885/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "kratzer-2003-liver"
+    },
+    {
+      "institution": "see Source index",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7165761/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "paradiso-1982-gallbladder"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=113105",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-ionescu-tirgoviste-2015-pancreas"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111121",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-helander-2014-stomach"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109067",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-kong-singh-2008-stomach"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111127",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-helander-2014-gut"
+    },
+    {
+      "institution": "National Cancer Institute (NIH)",
+      "url": "https://www.cancer.gov/types/colorectal/patient/colon-treatment-pdq",
+      "license": "U.S. Government work (public domain); NCI PDQ text may be reused",
+      "notes": "nci-pdq-colon-treatment-patient"
+    },
+    {
+      "institution": "The Catholic University of Korea",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16374571/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "lee-2006-thyroid"
+    },
+    {
+      "institution": "University of Göttingen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14512270/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "ochs-2004-alveoli"
+    },
+    {
+      "institution": "Monash University",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21604189/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "bertram-2011-nephron-number"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109970",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-rorsman-braun-2013-islet"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109961",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-howell-1995-islet-number"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=110098",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-fischl-dale-2000-cortex"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=103194",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-pakkenberg-1997-neocortex"
+    },
+    {
+      "institution": "Stanford University",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27481293/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "chen-2016-sarcomere"
+    },
+    {
+      "institution": "Monash University",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25568174/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "puelles-2015-podocytes"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111734",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-young-wheater-microvilli"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=104901",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-fletcher-theriot-2004-neuron"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109548",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-marguerat-bahler-2012-cell-size"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=113236",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-wisniewski-2014-hepatocyte"
+    },
+    {
+      "institution": "University of South Florida",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1638711/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "gerdes-1992-cardiomyocytes"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111216",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-wisniewski-2012-enterocyte"
+    },
+    {
+      "institution": "CREATIS, Université de Lyon",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24334189/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "notes": "dong-2014-osteocyte-lacunae"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111547",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-buenzli-sims-2015-osteocytes"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107668",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-livingston-1984-adipocyte"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=112292",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-crooks-kolb-1992-cones"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=112293",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-crooks-kolb-1992-rods"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106851",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-devireddy-2000-sperm"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100510",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-downey-1990-neutrophil"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100508",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-downey-1990-monocyte"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100507",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "notes": "bn-kuse-1985-lymphocyte"
+    },
+    {
+      "institution": "Mouse Phenome Database, The Jackson Laboratory",
+      "url": "https://phenome.jax.org/measures/25001",
+      "license": "MPD terms of use: \"MPD data contributors waive copyright and related rights, making their data freely available whereby MPD users may freely build upon, enhance and reuse those data for any purpose without restriction. Scholarly citation norms must be followed for content reuse.\"",
+      "notes": "mpd-ackert1-body-length"
+    },
+    {
+      "institution": "The Jackson Laboratory",
+      "url": "https://www.informatics.jax.org/mgihome/other/mouse_facts1.shtml",
+      "license": "MGI data and annotations are licensed under a Creative Commons Attribution 4.0 International License (CC-BY).",
+      "notes": "mgi-mouse-facts"
+    },
+    {
+      "institution": "Acta Veterinaria Scandinavica (BioMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2607276/",
+      "license": "Creative Commons Attribution License (CC BY 2.0)",
+      "notes": "lofgren-2008-cyp2c-mouse-organ-weights"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100731",
+      "license": "BioNumbers — numbers only",
+      "notes": "bionumbers-100731"
+    },
+    {
+      "institution": "Biomedicines (MDPI)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12730696/",
+      "license": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "von-stumberg-2025-mouse-intestine-length"
+    },
+    {
+      "institution": "Heliyon (Cell Press)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9801118/",
+      "license": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+      "notes": "han-2022-oct-myopia-models"
+    },
+    {
+      "institution": "PLoS ONE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5507541/",
+      "license": "Creative Commons Attribution License (CC BY 4.0)",
+      "notes": "horio-2017-galectin9-emphysema"
+    },
+    {
+      "institution": "Sensors (MDPI)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8620055/",
+      "license": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "nicolas-2021-mouse-glomeruli-3d"
+    },
+    {
+      "institution": "Physiological Reports (Wiley / American Physiological Society / The Physiological Society)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179408/",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "pham-2025-mouse-cardiomyocyte-morphometry"
+    },
+    {
+      "institution": "Histochemistry and Cell Biology (Springer)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2761764/",
+      "license": "No open licence stated (PMC: available for text mining; fair use) — category 4, numbers and one-sentence quote only",
+      "notes": "baratta-2009-mouse-liver-cells"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111420",
+      "license": "BioNumbers — numbers only",
+      "notes": "bionumbers-111420"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107560",
+      "license": "BioNumbers — numbers only",
+      "notes": "bionumbers-107560"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102237",
+      "license": "BioNumbers — numbers only",
+      "notes": "bionumbers-102237"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102927",
+      "license": "BioNumbers — numbers only (category 2, numbers only)",
+      "notes": "bionumbers-102927"
+    },
+    {
+      "institution": "Journal of Visualized Experiments (JoVE)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3230190/",
+      "license": "No open licence stated on the PMC record; numbers only (category 4)",
+      "notes": "singleman-holtzman-2011-heart-dissection"
+    },
+    {
+      "institution": "Aquatic Toxicology (Elsevier)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5764186/",
+      "license": "PMC author manuscript: \"This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.\" Numbers only (category 4)",
+      "notes": "wold-2017-zebrafish-cadmium"
+    },
+    {
+      "institution": "PLoS ONE (PLOS)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4669123/",
+      "license": "CC BY 4.0 (open-access article distributed under the terms of the Creative Commons Attribution License)",
+      "notes": "lyssimachou-2015-tbt-zebrafish"
+    },
+    {
+      "institution": "Genesis (Wiley)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4167907/",
+      "license": "PMC author manuscript: text mining / fair use only. Numbers only (category 4)",
+      "notes": "kroeger-wingert-2014-zebrafish-podocyte"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102573",
+      "license": "BioNumbers database entry; numbers only (no open text licence stated)",
+      "notes": "bionumbers-102573"
+    },
+    {
+      "institution": "Developmental Dynamics (Wiley)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4446259/",
+      "license": "PMC author manuscript: text mining / fair use only. Numbers only (category 4)",
+      "notes": "singleman-holtzman-2012-zebrafish-heart-maturation"
+    },
+    {
+      "institution": "Global Cardiology Science & Practice (QScience)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3963735/",
+      "license": "CC BY 3.0 (This is an open access article distributed under the terms of the Creative Commons Attribution license CC BY 3.0)",
+      "notes": "poon-brand-2013-zebrafish-cardiovascular"
+    },
+    {
+      "institution": "Brain Structure & Function (Springer)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8863403/",
+      "license": "PMC record: text mining / fair use only. Numbers only (category 4)",
+      "notes": "ullmann-2015-zebrafish-brain-tdi"
+    },
+    {
+      "institution": "BioMed Research International (Hindawi)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4909927/",
+      "license": "CC BY 4.0 (open access article distributed under the Creative Commons Attribution License)",
+      "notes": "cheng-2016-zebrafish-gi-ultrastructure"
+    },
+    {
+      "institution": "Frontiers in Physiology (Frontiers Media)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8442846/",
+      "license": "CC BY 4.0 (open-access article distributed under the terms of the Creative Commons Attribution License (CC BY))",
+      "notes": "meirelles-2021-zebrafish-gh-intestine"
+    },
+    {
+      "institution": "Advanced Science (Wiley)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13395187/",
+      "license": "CC BY 4.0 (This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License)",
+      "notes": "yang-2026-rbc-biotweezers"
+    },
+    {
+      "institution": "Biochemical and Biophysical Research Communications (Elsevier)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2581121/",
+      "license": "CC BY 3.0 (Open Access under CC BY 3.0 license)",
+      "notes": "brette-2008-zebrafish-ventricular-myocytes"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101661",
+      "license": "BioNumbers database entry; numbers only (no open text licence stated)",
+      "notes": "bionumbers-101661"
+    },
+    {
+      "institution": "Journal of Visualized Experiments (JoVE)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5565100/",
+      "license": "CC BY-NC-ND 3.0 (not CC BY; numbers only, category 4)",
+      "notes": "welch-2017-zebrafish-oocyte-maturation"
+    },
+    {
+      "institution": "UTP University of Science and Technology, Bydgoszcz, Poland",
+      "url": "https://www.scielo.br/j/rbca/a/p3c9hJfwPK7FHwK6H35P6my/?lang=en",
+      "license": "This is an open-access article distributed under the terms of the Creative Commons Attribution License",
+      "notes": "kokoszynski-2017-broiler-lines"
+    },
+    {
+      "institution": "University of Manchester; Royal Veterinary College",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103091/",
+      "license": "CC BY 4.0 (This is an open access article distributed under the terms of the Creative Commons Attribution License)",
+      "notes": "tickle-2014-broiler-ontogeny"
+    },
+    {
+      "institution": "Heinrich Heine University Düsseldorf; Friedrich-Loeffler-Institut",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7597813/",
+      "license": "CC BY-NC-ND 4.0 (numbers and short quotes only)",
+      "notes": "mehlhorn-2020-hen-brains"
+    },
+    {
+      "institution": "Freie Universität Berlin",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428391/",
+      "license": "CC BY 4.0 (This is an open access article distributed under the terms of the Creative Commons Attribution License)",
+      "notes": "harash-2019-chicken-heart"
+    },
+    {
+      "institution": "Sichuan University",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6445143/",
+      "license": "CC BY 4.0 (Open Access This article is licensed under a Creative Commons Attribution 4.0 International License)",
+      "notes": "zhu-2019-chicken-granulosa"
+    },
+    {
+      "institution": "Jilin Agricultural University",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8517930/",
+      "license": "CC BY-NC-ND 4.0 (numbers and short quotes only)",
+      "notes": "sun-2021-hen-lats2"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102925",
+      "license": "BioNumbers: numbers only",
+      "notes": "bionumbers-102925"
+    },
+    {
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105108",
+      "license": "BioNumbers: numbers only",
+      "notes": "bionumbers-105108"
+    },
+    {
+      "institution": "Xenbase (Cincinnati Children's Hospital Medical Center / University of Calgary)",
+      "url": "https://www.xenbase.org/xenbase/static-xenbase/xenopusIntro.jsp",
+      "license": "No open licence: 'The copyright of all Xenbase content ... belongs to Xenbase or with the individuals who submitted the data or the publisher and/or authors of the work.' 'Data are to be used only for purposes of research and education.' Numbers only (category 4).",
+      "notes": "xenbase-intro-xenopus"
+    },
+    {
+      "institution": "Frontiers in Veterinary Science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13714919/",
+      "license": "CC BY (Creative Commons Attribution License, as stated on the article)",
+      "notes": "ujhegyi-2026-frog-sex-imaging"
+    },
+    {
+      "institution": "University of Salzburg",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7383921/",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "notes": "lametschwandtner-2020-xenopus-kidney"
+    },
+    {
+      "institution": "University of Salzburg",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6718010/",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "notes": "lametschwandtner-2018-xenopus-brain"
+    },
+    {
+      "institution": "Kawasaki Medical School",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570341/",
+      "license": "CC BY 4.0 ('This is an open access article under the CC BY license')",
+      "notes": "hashimoto-2026-xenopus-shunt"
+    },
+    {
+      "institution": "PeerJ",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6228586/",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0) (Creative Commons Attribution License, as stated)",
+      "notes": "salla-2018-chytrid-heart"
+    },
+    {
+      "institution": "Journal of Experimental Biology (Company of Biologists)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21900475/",
+      "license": "Not open access; numbers only with short quote (category 4), quoted from the PubMed abstract",
+      "notes": "hedrick-2011-anuran-lung-volume"
+    },
+    {
+      "institution": "Harvard Medical School, Department of Systems Biology",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101663",
+      "license": "No open licence stated; numbers only (category 2, BioNumbers numbers-only rule)",
+      "notes": "bionumbers-101663"
+    },
+    {
+      "institution": "McGovern Medical School, The University of Texas Health Science Center at Houston",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6505484/",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0) ('This is an Open Access article distributed under the terms of the Creative Commons Attribution License')",
+      "notes": "blackburn-miller-2019-xenopus-kidney"
+    },
+    {
+      "institution": "Harvard Medical School, Department of Systems Biology",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100501",
+      "license": "No open licence stated; numbers only (category 2, BioNumbers numbers-only rule)",
+      "notes": "bionumbers-100501"
+    },
+    {
+      "institution": "Harvard Medical School, Department of Systems Biology",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100302",
+      "license": "No open licence stated; numbers only (category 2, BioNumbers numbers-only rule)",
+      "notes": "bionumbers-100302"
+    },
+    {
+      "institution": "Harvard Medical School, Department of Systems Biology",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102924",
+      "license": "No open licence stated; numbers only (category 2, BioNumbers numbers-only rule)",
+      "notes": "bionumbers-102924"
+    },
+    {
+      "institution": "Experimental Cell Research (Elsevier)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3371423/",
+      "license": "Not open access; numbers only with short quote (category 4), quoted from the PubMed abstract",
+      "notes": "uno-abe-1988-sperm-flagellum"
+    },
+    {
+      "institution": "Universidad Complutense de Madrid",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7698606/",
+      "license": "CC BY 4.0 (\"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\")",
+      "notes": "ruiz-fernandez-2020-anuran-sex-mri-ultrasound"
+    },
+    {
+      "institution": "Ludwig-Maximilians-Universität München",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9653714/",
+      "license": "CC BY 4.0 (\"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\")",
+      "notes": "boswald-2022-xenopus-morphometrics"
+    },
+    {
+      "institution": "Royal Belgian Institute of Natural Sciences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10664028/",
+      "license": "CC BY 4.0 (\"This is an open access article distributed under the terms of the Creative Commons Attribution License (CC BY 4.0)\")",
+      "notes": "pauwels-2023-xenopus-belgium"
+    },
+    {
+      "institution": "BASF SE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5044961/",
+      "license": "CC BY 4.0 (\"Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 International License\")",
+      "notes": "kaufmann-dohmen-2016-amphibian-skin"
+    },
+    {
+      "institution": "Max Planck Institute for Biophysical Chemistry",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6385482/",
+      "license": "CC BY 3.0 (\"This article is licensed under a Creative Commons Attribution 3.0 Unported Licence\")",
+      "notes": "bucevicius-2019-rhodamine-hoechst"
+    },
+    {
+      "institution": "University of Turku",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4393193/",
+      "license": "CC BY 4.0 (\"This is an open access article under the terms of the Creative Commons Attribution License\")",
+      "notes": "gotting-nikinmaa-2015-rbc-globins"
+    },
+    {
+      "institution": "Yamaguchi University",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9159806/",
+      "license": "CC BY 4.0 (\"This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY)\")",
+      "notes": "niide-2022-frog-erythrocyte-nuclear-size"
+    },
+    {
+      "institution": "Université de La Réunion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12771552/",
+      "license": "CC BY 4.0 (\"This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License\")",
+      "notes": "morello-2026-zebrafish-rbc-glycation"
+    },
+    {
+      "institution": "University of Notre Dame",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4459603/",
+      "license": "CC BY-NC-ND 3.0 (not CC BY; numbers and one-sentence quote only, category 4)",
+      "notes": "mccampbell-2014-zebrafish-adult-kidney"
+    },
+    {
+      "institution": "University of Bern",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7001924/",
+      "license": "CC BY 4.0 (\"This is an open access article distributed under the terms of the Creative Commons Attribution License\")",
+      "notes": "messerli-2020-zebrafish-gill-training"
+    },
+    {
+      "institution": "Dalhousie University",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18302241/",
+      "license": "Not open access; numbers only with short quote (category 4), quoted from the PubMed abstract",
+      "notes": "robertson-2008-zebrafish-swimbladder"
+    },
+    {
+      "institution": "Jeju National University",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12565283/",
+      "license": "CC BY 4.0 (\"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\")",
+      "notes": "liyanage-2025-zebrafish-colitis-synbiotic"
+    },
+    {
+      "institution": "Anglia Ruskin University; University of California, Irvine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7980049/",
+      "license": "CC BY-NC-ND 4.0 (not CC BY; numbers and one-sentence quote only, category 4)",
+      "notes": "wang-2021-zebrafish-lens-aquaporins"
+    },
+    {
+      "institution": "National Taiwan University",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13245913/",
+      "license": "CC BY 4.0 (\"This is an Open Access article distributed under the terms of the Creative Commons Attribution License\")",
+      "notes": "liu-2026-zebrafish-oxytocin-neurons"
+    },
+    {
+      "institution": "(as listed on the article)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12765340/",
+      "license": "CC BY-NC-ND 4.0 (not CC BY; numbers and one-sentence quote only, category 4)",
+      "notes": "xiang-2026-zebrafish-tio2-nanoplastic-testis"
+    },
+    {
+      "institution": "Genetics Society of America / WormBook (co-published)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492366/",
+      "license": "Creative Commons Attribution Unported License (http://creativecommons.org/licenses/by/3.0/)",
+      "notes": "corsi-2015-celegans-primer"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100579",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-100579"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/introduction/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-intro-altun-hall-2009"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100581",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-100581"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/nervous/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-nervous-2011"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/pharynx/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-pharynx-2024"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/intestine/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-intestine-2009"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/excretory/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-excretory-2009"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/musclesomatic/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-somatic-muscle-2009"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/muscleintro/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-muscle-intro-2009"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/coelomocyte/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-coelomocyte-2009"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/somatic%20gonad/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-somatic-gonad-2009"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101423",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-101423"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100750",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-100750"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102571",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-102571"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102570",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-102570"
+    },
+    {
+      "institution": "FlyWire Consortium / Princeton University",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446842/",
+      "license": "Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "dorkenwald-2024-flywire-whole-brain"
+    },
+    {
+      "institution": "Genetics Society of America / Oxford University Press",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11457947/",
+      "license": "Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "jurgens-2024-drosophila-anatomical-atlas"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106139",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-106139"
+    },
+    {
+      "institution": "Genetics Society of America",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6216580/",
+      "license": "Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/)",
+      "notes": "miguel-aliaga-2018-drosophila-digestive"
+    },
+    {
+      "institution": "Genetics Society of America",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7017010/",
+      "license": "Copyright © 2020 by the Genetics Society of America (no open licence shown on PMC page; numbers with short quote only)",
+      "notes": "cohen-2020-drosophila-excretory"
+    },
+    {
+      "institution": "MDPI",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5715677/",
+      "license": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "rotstein-paululat-2016-drosophila-heart"
+    },
+    {
+      "institution": "The Royal Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6597753/",
+      "license": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/4.0/)",
+      "notes": "chaturvedi-2019-drosophila-muscle-microct"
+    },
+    {
+      "institution": "The Royal Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12343135/",
+      "license": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/4.0/)",
+      "notes": "gorog-2025-drosophila-flight-muscle-sarcomeres"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106984",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-106984"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111360",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-111360"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109193",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-109193"
+    },
+    {
+      "institution": "BioNumbers, Harvard Medical School",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101426",
+      "license": "BioNumbers database record (numbers only; no open licence stated for reuse of text)",
+      "notes": "bionumbers-101426"
+    },
+    {
+      "institution": "Frontiers Media",
+      "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2019.01637/full",
+      "license": "Creative Commons Attribution License (CC BY)",
+      "notes": "hanke-kelber-2020-octopus-eye"
+    },
+    {
+      "institution": "Frontiers Media",
+      "url": "https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2021.787139/full",
+      "license": "Creative Commons Attribution License (CC BY)",
+      "notes": "ponte-2022-cephalopod-behavior"
+    },
+    {
+      "institution": "Frontiers Media",
+      "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.00220/full",
+      "license": "Creative Commons Attribution License (CC BY)",
+      "notes": "maselli-2018-octopus-neuron-culture"
+    },
+    {
+      "institution": "eLife Sciences Publications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10325715/",
+      "license": "Creative Commons Attribution License (CC BY 4.0)",
+      "notes": "bidel-2023-octopus-vertical-lobe-connectomics"
+    },
+    {
+      "institution": "Frontiers Media",
+      "url": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2022.814746/full",
+      "license": "Creative Commons Attribution License (CC BY)",
+      "notes": "imperadore-2022-octopus-arm-regeneration"
+    },
+    {
+      "institution": "Frontiers Media",
+      "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2022.928013/full",
+      "license": "Creative Commons Attribution License (CC BY)",
+      "notes": "andrews-2022-octopus-digestive-physiology"
+    },
+    {
+      "institution": "The Royal Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3869157/",
+      "license": "Creative Commons Attribution License (http://creativecommons.org/licenses/by/3.0/)",
+      "notes": "tramacere-2014-octopus-sucker-structure"
+    },
+    {
+      "institution": "BioMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4812652/",
+      "license": "Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/)",
+      "notes": "shaw-2016-octopus-arm-wound-closure"
+    },
+    {
+      "institution": "Springer",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6478645/",
+      "license": "Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/)",
+      "notes": "zullo-2019-octopus-arm-motor-control"
+    },
+    {
+      "institution": "National Academy of Sciences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11621519/",
+      "license": "Creative Commons Attribution-NonCommercial-NoDerivatives License 4.0 (CC BY-NC-ND) (treated as category 4: numbers with short quote only)",
+      "notes": "sonner-onthank-2024-octopus-color-change-cost"
+    },
+    {
+      "institution": "Elsevier",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24296436/",
+      "license": "Copyright © 2013 Elsevier Ltd. All rights reserved. (category 4: numbers with short quote from the PubMed abstract only)",
+      "notes": "castellanos-martinez-2014-octopus-hemocytes"
+    },
+    {
+      "institution": "Public Library of Science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11753710/",
+      "license": "Creative Commons Attribution License (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "kim-2025-octopus-sperm-structure"
+    },
+    {
+      "institution": "eLife Sciences Publications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5584993/",
+      "license": "Creative Commons Attribution License (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "juusola-2017-drosophila-microsaccadic-sampling"
+    },
+    {
+      "institution": "Cold Spring Harbor Laboratory Press for the RNA Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4647464/",
+      "license": "© 2015 Lin et al.; Published by Cold Spring Harbor Laboratory Press for the RNA Society. Creative Commons Attribution-NonCommercial 4.0 (https://creativecommons.org/licenses/by-nc/4.0/) after 12 months (not CC BY; treated as category 4: numbers with short quote only)",
+      "notes": "lin-2015-drosophila-kae1-allelic-series"
+    },
+    {
+      "institution": "Public Library of Science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3252279/",
+      "license": "Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "sampson-williams-2012-drosophila-haemocyte-behaviour"
+    },
+    {
+      "institution": "Public Library of Science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13395357/",
+      "license": "Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "molitor-2026-drosophila-lamellocyte-shape"
+    },
+    {
+      "institution": "microPublication Biology (Caltech Library)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817552/",
+      "license": "Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "san-nicolas-2026-drosophila-trissin-cardiac"
+    },
+    {
+      "institution": "eLife Sciences Publications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6005683/",
+      "license": "Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "spletter-2018-drosophila-flight-muscle-transcriptomics"
+    },
+    {
+      "institution": "Scientific Reports (Springer Nature)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5575036/",
+      "license": "Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "gokce-2017-celegans-microfluidic-trap"
+    },
+    {
+      "institution": "MDPI (International Journal of Molecular Sciences)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13566524/",
+      "license": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "bellver-sanchis-2026-celegans-skn1-review"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/cuticle/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-cuticle-2009"
+    },
+    {
+      "institution": "WormAtlas (Albert Einstein College of Medicine / Cold Spring Harbor Laboratory Press)",
+      "url": "https://www.wormatlas.org/hermaphrodite/neuronalsupport/mainframe.htm",
+      "license": "©Copyright 2026 WormAtlas (Cold Spring Harbor Laboratory Press) All Rights Reserved (treated as category 4: numbers with short quotes only)",
+      "notes": "wormatlas-neuronal-support-2010"
+    },
+    {
+      "institution": "National Human Genome Research Institute (NIH)",
+      "url": "https://www.genome.gov/10005834/background-on-mouse-as-a-model-organism",
+      "license": "Public domain (NHGRI copyright policy: \"Text, graphics, videos, illustrations and other information on National Human Genome Research Institute (NHGRI) websites are in the public domain, unless otherwise indicated.\")",
+      "notes": "nhgri-mouse-model-organism"
+    },
+    {
+      "institution": "National Human Genome Research Institute (NIH)",
+      "url": "https://www.genome.gov/11510730/2004-release-chicken-genome-assembled",
+      "license": "Public domain (NHGRI copyright policy: \"Text, graphics, videos, illustrations and other information on National Human Genome Research Institute (NHGRI) websites are in the public domain, unless otherwise indicated.\")",
+      "notes": "nhgri-chicken-genome-assembled-2004"
+    },
+    {
+      "institution": "National Institute of General Medical Sciences (NIH)",
+      "url": "https://www.nigms.nih.gov/biobeat/2017/12/zebrafish-scrapbook",
+      "license": "NIGMS disclaimer: \"Most of the information on this website is not copyrighted so you are free to use it with proper attribution.\" (U.S. Government work)",
+      "notes": "nigms-biobeat-zebrafish-scrapbook-2017"
+    }
+  ],
+  "adapter": "scripts/ingestion/curated-life.ts",
+  "warnings": [
+    "Papers without an open licence, BioNumbers and WormAtlas (All Rights Reserved) give short numeric quotes only.",
+    "Masses, volumes and counts are never converted into lengths; such structures are listed but not drawn.",
+    "Ranges are drawn at their geometric middle (rangeMid).",
+    "Human brain, heart, lungs and stomach are drawn from BodyParts3D model extents (derived)."
+  ],
+  "output": "datasets/biology/life-zoom.json",
+  "retrievedAt": "2026-12-13T19:45:04.054Z",
+  "bytes": 221344,
+  "sha256": "53571d166d5c55822746582aa1a304b30a1a1fc5a34180e5a63d0492c65dcf74"
+}

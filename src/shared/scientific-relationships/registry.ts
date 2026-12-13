@@ -542,6 +542,23 @@ registerRelationship({ from: 'galaxy:milky-way', to: 'structure:cosmos-clusters'
 registerRelationship({ from: 'structure:cosmos-cosmic-web', to: 'context:cosmic-expansion', type: 'explains', context: 'survey galaxies are placed by redshift, converted to comoving distance', source: 'huchra-2012-2mrs' });
 registerRelationship({ from: 'structure:cosmos-deep-universe', to: 'context:cmb', type: 'part-of', context: 'the most distant galaxies lie just inside the last-scattering surface', source: 'naidu-2026-momz14' });
 
+// ---------------------------------------------------------------- Phase 29: the life zoom (one entity per animal; encyclopedia readings)
+for (const [a, label, body, source] of [
+  ['human', 'Human: body to cells', 'the BodyParts3D skeleton, 1.71 m tall', 'bodyparts3d'],
+  ['mouse', 'House mouse: body to cells', '8.31 cm nose to tail base (C57BL/6J females)', 'mpd-ackert1-body-length'],
+  ['chicken', 'Chicken: body to cells', 'trunk and neck 29.5 cm (42-day Ross 308 broilers)', 'kokoszynski-2017-broiler-lines'],
+  ['xenopus', 'African clawed frog: body to cells', 'snout–vent length 12.1 cm (laboratory females)', 'boswald-2022-xenopus-morphometrics'],
+  ['zebrafish', 'Zebrafish: body to cells', 'adult standard length 30 mm', 'singleman-holtzman-2011-heart-dissection'],
+  ['octopus', 'Common octopus: body to cells', 'total length of large adults 1 m', 'hanke-kelber-2020-octopus-eye'],
+  ['drosophila', 'Fruit fly: body to cells', 'body length 2.5 mm', 'bionumbers-100750'],
+  ['celegans', 'Nematode worm C. elegans: body to cells', 'adult length 1 mm', 'corsi-2015-celegans-primer'],
+] as [string, string, string, string][]) {
+  registerEntity(E(`structure:life-${a}`, label, `#/biologic/zoom?animal=${a}`, 'Life zoom: body → organs → tissues → cells (Phase 29)'));
+  registerRelationship({ from: `structure:life-${a}`, to: 'instrument:zoom', type: 'part-of', context: `the zoom starts from ${body}`, source });
+}
+registerRelationship({ from: 'structure:life-human', to: 'instrument:body', type: 'part-of', context: 'organs quoted by mass only (brain, heart, lungs, stomach) are drawn from the BodyParts3D model extents', source: 'bodyparts3d' });
+registerRelationship({ from: 'structure:life-celegans', to: 'instrument:cells', type: 'explains', context: 'the adult hermaphrodite has 959 somatic nuclei, 302 of them neurons (WormAtlas)', source: 'wormatlas-intro-altun-hall-2009' });
+
 export const getEntity = (id: string) => REGISTRY.get(id);
 export const allEntities = () => [...REGISTRY.values()];
 export const relationshipsFrom = (id: string) => RELATIONSHIPS.filter((r) => r.from === id);

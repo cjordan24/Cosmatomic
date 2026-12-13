@@ -1,0 +1,2182 @@
+{
+  "sources": [
+    {
+      "id": "nci-pdq-colon-treatment-patient",
+      "kind": "report",
+      "citation": "PDQ Adult Treatment Editorial Board. Colon Cancer Treatment (PDQ®)–Patient Version. National Cancer Institute, U.S. National Institutes of Health. Retrieved 2026-12-13.",
+      "title": "Colon Cancer Treatment (PDQ®)–Patient Version",
+      "authors": "PDQ Adult Treatment Editorial Board",
+      "year": 2026,
+      "institution": "National Cancer Institute (NIH)",
+      "url": "https://www.cancer.gov/types/colorectal/patient/colon-treatment-pdq",
+      "license": "U.S. Government work (public domain); NCI PDQ text may be reused",
+      "authorBio": null,
+      "usedFor": [
+        "colon length"
+      ]
+    },
+    {
+      "id": "molina-dimaio-2012-heart",
+      "kind": "journal-article",
+      "citation": "Molina DK, DiMaio VJ. Normal organ weights in men: part I-the heart. Am J Forensic Med Pathol. 2012;33(4):362-367. doi:10.1097/PAF.0b013e31823d298b",
+      "title": "Normal organ weights in men: part I-the heart",
+      "authors": "Molina DK, DiMaio VJ",
+      "year": 2012,
+      "institution": "Bexar County Medical Examiner's Office",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22182983/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "heart mass (men)"
+      ],
+      "doi": "10.1097/PAF.0b013e31823d298b"
+    },
+    {
+      "id": "molina-dimaio-2012-organs",
+      "kind": "journal-article",
+      "citation": "Molina DK, DiMaio VJ. Normal organ weights in men: part II-the brain, lungs, liver, spleen, and kidneys. Am J Forensic Med Pathol. 2012;33(4):368-372. doi:10.1097/PAF.0b013e31823d29ad",
+      "title": "Normal organ weights in men: part II-the brain, lungs, liver, spleen, and kidneys",
+      "authors": "Molina DK, DiMaio VJ",
+      "year": 2012,
+      "institution": "Bexar County Medical Examiner's Office",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22182984/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "brain, lung, liver, spleen, kidney mass (men)"
+      ],
+      "doi": "10.1097/PAF.0b013e31823d29ad"
+    },
+    {
+      "id": "molina-dimaio-2015-heart-women",
+      "kind": "journal-article",
+      "citation": "Molina DK, DiMaio VJ. Normal Organ Weights in Women: Part I-The Heart. Am J Forensic Med Pathol. 2015;36(3):176-181. doi:10.1097/PAF.0000000000000174",
+      "title": "Normal Organ Weights in Women: Part I-The Heart",
+      "authors": "Molina DK, DiMaio VJ",
+      "year": 2015,
+      "institution": "Bexar County Medical Examiner's Office",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26153896/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "heart mass (women)"
+      ],
+      "doi": "10.1097/PAF.0000000000000174"
+    },
+    {
+      "id": "molina-dimaio-2015-organs-women",
+      "kind": "journal-article",
+      "citation": "Molina DK, DiMaio VJ. Normal Organ Weights in Women: Part II-The Brain, Lungs, Liver, Spleen, and Kidneys. Am J Forensic Med Pathol. 2015;36(3):182-187. doi:10.1097/PAF.0000000000000175",
+      "title": "Normal Organ Weights in Women: Part II-The Brain, Lungs, Liver, Spleen, and Kidneys",
+      "authors": "Molina DK, DiMaio VJ",
+      "year": 2015,
+      "institution": "Bexar County Medical Examiner's Office",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26108038/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "brain, liver mass (women)"
+      ],
+      "doi": "10.1097/PAF.0000000000000175"
+    },
+    {
+      "id": "bekerman-2014-eyeball",
+      "kind": "journal-article",
+      "citation": "Bekerman I, Gottlieb P, Vaiman M. Variations in eyeball diameters of the healthy adults. J Ophthalmol. 2014;2014:503645. doi:10.1155/2014/503645",
+      "title": "Variations in eyeball diameters of the healthy adults",
+      "authors": "Bekerman I, Gottlieb P, Vaiman M",
+      "year": 2014,
+      "institution": "Tel Aviv University",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4238270/",
+      "license": "Creative Commons Attribution License (as stated: \"This is an open access article distributed under the Creative Commons Attribution License\")",
+      "authorBio": null,
+      "usedFor": [
+        "eye diameter"
+      ],
+      "doi": "10.1155/2014/503645"
+    },
+    {
+      "id": "prince-stark-2002-thyroid-trachea",
+      "kind": "journal-article",
+      "citation": "Prince JS, Stark P. Normal cross-sectional dimensions of the thyroid gland on routine chest CT scans. J Comput Assist Tomogr. 2002;26(3):346-348. doi:10.1097/00004728-200205000-00005",
+      "title": "Normal cross-sectional dimensions of the thyroid gland on routine chest CT scans",
+      "authors": "Prince JS, Stark P",
+      "year": 2002,
+      "institution": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12016360/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "thyroid width",
+        "trachea diameter"
+      ],
+      "doi": "10.1097/00004728-200205000-00005"
+    },
+    {
+      "id": "breatnach-1984-trachea",
+      "kind": "journal-article",
+      "citation": "Breatnach E, Abbott GC, Fraser RG. Dimensions of the normal human trachea. AJR Am J Roentgenol. 1984;142(5):903-906. doi:10.2214/ajr.142.5.903",
+      "title": "Dimensions of the normal human trachea",
+      "authors": "Breatnach E, Abbott GC, Fraser RG",
+      "year": 1984,
+      "institution": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6609569/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "trachea diameter limits"
+      ],
+      "doi": "10.2214/ajr.142.5.903"
+    },
+    {
+      "id": "kratzer-2003-liver",
+      "kind": "journal-article",
+      "citation": "Kratzer W, Fritz V, Mason RA, Haenle MM, Kaechele V; Roemerstein Study Group. Factors affecting liver size: a sonographic survey of 2080 subjects. J Ultrasound Med. 2003;22(11):1155-1161. doi:10.7863/jum.2003.22.11.1155",
+      "title": "Factors affecting liver size: a sonographic survey of 2080 subjects",
+      "authors": "Kratzer W, Fritz V, Mason RA, Haenle MM, Kaechele V",
+      "year": 2003,
+      "institution": "University of Ulm",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14620885/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "liver diameter"
+      ],
+      "doi": "10.7863/jum.2003.22.11.1155"
+    },
+    {
+      "id": "hager-2002-aorta",
+      "kind": "journal-article",
+      "citation": "Hager A, Kaemmerer H, Rapp-Bernhardt U, et al. Diameters of the thoracic aorta throughout life as measured with helical computed tomography. J Thorac Cardiovasc Surg. 2002;123(6):1060-1066. doi:10.1067/mtc.2002.122310",
+      "title": "Diameters of the thoracic aorta throughout life as measured with helical computed tomography",
+      "authors": "Hager A, Kaemmerer H, Rapp-Bernhardt U, Blücher S, Rapp K, Bernhardt TM, Galanski M, Hess J",
+      "year": 2002,
+      "institution": "Deutsches Herzzentrum München",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12063451/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "aorta diameter"
+      ],
+      "doi": "10.1067/mtc.2002.122310"
+    },
+    {
+      "id": "lee-2006-thyroid",
+      "kind": "journal-article",
+      "citation": "Lee DH, Cho KJ, Sun DI, et al. Thyroid dimensions of Korean adults on routine neck computed tomography and its relationship to age, sex, and body size. Surg Radiol Anat. 2006;28(1):25-32. doi:10.1007/s00276-005-0042-3",
+      "title": "Thyroid dimensions of Korean adults on routine neck computed tomography and its relationship to age, sex, and body size",
+      "authors": "Lee DH, Cho KJ, Sun DI, Hwang SJ, Kim DK, Kim MS, Cho SH",
+      "year": 2006,
+      "institution": "The Catholic University of Korea",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16374571/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "thyroid lobe length"
+      ],
+      "doi": "10.1007/s00276-005-0042-3"
+    },
+    {
+      "id": "frostell-2016-spinal-cord",
+      "kind": "journal-article",
+      "citation": "Frostell A, Hakim R, Thelin EP, Mattsson P, Svensson M. A Review of the Segmental Diameter of the Healthy Human Spinal Cord. Front Neurol. 2016;7:238. doi:10.3389/fneur.2016.00238",
+      "title": "A Review of the Segmental Diameter of the Healthy Human Spinal Cord",
+      "authors": "Frostell A, Hakim R, Thelin EP, Mattsson P, Svensson M",
+      "year": 2016,
+      "institution": "Karolinska Institutet",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28066322/",
+      "license": "Frontiers open-access article (CC BY per publisher); quoted here from the PubMed abstract",
+      "authorBio": null,
+      "usedFor": [
+        "spinal cord diameter"
+      ],
+      "doi": "10.3389/fneur.2016.00238"
+    },
+    {
+      "id": "paradiso-1982-gallbladder",
+      "kind": "journal-article",
+      "citation": "Paradiso A, Acquaviva M, Vasti M, Cecere O, Palasciano G, Albano O. [Evaluation of gallbladder volume and motility with echotomography]. Boll Soc Ital Biol Sper. 1982;58(23):1546-1551.",
+      "title": "Evaluation of gallbladder volume and motility with echotomography",
+      "authors": "Paradiso A, Acquaviva M, Vasti M, Cecere O, Palasciano G, Albano O",
+      "year": 1982,
+      "institution": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7165761/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "gallbladder volume"
+      ]
+    },
+    {
+      "id": "ochs-2004-alveoli",
+      "kind": "journal-article",
+      "citation": "Ochs M, Nyengaard JR, Jung A, et al. The number of alveoli in the human lung. Am J Respir Crit Care Med. 2004;169(1):120-124. doi:10.1164/rccm.200308-1107OC",
+      "title": "The number of alveoli in the human lung",
+      "authors": "Ochs M, Nyengaard JR, Jung A, Knudsen L, Voigt M, Wahlers T, Richter J, Gundersen HJ",
+      "year": 2004,
+      "institution": "University of Göttingen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14512270/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "alveolus count and volume"
+      ],
+      "doi": "10.1164/rccm.200308-1107OC"
+    },
+    {
+      "id": "crapo-1982-lung-cells",
+      "kind": "journal-article",
+      "citation": "Crapo JD, Barry BE, Gehr P, Bachofen M, Weibel ER. Cell number and cell characteristics of the normal human lung. Am Rev Respir Dis. 1982;126(2):332-337. doi:10.1164/arrd.1982.126.2.332",
+      "title": "Cell number and cell characteristics of the normal human lung",
+      "authors": "Crapo JD, Barry BE, Gehr P, Bachofen M, Weibel ER",
+      "year": 1982,
+      "institution": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7103258/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "alveolar type I cell volume",
+        "lung volume"
+      ],
+      "doi": "10.1164/arrd.1982.126.2.332"
+    },
+    {
+      "id": "gerdes-1992-cardiomyocytes",
+      "kind": "journal-article",
+      "citation": "Gerdes AM, Kellerman SE, Moore JA, et al. Structural remodeling of cardiac myocytes in patients with ischemic cardiomyopathy. Circulation. 1992;86(2):426-430. doi:10.1161/01.cir.86.2.426",
+      "title": "Structural remodeling of cardiac myocytes in patients with ischemic cardiomyopathy",
+      "authors": "Gerdes AM, Kellerman SE, Moore JA, Muffly KE, Clark LC, Reaves PY, Malec KB, McKeown PP, Schocken DD",
+      "year": 1992,
+      "institution": "University of South Florida",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1638711/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "cardiomyocyte length"
+      ],
+      "doi": "10.1161/01.cir.86.2.426"
+    },
+    {
+      "id": "bertram-2011-nephron-number",
+      "kind": "journal-article",
+      "citation": "Bertram JF, Douglas-Denton RN, Diouf B, Hughson MD, Hoy WE. Human nephron number: implications for health and disease. Pediatr Nephrol. 2011;26(9):1529-1533. doi:10.1007/s00467-011-1843-8",
+      "title": "Human nephron number: implications for health and disease",
+      "authors": "Bertram JF, Douglas-Denton RN, Diouf B, Hughson MD, Hoy WE",
+      "year": 2011,
+      "institution": "Monash University",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21604189/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "nephron count"
+      ],
+      "doi": "10.1007/s00467-011-1843-8"
+    },
+    {
+      "id": "puelles-2015-podocytes",
+      "kind": "journal-article",
+      "citation": "Puelles VG, Douglas-Denton RN, Cullen-McEwen LA, et al. Podocyte Number in Children and Adults: Associations with Glomerular Size and Numbers of Other Glomerular Resident Cells. J Am Soc Nephrol. 2015;26(9):2277-2288. doi:10.1681/ASN.2014070641",
+      "title": "Podocyte Number in Children and Adults: Associations with Glomerular Size and Numbers of Other Glomerular Resident Cells",
+      "authors": "Puelles VG, Douglas-Denton RN, Cullen-McEwen LA, Li J, Hughson MD, Hoy WE, Kerr PG, Bertram JF",
+      "year": 2015,
+      "institution": "Monash University",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25568174/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "podocytes per glomerulus"
+      ],
+      "doi": "10.1681/ASN.2014070641"
+    },
+    {
+      "id": "chen-2016-sarcomere",
+      "kind": "journal-article",
+      "citation": "Chen X, Sanchez GN, Schnitzer MJ, Delp SL. Changes in sarcomere lengths of the human vastus lateralis muscle with knee flexion measured using in vivo microendoscopy. J Biomech. 2016;49(13):2989-2994. doi:10.1016/j.jbiomech.2016.07.013",
+      "title": "Changes in sarcomere lengths of the human vastus lateralis muscle with knee flexion measured using in vivo microendoscopy",
+      "authors": "Chen X, Sanchez GN, Schnitzer MJ, Delp SL",
+      "year": 2016,
+      "institution": "Stanford University",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27481293/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "sarcomere length"
+      ],
+      "doi": "10.1016/j.jbiomech.2016.07.013"
+    },
+    {
+      "id": "dong-2014-osteocyte-lacunae",
+      "kind": "journal-article",
+      "citation": "Dong P, Haupert S, Hesse B, et al. 3D osteocyte lacunar morphometric properties and distributions in human femoral cortical bone using synchrotron radiation micro-CT images. Bone. 2014;60:172-185. doi:10.1016/j.bone.2013.12.008",
+      "title": "3D osteocyte lacunar morphometric properties and distributions in human femoral cortical bone using synchrotron radiation micro-CT images",
+      "authors": "Dong P, Haupert S, Hesse B, Langer M, Gouttenoire PJ, Bousson V, Peyrin F",
+      "year": 2014,
+      "institution": "CREATIS, Université de Lyon",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24334189/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "osteocyte lacuna size"
+      ],
+      "doi": "10.1016/j.bone.2013.12.008"
+    },
+    {
+      "id": "sender-2016-cell-number",
+      "kind": "journal-article",
+      "citation": "Sender R, Fuchs S, Milo R. Revised Estimates for the Number of Human and Bacteria Cells in the Body. PLoS Biol. 2016;14(8):e1002533. doi:10.1371/journal.pbio.1002533",
+      "title": "Revised Estimates for the Number of Human and Bacteria Cells in the Body",
+      "authors": "Sender R, Fuchs S, Milo R",
+      "year": 2016,
+      "institution": "Weizmann Institute of Science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/",
+      "license": "Creative Commons Attribution License (as stated: \"This is an open access article distributed under the terms of the Creative Commons Attribution License\")",
+      "authorBio": null,
+      "usedFor": [
+        "total human cell count"
+      ],
+      "doi": "10.1371/journal.pbio.1002533"
+    },
+    {
+      "id": "bianconi-2013-cell-number",
+      "kind": "journal-article",
+      "citation": "Bianconi E, Piovesan A, Facchin F, et al. An estimation of the number of cells in the human body. Ann Hum Biol. 2013;40(6):463-471. doi:10.3109/03014460.2013.807878",
+      "title": "An estimation of the number of cells in the human body",
+      "authors": "Bianconi E, Piovesan A, Facchin F, Beraudi A, Casadei R, Frabetti F, Vitale L, Pelleri MC, Tassani S, Piva F, Perez-Amodio S, Strippoli P, Canaider S",
+      "year": 2013,
+      "institution": "University of Bologna",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23829164/",
+      "license": "Abstract on PubMed; article copyrighted by publisher — numbers with short quote only",
+      "authorBio": null,
+      "usedFor": [
+        "total human cell count"
+      ],
+      "doi": "10.3109/03014460.2013.807878"
+    },
+    {
+      "id": "bn-blinkov-glezer-1968-brain",
+      "kind": "database",
+      "citation": "Blinkov SM, Glezer II. The Human Brain in Figures and Tables. A Quantitative Handbook. New York: Plenum Press; 1968. Via BioNumbers BNID 100689 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "The Human Brain in Figures and Tables",
+      "authors": "Blinkov SM, Glezer II",
+      "year": 1968,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100689",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "brain mass"
+      ]
+    },
+    {
+      "id": "bn-riordan-eva-eye",
+      "kind": "database",
+      "citation": "Riordan-Eva P. Anatomy & Embryology of the Eye. In: Vaughan & Asbury's General Ophthalmology, 18th ed., Chapter 1. Via BioNumbers BNID 109680 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Vaughan & Asbury's General Ophthalmology, ch. 1",
+      "authors": "Riordan-Eva P",
+      "year": 2011,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109680",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "eye diameter"
+      ]
+    },
+    {
+      "id": "bn-ionescu-tirgoviste-2015-pancreas",
+      "kind": "database",
+      "citation": "Ionescu-Tirgoviste C, et al. A 3D map of the islet routes throughout the healthy human pancreas. Sci Rep. 2015;5:14634. doi:10.1038/srep14634. Via BioNumbers BNID 113105 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "A 3D map of the islet routes throughout the healthy human pancreas",
+      "authors": "Ionescu-Tirgoviste C, et al.",
+      "year": 2015,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=113105",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "pancreas length"
+      ],
+      "doi": "10.1038/srep14634"
+    },
+    {
+      "id": "bn-helander-2014-gut",
+      "kind": "database",
+      "citation": "Helander HF, Fändriks L. Surface area of the digestive tract - revisited. Scand J Gastroenterol. 2014;49(6):681-689. doi:10.3109/00365521.2014.898326. Via BioNumbers BNID 111127 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Surface area of the digestive tract - revisited",
+      "authors": "Helander HF, Fändriks L",
+      "year": 2014,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111127",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "intestine length and diameter"
+      ],
+      "doi": "10.3109/00365521.2014.898326"
+    },
+    {
+      "id": "bn-helander-2014-stomach",
+      "kind": "database",
+      "citation": "Helander HF, Fändriks L. Surface area of the digestive tract - revisited. Scand J Gastroenterol. 2014;49(6):681-689. doi:10.3109/00365521.2014.898326. Via BioNumbers BNID 111121 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Surface area of the digestive tract - revisited (stomach dimensions)",
+      "authors": "Helander HF, Fändriks L",
+      "year": 2014,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111121",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "stomach volume"
+      ],
+      "doi": "10.3109/00365521.2014.898326"
+    },
+    {
+      "id": "bn-kong-singh-2008-stomach",
+      "kind": "database",
+      "citation": "Kong F, Singh RP. Disintegration of solid foods in human stomach. J Food Sci. 2008;73(5):R67-80. doi:10.1111/j.1750-3841.2008.00766.x. Via BioNumbers BNID 109067 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Disintegration of solid foods in human stomach",
+      "authors": "Kong F, Singh RP",
+      "year": 2008,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109067",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "stomach maximal volume"
+      ],
+      "doi": "10.1111/j.1750-3841.2008.00766.x"
+    },
+    {
+      "id": "bn-vunjak-novakovic-2010-myocardium",
+      "kind": "database",
+      "citation": "Vunjak-Novakovic G, et al. Challenges in cardiac tissue engineering. Tissue Eng Part B Rev. 2010;16(2):169-187. doi:10.1089/ten.TEB.2009.0352. Via BioNumbers BNID 113203 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Challenges in cardiac tissue engineering",
+      "authors": "Vunjak-Novakovic G, et al.",
+      "year": 2010,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=113203",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "myocardium thickness"
+      ],
+      "doi": "10.1089/ten.TEB.2009.0352"
+    },
+    {
+      "id": "bn-wisniewski-2014-hepatocyte",
+      "kind": "database",
+      "citation": "Wiśniewski JR, Hein MY, Cox J, Mann M. A \"proteomic ruler\" for protein copy number and concentration estimation without spike-in standards. Mol Cell Proteomics. 2014;13(12):3497-3506. doi:10.1074/mcp.M113.037309. Via BioNumbers BNID 113236 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "A \"proteomic ruler\" for protein copy number and concentration estimation without spike-in standards",
+      "authors": "Wiśniewski JR, Hein MY, Cox J, Mann M",
+      "year": 2014,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=113236",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "hepatocyte size"
+      ],
+      "doi": "10.1074/mcp.M113.037309"
+    },
+    {
+      "id": "bn-marguerat-bahler-2012-cell-size",
+      "kind": "database",
+      "citation": "Marguerat S, Bähler J. Coordinating genome expression with cell size. Trends Genet. 2012;28(11):560-565. doi:10.1016/j.tig.2012.07.003. Via BioNumbers BNID 109548 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Coordinating genome expression with cell size",
+      "authors": "Marguerat S, Bähler J",
+      "year": 2012,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109548",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "range of human cell sizes",
+        "neuron length",
+        "hepatocyte size"
+      ],
+      "doi": "10.1016/j.tig.2012.07.003"
+    },
+    {
+      "id": "bn-fletcher-theriot-2004-neuron",
+      "kind": "database",
+      "citation": "Fletcher DA, Theriot JA. An introduction to cell motility for the physical scientist. Phys Biol. 2004;1(1-2):T1-10. Via BioNumbers BNID 104901 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "An introduction to cell motility for the physical scientist",
+      "authors": "Fletcher DA, Theriot JA",
+      "year": 2004,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=104901",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "longest neuron"
+      ]
+    },
+    {
+      "id": "bn-rorsman-braun-2013-islet",
+      "kind": "database",
+      "citation": "Rorsman P, Braun M. Regulation of insulin secretion in human pancreatic islets. Annu Rev Physiol. 2013;75:155-179. doi:10.1146/annurev-physiol-030212-183754. Primary source: Hellman B. 1959. Via BioNumbers BNID 109970 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Regulation of insulin secretion in human pancreatic islets",
+      "authors": "Rorsman P, Braun M",
+      "year": 2013,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109970",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "islet diameter"
+      ],
+      "doi": "10.1146/annurev-physiol-030212-183754"
+    },
+    {
+      "id": "bn-howell-1995-islet-number",
+      "kind": "database",
+      "citation": "Howell SL. Regulation of insulin synthesis. In: Leslie RDG, Robbins DC (eds.), Diabetes: clinical science in practice. Cambridge University Press; 1995. Via BioNumbers BNID 109961 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Diabetes: clinical science in practice",
+      "authors": "Howell SL",
+      "year": 1995,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109961",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "islet count"
+      ]
+    },
+    {
+      "id": "bn-fischl-dale-2000-cortex",
+      "kind": "database",
+      "citation": "Fischl B, Dale AM. Measuring the thickness of the human cerebral cortex from magnetic resonance images. Proc Natl Acad Sci U S A. 2000;97(20):11050-11055. doi:10.1073/pnas.200033797. Via BioNumbers BNID 110098 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Measuring the thickness of the human cerebral cortex from magnetic resonance images",
+      "authors": "Fischl B, Dale AM",
+      "year": 2000,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=110098",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "cerebral cortex thickness"
+      ],
+      "doi": "10.1073/pnas.200033797"
+    },
+    {
+      "id": "bn-pakkenberg-1997-neocortex",
+      "kind": "database",
+      "citation": "Pakkenberg B, Gundersen HJ. Neocortical neuron number in humans: effect of sex and age. J Comp Neurol. 1997;384(2):312-320. Via BioNumbers BNID 103194 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Neocortical neuron number in humans: effect of sex and age",
+      "authors": "Pakkenberg B, Gundersen HJ",
+      "year": 1997,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=103194",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "neocortical thickness"
+      ]
+    },
+    {
+      "id": "bn-young-wheater-microvilli",
+      "kind": "database",
+      "citation": "Young B, et al. Wheater's Functional Histology, 6th ed., p.269. Via BioNumbers BNID 111734 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Wheater's Functional Histology",
+      "authors": "Young B, et al.",
+      "year": 2014,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111734",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "enterocyte microvillus length"
+      ]
+    },
+    {
+      "id": "bn-wisniewski-2012-enterocyte",
+      "kind": "database",
+      "citation": "Wisniewski JR, Ostasiewicz P, Dus K, et al. Extensive quantitative remodeling of the proteome between normal colon tissue and adenocarcinoma. Mol Syst Biol. 2012;8:611. doi:10.1038/msb.2012.44. Primary sources: Buschmann & Manke 1981; MacLeod et al. 1991; Crowe & Marsh 1993. Via BioNumbers BNID 111216 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Extensive quantitative remodeling of the proteome between normal colon tissue and adenocarcinoma",
+      "authors": "Wisniewski JR, et al.",
+      "year": 2012,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111216",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "enterocyte volume"
+      ],
+      "doi": "10.1038/msb.2012.44"
+    },
+    {
+      "id": "bn-livingston-1984-adipocyte",
+      "kind": "database",
+      "citation": "Livingston JN, Lerea KM, Bolinder J, et al. Binding and molecular weight properties of the insulin receptor from omental and subcutaneous adipocytes in human obesity. Diabetologia. 1984;27(4):447-453. Via BioNumbers BNID 107668 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Binding and molecular weight properties of the insulin receptor from omental and subcutaneous adipocytes in human obesity",
+      "authors": "Livingston JN, et al.",
+      "year": 1984,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107668",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "adipocyte volume"
+      ]
+    },
+    {
+      "id": "bn-crooks-kolb-1992-cones",
+      "kind": "database",
+      "citation": "Crooks J, Kolb H. Localization of GABA, glycine, glutamate and tyrosine hydroxylase in the human retina. J Comp Neurol. 1992;315(3):287-302. Via BioNumbers BNID 112292 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Localization of GABA, glycine, glutamate and tyrosine hydroxylase in the human retina",
+      "authors": "Crooks J, Kolb H",
+      "year": 1992,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=112292",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "cone soma diameter"
+      ]
+    },
+    {
+      "id": "bn-crooks-kolb-1992-rods",
+      "kind": "database",
+      "citation": "Crooks J, Kolb H. Localization of GABA, glycine, glutamate and tyrosine hydroxylase in the human retina. J Comp Neurol. 1992;315(3):287-302. Via BioNumbers BNID 112293 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Localization of GABA, glycine, glutamate and tyrosine hydroxylase in the human retina",
+      "authors": "Crooks J, Kolb H",
+      "year": 1992,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=112293",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "rod soma diameter"
+      ]
+    },
+    {
+      "id": "bn-devireddy-2000-sperm",
+      "kind": "database",
+      "citation": "Devireddy RV, Swanlund DJ, Roberts KP, Pryor JL, Bischof JC. The effect of extracellular ice and cryoprotective agents on the water permeability parameters of human sperm plasma membrane during freezing. Hum Reprod. 2000;15(5):1125-1135. Via BioNumbers BNID 106851 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "The effect of extracellular ice and cryoprotective agents on the water permeability parameters of human sperm plasma membrane during freezing",
+      "authors": "Devireddy RV, et al.",
+      "year": 2000,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106851",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "sperm length"
+      ]
+    },
+    {
+      "id": "bn-downey-1990-neutrophil",
+      "kind": "database",
+      "citation": "Downey GP, Doherty DE, Schwab B 3rd, Elson EL, Henson PM, Worthen GS. Retention of leukocytes in capillaries: role of cell size and deformability. J Appl Physiol. 1990;69(5):1767-1778. Via BioNumbers BNID 100510 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Retention of leukocytes in capillaries: role of cell size and deformability",
+      "authors": "Downey GP, et al.",
+      "year": 1990,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100510",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "neutrophil diameter"
+      ]
+    },
+    {
+      "id": "bn-downey-1990-monocyte",
+      "kind": "database",
+      "citation": "Downey GP, Doherty DE, Schwab B 3rd, Elson EL, Henson PM, Worthen GS. Retention of leukocytes in capillaries: role of cell size and deformability. J Appl Physiol. 1990;69(5):1767-1778. Via BioNumbers BNID 100508 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Retention of leukocytes in capillaries: role of cell size and deformability",
+      "authors": "Downey GP, et al.",
+      "year": 1990,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100508",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "monocyte diameter"
+      ]
+    },
+    {
+      "id": "bn-kuse-1985-lymphocyte",
+      "kind": "database",
+      "citation": "Kuse R, Schuster S, Schübbe H, Dix S, Hausmann K. Blood lymphocyte volumes and diameters in patients with chronic lymphocytic leukemia and normal controls. Blut. 1985;50(4):243-248. Via BioNumbers BNID 100507 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Blood lymphocyte volumes and diameters in patients with chronic lymphocytic leukemia and normal controls",
+      "authors": "Kuse R, et al.",
+      "year": 1985,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100507",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "lymphocyte diameter"
+      ]
+    },
+    {
+      "id": "bn-buenzli-sims-2015-osteocytes",
+      "kind": "database",
+      "citation": "Buenzli PR, Sims NA. Quantifying the osteocyte network in the human skeleton. Bone. 2015;75:144-150. doi:10.1016/j.bone.2015.02.016. Via BioNumbers BNID 111547 (Milo R et al., BioNumbers—the database of key numbers in molecular and cell biology, Nucleic Acids Res 2010;38:D750-3).",
+      "title": "Quantifying the osteocyte network in the human skeleton",
+      "authors": "Buenzli PR, Sims NA",
+      "year": 2015,
+      "institution": "Harvard Medical School (BioNumbers)",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111547",
+      "license": "Numbers only (BioNumbers database entry; underlying publication copyrighted by its publisher)",
+      "authorBio": null,
+      "usedFor": [
+        "osteocyte count"
+      ],
+      "doi": "10.1016/j.bone.2015.02.016"
+    }
+  ],
+  "entries": [
+    {
+      "id": "life-human-body-levels",
+      "title": "From cells to systems: how the body is built",
+      "pageTitle": "Introduction to the Human Body",
+      "url": "https://training.seer.cancer.gov/anatomy/body/",
+      "source": "seer-training",
+      "license": "U.S. Government work (public domain); SEER Training Modules, National Cancer Institute",
+      "citation": "National Cancer Institute. (2026). SEER Training Modules: Introduction to the Human Body. Retrieved 2026-12-13, from https://training.seer.cancer.gov/anatomy/body/",
+      "sections": [
+        {
+          "heading": "Cells",
+          "paragraphs": [
+            "Cells have long been recognized as the simplest units of living matter that can maintain life and reproduce themselves. The human body, which is made up of numerous cells, begins as a single, newly fertilized cell."
+          ]
+        },
+        {
+          "heading": "Tissues",
+          "paragraphs": [
+            "Tissues are somewhat more complex units than cells. By definition, a tissue is an organization of a great many similar cells with varying amounts and kinds of nonliving, intercellular substance between them."
+          ]
+        },
+        {
+          "heading": "Organs",
+          "paragraphs": [
+            "Organs are more complex units than tissues. An organ is an organization of several different kinds of tissues so arranged that together they can perform a special function. For example, the stomach is an organization of muscle, connective, epithelial, and nervous tissues. Muscle and connective tissues form its wall, epithelial and connective tissues form its lining, and nervous tissue extends throughout both its wall and its lining."
+          ]
+        },
+        {
+          "heading": "Systems",
+          "paragraphs": [
+            "Systems are the most complex of the component units of the human body. A system is an organization of varying numbers and kinds of organs so arranged that together they can perform complex functions for the body."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "animal": "human"
+    },
+    {
+      "id": "life-human-body-tissues",
+      "title": "What is a tissue?",
+      "pageTitle": "Body Tissues",
+      "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/",
+      "source": "seer-training",
+      "license": "U.S. Government work (public domain); SEER Training Modules, National Cancer Institute",
+      "citation": "National Cancer Institute. (2026). SEER Training Modules: Body Tissues. Retrieved 2026-12-13, from https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Tissue is a group of cells that have similar structure and that function together as a unit. A nonliving material, called the intercellular matrix, fills the spaces between the cells. This may be abundant in some tissues and minimal in others. The intercellular matrix may contain special substances such as salts and fibers that are unique to a specific tissue and gives that tissue distinctive characteristics.",
+            "There are four main tissue types in the body: epithelial, connective, muscle, and nervous. Each is designed for specific functions."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "animal": "human"
+    },
+    {
+      "id": "life-human-kidney-nephron",
+      "title": "The kidney and its nephrons",
+      "pageTitle": "Kidneys",
+      "url": "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+      "source": "seer-training",
+      "license": "U.S. Government work (public domain); SEER Training Modules, National Cancer Institute",
+      "citation": "National Cancer Institute. (2026). SEER Training Modules: Kidneys. Retrieved 2026-12-13, from https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "In the adult, each kidney is approximately 3 cm thick, 6 cm wide, and 12 cm long. It is roughly bean-shaped with an indentation, called the hilum, on the medial side.",
+            "Each kidney contains over a million functional units, called nephrons, in the parenchyma (cortex and medulla). A nephron has two parts: a renal corpuscle and a renal tubule."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "animal": "human"
+    },
+    {
+      "id": "life-human-skin-epidermis",
+      "title": "The epidermis and its cells",
+      "pageTitle": "Layers of the Skin",
+      "url": "https://training.seer.cancer.gov/melanoma/anatomy/layers.html",
+      "source": "seer-training",
+      "license": "U.S. Government work (public domain); SEER Training Modules, National Cancer Institute",
+      "citation": "National Cancer Institute. (2026). SEER Training Modules: Layers of the Skin. Retrieved 2026-12-13, from https://training.seer.cancer.gov/melanoma/anatomy/layers.html",
+      "sections": [
+        {
+          "heading": "The Epidermis",
+          "paragraphs": [
+            "The epidermis is the outermost layer of the skin, and protects the body from the environment. The thickness of the epidermis varies in different types of skin; it is only .05 mm thick on the eyelids, and is 1.5 mm thick on the palms and the soles of the feet."
+          ]
+        },
+        {
+          "heading": "The Basal Cell Layer",
+          "paragraphs": [
+            "The basal layer is the innermost layer of the epidermis, and contains small round cells called basal cells. The basal cells continually divide, and new cells constantly push older ones up toward the surface of the skin, where they are eventually shed."
+          ]
+        },
+        {
+          "heading": "The Squamous Cell Layer",
+          "paragraphs": [
+            "The squamous cell layer is located above the basal layer, and is also known as the stratum spinosum or \"spiny layer\" due to the fact that the cells are held together with spiny projections. Within this layer are the basal cells that have been pushed upward, however these maturing cells are now called squamous cells, or keratinocytes. Keratinocytes produce keratin, a tough, protective protein that makes up the majority of the structure of the skin, hair, and nails."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "animal": "human"
+    },
+    {
+      "id": "life-human-neuron",
+      "title": "The neuron",
+      "pageTitle": "Nerve Tissue",
+      "url": "https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+      "source": "seer-training",
+      "license": "U.S. Government work (public domain); SEER Training Modules, National Cancer Institute",
+      "citation": "National Cancer Institute. (2026). SEER Training Modules: Nerve Tissue. Retrieved 2026-12-13, from https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+      "sections": [
+        {
+          "heading": "Neurons",
+          "paragraphs": [
+            "Neurons, or nerve cells, carry out the functions of the nervous system by conducting nerve impulses. They are highly specialized and amitotic. This means that if a neuron is destroyed, it cannot be replaced because neurons do not go through mitosis. […]",
+            "Each neuron has three basic parts: cell body (soma), one or more dendrites, and a single axon."
+          ]
+        },
+        {
+          "heading": "Cell Body",
+          "paragraphs": [
+            "In many ways, the cell body is similar to other types of cells. It has a nucleus with at least one nucleolus and contains many of the typical cytoplasmic organelles. It lacks centrioles, however. Because centrioles function in cell division, the fact that neurons lack these organelles is consistent with the amitotic nature of the cell."
+          ]
+        }
+      ],
+      "omittedSentences": 1,
+      "animal": "human"
+    },
+    {
+      "id": "life-human-muscle-tissue",
+      "title": "Muscle tissue and muscle fibres",
+      "pageTitle": "Muscle Tissue",
+      "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/muscle.html",
+      "source": "seer-training",
+      "license": "U.S. Government work (public domain); SEER Training Modules, National Cancer Institute",
+      "citation": "National Cancer Institute. (2026). SEER Training Modules: Muscle Tissue. Retrieved 2026-12-13, from https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/muscle.html",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Muscle tissue is composed of cells that have the special ability to shorten or contract in order to produce movement of the body parts. The tissue is highly cellular and is well supplied with blood vessels. The cells are long and slender so they are sometimes called muscle fibers, and these are usually arranged in bundles or layers that are surrounded by connective tissue. Actin and myosin are contractile proteins in muscle tissue.",
+            "Skeletal muscle fibers are cylindrical, multinucleated, striated, and under voluntary control. Smooth muscle cells are spindle shaped, have a single, centrally located nucleus, and lack striations. They are called involuntary muscles. Cardiac muscle has branching fibers, one nucleus per cell, striations, and intercalated disks. Its contraction is not under voluntary control."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "animal": "human"
+    }
+  ],
+  "facts": [
+    {
+      "id": "human-body-cell-count-sender",
+      "animal": "human",
+      "level": "body",
+      "structure": "body",
+      "parent": "body",
+      "quantity": "count",
+      "value": 30000000000000.0,
+      "range": null,
+      "unit": "cells",
+      "uncertainty": null,
+      "quote": "This leaves us with 3.0·10 13 human cells in the 70 kg \"reference man,\" with a calculated 2% uncertainty and 14% CV.",
+      "where": "Results, \"Revised Estimates for the Number of Human Cells\"",
+      "source": "sender-2016-cell-number",
+      "specimen": "70 kg reference man (20–30 years, 170 cm)",
+      "note": "\"10 13\" is 10 with superscript 13 in the article (rendered text loses the superscript)."
+    },
+    {
+      "id": "human-body-cell-count-bianconi",
+      "animal": "human",
+      "level": "body",
+      "structure": "body",
+      "parent": "body",
+      "quantity": "count",
+      "value": 37200000000000.0,
+      "range": null,
+      "unit": "cells",
+      "uncertainty": null,
+      "quote": "These partial data correspond to a total number of 3.72 × 10(13).",
+      "where": "Abstract, Results",
+      "source": "bianconi-2013-cell-number",
+      "specimen": null,
+      "note": "\"10(13)\" is PubMed notation for 10^13."
+    },
+    {
+      "id": "human-body-cell-count-seer",
+      "animal": "human",
+      "level": "body",
+      "structure": "body",
+      "parent": "body",
+      "quantity": "count",
+      "value": 100000000000000.0,
+      "range": null,
+      "unit": "cells",
+      "uncertainty": null,
+      "quote": "To give you an idea how small a cell is, one average-sized adult body, according to one estimate , consists of 100 trillion cells!",
+      "where": "Cell Structure & Function (https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/)",
+      "source": "seer-training",
+      "specimen": null,
+      "note": "Older popular estimate; superseded by Sender et al. 2016 (3.0e13) and Bianconi et al. 2013 (3.72e13). URL https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/"
+    },
+    {
+      "id": "human-brain-mass-men",
+      "animal": "human",
+      "level": "organ",
+      "structure": "brain",
+      "parent": "body",
+      "quantity": "mass",
+      "value": 1407,
+      "range": [
+        1070,
+        1767
+      ],
+      "unit": "g",
+      "uncertainty": null,
+      "quote": "The mean weight of the brain was 1407 g (range, 1070-1767 g), that of the liver was 1561 g (range, 838-2584 g), that of the spleen was 139 g (range, 43-344 g), that of the right lung was 445 g (range, 185-967 g), that of the left lung was 395 g (range, 186-885 g), that of the right kidney was 129 g (range, 79-223 g), and that of the left kidney was 137 g (range, 74-235 g).",
+      "where": "Abstract",
+      "source": "molina-dimaio-2012-organs",
+      "specimen": "adult men, forensic autopsy, mean age 23.9 y"
+    },
+    {
+      "id": "human-brain-mass-women",
+      "animal": "human",
+      "level": "organ",
+      "structure": "brain",
+      "parent": "body",
+      "quantity": "mass",
+      "value": 1233,
+      "range": [
+        1000,
+        1618
+      ],
+      "unit": "g",
+      "uncertainty": null,
+      "quote": "The mean brain weight was 1233 g (range, 1000-1618 g);",
+      "where": "Abstract",
+      "source": "molina-dimaio-2015-organs-women",
+      "specimen": "adult women, forensic autopsy, mean age 24.4 y"
+    },
+    {
+      "id": "human-brain-mass-blinkov",
+      "animal": "human",
+      "level": "organ",
+      "structure": "brain",
+      "parent": "body",
+      "quantity": "mass",
+      "value": 1350,
+      "range": [
+        1300,
+        1400
+      ],
+      "unit": "g",
+      "uncertainty": null,
+      "quote": "Average brain weight Range 1300 - 1400 gram",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-blinkov-glezer-1968-brain",
+      "specimen": "adult",
+      "note": "value is midpoint of the quoted range for convenience; source gives only the range"
+    },
+    {
+      "id": "human-spinal-cord-diameter",
+      "animal": "human",
+      "level": "organ",
+      "structure": "spinal-cord",
+      "parent": "body",
+      "quantity": "width",
+      "value": 13.3,
+      "range": null,
+      "unit": "mm",
+      "uncertainty": "±2 SD = 2.2 mm",
+      "quote": "The spinal cord had the largest transverse diameter at spinal cord neuronal segment C5 (13.3 ± 2.2), decreased to segment T8 (8.3 ± 2.1), and increased slightly again to 9.4 ± 1.5 at L3.",
+      "where": "Abstract",
+      "source": "frostell-2016-spinal-cord",
+      "specimen": "healthy adults, pooled from 11 studies",
+      "note": "Transverse diameter at C5 (largest). No sourced spinal-cord length found."
+    },
+    {
+      "id": "human-eye-diameter-bekerman",
+      "animal": "human",
+      "level": "organ",
+      "structure": "eye",
+      "parent": "body",
+      "quantity": "diameter",
+      "value": 24.2,
+      "range": null,
+      "unit": "mm",
+      "uncertainty": null,
+      "quote": "The size of a human adult eye is approximately 24.2 mm (transverse) × 23.7 mm (sagittal) × 22.0–24.8 mm (axial) with no significant difference between sexes and age groups.",
+      "where": "Abstract, Conclusion",
+      "source": "bekerman-2014-eyeball",
+      "specimen": "healthy adults, CT (n=250)",
+      "note": "transverse; sagittal 23.7 mm; axial 22.0–24.8 mm"
+    },
+    {
+      "id": "human-eye-diameter-axial",
+      "animal": "human",
+      "level": "organ",
+      "structure": "eye",
+      "parent": "body",
+      "quantity": "diameter",
+      "value": 24,
+      "range": null,
+      "unit": "mm",
+      "uncertainty": null,
+      "quote": "The normal adult globe is approximately spherical, with an anteroposterior diameter averaging 24 mm.",
+      "where": "BioNumbers record, comments",
+      "source": "bn-riordan-eva-eye",
+      "specimen": "adult"
+    },
+    {
+      "id": "human-heart-mass-men",
+      "animal": "human",
+      "level": "organ",
+      "structure": "heart",
+      "parent": "body",
+      "quantity": "mass",
+      "value": 331,
+      "range": [
+        188,
+        575
+      ],
+      "unit": "g",
+      "uncertainty": "SD 56.7 g",
+      "quote": "Overall, their heart weights ranged from 188 to 575 g with an average of 331 g and an SD of 56.7 g.",
+      "where": "Abstract",
+      "source": "molina-dimaio-2012-heart",
+      "specimen": "adult men, forensic autopsy"
+    },
+    {
+      "id": "human-heart-mass-women",
+      "animal": "human",
+      "level": "organ",
+      "structure": "heart",
+      "parent": "body",
+      "quantity": "mass",
+      "value": 245,
+      "range": [
+        156,
+        422
+      ],
+      "unit": "g",
+      "uncertainty": "SD 52 g",
+      "quote": "Overall, the heart weights ranged from 156 to 422 g with an average of 245 g and a standard deviation of 52 g.",
+      "where": "Abstract",
+      "source": "molina-dimaio-2015-heart-women",
+      "specimen": "adult women, forensic autopsy"
+    },
+    {
+      "id": "human-myocardium-thickness",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "myocardium",
+      "parent": "heart",
+      "quantity": "thickness",
+      "value": 1.5,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "At the centimeter scale, tissue engineering aims for compact constructs of a thickness comparable to that of the human myocardium (~1.5 cm).",
+      "where": "BioNumbers record, comments (p.179)",
+      "source": "bn-vunjak-novakovic-2010-myocardium",
+      "specimen": null
+    },
+    {
+      "id": "human-aorta-diameter",
+      "animal": "human",
+      "level": "organ",
+      "structure": "aorta",
+      "parent": "heart",
+      "quantity": "diameter",
+      "value": 3.09,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": "SD 0.41 cm",
+      "quote": "Aortic diameters (mean +/- SD) were 2.98 +/- 0.46 cm at the aortic valve sinus, 3.09 +/- 0.41 cm at the ascending aorta, 2.94 +/- 0.42 cm proximal to the innominate artery, 2.77 +/- 0.37 cm at the proximal transverse arch, 2.61 +/- 0.41 cm at the distal transverse arch, 2.47 +/- 0.40 cm at the isthmus, and 2.43 +/- 0.35 cm at the diaphragm.",
+      "where": "Abstract, Results",
+      "source": "hager-2002-aorta",
+      "specimen": "helical CT, without aortic disease",
+      "note": "ascending aorta; parent is \"heart\" as the organ it leaves"
+    },
+    {
+      "id": "human-trachea-diameter",
+      "animal": "human",
+      "level": "organ",
+      "structure": "trachea",
+      "parent": "lungs",
+      "quantity": "diameter",
+      "value": 19.97,
+      "range": null,
+      "unit": "mm",
+      "uncertainty": "SD 2.37 mm",
+      "quote": "Measurements for the trachea showed a mean value of 19.97 mm (SD 2.37 mm).",
+      "where": "Abstract, Results",
+      "source": "prince-stark-2002-thyroid-trachea",
+      "specimen": "adults, routine chest CT"
+    },
+    {
+      "id": "human-trachea-diameter-upper-limit",
+      "animal": "human",
+      "level": "organ",
+      "structure": "trachea",
+      "parent": "lungs",
+      "quantity": "diameter",
+      "value": 25,
+      "range": null,
+      "unit": "mm",
+      "uncertainty": null,
+      "quote": "Assuming a normative range that encompasses three standard deviations from the mean or 99.7% of the normal population, the upper limits of normal for coronal and sagittal diameters, respectively, in men aged 20-79, are 25 mm and 27 mm;",
+      "where": "Abstract",
+      "source": "breatnach-1984-trachea",
+      "specimen": "men aged 20–79, chest radiographs",
+      "note": "Upper limit of normal (coronal), not a mean; women 21 mm/23 mm; lower limit 13 mm men, 10 mm women."
+    },
+    {
+      "id": "human-lung-mass-right-men",
+      "animal": "human",
+      "level": "organ",
+      "structure": "lungs",
+      "parent": "body",
+      "quantity": "mass",
+      "value": 445,
+      "range": [
+        185,
+        967
+      ],
+      "unit": "g",
+      "uncertainty": null,
+      "quote": "The mean weight of the brain was 1407 g (range, 1070-1767 g), that of the liver was 1561 g (range, 838-2584 g), that of the spleen was 139 g (range, 43-344 g), that of the right lung was 445 g (range, 185-967 g), that of the left lung was 395 g (range, 186-885 g), that of the right kidney was 129 g (range, 79-223 g), and that of the left kidney was 137 g (range, 74-235 g).",
+      "where": "Abstract",
+      "source": "molina-dimaio-2012-organs",
+      "specimen": "adult men",
+      "note": "right lung; left lung 395 g"
+    },
+    {
+      "id": "human-lung-volume-fixed",
+      "animal": "human",
+      "level": "organ",
+      "structure": "lungs",
+      "parent": "body",
+      "quantity": "volume",
+      "value": 4300,
+      "range": null,
+      "unit": "mL",
+      "uncertainty": null,
+      "quote": "The age range was 19 to 40 yr, average body weight was 74 kg, and the average fixed lung volume was 4,300 ml.",
+      "where": "Abstract",
+      "source": "crapo-1982-lung-cells",
+      "specimen": "8 normal human lungs, ages 19–40"
+    },
+    {
+      "id": "human-liver-diameter",
+      "animal": "human",
+      "level": "organ",
+      "structure": "liver",
+      "parent": "body",
+      "quantity": "length",
+      "value": 14.0,
+      "range": [
+        9.4,
+        21.3
+      ],
+      "unit": "cm",
+      "uncertainty": "SD 1.7 cm",
+      "quote": "The average measured liver diameter (midclavicular line) +/- SD was 14.0 +/- 1.7 cm (median, 13.9 cm; range, 9.4-21.3 cm; average in male subjects, 14.5 +/- 1.6 cm; and average in female subjects, 13.5 +/- 1.7 cm).",
+      "where": "Abstract, Results",
+      "source": "kratzer-2003-liver",
+      "specimen": "2080 adults, ultrasound"
+    },
+    {
+      "id": "human-liver-mass-men",
+      "animal": "human",
+      "level": "organ",
+      "structure": "liver",
+      "parent": "body",
+      "quantity": "mass",
+      "value": 1561,
+      "range": [
+        838,
+        2584
+      ],
+      "unit": "g",
+      "uncertainty": null,
+      "quote": "The mean weight of the brain was 1407 g (range, 1070-1767 g), that of the liver was 1561 g (range, 838-2584 g), that of the spleen was 139 g (range, 43-344 g), that of the right lung was 445 g (range, 185-967 g), that of the left lung was 395 g (range, 186-885 g), that of the right kidney was 129 g (range, 79-223 g), and that of the left kidney was 137 g (range, 74-235 g).",
+      "where": "Abstract",
+      "source": "molina-dimaio-2012-organs",
+      "specimen": "adult men"
+    },
+    {
+      "id": "human-gallbladder-volume",
+      "animal": "human",
+      "level": "organ",
+      "structure": "gallbladder",
+      "parent": "liver",
+      "quantity": "volume",
+      "value": 18.5,
+      "range": null,
+      "unit": "mL",
+      "uncertainty": "SD 6.0 mL",
+      "quote": "It was not observed any statistically significative difference between the two groups (fasting volume: 18.5 +/- 6.0 ml in men and 15.2 +/- 5.1 ml in women;",
+      "where": "Abstract",
+      "source": "paradiso-1982-gallbladder",
+      "specimen": "12 healthy men (women 15.2 mL), fasting, ultrasound",
+      "note": "No sourced linear size found."
+    },
+    {
+      "id": "human-pancreas-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "pancreas",
+      "parent": "body",
+      "quantity": "length",
+      "value": 25,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "Initially, the first measured parameters consisted of length (25 cm) and volume (45 cm^3).",
+      "where": "BioNumbers record, comments (p.2)",
+      "source": "bn-ionescu-tirgoviste-2015-pancreas",
+      "specimen": "one healthy donor pancreas"
+    },
+    {
+      "id": "human-spleen-mass-men",
+      "animal": "human",
+      "level": "organ",
+      "structure": "spleen",
+      "parent": "body",
+      "quantity": "mass",
+      "value": 139,
+      "range": [
+        43,
+        344
+      ],
+      "unit": "g",
+      "uncertainty": null,
+      "quote": "The mean weight of the brain was 1407 g (range, 1070-1767 g), that of the liver was 1561 g (range, 838-2584 g), that of the spleen was 139 g (range, 43-344 g), that of the right lung was 445 g (range, 185-967 g), that of the left lung was 395 g (range, 186-885 g), that of the right kidney was 129 g (range, 79-223 g), and that of the left kidney was 137 g (range, 74-235 g).",
+      "where": "Abstract",
+      "source": "molina-dimaio-2012-organs",
+      "specimen": "adult men",
+      "note": "No sourced mean spleen length found (Chow et al. 2016 only cites a 12 cm upper limit)."
+    },
+    {
+      "id": "human-stomach-volume",
+      "animal": "human",
+      "level": "organ",
+      "structure": "stomach",
+      "parent": "body",
+      "quantity": "volume",
+      "value": 1,
+      "range": null,
+      "unit": "L",
+      "uncertainty": null,
+      "quote": "However, in vivo data from textbooks indicate that the full stomach has a volume of about 1 L",
+      "where": "BioNumbers record, comments",
+      "source": "bn-helander-2014-stomach",
+      "specimen": null
+    },
+    {
+      "id": "human-stomach-volume-max",
+      "animal": "human",
+      "level": "organ",
+      "structure": "stomach",
+      "parent": "body",
+      "quantity": "volume",
+      "value": 4,
+      "range": null,
+      "unit": "L",
+      "uncertainty": null,
+      "quote": "The reservoir function of stomach is achieved through the flexible volume of the stomach, which can expand to accommodate food up to a volume of about 4 L.",
+      "where": "BioNumbers record, comments",
+      "source": "bn-kong-singh-2008-stomach",
+      "specimen": null
+    },
+    {
+      "id": "human-esophagus-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "esophagus",
+      "parent": "body",
+      "quantity": "length",
+      "value": 25,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "Anatomy of the Esophagus The esophagus is a muscular tube about ten inches (25 cm.) long, extending from the hypopharynx to the stomach .",
+      "where": "Anatomy of the Esophagus (https://training.seer.cancer.gov/ugi/anatomy/esophagus.html)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-small-intestine-length-seer",
+      "animal": "human",
+      "level": "organ",
+      "structure": "small-intestine",
+      "parent": "body",
+      "quantity": "length",
+      "value": 600,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "The complete small intestine is approximately 600 cm (20 feet) long and coiled in loops, which fill most of the abdominal cavity.",
+      "where": "Anatomy of the Small Intestine (https://training.seer.cancer.gov/ugi/anatomy/intestine.html)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-small-intestine-diameter-seer",
+      "animal": "human",
+      "level": "organ",
+      "structure": "small-intestine",
+      "parent": "body",
+      "quantity": "diameter",
+      "value": 2.5,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "Anatomy of the Small Intestine The small intestine is a tube measuring about 2.5 cm in diameter .",
+      "where": "Anatomy of the Small Intestine (https://training.seer.cancer.gov/ugi/anatomy/intestine.html)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-small-intestine-length-helander",
+      "animal": "human",
+      "level": "organ",
+      "structure": "small-intestine",
+      "parent": "body",
+      "quantity": "length",
+      "value": 291,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "Range small intestine diameter 2.5cm length 291cm: large intestine diameter 4.8cm length 190cm",
+      "where": "BioNumbers record (value field), p.685",
+      "source": "bn-helander-2014-gut",
+      "specimen": null,
+      "note": "Disagrees with SEER 600 cm (autopsy/relaxed vs in-vivo lengths); both recorded."
+    },
+    {
+      "id": "human-duodenum-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "duodenum",
+      "parent": "small-intestine",
+      "quantity": "length",
+      "value": 25,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "It extends from the pyloric sphincter to the ileocecal valve, where it joins the large intestine and is comprised of three parts: Duodenum Approximately 25 cm long; proximal end of small intestine; joined to stomach by the pyloric sphincter.",
+      "where": "Anatomy of the Small Intestine (https://training.seer.cancer.gov/ugi/anatomy/intestine.html)",
+      "source": "seer-training",
+      "specimen": null,
+      "note": "jejunum ~200 cm, ileum ~300 cm on the same page"
+    },
+    {
+      "id": "human-colon-length-seer",
+      "animal": "human",
+      "level": "organ",
+      "structure": "large-intestine",
+      "parent": "body",
+      "quantity": "length",
+      "value": 150,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "The entire colon is about 5 feet (150 cm) long and is divided into five major segments: cecum, ascending colon, transverse colon, descending colon and sigmoid colon.",
+      "where": "Colorectal anatomy (https://training.seer.cancer.gov/colorectal/anatomy/)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-colon-length-pdq",
+      "animal": "human",
+      "level": "organ",
+      "structure": "large-intestine",
+      "parent": "body",
+      "quantity": "length",
+      "value": 5,
+      "range": null,
+      "unit": "ft",
+      "uncertainty": null,
+      "quote": "The colon (large bowel ) is the main part of the large intestine and is about 5 feet long.",
+      "where": "General Information About Colon Cancer",
+      "source": "nci-pdq-colon-treatment-patient",
+      "specimen": null
+    },
+    {
+      "id": "human-large-intestine-diameter",
+      "animal": "human",
+      "level": "organ",
+      "structure": "large-intestine",
+      "parent": "body",
+      "quantity": "diameter",
+      "value": 4.8,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "Range small intestine diameter 2.5cm length 291cm: large intestine diameter 4.8cm length 190cm",
+      "where": "BioNumbers record (value field), p.685",
+      "source": "bn-helander-2014-gut",
+      "specimen": null
+    },
+    {
+      "id": "human-rectum-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "rectum",
+      "parent": "large-intestine",
+      "quantity": "length",
+      "value": 12,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "C209 Rectum Rectal ampulla Approximately 12 cm long; upper third covered by peritoneum; no peritoneum on lower third which is also called the rectal ampulla.",
+      "where": "Colorectal Anatomy & ICD-O-3 table (https://training.seer.cancer.gov/colorectal/anatomy/colorectal-anatomy-and-icdO3.html)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-kidney-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "kidney",
+      "parent": "body",
+      "quantity": "length",
+      "value": 12,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "In the adult, each kidney is approximately 3 cm thick, 6 cm wide, and 12 cm long.",
+      "where": "Kidneys (https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html)",
+      "source": "seer-training",
+      "specimen": "adult",
+      "note": "width 6 cm, thickness 3 cm"
+    },
+    {
+      "id": "human-kidney-mass-men",
+      "animal": "human",
+      "level": "organ",
+      "structure": "kidney",
+      "parent": "body",
+      "quantity": "mass",
+      "value": 129,
+      "range": [
+        79,
+        223
+      ],
+      "unit": "g",
+      "uncertainty": null,
+      "quote": "The mean weight of the brain was 1407 g (range, 1070-1767 g), that of the liver was 1561 g (range, 838-2584 g), that of the spleen was 139 g (range, 43-344 g), that of the right lung was 445 g (range, 185-967 g), that of the left lung was 395 g (range, 186-885 g), that of the right kidney was 129 g (range, 79-223 g), and that of the left kidney was 137 g (range, 74-235 g).",
+      "where": "Abstract",
+      "source": "molina-dimaio-2012-organs",
+      "specimen": "adult men",
+      "note": "right kidney; left 137 g"
+    },
+    {
+      "id": "human-urethra-length-female",
+      "animal": "human",
+      "level": "organ",
+      "structure": "urethra",
+      "parent": "bladder",
+      "quantity": "length",
+      "value": 3.5,
+      "range": [
+        3,
+        4
+      ],
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "In females, the urethra is short, only 3 to 4 cm (about 1.5 inches) long.",
+      "where": "Urethra (https://training.seer.cancer.gov/anatomy/urinary/components/urethra.html)",
+      "source": "seer-training",
+      "specimen": null,
+      "note": "value is midpoint of the quoted 3–4 cm range"
+    },
+    {
+      "id": "human-urethra-length-male",
+      "animal": "human",
+      "level": "organ",
+      "structure": "urethra",
+      "parent": "bladder",
+      "quantity": "length",
+      "value": 20,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "In males, the urethra is much longer, about 20 cm (7 to 8 inches) in length, and transports both urine and semen.",
+      "where": "Urethra (https://training.seer.cancer.gov/anatomy/urinary/components/urethra.html)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-thyroid-lobe-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "thyroid",
+      "parent": "body",
+      "quantity": "length",
+      "value": 61.8,
+      "range": null,
+      "unit": "mm",
+      "uncertainty": "SD 8.6 mm",
+      "quote": "For right and left lobes, the mean width was 15.7+/-2.6 mm and 15.2+/-3.1 mm, the mean thickness was 20.9+/-3.4 mm and 18.9+/-3.4 mm, the mean length was 61.8+/-8.6 mm and 58.5+/-8.3 mm, the mean estimated volume of each lobe was 8.8+/-3.1 cm(3) and 7.6+/-3.0 cm(3), respectively.",
+      "where": "Abstract",
+      "source": "lee-2006-thyroid",
+      "specimen": "Korean adults, neck CT",
+      "note": "right lobe"
+    },
+    {
+      "id": "human-thyroid-width",
+      "animal": "human",
+      "level": "organ",
+      "structure": "thyroid",
+      "parent": "body",
+      "quantity": "width",
+      "value": 28.79,
+      "range": null,
+      "unit": "mm",
+      "uncertainty": "SD 6.57 mm",
+      "quote": "RESULTS: The mean value for the transverse diameter of the thyroid gland was 28.79 mm (SD 6.57 mm).",
+      "where": "Abstract",
+      "source": "prince-stark-2002-thyroid-trachea",
+      "specimen": "adults, chest CT"
+    },
+    {
+      "id": "human-skin-thickness",
+      "animal": "human",
+      "level": "organ",
+      "structure": "skin",
+      "parent": "body",
+      "quantity": "thickness",
+      "value": 2,
+      "range": null,
+      "unit": "mm",
+      "uncertainty": null,
+      "quote": "The skin is the body's largest organ; covering the entire outside of the body, it is about 2 mm thick and weighs approximately six pounds.",
+      "where": "Anatomy of the Skin (https://training.seer.cancer.gov/melanoma/anatomy/)",
+      "source": "seer-training",
+      "specimen": null,
+      "note": "mass about six pounds"
+    },
+    {
+      "id": "human-epidermis-thickness",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "epidermis",
+      "parent": "skin",
+      "quantity": "thickness",
+      "value": null,
+      "range": [
+        0.05,
+        1.5
+      ],
+      "unit": "mm",
+      "uncertainty": null,
+      "quote": "The thickness of the epidermis varies in different types of skin; it is only .05 mm thick on the eyelids, and is 1.5 mm thick on the palms and the soles of the feet.",
+      "where": "Layers of the Skin (https://training.seer.cancer.gov/melanoma/anatomy/layers.html)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-dermis-thickness",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "dermis",
+      "parent": "skin",
+      "quantity": "thickness",
+      "value": null,
+      "range": [
+        1.5,
+        4
+      ],
+      "unit": "mm",
+      "uncertainty": null,
+      "quote": "The dermis is located beneath the epidermis and is the thickest of the three layers of the skin (1.5 to 4 mm thick), making up approximately 90 percent of the thickness of the skin.",
+      "where": "Layers of the Skin (https://training.seer.cancer.gov/melanoma/anatomy/layers.html)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-testis-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "testis",
+      "parent": "body",
+      "quantity": "length",
+      "value": 5,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "Structure Each testis is an oval structure about 5 cm long and 3 cm in diameter .",
+      "where": "Testes (https://training.seer.cancer.gov/anatomy/reproductive/male/testes.html)",
+      "source": "seer-training",
+      "specimen": null,
+      "note": "diameter 3 cm"
+    },
+    {
+      "id": "human-epididymis-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "epididymis",
+      "parent": "testis",
+      "quantity": "length",
+      "value": 6,
+      "range": null,
+      "unit": "m",
+      "uncertainty": null,
+      "quote": "Each epididymis is a long (about 6 meters) tube that is tightly coiled to form a comma-shaped organ located along the superior and posterior margins of the testes.",
+      "where": "Duct System (https://training.seer.cancer.gov/anatomy/reproductive/male/duct.html)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-ovary-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "ovary",
+      "parent": "body",
+      "quantity": "length",
+      "value": 3.5,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "Each ovary is a solid, ovoid structure about the size and shape of an almond, about 3.5 cm in length, 2 cm wide, and 1 cm thick.",
+      "where": "Ovaries (https://training.seer.cancer.gov/anatomy/reproductive/female/ovaries.html)",
+      "source": "seer-training",
+      "specimen": null,
+      "note": "width 2 cm, thickness 1 cm"
+    },
+    {
+      "id": "human-vagina-length",
+      "animal": "human",
+      "level": "organ",
+      "structure": "vagina",
+      "parent": "body",
+      "quantity": "length",
+      "value": 10,
+      "range": null,
+      "unit": "cm",
+      "uncertainty": null,
+      "quote": "Vagina The vagina is a fibromuscular tube, about 10 cm long, that extends from the cervix of the uterus to the outside.",
+      "where": "Genital Tract (https://training.seer.cancer.gov/anatomy/reproductive/female/tract.html)",
+      "source": "seer-training",
+      "specimen": null
+    },
+    {
+      "id": "human-alveolus-count",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "alveolus",
+      "parent": "lungs",
+      "quantity": "count",
+      "value": 480000000.0,
+      "range": [
+        274000000.0,
+        790000000.0
+      ],
+      "unit": "alveoli",
+      "uncertainty": null,
+      "quote": "In six adult human lungs, the mean alveolar number was 480 million (range: 274-790 million; coefficient of variation: 37%).",
+      "where": "Abstract",
+      "source": "ochs-2004-alveoli",
+      "specimen": "6 adult lungs (pair)"
+    },
+    {
+      "id": "human-alveolus-volume",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "alveolus",
+      "parent": "lungs",
+      "quantity": "volume",
+      "value": 4200000.0,
+      "range": [
+        3300000.0,
+        4800000.0
+      ],
+      "unit": "µm^3",
+      "uncertainty": null,
+      "quote": "The mean size of a single alveolus was rather constant with 4.2 x 10(6) microm3 (range: 3.3-4.8 x 10(6) microm3; coefficient of variation: 10%), irrespective of the lung size.",
+      "where": "Abstract",
+      "source": "ochs-2004-alveoli",
+      "specimen": null,
+      "note": "Volume only; a diameter is not stated and is not computed here."
+    },
+    {
+      "id": "human-nephron-count-seer",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "nephron",
+      "parent": "kidney",
+      "quantity": "count",
+      "value": 1000000.0,
+      "range": null,
+      "unit": "nephrons per kidney",
+      "uncertainty": null,
+      "quote": "Each kidney contains over a million functional units, called nephrons, in the parenchyma (cortex and medulla).",
+      "where": "Kidneys (https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html)",
+      "source": "seer-training",
+      "specimen": null,
+      "note": "\"over a million\""
+    },
+    {
+      "id": "human-nephron-count-bertram",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "nephron",
+      "parent": "kidney",
+      "quantity": "count",
+      "value": null,
+      "range": [
+        900000.0,
+        1000000.0
+      ],
+      "unit": "nephrons per kidney",
+      "uncertainty": null,
+      "quote": "Whereas the studies agree that average nephron number is approximately 900,000 to 1 million per kidney, numbers for individual kidneys range from approximately 200,000 to >2.5 million.",
+      "where": "Abstract",
+      "source": "bertram-2011-nephron-number",
+      "specimen": null
+    },
+    {
+      "id": "human-islet-diameter",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "islet-of-langerhans",
+      "parent": "pancreas",
+      "quantity": "diameter",
+      "value": 130,
+      "range": null,
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "Mean diameter of islet of Langerhans Value 130 μm Organism Human Homo sapiens",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-rorsman-braun-2013-islet",
+      "specimen": null
+    },
+    {
+      "id": "human-islet-count",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "islet-of-langerhans",
+      "parent": "pancreas",
+      "quantity": "count",
+      "value": 250000.0,
+      "range": null,
+      "unit": "islets",
+      "uncertainty": null,
+      "quote": "The human pancreas contains ~250,000 individual islets of Langerhans.",
+      "where": "BioNumbers record, comments",
+      "source": "bn-howell-1995-islet-number",
+      "specimen": null
+    },
+    {
+      "id": "human-cortex-thickness",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "cerebral-cortex",
+      "parent": "brain",
+      "quantity": "thickness",
+      "value": 2.5,
+      "range": [
+        1,
+        4.5
+      ],
+      "unit": "mm",
+      "uncertainty": null,
+      "quote": "Thickness of cerebral cortex Range ~2.5 (1 - 4.5) mm",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-fischl-dale-2000-cortex",
+      "specimen": null
+    },
+    {
+      "id": "human-neocortex-thickness",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "cerebral-cortex",
+      "parent": "brain",
+      "quantity": "thickness",
+      "value": 2.69,
+      "range": null,
+      "unit": "mm",
+      "uncertainty": null,
+      "quote": "Neocortical thickness Value 2.69 mm",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-pakkenberg-1997-neocortex",
+      "specimen": null,
+      "note": "stereology; no significant sex difference"
+    },
+    {
+      "id": "human-sarcomere-length",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "sarcomere",
+      "parent": "skeletal-muscle-fibre",
+      "quantity": "length",
+      "value": 2.84,
+      "range": null,
+      "unit": "µm",
+      "uncertainty": "±0.16 µm",
+      "quote": "Mean sarcomere lengths increased (p=0.031) from 2.84±0.16μm at 50° of knee flexion to 3.17±0.13μm at 110° of knee flexion.",
+      "where": "Abstract",
+      "source": "chen-2016-sarcomere",
+      "specimen": "vastus lateralis, in vivo, 50° knee flexion"
+    },
+    {
+      "id": "human-glomerulus-podocyte-count",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "glomerulus",
+      "parent": "nephron",
+      "quantity": "count",
+      "value": 558,
+      "range": [
+        431,
+        746
+      ],
+      "unit": "podocytes per glomerulus",
+      "uncertainty": null,
+      "quote": "Adult glomeruli contained significantly more cells than glomeruli from children, including 558 podocytes (IQR=431-746; P<0.01), 1383 NECs (IQR=998-2042; P<0.001), and 367 PECs (IQR=309-673; P<0.001).",
+      "where": "Abstract",
+      "source": "puelles-2015-podocytes",
+      "specimen": "adult Caucasian-American men, autopsy (median, IQR)"
+    },
+    {
+      "id": "human-microvillus-length",
+      "animal": "human",
+      "level": "tissue",
+      "structure": "microvillus",
+      "parent": "enterocyte",
+      "quantity": "length",
+      "value": 1,
+      "range": null,
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "The microvilli are of uniform length (approximately 1 µm) and constitute the brush border of light microscopy",
+      "where": "BioNumbers record, comments (p.269)",
+      "source": "bn-young-wheater-microvilli",
+      "specimen": null,
+      "note": "organism unspecified in the textbook"
+    },
+    {
+      "id": "human-neuron-length",
+      "animal": "human",
+      "level": "cell",
+      "structure": "neuron",
+      "parent": "spinal-cord",
+      "quantity": "length",
+      "value": 1,
+      "range": null,
+      "unit": "m",
+      "uncertainty": null,
+      "quote": "Length of neuron from base of spine to big toe-longest cell in human body Range ≤1 meter",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-fletcher-theriot-2004-neuron",
+      "specimen": null,
+      "note": "upper bound for the longest neurons (axon to the big toe)"
+    },
+    {
+      "id": "human-cell-size-range-marguerat",
+      "animal": "human",
+      "level": "cell",
+      "structure": "neuron",
+      "parent": "spinal-cord",
+      "quantity": "length",
+      "value": 1,
+      "range": null,
+      "unit": "m",
+      "uncertainty": null,
+      "quote": "cells in the human body range in size over nearly six orders of magnitude, from small lymphocytes approximately 7µm in diameter to large liver cells (50–100µm) and giant neurons that can stretch over 1 m to the tips of their axons.",
+      "where": "BioNumbers record, comments (p.560)",
+      "source": "bn-marguerat-bahler-2012-cell-size",
+      "specimen": null,
+      "note": "\"over 1 m\"; same sentence gives lymphocytes ~7 µm, liver cells 50–100 µm"
+    },
+    {
+      "id": "human-hepatocyte-size-marguerat",
+      "animal": "human",
+      "level": "cell",
+      "structure": "hepatocyte",
+      "parent": "liver",
+      "quantity": "diameter",
+      "value": null,
+      "range": [
+        50,
+        100
+      ],
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "cells in the human body range in size over nearly six orders of magnitude, from small lymphocytes approximately 7µm in diameter to large liver cells (50–100µm) and giant neurons that can stretch over 1 m to the tips of their axons.",
+      "where": "BioNumbers record, comments (p.560)",
+      "source": "bn-marguerat-bahler-2012-cell-size",
+      "specimen": null,
+      "note": "Disagrees with the 15 µm cube edge below (textbook value); both recorded."
+    },
+    {
+      "id": "human-hepatocyte-edge",
+      "animal": "human",
+      "level": "cell",
+      "structure": "hepatocyte",
+      "parent": "liver",
+      "quantity": "length",
+      "value": 15,
+      "range": null,
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "Length of edge of hepatocyte (a roughly cubical cell) Value 15 µm",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-wisniewski-2014-hepatocyte",
+      "specimen": null,
+      "note": "primary source Lodish et al., Molecular Cell Biology 4th ed.; organism unspecified"
+    },
+    {
+      "id": "human-cardiomyocyte-length",
+      "animal": "human",
+      "level": "cell",
+      "structure": "cardiomyocyte",
+      "parent": "heart",
+      "quantity": "length",
+      "value": 141,
+      "range": null,
+      "unit": "µm",
+      "uncertainty": "±9 µm",
+      "quote": "Compared with cells from patients with NCA, myocyte length was 40% longer in hearts from patients with ICM (197 +/- 8 versus 141 +/- 9 microns, p less than 0.01), cell width was not significantly different, and cell length/width ratio was 49% greater (11.2 +/- 0.9 versus 7.5 +/- 0.6, p less than 0.01).",
+      "where": "Abstract",
+      "source": "gerdes-1992-cardiomyocytes",
+      "specimen": "left ventricle, 3 nonfailing donor hearts (NCA)",
+      "note": "Length/width ratio 7.5 in normal hearts; width not stated in abstract and not computed."
+    },
+    {
+      "id": "human-alveolar-type-1-volume",
+      "animal": "human",
+      "level": "cell",
+      "structure": "alveolar-type-1-cell",
+      "parent": "alveolus",
+      "quantity": "volume",
+      "value": 1764,
+      "range": null,
+      "unit": "µm^3",
+      "uncertainty": null,
+      "quote": "Alveolar type I epithelial cells were found to comprise 8% of the cells and to be one of the largest cells, having a mean volume of 1,764 micrometers 3 and covering an average of 5,098 micrometers 2 of alveolar surface.",
+      "where": "Abstract",
+      "source": "crapo-1982-lung-cells",
+      "specimen": "normal human lungs, ages 19–40",
+      "note": "Covers 5,098 µm^2 of alveolar surface; no linear size stated."
+    },
+    {
+      "id": "human-podocyte-count",
+      "animal": "human",
+      "level": "cell",
+      "structure": "podocyte",
+      "parent": "glomerulus",
+      "quantity": "count",
+      "value": 558,
+      "range": [
+        431,
+        746
+      ],
+      "unit": "podocytes per glomerulus",
+      "uncertainty": null,
+      "quote": "Adult glomeruli contained significantly more cells than glomeruli from children, including 558 podocytes (IQR=431-746; P<0.01), 1383 NECs (IQR=998-2042; P<0.001), and 367 PECs (IQR=309-673; P<0.001).",
+      "where": "Abstract",
+      "source": "puelles-2015-podocytes",
+      "specimen": null,
+      "note": "No sourced podocyte linear size found."
+    },
+    {
+      "id": "human-enterocyte-volume",
+      "animal": "human",
+      "level": "cell",
+      "structure": "enterocyte",
+      "parent": "small-intestine",
+      "quantity": "volume",
+      "value": 1400,
+      "range": null,
+      "unit": "µm^3",
+      "uncertainty": null,
+      "quote": "Enterocyte volume Range ~1,400 µm^3 Organism Human Homo sapiens",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-wisniewski-2012-enterocyte",
+      "specimen": null
+    },
+    {
+      "id": "human-osteocyte-lacuna-length",
+      "animal": "human",
+      "level": "cell",
+      "structure": "osteocyte",
+      "parent": "femur",
+      "quantity": "length",
+      "value": 18.9,
+      "range": null,
+      "unit": "µm",
+      "uncertainty": "SD 4.9 µm",
+      "quote": "The average dimensions were of 18.9±4.9μm in length, 9.2±2.1μm in width and 4.8±1.1μm in depth.",
+      "where": "Abstract",
+      "source": "dong-2014-osteocyte-lacunae",
+      "specimen": "human femoral cortical bone, synchrotron micro-CT",
+      "note": "Size of the lacuna (the cavity the osteocyte occupies), not the cell itself; width 9.2 µm, depth 4.8 µm."
+    },
+    {
+      "id": "human-osteocyte-count",
+      "animal": "human",
+      "level": "cell",
+      "structure": "osteocyte",
+      "parent": "skeleton",
+      "quantity": "count",
+      "value": 42000000000.0,
+      "range": null,
+      "unit": "cells",
+      "uncertainty": null,
+      "quote": "Total number of osteocytes within the average adult human skeleton Range ~4.2E+10",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-buenzli-sims-2015-osteocytes",
+      "specimen": null
+    },
+    {
+      "id": "human-adipocyte-volume",
+      "animal": "human",
+      "level": "cell",
+      "structure": "adipocyte",
+      "parent": "adipose-tissue",
+      "quantity": "volume",
+      "value": 660000,
+      "range": null,
+      "unit": "µm^3",
+      "uncertainty": "±66 (SEM, ×1000 µm^3)",
+      "quote": "Volume of fat cell Range 469±61 omental: 660±66 subcutaneous 1000хμm^3",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-livingston-1984-adipocyte",
+      "specimen": "human subcutaneous adipocytes (omental 469 ×1000 µm^3)",
+      "note": "value converted from \"660 × 1000 µm^3\" as stated; no diameter computed."
+    },
+    {
+      "id": "human-cone-soma-diameter",
+      "animal": "human",
+      "level": "cell",
+      "structure": "cone-photoreceptor",
+      "parent": "eye",
+      "quantity": "diameter",
+      "value": 16,
+      "range": [
+        12,
+        18
+      ],
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "Cone photoreceptor soma transverse width/diameter Value 16 µm Range: [12,18] µm",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-crooks-kolb-1992-cones",
+      "specimen": null,
+      "note": "extracted visually from figure 1 by BioNumbers"
+    },
+    {
+      "id": "human-rod-soma-diameter",
+      "animal": "human",
+      "level": "cell",
+      "structure": "rod-photoreceptor",
+      "parent": "eye",
+      "quantity": "diameter",
+      "value": 12,
+      "range": [
+        10,
+        14
+      ],
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "Rod photoreceptor soma transverse width/diameter Value 12 µm Range: [10,14] µm",
+      "where": "BioNumbers record (value field)",
+      "source": "bn-crooks-kolb-1992-rods",
+      "specimen": null,
+      "note": "extracted visually from figure 1 by BioNumbers"
+    },
+    {
+      "id": "human-sperm-length",
+      "animal": "human",
+      "level": "cell",
+      "structure": "sperm",
+      "parent": "testis",
+      "quantity": "length",
+      "value": 40.2,
+      "range": null,
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "The human sperm cell was modeled as a long cylinder with length 40.2 µm and a radius of 0.42 µm",
+      "where": "BioNumbers record, comments",
+      "source": "bn-devireddy-2000-sperm",
+      "specimen": null,
+      "note": "model dimensions used in a cryobiology paper"
+    },
+    {
+      "id": "human-neutrophil-diameter",
+      "animal": "human",
+      "level": "cell",
+      "structure": "neutrophil",
+      "parent": "blood",
+      "quantity": "diameter",
+      "value": 8.4,
+      "range": [
+        7.3,
+        9.7
+      ],
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "Diameter of neutrophil Value 8.4 µm Range: 7.3-9.7",
+      "where": "BioNumbers record (value field), table 1",
+      "source": "bn-downey-1990-neutrophil",
+      "specimen": null
+    },
+    {
+      "id": "human-monocyte-diameter",
+      "animal": "human",
+      "level": "cell",
+      "structure": "monocyte",
+      "parent": "blood",
+      "quantity": "diameter",
+      "value": 8.79,
+      "range": [
+        7.72,
+        9.99
+      ],
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "Diameter of monocyte Value 8.79 µm Range: 7.72-9.99",
+      "where": "BioNumbers record (value field), table 1",
+      "source": "bn-downey-1990-monocyte",
+      "specimen": null
+    },
+    {
+      "id": "human-lymphocyte-diameter",
+      "animal": "human",
+      "level": "cell",
+      "structure": "lymphocyte",
+      "parent": "blood",
+      "quantity": "diameter",
+      "value": 7.3,
+      "range": [
+        6.8,
+        7.8
+      ],
+      "unit": "µm",
+      "uncertainty": null,
+      "quote": "The calculated cell diameters were 6.8 (6.2-7.4)µm and 7.3 (6.8-7.8)µm respectively.",
+      "where": "BioNumbers record, method (summary)",
+      "source": "bn-kuse-1985-lymphocyte",
+      "specimen": "305 normal controls (the 6.8 µm value is CLL patients)"
+    }
+  ]
+}
