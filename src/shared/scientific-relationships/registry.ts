@@ -529,6 +529,18 @@ registerRelationship({ from: 'instrument:production-internet', to: 'instrument:p
 registerRelationship({ from: 'instrument:architecture', to: 'instrument:production-compute', type: 'explains', context: '“A modern personal computer processor can operate in the gigaflop range” (DOE)', source: 'doe-explains-exascale' });
 registerRelationship({ from: 'instrument:production-compute', to: 'instrument:datacentres', type: 'part-of', context: 'rendering and encoding at scale run in data centres', source: 'lbnl-2025-datacentre' });
 
+// ---------------------------------------------------------------- Phase 28: universe-map scales (encyclopedia readings)
+for (const [g, label, z] of [['outer-solar-system', 'The Sun’s outer realm: heliosphere, Kuiper Belt, Oort Cloud', 13.55], ['milky-way', 'The Milky Way’s structure: arms, bar, halo, globular clusters', 20.9], ['clusters', 'Galaxy groups, clusters and superclusters', 23.75], ['cosmic-web', 'The cosmic web and redshift surveys', 25.0], ['deep-universe', 'The deep universe: the most distant galaxies and quasars', 26.6]] as [string, string, number][]) {
+  registerEntity(E(`structure:cosmos-${g}`, label, `#/cosmic/map?z=${z}`, 'Universe map scale (Phase 28)'));
+}
+registerRelationship({ from: 'body:voyager-1', to: 'structure:cosmos-outer-solar-system', type: 'explains', context: 'crossed the heliopause on 2012-08-25 at about 122 AU', source: 'nasa-voyager-interstellar-mission' });
+registerRelationship({ from: 'body:voyager-2', to: 'structure:cosmos-outer-solar-system', type: 'explains', context: 'crossed the heliopause on 2018-11-05', source: 'nasa-voyager-interstellar-mission' });
+registerRelationship({ from: 'body:sun', to: 'structure:cosmos-outer-solar-system', type: 'part-of', context: 'the heliosphere is the bubble of the Sun’s wind', source: 'nasa-heliosphere' });
+registerRelationship({ from: 'galaxy:milky-way', to: 'structure:cosmos-milky-way', type: 'explains', context: 'spiral arms fitted to maser parallaxes; bar, bulge and halo', source: 'reid-2019-arms' });
+registerRelationship({ from: 'galaxy:milky-way', to: 'structure:cosmos-clusters', type: 'part-of', context: 'the Local Group lies inside the Laniakea supercluster', source: 'tully-2014-laniakea' });
+registerRelationship({ from: 'structure:cosmos-cosmic-web', to: 'context:cosmic-expansion', type: 'explains', context: 'survey galaxies are placed by redshift, converted to comoving distance', source: 'huchra-2012-2mrs' });
+registerRelationship({ from: 'structure:cosmos-deep-universe', to: 'context:cmb', type: 'part-of', context: 'the most distant galaxies lie just inside the last-scattering surface', source: 'naidu-2026-momz14' });
+
 export const getEntity = (id: string) => REGISTRY.get(id);
 export const allEntities = () => [...REGISTRY.values()];
 export const relationshipsFrom = (id: string) => RELATIONSHIPS.filter((r) => r.from === id);

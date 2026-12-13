@@ -12,6 +12,9 @@ import { CATEGORIES, entriesIn, entryForEntity, getEntry, searchEntries, useEncy
 import { getSource } from '@/shared/sources/sources';
 import { SourceLinks } from './SourcesView';
 
+/** Universe-map scale (log₁₀ view radius, m) for each Phase 28 reading group; matches GROUP_Z in UniverseMapView. */
+const COSMOS_Z: Record<string, number> = { 'outer-solar-system': 13.55, 'milky-way': 20.9, clusters: 23.75, 'cosmic-web': 25.0, 'deep-universe': 26.6 };
+
 /** Quoted entry text with its credit line. `limit` shows only the first n sections. */
 export function EntryBody({ entry, limit }: { entry: EncyclopediaEntry; limit?: number }) {
   const sections = limit ? entry.sections.slice(0, limit) : entry.sections;
@@ -72,7 +75,7 @@ export default function EncyclopediaDrawer() {
   if (!enc) return null;
   const entry = enc !== 'index' ? getEntry(enc) : undefined;
   const hits = new Set(searchEntries(q).map((e) => e.id));
-  const route = entry?.category === 'radiation' ? `/spectral?lambda=${entry.exampleWavelengthM}` : entry?.category === 'celestial' ? `/cosmic/${entry.entity.split(':')[1]}` : entry?.category === 'element' ? `/atomic/element/${entry.entity.split(':')[1]}` : entry?.category === 'molecule' ? `/atomic/molecules/${entry.entity.split(':')[1]}` : entry?.category === 'production' ? `/engineering/production?tab=${entry.entity.split(':')[1].replace('production-', '')}` : null;
+  const route = entry?.category === 'radiation' ? `/spectral?lambda=${entry.exampleWavelengthM}` : entry?.category === 'celestial' ? `/cosmic/${entry.entity.split(':')[1]}` : entry?.category === 'element' ? `/atomic/element/${entry.entity.split(':')[1]}` : entry?.category === 'molecule' ? `/atomic/molecules/${entry.entity.split(':')[1]}` : entry?.category === 'production' ? `/engineering/production?tab=${entry.entity.split(':')[1].replace('production-', '')}` : entry?.category === 'cosmos' ? `/cosmic/map?z=${COSMOS_Z[entry.entity.split(':')[1].replace('cosmos-', '')] ?? 20.9}` : null;
   const openRoute = (r: string) => { const sep = r.includes('?') ? '&' : '?'; navigate(`${r}${sep}enc=${entry!.id}`); };
   return (
     <aside className={`panel enc-drawer ${collapsed ? 'collapsed' : ''}`} aria-label="Encyclopedia drawer">
@@ -86,7 +89,7 @@ export default function EncyclopediaDrawer() {
         {entry ? (
           <>
             <h2 style={{ margin: '0 0 6px', fontWeight: 400 }}>{entry.title}</h2>
-            {route && `#${route}`.split('?')[0] !== `#/${path.join('/')}` && <button className="chip" onClick={() => openRoute(route)}>{entry!.category === 'radiation' ? 'Show in the Spectral atlas →' : entry!.category === 'celestial' ? 'Open in Cosmic mode →' : entry!.category === 'production' ? 'Open in Production science →' : 'Open in Atomic mode →'}</button>}
+            {route && `#${route}`.split('?')[0] !== `#/${path.join('/')}` && <button className="chip" onClick={() => openRoute(route)}>{entry!.category === 'radiation' ? 'Show in the Spectral atlas →' : entry!.category === 'celestial' ? 'Open in Cosmic mode →' : entry!.category === 'production' ? 'Open in Production science →' : entry!.category === 'cosmos' ? 'Show on the universe map →' : 'Open in Atomic mode →'}</button>}
             {route && path[0] === 'spectral' && (path[1] ?? '') === '' && <button className="chip" onClick={() => openRoute(route)}>Go to a typical wavelength →</button>}
             <EntryBody entry={entry} />
             {entry.seeAlso.length > 0 && <>

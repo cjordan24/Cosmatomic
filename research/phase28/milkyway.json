@@ -1,0 +1,1243 @@
+{
+  "sources": [
+    {
+      "id": "reid-2019-arms",
+      "kind": "journal-article",
+      "citation": "Reid, M. J., Menten, K. M., Brunthaler, A., Zheng, X. W., Dame, T. M., Xu, Y., Li, J., Sakai, N., Wu, Y., Immer, K., Zhang, B., Sanna, A., Moscadelli, L., Rygl, K. L. J., Bartkiewicz, A., Hu, B., Quiroga-Nuñez, L. H., & van Langevelde, H. J. (2019). Trigonometric Parallaxes of High-mass Star-forming Regions: Our View of the Milky Way. The Astrophysical Journal, 885(2), 131. https://doi.org/10.3847/1538-4357/ab4a11 (arXiv:1910.03357)",
+      "title": "Trigonometric Parallaxes of High-mass Star-forming Regions: Our View of the Milky Way",
+      "authors": "M. J. Reid, K. M. Menten, A. Brunthaler, X. W. Zheng, T. M. Dame, Y. Xu, J. Li, N. Sakai, Y. Wu, K. Immer, B. Zhang, A. Sanna, L. Moscadelli, K. L. J. Rygl, A. Bartkiewicz, B. Hu, L. H. Quiroga-Nuñez, H. J. van Langevelde",
+      "year": 2019,
+      "institution": "BeSSeL Survey / VERA (Center for Astrophysics | Harvard & Smithsonian et al.)",
+      "url": "https://arxiv.org/abs/1910.03357",
+      "doi": "10.3847/1538-4357/ab4a11",
+      "license": "Not openly licensed (journal © publisher; arXiv.org perpetual, non-exclusive licence to distribute). Numeric values with short quotes only.",
+      "authorBio": null,
+      "usedFor": [
+        "log-periodic spiral-arm parameters (Table 2)",
+        "R0 and Theta0",
+        "definition of Galactocentric azimuth beta"
+      ]
+    },
+    {
+      "id": "bland-hawthorn-gerhard-2016",
+      "kind": "journal-article",
+      "citation": "Bland-Hawthorn, J., & Gerhard, O. (2016). The Galaxy in Context: Structural, Kinematic, and Integrated Properties. Annual Review of Astronomy and Astrophysics, 54, 529–596. https://doi.org/10.1146/annurev-astro-081915-023441 (arXiv:1602.07702)",
+      "title": "The Galaxy in Context: Structural, Kinematic, and Integrated Properties",
+      "authors": "Joss Bland-Hawthorn, Ortwin Gerhard",
+      "year": 2016,
+      "institution": "University of Sydney; Max-Planck-Institut für extraterrestrische Physik",
+      "url": "https://arxiv.org/abs/1602.07702",
+      "doi": "10.1146/annurev-astro-081915-023441",
+      "license": "Not openly licensed (journal © publisher; arXiv.org perpetual, non-exclusive licence to distribute). Numeric values with short quotes only.",
+      "authorBio": null,
+      "usedFor": [
+        "bar angle and half-length",
+        "box/peanut bulge size and mass",
+        "stellar halo mass and extent",
+        "virial radius and mass"
+      ],
+      "note": "REUSED existing app source id bland-hawthorn-gerhard-2016 (same work)"
+    },
+    {
+      "id": "harris-1996-gc-vii-195",
+      "kind": "database",
+      "citation": "Harris, W. E. (1996). A Catalog of Parameters for Globular Clusters in the Milky Way. Astronomical Journal, 112, 1487 (revision of April 1, 1996). VizieR catalogue VII/195, CDS Strasbourg; accessed via the CfA VizieR mirror.",
+      "title": "Globular Clusters in the Milky Way (Harris, 1996) — VizieR VII/195",
+      "authors": "W. E. Harris",
+      "year": 1996,
+      "institution": "McMaster University / CDS VizieR",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/195/catalog&-out.max=unlimited&-out=ID,Name,RA2000,DE2000,Rsun",
+      "license": "VizieR/CDS terms of use (rights_uri https://cds.unistra.fr/vizier-org/licences_vizier.html, as stated in the VizieR ASU metadata); cite the original paper and catalogue. Numbers only.",
+      "authorBio": null,
+      "usedFor": [
+        "globular-cluster positions and heliocentric distances (superseded April-1996 revision, 146 rows)"
+      ],
+      "doi": null
+    },
+    {
+      "id": "harris-1997-gc-vii-202",
+      "kind": "database",
+      "citation": "Harris, W. E. (1996, rev. 15 May 1997). A Catalog of Parameters for Globular Clusters in the Milky Way. Astronomical Journal, 112, 1487. VizieR catalogue VII/202, CDS Strasbourg; accessed via the CfA VizieR mirror.",
+      "title": "Globular Clusters in the Milky Way (Harris, 1997) — VizieR VII/202",
+      "authors": "W. E. Harris",
+      "year": 1997,
+      "institution": "McMaster University / CDS VizieR",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/202/catalog&-out.max=unlimited&-out=ID,Name,RAJ2000,DEJ2000,Rsun",
+      "license": "VizieR/CDS terms of use (rights_uri https://cds.unistra.fr/vizier-org/licences_vizier.html, as stated in the VizieR ASU metadata); cite the original paper and catalogue. Numbers only.",
+      "authorBio": null,
+      "usedFor": [
+        "globular-cluster positions and heliocentric distances (May-1997 revision, 147 rows)"
+      ],
+      "doi": null
+    },
+    {
+      "id": "baumgardt-2019-gc-vizier",
+      "kind": "database",
+      "citation": "Baumgardt, H., Hilker, M., Sollima, A., & Bellini, A. (2019). Mean proper motions, space orbits and velocity dispersion profiles of Galactic globular clusters derived from Gaia DR2 data. Monthly Notices of the Royal Astronomical Society, 482, 5138. https://doi.org/10.1093/mnras/sty2997. VizieR catalogue J/MNRAS/482/5138 (doi:10.26093/cds/vizier.74825138), accessed via the CfA VizieR mirror.",
+      "title": "Galactic GC mean proper motions & velocities (Baumgardt+, 2019) — VizieR J/MNRAS/482/5138",
+      "authors": "H. Baumgardt, M. Hilker, A. Sollima, A. Bellini",
+      "year": 2019,
+      "institution": "University of Queensland / CDS VizieR",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/MNRAS/482/5138/table1&-out.max=unlimited&-out=Name,RAJ2000,DEJ2000,Rsun,e_Rsun",
+      "doi": "10.1093/mnras/sty2997",
+      "license": "VizieR/CDS terms of use (rights_uri https://cds.unistra.fr/vizier-org/licences_vizier.html, as stated in the VizieR ASU metadata); cite the original paper and catalogue. Numbers only.",
+      "authorBio": null,
+      "usedFor": [
+        "RECOMMENDED: positions and heliocentric distances (kpc, with errors) of 154 Milky Way globular clusters"
+      ]
+    },
+    {
+      "id": "vasiliev-baumgardt-2021-gc-vizier",
+      "kind": "database",
+      "citation": "Vasiliev, E., & Baumgardt, H. (2021). Gaia EDR3 view on Galactic globular clusters. Monthly Notices of the Royal Astronomical Society, 505, 5978. https://doi.org/10.1093/mnras/stab1475. VizieR catalogue J/MNRAS/505/5978, accessed via the CfA VizieR mirror.",
+      "title": "Gaia EDR3 view on Galactic globular clusters (Vasiliev+, 2021) — VizieR J/MNRAS/505/5978",
+      "authors": "Eugene Vasiliev, Holger Baumgardt",
+      "year": 2021,
+      "institution": "University of Cambridge; University of Queensland / CDS VizieR",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/MNRAS/505/5978/tablea1&-out.max=unlimited&-out=Name,RAJ2000,DEJ2000,plx,e_plx",
+      "doi": "10.1093/mnras/stab1475",
+      "license": "VizieR/CDS terms of use (rights_uri https://cds.unistra.fr/vizier-org/licences_vizier.html, as stated in the VizieR ASU metadata); cite the original paper and catalogue. Numbers only.",
+      "authorBio": null,
+      "usedFor": [
+        "170 globular-cluster positions and Gaia EDR3 parallaxes (no distance column)"
+      ]
+    },
+    {
+      "id": "baumgardt-vasiliev-2021",
+      "kind": "journal-article",
+      "citation": "Baumgardt, H., & Vasiliev, E. (2021). Accurate distances to Galactic globular clusters through a combination of Gaia EDR3, HST and literature data. Monthly Notices of the Royal Astronomical Society, 505, 5957. https://doi.org/10.1093/mnras/stab1474 (arXiv:2105.09526)",
+      "title": "Accurate distances to Galactic globular clusters through a combination of Gaia EDR3, HST and literature data",
+      "authors": "Holger Baumgardt, Eugene Vasiliev",
+      "year": 2021,
+      "institution": "University of Queensland; University of Cambridge",
+      "url": "https://arxiv.org/abs/2105.09526",
+      "doi": "10.1093/mnras/stab1474",
+      "license": "Not openly licensed (journal © publisher; arXiv.org perpetual, non-exclusive licence to distribute). Numeric values with short quotes only. NOTE: this paper's distance table is NOT available on VizieR (J/MNRAS/505/5957 returns 'Table or Catalog not found' on the CfA mirror).",
+      "authorBio": null,
+      "usedFor": [
+        "checked only: not available as a VizieR table"
+      ]
+    },
+    {
+      "id": "nasa-sun-facts",
+      "kind": "web",
+      "citation": "NASA Science. Sun: Facts. Retrieved 2026-12-13, from https://science.nasa.gov/sun/facts/",
+      "title": "Sun: Facts",
+      "authors": "NASA Science",
+      "year": 2026,
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "authorBio": null,
+      "usedFor": [
+        "Sun's orbital speed and Galactic year",
+        "Sun's location in the Orion Spur"
+      ],
+      "doi": null
+    },
+    {
+      "id": "nasa-galaxies-basics",
+      "kind": "web",
+      "citation": "NASA Science. Galaxies (Galaxy Basics). Retrieved 2026-12-13, from https://science.nasa.gov/universe/galaxies/",
+      "title": "Galaxies",
+      "authors": "NASA Science",
+      "year": 2026,
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "authorBio": null,
+      "usedFor": [
+        "Milky Way overview excerpt",
+        "Galactic year (240 million years)"
+      ],
+      "doi": null
+    },
+    {
+      "id": "nasa-imagine-milky-way",
+      "kind": "web",
+      "citation": "NASA Goddard Space Flight Center, Imagine the Universe! The Milky Way Galaxy. Retrieved 2026-12-13, from https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+      "title": "The Milky Way Galaxy",
+      "authors": "NASA Goddard Space Flight Center (Imagine the Universe!)",
+      "year": 2026,
+      "institution": "NASA Goddard Space Flight Center",
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "authorBio": null,
+      "usedFor": [
+        "barred-spiral Milky Way excerpt",
+        "Sun's distance from centre and orbital period"
+      ],
+      "doi": null
+    },
+    {
+      "id": "nasa-hubble-star-clusters",
+      "kind": "web",
+      "citation": "NASA Science (Hubble). Hubble's Star Clusters. Retrieved 2026-12-13, from https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-star-clusters/",
+      "title": "Hubble's Star Clusters",
+      "authors": "NASA Hubble Mission Team",
+      "year": 2026,
+      "institution": "NASA Goddard Space Flight Center",
+      "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-star-clusters/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "authorBio": null,
+      "usedFor": [
+        "globular-cluster excerpt",
+        "number of Milky Way globular clusters"
+      ],
+      "doi": null
+    },
+    {
+      "id": "nasa-spitzer-milky-way-2017",
+      "kind": "web",
+      "citation": "NASA/JPL-Caltech. (2017). The Milky Way Galaxy. NASA Science. Retrieved 2026-12-13, from https://science.nasa.gov/resource/the-milky-way-galaxy/",
+      "title": "The Milky Way Galaxy",
+      "authors": "NASA/JPL-Caltech/R. Hurt (SSC/Caltech)",
+      "year": 2017,
+      "institution": "NASA / Jet Propulsion Laboratory",
+      "url": "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "authorBio": null,
+      "usedFor": [
+        "central bar and spiral arms excerpt (Spitzer)"
+      ],
+      "doi": null
+    }
+  ],
+  "entries": [
+    {
+      "id": "map-milky-way-overview",
+      "title": "The Milky Way, our home galaxy",
+      "pageTitle": "Galaxies - NASA Science",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "source": "nasa-galaxies-basics",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "citation": "NASA Science. (n.d.). Galaxies. Retrieved 2026-12-13, from https://science.nasa.gov/universe/galaxies/",
+      "sections": [
+        {
+          "heading": "Our Milky Way",
+          "paragraphs": [
+            "Our home galaxy is called the Milky Way. It’s a spiral galaxy with a disk of stars spanning more than 100,000 light-years. Earth is located along one of the galaxy’s spiral arms, about halfway from the center. Our solar system takes about 240 million years to orbit the Milky Way just once.",
+            "From our perspective on Earth, the Milky Way looks like a faint, milky band of light arcing across the entire sky, which is how it got its name. This feature marks the central disk of our home galaxy seen edge on.",
+            "The Milky Way sits in a neighborhood with over 50 other galaxies called the Local Group. Its members range in size from dwarf galaxies (smaller galaxies with up to a few billion stars) to Andromeda, our nearest large galactic neighbor."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "milky-way"
+    },
+    {
+      "id": "map-milky-way-barred-spiral",
+      "title": "A barred spiral seen from inside",
+      "pageTitle": "The Milky Way Galaxy",
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+      "source": "nasa-imagine-milky-way",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "citation": "NASA Goddard Space Flight Center, Imagine the Universe!. (n.d.). The Milky Way Galaxy. Retrieved 2026-12-13, from https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+      "sections": [
+        {
+          "heading": "The Milky Way Galaxy",
+          "paragraphs": [
+            "Our Sun (a star) and all the planets around it are part of a galaxy known as the Milky Way Galaxy. A galaxy is a large group of stars, gas, and dust bound together by gravity. They come in a variety of shapes and sizes. The Milky Way is a large barred spiral galaxy. All the stars we see in the night sky are in our own Milky Way Galaxy. Our galaxy is called the Milky Way because it appears as a milky band of light in the sky when you see it in a really dark area.",
+            "It is very difficult to count the number of stars in the Milky Way from our position inside the galaxy. Our best estimates tell us that the Milky Way is made up of approximately 100 billion stars. These stars form a large disk whose diameter is about 100,000 light years. Our Solar System is about 25,000 light years away from the center of our galaxy – we live in the suburbs of our galaxy. Just as the Earth goes around the Sun, the Sun goes around the center of the Milky Way. It takes 250 million years for our Sun and the solar system to go all the way around the center of the Milky Way.",
+            "Another clue comes when astronomers map young, bright stars and clouds of ionized hydrogen in the Milky Way's disk. These clouds, called HII regions, are ionized by young, hot stars and are basically free protons and electrons. These are both important marker of spiral arms in other spiral galaxies we see, so mapping them in our own galaxy can give a clue about the spiral nature of the Milky Way. There are bright enough that we can see them through the disk of our galaxy, except where the region at the center of our galaxy gets in the way.",
+            "There has been some debate over the years as to whether the Milky Way has two spiral arms or four. […]"
+          ]
+        }
+      ],
+      "omittedSentences": 1,
+      "topic": "milky-way",
+      "note": "Omitted sentence refers to an illustration ('The latest data shows that it has four arms, as shown in the artist's illustration below.'). Source text errors ('important marker', 'There are bright enough') kept verbatim."
+    },
+    {
+      "id": "map-milky-way-bar-arms",
+      "title": "The central bar and the spiral arms",
+      "pageTitle": "The Milky Way Galaxy - NASA Science",
+      "url": "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+      "source": "nasa-spitzer-milky-way-2017",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "citation": "NASA/JPL-Caltech. (2017). The Milky Way Galaxy. Retrieved 2026-12-13, from https://science.nasa.gov/resource/the-milky-way-galaxy/",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Like early explorers mapping the continents of our globe, astronomers are busy charting the spiral structure of our galaxy, the Milky Way. Using infrared images from NASA's Spitzer Space Telescope, scientists have discovered that the Milky Way's elegant spiral structure is dominated by just two arms wrapping off the ends of a central bar of stars. Previously, our galaxy was thought to possess four major arms.",
+            "The major arms consist of the highest densities of both young and old stars; the minor arms are primarily filled with gas and pockets of star-forming activity.",
+            "Our Sun lies near a small, partial arm called the Orion Arm, or Orion Spur, located between the Sagittarius and Perseus arms."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "milky-way",
+      "note": "Paragraphs describing the annotated artist's concept were skipped (not counted as in-paragraph omissions). This 2008-era Spitzer 'two major arms' view differs from the four-arm model of Reid et al. 2019 used for the arm geometry; the NASA Imagine page notes the two-vs-four-arm debate."
+    },
+    {
+      "id": "map-globular-clusters",
+      "title": "Globular clusters",
+      "pageTitle": "Hubble's Star Clusters - NASA Science",
+      "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-star-clusters/",
+      "source": "nasa-hubble-star-clusters",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "citation": "NASA Science (Hubble). (n.d.). Hubble's Star Clusters. Retrieved 2026-12-13, from https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-star-clusters/",
+      "sections": [
+        {
+          "heading": "Globular Clusters",
+          "paragraphs": [
+            "Globular clusters are much larger and denser than open clusters, containing several thousand to millions of stars all formed from a shared nebula. Unlike open clusters, the density of stars at their centers is so high that individual stars are hard to discern, even with powerful telescopes. Globular clusters lie on the dusty outskirts of galaxies and their stars are older than those in open clusters. In fact, globular clusters contain some of the oldest known stars in a galaxy. Because old stars tend to have a reddish glow, globular clusters generally appear redder than open clusters.",
+            "The large number of stars in a relatively small area causes the shape of a globular cluster to appear spherical, as stars’ intense gravitational attraction pulls them together. These gravitational ties grant globular clusters more stability than open clusters, helping them keep their structure instead of breaking up over time. The Milky Way alone has over 150 globular clusters, and our nearest neighboring galaxy Andromeda has over 400."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "globular-clusters"
+    },
+    {
+      "id": "map-sun-orbit",
+      "title": "The Sun's orbit around the Galaxy",
+      "pageTitle": "Sun: Facts - NASA Science",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "source": "nasa-sun-facts",
+      "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+      "citation": "NASA Science. (n.d.). Sun: Facts. Retrieved 2026-12-13, from https://science.nasa.gov/sun/facts/",
+      "sections": [
+        {
+          "heading": "Orbit and Rotation",
+          "paragraphs": [
+            "The Sun is located in the Milky Way galaxy in a spiral arm called the Orion Spur that extends outward from the Sagittarius arm.",
+            "The Sun orbits the center of the Milky Way, bringing with it the planets, asteroids, comets, and other objects in our solar system. Our solar system is moving with an average velocity of 450,000 miles per hour (720,000 kilometers per hour). But even at this speed, it takes about 230 million years for the Sun to make one complete trip around the Milky Way."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "sun-orbit"
+    }
+  ],
+  "facts": [
+    {
+      "id": "reid19-3kpc-n-beta-kink",
+      "value": 15,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "3-kpc(N) 3 337.0 15 → 18 15 3.52 ± 0.26 −4.2 ± 3.8 −4.2 ± 3.8 0.18 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row 3-kpc(N); columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "β_kink given without uncertainty: per table notes it was not solved for and was assigned a value based primarily on a gap in sources."
+    },
+    {
+      "id": "reid19-3kpc-n-r-kink",
+      "value": 3.52,
+      "unit": "kpc",
+      "uncertainty": "±0.26",
+      "quote": "3-kpc(N) 3 337.0 15 → 18 15 3.52 ± 0.26 −4.2 ± 3.8 −4.2 ± 3.8 0.18 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row 3-kpc(N); columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-3kpc-n-pitch-before",
+      "value": -4.2,
+      "unit": "deg",
+      "uncertainty": "±3.8",
+      "quote": "3-kpc(N) 3 337.0 15 → 18 15 3.52 ± 0.26 −4.2 ± 3.8 −4.2 ± 3.8 0.18 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row 3-kpc(N); columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ< applies for azimuths ≤ β_kink (single pitch angle solved: ψ< = ψ>)"
+    },
+    {
+      "id": "reid19-3kpc-n-pitch-after",
+      "value": -4.2,
+      "unit": "deg",
+      "uncertainty": "±3.8",
+      "quote": "3-kpc(N) 3 337.0 15 → 18 15 3.52 ± 0.26 −4.2 ± 3.8 −4.2 ± 3.8 0.18 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row 3-kpc(N); columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ> applies for azimuths > β_kink (single pitch angle solved: ψ< = ψ>)"
+    },
+    {
+      "id": "reid19-3kpc-n-beta-min",
+      "value": 15,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "3-kpc(N) 3 337.0 15 → 18 15 3.52 ± 0.26 −4.2 ± 3.8 −4.2 ± 3.8 0.18 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row 3-kpc(N); columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range lower limit: range of Galactocentric azimuth for the parallax data)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-3kpc-n-beta-max",
+      "value": 18,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "3-kpc(N) 3 337.0 15 → 18 15 3.52 ± 0.26 −4.2 ± 3.8 −4.2 ± 3.8 0.18 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row 3-kpc(N); columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range upper limit)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-3kpc-n-width",
+      "value": 0.18,
+      "unit": "kpc",
+      "uncertainty": "±0.05",
+      "quote": "3-kpc(N) 3 337.0 15 → 18 15 3.52 ± 0.26 −4.2 ± 3.8 −4.2 ± 3.8 0.18 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row 3-kpc(N); columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (intrinsic Gaussian 1σ arm width at R_kink)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-3kpc-n-tangency",
+      "value": 337.0,
+      "unit": "deg (Galactic longitude)",
+      "uncertainty": null,
+      "quote": "3-kpc(N) 3 337.0 15 → 18 15 3.52 ± 0.26 −4.2 ± 3.8 −4.2 ± 3.8 0.18 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row 3-kpc(N); columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (posterior Galactic longitude of 4th-quadrant arm tangency)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-norma-beta-kink",
+      "value": 18,
+      "unit": "deg",
+      "uncertainty": "±4",
+      "quote": "Norma 11 327.5 5 → 54 18 ± 4 4.46 ± 0.19 −1.0 ± 3.3 19.5 ± 5.1 0.14 ± 0.10",
+      "where": "Table 2 (Spiral Arm Characteristics), row Norma; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-norma-r-kink",
+      "value": 4.46,
+      "unit": "kpc",
+      "uncertainty": "±0.19",
+      "quote": "Norma 11 327.5 5 → 54 18 ± 4 4.46 ± 0.19 −1.0 ± 3.3 19.5 ± 5.1 0.14 ± 0.10",
+      "where": "Table 2 (Spiral Arm Characteristics), row Norma; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-norma-pitch-before",
+      "value": -1.0,
+      "unit": "deg",
+      "uncertainty": "±3.3",
+      "quote": "Norma 11 327.5 5 → 54 18 ± 4 4.46 ± 0.19 −1.0 ± 3.3 19.5 ± 5.1 0.14 ± 0.10",
+      "where": "Table 2 (Spiral Arm Characteristics), row Norma; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ< applies for azimuths ≤ β_kink"
+    },
+    {
+      "id": "reid19-norma-pitch-after",
+      "value": 19.5,
+      "unit": "deg",
+      "uncertainty": "±5.1",
+      "quote": "Norma 11 327.5 5 → 54 18 ± 4 4.46 ± 0.19 −1.0 ± 3.3 19.5 ± 5.1 0.14 ± 0.10",
+      "where": "Table 2 (Spiral Arm Characteristics), row Norma; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ> applies for azimuths > β_kink"
+    },
+    {
+      "id": "reid19-norma-beta-min",
+      "value": 5,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Norma 11 327.5 5 → 54 18 ± 4 4.46 ± 0.19 −1.0 ± 3.3 19.5 ± 5.1 0.14 ± 0.10",
+      "where": "Table 2 (Spiral Arm Characteristics), row Norma; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range lower limit: range of Galactocentric azimuth for the parallax data)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-norma-beta-max",
+      "value": 54,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Norma 11 327.5 5 → 54 18 ± 4 4.46 ± 0.19 −1.0 ± 3.3 19.5 ± 5.1 0.14 ± 0.10",
+      "where": "Table 2 (Spiral Arm Characteristics), row Norma; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range upper limit)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-norma-width",
+      "value": 0.14,
+      "unit": "kpc",
+      "uncertainty": "±0.10",
+      "quote": "Norma 11 327.5 5 → 54 18 ± 4 4.46 ± 0.19 −1.0 ± 3.3 19.5 ± 5.1 0.14 ± 0.10",
+      "where": "Table 2 (Spiral Arm Characteristics), row Norma; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (intrinsic Gaussian 1σ arm width at R_kink)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-norma-tangency",
+      "value": 327.5,
+      "unit": "deg (Galactic longitude)",
+      "uncertainty": null,
+      "quote": "Norma 11 327.5 5 → 54 18 ± 4 4.46 ± 0.19 −1.0 ± 3.3 19.5 ± 5.1 0.14 ± 0.10",
+      "where": "Table 2 (Spiral Arm Characteristics), row Norma; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (posterior Galactic longitude of 4th-quadrant arm tangency)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sct-cen-beta-kink",
+      "value": 23,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Sct-Cen 36 306.1 0 → 104 23 4.91 ± 0.09 14.1 ± 1.7 12.1 ± 2.4 0.23 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sct-Cen; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "β_kink given without uncertainty: per table notes it was not solved for and was assigned a value based primarily on a gap in sources."
+    },
+    {
+      "id": "reid19-sct-cen-r-kink",
+      "value": 4.91,
+      "unit": "kpc",
+      "uncertainty": "±0.09",
+      "quote": "Sct-Cen 36 306.1 0 → 104 23 4.91 ± 0.09 14.1 ± 1.7 12.1 ± 2.4 0.23 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sct-Cen; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sct-cen-pitch-before",
+      "value": 14.1,
+      "unit": "deg",
+      "uncertainty": "±1.7",
+      "quote": "Sct-Cen 36 306.1 0 → 104 23 4.91 ± 0.09 14.1 ± 1.7 12.1 ± 2.4 0.23 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sct-Cen; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ< applies for azimuths ≤ β_kink"
+    },
+    {
+      "id": "reid19-sct-cen-pitch-after",
+      "value": 12.1,
+      "unit": "deg",
+      "uncertainty": "±2.4",
+      "quote": "Sct-Cen 36 306.1 0 → 104 23 4.91 ± 0.09 14.1 ± 1.7 12.1 ± 2.4 0.23 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sct-Cen; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ> applies for azimuths > β_kink"
+    },
+    {
+      "id": "reid19-sct-cen-beta-min",
+      "value": 0,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Sct-Cen 36 306.1 0 → 104 23 4.91 ± 0.09 14.1 ± 1.7 12.1 ± 2.4 0.23 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sct-Cen; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range lower limit: range of Galactocentric azimuth for the parallax data)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sct-cen-beta-max",
+      "value": 104,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Sct-Cen 36 306.1 0 → 104 23 4.91 ± 0.09 14.1 ± 1.7 12.1 ± 2.4 0.23 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sct-Cen; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range upper limit)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sct-cen-width",
+      "value": 0.23,
+      "unit": "kpc",
+      "uncertainty": "±0.05",
+      "quote": "Sct-Cen 36 306.1 0 → 104 23 4.91 ± 0.09 14.1 ± 1.7 12.1 ± 2.4 0.23 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sct-Cen; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (intrinsic Gaussian 1σ arm width at R_kink)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sct-cen-tangency",
+      "value": 306.1,
+      "unit": "deg (Galactic longitude)",
+      "uncertainty": null,
+      "quote": "Sct-Cen 36 306.1 0 → 104 23 4.91 ± 0.09 14.1 ± 1.7 12.1 ± 2.4 0.23 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sct-Cen; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (posterior Galactic longitude of 4th-quadrant arm tangency)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sgr-car-beta-kink",
+      "value": 24,
+      "unit": "deg",
+      "uncertainty": "±2",
+      "quote": "Sgr-Car 35 285.6 2 → 97 24 ± 2 6.04 ± 0.09 17.1 ± 1.6 1.0 ± 2.1 0.27 ± 0.04",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sgr-Car; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sgr-car-r-kink",
+      "value": 6.04,
+      "unit": "kpc",
+      "uncertainty": "±0.09",
+      "quote": "Sgr-Car 35 285.6 2 → 97 24 ± 2 6.04 ± 0.09 17.1 ± 1.6 1.0 ± 2.1 0.27 ± 0.04",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sgr-Car; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sgr-car-pitch-before",
+      "value": 17.1,
+      "unit": "deg",
+      "uncertainty": "±1.6",
+      "quote": "Sgr-Car 35 285.6 2 → 97 24 ± 2 6.04 ± 0.09 17.1 ± 1.6 1.0 ± 2.1 0.27 ± 0.04",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sgr-Car; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ< applies for azimuths ≤ β_kink"
+    },
+    {
+      "id": "reid19-sgr-car-pitch-after",
+      "value": 1.0,
+      "unit": "deg",
+      "uncertainty": "±2.1",
+      "quote": "Sgr-Car 35 285.6 2 → 97 24 ± 2 6.04 ± 0.09 17.1 ± 1.6 1.0 ± 2.1 0.27 ± 0.04",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sgr-Car; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ> applies for azimuths > β_kink"
+    },
+    {
+      "id": "reid19-sgr-car-beta-min",
+      "value": 2,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Sgr-Car 35 285.6 2 → 97 24 ± 2 6.04 ± 0.09 17.1 ± 1.6 1.0 ± 2.1 0.27 ± 0.04",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sgr-Car; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range lower limit: range of Galactocentric azimuth for the parallax data)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sgr-car-beta-max",
+      "value": 97,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Sgr-Car 35 285.6 2 → 97 24 ± 2 6.04 ± 0.09 17.1 ± 1.6 1.0 ± 2.1 0.27 ± 0.04",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sgr-Car; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range upper limit)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sgr-car-width",
+      "value": 0.27,
+      "unit": "kpc",
+      "uncertainty": "±0.04",
+      "quote": "Sgr-Car 35 285.6 2 → 97 24 ± 2 6.04 ± 0.09 17.1 ± 1.6 1.0 ± 2.1 0.27 ± 0.04",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sgr-Car; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (intrinsic Gaussian 1σ arm width at R_kink)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-sgr-car-tangency",
+      "value": 285.6,
+      "unit": "deg (Galactic longitude)",
+      "uncertainty": null,
+      "quote": "Sgr-Car 35 285.6 2 → 97 24 ± 2 6.04 ± 0.09 17.1 ± 1.6 1.0 ± 2.1 0.27 ± 0.04",
+      "where": "Table 2 (Spiral Arm Characteristics), row Sgr-Car; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (posterior Galactic longitude of 4th-quadrant arm tangency)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-local-beta-kink",
+      "value": 9,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Local 28 … −8 → 34 9 8.26 ± 0.05 11.4 ± 1.9 11.4 ± 1.9 0.31 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Local; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "β_kink given without uncertainty: per table notes it was not solved for and was assigned a value based primarily on a gap in sources."
+    },
+    {
+      "id": "reid19-local-r-kink",
+      "value": 8.26,
+      "unit": "kpc",
+      "uncertainty": "±0.05",
+      "quote": "Local 28 … −8 → 34 9 8.26 ± 0.05 11.4 ± 1.9 11.4 ± 1.9 0.31 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Local; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-local-pitch-before",
+      "value": 11.4,
+      "unit": "deg",
+      "uncertainty": "±1.9",
+      "quote": "Local 28 … −8 → 34 9 8.26 ± 0.05 11.4 ± 1.9 11.4 ± 1.9 0.31 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Local; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ< applies for azimuths ≤ β_kink (single pitch angle solved: ψ< = ψ>)"
+    },
+    {
+      "id": "reid19-local-pitch-after",
+      "value": 11.4,
+      "unit": "deg",
+      "uncertainty": "±1.9",
+      "quote": "Local 28 … −8 → 34 9 8.26 ± 0.05 11.4 ± 1.9 11.4 ± 1.9 0.31 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Local; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ> applies for azimuths > β_kink (single pitch angle solved: ψ< = ψ>)"
+    },
+    {
+      "id": "reid19-local-beta-min",
+      "value": -8,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Local 28 … −8 → 34 9 8.26 ± 0.05 11.4 ± 1.9 11.4 ± 1.9 0.31 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Local; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range lower limit: range of Galactocentric azimuth for the parallax data)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-local-beta-max",
+      "value": 34,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Local 28 … −8 → 34 9 8.26 ± 0.05 11.4 ± 1.9 11.4 ± 1.9 0.31 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Local; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range upper limit)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-local-width",
+      "value": 0.31,
+      "unit": "kpc",
+      "uncertainty": "±0.05",
+      "quote": "Local 28 … −8 → 34 9 8.26 ± 0.05 11.4 ± 1.9 11.4 ± 1.9 0.31 ± 0.05",
+      "where": "Table 2 (Spiral Arm Characteristics), row Local; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (intrinsic Gaussian 1σ arm width at R_kink)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-perseus-beta-kink",
+      "value": 40,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Perseus 41 … −23 → 115 40 8.87 ± 0.13 10.3 ± 1.4 8.7 ± 2.7 0.35 ± 0.06",
+      "where": "Table 2 (Spiral Arm Characteristics), row Perseus; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "β_kink given without uncertainty: per table notes it was not solved for and was assigned a value based primarily on a gap in sources."
+    },
+    {
+      "id": "reid19-perseus-r-kink",
+      "value": 8.87,
+      "unit": "kpc",
+      "uncertainty": "±0.13",
+      "quote": "Perseus 41 … −23 → 115 40 8.87 ± 0.13 10.3 ± 1.4 8.7 ± 2.7 0.35 ± 0.06",
+      "where": "Table 2 (Spiral Arm Characteristics), row Perseus; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-perseus-pitch-before",
+      "value": 10.3,
+      "unit": "deg",
+      "uncertainty": "±1.4",
+      "quote": "Perseus 41 … −23 → 115 40 8.87 ± 0.13 10.3 ± 1.4 8.7 ± 2.7 0.35 ± 0.06",
+      "where": "Table 2 (Spiral Arm Characteristics), row Perseus; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ< applies for azimuths ≤ β_kink"
+    },
+    {
+      "id": "reid19-perseus-pitch-after",
+      "value": 8.7,
+      "unit": "deg",
+      "uncertainty": "±2.7",
+      "quote": "Perseus 41 … −23 → 115 40 8.87 ± 0.13 10.3 ± 1.4 8.7 ± 2.7 0.35 ± 0.06",
+      "where": "Table 2 (Spiral Arm Characteristics), row Perseus; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ> applies for azimuths > β_kink"
+    },
+    {
+      "id": "reid19-perseus-beta-min",
+      "value": -23,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Perseus 41 … −23 → 115 40 8.87 ± 0.13 10.3 ± 1.4 8.7 ± 2.7 0.35 ± 0.06",
+      "where": "Table 2 (Spiral Arm Characteristics), row Perseus; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range lower limit: range of Galactocentric azimuth for the parallax data)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-perseus-beta-max",
+      "value": 115,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Perseus 41 … −23 → 115 40 8.87 ± 0.13 10.3 ± 1.4 8.7 ± 2.7 0.35 ± 0.06",
+      "where": "Table 2 (Spiral Arm Characteristics), row Perseus; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range upper limit)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-perseus-width",
+      "value": 0.35,
+      "unit": "kpc",
+      "uncertainty": "±0.06",
+      "quote": "Perseus 41 … −23 → 115 40 8.87 ± 0.13 10.3 ± 1.4 8.7 ± 2.7 0.35 ± 0.06",
+      "where": "Table 2 (Spiral Arm Characteristics), row Perseus; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (intrinsic Gaussian 1σ arm width at R_kink)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-outer-beta-kink",
+      "value": 18,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Outer 11 … −16 → 71 18 12.24 ± 0.36 3.0 ± 4.4 9.4 ± 4.0 0.65 ± 0.16",
+      "where": "Table 2 (Spiral Arm Characteristics), row Outer; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "β_kink given without uncertainty: per table notes it was not solved for and was assigned a value based primarily on a gap in sources."
+    },
+    {
+      "id": "reid19-outer-r-kink",
+      "value": 12.24,
+      "unit": "kpc",
+      "uncertainty": "±0.36",
+      "quote": "Outer 11 … −16 → 71 18 12.24 ± 0.36 3.0 ± 4.4 9.4 ± 4.0 0.65 ± 0.16",
+      "where": "Table 2 (Spiral Arm Characteristics), row Outer; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-outer-pitch-before",
+      "value": 3.0,
+      "unit": "deg",
+      "uncertainty": "±4.4",
+      "quote": "Outer 11 … −16 → 71 18 12.24 ± 0.36 3.0 ± 4.4 9.4 ± 4.0 0.65 ± 0.16",
+      "where": "Table 2 (Spiral Arm Characteristics), row Outer; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ< applies for azimuths ≤ β_kink"
+    },
+    {
+      "id": "reid19-outer-pitch-after",
+      "value": 9.4,
+      "unit": "deg",
+      "uncertainty": "±4.0",
+      "quote": "Outer 11 … −16 → 71 18 12.24 ± 0.36 3.0 ± 4.4 9.4 ± 4.0 0.65 ± 0.16",
+      "where": "Table 2 (Spiral Arm Characteristics), row Outer; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "ψ> applies for azimuths > β_kink"
+    },
+    {
+      "id": "reid19-outer-beta-min",
+      "value": -16,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Outer 11 … −16 → 71 18 12.24 ± 0.36 3.0 ± 4.4 9.4 ± 4.0 0.65 ± 0.16",
+      "where": "Table 2 (Spiral Arm Characteristics), row Outer; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range lower limit: range of Galactocentric azimuth for the parallax data)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-outer-beta-max",
+      "value": 71,
+      "unit": "deg",
+      "uncertainty": null,
+      "quote": "Outer 11 … −16 → 71 18 12.24 ± 0.36 3.0 ± 4.4 9.4 ± 4.0 0.65 ± 0.16",
+      "where": "Table 2 (Spiral Arm Characteristics), row Outer; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (β range upper limit)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-outer-width",
+      "value": 0.65,
+      "unit": "kpc",
+      "uncertainty": "±0.16",
+      "quote": "Outer 11 … −16 → 71 18 12.24 ± 0.36 3.0 ± 4.4 9.4 ± 4.0 0.65 ± 0.16",
+      "where": "Table 2 (Spiral Arm Characteristics), row Outer; columns: Arm, N, ℓ tangency (deg), β range (deg), β_kink (deg), R_kink (kpc), ψ< (deg), ψ> (deg), Width (kpc) (intrinsic Gaussian 1σ arm width at R_kink)",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-arm-equation",
+      "value": null,
+      "unit": null,
+      "uncertainty": null,
+      "quote": "The basic form of the spiral model is given by ln(R/Rkink) = −(β − βkink) tan ψ, where R is the Galactocentric radius at a Galactocentric azimuth β in radians (defined as 0 toward the Sun and increasing in the direction of Galactic rotation) for an arm with a radius Rkink at a “kink” azimuth βkink.",
+      "where": "Section 3 (Spiral Structure), equation 1 and following sentence",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "Arm equation and definition of β (zero toward the Sun, increasing in the direction of Galactic rotation; radians in the equation, degrees in Table 2)."
+    },
+    {
+      "id": "reid19-beta-figure-definition",
+      "value": null,
+      "unit": null,
+      "uncertainty": null,
+      "quote": "Galactic azimuth, β, is the angle formed between a line from the center toward the Sun and from the center toward a source as indicated by the blue arrow near the center.",
+      "where": "Figure 2 caption",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "Figure caption (definition only)."
+    },
+    {
+      "id": "reid19-kink-definition",
+      "value": null,
+      "unit": null,
+      "uncertainty": null,
+      "quote": "The spiral model allowed for a “kink” at azimuth βkink (column 5) and radius Rkink (column 6), with pitch angles ψ< (column 7) and ψ> (column 8) for azimuths ≤ and >βkink, respectively.",
+      "where": "Table 2 notes",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "reid19-table2-r0",
+      "value": 8.15,
+      "unit": "kpc",
+      "uncertainty": null,
+      "quote": "The models assume R0 = 8.15 kpc.",
+      "where": "Table 2 notes",
+      "source": "reid-2019-arms",
+      "object": "Sgr A*",
+      "note": "R0 assumed for the arm fits; the app uses R0 = 8.2 kpc (Bland-Hawthorn & Gerhard 2016)."
+    },
+    {
+      "id": "reid19-r0",
+      "value": 8.15,
+      "unit": "kpc",
+      "uncertainty": "±0.15",
+      "quote": "Modeling the three-dimensional space motions yields estimates of the distance to the Galactic center, R0 = 8.15 ± 0.15 kpc, the circular rotation speed at the Sun’s position, Θ0 = 236 ± 7 km s−1, and the nature of the rotation curve.",
+      "where": "Abstract (fit A5, Table 3)",
+      "source": "reid-2019-arms",
+      "object": "Sgr A*"
+    },
+    {
+      "id": "reid19-theta0",
+      "value": 236,
+      "unit": "km/s",
+      "uncertainty": "±7",
+      "quote": "Modeling the three-dimensional space motions yields estimates of the distance to the Galactic center, R0 = 8.15 ± 0.15 kpc, the circular rotation speed at the Sun’s position, Θ0 = 236 ± 7 km s−1, and the nature of the rotation curve.",
+      "where": "Abstract (fit A5, Table 3)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "Circular rotation speed of the Galaxy at the Sun's position."
+    },
+    {
+      "id": "reid19-sun-circular-velocity",
+      "value": 247,
+      "unit": "km/s",
+      "uncertainty": "±4",
+      "quote": "Our data strongly constrain the full circular velocity of the Sun, Θ0 + V⊙ = 247 ± 4 km s−1, and its angular velocity, (Θ0 + V⊙)/R0 = 30.32 ± 0.27 km s−1 kpc−1.",
+      "where": "Abstract",
+      "source": "reid-2019-arms",
+      "object": "Sun",
+      "note": "Full circular velocity of the Sun around the Galactic Centre (topic sun-orbit)."
+    },
+    {
+      "id": "reid19-sun-angular-velocity",
+      "value": 30.32,
+      "unit": "km/s/kpc",
+      "uncertainty": "±0.27",
+      "quote": "Our data strongly constrain the full circular velocity of the Sun, Θ0 + V⊙ = 247 ± 4 km s−1, and its angular velocity, (Θ0 + V⊙)/R0 = 30.32 ± 0.27 km s−1 kpc−1.",
+      "where": "Abstract",
+      "source": "reid-2019-arms",
+      "object": "Sun"
+    },
+    {
+      "id": "reid19-local-arm-nature",
+      "value": null,
+      "unit": null,
+      "uncertainty": null,
+      "quote": "It appears to be an isolated arm segment with very significant massive star formation.",
+      "where": "Section 3.3 Other Arm Segments (Local arm)",
+      "source": "reid-2019-arms",
+      "object": null,
+      "note": "Local arm is not a full arm; 3-kpc and Connecting arms are only beginning to be traced and are associated with the bar. Table 2 lists only 3-kpc(N); there is no 3-kpc(S)/far 3-kpc or Connecting-arm row."
+    },
+    {
+      "id": "reid19-norma-outer-connection",
+      "value": null,
+      "unit": null,
+      "uncertainty": null,
+      "quote": "Most likely the Norma arm wraps around the far side of the Galactic center and becomes the Outer arm as shown in Fig. 1, where we have adjusted their pitch angles to join them together.",
+      "where": "Section 3.2.1 Norma-Outer Arm",
+      "source": "reid-2019-arms",
+      "object": null
+    },
+    {
+      "id": "bhg16-bp-bar-angle",
+      "value": 27,
+      "unit": "deg",
+      "uncertainty": "±2 (mostly systematic)",
+      "quote": "The bar angle between major axis and the Sun-Galactic center line found by Wegg & Gerhard (2013) is ϕbp = 27° ± 2°, with most of the error systematic.",
+      "where": "Section 4.2.1",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": "Galactic bar",
+      "note": "Angle of the box/peanut bulge major axis to the Sun–Galactic Centre line; near side in the first Galactic quadrant."
+    },
+    {
+      "id": "bhg16-bp-near-side",
+      "value": null,
+      "unit": null,
+      "uncertainty": null,
+      "quote": "The near side of the b/p bulge has its major axis in the first Galactic quadrant (0° < l < 90°).",
+      "where": "Section 4.2.1",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null
+    },
+    {
+      "id": "bhg16-long-bar-angle",
+      "value": null,
+      "unit": "deg",
+      "uncertainty": "range 28–33",
+      "quote": "Their long bar has an angle to the line-of-sight of 28° − 33°, consistent with the bar angle inferred for the bulge at |l| < 10°.",
+      "where": "Section 4.3 (Long bar)",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null,
+      "note": "Range 28°–33°; margin note: 'ϕlb: 28° − 33°, long bar angle'."
+    },
+    {
+      "id": "bhg16-long-bar-half-length",
+      "value": 5.0,
+      "unit": "kpc",
+      "uncertainty": "±0.2",
+      "quote": "Comparing parametric models for the RCG magnitude distributions with the data, Wegg, Gerhard & Portail (2015) find a total bar (half) length of Rlb = 5.0 ± 0.2 kpc.",
+      "where": "Section 4.3 (Long bar)",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null
+    },
+    {
+      "id": "bhg16-bp-scale-lengths",
+      "value": null,
+      "unit": "kpc",
+      "uncertainty": null,
+      "quote": "The lower left panel shows that the density distributions inside ∼ 1 kpc are nearly exponential, with scale-lengths (hx : hy : hz) = (0.70 : 0.44 : 0.18) kpc and axis ratios (10 : 6.3 : 2.6) (Wegg & Gerhard, 2013).",
+      "where": "Section 4.2.1",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null,
+      "note": "Box/peanut bulge exponential scale lengths along x (bar major axis), y, z: 0.70, 0.44, 0.18 kpc."
+    },
+    {
+      "id": "bhg16-bp-max-x-radius",
+      "value": 1.5,
+      "unit": "kpc",
+      "uncertainty": "±0.2",
+      "quote": "xX : 1.5 ± 0.2 kpc, radius of max. X",
+      "where": "Section 4.2.1 margin note (Box/Peanut (b/p) bulge)",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null,
+      "note": "Radius along the bar where the X-shape is maximal; gives the extent of the peanut."
+    },
+    {
+      "id": "bhg16-bulge-dynamical-mass",
+      "value": 18400000000.0,
+      "unit": "Msun",
+      "uncertainty": "±0.07e10",
+      "quote": "In the most recent study, Portail et al. (2015) find a very well-constrained total dynamical mass of 1.84 ± 0.07 × 1010 M⊙ in the vvv bulge region (the box ± 2.2 × ± 1.4 × ± 1.2 kpc), by fitting made-to-measure dynamical models to the combined vvv RCG star density and brava kinematics (Figure 8).",
+      "where": "Section 4.2.4 (Mass and mass-to-light ratio in the bulge)",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null
+    },
+    {
+      "id": "bhg16-bulge-box-size",
+      "value": null,
+      "unit": "kpc",
+      "uncertainty": null,
+      "quote": "In the most recent study, Portail et al. (2015) find a very well-constrained total dynamical mass of 1.84 ± 0.07 × 1010 M⊙ in the vvv bulge region (the box ± 2.2 × ± 1.4 × ± 1.2 kpc), by fitting made-to-measure dynamical models to the combined vvv RCG star density and brava kinematics (Figure 8).",
+      "where": "Section 4.2.4",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null,
+      "note": "Bulge region box: ±2.2 × ±1.4 × ±1.2 kpc (bar-frame x, y, z)."
+    },
+    {
+      "id": "bhg16-bulge-stellar-mass",
+      "value": null,
+      "unit": "Msun",
+      "uncertainty": "range 1.4–1.7e10",
+      "quote": "The models of Portail et al. (2015) then predict a total stellar mass in this region of 1.4 − 1.7 × 1010 M⊙, including stars in the inner disk, and a dark matter fraction of 10 - 25 %.",
+      "where": "Section 4.2.4",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null
+    },
+    {
+      "id": "bhg16-stellar-halo-mass",
+      "value": null,
+      "unit": "Msun",
+      "uncertainty": "range 4–7e8",
+      "quote": "We therefore add ∼ 50% of this mass to the result of Bell et al. (2008) to obtain a rough estimate for the total stellar halo mass Ms = 4 − 7 × 108 M⊙.",
+      "where": "Section 6.1.2",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null
+    },
+    {
+      "id": "bhg16-stellar-halo-break-radius",
+      "value": 25,
+      "unit": "kpc",
+      "uncertainty": "±10",
+      "quote": "In the context of DPL models based on data reaching r ∼ 50 kpc, the break radius between the inner and outer components scatters in the range rs = 25 ± 10 kpc.",
+      "where": "Section 6.1.1",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null
+    },
+    {
+      "id": "bhg16-stellar-halo-tracer-reach",
+      "value": 100,
+      "unit": "kpc",
+      "uncertainty": null,
+      "quote": "RR Lyrae and BHB stars, which trace the old metal-poor populations, are rarer than RGB and nMSTO stars, but can reach to r ∼ 100 kpc galactocentric radius.",
+      "where": "Section 6.1.1",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null,
+      "note": "Approximate observed extent of the stellar halo (galactocentric radius reached by halo tracers)."
+    },
+    {
+      "id": "bhg16-virial-radius",
+      "value": 282,
+      "unit": "kpc",
+      "uncertainty": "±30",
+      "quote": "rvir : 282 ± 30 kpc, Galactic virial radius scaled to ΩM = 0.3",
+      "where": "Section 6.3 margin note",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null
+    },
+    {
+      "id": "bhg16-virial-mass",
+      "value": 1300000000000.0,
+      "unit": "Msun",
+      "uncertainty": "±0.3e12",
+      "quote": "These estimates lead to a straight average for M200 = 1.1 ± 0.3 × 1012 M⊙, or equivalently Mvir = 1.3 ± 0.3 × 1012 M⊙, consistent with the upper limit from the timing mass.",
+      "where": "Section 6.3",
+      "source": "bland-hawthorn-gerhard-2016",
+      "object": null
+    },
+    {
+      "id": "harris1997-n-clusters",
+      "value": 147,
+      "unit": "clusters",
+      "uncertainty": null,
+      "quote": "This catalog compiled by William E. Harris contains basic parameters on distances, velocities, metallicities, luminosities, colors, and dynamical parameters for 147 objects regarded as globular clusters in the Milky Way galaxy.",
+      "where": "VizieR VII/202 ReadMe, Description",
+      "source": "harris-1997-gc-vii-202",
+      "object": null,
+      "note": "Revision May 15, 1997; supersedes VII/195. Not the 2010 edition."
+    },
+    {
+      "id": "harris1996-n-clusters",
+      "value": 146,
+      "unit": "clusters",
+      "uncertainty": null,
+      "quote": "This catalog compiled by William E. Harris contains basic parameters on distances, velocities, metallicities, luminosities, colors, and dynamical parameters for 146 objects regarded as globular clusters in the Milky Way galaxy.",
+      "where": "VizieR VII/195 ReadMe, Description",
+      "source": "harris-1996-gc-vii-195",
+      "object": null,
+      "note": "Revision April 1, 1996."
+    },
+    {
+      "id": "baumgardt2019-n-clusters",
+      "value": 154,
+      "unit": "clusters",
+      "uncertainty": null,
+      "quote": "Mean proper motions and orbital parameters of 154 Galactic globular clusters.",
+      "where": "VizieR J/MNRAS/482/5138 table1 title",
+      "source": "baumgardt-2019-gc-vizier",
+      "object": null,
+      "note": "154 data rows confirmed on the CfA mirror."
+    },
+    {
+      "id": "baumgardt2019-ngc104-distance",
+      "value": 4.43,
+      "unit": "kpc",
+      "uncertainty": "±0.04",
+      "quote": "NGC 104 | 006.023625 | -72.081276 | 4.43 | 0.04",
+      "where": "VizieR J/MNRAS/482/5138/table1 (columns Name, RAJ2000, DEJ2000, Rsun, e_Rsun)",
+      "source": "baumgardt-2019-gc-vizier",
+      "object": "NGC 104",
+      "note": "Sample row (47 Tuc)."
+    },
+    {
+      "id": "nasa-mw-globular-count",
+      "value": 150,
+      "unit": "clusters",
+      "uncertainty": "lower limit ('over 150')",
+      "quote": "The Milky Way alone has over 150 globular clusters, and our nearest neighboring galaxy Andromeda has over 400.",
+      "where": "Globular Clusters section",
+      "source": "nasa-hubble-star-clusters",
+      "object": null
+    },
+    {
+      "id": "nasa-sun-orbital-speed-kmh",
+      "value": 720000,
+      "unit": "km/h",
+      "uncertainty": null,
+      "quote": "Our solar system is moving with an average velocity of 450,000 miles per hour (720,000 kilometers per hour).",
+      "where": "Orbit and Rotation",
+      "source": "nasa-sun-facts",
+      "object": "Sun",
+      "note": "= 200 km/s; Reid et al. 2019 give Θ0 + V⊙ = 247 ± 4 km/s."
+    },
+    {
+      "id": "nasa-sun-orbital-speed-mph",
+      "value": 450000,
+      "unit": "mph",
+      "uncertainty": null,
+      "quote": "Our solar system is moving with an average velocity of 450,000 miles per hour (720,000 kilometers per hour).",
+      "where": "Orbit and Rotation",
+      "source": "nasa-sun-facts",
+      "object": "Sun"
+    },
+    {
+      "id": "nasa-sun-galactic-year",
+      "value": 230000000.0,
+      "unit": "yr",
+      "uncertainty": null,
+      "quote": "But even at this speed, it takes about 230 million years for the Sun to make one complete trip around the Milky Way.",
+      "where": "Orbit and Rotation",
+      "source": "nasa-sun-facts",
+      "object": "Sun"
+    },
+    {
+      "id": "nasa-galaxies-galactic-year",
+      "value": 240000000.0,
+      "unit": "yr",
+      "uncertainty": null,
+      "quote": "Our solar system takes about 240 million years to orbit the Milky Way just once.",
+      "where": "Our Milky Way",
+      "source": "nasa-galaxies-basics",
+      "object": "Sun",
+      "note": "NASA pages differ: 230, 240 and 250 million years."
+    },
+    {
+      "id": "nasa-imagine-galactic-year",
+      "value": 250000000.0,
+      "unit": "yr",
+      "uncertainty": null,
+      "quote": "It takes 250 million years for our Sun and the solar system to go all the way around the center of the Milky Way.",
+      "where": "The Milky Way Galaxy",
+      "source": "nasa-imagine-milky-way",
+      "object": "Sun"
+    },
+    {
+      "id": "nasa-imagine-sun-distance-gc",
+      "value": 25000,
+      "unit": "ly",
+      "uncertainty": null,
+      "quote": "Our Solar System is about 25,000 light years away from the center of our galaxy – we live in the suburbs of our galaxy.",
+      "where": "The Milky Way Galaxy",
+      "source": "nasa-imagine-milky-way",
+      "object": "Sun"
+    },
+    {
+      "id": "nasa-sun-orion-spur",
+      "value": null,
+      "unit": null,
+      "uncertainty": null,
+      "quote": "The Sun is located in the Milky Way galaxy in a spiral arm called the Orion Spur that extends outward from the Sagittarius arm.",
+      "where": "Orbit and Rotation",
+      "source": "nasa-sun-facts",
+      "object": "Sun"
+    }
+  ]
+}

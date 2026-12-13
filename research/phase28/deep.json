@@ -1,0 +1,1410 @@
+{
+ "sources": [
+  {
+   "id": "nasa-voyager-interstellar-mission",
+   "kind": "web",
+   "citation": "NASA Science. Interstellar Mission (Voyager). NASA Science (science.nasa.gov).",
+   "title": "Interstellar Mission",
+   "authors": "NASA / JPL",
+   "year": 2026,
+   "institution": "NASA Science (science.nasa.gov)",
+   "url": "https://science.nasa.gov/mission/voyager/interstellar-mission/",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "termination shock distances (94 AU / 84 AU) and dates",
+    "Voyager 1 heliopause at about 122 AU, Voyager 2 on 5 Nov 2018",
+    "heliosphere boundaries excerpt"
+   ]
+  },
+  {
+   "id": "jpl-voyager1-interstellar-2013",
+   "kind": "web",
+   "citation": "NASA Jet Propulsion Laboratory. (2013, September 12). NASA Spacecraft Embarks on Historic Journey Into Interstellar Space. JPL News.",
+   "title": "NASA Spacecraft Embarks on Historic Journey Into Interstellar Space",
+   "authors": "NASA / JPL",
+   "year": 2013,
+   "institution": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/",
+   "license": "Public domain (U.S. Government work; NASA/JPL web content — NASA should be acknowledged)",
+   "authorBio": null,
+   "usedFor": [
+    "Voyager 1 interstellar arrival date 25 Aug 2012"
+   ]
+  },
+  {
+   "id": "jpl-voyager2-interstellar-2018",
+   "kind": "web",
+   "citation": "NASA Jet Propulsion Laboratory. (2018, December 10). NASA's Voyager 2 Probe Enters Interstellar Space. JPL News.",
+   "title": "NASA's Voyager 2 Probe Enters Interstellar Space",
+   "authors": "NASA / JPL",
+   "year": 2018,
+   "institution": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/news/nasas-voyager-2-probe-enters-interstellar-space/",
+   "license": "Public domain (U.S. Government work; NASA/JPL web content — NASA should be acknowledged)",
+   "authorBio": null,
+   "usedFor": [
+    "Voyager 2 heliopause crossing 5 Nov 2018",
+    "Oort Cloud about 1,000 to 100,000 AU"
+   ]
+  },
+  {
+   "id": "jpl-voyager2-termination-shock-2007",
+   "kind": "web",
+   "citation": "NASA Jet Propulsion Laboratory. (2007, December 10). Voyager 2 Proves Solar System Is Squashed. JPL News.",
+   "title": "Voyager 2 Proves Solar System Is Squashed",
+   "authors": "NASA / JPL",
+   "year": 2007,
+   "institution": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/news/voyager-2-proves-solar-system-is-squashed/",
+   "license": "Public domain (U.S. Government work; NASA/JPL web content — NASA should be acknowledged)",
+   "authorBio": null,
+   "usedFor": [
+    "Voyager 2 termination shock crossing 30 Aug 2007, ~1.6 billion km closer to the Sun than Voyager 1"
+   ]
+  },
+  {
+   "id": "strauss-2019-voyager2",
+   "kind": "journal-article",
+   "citation": "Strauss, R. D. T. (2019). Voyager 2 enters interstellar space. Nature Astronomy, 3, 963–964. https://doi.org/10.1038/s41550-019-0942-5 (arXiv:1912.02476)",
+   "title": "Voyager 2 enters interstellar space",
+   "authors": "R. Du Toit Strauss",
+   "year": 2019,
+   "institution": "North-West University (Nature Astronomy News & Views)",
+   "url": "https://arxiv.org/abs/1912.02476",
+   "doi": "10.1038/s41550-019-0942-5",
+   "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+   "authorBio": null,
+   "usedFor": [
+    "Voyager 2 heliopause radial distance 119 au; Voyager 1 ~122 au"
+   ]
+  },
+  {
+   "id": "nasa-heliosphere",
+   "kind": "web",
+   "citation": "NASA Science. Heliosphere. NASA Science — Heliophysics focus areas.",
+   "title": "Heliosphere",
+   "authors": "NASA",
+   "year": 2026,
+   "institution": "NASA Science (science.nasa.gov)",
+   "url": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "heliosphere excerpt; solar wind reaches some three times the distance to Pluto"
+   ]
+  },
+  {
+   "id": "nasa-kuiper-belt-facts",
+   "kind": "web",
+   "citation": "NASA Science. Kuiper Belt: Facts. NASA Science — Solar System.",
+   "title": "Kuiper Belt: Facts",
+   "authors": "NASA",
+   "year": 2026,
+   "institution": "NASA Science (science.nasa.gov)",
+   "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "Kuiper Belt inner edge ~30 AU, main belt ends ~50 AU, scattered disk to nearly 1,000 AU",
+    "Kuiper Belt excerpt"
+   ]
+  },
+  {
+   "id": "nasa-oort-cloud-facts",
+   "kind": "web",
+   "citation": "NASA Science. Oort Cloud: Facts. NASA Science — Solar System.",
+   "title": "Oort Cloud: Facts",
+   "authors": "NASA",
+   "year": 2026,
+   "institution": "NASA Science (science.nasa.gov)",
+   "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "Oort Cloud inner edge 2,000–5,000 AU, outer edge 10,000–100,000 AU",
+    "Oort Cloud excerpt"
+   ]
+  },
+  {
+   "id": "carniani-2024-z14",
+   "kind": "journal-article",
+   "citation": "Carniani, S., Hainline, K., D'Eugenio, F., et al. (2024). Spectroscopic confirmation of two luminous galaxies at a redshift of 14. Nature, 633, 318–322. https://doi.org/10.1038/s41586-024-07860-9 (arXiv:2405.18485)",
+   "title": "Spectroscopic confirmation of two luminous galaxies at z~14",
+   "authors": "S. Carniani et al. (JADES)",
+   "year": 2024,
+   "institution": "JADES collaboration",
+   "url": "https://arxiv.org/abs/2405.18485",
+   "doi": "10.1038/s41586-024-07860-9",
+   "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+   "authorBio": null,
+   "usedFor": [
+    "JADES-GS-z14-0 z = 14.32 (+0.08/−0.20); JADES-GS-z14-1 z = 13.90 ± 0.17"
+   ]
+  },
+  {
+   "id": "schouws-2025-gsz14",
+   "kind": "journal-article",
+   "citation": "Schouws, S., Bouwens, R. J., Algera, H., et al. (2025). Detection of [O III] 88 μm in JADES-GS-z14-0 at z = 14.1793. The Astrophysical Journal, 988, 19. https://doi.org/10.3847/1538-4357/adbf1b (arXiv:2409.20549)",
+   "title": "Detection of [OIII]88μm in JADES-GS-z14-0 at z=14.1793",
+   "authors": "S. Schouws et al.",
+   "year": 2025,
+   "institution": "ALMA follow-up team",
+   "url": "https://arxiv.org/abs/2409.20549",
+   "doi": "10.3847/1538-4357/adbf1b",
+   "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/); journal version ApJ (AAS)",
+   "authorBio": null,
+   "usedFor": [
+    "JADES-GS-z14-0 ALMA [OIII] redshift z = 14.1793 ± 0.0007"
+   ]
+  },
+  {
+   "id": "naidu-2026-momz14",
+   "kind": "journal-article",
+   "citation": "Naidu, R. P., Oesch, P. A., Brammer, G., et al. (2026). A Cosmic Miracle: A Remarkably Luminous Galaxy at z_spec = 14.44 Confirmed with JWST. The Open Journal of Astrophysics, 9. https://doi.org/10.33232/001c.156033 (arXiv:2505.11263)",
+   "title": "A Cosmic Miracle: A Remarkably Luminous Galaxy at z_spec=14.44 Confirmed with JWST",
+   "authors": "R. P. Naidu et al.",
+   "year": 2026,
+   "institution": "Mirage or Miracle (MoM) survey",
+   "url": "https://arxiv.org/abs/2505.11263",
+   "doi": "10.33232/001c.156033",
+   "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/)",
+   "authorBio": null,
+   "usedFor": [
+    "MoM-z14 z_spec = 14.44 ± 0.02 (most distant spectroscopically confirmed galaxy as of the ESA/NASA release)"
+   ]
+  },
+  {
+   "id": "bunker-2023-gnz11",
+   "kind": "journal-article",
+   "citation": "Bunker, A. J., Saxena, A., Cameron, A. J., et al. (2023). JADES NIRSpec Spectroscopy of GN-z11: Lyman-α emission and possible enhanced nitrogen abundance in a z = 10.60 luminous galaxy. Astronomy & Astrophysics, 677, A88. https://doi.org/10.1051/0004-6361/202346159 (arXiv:2302.07256)",
+   "title": "JADES NIRSpec Spectroscopy of GN-z11",
+   "authors": "A. J. Bunker et al. (JADES)",
+   "year": 2023,
+   "institution": "JADES collaboration",
+   "url": "https://arxiv.org/abs/2302.07256",
+   "doi": "10.1051/0004-6361/202346159",
+   "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/); A&A open access",
+   "authorBio": null,
+   "usedFor": [
+    "GN-z11 z = 10.603"
+   ]
+  },
+  {
+   "id": "castellano-2024-ghz2",
+   "kind": "journal-article",
+   "citation": "Castellano, M., Napolitano, L., Fontana, A., et al. (2024). JWST NIRSpec Spectroscopy of the Remarkable Bright Galaxy GHZ2/GLASS-z12 at Redshift 12.34. The Astrophysical Journal, 972, 143. https://doi.org/10.3847/1538-4357/ad5f88 (arXiv:2403.10238)",
+   "title": "JWST NIRSpec Spectroscopy of the Remarkable Bright Galaxy GHZ2/GLASS-z12 at Redshift 12.34",
+   "authors": "M. Castellano et al.",
+   "year": 2024,
+   "institution": "GLASS-JWST",
+   "url": "https://arxiv.org/abs/2403.10238",
+   "doi": "10.3847/1538-4357/ad5f88",
+   "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+   "authorBio": null,
+   "usedFor": [
+    "GHZ2/GLASS-z12 z = 12.34"
+   ]
+  },
+  {
+   "id": "curtis-lake-2023-z13",
+   "kind": "journal-article",
+   "citation": "Curtis-Lake, E., Carniani, S., Cameron, A., et al. (2023). Spectroscopic confirmation of four metal-poor galaxies at z = 10.3–13.2. Nature Astronomy, 7, 622–632. https://doi.org/10.1038/s41550-023-01918-w (arXiv:2212.04568)",
+   "title": "Spectroscopic confirmation of four metal-poor galaxies at z=10.3-13.2",
+   "authors": "E. Curtis-Lake et al. (JADES)",
+   "year": 2023,
+   "institution": "JADES collaboration",
+   "url": "https://arxiv.org/abs/2212.04568",
+   "doi": "10.1038/s41550-023-01918-w",
+   "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/) (arXiv version)",
+   "authorBio": null,
+   "usedFor": [
+    "JADES-GS-z13-0 z = 13.20 (Table 1, z_1216)"
+   ]
+  },
+  {
+   "id": "hsiao-2024-macs0647jd",
+   "kind": "journal-article",
+   "citation": "Hsiao, T. Y.-Y., Abdurro'uf, Coe, D., et al. (2024). JWST NIRSpec Spectroscopy of the Triply Lensed z = 10.17 Galaxy MACS0647–JD. The Astrophysical Journal, 973, 8. https://doi.org/10.3847/1538-4357/ad5da8 (arXiv:2305.03042)",
+   "title": "JWST NIRSpec spectroscopy of the triply-lensed z = 10.17 galaxy MACS0647-JD",
+   "authors": "T. Y.-Y. Hsiao et al.",
+   "year": 2024,
+   "institution": "CANUCS / GO 1433 team",
+   "url": "https://arxiv.org/abs/2305.03042",
+   "doi": "10.3847/1538-4357/ad5da8",
+   "license": "CC BY 4.0 (arXiv: http://creativecommons.org/licenses/by/4.0/) (arXiv version)",
+   "authorBio": null,
+   "usedFor": [
+    "MACS0647-JD z = 10.17"
+   ]
+  },
+  {
+   "id": "zitrin-2015-egsy8p7",
+   "kind": "journal-article",
+   "citation": "Zitrin, A., Labbé, I., Belli, S., et al. (2015). Lyα Emission from a Luminous z = 8.68 Galaxy: Implications for Galaxies as Tracers of Cosmic Reionization. The Astrophysical Journal Letters, 810, L12. https://doi.org/10.1088/2041-8205/810/1/L12 (arXiv:1507.02679)",
+   "title": "Lyman-alpha Emission from a Luminous z=8.68 Galaxy",
+   "authors": "A. Zitrin et al.",
+   "year": 2015,
+   "institution": "Keck/MOSFIRE team",
+   "url": "https://arxiv.org/abs/1507.02679",
+   "doi": "10.1088/2041-8205/810/1/L12",
+   "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+   "authorBio": null,
+   "usedFor": [
+    "EGSY8p7 z_spec = 8.683 (+0.001/−0.004)"
+   ]
+  },
+  {
+   "id": "wang-2021-j0313",
+   "kind": "journal-article",
+   "citation": "Wang, F., Yang, J., Fan, X., et al. (2021). A Luminous Quasar at Redshift 7.642. The Astrophysical Journal Letters, 907, L1. https://doi.org/10.3847/2041-8213/abd8c6 (arXiv:2101.03179)",
+   "title": "A Luminous Quasar at Redshift 7.642",
+   "authors": "F. Wang et al.",
+   "year": 2021,
+   "institution": "University of Arizona / Steward Observatory et al.",
+   "url": "https://arxiv.org/abs/2101.03179",
+   "doi": "10.3847/2041-8213/abd8c6",
+   "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+   "authorBio": null,
+   "usedFor": [
+    "J0313−1806 z = 7.642; ALMA [CII] z = 7.6423 ± 0.0013"
+   ]
+  },
+  {
+   "id": "banados-2018-j1342",
+   "kind": "journal-article",
+   "citation": "Bañados, E., Venemans, B. P., Mazzucchelli, C., et al. (2018). An 800-million-solar-mass black hole in a significantly neutral Universe at a redshift of 7.5. Nature, 553, 473–476. https://doi.org/10.1038/nature25180 (arXiv:1712.01860)",
+   "title": "An 800-million-solar-mass black hole in a significantly neutral Universe at redshift 7.5",
+   "authors": "E. Bañados et al.",
+   "year": 2018,
+   "institution": "Carnegie Observatories et al.",
+   "url": "https://arxiv.org/abs/1712.01860",
+   "doi": "10.1038/nature25180",
+   "license": "arXiv non-exclusive distribution licence (arXiv preprint); published article not openly licensed — numbers and one-sentence quotes only",
+   "authorBio": null,
+   "usedFor": [
+    "ULAS J1342+0928 z = 7.54"
+   ]
+  },
+  {
+   "id": "lyke-2020-dr16q",
+   "kind": "journal-article",
+   "citation": "Lyke, B. W., Higley, A. N., McLane, J. N., et al. (2020). The Sloan Digital Sky Survey Quasar Catalog: Sixteenth Data Release. The Astrophysical Journal Supplement Series, 250, 8. https://doi.org/10.3847/1538-4365/aba623 (arXiv:2007.09001); VizieR catalogue VII/289 (table VII/289/dr16q)",
+   "title": "The Sloan Digital Sky Survey Quasar Catalog: Sixteenth Data Release (DR16Q)",
+   "authors": "B. W. Lyke et al.",
+   "year": 2020,
+   "institution": "SDSS-IV / eBOSS",
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/289/dr16q&-out.max=5",
+   "doi": "10.3847/1538-4365/aba623",
+   "license": "SDSS public data: \"All SDSS data released in our public data releases are considered in the public domain.\" (SDSS Image Use Policy, https://www.sdss.org/collaboration/image-use-policy/); cite Lyke et al. 2020 and include the SDSS-IV acknowledgement",
+   "authorBio": null,
+   "usedFor": [
+    "DR16Q quasar-only catalogue: 750,414 quasars; columns RAJ2000, DEJ2000, z (best available redshift)"
+   ]
+  },
+  {
+   "id": "sdss-image-use-policy",
+   "kind": "web",
+   "citation": "Sloan Digital Sky Survey. Image Use Policy. sdss.org.",
+   "title": "Image Use Policy",
+   "authors": "SDSS Collaboration",
+   "year": 2026,
+   "institution": "Sloan Digital Sky Survey / Astrophysical Research Consortium",
+   "url": "https://www.sdss.org/collaboration/image-use-policy/",
+   "license": "Policy page (SDSS images CC BY; public data releases public domain)",
+   "authorBio": null,
+   "usedFor": [
+    "terms of use of SDSS DR16Q data"
+   ]
+  },
+  {
+   "id": "nasa-webb-gsz14-2024",
+   "kind": "web",
+   "citation": "Carniani, S. & Hainline, K. (2024, May 30). NASA's James Webb Space Telescope Finds Most Distant Known Galaxy. NASA Webb blog, NASA Science.",
+   "title": "NASA's James Webb Space Telescope Finds Most Distant Known Galaxy",
+   "authors": "Stefano Carniani, Kevin Hainline (NASA Webb blog)",
+   "year": 2024,
+   "institution": "NASA Science (science.nasa.gov)",
+   "url": "https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "JADES-GS-z14-0 z = 14.32; previous record JADES-GS-z13-0 z = 13.2",
+    "most distant galaxy excerpt"
+   ]
+  },
+  {
+   "id": "esawebb-weic2603",
+   "kind": "web",
+   "citation": "ESA/Webb. (2026). Webb pushes boundaries of observable Universe closer to Big Bang (Science Release weic2603).",
+   "title": "Webb pushes boundaries of observable Universe closer to Big Bang",
+   "authors": "ESA/Webb",
+   "year": 2026,
+   "institution": "ESA/Webb (esawebb.org)",
+   "url": "https://esawebb.org/news/weic2603/",
+   "license": "CC BY 4.0 — \"ESA/Webb images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esawebb.org/copyright/)",
+   "authorBio": null,
+   "usedFor": [
+    "MoM-z14 redshift 14.44; universe 13.8 billion years old",
+    "observable universe / cosmological redshift excerpt"
+   ]
+  },
+  {
+   "id": "nasa-webb-momz14-2026",
+   "kind": "web",
+   "citation": "NASA Science. (2026). NASA Webb Pushes Boundaries of Observable Universe Closer to Big Bang.",
+   "title": "NASA Webb Pushes Boundaries of Observable Universe Closer to Big Bang",
+   "authors": "NASA",
+   "year": 2026,
+   "institution": "NASA Science (science.nasa.gov)",
+   "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "MoM-z14 redshift 14.44 (public-domain wording)"
+   ]
+  },
+  {
+   "id": "nasa-webb-first-deep-field-2022",
+   "kind": "web",
+   "citation": "NASA Science. (2022, July 11). NASA's Webb Delivers Deepest Infrared Image of Universe Yet.",
+   "title": "NASA's Webb Delivers Deepest Infrared Image of Universe Yet",
+   "authors": "NASA",
+   "year": 2022,
+   "institution": "NASA Science (science.nasa.gov)",
+   "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "SMACS 0723 seen as it appeared 4.6 billion years ago",
+    "Webb's First Deep Field excerpt"
+   ]
+  },
+  {
+   "id": "nasa-hubble-deep-fields",
+   "kind": "web",
+   "citation": "NASA Science. Hubble's Deep Fields. NASA Science — Hubble: Universe Uncovered.",
+   "title": "Hubble's Deep Fields",
+   "authors": "NASA",
+   "year": 2026,
+   "institution": "NASA Science (science.nasa.gov)",
+   "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "Hubble Ultra Deep Field: 10,000 galaxies in a million-second exposure"
+   ]
+  },
+  {
+   "id": "esahubble-deep-fields",
+   "kind": "web",
+   "citation": "ESA/Hubble. The Hubble Deep Fields. esahubble.org science pages.",
+   "title": "The Hubble Deep Fields",
+   "authors": "ESA/Hubble",
+   "year": 2026,
+   "institution": "ESA/Hubble (esahubble.org)",
+   "url": "https://esahubble.org/science/deep_fields/",
+   "license": "CC BY 4.0 — \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esahubble.org/copyright/)",
+   "authorBio": null,
+   "usedFor": [
+    "deep fields excerpt"
+   ]
+  },
+  {
+   "id": "esahubble-black-holes",
+   "kind": "web",
+   "citation": "ESA/Hubble. Black Holes, Quasars, and Active Galaxies. esahubble.org science pages.",
+   "title": "Black Holes, Quasars, and Active Galaxies",
+   "authors": "ESA/Hubble",
+   "year": 2026,
+   "institution": "ESA/Hubble (esahubble.org)",
+   "url": "https://esahubble.org/science/black_holes/",
+   "license": "CC BY 4.0 — \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esahubble.org/copyright/)",
+   "authorBio": null,
+   "usedFor": [
+    "quasars excerpt"
+   ]
+  },
+  {
+   "id": "nasa-hubble-3c273-2024",
+   "kind": "web",
+   "citation": "NASA Science. (2024, December). NASA's Hubble Takes the Closest-Ever Look at a Quasar.",
+   "title": "NASA's Hubble Takes the Closest-Ever Look at a Quasar",
+   "authors": "NASA",
+   "year": 2024,
+   "institution": "NASA Science (science.nasa.gov)",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-takes-the-closest-ever-look-at-a-quasar/",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "3C 273 at 2.5 billion light-years; first quasar identified (1963)",
+    "quasars excerpt"
+   ]
+  },
+  {
+   "id": "nasa-wmap-overview",
+   "kind": "web",
+   "citation": "NASA Science. WMAP Overview (Wilkinson Microwave Anisotropy Probe).",
+   "title": "WMAP Overview",
+   "authors": "NASA",
+   "year": 2026,
+   "institution": "NASA Science (science.nasa.gov; redirected from map.gsfc.nasa.gov)",
+   "url": "https://map.gsfc.nasa.gov/universe/uni_age.html",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "authorBio": null,
+   "usedFor": [
+    "age of the universe 13.77 billion years"
+   ]
+  },
+  {
+   "id": "nasa-ipac-ned",
+   "kind": "database",
+   "citation": "NASA/IPAC Extragalactic Database (NED), operated by the Jet Propulsion Laboratory, California Institute of Technology, under contract with NASA. Queried by name through the Sesame resolver on the VizieR CfA mirror.",
+   "title": "NASA/IPAC Extragalactic Database (NED)",
+   "authors": "NASA/IPAC",
+   "year": 2026,
+   "institution": "IPAC, Caltech / NASA (via Sesame on vizier.cfa.harvard.edu)",
+   "url": "https://ned.ipac.caltech.edu/",
+   "license": "NED data: numbers only (acknowledge NED per its usage terms)",
+   "authorBio": null,
+   "usedFor": [
+    "name resolution of JADES-GS-z14-0, JADES-GS-z14-1, JADES-GS-z13-0, GN-z11, EGSY8p7, ULAS J1342+0928, SMACS J0723.3-7327 where SIMBAD has no entry"
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "id": "map-heliosphere",
+   "title": "The heliosphere",
+   "pageTitle": "Heliosphere - NASA Science",
+   "url": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+   "source": "nasa-heliosphere",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "citation": "NASA Science. (n.d.). Heliosphere. Retrieved 2026-12-13, from https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+   "sections": [
+    {
+     "heading": "Heliosphere",
+     "paragraphs": [
+      "The Sun sends out a constant flow of charged particles called the solar wind, which ultimately travels past all the planets to some three times the distance to Pluto before being impeded by the interstellar medium. This forms a giant bubble around the Sun and its planets, known as the heliosphere. NASA studies the heliosphere to better understand the fundamental physics of the space surrounding us - which, in turn, provides information regarding space throughout the rest of the universe, as well as regarding what makes planets habitable.",
+      "The solar wind is a gas of charged particles known as plasma, a state of matter governed by its own set physical laws just as the more common solids, liquids, and gases are. As the solar wind sweeps out into space, it creates a space environment filled with radiation as well as magnetic fields that trail all the way back to the Sun. This space environment is augmented by interstellar cosmic rays and occasional concentrated clouds of solar material that burst off the Sun, known as coronal mass ejections.",
+      "This complex environment surrounds the planets and ultimately has a crucial effect on the formation, evolution, and destiny of planetary systems. For one thing, our heliosphere acts as a giant shield, protecting the planets from galactic cosmic radiation. […]"
+     ]
+    }
+   ],
+   "omittedSentences": 2,
+   "topic": "heliosphere"
+  },
+  {
+   "id": "map-heliosphere-voyager-boundaries",
+   "title": "Crossing the edge of the heliosphere",
+   "pageTitle": "Interstellar Mission - NASA Science",
+   "url": "https://science.nasa.gov/mission/voyager/interstellar-mission/",
+   "source": "nasa-voyager-interstellar-mission",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "citation": "NASA Science. (n.d.). Interstellar Mission. Retrieved 2026-12-13, from https://science.nasa.gov/mission/voyager/interstellar-mission/",
+   "sections": [
+    {
+     "heading": "Interstellar Mission Overview",
+     "paragraphs": [
+      "The VIM includes three distinct phases: termination shock, heliosheath, and interstellar space.",
+      "The termination shock is one boundary of the Sun's influence. At the termination shock, the solar wind slows down, abruptly dropping from supersonic speed to less than the speed of sound. The plasma particles that make up the solar wind slow down because they start pushing against and interacting with the interstellar medium — the gas, dust, and other material that exists in the space between stars. The pressure of the interstellar medium pushes against the solar wind through the heliosphere, eventually keeping the solar wind from flowing into interstellar space. Also, at the termination shock, the Sun's magnetic field gets stronger and changes direction.",
+      "Voyager 1 passed through the termination shock in December 2004 at 94 AU, and Voyager 2 passed this boundary at 84 AU in August 2007. […]",
+      "Next, the mission began the phase exploring the heliosheath, or the outer layer of the heliosphere that is still dominated by the Sun’s magnetic field and the particles in the solar wind.",
+      "Voyager 1 entered interstellar space on Aug. 25, 2012, becoming the first human-made object to do so. Voyager 1 entered interstellar space at about 122 AU, or about 11 billion miles (18 billion kilometers) from the Sun. However, it was not immediately clear to the Voyager science team that Voyager 1 had crossed the heliopause. […]",
+      "Voyager 2 crossed this boundary on Nov. 5, 2018, confirmed by data from both its particle instruments and its plasma science instrument. The twin Voyager spacecraft are still the only human-made objects to reach interstellar space."
+     ]
+    }
+   ],
+   "omittedSentences": 6,
+   "topic": "heliosphere"
+  },
+  {
+   "id": "map-kuiper-belt",
+   "title": "The Kuiper Belt",
+   "pageTitle": "Kuiper Belt: Facts - NASA Science",
+   "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+   "source": "nasa-kuiper-belt-facts",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "citation": "NASA Science. (n.d.). Kuiper Belt: Facts. Retrieved 2026-12-13, from https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+   "sections": [
+    {
+     "heading": "Introduction",
+     "paragraphs": [
+      "The Kuiper Belt is located in the outer reaches of our solar system beyond the orbit of Neptune. It's sometimes called the \"third zone\" of the solar system. Astronomers think there are millions of small, icy objects in this region – including hundreds of thousands that are larger than 60 miles (100 kilometers) wide. Some of the objects, including Pluto, are over 600 miles (1,000 kilometers) wide. In addition to rock and water ice, objects in the Kuiper Belt also contain a variety of other frozen compounds like ammonia and methane.",
+      "The Kuiper Belt shouldn't be confused with the Oort Cloud, which is a much more distant region of icy, comet-like bodies that surrounds the solar system, including the Kuiper Belt. Both the Oort Cloud and the Kuiper Belt are thought to be sources of comets."
+     ]
+    },
+    {
+     "heading": "Size and Distance",
+     "paragraphs": [
+      "The Kuiper Belt is one of the largest structures in our solar system – others being the Oort Cloud, the heliosphere, and the magnetosphere of Jupiter. Its overall shape is like a puffed-up disk or donut. Its inner edge begins at the orbit of Neptune, at about 30 AU from the Sun. (1 AU, or astronomical unit, is the distance from Earth to the Sun.) The inner, main region of the Kuiper Belt ends around 50 AU from the Sun. Overlapping the outer edge of the main part of the Kuiper Belt is a second region called the scattered disk, which continues outward to nearly 1,000 AU, with some bodies on orbits that go even farther beyond.",
+      "So far, more than 2,000 trans-Neptunian objects have been cataloged by observers, representing only a tiny fraction of the total number of objects scientists think are out there. In fact, astronomers estimate there are hundreds of thousands of objects in the region that are larger than 60 miles (100 kilometers) wide or larger. However, the total mass of all the material in the Kuiper Belt is estimated to be no more than about 10% of the mass of Earth."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "oort-cloud"
+  },
+  {
+   "id": "map-oort-cloud",
+   "title": "The Oort Cloud",
+   "pageTitle": "Oort Cloud: Facts - NASA Science",
+   "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/",
+   "source": "nasa-oort-cloud-facts",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "citation": "NASA Science. (n.d.). Oort Cloud: Facts. Retrieved 2026-12-13, from https://science.nasa.gov/solar-system/oort-cloud/facts/",
+   "sections": [
+    {
+     "heading": "Scale and Distance",
+     "paragraphs": [
+      "The Oort Cloud is the most distant region in our solar system, and it's jaw-droppingly far away,extending perhaps one-quarter to halfway from our Sun to the next star.",
+      "For comparison, Pluto’s more elliptical orbit carries it between about 30 and 50 astronomical units from the Sun. The inner edge of the Oort Cloud, however, is thought to be located between 2,000 and 5,000 AU from the Sun, with the outer edge being located somewhere between 10,000 and 100,000 AU from the Sun.",
+      "If those distances are difficult to visualize, you can instead use time as your ruler. At its current speed of about a million miles a day, NASA's Voyager 1 spacecraft won't enter the Oort Cloud for about 300 years. And it won’t exit the outer edge for maybe 30,000 years.",
+      "Less than one Earth day after leaving the Sun, the sunlight has already traveled farther from the Sun than any human-made spacecraft. Yet somehow it will be another 10 to 28 days before that same sunlight reaches the inner edge of the Oort Cloud, and perhaps as much as a year and a half before the sunlight passes beyond the Oort Cloud’s outer edge."
+     ]
+    },
+    {
+     "heading": "Orbit and Rotation",
+     "paragraphs": [
+      "Unlike the planets, the main asteroid belt and many objects in the Kuiper Belt, objects in Oort Cloud do not necessarily travel in the same direction in a shared orbital plane around the Sun. Instead, they can travel under, over and at various inclinations, around the Sun as a thick bubble of distant, icy debris. Hence, they’re called the Oort Cloud rather than the Oort Belt.",
+      "Dutch astronomer Jan Oort proposed the existence of the cloud to explain (among other things) where long-period comets come from, and why they seem to come from all directions rather than along the orbital plane shared by the planets, asteroids and the Kuiper Belt."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "oort-cloud"
+  },
+  {
+   "id": "map-most-distant-galaxy-jades",
+   "title": "Webb finds the most distant known galaxy (2024)",
+   "pageTitle": "NASA’s James Webb Space Telescope Finds Most Distant Known Galaxy - NASA Science",
+   "url": "https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/",
+   "source": "nasa-webb-gsz14-2024",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "citation": "Carniani, S., & Hainline, K. / NASA. (2024). NASA’s James Webb Space Telescope Finds Most Distant Known Galaxy. Retrieved 2026-12-13, from https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/",
+   "sections": [
+    {
+     "heading": null,
+     "paragraphs": [
+      "Over the last two years, scientists have used NASA’s James Webb Space Telescope (also called Webb or JWST) to explore what astronomers refer to as Cosmic Dawn – the period in the first few hundred million years after the big bang where the first galaxies were born. These galaxies provide vital insight into the ways in which the gas, stars, and black holes were changing when the universe was very young. In October 2023 and January 2024, an international team of astronomers used Webb to observe galaxies as part of the JWST Advanced Deep Extragalactic Survey (JADES) program. Using Webb’s NIRSpec (Near-Infrared Spectrograph), they obtained a spectrum of a record-breaking galaxy observed only two hundred and ninety million years after the big bang. This corresponds to a redshift of about 14, which is a measure of how much a galaxy’s light is stretched by the expansion of the universe. […]",
+      "“In January 2024, NIRSpec observed this galaxy, JADES-GS-z14-0, for almost ten hours, and when the spectrum was first processed, there was unambiguous evidence that the galaxy was indeed at a redshift of 14.32, shattering the previous most-distant galaxy record (z = 13.2 of JADES-GS-z13-0). Seeing this spectrum was incredibly exciting for the whole team, given the mystery surrounding the source. This discovery was not just a new distance record for our team; the most important aspect of JADES-GS-z14-0 was that at this distance, we know that this galaxy must be intrinsically very luminous. From the images, the source is found to be over 1,600-light years across, proving that the light we see is coming mostly from young stars and not from emission near a growing supermassive black hole. This much starlight implies that the galaxy is several hundreds of millions of times the mass of the Sun! This raises the question: How can nature make such a bright, massive, and large galaxy in less than 300 million years?"
+     ]
+    }
+   ],
+   "omittedSentences": 1,
+   "topic": "distant-galaxies"
+  },
+  {
+   "id": "map-observable-universe-momz14",
+   "title": "Pushing the edge of the observable Universe",
+   "pageTitle": "Webb pushes boundaries of observable Universe closer to Big Bang | ESA/Webb",
+   "url": "https://esawebb.org/news/weic2603/",
+   "source": "esawebb-weic2603",
+   "license": "CC BY 4.0 — \"ESA/Webb images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esawebb.org/copyright/)",
+   "citation": "ESA/Webb. (2026). Webb pushes boundaries of observable Universe closer to Big Bang (weic2603). Retrieved 2026-12-13, from https://esawebb.org/news/weic2603/",
+   "sections": [
+    {
+     "heading": null,
+     "paragraphs": [
+      "The NASA/ESA/CSA James Webb Space Telescope has topped itself once again, delivering on its promise to push the boundaries of the observable Universe closer to cosmic dawn with the confirmation of a bright galaxy that existed 280 million years after the Big Bang.",
+      "Due to the expansion of the Universe that is driven by dark energy, discussion of physical distances and “years ago” becomes tricky when looking this far. Using Webb’s NIRSpec (Near-Infrared Spectrograph) instrument, astronomers confirmed that MoM-z14 has a cosmological redshift [1] of 14.44, meaning that its light has been travelling through (expanding) space, being stretched and “shifted” to longer, redder wavelengths, for about 13.5 of the Universe’s estimated 13.8 billion years of existence.",
+      "MoM-z14 is one of a growing group of surprisingly bright galaxies in the early Universe – 100 times more than theoretical studies predicted before the launch of Webb, according to the research team.",
+      "Even before Webb’s launch, there were hints that something very unanticipated happened in the early Universe, when the NASA/ESA Hubble Space Telescope discovered the bright galaxy GN-z11 400 million years after the big bang. Webb confirmed the galaxy’s distance — at the time the most distant ever. From there Webb has continued to push back farther and farther in space and time, finding more surprisingly bright galaxies like GN-z11."
+     ]
+    },
+    {
+     "heading": "Notes",
+     "paragraphs": [
+      "[1] The Universe is expanding, and that expansion stretches light traveling through space in a phenomenon known as cosmological redshift. The greater the redshift, the greater the distance the light has traveled."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "observable-universe"
+  },
+  {
+   "id": "map-quasars-hubble",
+   "title": "Quasars and the black holes that power them",
+   "pageTitle": "Black Holes, Quasars, and Active Galaxies | ESA/Hubble",
+   "url": "https://esahubble.org/science/black_holes/",
+   "source": "esahubble-black-holes",
+   "license": "CC BY 4.0 — \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esahubble.org/copyright/)",
+   "citation": "ESA/Hubble. (n.d.). Black Holes, Quasars, and Active Galaxies. Retrieved 2026-12-13, from https://esahubble.org/science/black_holes/",
+   "sections": [
+    {
+     "heading": null,
+     "paragraphs": [
+      "Supermassive black holes, many millions of times the mass of our Sun, are of more mysterious origin, and are found at the centre of galaxies. It is in the study of super massive black holes that Hubble has made its biggest contribution."
+     ]
+    },
+    {
+     "heading": "Black holes and the quasar connection",
+     "paragraphs": [
+      "Before Hubble, quasars were considered to be isolated star-like objects of a mysterious nature. Hubble has observed several quasars and found that they all reside at galactic centres. Today most scientists believe that super massive black holes at the galactic centres are the \"engines\" that power the quasars."
+     ]
+    },
+    {
+     "heading": "A unifying model",
+     "paragraphs": [
+      "Today most astronomers believe that quasars, radio galaxies and the centres of so-called active galaxies just are different views of more or less the same phenomenon: a black hole with energetic jets beaming out from two sides. When the beam is directed towards us we see the bright lighthouse of a quasar. When the orientation of the system is different we observe it as an active galaxy or a radio galaxy. This ‘unified model’ has gained considerable support through a number of Hubble observational programs. The simplistic early ideas have however been replaced by a more complex view of this phenomenon – a view that will continue to evolve in the years to come."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "quasars"
+  },
+  {
+   "id": "map-quasar-3c273",
+   "title": "3C 273, the first quasar",
+   "pageTitle": "NASA's Hubble Takes the Closest-Ever Look at a Quasar - NASA Science",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-takes-the-closest-ever-look-at-a-quasar/",
+   "source": "nasa-hubble-3c273-2024",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "citation": "NASA Science. (2024). NASA's Hubble Takes the Closest-Ever Look at a Quasar. Retrieved 2026-12-13, from https://science.nasa.gov/missions/hubble/nasas-hubble-takes-the-closest-ever-look-at-a-quasar/",
+   "sections": [
+    {
+     "heading": null,
+     "paragraphs": [
+      "Quasars look starlike as point sources of light in the sky (hence the name quasi-stellar object). The quasar in the new study, 3C 273, was identified in 1963 by astronomer Maarten Schmidt as the first quasar. At a distance of 2.5 billion light-years it was too far away for a star. It must have been more energetic than ever imagined, with a luminosity over 10 times brighter than the brightest giant elliptical galaxies. This opened the door to an unexpected new puzzle in cosmology: What is powering this massive energy production? The likely culprit was material accreting onto a black hole.",
+      "At least 1 million quasars are scattered across the sky. They are useful background \"spotlights\" for a variety of astronomical observations. Quasars were most abundant about 3 billion years after the big bang, when galaxy collisions were more common."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "quasars"
+  },
+  {
+   "id": "map-deep-fields-hubble",
+   "title": "The Hubble Deep Fields",
+   "pageTitle": "The Hubble Deep Fields | ESA/Hubble",
+   "url": "https://esahubble.org/science/deep_fields/",
+   "source": "esahubble-deep-fields",
+   "license": "CC BY 4.0 — \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\" (https://esahubble.org/copyright/)",
+   "citation": "ESA/Hubble. (n.d.). The Hubble Deep Fields. Retrieved 2026-12-13, from https://esahubble.org/science/deep_fields/",
+   "sections": [
+    {
+     "heading": null,
+     "paragraphs": [
+      "Deep field observations are long-lasting observations of a particular region of the sky intended to reveal faint objects by collecting the light from them for an appropriately long time. The 'deeper' the observation is (i.e. longer exposure time), the fainter are the objects that become visible on the images. Astronomical objects can either look faint because their natural brightness is low, or because of their distance. In the case of the Hubble Deep and Ultra Deep Fields, it is the extreme distances involved which make them faint, and hence make observations challenging."
+     ]
+    },
+    {
+     "heading": "The Hubble Ultra Deep Field",
+     "paragraphs": [
+      "The Hubble Ultra Deep Field from 2004 represents the deepest portrait of the visible universe ever achieved by humankind. Using the improved capabilities of the Advanced Camera for Surveys, the camera installed during the 2002 servicing mission, a new Deep Field was observed, in the constellation of Fornax (the Furnace).",
+      "Because the Universe expands, light waves from very distant objects is stretched during its long journey to us. The further away objects are from us, the more their light is stretched. As longer wavelengths appear redder than shorter wavelengths, this phenomenon is known as “redshift”, and it is somewhat similar to the Doppler effect heard when an ambulance siren drops in pitch as the vehicle speeds away.",
+      "For very distant objects, their light is shifted so far that they drop out of the visible spectrum altogether, and can only be seen in infrared light. This means that the Hubble Ultra Deep Field cannot be improved on by building a more sensitive optical telescope — Hubble has reached the limit of what is possible in visible light."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "distant-galaxies"
+  },
+  {
+   "id": "map-webb-first-deep-field",
+   "title": "Webb's First Deep Field (SMACS 0723)",
+   "pageTitle": "NASA’s Webb Delivers Deepest Infrared Image of Universe Yet - NASA Science",
+   "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/",
+   "source": "nasa-webb-first-deep-field-2022",
+   "license": "Public domain (U.S. Government work; NASA content is generally not subject to copyright in the United States — NASA Images and Media Usage Guidelines)",
+   "citation": "NASA Science. (2022). NASA’s Webb Delivers Deepest Infrared Image of Universe Yet. Retrieved 2026-12-13, from https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/",
+   "sections": [
+    {
+     "heading": null,
+     "paragraphs": [
+      "NASA's James Webb Space Telescope has delivered the deepest and sharpest infrared image of the distant universe so far. Webb's First Deep Field is galaxy cluster SMACS 0723, and it is teeming with thousands of galaxies – including the faintest objects ever observed in the infrared.",
+      "Webb's image is approximately the size of a grain of sand held at arm's length, a tiny sliver of the vast universe. The combined mass of this galaxy cluster acts as a gravitational lens, magnifying more distant galaxies, including some seen when the universe was less than a billion years old. […]",
+      "Light from these galaxies took billions of years to reach us. We are looking back in time to within a billion years after the big bang when viewing the youngest galaxies in this field. The light was stretched by the expansion of the universe to infrared wavelengths that Webb was designed to observe. […]",
+      "Other features include the prominent arcs in this field. The powerful gravitational field of a galaxy cluster can bend the light rays from more distant galaxies behind it, just as a magnifying glass bends and warps images. […]"
+     ]
+    }
+   ],
+   "omittedSentences": 5,
+   "topic": "distant-galaxies"
+  }
+ ],
+ "facts": [
+  {
+   "id": "voyager1-termination-shock-distance",
+   "value": 94,
+   "unit": "AU",
+   "uncertainty": null,
+   "quote": "Voyager 1 passed through the termination shock in December 2004 at 94 AU, and Voyager 2 passed this boundary at 84 AU in August 2007.",
+   "where": "Interstellar Mission Overview",
+   "source": "nasa-voyager-interstellar-mission",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "voyager2-termination-shock-distance",
+   "value": 84,
+   "unit": "AU",
+   "uncertainty": null,
+   "quote": "Voyager 1 passed through the termination shock in December 2004 at 94 AU, and Voyager 2 passed this boundary at 84 AU in August 2007.",
+   "where": "Interstellar Mission Overview",
+   "source": "nasa-voyager-interstellar-mission",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "voyager1-termination-shock-date",
+   "value": "2004-12-16",
+   "unit": "date",
+   "uncertainty": null,
+   "quote": "On Dec. 16, 2004, Voyager 1 reached the termination shock and entered the heliosheath.",
+   "where": "mission page, history text",
+   "source": "nasa-voyager-1",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "voyager2-termination-shock-date",
+   "value": "2007-08-30",
+   "unit": "date",
+   "uncertainty": null,
+   "quote": "On Aug. 30, 2007, Voyager 2 passed the termination shock and then entered the heliosheath.",
+   "where": "mission page, history text",
+   "source": "nasa-voyager-2",
+   "object": null,
+   "note": "JPL 2007 release adds that Voyager 2 crossed the termination shock 'almost 1.6 billion kilometers (a billion miles) closer to the sun' than Voyager 1 (heliosphere is 'squashed')."
+  },
+  {
+   "id": "voyager2-termination-shock-closer",
+   "value": 1.6,
+   "unit": "billion km",
+   "uncertainty": null,
+   "quote": "Because Voyager 2 crossed the heliosheath boundary, called the solar wind termination shock, about 16 billion kilometers (10 billion miles) away from Voyager 1 and almost 1.6 billion kilometers (a billion miles) closer to the sun, it confirmed that our solar system is “squashed” or “dented”– that the bubble carved into interstellar space by the solar wind is not perfectly round.",
+   "where": "release body",
+   "source": "jpl-voyager2-termination-shock-2007",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "voyager1-heliopause-distance",
+   "value": 122,
+   "unit": "AU",
+   "uncertainty": "about",
+   "quote": "Voyager 1 entered interstellar space at about 122 AU, or about 11 billion miles (18 billion kilometers) from the Sun.",
+   "where": "Interstellar Mission Overview",
+   "source": "nasa-voyager-interstellar-mission",
+   "object": null,
+   "note": "Strauss (2019) also gives ~122 au: 'The Voyager 1 spacecraft crossed the heliopause in August 2012 at a radial distance of ~122 au from the Sun'."
+  },
+  {
+   "id": "voyager1-heliopause-date",
+   "value": "2012-08-25",
+   "unit": "date",
+   "uncertainty": null,
+   "quote": "Voyager 1 entered interstellar space on Aug. 25, 2012, becoming the first human-made object to do so.",
+   "where": "Interstellar Mission Overview",
+   "source": "nasa-voyager-interstellar-mission",
+   "object": null,
+   "note": "JPL 2013: 'The Voyager team generally accepts this date as the date of interstellar arrival.' (date first detected Aug. 25, 2012)"
+  },
+  {
+   "id": "voyager1-heliopause-date-jpl",
+   "value": "2012-08-25",
+   "unit": "date",
+   "uncertainty": null,
+   "quote": "The new plasma data suggested a timeframe consistent with abrupt, durable changes in the density of energetic particles that were first detected on Aug. 25, 2012.",
+   "where": "release body",
+   "source": "jpl-voyager1-interstellar-2013",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "voyager2-heliopause-date",
+   "value": "2018-11-05",
+   "unit": "date",
+   "uncertainty": null,
+   "quote": "Voyager 2 crossed this boundary on Nov. 5, 2018, confirmed by data from both its particle instruments and its plasma science instrument.",
+   "where": "Interstellar Mission Overview",
+   "source": "nasa-voyager-interstellar-mission",
+   "object": null,
+   "note": "The Voyager 2 mission page timeline instead lists 'Nov 25, 2018: Entered Interstellar Space' — apparently a typo; the JPL 2018 release, the Interstellar Mission page and Strauss (2019) all give 5 November 2018."
+  },
+  {
+   "id": "voyager2-heliopause-date-jpl",
+   "value": "2018-11-05",
+   "unit": "date",
+   "uncertainty": null,
+   "quote": "Comparing data from different instruments aboard the trailblazing spacecraft, mission scientists determined the probe crossed the outer edge of the heliosphere on Nov. 5.",
+   "where": "release body",
+   "source": "jpl-voyager2-interstellar-2018",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "voyager2-heliopause-distance",
+   "value": 119,
+   "unit": "AU",
+   "uncertainty": null,
+   "quote": "Results presented in this issue of Nature Astronomy confirm that Voyager 2 crossed into interstellar space on 5 November 2018 at a radial distance of 119 au",
+   "where": "arXiv:1912.02476 (accepted manuscript), first paragraph",
+   "source": "strauss-2019-voyager2",
+   "object": null,
+   "note": "No NASA page found giving Voyager 2's heliopause distance in AU; NASA/JPL gives 'slightly more than 11 billion miles (18 billion kilometers) from Earth'. Quote ends before reference superscripts 1–5."
+  },
+  {
+   "id": "voyager1-heliopause-distance-strauss",
+   "value": 122,
+   "unit": "AU",
+   "uncertainty": "~",
+   "quote": "The Voyager 1 spacecraft crossed the heliopause in August 2012 at a radial distance of ~122 au from the Sun",
+   "where": "arXiv:1912.02476, first paragraph",
+   "source": "strauss-2019-voyager2",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "voyager2-heliopause-distance-km",
+   "value": 18,
+   "unit": "billion km (from Earth)",
+   "uncertainty": "slightly more than",
+   "quote": "Voyager 2 now is slightly more than 11 billion miles (18 billion kilometers) from Earth.",
+   "where": "release body",
+   "source": "jpl-voyager2-interstellar-2018",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "heliosphere-extent-pluto",
+   "value": 3,
+   "unit": "× Pluto's distance",
+   "uncertainty": "some",
+   "quote": "The Sun sends out a constant flow of charged particles called the solar wind, which ultimately travels past all the planets to some three times the distance to Pluto before being impeded by the interstellar medium.",
+   "where": "Heliosphere (intro)",
+   "source": "nasa-heliosphere",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "sunlight-time-to-heliopause",
+   "value": 17,
+   "unit": "hours",
+   "uncertainty": "about",
+   "quote": "The sunlight has now been traveling away from the Sun for about 17 hours.",
+   "where": "Scale and Distance",
+   "source": "nasa-oort-cloud-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "kuiper-belt-inner-edge",
+   "value": 30,
+   "unit": "AU",
+   "uncertainty": "about",
+   "quote": "Its inner edge begins at the orbit of Neptune, at about 30 AU from the Sun.",
+   "where": "Size and Distance",
+   "source": "nasa-kuiper-belt-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "kuiper-belt-main-outer-edge",
+   "value": 50,
+   "unit": "AU",
+   "uncertainty": "around",
+   "quote": "The inner, main region of the Kuiper Belt ends around 50 AU from the Sun.",
+   "where": "Size and Distance",
+   "source": "nasa-kuiper-belt-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "scattered-disk-outer-extent",
+   "value": 1000,
+   "unit": "AU",
+   "uncertainty": "nearly",
+   "quote": "Overlapping the outer edge of the main part of the Kuiper Belt is a second region called the scattered disk, which continues outward to nearly 1,000 AU, with some bodies on orbits that go even farther beyond.",
+   "where": "Size and Distance",
+   "source": "nasa-kuiper-belt-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "classical-kbo-distance",
+   "value": "40–50",
+   "unit": "AU",
+   "uncertainty": null,
+   "quote": "All classical KBOs have a similar average distance from the Sun between about 40 and 50 AU.",
+   "where": "Structure and Characteristics / Classical KBOs",
+   "source": "nasa-kuiper-belt-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "oort-cloud-inner-edge",
+   "value": "2000–5000",
+   "unit": "AU",
+   "uncertainty": null,
+   "quote": "The inner edge of the Oort Cloud, however, is thought to be located between 2,000 and 5,000 AU from the Sun, with the outer edge being located somewhere between 10,000 and 100,000 AU from the Sun.",
+   "where": "Scale and Distance",
+   "source": "nasa-oort-cloud-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "oort-cloud-outer-edge",
+   "value": "10000–100000",
+   "unit": "AU",
+   "uncertainty": null,
+   "quote": "The inner edge of the Oort Cloud, however, is thought to be located between 2,000 and 5,000 AU from the Sun, with the outer edge being located somewhere between 10,000 and 100,000 AU from the Sun.",
+   "where": "Scale and Distance",
+   "source": "nasa-oort-cloud-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "oort-cloud-range-summary",
+   "value": "5000–100000",
+   "unit": "AU",
+   "uncertainty": null,
+   "quote": "This giant swarm of objects, now named the Oort Cloud, occupies space at a distance between 5,000 and 100,000 astronomical units.",
+   "where": "page summary (top of page)",
+   "source": "nasa-oort-cloud-facts",
+   "object": null,
+   "note": "Same page's 'Scale and Distance' section gives an inner edge of 2,000–5,000 AU; JPL 2018 gives about 1,000 to about 100,000 AU — NASA's numbers differ by page."
+  },
+  {
+   "id": "oort-cloud-range-jpl",
+   "value": "1000–100000",
+   "unit": "AU",
+   "uncertainty": "about",
+   "quote": "The width of the Oort Cloud is not known precisely, but it is estimated to begin at about 1,000 astronomical units (AU) from the Sun and to extend to about 100,000 AU.",
+   "where": "release body",
+   "source": "jpl-voyager2-interstellar-2018",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "oort-cloud-fraction-to-next-star",
+   "value": "0.25–0.5",
+   "unit": "fraction of Sun–nearest-star distance",
+   "uncertainty": null,
+   "quote": "The Oort Cloud is the most distant region in our solar system, and it's jaw-droppingly far away,extending perhaps one-quarter to halfway from our Sun to the next star.",
+   "where": "Scale and Distance",
+   "source": "nasa-oort-cloud-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "solar-system-oort-50000au",
+   "value": 50000,
+   "unit": "AU",
+   "uncertainty": "perhaps as far as",
+   "quote": "In addition to the planets, moons, asteroids and dust of the planetary system, it includes the distant bodies of the Kuiper Belt and Oort cloud, the last extending perhaps as far as 50,000 astronomical units (1 AU = about 93 million miles).",
+   "where": "FAQ: has Voyager left the solar system",
+   "source": "nasa-voyager-faq",
+   "object": null,
+   "note": "NASA FAQ quoting J. H. Shirley, 'Solar System', Encyclopedia of Planetary Science."
+  },
+  {
+   "id": "sun-gravitational-influence",
+   "value": 2,
+   "unit": "light-years",
+   "uncertainty": "may extend as far as",
+   "quote": "The gravitational influence of the Sun may extend as far as 2 light years.",
+   "where": "FAQ: has Voyager left the solar system",
+   "source": "nasa-voyager-faq",
+   "object": null,
+   "note": "Same NASA FAQ paragraph, attributed there to Shirley, Encyclopedia of Planetary Science."
+  },
+  {
+   "id": "voyager1-time-to-oort",
+   "value": 300,
+   "unit": "years",
+   "uncertainty": "about",
+   "quote": "At its current speed of about a million miles a day, NASA's Voyager 1 spacecraft won't enter the Oort Cloud for about 300 years.",
+   "where": "Scale and Distance",
+   "source": "nasa-oort-cloud-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "voyager1-time-beyond-oort",
+   "value": 30000,
+   "unit": "years",
+   "uncertainty": "maybe",
+   "quote": "And it won’t exit the outer edge for maybe 30,000 years.",
+   "where": "Scale and Distance",
+   "source": "nasa-oort-cloud-facts",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "jades-gs-z14-0-z-nirspec",
+   "value": 14.32,
+   "unit": "redshift",
+   "uncertainty": "+0.08 / −0.20",
+   "quote": "We present JADES JWST/NIRSpec spectroscopic confirmation of two luminous galaxies at redshifts of $z=14.32^{+0.08}_{-0.20}$ and $z=13.90\\pm0.17$.",
+   "where": "abstract (arXiv:2405.18485)",
+   "source": "carniani-2024-z14",
+   "object": "JADES-GS-z14-0",
+   "note": "Not in SIMBAD via Sesame (S); NED resolves 'JADES-GS-z14-0' → RA 53.082937, Dec −27.855632 (03:32:19.90 −27:51:20.2). Superseded in precision by ALMA z = 14.1793."
+  },
+  {
+   "id": "jades-gs-z14-0-z-alma",
+   "value": 14.1793,
+   "unit": "redshift",
+   "uncertainty": "±0.0007",
+   "quote": "The ALMA detection yields a spectroscopic redshift of $z=14.1793\\pm0.0007$, and increases the precision on the prior redshift measurement of $z=14.32_{-0.20}^{+0.08}$ from NIRSpec by $\\gtrsim$180$\\times$.",
+   "where": "abstract (arXiv:2409.20549)",
+   "source": "schouws-2025-gsz14",
+   "object": "JADES-GS-z14-0",
+   "note": "Recommended redshift for the map (ALMA [OIII] 88 μm). Paper title gives 14.1793; Wikipedia-free. NED name 'JADES-GS-z14-0'."
+  },
+  {
+   "id": "jades-gs-z14-0-z-nasa",
+   "value": 14.32,
+   "unit": "redshift",
+   "uncertainty": "+0.08/-0.20",
+   "quote": "One such galaxy, JADES-GS-z14-0 (shown in the pullout), was determined to be at a redshift of 14.32 (+0.08/-0.20), making it the current record-holder for the most distant known galaxy.",
+   "where": "image caption text, NASA Webb blog 2024-05-30",
+   "source": "nasa-webb-gsz14-2024",
+   "object": "JADES-GS-z14-0",
+   "note": "Public-domain wording (record as of May 2024)."
+  },
+  {
+   "id": "jades-gs-z14-1-z",
+   "value": 13.9,
+   "unit": "redshift",
+   "uncertainty": "±0.17",
+   "quote": "We present JADES JWST/NIRSpec spectroscopic confirmation of two luminous galaxies at redshifts of $z=14.32^{+0.08}_{-0.20}$ and $z=13.90\\pm0.17$.",
+   "where": "abstract (arXiv:2405.18485)",
+   "source": "carniani-2024-z14",
+   "object": "JADES-GS-z14-1",
+   "note": "NED resolves 'JADES-GS-z14-1' → RA 53.074271, Dec −27.885927; not in SIMBAD."
+  },
+  {
+   "id": "mom-z14-z",
+   "value": 14.44,
+   "unit": "redshift",
+   "uncertainty": "+0.02 / −0.02",
+   "quote": "Here we present the most distant example of this class yet -- MoM-z14, a luminous ($M_{\\rm{UV}}=-20.2$) source in the COSMOS field at $z_{\\rm{spec}}=14.44^{+0.02}_{-0.02}$ that expands the observational frontier to a mere 280 million years after the Big Bang.",
+   "where": "abstract (arXiv:2505.11263)",
+   "source": "naidu-2026-momz14",
+   "object": "MoM-z14",
+   "note": "Most distant spectroscopically confirmed galaxy found. SIMBAD resolves 'MoM-z14' (oname 'NAME MOM-z14') → RA 150.0933255, Dec +2.2731627 (10:00:22.39 +02:16:23.3), SIMBAD z 14.44."
+  },
+  {
+   "id": "mom-z14-z-esawebb",
+   "value": 14.44,
+   "unit": "redshift",
+   "uncertainty": null,
+   "quote": "Using Webb’s NIRSpec (Near-Infrared Spectrograph) instrument, astronomers confirmed that MoM-z14 has a cosmological redshift [1] of 14.44, meaning that its light has been travelling through (expanding) space, being stretched and “shifted” to longer, redder wavelengths, for about 13.5 of the Universe’s estimated 13.8 billion years of existence.",
+   "where": "release text",
+   "source": "esawebb-weic2603",
+   "object": "MoM-z14",
+   "note": null
+  },
+  {
+   "id": "mom-z14-time-after-big-bang",
+   "value": 280,
+   "unit": "Myr after Big Bang",
+   "uncertainty": null,
+   "quote": "The NASA/ESA/CSA James Webb Space Telescope has topped itself once again, delivering on its promise to push the boundaries of the observable Universe closer to cosmic dawn with the confirmation of a bright galaxy that existed 280 million years after the Big Bang.",
+   "where": "release lead",
+   "source": "esawebb-weic2603",
+   "object": "MoM-z14",
+   "note": null
+  },
+  {
+   "id": "jades-gs-z13-0-z",
+   "value": 13.2,
+   "unit": "redshift",
+   "uncertainty": null,
+   "quote": "“In January 2024, NIRSpec observed this galaxy, JADES-GS-z14-0, for almost ten hours, and when the spectrum was first processed, there was unambiguous evidence that the galaxy was indeed at a redshift of 14.32, shattering the previous most-distant galaxy record (z = 13.2 of JADES-GS-z13-0).",
+   "where": "blog text",
+   "source": "nasa-webb-gsz14-2024",
+   "object": "JADES-GS-z13-0",
+   "note": "Discovery paper: Curtis-Lake et al. 2023 (Nature Astronomy 7, 622), Table 1 z_1216 = 13.20 (asymmetric uncertainty glyphs not machine-readable in the arXiv PDF, so not recorded). Full name JADES-GS+53.14988-27.77650. NED resolves 'JADES-GS-z13-0' → RA 53.149882, Dec −27.776502; not in SIMBAD."
+  },
+  {
+   "id": "gn-z11-z",
+   "value": 10.603,
+   "unit": "redshift",
+   "uncertainty": null,
+   "quote": "We derive a redshift of $z=10.603$ (lower than previous determinations) based on multiple emission lines in our low and medium resolution spectra over $0.8-5.3 \\mu$m.",
+   "where": "abstract (arXiv:2302.07256)",
+   "source": "bunker-2023-gnz11",
+   "object": "GN-z11",
+   "note": "Not in SIMBAD via Sesame; NED resolves 'GN-z11' (NED name '[OBV2016] GN-z11') → RA 189.106054, Dec +62.242049 (12:36:25.45 +62:14:31.3)."
+  },
+  {
+   "id": "ghz2-z",
+   "value": 12.34,
+   "unit": "redshift",
+   "uncertainty": null,
+   "quote": "We spectroscopically confirm the $M_{\\rm UV} = -20.5$ mag galaxy GHZ2/GLASS-z12 to be at redshift $z=12.34$.",
+   "where": "abstract (arXiv:2403.10238)",
+   "source": "castellano-2024-ghz2",
+   "object": "GHZ2",
+   "note": "No name tried (GHZ2, GLASS-z12, GLASS-z13, GHZ 2, [CTM2022] GHZ2) resolves in SIMBAD or NED via Sesame on the CfA mirror — the app needs explicit coordinates for this object."
+  },
+  {
+   "id": "macs0647-jd-z",
+   "value": 10.17,
+   "unit": "redshift",
+   "uncertainty": null,
+   "quote": "Spectroscopy of component A yields a spectroscopic redshift $z=10.17$ based on 7 detected emission lines: CIII] $\\lambda\\lambda$1907,1909, [OII] $\\lambda$3727, [NeIII] $\\lambda$3869, [NeIII] $\\lambda$3968, H$\\delta$ $\\lambda$4101, H$\\gamma$ $\\lambda$4340, and [OIII] $\\lambda$4363.",
+   "where": "abstract (arXiv:2305.03042)",
+   "source": "hsiao-2024-macs0647jd",
+   "object": "MACS0647-JD",
+   "note": "No variant (MACS0647-JD, MACS0647-JD1, MACS 0647-JD, [CZB2013] MACS0647-JD) resolves in SIMBAD or NED via Sesame — needs explicit coordinates."
+  },
+  {
+   "id": "egsy8p7-z",
+   "value": 8.683,
+   "unit": "redshift",
+   "uncertainty": "+0.001 / −0.004",
+   "quote": "With a total integration of $\\sim$4.3 hours, our data reveal an emission line at $\\simeq$11776 Å which we argue is likely Ly$\\alpha$ at a redshift $z_{spec}=8.683^{+0.001}_{-0.004}$, in good agreement with the photometric estimate.",
+   "where": "abstract (arXiv:1507.02679)",
+   "source": "zitrin-2015-egsy8p7",
+   "object": "EGSY-2008532660",
+   "note": "Not in SIMBAD; NED resolves 'EGSY8p7' and 'EGSY-2008532660' → RA 215.0354, Dec +52.8907 (14:20:08.49 +52:53:26.5)."
+  },
+  {
+   "id": "j0313-1806-z",
+   "value": 7.642,
+   "unit": "redshift",
+   "uncertainty": null,
+   "quote": "We report the discovery of a luminous quasar at $z=7.642$, J0313$-$1806, the most distant quasar yet known.",
+   "where": "abstract (arXiv:2101.03179)",
+   "source": "wang-2021-j0313",
+   "object": "QSO J0313-1806",
+   "note": "SIMBAD resolves 'QSO J0313-1806' → RA 48.43267, Dec −18.11011 (03:13:43.84 −18:06:36.3); SIMBAD z 7.6423 ± 0.0013. 'J0313-1806' alone fails (too few digits)."
+  },
+  {
+   "id": "j0313-1806-z-alma",
+   "value": 7.6423,
+   "unit": "redshift",
+   "uncertainty": "±0.0013",
+   "quote": "ALMA observations detect the dust continuum and [CII] emission from the quasar host galaxy, yielding an accurate redshift of $7.6423 \\pm 0.0013$ and suggesting that the quasar is hosted by an intensely star-forming galaxy, with a star formation rate of $\\rm\\sim 200 ~M_\\odot ~yr^{-1}$ and a dust mass of $\\sim7\\times10^7~M_\\odot$.",
+   "where": "abstract (arXiv:2101.03179)",
+   "source": "wang-2021-j0313",
+   "object": "QSO J0313-1806",
+   "note": null
+  },
+  {
+   "id": "j1342-0928-z",
+   "value": 7.54,
+   "unit": "redshift",
+   "uncertainty": null,
+   "quote": "Here we report observations of the quasar ULAS J134208.10+092838.61 (hereafter J1342+0928) at redshift z=7.54.",
+   "where": "abstract (arXiv:1712.01860)",
+   "source": "banados-2018-j1342",
+   "object": "QSO J1342+0928",
+   "note": "SIMBAD resolves 'QSO J1342+0928' and 'ULAS J134208.10+092838.6' → RA 205.53375, Dec +9.47732222 (13:42:08.10 +09:28:38.3); SIMBAD z 7.5413 ± 0.0007 (2021ApJ...923..262Y). 'ULAS J1342+0928' resolves only in NED."
+  },
+  {
+   "id": "3c273-distance",
+   "value": 2.5,
+   "unit": "billion light-years",
+   "uncertainty": null,
+   "quote": "One of closest quasars to Earth, 3C 273 is 2.5 billion light-years away.",
+   "where": "release body",
+   "source": "nasa-hubble-3c273-2024",
+   "object": "3C 273",
+   "note": "SIMBAD resolves '3C 273' → RA 187.27791594, Dec +2.05238823 (12:29:06.69 +02:03:08.5)."
+  },
+  {
+   "id": "3c273-z",
+   "value": 0.15756751,
+   "unit": "redshift",
+   "uncertainty": "±0.0005",
+   "quote": "<z><v>0.15756751</v><e>0.0005</e><q>C</q><r>2022ApJS..261....2K</r></z>",
+   "where": "Sesame XML (SIMBAD resolver) for '3C 273'",
+   "source": "simbad",
+   "object": "3C 273",
+   "note": "SIMBAD's adopted redshift (reference 2022ApJS..261....2K). Original discovery z = 0.158 (Schmidt 1963, Nature 197, 1040) not fetched — nature.com is blocked."
+  },
+  {
+   "id": "3c273-first-quasar",
+   "value": 1963,
+   "unit": "year identified",
+   "uncertainty": null,
+   "quote": "The quasar in the new study, 3C 273, was identified in 1963 by astronomer Maarten Schmidt as the first quasar.",
+   "where": "release body",
+   "source": "nasa-hubble-3c273-2024",
+   "object": "3C 273",
+   "note": null
+  },
+  {
+   "id": "smacs0723-lookback",
+   "value": 4.6,
+   "unit": "billion years (lookback)",
+   "uncertainty": null,
+   "quote": "This image shows the galaxy cluster SMACS 0723 as it appeared 4.6 billion years ago, with many more galaxies in front of and behind the cluster.",
+   "where": "release body",
+   "source": "nasa-webb-first-deep-field-2022",
+   "object": "SMACS J0723.3-7327",
+   "note": "SIMBAD resolves 'SMACS 0723' (oname 'SMACS J0723.3-7327', ClG) → RA 110.8054, Dec −73.457 (07:23:13.29 −73:27:25.2). The full name 'SMACS J0723.3-7327' resolves only in NED (RA 110.805417, Dec −73.456944)."
+  },
+  {
+   "id": "smacs0723-z",
+   "value": 0.39,
+   "unit": "redshift",
+   "uncertainty": null,
+   "quote": "<z><v>0.3900</v><q>E</q><r>2011A&amp;A...536A...7P</r></z>",
+   "where": "Sesame XML (SIMBAD resolver) for 'SMACS 0723'",
+   "source": "simbad",
+   "object": "SMACS J0723.3-7327",
+   "note": "SIMBAD redshift (quality E, reference 2011A&A...536A...7P — Planck early SZ cluster catalogue)."
+  },
+  {
+   "id": "webb-first-deep-field-13-1-gyr",
+   "value": 13.1,
+   "unit": "billion years light travel time",
+   "uncertainty": null,
+   "quote": "The data revealed light from one galaxy that traveled for 13.1 billion years before Webb's mirrors captured it.",
+   "where": "release body",
+   "source": "nasa-webb-first-deep-field-2022",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "hudf-centre-ra",
+   "value": 53.1625,
+   "unit": "deg (J2000 RA)",
+   "uncertainty": null,
+   "quote": "<jradeg>53.1625</jradeg>",
+   "where": "Sesame XML (SIMBAD) for 'Hubble Ultra Deep Field' (oname 'NAME Hubble Ultra Deep Field', otype reg)",
+   "source": "simbad",
+   "object": "NAME Hubble Ultra Deep Field",
+   "note": "03:32:39.00 −27:47:29.0. 'HUDF' also resolves to the same record."
+  },
+  {
+   "id": "hudf-centre-dec",
+   "value": -27.79138889,
+   "unit": "deg (J2000 Dec)",
+   "uncertainty": null,
+   "quote": "<jdedeg>-27.79138889</jdedeg>",
+   "where": "Sesame XML (SIMBAD) for 'Hubble Ultra Deep Field'",
+   "source": "simbad",
+   "object": "NAME Hubble Ultra Deep Field",
+   "note": null
+  },
+  {
+   "id": "hudf-galaxy-count",
+   "value": 10000,
+   "unit": "galaxies",
+   "uncertainty": null,
+   "quote": "In 2004, Hubble captured a million-second-long exposure that contained 10,000 galaxies.",
+   "where": "Hubble's Deep Fields",
+   "source": "nasa-hubble-deep-fields",
+   "object": "NAME Hubble Ultra Deep Field",
+   "note": null
+  },
+  {
+   "id": "dr16q-quasar-count",
+   "value": 750414,
+   "unit": "quasars",
+   "uncertainty": null,
+   "quote": "dr16q.dat      2099    750414  The SDSS quasar-only catalog from DR16 (DR16Q)",
+   "where": "VizieR ReadMe VII/289, File Summary",
+   "source": "lyke-2020-dr16q",
+   "object": null,
+   "note": "Abstract: 'a quasar-only catalog containing 750,414 quasars, including 225,082 new quasars'. VizieR table VII/289/dr16q; RA column RAJ2000, Dec column DEJ2000, recommended redshift column z ('Best available redshift', source flag r_z: PIPE/VI/DR6Q_HW/DR7QV_SCH/DR12QV). Catalogue not copied into this file."
+  },
+  {
+   "id": "dr16q-quasar-count-abstract",
+   "value": 750414,
+   "unit": "quasars",
+   "uncertainty": null,
+   "quote": "a \"superset\" of all SDSS-IV/eBOSS objects targeted as quasars containing 1,440,615 observations and a quasar-only catalog containing 750,414 quasars, including 225,082 new quasars appearing in an SDSS data release for the first time, as well as known quasars from SDSS-I/II/III.",
+   "where": "VizieR ReadMe VII/289, Abstract",
+   "source": "lyke-2020-dr16q",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "dr16q-z-range",
+   "value": "-0.0027–7.03",
+   "unit": "redshift (column z range)",
+   "uncertainty": null,
+   "quote": "183-193  F11.6 ---     z         [-0.0027/7.03]?=- Best available redshift",
+   "where": "VizieR ReadMe VII/289, byte-by-byte description of dr16q.dat",
+   "source": "lyke-2020-dr16q",
+   "object": null,
+   "note": "The abstract gives no redshift range; this is the VizieR column range for the best-available redshift."
+  },
+  {
+   "id": "dr16q-completeness",
+   "value": 99.8,
+   "unit": "% complete",
+   "uncertainty": "0.3%–1.3% contamination",
+   "quote": "The quasar-only catalog is estimated to be 99.8% complete with 0.3%-1.3% contamination.",
+   "where": "VizieR ReadMe VII/289, Abstract",
+   "source": "lyke-2020-dr16q",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "jades-gs-z13-0-z-paper",
+   "value": 13.2,
+   "unit": "redshift (upper end of range)",
+   "uncertainty": null,
+   "quote": "Here we present spectroscopic confirmation and analysis of four galaxies unambiguously detected at redshift 10.3<z<13.2, previously selected from NIRCam imaging.",
+   "where": "abstract (arXiv:2212.04568)",
+   "source": "curtis-lake-2023-z13",
+   "object": "JADES-GS-z13-0",
+   "note": "The z = 13.2 galaxy of the four is JADES-GS-z13-0 (Table 1: z_1216 = 13.20)."
+  },
+  {
+   "id": "mom-z14-z-nasa",
+   "value": 14.44,
+   "unit": "redshift",
+   "uncertainty": null,
+   "quote": "Using Webb’s NIRSpec (Near-Infrared Spectrograph) instrument, astronomers confirmed that MoM-z14 has a cosmological redshift of 14.44, meaning that its light has been travelling through (expanding) space, being stretched and “shifted” to longer, redder wavelengths, for about 13.5 of the universe’s estimated 13.8 billion years of existence.",
+   "where": "release text",
+   "source": "nasa-webb-momz14-2026",
+   "object": "MoM-z14",
+   "note": "Public-domain wording of the same release."
+  },
+  {
+   "id": "dr16q-superset-count",
+   "value": 1440615,
+   "unit": "observations",
+   "uncertainty": null,
+   "quote": "superset.dat   2921   1440615  The \"superset\" of all SDSS-IV/eBOSS objects",
+   "where": "VizieR ReadMe VII/289, File Summary",
+   "source": "lyke-2020-dr16q",
+   "object": null,
+   "note": "Superset table VII/289/superset (all objects targeted as quasars, not all quasars) — use VII/289/dr16q for the map."
+  },
+  {
+   "id": "sdss-public-domain",
+   "value": null,
+   "unit": "licence statement",
+   "uncertainty": null,
+   "quote": "All SDSS data released in our public data releases are considered in the public domain.",
+   "where": "Image Use Policy",
+   "source": "sdss-image-use-policy",
+   "object": null,
+   "note": "Terms of use recorded for DR16Q data."
+  },
+  {
+   "id": "universe-age-wmap",
+   "value": 13.77,
+   "unit": "Gyr",
+   "uncertainty": "within a half percent",
+   "quote": "Determined the universe to be 13.77 billion years old to within a half percent.",
+   "where": "WMAP Overview (accomplishments)",
+   "source": "nasa-wmap-overview",
+   "object": null,
+   "note": null
+  },
+  {
+   "id": "universe-age-esawebb",
+   "value": 13.8,
+   "unit": "Gyr",
+   "uncertainty": "estimated",
+   "quote": "Using Webb’s NIRSpec (Near-Infrared Spectrograph) instrument, astronomers confirmed that MoM-z14 has a cosmological redshift [1] of 14.44, meaning that its light has been travelling through (expanding) space, being stretched and “shifted” to longer, redder wavelengths, for about 13.5 of the Universe’s estimated 13.8 billion years of existence.",
+   "where": "release text",
+   "source": "esawebb-weic2603",
+   "object": null,
+   "note": null
+  }
+ ]
+}

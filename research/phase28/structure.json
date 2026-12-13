@@ -1,0 +1,1077 @@
+{
+  "sources": [
+    {
+      "id": "mei-2007-virgo-sbf",
+      "kind": "journal-article",
+      "citation": "Mei, S., Blakeslee, J. P., Côté, P., et al. (2007). The ACS Virgo Cluster Survey. XIII. SBF Distance Catalog and the Three-Dimensional Structure of the Virgo Cluster. The Astrophysical Journal, 655, 144–162.",
+      "title": "The ACS Virgo Cluster Survey. XIII. SBF Distance Catalog and the Three-Dimensional Structure of the Virgo Cluster",
+      "authors": "Mei, S.; Blakeslee, J. P.; Côté, P.; et al.",
+      "year": 2007,
+      "institution": "ApJ / arXiv:astro-ph/0702510",
+      "url": "https://arxiv.org/abs/astro-ph/0702510",
+      "doi": "10.1086/509598",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "Virgo Cluster SBF distance"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "blakeslee-2009-fornax-sbf",
+      "kind": "journal-article",
+      "citation": "Blakeslee, J. P., Jordán, A., Mei, S., et al. (2009). The ACS Fornax Cluster Survey. V. Measurement and Recalibration of Surface Brightness Fluctuations and a Precise Value of the Fornax–Virgo Relative Distance. The Astrophysical Journal, 694, 556–572.",
+      "title": "The ACS Fornax Cluster Survey. V. Measurement and Recalibration of Surface Brightness Fluctuations and a Precise Value of the Fornax-Virgo Relative Distance",
+      "authors": "Blakeslee, J. P.; Jordán, A.; Mei, S.; et al.",
+      "year": 2009,
+      "institution": "ApJ / arXiv:0901.1138",
+      "url": "https://arxiv.org/abs/0901.1138",
+      "doi": "10.1088/0004-637X/694/1/556",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "Fornax Cluster SBF distance"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "thomsen-1997-coma-sbf",
+      "kind": "journal-article",
+      "citation": "Thomsen, B., Baum, W. A., Hammergren, M., & Worthey, G. (1997). The Distance to the Coma Cluster from Surface Brightness Fluctuations. The Astrophysical Journal Letters, 483, L37–L40.",
+      "title": "The Distance to the Coma Cluster from Surface Brightness Fluctuations",
+      "authors": "Thomsen, B.; Baum, W. A.; Hammergren, M.; Worthey, G.",
+      "year": 1997,
+      "institution": "ApJL / arXiv:astro-ph/9704121",
+      "url": "https://arxiv.org/abs/astro-ph/9704121",
+      "doi": "10.1086/310735",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "Coma Cluster SBF distance"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "mieske-2005-hydra-centaurus-sbf",
+      "kind": "journal-article",
+      "citation": "Mieske, S., Hilker, M., & Infante, L. (2005). The distance to Hydra and Centaurus from surface brightness fluctuations: Consequences for the Great Attractor model. Astronomy & Astrophysics, 438, 103–119.",
+      "title": "The distance to Hydra and Centaurus from surface brightness fluctuations: Consequences for the Great Attractor model",
+      "authors": "Mieske, S.; Hilker, M.; Infante, L.",
+      "year": 2005,
+      "institution": "A&A / arXiv:astro-ph/0503647",
+      "url": "https://arxiv.org/abs/astro-ph/0503647",
+      "doi": "10.1051/0004-6361:20041583",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "Hydra and Centaurus cluster SBF distances"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "mutabazi-2014-norma-fp",
+      "kind": "journal-article",
+      "citation": "Mutabazi, T., Blyth, S. L., Woudt, P. A., Lucey, J. R., Jarrett, T. H., Bilicki, M., et al. (2014). The Norma cluster (ACO 3627) – III. The distance and peculiar velocity via the near-infrared Ks-band Fundamental Plane. Monthly Notices of the Royal Astronomical Society, 439, 3666–3682.",
+      "title": "The Norma cluster (ACO3627) -- III. The Distance and Peculiar Velocity via the Near-Infrared Ks-band Fundamental Plane",
+      "authors": "Mutabazi, T.; Blyth, S. L.; Woudt, P. A.; Lucey, J. R.; Jarrett, T. H.; Bilicki, M.; et al.",
+      "year": 2014,
+      "institution": "MNRAS / arXiv:1401.7478",
+      "url": "https://arxiv.org/abs/1401.7478",
+      "doi": "10.1093/mnras/stu217",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "Norma Cluster Fundamental Plane distance",
+        "Coma and Norma CMB-frame redshifts"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "karachentsev-2005-nearby-groups",
+      "kind": "journal-article",
+      "citation": "Karachentsev, I. D. (2005). The Local Group and Other Neighboring Galaxy Groups. The Astronomical Journal, 129, 178–188.",
+      "title": "The Local Group and other neighboring galaxy groups",
+      "authors": "Karachentsev, I. D.",
+      "year": 2005,
+      "institution": "AJ / arXiv:astro-ph/0410065",
+      "url": "https://arxiv.org/abs/astro-ph/0410065",
+      "doi": "10.1086/426368",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "TRGB-based mean distances and masses of M81, Cen A, M83, IC 342, Maffei and Sculptor groups (Tables 10, 11)"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "ned-object-lookup",
+      "kind": "database",
+      "citation": "NASA/IPAC Extragalactic Database (NED). Object Lookup service (srs/ObjectLookup), preferred redshifts. Operated by the Jet Propulsion Laboratory, California Institute of Technology, under contract with NASA. Queried 2026-12-13.",
+      "title": "NASA/IPAC Extragalactic Database (NED) Object Lookup",
+      "authors": "NASA/IPAC Extragalactic Database",
+      "year": 2026,
+      "institution": "NASA/IPAC, Caltech/JPL",
+      "url": "https://ned.ipac.caltech.edu/",
+      "license": "NED data (numbers only per project rules); acknowledgement requested by NED",
+      "usedFor": [
+        "Preferred redshifts of cluster centres (Abell 1656, 426, 3526, 3627, 1060, 3558; NGC 4486, 1399, 1275)"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "tully-2014-laniakea",
+      "kind": "journal-article",
+      "citation": "Tully, R. B., Courtois, H., Hoffman, Y., & Pomarède, D. (2014). The Laniakea supercluster of galaxies. Nature, 513, 71–73.",
+      "title": "The Laniakea supercluster of galaxies",
+      "authors": "Tully, R. B.; Courtois, H.; Hoffman, Y.; Pomarède, D.",
+      "year": 2014,
+      "institution": "Nature / arXiv:1409.0880",
+      "url": "https://arxiv.org/abs/1409.0880",
+      "doi": "10.1038/nature13674",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "Laniakea diameter and mass",
+        "Great Attractor centroid (supergalactic Cartesian, km/s)"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "tully-2008-local-void",
+      "kind": "journal-article",
+      "citation": "Tully, R. B., Shaya, E. J., Karachentsev, I. D., Courtois, H. M., Kocevski, D. D., Rizzi, L., & Peel, A. (2008). Our Peculiar Motion Away from the Local Void. The Astrophysical Journal, 676, 184–205.",
+      "title": "Our Peculiar Motion Away from the Local Void",
+      "authors": "Tully, R. B.; Shaya, E. J.; Karachentsev, I. D.; Courtois, H. M.; Kocevski, D. D.; Rizzi, L.; Peel, A.",
+      "year": 2008,
+      "institution": "ApJ / arXiv:0705.4139",
+      "url": "https://arxiv.org/abs/0705.4139",
+      "doi": "10.1086/527428",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "Local Void distance and outflow",
+        "Local Supercluster working definition",
+        "Virgo Cluster distance and mass"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "planck-2018-i",
+      "kind": "journal-article",
+      "citation": "Planck Collaboration: Aghanim, N., Akrami, Y., Arroja, F., et al. (2020). Planck 2018 results. I. Overview and the cosmological legacy of Planck. Astronomy & Astrophysics, 641, A1.",
+      "title": "Planck 2018 results. I. Overview and the cosmological legacy of Planck",
+      "authors": "Planck Collaboration",
+      "year": 2020,
+      "institution": "ESA Planck Collaboration / A&A / arXiv:1807.06205",
+      "url": "https://arxiv.org/abs/1807.06205",
+      "doi": "10.1051/0004-6361/201833880",
+      "license": "Read on arXiv; numbers with short quotes only (licence of the A&A version not checked)",
+      "usedFor": [
+        "CMB Solar dipole amplitude, velocity and direction (Sect. 2.1, Table 2)"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "gott-2005-map-universe",
+      "kind": "journal-article",
+      "citation": "Gott, J. R., III, Jurić, M., Schlegel, D., Hoyle, F., Vogeley, M., Tegmark, M., Bahcall, N., & Brinkmann, J. (2005). A Map of the Universe. The Astrophysical Journal, 624, 463–484.",
+      "title": "A Map of the Universe",
+      "authors": "Gott, J. R., III; Jurić, M.; Schlegel, D.; et al.",
+      "year": 2005,
+      "institution": "ApJ / arXiv:astro-ph/0310571",
+      "url": "https://arxiv.org/abs/astro-ph/0310571",
+      "doi": "10.1086/428890",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "Sloan Great Wall length"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "huchra-2012-2mrs",
+      "kind": "journal-article",
+      "citation": "Huchra, J. P., Macri, L. M., Masters, K. L., Jarrett, T. H., Berlind, P., Calkins, M., et al. (2012). The 2MASS Redshift Survey—Description and Data Release. The Astrophysical Journal Supplement Series, 199, 26.",
+      "title": "The 2MASS Redshift Survey - Description and Data Release",
+      "authors": "Huchra, J. P.; Macri, L. M.; Masters, K. L.; Jarrett, T. H.; et al.",
+      "year": 2012,
+      "institution": "ApJS / arXiv:1108.0669",
+      "url": "https://arxiv.org/abs/1108.0669",
+      "doi": "10.1088/0067-0049/199/2/26",
+      "license": "arXiv preprint read for numbers only; journal version not openly licensed here (numeric values with short quotes only)",
+      "usedFor": [
+        "2MRS sample size, magnitude limit, sky coverage, depth"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "vizier-2mrs-j-apjs-199-26",
+      "kind": "database",
+      "citation": "Huchra, J. P., et al. (2012). 2MRS catalog, VizieR table J/ApJS/199/26/table3 (CDS; served by the VizieR mirror at CfA). doi:10.26093/cds/vizier.21990026. Queried 2026-12-13.",
+      "title": "J/ApJS/199/26/table3 — 2MRS catalog",
+      "authors": "Huchra, J. P.; Macri, L. M.; Masters, K. L.; et al. (CDS VizieR)",
+      "year": 2017,
+      "institution": "CDS VizieR (CfA mirror)",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJS/199/26/table3&-out.max=5",
+      "doi": "10.26093/cds/vizier.21990026",
+      "license": "VizieR licence as linked: https://cds.unistra.fr/vizier-org/licences_vizier.html (not fetched; host blocked by rules)",
+      "usedFor": [
+        "2MRS catalogue table name, columns, row count"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "nasa-large-scale-structures",
+      "kind": "web",
+      "citation": "NASA Science. Large Scale Structures. Retrieved 2026-12-13, from https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+      "title": "Large Scale Structures",
+      "authors": "NASA Science",
+      "year": 2026,
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+      "license": "U.S. Government work (public domain)",
+      "usedFor": [
+        "encyclopedia: groups, clusters, superclusters, walls, cosmic web"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "nasa-galaxy-basics",
+      "kind": "web",
+      "citation": "NASA Science. Galaxy Basics. Retrieved 2026-12-13, from https://science.nasa.gov/universe/galaxies/",
+      "title": "Galaxy Basics",
+      "authors": "NASA Science",
+      "year": 2026,
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "license": "U.S. Government work (public domain)",
+      "usedFor": [
+        "encyclopedia: Local Group, Virgo cluster, Laniakea"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "nasa-hubble-messier-87",
+      "kind": "web",
+      "citation": "NASA Science. Messier 87 (Hubble Messier Catalog). Retrieved 2026-12-13, from https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+      "title": "Messier 87",
+      "authors": "NASA Hubble Mission Team",
+      "year": 2026,
+      "institution": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+      "license": "U.S. Government work (public domain)",
+      "usedFor": [
+        "encyclopedia: Virgo Cluster / M87"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "esa-hubble-heic0813",
+      "kind": "web",
+      "citation": "ESA/Hubble. (2008). heic0813 — Hubble's sweeping view of the Coma Galaxy Cluster. Retrieved 2026-12-13, from https://esahubble.org/news/heic0813/",
+      "title": "Hubble's sweeping view of the Coma Galaxy Cluster",
+      "authors": "ESA/Hubble",
+      "year": 2008,
+      "institution": "ESA/Hubble",
+      "url": "https://esahubble.org/news/heic0813/",
+      "license": "Creative Commons Attribution 4.0 International (esahubble.org/copyright: \"ESA/Hubble images, videos and web texts are released under the Creative Commons Attribution 4.0 International license\")",
+      "usedFor": [
+        "encyclopedia: Coma Cluster"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "noirlab-2117-desi-begins",
+      "kind": "web",
+      "citation": "NSF NOIRLab. (2021). noirlab2117 — DESI Begins Creating 3D Map of the Universe. Retrieved 2026-12-13, from https://noirlab.edu/public/news/noirlab2117/",
+      "title": "DESI Begins Creating 3D Map of the Universe",
+      "authors": "NSF NOIRLab",
+      "year": 2021,
+      "institution": "NSF NOIRLab",
+      "url": "https://noirlab.edu/public/news/noirlab2117/",
+      "license": "Creative Commons Attribution 4.0 International License (noirlab.edu/public/copyright: texts of press releases)",
+      "usedFor": [
+        "encyclopedia: redshift surveys"
+      ],
+      "authorBio": null
+    },
+    {
+      "id": "noirlab-2610-desi-complete",
+      "kind": "web",
+      "citation": "NSF NOIRLab. (2026). noirlab2610 — DESI Completes Planned 3D Map of the Universe and Continues Exploring. Retrieved 2026-12-13, from https://noirlab.edu/public/news/noirlab2610/",
+      "title": "DESI Completes Planned 3D Map of the Universe and Continues Exploring",
+      "authors": "NSF NOIRLab",
+      "year": 2026,
+      "institution": "NSF NOIRLab",
+      "url": "https://noirlab.edu/public/news/noirlab2610/",
+      "license": "Creative Commons Attribution 4.0 International License (noirlab.edu/public/copyright: texts of press releases)",
+      "usedFor": [
+        "encyclopedia: redshift surveys (DESI)"
+      ],
+      "authorBio": null
+    }
+  ],
+  "entries": [
+    {
+      "id": "map-galaxy-groups-and-clusters",
+      "title": "Galaxy groups and clusters",
+      "pageTitle": "Large Scale Structures",
+      "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+      "source": "nasa-large-scale-structures",
+      "license": "U.S. Government work (public domain)",
+      "citation": "NASA Science. (n.d.). Large Scale Structures. Retrieved 2026-12-13, from https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+      "sections": [
+        {
+          "heading": "Large Scale Structures",
+          "paragraphs": [
+            "The nearly 10,000 galaxies captured in the Hubble Ultra Deep Field may look like they’re randomly scattered across the sky. But galaxies, including the Milky Way, are often part of larger structures and superstructures in space. Galaxy groups and clusters are collections of galaxies bound together by gravity. They are building blocks for the larger-scale structures of the universe."
+          ]
+        },
+        {
+          "heading": "Galaxy Groups",
+          "paragraphs": [
+            "Galaxy groups generally hold 100 or fewer galaxies. The Milky Way and its closest neighbors, including the Andromeda galaxy, live alongside over 50 other galaxies within the Local Group."
+          ]
+        },
+        {
+          "heading": "Galaxy Clusters",
+          "paragraphs": [
+            "Galaxy clusters contain many more galaxies, from hundreds to thousands. The Coma cluster, for example, houses over 1,000 individual galaxies and stretches over 20 million light-years across.",
+            "In addition to their galaxies, these clusters also contain a lot of hot gas – tens of millions of degrees – and abundant amounts of dark matter, an invisible substance that scientists know must exist but have yet to identify."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "groups-clusters"
+    },
+    {
+      "id": "map-superclusters-walls-cosmic-web",
+      "title": "Superclusters, galactic walls and the cosmic web",
+      "pageTitle": "Large Scale Structures",
+      "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+      "source": "nasa-large-scale-structures",
+      "license": "U.S. Government work (public domain)",
+      "citation": "NASA Science. (n.d.). Large Scale Structures. Retrieved 2026-12-13, from https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+      "sections": [
+        {
+          "heading": "Superclusters",
+          "paragraphs": [
+            "Superclusters are large collections of galaxy clusters, groups, and individual galaxies that are typically not gravitationally bound to each other. The Local Group, containing the Milky Way, is located on the outer edges of the Laniakea supercluster."
+          ]
+        },
+        {
+          "heading": "Galactic Walls",
+          "paragraphs": [
+            "Groupings of superclusters can form walls or sheets of galaxies. These walls are likely the largest-known superstructures within the observable universe. They can stretch hundreds of millions of light-years across but are relatively thin – only about 20 million light-years deep.",
+            "The first galactic wall astronomers discovered, called the Coma Wall, is about 500 million light-years long, 16 million light-years deep, and 300 million light-years away. Scientists have since identified additional walls, most notably the Sloan Great Wall, which spans about 1.4 billion light-years."
+          ]
+        },
+        {
+          "heading": "The Cosmic Web",
+          "paragraphs": [
+            "Galaxies, galaxy groups and clusters, superclusters, and galactic walls are arranged in twisting, threadlike structures called the cosmic web. The web forms as the gravitational attraction of the universe’s matter draws larger and larger objects together. This leads to concentrations of galaxies with voids of space in between, as if the galaxies were resting on empty bubbles. Where those concentrations intersect, they form larger structures like clusters and walls. The cosmic web forms a sort of scaffolding that cradles everything that exists within the universe."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "cosmic-web"
+    },
+    {
+      "id": "map-our-place-local-group-laniakea",
+      "title": "Our place: Local Group, Virgo cluster and Laniakea",
+      "pageTitle": "Galaxy Basics",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "source": "nasa-galaxy-basics",
+      "license": "U.S. Government work (public domain)",
+      "citation": "NASA Science. (n.d.). Galaxy Basics. Retrieved 2026-12-13, from https://science.nasa.gov/universe/galaxies/",
+      "sections": [
+        {
+          "heading": "Galaxy Basics",
+          "paragraphs": [
+            "Galaxies can organize into groups of about 100 or fewer members held together by their mutual gravity. Larger structures, called clusters, may contain thousands of galaxies. Groups and clusters can be arranged in superclusters, which are not gravitationally bound. Superclusters, empty voids, “walls” of galaxies, and other large-scale structures make up the cosmic web of matter in the universe."
+          ]
+        },
+        {
+          "heading": "Our Milky Way",
+          "paragraphs": [
+            "The Milky Way sits in a neighborhood with over 50 other galaxies called the Local Group. Its members range in size from dwarf galaxies (smaller galaxies with up to a few billion stars) to Andromeda, our nearest large galactic neighbor.",
+            "The Local Group sits just off the edge of the Virgo cluster and is part of the Laniakea supercluster."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "superclusters"
+    },
+    {
+      "id": "map-virgo-cluster-m87",
+      "title": "The Virgo Cluster and M87",
+      "pageTitle": "Messier 87",
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+      "source": "nasa-hubble-messier-87",
+      "license": "U.S. Government work (public domain)",
+      "citation": "NASA Hubble Mission Team. (n.d.). Messier 87. Retrieved 2026-12-13, from https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "The elliptical galaxy M87 is the home of several trillion stars, a supermassive black hole and a family of roughly 15,000 globular star clusters. For comparison, our Milky Way galaxy contains only a few hundred billion stars and about 150 globular clusters. The monstrous M87 is the dominant member of the neighboring Virgo cluster of galaxies, which contains some 2,000 galaxies. Discovered in 1781 by Charles Messier, this galaxy is located 54 million light-years away from Earth in the constellation Virgo. […]",
+            "At the center of the Virgo cluster, M87 may have accumulated some of its many globular clusters by gravitationally pulling them from nearby dwarf galaxies that seem to be devoid of such clusters today."
+          ]
+        }
+      ],
+      "omittedSentences": 1,
+      "topic": "groups-clusters"
+    },
+    {
+      "id": "map-coma-cluster",
+      "title": "The Coma Cluster (Abell 1656)",
+      "pageTitle": "Hubble's sweeping view of the Coma Galaxy Cluster",
+      "url": "https://esahubble.org/news/heic0813/",
+      "source": "esa-hubble-heic0813",
+      "license": "Creative Commons Attribution 4.0 International",
+      "citation": "ESA/Hubble. (2008). Hubble's sweeping view of the Coma Galaxy Cluster. Retrieved 2026-12-13, from https://esahubble.org/news/heic0813/",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Hubble's Advanced Camera for Surveys has observed a large portion of the Coma Cluster, stretching across several million light-years. The entire cluster is more than 20 million light-years in diameter, is nearly spherical in shape and contains thousands of galaxies.",
+            "Also known as Abell 1656, the Coma Cluster is over 300 million light-years away. The cluster, named after its parent constellation Coma Berenices, is near the Milky Way's north pole. This places the Coma Cluster in an area that is not obscured by dust and gas from the plane of the Milky Way, and so is easily visible to observers here on Earth.",
+            "Most of the galaxies that inhabit the central portion of the Coma Cluster are elliptical galaxies. These apparently featureless \"fuzz-balls\" are a pale golden brown in colour and contain populations of old stars. Both dwarf and giant ellipticals are found in abundance in the Coma Cluster.",
+            "Farther out from the centre of the cluster there are several spiral galaxies. These galaxies contain clouds of cold gas that are giving birth to new stars. Spiral arms and dust lanes \"accessorise\" these bright bluish-white galaxies, which have a distinctive disc structure."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "groups-clusters"
+    },
+    {
+      "id": "map-redshift-surveys-desi",
+      "title": "Redshift surveys: mapping the Universe in 3D",
+      "pageTitle": "DESI Begins Creating 3D Map of the Universe",
+      "url": "https://noirlab.edu/public/news/noirlab2117/",
+      "source": "noirlab-2117-desi-begins",
+      "license": "Creative Commons Attribution 4.0 International",
+      "citation": "NSF NOIRLab. (2021). DESI Begins Creating 3D Map of the Universe. Retrieved 2026-12-13, from https://noirlab.edu/public/news/noirlab2117/",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "By gathering light from some 30 million galaxies, project scientists say that DESI will help them construct a 3D map of the Universe in unprecedented detail. DESI will do this by collecting spectra, which spread out the light from celestial objects into the colors of the rainbow, revealing information such as the chemical composition of the objects being observed and their relative distances and velocities. This data will help astronomers better understand the repulsive force associated with dark energy, which drives the acceleration of the Universe’s expansion across vast cosmic distances.",
+            "As the Universe expands, galaxies move away from each other, and their light is shifted to longer, redder wavelengths. The more distant the galaxy, the greater its redshift. By measuring galaxy redshifts, DESI researchers will create a 3D map of the Universe. The detailed distribution of galaxies in the map is expected to yield new insights into the influence and nature of dark energy."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "surveys"
+    },
+    {
+      "id": "map-desi-completed-map",
+      "title": "DESI's completed 3D map",
+      "pageTitle": "DESI Completes Planned 3D Map of the Universe and Continues Exploring",
+      "url": "https://noirlab.edu/public/news/noirlab2610/",
+      "source": "noirlab-2610-desi-complete",
+      "license": "Creative Commons Attribution 4.0 International",
+      "citation": "NSF NOIRLab. (2026). DESI Completes Planned 3D Map of the Universe and Continues Exploring. Retrieved 2026-12-13, from https://noirlab.edu/public/news/noirlab2610/",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "DESI has mapped more than 47 million galaxies and quasars, creating the largest high-resolution 3D map of our Universe to date. Because of the instrument’s excellent performance and hints that dark energy might evolve, DESI will continue observations into 2028 and further expand the map. […]",
+            "The five-year survey, finished ahead of schedule and with vastly more data than expected, has produced the largest high-resolution 3D map of the Universe ever made. Researchers use that map to explore dark energy, the fundamental ingredient that makes up about 70% of our Universe and is driving its accelerating expansion.",
+            "DESI began collecting data in May 2021. Since then, the instrument has far surpassed the collaboration’s original goals. The plan was to capture light from 34 million galaxies and quasars (extremely distant yet bright objects with black holes at their cores) over the five-year sky survey. DESI instead observed more than 47 million galaxies and quasars, as well as 20 million stars."
+          ]
+        }
+      ],
+      "omittedSentences": 1,
+      "topic": "surveys"
+    }
+  ],
+  "facts": [
+    {
+      "id": "virgo-distance-sbf",
+      "value": 16.5,
+      "unit": "Mpc",
+      "uncertainty": "±0.1 (random mean error) ±1.1 (systematic)",
+      "quote": "The remaining 79 galaxies have a narrow distribution around our adopted mean distance of 16.5+/-0.1 (random mean error) +/-1.1 Mpc (systematic).",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mei-2007-virgo-sbf",
+      "object": "NGC 4486",
+      "note": "Mean SBF distance of the Virgo Cluster early-type galaxies (excluding W' cloud)."
+    },
+    {
+      "id": "virgo-m87-subcluster-distance",
+      "value": 16.7,
+      "unit": "Mpc",
+      "uncertainty": "±0.2",
+      "quote": "The M87 (cluster A) and M49 (cluster B) subclusters are found to lie at distances of 16.7+/-0.2 and 16.4+/-0.2 Mpc, respectively.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mei-2007-virgo-sbf",
+      "object": "NGC 4486"
+    },
+    {
+      "id": "virgo-m49-subcluster-distance",
+      "value": 16.4,
+      "unit": "Mpc",
+      "uncertainty": "±0.2",
+      "quote": "The M87 (cluster A) and M49 (cluster B) subclusters are found to lie at distances of 16.7+/-0.2 and 16.4+/-0.2 Mpc, respectively.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mei-2007-virgo-sbf",
+      "object": "NGC 4472"
+    },
+    {
+      "id": "virgo-depth",
+      "value": 2.4,
+      "unit": "Mpc",
+      "uncertainty": "±0.4",
+      "quote": "The back-to-front depth of the cluster measured from our sample of galaxies is 2.4+/-0.4 Mpc (i.e., +/-2sigma of the intrinsic distance distribution).",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mei-2007-virgo-sbf",
+      "object": "NGC 4486"
+    },
+    {
+      "id": "virgo-redshift-m87-ned",
+      "value": 0.004282962982,
+      "unit": "redshift (heliocentric)",
+      "uncertainty": "±1.667820476e-5",
+      "quote": "\"Preferred\": {\"Name\": \"Messier 087\" … \"Redshift\": {\"Value\": 0.004282962982, \"Uncertainty\": 1.667820476e-5, \"RefCode\": \"2026ApJ..1000..281G\", \"QualityFlag\": \"UUN \"}",
+      "where": "NED ObjectLookup JSON for 'NGC 4486', Preferred.Redshift",
+      "source": "ned-object-lookup",
+      "object": "NGC 4486",
+      "note": "Redshift of the central galaxy M87, not a cluster mean."
+    },
+    {
+      "id": "fornax-distance-sbf",
+      "value": 20.0,
+      "unit": "Mpc",
+      "uncertainty": "±0.3 ±1.4 (systematic, from assumed Virgo distance)",
+      "quote": "The resulting Fornax distance modulus is 31.51 +/-0.03 +/-0.15 mag, 20.0 +/-0.3 +/-1.4 Mpc, where the second set of error bars reflects systematic uncertainty from our assumed Virgo distance of 16.5 Mpc.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "blakeslee-2009-fornax-sbf",
+      "object": "NGC 1399"
+    },
+    {
+      "id": "fornax-redshift-ngc1399-ned",
+      "value": 0.0047530001,
+      "unit": "redshift (heliocentric)",
+      "uncertainty": "±1.29999999e-5",
+      "quote": "\"Redshift\": {\"Value\": 0.0047530001, \"Uncertainty\": 1.29999999e-5, \"RefCode\": \"1998A&AS..133..325G\", \"QualityFlag\": \"SUN \"}",
+      "where": "NED ObjectLookup JSON for 'NGC 1399', Preferred.Redshift",
+      "source": "ned-object-lookup",
+      "object": "NGC 1399",
+      "note": "Central galaxy redshift, not a cluster mean."
+    },
+    {
+      "id": "coma-distance-sbf",
+      "value": 102,
+      "unit": "Mpc",
+      "uncertainty": "±14",
+      "quote": "The distance to NGC 3379, assumed to be identical to the average SBF distance of the Leo-I group, is combined with the new SBF measurements of NGC 4881 to obtain a Coma Cluster distance of 102+-14 Mpc.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "thomsen-1997-coma-sbf",
+      "object": "Abell 1656",
+      "note": "SBF measured on NGC 4881 in Coma, calibrated on NGC 3379 (Leo I group)."
+    },
+    {
+      "id": "coma-redshift-cmb",
+      "value": 0.024,
+      "unit": "redshift (CMB frame)",
+      "uncertainty": null,
+      "quote": "Assuming that the Coma cluster is at rest with respect to the cosmic microwave background frame and z_CMB(Coma)=0.0240, we derive a distance to the Norma cluster of 5026+/-160 km/s, and the derived peculiar velocity is -72+/-170 km/s, i.e., consistent with zero.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mutabazi-2014-norma-fp",
+      "object": "Abell 1656"
+    },
+    {
+      "id": "coma-redshift-ned",
+      "value": 0.023997,
+      "unit": "redshift (heliocentric)",
+      "uncertainty": "±6.3e-5",
+      "quote": "\"Redshift\": {\"Value\": 0.023997, \"Uncertainty\": 6.3e-5, \"RefCode\": \"2018A&A...609A..72D\", \"QualityFlag\": \"SUN \"}",
+      "where": "NED ObjectLookup JSON for 'ABELL 1656' (preferred name 'Coma cluster'), Preferred.Redshift",
+      "source": "ned-object-lookup",
+      "object": "Abell 1656"
+    },
+    {
+      "id": "norma-distance-fp",
+      "value": 5026,
+      "unit": "km/s (distance in velocity units, CMB frame)",
+      "uncertainty": "±160",
+      "quote": "Assuming that the Coma cluster is at rest with respect to the cosmic microwave background frame and z_CMB(Coma)=0.0240, we derive a distance to the Norma cluster of 5026+/-160 km/s, and the derived peculiar velocity is -72+/-170 km/s, i.e., consistent with zero.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mutabazi-2014-norma-fp",
+      "object": "Abell 3627",
+      "note": "Distance expressed as Hubble-flow velocity; the app may divide by its H0."
+    },
+    {
+      "id": "norma-redshift-cmb",
+      "value": 0.0165,
+      "unit": "redshift (CMB frame)",
+      "uncertainty": null,
+      "quote": "The Norma cluster has a mean redshift (z_CMB) of 0.0165 and has been proposed as the \"core\" of the GA.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mutabazi-2014-norma-fp",
+      "object": "Abell 3627"
+    },
+    {
+      "id": "norma-redshift-ned",
+      "value": 0.016248,
+      "unit": "redshift (heliocentric)",
+      "uncertainty": "±0.00018",
+      "quote": "\"Redshift\": {\"Value\": 0.016248, \"Uncertainty\": 0.00018, \"RefCode\": \"2014MNRAS.445.4335F\", \"QualityFlag\": \"UUN \"}",
+      "where": "NED ObjectLookup JSON for 'ABELL 3627' (preferred name 'Norma cluster'), Preferred.Redshift",
+      "source": "ned-object-lookup",
+      "object": "Abell 3627"
+    },
+    {
+      "id": "hydra-distance-sbf",
+      "value": 41.2,
+      "unit": "Mpc",
+      "uncertainty": "±1.4",
+      "quote": "From the SBF-distances to the galaxies in our sample we estimate the distance of the Hydra cluster to be 41.2 +/- 1.4 Mpc ((m-M)=33.07 +/- 0.07 mag).",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mieske-2005-hydra-centaurus-sbf",
+      "object": "Abell 1060"
+    },
+    {
+      "id": "hydra-redshift-ned",
+      "value": 0.012389,
+      "unit": "redshift (heliocentric)",
+      "uncertainty": "±0.000123",
+      "quote": "\"Redshift\": {\"Value\": 0.012389, \"Uncertainty\": 0.000123, \"RefCode\": \"2014ApJ...797...82L\", \"QualityFlag\": \"UUN \"}",
+      "where": "NED ObjectLookup JSON for 'ABELL 1060' (preferred name 'NGC 3311 GROUP'), Preferred.Redshift",
+      "source": "ned-object-lookup",
+      "object": "Abell 1060",
+      "note": "Central galaxy of Hydra I is NGC 3311."
+    },
+    {
+      "id": "centaurus-distance-sbf",
+      "value": 45.3,
+      "unit": "Mpc",
+      "uncertainty": "±2.0",
+      "quote": "Based on an improved correction for fluctuations from undetected point sources, we revise the SBF-distance to the Centaurus cluster from Mieske & Hilker (2003) upwards by 10% to 45.3 +/- 2.0 Mpc ((m-M)=33.28 +/- 0.09 mag).",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mieske-2005-hydra-centaurus-sbf",
+      "object": "Abell 3526",
+      "note": "Central galaxy NGC 4696."
+    },
+    {
+      "id": "centaurus-redshift-ned",
+      "value": 0.01041,
+      "unit": "redshift (heliocentric)",
+      "uncertainty": "±0.00015",
+      "quote": "\"Redshift\": {\"Value\": 0.01041, \"Uncertainty\": 0.00015, \"RefCode\": \"2011MNRAS.410.1797S\", \"QualityFlag\": \"UUN \"}",
+      "where": "NED ObjectLookup JSON for 'ABELL 3526' (preferred name 'Centaurus cluster'), Preferred.Redshift",
+      "source": "ned-object-lookup",
+      "object": "Abell 3526"
+    },
+    {
+      "id": "great-attractor-mass-tonry",
+      "value": 9000000000000000.0,
+      "unit": "M_sun",
+      "uncertainty": null,
+      "quote": "We find that the 9*10^{15} M_{sun} ``Great Attractor'' from the flow study of Tonry et al. (2000) at a distance of ~45 Mpc can explain the observed peculiar velocities if shifted about 15 degrees towards the Hydra cluster position.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "mieske-2005-hydra-centaurus-sbf",
+      "object": null,
+      "note": "Model value from Tonry et al. (2000) as cited; distance ~45 Mpc."
+    },
+    {
+      "id": "perseus-redshift-ned",
+      "value": 0.01719522911,
+      "unit": "redshift (heliocentric)",
+      "uncertainty": "±0.0001968028162",
+      "quote": "\"Redshift\": {\"Value\": 0.01719522911, \"Uncertainty\": 0.0001968028162, \"RefCode\": \"2018MNRAS.481.1507B\", \"QualityFlag\": \"UUN \"}",
+      "where": "NED ObjectLookup JSON for 'ABELL 426' (preferred name 'NGC 1275 Cluster'), Preferred.Redshift",
+      "source": "ned-object-lookup",
+      "object": "Abell 426",
+      "note": "No redshift-independent distance sourced for Perseus."
+    },
+    {
+      "id": "perseus-ngc1275-redshift-ned",
+      "value": 0.01767,
+      "unit": "redshift (heliocentric)",
+      "uncertainty": "±3e-5",
+      "quote": "\"Redshift\": {\"Value\": 0.01767, \"Uncertainty\": 3e-5, \"RefCode\": \"2018PASJ...70...13H\", \"QualityFlag\": \"SUN \"}",
+      "where": "NED ObjectLookup JSON for 'NGC 1275', Preferred.Redshift",
+      "source": "ned-object-lookup",
+      "object": "NGC 1275"
+    },
+    {
+      "id": "shapley-a3558-redshift-ned",
+      "value": 0.0483667938,
+      "unit": "redshift (heliocentric)",
+      "uncertainty": "±0.0001300899971",
+      "quote": "\"Redshift\": {\"Value\": 0.0483667938, \"Uncertainty\": 0.0001300899971, \"RefCode\": \"2018MNRAS.481.1055H\", \"QualityFlag\": \"SST \"}",
+      "where": "NED ObjectLookup JSON for 'ABELL 3558', Preferred.Redshift",
+      "source": "ned-object-lookup",
+      "object": "Abell 3558",
+      "note": "Core cluster of the Shapley Supercluster."
+    },
+    {
+      "id": "m81-group-distance",
+      "value": 3.63,
+      "unit": "Mpc",
+      "uncertainty": null,
+      "quote": "DM W, Mpc 0.01 0.77 3.63 3.66 4.56 3.28 3.01: 3.94 4.09",
+      "where": "Table 10 (Basic properties of the nearest galaxy groups), row 'D_MW, Mpc' (mean group distance from us); columns M.Way M31 M81 CenA M83 IC342 Maffei Sc CVnI",
+      "source": "karachentsev-2005-nearby-groups",
+      "object": "NGC 3031"
+    },
+    {
+      "id": "cen-a-group-distance",
+      "value": 3.66,
+      "unit": "Mpc",
+      "uncertainty": null,
+      "quote": "DM W, Mpc 0.01 0.77 3.63 3.66 4.56 3.28 3.01: 3.94 4.09",
+      "where": "Table 10 (Basic properties of the nearest galaxy groups), row 'D_MW, Mpc' (mean group distance from us); columns M.Way M31 M81 CenA M83 IC342 Maffei Sc CVnI",
+      "source": "karachentsev-2005-nearby-groups",
+      "object": "NGC 5128"
+    },
+    {
+      "id": "m83-group-distance",
+      "value": 4.56,
+      "unit": "Mpc",
+      "uncertainty": null,
+      "quote": "DM W, Mpc 0.01 0.77 3.63 3.66 4.56 3.28 3.01: 3.94 4.09",
+      "where": "Table 10 (Basic properties of the nearest galaxy groups), row 'D_MW, Mpc' (mean group distance from us); columns M.Way M31 M81 CenA M83 IC342 Maffei Sc CVnI",
+      "source": "karachentsev-2005-nearby-groups",
+      "object": "NGC 5236"
+    },
+    {
+      "id": "ic342-group-distance",
+      "value": 3.28,
+      "unit": "Mpc",
+      "uncertainty": null,
+      "quote": "DM W, Mpc 0.01 0.77 3.63 3.66 4.56 3.28 3.01: 3.94 4.09",
+      "where": "Table 10 (Basic properties of the nearest galaxy groups), row 'D_MW, Mpc' (mean group distance from us); columns M.Way M31 M81 CenA M83 IC342 Maffei Sc CVnI",
+      "source": "karachentsev-2005-nearby-groups",
+      "object": "IC 342"
+    },
+    {
+      "id": "maffei-group-distance",
+      "value": 3.01,
+      "unit": "Mpc",
+      "uncertainty": null,
+      "quote": "DM W, Mpc 0.01 0.77 3.63 3.66 4.56 3.28 3.01: 3.94 4.09",
+      "where": "Table 10 (Basic properties of the nearest galaxy groups), row 'D_MW, Mpc' (mean group distance from us); columns M.Way M31 M81 CenA M83 IC342 Maffei Sc CVnI",
+      "source": "karachentsev-2005-nearby-groups",
+      "object": "Maffei 1",
+      "note": "Value flagged uncertain with ':' in the source."
+    },
+    {
+      "id": "sculptor-group-distance",
+      "value": 3.94,
+      "unit": "Mpc",
+      "uncertainty": null,
+      "quote": "DM W, Mpc 0.01 0.77 3.63 3.66 4.56 3.28 3.01: 3.94 4.09",
+      "where": "Table 10 (Basic properties of the nearest galaxy groups), row 'D_MW, Mpc' (mean group distance from us); columns M.Way M31 M81 CenA M83 IC342 Maffei Sc CVnI",
+      "source": "karachentsev-2005-nearby-groups",
+      "object": "NGC 253",
+      "note": "Sculptor filament (loose, not virialized per the paper)."
+    },
+    {
+      "id": "m81-group-total-mass",
+      "value": 1690000000000.0,
+      "unit": "M_sun",
+      "uncertainty": "±34e10",
+      "quote": "Mt, 1010M⊙ 121±38 169 ±34 292 ±104 106 ±35 50 ±22 37 ±18",
+      "where": "Table 11 (Total mass estimates), row 'Mt, 10^10 M_sun'; columns M.Way/M31, M81/N2403, CenA/M83, IC342/Maff, Sculptor, CVnI",
+      "source": "karachentsev-2005-nearby-groups",
+      "object": "NGC 3031",
+      "note": "M81/NGC 2403 complex; '1010M⊙' is the PDF text of 10^10 M_sun."
+    },
+    {
+      "id": "cen-a-m83-total-mass",
+      "value": 2920000000000.0,
+      "unit": "M_sun",
+      "uncertainty": "±104e10",
+      "quote": "Mt, 1010M⊙ 121±38 169 ±34 292 ±104 106 ±35 50 ±22 37 ±18",
+      "where": "Table 11, row 'Mt, 10^10 M_sun', column CenA/M83",
+      "source": "karachentsev-2005-nearby-groups",
+      "object": "NGC 5128"
+    },
+    {
+      "id": "local-group-total-mass-k05",
+      "value": 1210000000000.0,
+      "unit": "M_sun",
+      "uncertainty": "±38e10",
+      "quote": "Mt, 1010M⊙ 121±38 169 ±34 292 ±104 106 ±35 50 ±22 37 ±18",
+      "where": "Table 11, row 'Mt, 10^10 M_sun', column M.Way/M31",
+      "source": "karachentsev-2005-nearby-groups",
+      "object": null,
+      "note": "Optional; the app already has McConnachie (2012) for the Local Group."
+    },
+    {
+      "id": "laniakea-diameter",
+      "value": 160,
+      "unit": "Mpc",
+      "uncertainty": null,
+      "quote": "The region, if approximated as round, has a diameter 12,000 km s−1 or 160 Mpc and encompasses ~1×1017M⊙.",
+      "where": "main text, paragraph naming Laniakea",
+      "source": "tully-2014-laniakea",
+      "object": null,
+      "note": "Diameter in velocity units 12,000 km/s; the paper's H0 = 75.2 km/s/Mpc. '1017' is the PDF text of 10^17."
+    },
+    {
+      "id": "laniakea-diameter-velocity",
+      "value": 12000,
+      "unit": "km/s",
+      "uncertainty": null,
+      "quote": "The region, if approximated as round, has a diameter 12,000 km s−1 or 160 Mpc and encompasses ~1×1017M⊙.",
+      "where": "main text",
+      "source": "tully-2014-laniakea",
+      "object": null
+    },
+    {
+      "id": "laniakea-mass",
+      "value": 1e+17,
+      "unit": "M_sun",
+      "uncertainty": "approximate (~)",
+      "quote": "The region, if approximated as round, has a diameter 12,000 km s−1 or 160 Mpc and encompasses ~1×1017M⊙.",
+      "where": "main text",
+      "source": "tully-2014-laniakea",
+      "object": null
+    },
+    {
+      "id": "laniakea-abell-clusters",
+      "value": 13,
+      "unit": "Abell clusters",
+      "uncertainty": null,
+      "quote": "The region includes 13 Abell clusters (with the Virgo Cluster).",
+      "where": "main text",
+      "source": "tully-2014-laniakea",
+      "object": null
+    },
+    {
+      "id": "great-attractor-centroid-sgx",
+      "value": -4700,
+      "unit": "km/s (SGX)",
+      "uncertainty": null,
+      "quote": "A local/tidal decomposition has been applied to a sphere of radius 6000 km s−1 = 80 Mpc centered on the putative centroid of the attractor region ([−4700, 1300, −500] km s−1).",
+      "where": "Methods section (Wiener filter / constrained realizations)",
+      "source": "tully-2014-laniakea",
+      "object": null,
+      "note": "Supergalactic Cartesian (SGX, SGY, SGZ) = (−4700, 1300, −500) km/s; distance ≈ 4900 km/s from these components (derived, not stated). Local flows converge toward the Norma and Centaurus clusters ('Great Attractor')."
+    },
+    {
+      "id": "great-attractor-centroid-sgy",
+      "value": 1300,
+      "unit": "km/s (SGY)",
+      "uncertainty": null,
+      "quote": "A local/tidal decomposition has been applied to a sphere of radius 6000 km s−1 = 80 Mpc centered on the putative centroid of the attractor region ([−4700, 1300, −500] km s−1).",
+      "where": "Methods section",
+      "source": "tully-2014-laniakea",
+      "object": null
+    },
+    {
+      "id": "great-attractor-centroid-sgz",
+      "value": -500,
+      "unit": "km/s (SGZ)",
+      "uncertainty": null,
+      "quote": "A local/tidal decomposition has been applied to a sphere of radius 6000 km s−1 = 80 Mpc centered on the putative centroid of the attractor region ([−4700, 1300, −500] km s−1).",
+      "where": "Methods section",
+      "source": "tully-2014-laniakea",
+      "object": null
+    },
+    {
+      "id": "local-void-centre-distance-min",
+      "value": 23,
+      "unit": "Mpc",
+      "uncertainty": "lower limit (at least)",
+      "quote": "Given the velocities expected from gravitational instability theory in the standard cosmological paradigm, the distance to the center of the Local Void must be at least 23 Mpc from our position.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "tully-2008-local-void",
+      "object": null
+    },
+    {
+      "id": "local-sheet-motion-from-void",
+      "value": 259,
+      "unit": "km/s",
+      "uncertainty": null,
+      "quote": "The amplitudes of the three components are 259, 185, and 455 km/s, respectively, adding collectively to 631 km/s in the reference frame of the Local Sheet.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "tully-2008-local-void",
+      "object": null,
+      "note": "Components: away from Local Void (259), toward Virgo region (185), large-scale toward Centaurus direction (455)."
+    },
+    {
+      "id": "local-void-radius-min",
+      "value": 16,
+      "unit": "Mpc",
+      "uncertainty": "lower limit (at least)",
+      "quote": "Simplistically, it could be inferred that the radius of a completely empty Local Void is at least 16 Mpc.",
+      "where": "Sect. 'Local Void' discussion (near Fig. 16)",
+      "source": "tully-2008-local-void",
+      "object": null
+    },
+    {
+      "id": "virgo-distance-tully2008",
+      "value": 17,
+      "unit": "Mpc",
+      "uncertainty": null,
+      "quote": "The component of our motion on an intermediate scale is attributed to the Virgo Cluster and its surroundings, 17 Mpc away.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "tully-2008-local-void",
+      "object": "NGC 4486"
+    },
+    {
+      "id": "virgo-cluster-mass",
+      "value": 1000000000000000.0,
+      "unit": "M_sun",
+      "uncertainty": "approaching (upper bound sense)",
+      "quote": "The cluster itself has a mass approaching 1 × 1015 M⊙ (Mohayaee & Tully 2005).",
+      "where": "Sect. on Local Supercluster motion",
+      "source": "tully-2008-local-void",
+      "object": "NGC 4486",
+      "note": "'1015' is PDF text of 10^15."
+    },
+    {
+      "id": "local-supercluster-definition",
+      "value": 3000,
+      "unit": "km/s (Local Sheet frame velocity limit)",
+      "uncertainty": null,
+      "quote": "In the following discussion, the volume beyond 7 Mpc and with VLS < 3000 km s −1 will frequently be referred to as simply the Local Supercluster (LSC).",
+      "where": "Sect. 3 (velocity field)",
+      "source": "tully-2008-local-void",
+      "object": "NGC 4486",
+      "note": "Working definition of the Local (Virgo) Supercluster used in this paper."
+    },
+    {
+      "id": "cmb-dipole-velocity",
+      "value": 369.82,
+      "unit": "km/s",
+      "uncertainty": "±0.11 (statistical and systematic added linearly)",
+      "quote": "The dipole amplitude corresponds to β ≡ v/c = (1.23357± 0.00036)× 10−3 or v = (369.82± 0.11) km s−1, where we have added in the systematic uncertainties linearly.",
+      "where": "Sect. 2.1 The Solar dipole",
+      "source": "planck-2018-i",
+      "object": null,
+      "note": "Solar System barycentre velocity relative to the CMB."
+    },
+    {
+      "id": "cmb-dipole-amplitude",
+      "value": 3362.08,
+      "unit": "µK_CMB",
+      "uncertainty": "±0.99",
+      "quote": "Planck 2018 e. . . 3362 .08± 0.99 264 .021± 0.011 48 .253± 0.005",
+      "where": "Table 2 (Solar dipole), row 'Planck 2018' (footnote e); columns Amplitude [µK_CMB], l [deg], b [deg]; dot leaders shortened",
+      "source": "planck-2018-i",
+      "object": null
+    },
+    {
+      "id": "cmb-dipole-l",
+      "value": 264.021,
+      "unit": "deg (Galactic longitude)",
+      "uncertainty": "±0.011",
+      "quote": "Planck 2018 e. . . 3362 .08± 0.99 264 .021± 0.011 48 .253± 0.005",
+      "where": "Table 2, row 'Planck 2018', column l",
+      "source": "planck-2018-i",
+      "object": null,
+      "note": "Footnote e: central value corresponds to RA = 167.942 ± 0.007 deg, Dec = −6.944 ± 0.007 deg (J2000)."
+    },
+    {
+      "id": "cmb-dipole-b",
+      "value": 48.253,
+      "unit": "deg (Galactic latitude)",
+      "uncertainty": "±0.005",
+      "quote": "Planck 2018 e. . . 3362 .08± 0.99 264 .021± 0.011 48 .253± 0.005",
+      "where": "Table 2, row 'Planck 2018', column b",
+      "source": "planck-2018-i",
+      "object": null
+    },
+    {
+      "id": "sloan-great-wall-length",
+      "value": 1.37,
+      "unit": "billion light-years",
+      "uncertainty": null,
+      "quote": "Prominent in the map is a Sloan Great Wall of galaxies 1.37 billion light years long, 80% longer than the Great Wall discovered by Geller and Huchra and therefore the largest observed structure in the universe.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "gott-2005-map-universe",
+      "object": null,
+      "note": "Implies CfA2 Great Wall ≈ 1.37/1.8 ≈ 0.76 billion ly (derived, not stated). NASA page gives 'about 1.4 billion light-years' and Coma Wall 'about 500 million light-years long'."
+    },
+    {
+      "id": "2mrs-n-galaxies",
+      "value": 44599,
+      "unit": "galaxies",
+      "uncertainty": null,
+      "quote": "We selected a sample of 44,599 2MASS galaxies with Ks <= 11.75 mag and |b|>=5 deg (>= 8 deg towards the Galactic bulge) as the input catalog for our survey.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "huchra-2012-2mrs",
+      "object": null,
+      "note": "VizieR J/ApJS/199/26/table3 has 44,599 rows, 43,533 with a non-empty cz (counted 2026-12-13)."
+    },
+    {
+      "id": "2mrs-ks-limit",
+      "value": 11.75,
+      "unit": "mag (Ks, extinction-corrected)",
+      "uncertainty": null,
+      "quote": "We selected a sample of 44,599 2MASS galaxies with Ks <= 11.75 mag and |b|>=5 deg (>= 8 deg towards the Galactic bulge) as the input catalog for our survey.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "huchra-2012-2mrs",
+      "object": null
+    },
+    {
+      "id": "2mrs-latitude-cut",
+      "value": 5,
+      "unit": "deg (|b| ≥)",
+      "uncertainty": null,
+      "quote": "We selected a sample of 44,599 2MASS galaxies with Ks <= 11.75 mag and |b|>=5 deg (>= 8 deg towards the Galactic bulge) as the input catalog for our survey.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "huchra-2012-2mrs",
+      "object": null
+    },
+    {
+      "id": "2mrs-completeness",
+      "value": 97.6,
+      "unit": "%",
+      "uncertainty": null,
+      "quote": "We obtained spectroscopic observations for 11,000 galaxies and used previously-obtained velocities for the remainder of the sample to generate a redshift catalog that is 97.6% complete to well-defined limits and covers 91% of the sky.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "huchra-2012-2mrs",
+      "object": null
+    },
+    {
+      "id": "2mrs-sky-coverage",
+      "value": 91,
+      "unit": "% of sky",
+      "uncertainty": null,
+      "quote": "We obtained spectroscopic observations for 11,000 galaxies and used previously-obtained velocities for the remainder of the sample to generate a redshift catalog that is 97.6% complete to well-defined limits and covers 91% of the sky.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "huchra-2012-2mrs",
+      "object": null
+    },
+    {
+      "id": "2mrs-census-radius",
+      "value": 300,
+      "unit": "Mpc",
+      "uncertainty": null,
+      "quote": "This provides an unprecedented census of galaxy (baryonic mass) concentrations within 300 Mpc.",
+      "where": "abstract (arXiv abstract page)",
+      "source": "huchra-2012-2mrs",
+      "object": null
+    },
+    {
+      "id": "2mrs-depth-z90",
+      "value": 0.05,
+      "unit": "redshift (90th percentile)",
+      "uncertainty": null,
+      "quote": "2MRS 91% 0.05 K s=11.75 mag 43.5 this work",
+      "where": "Table 1 (Large Redshift Surveys of the Nearby Universe to date), row 2MRS; columns Sky coverage, Depth (z; note a: 90%-ile redshift value in catalog), Selection, # gals (×10^3)",
+      "source": "huchra-2012-2mrs",
+      "object": null,
+      "note": "No median redshift is stated in the paper. Median cz of the 43,533 VizieR rows with cz is 8401 km/s (z≈0.028) — computed by us, not a sourced value."
+    },
+    {
+      "id": "2mrs-n-redshifts",
+      "value": 43500,
+      "unit": "galaxies with redshifts",
+      "uncertainty": null,
+      "quote": "2MRS 91% 0.05 K s=11.75 mag 43.5 this work",
+      "where": "Table 1, row 2MRS, column '# gals. (×10^3)'",
+      "source": "huchra-2012-2mrs",
+      "object": null
+    },
+    {
+      "id": "2mrs-vizier-row-count",
+      "value": 44599,
+      "unit": "rows",
+      "uncertainty": null,
+      "quote": "#Column\tcz\t(I5)\t? Redshift, corrected to solar system barycenter reference frame\t[ucd=phys.veloc;pos.heliocentric]",
+      "where": "asu-tsv output of J/ApJS/199/26/table3 (Title: 2MRS catalog), queried 2026-12-13 with -out.max=unlimited; row count counted by script",
+      "source": "vizier-2mrs-j-apjs-199-26",
+      "object": null,
+      "note": "Counted rows (not a quoted number): 44,599 rows, 43,533 with non-empty cz; max Kcmag 11.754. Columns: ID, RAJ2000, DEJ2000 (deg, J2000), Kcmag (extinction-corrected Ks), cz (km/s, solar-system barycentre = heliocentric frame), type, CAT. Matches the abstract's 44,599."
+    }
+  ]
+}

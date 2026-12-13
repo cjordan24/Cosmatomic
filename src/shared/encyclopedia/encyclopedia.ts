@@ -14,7 +14,7 @@ import radiation from '@datasets/encyclopedia/em-radiation.json';
 import celestial from '@datasets/encyclopedia/celestial.json';
 import { CONVENTIONS, bandsAt } from '@/modes/spectral/atlas/bands';
 
-export type EncyclopediaCategory = 'radiation' | 'element' | 'molecule' | 'celestial' | 'production';
+export type EncyclopediaCategory = 'radiation' | 'element' | 'molecule' | 'celestial' | 'production' | 'cosmos';
 
 export interface EncyclopediaSection { heading: string | null; paragraphs: string[] }
 export interface EncyclopediaEntry {
@@ -46,6 +46,7 @@ export const CATEGORIES: { id: EncyclopediaCategory; label: string; status: 'ava
   { id: 'molecule', label: 'Molecules', status: 'available' },
   { id: 'celestial', label: 'Celestial objects', status: 'available' },
   { id: 'production', label: 'Video, film & broadcast science', status: 'available' },
+  { id: 'cosmos', label: 'From the heliosphere to the cosmic web', status: 'available' },
 ];
 
 /** Gate E.1 radiation (NASA Tour of the EM Spectrum) + Gate E.2a celestial objects (NASA Science Facts pages). */
@@ -55,11 +56,11 @@ export const ENTRIES: EncyclopediaEntry[] = [...(radiation as unknown as { entri
 let loaded = false, version = 0;
 let pending: Promise<void> | null = null;
 const listeners = new Set<() => void>();
-/** Load the element, molecule and production-science entries (three lazy chunks) and append them to ENTRIES once. */
+/** Load the element, molecule, production-science and universe-map entries (four lazy chunks) and append them to ENTRIES once. */
 export function loadEncyclopedia(): Promise<void> {
   if (loaded) return Promise.resolve();
-  pending ??= Promise.all([import('@datasets/encyclopedia/elements.json'), import('@datasets/encyclopedia/molecules.json'), import('@datasets/encyclopedia/production.json')]).then(([el, mol, prod]) => {
-    for (const d of [el, mol, prod]) ENTRIES.push(...((d.default ?? d) as unknown as { entries: EncyclopediaEntry[] }).entries);
+  pending ??= Promise.all([import('@datasets/encyclopedia/elements.json'), import('@datasets/encyclopedia/molecules.json'), import('@datasets/encyclopedia/production.json'), import('@datasets/encyclopedia/cosmos.json')]).then(([el, mol, prod, cos]) => {
+    for (const d of [el, mol, prod, cos]) ENTRIES.push(...((d.default ?? d) as unknown as { entries: EncyclopediaEntry[] }).entries);
     loaded = true; version++; listeners.forEach((l) => l());
   });
   return pending;
