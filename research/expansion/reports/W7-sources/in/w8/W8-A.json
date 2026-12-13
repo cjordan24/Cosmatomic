@@ -1,0 +1,357 @@
+[
+ {
+  "slug": "electric-charge-and-coulombs-law",
+  "sources": [
+   {
+    "id": "ellingson-2018-vol1",
+    "title": "Electromagnetics, Volume 1",
+    "url": "https://vtechworks.lib.vt.edu/handle/10919/84164",
+    "usedFor": [
+     "Coulomb\u2019s law F = R\u0302 q\u2081q\u2082/(4\u03c0\u03b5R\u00b2) and the field of a point charge E = r\u0302 q/(4\u03c0\u03b5r\u00b2), with \u03b5 = \u03b5\u2080 in free space (replaced OpenStax University Physics Vol. 2 on 2026-11-27)",
+     "\u00a77.5 (LibreTexts edition): field of an infinitely long straight wire H = \u03c6\u0302 I/(2\u03c0\u03c1) for \u03c1 \u2265 a, H = \u03c6\u0302 I\u03c1/(2\u03c0a\u00b2) inside",
+     "\u00a77.6 (LibreTexts edition): deep inside a long, closely wound straight coil (l \u226b a, away from the ends) H \u2248 \u1e91 NI/l"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant \u2026)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electric-charge-and-coulombs-law#2",
+    "field": "foundational.body",
+    "text": "Electric charge is a property of particles: protons are positive, electrons negative.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+    }
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#6",
+    "field": "intermediate.body",
+    "text": "Charge is conserved and comes in whole multiples of the elementary charge e.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+    }
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#7",
+    "field": "intermediate.body",
+    "text": "Conductors (metals) let charges move freely; insulators (plastic, rubber) do not.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+    }
+   }
+  ],
+  "file": "src/shared/knowledge/concepts/physics.ts"
+ },
+ {
+  "slug": "alternating-and-direct-current",
+  "sources": [
+   {
+    "id": "hyperphysics-ac-power",
+    "title": "Power in AC Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/powerac.html",
+    "usedFor": [
+     "AC voltages and currents quoted as effective (rms) values; instantaneous power P = VI as for DC; average power reduced by the power factor relative to a DC circuit"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "alternating-and-direct-current#2",
+    "field": "foundational.body",
+    "text": "Direct current (DC) flows in one direction only, like the current from a battery.",
+    "w6": {
+     "v": "DROP",
+     "why": "DC definition not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#3",
+    "field": "foundational.body",
+    "text": "Alternating current (AC) keeps reversing direction, many times every second.",
+    "w6": {
+     "v": "DROP",
+     "why": "AC definition not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#4",
+    "field": "foundational.body",
+    "text": "Mains electricity from a wall socket is AC because generators naturally produce it and transformers can easily change its voltage.",
+    "w6": {
+     "v": "DROP",
+     "why": "mains and transformers not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#6",
+    "field": "intermediate.body",
+    "text": "A sinusoidal AC voltage swings between +V_peak and \u2212V_peak.",
+    "w6": {
+     "v": "DROP",
+     "why": "peak swing not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#8",
+    "field": "intermediate.body",
+    "text": "Household voltages are quoted as rms values.",
+    "w6": {
+     "v": "FIX",
+     "why": "household voltage quoting not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#9",
+    "field": "intermediate.body",
+    "text": "Transformers work only with changing current (they rely on induction), which is why AC dominates power grids: high voltage for transmission, low voltage for use.",
+    "w6": {
+     "v": "DROP",
+     "why": "transformers not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#12",
+    "field": "advanced.body",
+    "text": "Capacitors and inductors have frequency-dependent impedance, so AC circuits need phasors.",
+    "w6": {
+     "v": "DROP",
+     "why": "impedance and phasors not on page as claimed"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#13",
+    "field": "advanced.body",
+    "text": "Validity: rms = peak/\u221a2 holds only for pure sine waves.",
+    "w6": {
+     "v": "DROP",
+     "why": "rms = peak/sqrt2 not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#14",
+    "field": "equations.expr",
+    "text": "Sinusoidal AC: V(t) = V_peak \u00b7 sin(2\u03c0 f t)",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#15",
+    "field": "equations.variable",
+    "text": "V_peak = peak voltage [V]",
+    "w6": {
+     "v": "DROP",
+     "why": "V_peak not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#16",
+    "field": "equations.variable",
+    "text": "f = frequency [Hz]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#17",
+    "field": "equations.variable",
+    "text": "t = time [s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#18",
+    "field": "equations.expr",
+    "text": "rms value of a sine wave: V_rms = V_peak / \u221a2",
+    "w6": {
+     "v": "DROP",
+     "why": "formula not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#19",
+    "field": "equations.validity",
+    "text": "Pure sinusoid only.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#20",
+    "field": "equations.variable",
+    "text": "V_rms = root-mean-square voltage [V]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   }
+  ],
+  "file": "src/shared/knowledge/concepts/physics.ts"
+ },
+ {
+  "slug": "magnetic-field-of-a-current",
+  "sources": [
+   {
+    "id": "hyperphysics-biot-savart",
+    "title": "Biot-Savart Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/magnetic/Biosav.html",
+    "usedFor": [
+     "each current element contributes a field perpendicular to both the element and the radius vector; direction by the right-hand rule"
+    ]
+   },
+   {
+    "id": "hyperphysics-wire-field",
+    "title": "Magnetic Field of Current",
+    "url": "https://hyperphysics.gsu.edu/hbase/magnetic/magcur.html",
+    "usedFor": [
+     "field lines around a long straight wire are concentric circles; B = \u03bc\u2080I/(2\u03c0r) from Amp\u00e8re\u2019s law; right-hand rule for direction"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant \u2026)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "magnetic-field-of-a-current#2",
+    "field": "foundational.body",
+    "text": "A magnetic field is the region where magnets and moving charges feel a magnetic force.",
+    "w6": {
+     "v": "DROP",
+     "why": "definition of magnetic field not on page"
+    }
+   },
+   {
+    "sid": "magnetic-field-of-a-current#3",
+    "field": "foundational.body",
+    "text": "Moving electric charge \u2014 a current \u2014 always makes one.",
+    "w6": {
+     "v": "FIX",
+     "why": "moving charge wording not on page"
+    }
+   },
+   {
+    "sid": "magnetic-field-of-a-current#15",
+    "field": "analogy.limits",
+    "text": "Nothing flows around the wire; the field is a property of space that exerts forces on moving charges and magnets.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "magnetic-field-of-a-current#26",
+    "field": "equations.variable",
+    "text": "B = magnetic flux density [T]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   }
+  ],
+  "file": "src/shared/knowledge/concepts/physics.ts"
+ },
+ {
+  "slug": "faradays-law-of-induction",
+  "sources": [
+   {
+    "id": "hyperphysics-faraday",
+    "title": "Faraday\u2019s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/farlaw.html",
+    "usedFor": [
+     "induced emf = \u2212(number of turns) \u00d7 rate of change of magnetic flux; Lenz\u2019s law: the induced current\u2019s field opposes the change"
+    ]
+   },
+   {
+    "id": "faraday-1832",
+    "title": "Experimental Researches in Electricity",
+    "url": "https://archive.org/details/philtrans01461252",
+    "usedFor": [
+     "what Faraday meant by magnetic curves"
+    ]
+   },
+   {
+    "id": "faraday-1852",
+    "title": "Experimental Researches in Electricity \u2014 Twenty-Eighth Series",
+    "url": "https://archive.org/details/philtrans00549808",
+    "usedFor": [
+     "current \u201cdirectly as the amount of curves intersected\u201d (\u00a73115)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "faradays-law-of-induction#2",
+    "field": "foundational.body",
+    "text": "Move a magnet in and out of a coil of wire and a current flows in the coil \u2014 but only while the magnet is moving.",
+    "w6": {
+     "v": "FIX",
+     "why": "'current only while moving' not stated"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#4",
+    "field": "foundational.body",
+    "text": "Power stations use it: turbines spin magnets past coils (or coils past magnets) to generate electricity.",
+    "w6": {
+     "v": "DROP",
+     "why": "power stations not on page"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#9",
+    "field": "intermediate.body",
+    "text": "That is why it takes effort to turn a generator that is supplying current.",
+    "w6": {
+     "v": "DROP",
+     "why": "generator effort not on page"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#11",
+    "field": "advanced.body",
+    "text": "The minus sign expresses Lenz\u2019s law and energy conservation.",
+    "w6": {
+     "v": "FIX",
+     "why": "'energy conservation' not on page"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#14",
+    "field": "advanced.body",
+    "text": "Applications: transformers (V_s/V_p = N_s/N_p for ideal ones), induction cooktops, eddy-current brakes.",
+    "w6": {
+     "v": "DROP",
+     "why": "applications not on page"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#24",
+    "field": "misconceptions.correction",
+    "text": "Only a changing flux induces an EMF.",
+    "w6": {
+     "v": "FIX",
+     "why": "'only' not stated on page"
+    }
+   }
+  ],
+  "file": "src/shared/knowledge/concepts/physics.ts"
+ }
+]

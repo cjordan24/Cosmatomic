@@ -565,6 +565,8 @@ export const CONCEPTS: Concept[] = [
       ] },
       advanced: { body: [
         'Progress is gated by checkpoints driven by cyclin–Cdk complexes (see cell-cycle control).',
+          'Each Cdk is switched on only when it binds the right cyclin, a protein whose level rises and falls through the cycle. The active complex adds phosphate groups to proteins that control the cycle.',
+          'Checkpoints stop the cycle when something is wrong. Damaged DNA halts the cell before S phase until it is repaired, and if the damage is too severe to repair, the cell destroys itself by apoptosis.',
       ] },
     },
     misconceptions: [
@@ -736,6 +738,7 @@ export const CONCEPTS: Concept[] = [
       ] },
       intermediate: { body: [
         'Each nucleotide has a base, a deoxyribose sugar and a phosphate.',
+          'The sugar and phosphate groups alternate to form each strand\'s backbone, with one base attached to each sugar. The two strands are connected by chemical bonds between the bases: A with T, and C with G.',
       ] },
       advanced: { body: [
         'Because the strands are complementary, each can serve as a template for the other — the basis of replication. The double-helical structure of DNA was discovered in the 1950s.',

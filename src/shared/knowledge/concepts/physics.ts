@@ -536,7 +536,7 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'Charge is conserved and comes in whole multiples of the elementary charge e. Conductors (metals) let charges move freely; insulators (plastic, rubber) do not.',
+          'Charge is conserved, and it comes in discrete multiples of the electron charge. Conductors (metals) let charges move freely; insulators (plastic, rubber) do not.',
           'The force between two point charges is proportional to the product of the charges and inversely proportional to the square of their separation.',
         ],
       },
@@ -563,7 +563,8 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Electric fields', route: '#/spectral/fields' }],
     terms: ['electric-charge', 'elementary-charge', 'conductor-insulator'],
     sources: ['ellingson-2018-vol1', 'codata-2018', 'utexas-fitzpatrick-charge-history', 'utexas-fitzpatrick-coulomb',
-      'utexas-fitzpatrick-dielectrics', 'hyperphysics-coulomb', 'nist-codata-epsilon0'],
+      'utexas-fitzpatrick-dielectrics', 'hyperphysics-coulomb', 'nist-codata-epsilon0', 'kuphaldt-dc-ch1',
+      'hyperphysics-charge-carriers'],
     keywords: ['static', 'electron', 'proton', 'repel', 'attract', 'permittivity'],
   },
   {
@@ -576,8 +577,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'An electric field is the region around a charge where other charges feel a push or pull. We draw it with field lines that point the way a positive charge would be pushed.',
-          'A charged comb can lift scraps of paper without touching them: its field reaches out through the air.',
+          'At every point in space around a charge, the electric field is the force a test charge would feel there, divided by its charge. We draw it with field lines that point the way a positive charge would be pushed.',
         ],
       },
       intermediate: {
@@ -597,10 +597,10 @@ export const CONCEPTS: Concept[] = [
       { expr: 'E = F / q', name: 'Definition', variables: [
         { symbol: 'E', meaning: 'electric field', unit: 'N/C = V/m' }, { symbol: 'F', meaning: 'force on the test charge', unit: 'N' }, { symbol: 'q', meaning: 'small positive test charge', unit: 'C' }] },
       { expr: 'V = E · d', name: 'Uniform field', variables: [
-        { symbol: 'V', meaning: 'potential difference', unit: 'V' }, { symbol: 'd', meaning: 'distance along the field', unit: 'm' }], validity: 'Uniform field only (e.g. between large parallel plates).' },
+        { symbol: 'V', meaning: 'potential difference', unit: 'V' }, { symbol: 'd', meaning: 'displacement along the field', unit: 'm' }], validity: 'Uses the average field over the distance d.' },
     ],
     misconceptions: [
-      { claim: 'Field lines are real strings or paths that charges follow.', correction: 'They are a drawing aid for the force direction; a moving charge can cross field lines because it has inertia.' },
+      { claim: 'Field lines are real strings or paths that charges follow.', correction: 'They are a way to draw the field: the field direction is tangent to the lines, and close spacing shows a strong field.' },
     ],
     prerequisites: ['electric-charge-and-coulombs-law'],
     related: ['magnetic-field-of-a-current', 'rc-circuit-time-constant'],
@@ -608,7 +608,8 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Electric fields', route: '#/spectral/fields' }],
     terms: ['electric-field-strength', 'voltage'],
     sources: ['hyperphysics-electric-field', 'ellingson-2018-vol1', 'utexas-fitzpatrick-electric-field',
-      'utexas-fitzpatrick-potential', 'utexas-fitzpatrick-potential-field', 'utexas-fitzpatrick-maxwell'],
+      'utexas-fitzpatrick-potential', 'utexas-fitzpatrick-potential-field', 'utexas-fitzpatrick-maxwell',
+      'fitzpatrick-316-field-lines', 'fitzpatrick-316-gauss-law', 'physics-info-electric-potential'],
     keywords: ['field lines', 'Gauss', 'potential', 'volt per metre'],
   },
   {
@@ -695,10 +696,10 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'Junction rule: the current flowing into any junction equals the current flowing out (charge is not created or lost). Loop rule: around any closed loop, the voltage rises from sources equal the voltage drops across components (energy per charge is conserved).',
+          'Junction rule: the current flowing into any junction equals the current flowing out (charge is not created or lost). Loop rule: around any closed loop, the voltage changes add up to zero (energy per charge is conserved).',
           'Series resistances add: R = R₁ + R₂ + … Parallel resistances combine as 1/R = 1/R₁ + 1/R₂ + ….',
         ],
-        steps: ['Label a current in every branch.', 'Write the junction rule at every junction but one (the last one gives no new equation).', 'Write the loop rule for independent loops.', 'Solve the simultaneous equations (a negative answer just means the current runs the other way).'],
+        steps: ['Label a current in every branch.', 'Write the junction rule at the junctions you need, so that you have one equation for every unknown current.', 'Write the loop rule for each loop of the circuit.', 'Solve the simultaneous equations (a negative answer just means the current runs the other way).'],
       },
       advanced: {
         body: [
@@ -724,7 +725,8 @@ export const CONCEPTS: Concept[] = [
     terms: ['series-circuit', 'parallel-circuit'],
     sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-6002-l3-thevenin', 'mit-802-ch7-dc-circuits', 'hyperphysics-ohm',
       'hyperphysics-dc-series-parallel', 'hyperphysics-household-wiring', 'hyperphysics-batteries-bulbs',
-      'utexas-fitzpatrick-kirchhoff', 'utexas-fitzpatrick-series-parallel', 'utexas-fitzpatrick-induction'],
+      'utexas-fitzpatrick-kirchhoff', 'utexas-fitzpatrick-series-parallel', 'utexas-fitzpatrick-induction',
+      'kuphaldt-dc-ch10-network-analysis'],
     crossField: [
       {
         discipline: 'engineering',
@@ -783,7 +785,9 @@ export const CONCEPTS: Concept[] = [
     terms: ['capacitor', 'time-constant'],
     sources: ['hyperphysics-capacitor-discharge', 'mit-6002-l12-rc', 'mit-6002-l3-thevenin', 'mit-802-ch7-dc-circuits',
       'hyperphysics-capacitance', 'hyperphysics-parallel-plate', 'hyperphysics-dielectric', 'hyperphysics-capacitor-charging',
-      'hyperphysics-capacitor-energy', 'utexas-fitzpatrick-rc-circuit', 'physics-info-rc-circuits'],
+      'hyperphysics-capacitor-energy', 'utexas-fitzpatrick-rc-circuit', 'physics-info-rc-circuits',
+      'kuphaldt-dc-ch13-capacitors', 'kuphaldt-dc-ch16-rc-lr-time-constants', 'fitzpatrick-316-capacitance',
+      'fitzpatrick-316-energy-stored-capacitors'],
     crossField: [
       {
         discipline: 'engineering',
@@ -807,19 +811,19 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'Direct current (DC) flows in one direction only, like the current from a battery. Alternating current (AC) keeps reversing direction, many times every second.',
-          'Mains electricity from a wall socket is AC because generators naturally produce it and transformers can easily change its voltage.',
+          'Power systems use AC because generators naturally produce it and transformers can easily step its voltage up or down.',
         ],
       },
       intermediate: {
         body: [
-          'A sinusoidal AC voltage swings between +V_peak and −V_peak. Its effective or rms (root-mean-square) value puts the average AC power in a resistor in the same form as DC power. Household voltages are quoted as rms values.',
+          'A sinusoidal AC voltage alternates in polarity, reaching a positive peak and then a negative peak each cycle. Its effective or rms (root-mean-square) value puts the average AC power in a resistor in the same form as DC power. Household voltages are quoted as effective (rms) values; US household supply is about 120 volts effective.',
           'Transformers work only with changing current (they rely on induction), which is why AC dominates power grids: high voltage for transmission, low voltage for use.',
         ],
       },
       advanced: {
         body: [
           'For V(t) = V_peak sin(ωt), the mean of sin² over a cycle is ½, so V_rms = V_peak/√2. Average power is P = V_rms·I_rms·cos φ, where φ is the phase difference between voltage and current (cos φ is the power factor).',
-          'Capacitors and inductors have frequency-dependent impedance, so AC circuits need phasors. Validity: rms = peak/√2 holds only for pure sine waves.',
+          'In AC circuits with capacitors or inductors, current and voltage do not peak together, so phasor diagrams are used. Validity: the rms-to-peak ratio is for pure sine waves; distorted waveshapes do not follow the same ratios.',
         ],
       },
     },
@@ -838,7 +842,8 @@ export const CONCEPTS: Concept[] = [
     simulations: ['ac-dc'],
     views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }],
     terms: ['rms-value', 'alternating-current', 'direct-current'],
-    sources: ['hyperphysics-ac-power', 'utexas-fitzpatrick-circuits', 'hyperphysics-ac-resistor'],
+    sources: ['hyperphysics-ac-power', 'utexas-fitzpatrick-circuits', 'hyperphysics-ac-resistor', 'kuphaldt-ac-ch1',
+      'hyperphysics-household-wiring', 'hyperphysics-ac-phase'],
     keywords: ['mains', 'transformer', 'sine wave', 'power factor', 'rectifier'],
   },
   {
@@ -851,7 +856,7 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'A magnetic field is the region where magnets and moving charges feel a magnetic force. Moving electric charge — a current — always makes one.',
+          'A magnetic field is defined by the force it exerts on a moving charge; its field lines map the magnetic influence of a source in the space around it. Electric currents, which are moving charges, produce magnetic fields.',
           'Hold a compass near a wire carrying a current and the needle is deflected. Around a straight wire the field lines are circles centred on the wire.',
         ],
       },
@@ -881,7 +886,7 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'B', meaning: 'magnetic flux density', unit: 'T' }, { symbol: 'r', meaning: 'perpendicular distance from the wire', unit: 'm' }],
         validity: 'Long straight wire (the formula is for an infinitely long wire).' },
     ],
-    analogy: { text: 'Like a whirlpool around a drain: the field swirls around the current.', limits: 'Nothing flows around the wire; the field is a property of space that exerts forces on moving charges and magnets.' },
+    analogy: { text: 'Like a whirlpool around a drain: the field swirls around the current.', limits: 'The field lines around a wire are a map of the magnetic influence of the current in the space surrounding it.' },
     misconceptions: [
       { claim: 'Magnetic field lines start at north and end at south poles.', correction: 'Magnetic field lines never end; they form closed loops (there are no isolated magnetic poles).' },
     ],
@@ -892,7 +897,8 @@ export const CONCEPTS: Concept[] = [
     terms: ['magnetic-field', 'tesla', 'right-hand-rule'],
     sources: ['hyperphysics-biot-savart', 'hyperphysics-wire-field', 'codata-2018', 'utexas-fitzpatrick-ampere-experiments',
       'utexas-fitzpatrick-gauss-magnetic', 'utexas-fitzpatrick-em-biot-savart', 'utexas-fitzpatrick-hall-effect',
-      'utexas-fitzpatrick-maxwell', 'hyperphysics-current-loop', 'nist-codata-mu0'],
+      'utexas-fitzpatrick-maxwell', 'hyperphysics-current-loop', 'nist-codata-mu0', 'hyperphysics-magnetic-field',
+      'hyperphysics-magnets-electromagnets'],
     keywords: ['compass', 'Oersted', 'Ampere', 'permeability', 'Hall probe'],
   },
   {
@@ -950,20 +956,20 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Move a magnet in and out of a coil of wire and a current flows in the coil — but only while the magnet is moving. This is electromagnetic induction.',
-          'Power stations use it: turbines spin magnets past coils (or coils past magnets) to generate electricity.',
+          'Move a magnet in and out of a coil of wire and a voltage (emf) is induced in the coil. This is electromagnetic induction.',
+          'Generators use it: turning a magnet past stationary coils produces AC voltage across the coils.',
         ],
       },
       intermediate: {
         body: [
           'The induced voltage (EMF) depends on how fast the magnetic flux through the coil changes and on the number of turns. Flux is the loop area times the part of the field perpendicular to the loop.',
-          'Lenz’s law: the induced current flows so that its own magnetic field opposes the change that caused it. That is why it takes effort to turn a generator that is supplying current.',
+          'Lenz’s law: the induced current flows so that its own magnetic field opposes the change that caused it.',
         ],
       },
       advanced: {
         body: [
-          'EMF = −N dΦ_B/dt with Φ_B = ∫B·dA. The minus sign expresses Lenz’s law and energy conservation. In Maxwell’s form, ∮E·dl = −dΦ_B/dt: a changing magnetic field creates a circulating electric field.',
-          'Validity: the law holds for any closed loop in space, not just conducting circuits. Applications: transformers (V_s/V_p = N_s/N_p for ideal ones), induction cooktops, eddy-current brakes.',
+          'EMF = −N dΦ_B/dt with Φ_B = ∫B·dA. The minus sign expresses Lenz’s law: the induced current’s magnetic field opposes the change that produces it. In Maxwell’s form, ∮E·dl = −dΦ_B/dt: a changing magnetic field creates a circulating electric field.',
+          'Validity: the law holds for any closed loop in space, not just conducting circuits. Applications: transformers, which use Faraday’s law to raise or lower AC voltages.',
         ],
       },
     },
@@ -975,7 +981,7 @@ export const CONCEPTS: Concept[] = [
         { symbol: 'A', meaning: 'loop area', unit: 'm²' }, { symbol: 'θ', meaning: 'angle between B and the loop normal', unit: 'rad' }] },
     ],
     misconceptions: [
-      { claim: 'A strong stationary magnet inside a coil makes a current.', correction: 'Only a changing flux induces an EMF.' },
+      { claim: 'A strong stationary magnet inside a coil makes a current.', correction: 'Any change in the magnetic flux through a coil induces an EMF.' },
     ],
     history: [{ text: 'Michael Faraday reported his induction experiments in the Philosophical Transactions in 1832.', source: 'alkhalili-2015-faraday-induction' }],
     prerequisites: ['magnetic-field-of-a-current'],
@@ -984,7 +990,7 @@ export const CONCEPTS: Concept[] = [
     views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }],
     terms: ['magnetic-flux', 'emf'],
     sources: ['hyperphysics-faraday', 'faraday-1832', 'faraday-1852', 'utexas-fitzpatrick-faraday',
-      'utexas-fitzpatrick-induction', 'alkhalili-2015-faraday-induction'],
+      'utexas-fitzpatrick-induction', 'alkhalili-2015-faraday-induction', 'kuphaldt-ac-ch1', 'hyperphysics-transformer'],
     keywords: ['generator', 'dynamo', 'transformer', 'flux', 'Lenz'],
   },
 

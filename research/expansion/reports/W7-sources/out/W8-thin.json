@@ -1,0 +1,14 @@
+{"new_sources":[],
+"additions":[
+{"slug":"cell-cycle","level":"advanced","sentences":[
+{"text":"Each Cdk is only switched on when it binds the right cyclin, a protein whose level rises and falls through the cycle. The active complex adds phosphate groups to proteins that control the cycle.","src":"kimball-bio-cell-cycle","quote":"each must bind the appropriate cyclin (whose levels fluctuate) in order to be activated."},
+{"text":"Checkpoints stop the cycle when something is wrong. Damaged DNA halts the cell before S phase until it is repaired, and if the damage is too severe, the cell destroys itself by apoptosis.","src":"kimball-bio-cell-cycle","quote":"If the damage is so severe that it cannot be repaired, the cell self-destructs by apoptosis."}]},
+{"slug":"dna-structure","level":"intermediate","sentences":[
+{"text":"The sugar and phosphate groups alternate to form each strand's backbone, and one base is attached to each sugar. The two strands are held together by bonds between the bases: A with T, and C with G.","src":"nhgri-gg-double-helix","quote":"Each strand has a backbone made of alternating sugar (deoxyribose) and phosphate groups. Attached to each sugar is one of four bases"}]},
+{"slug":"earthquakes","level":"advanced","sentences":[
+{"text":"P waves travel faster than S waves, so the time gap between them on a seismogram tells how far away the earthquake was, but not in which direction.","src":"usgs-science-of-earthquakes","quote":"scientists can tell how far away the earthquake was from that location."},
+{"text":"Distances from three seismographs are drawn as circles on a map. The point where the three circles meet is the epicenter (triangulation).","src":"usgs-science-of-earthquakes","quote":"the intersection of those three circles is the epicenter!"}]},
+{"slug":"earth-energy-budget","level":"advanced","sentences":[
+{"text":"The surface is warmer than this effective temperature, about 15 °C on average. The natural greenhouse effect, in which greenhouse gases return heat to the surface, accounts for the difference of more than 30 degrees.","src":"nasa-earth-energy-budget","quote":"more than 30 degrees warmer than it would be if it didn’t have an atmosphere."},
+{"text":"Most of the sunlight is absorbed at the surface, while most of the heat is radiated to space by the atmosphere.","src":"nasa-earth-energy-budget","quote":"Most solar energy is absorbed at the surface, while most heat is radiated back to space by the atmosphere."}]}
+]}

@@ -1,0 +1,861 @@
+[
+ {
+  "slug": "electric-charge-and-coulombs-law",
+  "sources": [
+   {
+    "id": "ellingson-2018-vol1",
+    "title": "Electromagnetics, Volume 1",
+    "url": "https://vtechworks.lib.vt.edu/handle/10919/84164",
+    "usedFor": [
+     "Coulomb\u2019s law F = R\u0302 q\u2081q\u2082/(4\u03c0\u03b5R\u00b2) and the field of a point charge E = r\u0302 q/(4\u03c0\u03b5r\u00b2), with \u03b5 = \u03b5\u2080 in free space (replaced OpenStax University Physics Vol. 2 on 2026-11-27)",
+     "\u00a77.5 (LibreTexts edition): field of an infinitely long straight wire H = \u03c6\u0302 I/(2\u03c0\u03c1) for \u03c1 \u2265 a, H = \u03c6\u0302 I\u03c1/(2\u03c0a\u00b2) inside",
+     "\u00a77.6 (LibreTexts edition): deep inside a long, closely wound straight coil (l \u226b a, away from the ends) H \u2248 \u1e91 NI/l"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant \u2026)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electric-charge-and-coulombs-law#2",
+    "field": "foundational.body",
+    "text": "Electric charge is a property of particles: protons are positive, electrons negative.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+    }
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#6",
+    "field": "intermediate.body",
+    "text": "Charge is conserved and comes in whole multiples of the elementary charge e.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+    }
+   },
+   {
+    "sid": "electric-charge-and-coulombs-law#7",
+    "field": "intermediate.body",
+    "text": "Conductors (metals) let charges move freely; insulators (plastic, rubber) do not.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "only a repository catalogue page was readable; textbook PDF not extractable"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "electric-field",
+  "sources": [
+   {
+    "id": "hyperphysics-electric-field",
+    "title": "Electric Field",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/elefie.html",
+    "usedFor": [
+     "electric field is electric force per unit charge; direction is that of the force on a positive test charge"
+    ]
+   },
+   {
+    "id": "ellingson-2018-vol1",
+    "title": "Electromagnetics, Volume 1",
+    "url": "https://vtechworks.lib.vt.edu/handle/10919/84164",
+    "usedFor": [
+     "Coulomb\u2019s law F = R\u0302 q\u2081q\u2082/(4\u03c0\u03b5R\u00b2) and the field of a point charge E = r\u0302 q/(4\u03c0\u03b5r\u00b2), with \u03b5 = \u03b5\u2080 in free space (replaced OpenStax University Physics Vol. 2 on 2026-11-27)",
+     "\u00a77.5 (LibreTexts edition): field of an infinitely long straight wire H = \u03c6\u0302 I/(2\u03c0\u03c1) for \u03c1 \u2265 a, H = \u03c6\u0302 I\u03c1/(2\u03c0a\u00b2) inside",
+     "\u00a77.6 (LibreTexts edition): deep inside a long, closely wound straight coil (l \u226b a, away from the ends) H \u2248 \u1e91 NI/l"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "electric-field#2",
+    "field": "foundational.body",
+    "text": "An electric field is the region around a charge where other charges feel a push or pull.",
+    "w6": {
+     "v": "DROP",
+     "why": "region around a charge not on page"
+    }
+   },
+   {
+    "sid": "electric-field#3",
+    "field": "foundational.body",
+    "text": "We draw it with field lines that point the way a positive charge would be pushed.",
+    "w6": {
+     "v": "FIX",
+     "why": "field-line drawing not on page"
+    }
+   },
+   {
+    "sid": "electric-field#4",
+    "field": "foundational.body",
+    "text": "A charged comb can lift scraps of paper without touching them: its field reaches out through the air.",
+    "w6": {
+     "v": "DROP",
+     "why": "comb example not on page"
+    }
+   },
+   {
+    "sid": "electric-field#6",
+    "field": "intermediate.body",
+    "text": "Field lines leave positive charges and end on negative ones; they are closer together where the field is stronger.",
+    "w6": {
+     "v": "FIX",
+     "why": "field-line spacing not on page"
+    }
+   },
+   {
+    "sid": "electric-field#10",
+    "field": "advanced.body",
+    "text": "Gauss\u2019s law \u222eE\u00b7dA = Q_enc/\u03b5\u2080 relates the flux through a closed surface to the enclosed charge.",
+    "w6": {
+     "v": "FIX",
+     "why": "flux equation not on page"
+    }
+   },
+   {
+    "sid": "electric-field#16",
+    "field": "equations.expr",
+    "text": "Uniform field: V = E \u00b7 d",
+    "w6": {
+     "v": "DROP",
+     "why": "V = Ed not on page"
+    }
+   },
+   {
+    "sid": "electric-field#17",
+    "field": "equations.validity",
+    "text": "Uniform field only (e.g. between large parallel plates).",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "electric-field#19",
+    "field": "equations.variable",
+    "text": "d = distance along the field [m]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "electric-field#21",
+    "field": "misconceptions.correction",
+    "text": "They are a drawing aid for the force direction; a moving charge can cross field lines because it has inertia.",
+    "w6": {
+     "v": "DROP",
+     "why": "field lines as drawing aid not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kirchhoffs-circuit-rules",
+  "sources": [
+   {
+    "id": "kirchhoff-1845",
+    "title": "Ueber den Durchgang eines elektrischen Stromes durch eine Ebene",
+    "url": "https://archive.org/details/gesammelteabhan00unkngoog",
+    "usedFor": [
+     "the junction and loop laws; the bridge balance (AC):(BC) = (AD):(BD)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (\u2202\u03c6_B/\u2202t = 0 outside elements, \u2202q/\u2202t = 0 inside) lets Maxwell\u2019s equations simplify to algebraic KVL (\u03a3v = 0 round a loop) and KCL (\u03a3i = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V\u2080, current source I = I\u2080",
+     "combination rules: series resistances add; parallel conductances add, G = G\u2081 + G\u2082 + \u2026, G\u1d62 = 1/R\u1d62",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-6002-l3-thevenin",
+    "title": "Lecture 3: Superposition, Th\u00e9venin and Norton",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+    "usedFor": [
+     "node equations of a linear network written as G\u00b7e = S (conductance matrix \u00d7 node voltages = linear sum of sources)",
+     "example: source V through R\u2081 to a node with R\u2082 to ground and current I injected gives e = V\u00b7R\u2082/(R\u2081 + R\u2082) + I\u00b7R\u2081R\u2082/(R\u2081 + R\u2082); with I = 0, e_V = V\u00b7R\u2082/(R\u2081 + R\u2082)",
+     "Th\u00e9venin equivalent v = v_TH + R_TH\u00b7i: v_TH is the open-circuit voltage at the port, R_TH the resistance seen from the port with sources set to zero",
+     "summary slide: lumped matter discipline \u2192 lumped circuit abstraction, \u201cPhysics \u2192 EE\u201d"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "\u00a77.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "\u00a77.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage \u03b5 \u2212 Ir; source power equals the power dissipated (energy conservation)",
+     "\u00a77.3: by current conservation the same current flows through series resistors, R_eq = \u03a3R\u1d62, dominated by a much larger resistor; parallel 1/R_eq = \u03a31/R\u1d62, dominated by a much smaller resistor, which carries almost all the current",
+     "\u00a77.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule \u03a3\u0394V = 0 with sign conventions; voltage divider V_out = V_in\u00b7R\u2082/(R\u2081 + R\u2082)",
+     "\u00a77.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "\u00a77.6: RC charging q(t) = Q(1 \u2212 e^(\u2212t/RC)), Q = C\u03b5, current falls because charge already present makes it harder to add more; I(t) = (\u03b5/R)e^(\u2212t/RC); \u03c4 = RC in seconds; after one \u03c4 the current falls by e\u207b\u00b9 = 0.368 and V_C reaches (1 \u2212 e\u207b\u00b9) = 0.632 of its final value; discharging q(t) = Qe^(\u2212t/RC)",
+     "\u00a77.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-ohm",
+    "title": "Ohm\u2019s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/ohmlaw.html",
+    "usedFor": [
+     "for many conductors current is proportional to applied voltage; holds for \u201cohmic\u201d materials whose V/I ratio is constant over a wide voltage range",
+     "W5: the same page states the voltage law (voltage changes around any closed loop sum to zero, a consequence of energy conservation) and the current law (current into a junction equals current out)"
+    ]
+   },
+   {
+    "id": "hyperphysics-dc-series-parallel",
+    "title": "DC Circuit Examples (DC parallel circuit)",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/dcex3.html",
+    "usedFor": [
+     "in a parallel circuit the entire battery voltage is applied to each resistor; in a series circuit the entire current flows through each resistor and the voltage is divided"
+    ]
+   },
+   {
+    "id": "hyperphysics-household-wiring",
+    "title": "Household Electric Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/hsehld.html",
+    "usedFor": [
+     "US household 120 V circuits are wired in parallel, so appliances get the same voltage, draw different currents and can be used independently"
+    ]
+   },
+   {
+    "id": "hyperphysics-batteries-bulbs",
+    "title": "Batteries and Bulbs as DC Circuit Example",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/batbulb.html",
+    "usedFor": [
+     "with an ideal voltage source, one of two parallel bulbs could be unscrewed without affecting the other; in practice the single bulb is noticeably brighter because a real battery has internal resistance"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "kirchhoffs-circuit-rules#7",
+    "field": "intermediate.body",
+    "text": "Loop rule: around any closed loop, the voltage rises from sources equal the voltage drops across components (energy per charge is conserved).",
+    "w6": {
+     "v": "FIX",
+     "why": "'voltage rises equal drops' wording not on page"
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#9",
+    "field": "intermediate.steps",
+    "text": "Label a current in every branch.",
+    "w6": {
+     "v": "FRAMING",
+     "why": "instruction step"
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#10",
+    "field": "intermediate.steps",
+    "text": "Write the junction rule at every junction but one (the last one gives no new equation).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT PDF not extractable"
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#11",
+    "field": "intermediate.steps",
+    "text": "Write the loop rule for independent loops.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT PDF not extractable"
+    }
+   },
+   {
+    "sid": "kirchhoffs-circuit-rules#12",
+    "field": "intermediate.steps",
+    "text": "Solve the simultaneous equations (a negative answer just means the current runs the other way).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "MIT PDF not extractable"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kirchhoff-circuit-laws",
+  "sources": [
+   {
+    "id": "kirchhoff-1845",
+    "title": "Ueber den Durchgang eines elektrischen Stromes durch eine Ebene",
+    "url": "https://archive.org/details/gesammelteabhan00unkngoog",
+    "usedFor": [
+     "the junction and loop laws; the bridge balance (AC):(BC) = (AD):(BD)"
+    ]
+   },
+   {
+    "id": "mit-6002-l2-kvl-kcl",
+    "title": "Lecture 2: Basic Circuit Analysis Method (KVL and KCL method)",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/99b2a662083d1b1f487c55ea0f0d0220_6002_l2.pdf",
+    "usedFor": [
+     "lumped matter discipline (\u2202\u03c6_B/\u2202t = 0 outside elements, \u2202q/\u2202t = 0 inside) lets Maxwell\u2019s equations simplify to algebraic KVL (\u03a3v = 0 round a loop) and KCL (\u03a3i = 0 at a node)",
+     "associated variables discipline: current taken positive going into the positive voltage terminal; then power consumed by the element = vi",
+     "element laws of the three lumped elements: resistor V = IR, voltage source V = V\u2080, current source I = I\u2080",
+     "combination rules: series resistances add; parallel conductances add, G = G\u2081 + G\u2082 + \u2026, G\u1d62 = 1/R\u1d62",
+     "node method: choose a ground reference node, node voltages are the primary unknowns, write KCL at all but the ground node, solve, back-solve for branch values; conductance-matrix form"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "\u00a77.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "\u00a77.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage \u03b5 \u2212 Ir; source power equals the power dissipated (energy conservation)",
+     "\u00a77.3: by current conservation the same current flows through series resistors, R_eq = \u03a3R\u1d62, dominated by a much larger resistor; parallel 1/R_eq = \u03a31/R\u1d62, dominated by a much smaller resistor, which carries almost all the current",
+     "\u00a77.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule \u03a3\u0394V = 0 with sign conventions; voltage divider V_out = V_in\u00b7R\u2082/(R\u2081 + R\u2082)",
+     "\u00a77.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "\u00a77.6: RC charging q(t) = Q(1 \u2212 e^(\u2212t/RC)), Q = C\u03b5, current falls because charge already present makes it harder to add more; I(t) = (\u03b5/R)e^(\u2212t/RC); \u03c4 = RC in seconds; after one \u03c4 the current falls by e\u207b\u00b9 = 0.368 and V_C reaches (1 \u2212 e\u207b\u00b9) = 0.632 of its final value; discharging q(t) = Qe^(\u2212t/RC)",
+     "\u00a77.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "kirchhoff-circuit-laws#5",
+    "field": "foundational.body",
+    "text": "Second: going round any closed loop, the voltage gains (from batteries) equal the voltage drops (across parts).",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#9",
+    "field": "intermediate.body",
+    "text": "To analyse a circuit, label an unknown current in each branch with an assumed direction, write one junction equation per independent node and one loop equation per independent loop, and solve the simultaneous equations.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#10",
+    "field": "intermediate.body",
+    "text": "A negative answer just means the current flows opposite to the guess.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "kirchhoff-circuit-laws#11",
+    "field": "intermediate.steps",
+    "text": "Label branch currents and choose directions.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "rc-circuit-time-constant",
+  "sources": [
+   {
+    "id": "hyperphysics-capacitor-discharge",
+    "title": "Capacitor Discharging",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capdis.html",
+    "usedFor": [
+     "the time constant of an RC circuit is the product RC (seconds)"
+    ]
+   },
+   {
+    "id": "mit-6002-l12-rc",
+    "title": "Lecture 12: Capacitors and First-Order Systems",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/84f4b553fc6a1ddd7007465041c4e213_6002_l12.pdf",
+    "usedFor": [
+     "motivation: the gate\u2013source capacitance of a MOSFET makes the output of a chain of gates rise and fall gradually, causing delay",
+     "ideal linear capacitor q = Cv, i = C\u00b7dv/dt, energy \u00bdCv\u00b2; a capacitor is an energy-storage, hence memory, device (\u201chistory matters\u201d)",
+     "node method on a Th\u00e9venin source v_I, R and C gives RC\u00b7dv_C/dt + v_C = v_I; RC has units of time and is called the time constant \u03c4",
+     "solution by particular + homogeneous parts: v_C = V_I + (V\u2080 \u2212 V_I)e^(\u2212t/RC); i_C = \u2212((V\u2080 \u2212 V_I)/R)e^(\u2212t/RC)"
+    ]
+   },
+   {
+    "id": "mit-6002-l3-thevenin",
+    "title": "Lecture 3: Superposition, Th\u00e9venin and Norton",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5ec9a8524891d6940e4572e1c97b0cf1_6002_l3.pdf",
+    "usedFor": [
+     "node equations of a linear network written as G\u00b7e = S (conductance matrix \u00d7 node voltages = linear sum of sources)",
+     "example: source V through R\u2081 to a node with R\u2082 to ground and current I injected gives e = V\u00b7R\u2082/(R\u2081 + R\u2082) + I\u00b7R\u2081R\u2082/(R\u2081 + R\u2082); with I = 0, e_V = V\u00b7R\u2082/(R\u2081 + R\u2082)",
+     "Th\u00e9venin equivalent v = v_TH + R_TH\u00b7i: v_TH is the open-circuit voltage at the port, R_TH the resistance seen from the port with sources set to zero",
+     "summary slide: lumped matter discipline \u2192 lumped circuit abstraction, \u201cPhysics \u2192 EE\u201d"
+    ]
+   },
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "\u00a77.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "\u00a77.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage \u03b5 \u2212 Ir; source power equals the power dissipated (energy conservation)",
+     "\u00a77.3: by current conservation the same current flows through series resistors, R_eq = \u03a3R\u1d62, dominated by a much larger resistor; parallel 1/R_eq = \u03a31/R\u1d62, dominated by a much smaller resistor, which carries almost all the current",
+     "\u00a77.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule \u03a3\u0394V = 0 with sign conventions; voltage divider V_out = V_in\u00b7R\u2082/(R\u2081 + R\u2082)",
+     "\u00a77.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "\u00a77.6: RC charging q(t) = Q(1 \u2212 e^(\u2212t/RC)), Q = C\u03b5, current falls because charge already present makes it harder to add more; I(t) = (\u03b5/R)e^(\u2212t/RC); \u03c4 = RC in seconds; after one \u03c4 the current falls by e\u207b\u00b9 = 0.368 and V_C reaches (1 \u2212 e\u207b\u00b9) = 0.632 of its final value; discharging q(t) = Qe^(\u2212t/RC)",
+     "\u00a77.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitance",
+    "title": "Capacitance",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capac.html",
+    "usedFor": [
+     "capacitance is typified by a parallel-plate arrangement and defined by charge storage, C = Q/V with Q the magnitude of charge on each plate; a battery transports charge from one plate to the other until the plates\u2019 voltage equals the battery voltage"
+    ]
+   },
+   {
+    "id": "hyperphysics-parallel-plate",
+    "title": "Parallel Plate Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/pplate.html",
+    "usedFor": [
+     "the farad, the SI unit of capacitance, equals a coulomb per volt"
+    ]
+   },
+   {
+    "id": "hyperphysics-dielectric",
+    "title": "Dielectrics",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/dielec.html",
+    "usedFor": [
+     "the dielectric between capacitor plates must be a good electric insulator so as to minimise DC leakage current; a dielectric raises the capacitance by the factor k"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitor-charging",
+    "title": "Charging a Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capchg.html",
+    "usedFor": [
+     "with a battery, series resistor and capacitor the initial current is high and asymptotically approaches zero as the capacitor charges to the battery voltage; charging stores energy in the electric field between the plates; rate described by the time constant RC"
+    ]
+   },
+   {
+    "id": "hyperphysics-capacitor-energy",
+    "title": "Energy Stored on a Capacitor",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/capeng.html",
+    "usedFor": [
+     "the energy stored on a capacitor is stored in its electric field; only half of the work QV appears as stored energy, and when charging through a finite resistance half the battery\u2019s energy is dissipated as heat in the resistor"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "rc-circuit-time-constant#1",
+    "field": "summary",
+    "text": "A capacitor stores charge; through a resistor it charges and discharges exponentially with time constant \u03c4 = R\u00b7C.",
+    "w6": {
+     "v": "FIX",
+     "why": "'discharges exponentially' not stated in text"
+    }
+   },
+   {
+    "sid": "rc-circuit-time-constant#2",
+    "field": "foundational.body",
+    "text": "A typical capacitor is two conducting plates separated by an insulating layer.",
+    "w6": {
+     "v": "FIX",
+     "why": "page says parallel-plate arrangement; 'insulating layer' = dielectric"
+    }
+   },
+   {
+    "sid": "rc-circuit-time-constant#12",
+    "field": "advanced.body",
+    "text": "Stored energy is \u00bdCV\u00b2.",
+    "w6": {
+     "v": "FIX",
+     "why": "1/2 CV^2 formula is an image"
+    }
+   },
+   {
+    "sid": "rc-circuit-time-constant#15",
+    "field": "equations.expr",
+    "text": "Capacitance: Q = C \u00b7 V",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "formula is an image; page text lacks it"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "rc-time-constant",
+  "sources": [
+   {
+    "id": "mit-802-ch7-dc-circuits",
+    "title": "Chapter 7: Direct-Current Circuits",
+    "url": "https://web.mit.edu/viz/guide/Chapter-7-Direct-Current%20Circuits.pdf",
+    "usedFor": [
+     "\u00a77.1: series = current passes through each element without branches; parallel = connected across the same potential difference; loads generally connected in parallel across the supply; open circuits carry no current; a short takes most of the current",
+     "\u00a77.2: no work is done moving a charge round a closed loop because the electrostatic force is conservative; real battery has internal resistance r, terminal voltage \u03b5 \u2212 Ir; source power equals the power dissipated (energy conservation)",
+     "\u00a77.3: by current conservation the same current flows through series resistors, R_eq = \u03a3R\u1d62, dominated by a much larger resistor; parallel 1/R_eq = \u03a31/R\u1d62, dominated by a much smaller resistor, which carries almost all the current",
+     "\u00a77.4: junction rule from current conservation (otherwise charge would build up at the junction); loop rule \u03a3\u0394V = 0 with sign conventions; voltage divider V_out = V_in\u00b7R\u2082/(R\u2081 + R\u2082)",
+     "\u00a77.5: meters disturb the circuit; ideal ammeter zero resistance, ideal voltmeter infinite resistance; resistor colour code, tolerance gold 5 %, silver 10 %",
+     "\u00a77.6: RC charging q(t) = Q(1 \u2212 e^(\u2212t/RC)), Q = C\u03b5, current falls because charge already present makes it harder to add more; I(t) = (\u03b5/R)e^(\u2212t/RC); \u03c4 = RC in seconds; after one \u03c4 the current falls by e\u207b\u00b9 = 0.368 and V_C reaches (1 \u2212 e\u207b\u00b9) = 0.632 of its final value; discharging q(t) = Qe^(\u2212t/RC)",
+     "\u00a77.8: Kirchhoff problem-solving strategy; a negative current means the true direction is opposite to the one assumed"
+    ]
+   },
+   {
+    "id": "mit-6002-l12-rc",
+    "title": "Lecture 12: Capacitors and First-Order Systems",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/84f4b553fc6a1ddd7007465041c4e213_6002_l12.pdf",
+    "usedFor": [
+     "motivation: the gate\u2013source capacitance of a MOSFET makes the output of a chain of gates rise and fall gradually, causing delay",
+     "ideal linear capacitor q = Cv, i = C\u00b7dv/dt, energy \u00bdCv\u00b2; a capacitor is an energy-storage, hence memory, device (\u201chistory matters\u201d)",
+     "node method on a Th\u00e9venin source v_I, R and C gives RC\u00b7dv_C/dt + v_C = v_I; RC has units of time and is called the time constant \u03c4",
+     "solution by particular + homogeneous parts: v_C = V_I + (V\u2080 \u2212 V_I)e^(\u2212t/RC); i_C = \u2212((V\u2080 \u2212 V_I)/R)e^(\u2212t/RC)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "rc-time-constant#2",
+    "field": "foundational.body",
+    "text": "A capacitor stores electric charge.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "rc-time-constant#4",
+    "field": "foundational.body",
+    "text": "The charge already on the capacitor makes it harder to add more, so the charging current keeps falling and drops to zero once the capacitor is full.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "rc-time-constant#11",
+    "field": "advanced.body",
+    "text": "It stores energy \u00bdC\u00b7v\u00b2, so its voltage carries a memory of what happened before.",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   },
+   {
+    "sid": "rc-time-constant#22",
+    "field": "equations.variable",
+    "text": "C = capacitance [F]",
+    "w6": {
+     "v": "NO-PAGE",
+     "why": "PDF not extractable"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "alternating-and-direct-current",
+  "sources": [
+   {
+    "id": "hyperphysics-ac-power",
+    "title": "Power in AC Circuits",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/powerac.html",
+    "usedFor": [
+     "AC voltages and currents quoted as effective (rms) values; instantaneous power P = VI as for DC; average power reduced by the power factor relative to a DC circuit"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "alternating-and-direct-current#2",
+    "field": "foundational.body",
+    "text": "Direct current (DC) flows in one direction only, like the current from a battery.",
+    "w6": {
+     "v": "DROP",
+     "why": "DC definition not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#3",
+    "field": "foundational.body",
+    "text": "Alternating current (AC) keeps reversing direction, many times every second.",
+    "w6": {
+     "v": "DROP",
+     "why": "AC definition not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#4",
+    "field": "foundational.body",
+    "text": "Mains electricity from a wall socket is AC because generators naturally produce it and transformers can easily change its voltage.",
+    "w6": {
+     "v": "DROP",
+     "why": "mains and transformers not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#6",
+    "field": "intermediate.body",
+    "text": "A sinusoidal AC voltage swings between +V_peak and \u2212V_peak.",
+    "w6": {
+     "v": "DROP",
+     "why": "peak swing not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#8",
+    "field": "intermediate.body",
+    "text": "Household voltages are quoted as rms values.",
+    "w6": {
+     "v": "FIX",
+     "why": "household voltage quoting not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#9",
+    "field": "intermediate.body",
+    "text": "Transformers work only with changing current (they rely on induction), which is why AC dominates power grids: high voltage for transmission, low voltage for use.",
+    "w6": {
+     "v": "DROP",
+     "why": "transformers not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#12",
+    "field": "advanced.body",
+    "text": "Capacitors and inductors have frequency-dependent impedance, so AC circuits need phasors.",
+    "w6": {
+     "v": "DROP",
+     "why": "impedance and phasors not on page as claimed"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#13",
+    "field": "advanced.body",
+    "text": "Validity: rms = peak/\u221a2 holds only for pure sine waves.",
+    "w6": {
+     "v": "DROP",
+     "why": "rms = peak/sqrt2 not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#14",
+    "field": "equations.expr",
+    "text": "Sinusoidal AC: V(t) = V_peak \u00b7 sin(2\u03c0 f t)",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#15",
+    "field": "equations.variable",
+    "text": "V_peak = peak voltage [V]",
+    "w6": {
+     "v": "DROP",
+     "why": "V_peak not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#16",
+    "field": "equations.variable",
+    "text": "f = frequency [Hz]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#17",
+    "field": "equations.variable",
+    "text": "t = time [s]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#18",
+    "field": "equations.expr",
+    "text": "rms value of a sine wave: V_rms = V_peak / \u221a2",
+    "w6": {
+     "v": "DROP",
+     "why": "formula not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#19",
+    "field": "equations.validity",
+    "text": "Pure sinusoid only.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "alternating-and-direct-current#20",
+    "field": "equations.variable",
+    "text": "V_rms = root-mean-square voltage [V]",
+    "w6": {
+     "v": "SUPPORTED"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "magnetic-field-of-a-current",
+  "sources": [
+   {
+    "id": "hyperphysics-biot-savart",
+    "title": "Biot-Savart Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/magnetic/Biosav.html",
+    "usedFor": [
+     "each current element contributes a field perpendicular to both the element and the radius vector; direction by the right-hand rule"
+    ]
+   },
+   {
+    "id": "hyperphysics-wire-field",
+    "title": "Magnetic Field of Current",
+    "url": "https://hyperphysics.gsu.edu/hbase/magnetic/magcur.html",
+    "usedFor": [
+     "field lines around a long straight wire are concentric circles; B = \u03bc\u2080I/(2\u03c0r) from Amp\u00e8re\u2019s law; right-hand rule for direction"
+    ]
+   },
+   {
+    "id": "codata-2018",
+    "title": "CODATA 2018 fundamental physical constants",
+    "url": "https://physics.nist.gov/cuu/Constants/",
+    "usedFor": [
+     "all physical constants (c, h, e, k_B, N_A, G, masses, Rydberg constant \u2026)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "magnetic-field-of-a-current#2",
+    "field": "foundational.body",
+    "text": "A magnetic field is the region where magnets and moving charges feel a magnetic force.",
+    "w6": {
+     "v": "DROP",
+     "why": "definition of magnetic field not on page"
+    }
+   },
+   {
+    "sid": "magnetic-field-of-a-current#3",
+    "field": "foundational.body",
+    "text": "Moving electric charge \u2014 a current \u2014 always makes one.",
+    "w6": {
+     "v": "FIX",
+     "why": "moving charge wording not on page"
+    }
+   },
+   {
+    "sid": "magnetic-field-of-a-current#15",
+    "field": "analogy.limits",
+    "text": "Nothing flows around the wire; the field is a property of space that exerts forces on moving charges and magnets.",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   },
+   {
+    "sid": "magnetic-field-of-a-current#26",
+    "field": "equations.variable",
+    "text": "B = magnetic flux density [T]",
+    "w6": {
+     "v": "DROP",
+     "why": "not on page"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "faradays-law-of-induction",
+  "sources": [
+   {
+    "id": "hyperphysics-faraday",
+    "title": "Faraday\u2019s Law",
+    "url": "https://hyperphysics.gsu.edu/hbase/electric/farlaw.html",
+    "usedFor": [
+     "induced emf = \u2212(number of turns) \u00d7 rate of change of magnetic flux; Lenz\u2019s law: the induced current\u2019s field opposes the change"
+    ]
+   },
+   {
+    "id": "faraday-1832",
+    "title": "Experimental Researches in Electricity",
+    "url": "https://archive.org/details/philtrans01461252",
+    "usedFor": [
+     "what Faraday meant by magnetic curves"
+    ]
+   },
+   {
+    "id": "faraday-1852",
+    "title": "Experimental Researches in Electricity \u2014 Twenty-Eighth Series",
+    "url": "https://archive.org/details/philtrans00549808",
+    "usedFor": [
+     "current \u201cdirectly as the amount of curves intersected\u201d (\u00a73115)"
+    ]
+   }
+  ],
+  "sentences": [
+   {
+    "sid": "faradays-law-of-induction#2",
+    "field": "foundational.body",
+    "text": "Move a magnet in and out of a coil of wire and a current flows in the coil \u2014 but only while the magnet is moving.",
+    "w6": {
+     "v": "FIX",
+     "why": "'current only while moving' not stated"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#4",
+    "field": "foundational.body",
+    "text": "Power stations use it: turbines spin magnets past coils (or coils past magnets) to generate electricity.",
+    "w6": {
+     "v": "DROP",
+     "why": "power stations not on page"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#9",
+    "field": "intermediate.body",
+    "text": "That is why it takes effort to turn a generator that is supplying current.",
+    "w6": {
+     "v": "DROP",
+     "why": "generator effort not on page"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#11",
+    "field": "advanced.body",
+    "text": "The minus sign expresses Lenz\u2019s law and energy conservation.",
+    "w6": {
+     "v": "FIX",
+     "why": "'energy conservation' not on page"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#14",
+    "field": "advanced.body",
+    "text": "Applications: transformers (V_s/V_p = N_s/N_p for ideal ones), induction cooktops, eddy-current brakes.",
+    "w6": {
+     "v": "DROP",
+     "why": "applications not on page"
+    }
+   },
+   {
+    "sid": "faradays-law-of-induction#24",
+    "field": "misconceptions.correction",
+    "text": "Only a changing flux induces an EMF.",
+    "w6": {
+     "v": "FIX",
+     "why": "'only' not stated on page"
+    }
+   }
+  ]
+ }
+]

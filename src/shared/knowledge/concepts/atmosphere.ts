@@ -82,7 +82,7 @@ export const CONCEPTS: Concept[] = [
       },
       intermediate: {
         body: [
-          'Air is compressible, so it is densest near the ground: half of the atmosphere’s molecules lie below about 5.6 km. Weather stations at different heights reduce their readings to the value they would have at sea level, so that maps compare weather, not altitude. Lines of equal sea-level pressure (isobars) then reveal highs and lows.',
+          'Air thins with height: half of the atmosphere’s molecules lie below about 5.6 km. Weather stations at different heights reduce their readings to the value they would have at sea level, so that maps compare weather, not altitude. Lines of equal sea-level pressure (isobars) then reveal highs and lows.',
         ],
       },
       advanced: {
@@ -104,7 +104,7 @@ export const CONCEPTS: Concept[] = [
       },
     ],
     misconceptions: [
-      { claim: 'Air pressure only pushes downward.', correction: 'At any point pressure acts equally in all directions; that is why your ears feel it from the side and why a can crushes from all sides when evacuated.' },
+      { claim: 'Air pressure only pushes downward.', correction: 'Air molecules move in all directions, so air pressure is exerted in all directions, even upward.' },
     ],
     prerequisites: [],
     related: ['pressure-gradient-force', 'atmosphere-layers', 'highs-and-lows'],
@@ -363,18 +363,18 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Jet streams are fast “rivers” of wind high up, typically around 9,100 m (30,000 ft), near where airliners cruise. They mostly blow from west to east and snake north and south along the boundary between cold polar air and warmer air. Flights from the West Coast to the East Coast of the U.S. are often quicker than the return trip because the jet stream gives them a tailwind.',
+          'Jet streams are fast “rivers” of wind high up, typically around 9,100 m (30,000 ft). They mostly blow from west to east and snake north and south along the boundary between cold polar air and warmer air. Flights from the West Coast to the East Coast of the U.S. are often quicker than the return trip because the jet stream gives them a tailwind.',
         ],
       },
       intermediate: {
         body: [
-          'Each hemisphere has a polar jet, roughly between 50° and 60° latitude, and a subtropical jet near 30°. Jets are strongest in winter, when the temperature contrast between equator and pole is largest, and they “follow the Sun”, moving poleward in spring and summer and equatorward in autumn. Their west-to-east flow is why weather systems tend to move from west to east across the middle latitudes.',
+          'Each hemisphere has a polar jet, roughly between 50° and 60° latitude, and a subtropical jet near 30°. Jets are strongest in winter, when the boundaries between hot and cold air are most pronounced, and they “follow the Sun”, moving poleward in spring and toward the equator in autumn. Their west-to-east flow is why weather systems tend to move from west to east across the middle latitudes.',
           'Why they are westerly: air moving poleward keeps its eastward momentum while the ground under it moves more slowly, so relative to the ground it races eastward (a Coriolis effect).',
         ],
       },
       advanced: {
         body: [
-          'In geostrophic balance, the wind increases with height where there is a horizontal temperature gradient (thermal wind). Strong gradients at fronts therefore produce strong winds near the tropopause, where the jet core sits. Simplification: the thermal-wind relation is a balance statement; it does not by itself explain the jet’s meanders, which involve Rossby waves.',
+          'In geostrophic balance, the wind increases with height where there is a horizontal temperature gradient (thermal wind). Strong horizontal temperature contrasts therefore produce the strongest upper-level winds, around 30° and 50°–60° latitude. Simplification: the thermal-wind relation is a balance statement; the jet’s actual shape comes from complex interactions of pressure systems, warm and cold air and the seasons.',
         ],
       },
     },
@@ -393,7 +393,7 @@ export const CONCEPTS: Concept[] = [
       },
     ],
     misconceptions: [
-      { claim: 'There is one jet stream that stays in one place.', correction: 'There are polar and subtropical jets in each hemisphere; they meander, break up and shift with the seasons.' },
+      { claim: 'There is one jet stream that stays in one place.', correction: 'There are polar and subtropical jets in each hemisphere; they meander, split at times and shift with the seasons.' },
     ],
     openQuestions: [],
     prerequisites: ['geostrophic-wind', 'global-circulation-cells'],
@@ -836,22 +836,22 @@ export const CONCEPTS: Concept[] = [
     aliases: ['extratropical cyclone', 'depression', 'low-pressure system', 'frontal cyclone', 'nor’easter'],
     discipline: 'atmosphere',
     taxonomy: [...WX, 'cyclones'],
-    summary: 'Mid-latitude cyclones are large low-pressure storms that form on fronts between polar and tropical air and carry much of the weather outside the tropics.',
+    summary: 'Mid-latitude cyclones are low-pressure storms that form on fronts between cold and warm air and drive much of the weather from fall to spring.',
     levels: {
       foundational: {
         body: [
-          'Outside the tropics, much of our rain and wind comes from large swirling storms called mid-latitude cyclones, or simply “lows”. They form where cold air from the poles meets warm air from the tropics. A low brings a warm front and a cold front, and like other weather systems it usually moves from west to east.',
+          'Outside the tropics, much of the weather from fall to spring comes from swirling low-pressure storms called mid-latitude cyclones. They form along a front separating warm air to the south from cold air to the north. A low brings a warm front and a cold front, and like other weather systems it usually moves from west to east.',
         ],
       },
       intermediate: {
         body: [
-          'The classic life cycle: a wave forms on a front, pressure falls at its crest, the circulation tightens into a warm front and a cold front, and finally the cold front catches the warm front to form an occlusion as the storm matures and then decays. These storms need strong temperature contrasts between air masses to grow, and they move with the west-to-east flow aloft.',
+          'The classic life cycle: a wave forms on a front, a warm front and a cold front develop, and finally the faster cold front catches the warm front to form an occlusion as the storm matures and then decays. These storms need strong temperature contrasts between air masses to grow, and they move with the west-to-east flow aloft.',
         ],
         steps: [
-          'A kink develops on a stationary front beneath a favourable jet-stream pattern.',
+          'A kink develops on a stationary front when an upper-level low in the jet stream moves over it.',
           'Pressure falls; cyclonic circulation forms with a warm front and a cold front.',
           'The storm deepens; the cold front advances faster than the warm front.',
-          'Occlusion: the warm air is lifted off the surface; the storm weakens.',
+          'Occlusion: the warm, moist air is removed from the centre of the low; the storm weakens.',
         ],
       },
       advanced: {
@@ -1076,6 +1076,8 @@ export const CONCEPTS: Concept[] = [
       advanced: {
         body: [
           'Earth\'s effective temperature, the temperature it appears when viewed from space, is -20 °C.',
+          'The natural greenhouse effect raises the surface temperature to about 15 °C on average, more than 30 degrees warmer than it would be without an atmosphere.',
+          'Most solar energy is absorbed at the surface, while most heat is radiated back to space by the atmosphere.',
         ],
       },
     },

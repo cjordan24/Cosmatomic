@@ -1,0 +1,38 @@
+[
+ {
+  "sid": "alternating-and-direct-current#14",
+  "v": "FIX",
+  "new": "Sinusoidal AC: V = V_peak · sin(angle), the angle running through 0 to 360 degrees each cycle",
+  "src": "kuphaldt-ac-ch1",
+  "quote": "If we were to graph the trigonometric function of “sine” over a horizontal range of 0 to 360 degrees, we would find the exact same pattern",
+  "why": "Page shows sine shape vs angle; no V(t)=V_peak sin(2πft) formula.",
+  "old": "Sinusoidal AC: V(t) = V_peak · sin(2π f t)",
+  "field": "equations.expr",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "reason": "equation expression"
+ },
+ {
+  "sid": "alternating-and-direct-current#18",
+  "v": "FIX",
+  "new": "rms value of a sine wave: V_rms = 0.707 · V_peak (that is, V_peak / √2)",
+  "src": "kuphaldt-ac-ch1",
+  "quote": "Sinusoidal waveforms have an RMS value of 0.707 (the reciprocal of the square root of 2)",
+  "why": "Page gives 0.707 = 1/sqrt2 for sine waves, as a fraction of peak.",
+  "old": "rms value of a sine wave: V_rms = V_peak / √2",
+  "field": "equations.expr",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "reason": "equation expression"
+ },
+ {
+  "sid": "electric-field#16",
+  "v": "FIX",
+  "new": "Field times displacement: E · d = ΔV",
+  "src": "physics-info-electric-potential",
+  "quote": "Ed = ∆V",
+  "why": "page gives Ed = change in V, with average field",
+  "old": "Uniform field: V = E · d",
+  "field": "equations.expr",
+  "file": "src/shared/knowledge/concepts/physics.ts",
+  "reason": "equation expression"
+ }
+]

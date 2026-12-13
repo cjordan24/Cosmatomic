@@ -424,6 +424,8 @@ export const CONCEPTS: Concept[] = [
       advanced: {
         body: [
           'Locations come from the arrival times of P and S waves at several stations.',
+          'P waves are faster than S waves, so the time gap between them at a seismograph tells how far away the earthquake was, but not in which direction.',
+          'Distances from three seismographs are drawn as circles on a map, and the point where the three circles meet is the epicenter.',
         ],
       },
     },

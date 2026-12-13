@@ -90,14 +90,14 @@ export const CONCEPTS: Concept[] = [
     levels: {
       foundational: {
         body: [
-          'Two simple rules let you work out the currents in any DC circuit. First: at a junction where wires meet, all the current flowing in must flow out — charge is not lost or created. Second: going round any closed loop, the voltage gains (from batteries) equal the voltage drops (across parts).',
+          'Two simple rules let you work out the currents in any DC circuit. First: at a junction where wires meet, all the current flowing in must flow out — charge is not lost or created. Second: going round any closed loop, the voltage changes add up to zero.',
           'Like cars at a road junction: every car that arrives must leave by some road.',
         ],
       },
       intermediate: {
         body: [
           'The junction rule (Kirchhoff’s current law) follows from conservation of charge. The loop rule (Kirchhoff’s voltage law) follows from conservation of energy: a charge that goes round a loop returns to the same potential.',
-          'To analyse a circuit, label an unknown current in each branch with an assumed direction, write one junction equation per independent node and one loop equation per independent loop, and solve the simultaneous equations. A negative answer just means the current flows opposite to the guess.',
+          'To analyse a circuit, assume a direction for each unknown current, write junction and loop equations until you have one for every unknown, and solve the simultaneous equations. A negative answer just means the current flows opposite to the guess.',
         ],
         steps: [
           'Label branch currents and choose directions.',
@@ -136,7 +136,8 @@ export const CONCEPTS: Concept[] = [
     views: [CIRCUITS_VIEW],
     terms: ['circuit-node', 'circuit-loop', 'nodal-analysis'],
     sources: ['kirchhoff-1845', 'mit-6002-l2-kvl-kcl', 'mit-802-ch7-dc-circuits', 'hyperphysics-ohm',
-      'utexas-fitzpatrick-kirchhoff', 'utexas-fitzpatrick-induction', 'utexas-fitzpatrick-circuits'],
+      'utexas-fitzpatrick-kirchhoff', 'utexas-fitzpatrick-induction', 'utexas-fitzpatrick-circuits',
+      'kuphaldt-dc-ch10-network-analysis'],
     crossField: [
       {
         discipline: 'physics',
@@ -319,7 +320,7 @@ export const CONCEPTS: Concept[] = [
       foundational: {
         body: [
           'A capacitor stores electric charge. Connected to a battery through a resistor, it charges quickly at first and then more and more slowly as it nears full.',
-          'The charge already on the capacitor makes it harder to add more, so the charging current keeps falling and drops to zero once the capacitor is full.',
+          'As the capacitor charges its voltage rises toward the source voltage, so the charging current keeps falling and decays to zero once they are equal.',
         ],
       },
       intermediate: {
@@ -330,7 +331,7 @@ export const CONCEPTS: Concept[] = [
       },
       advanced: {
         body: [
-          'A capacitor holds charge q = C·v, and the current is the rate at which that charge changes, i = dq/dt. It stores energy ½C·v², so its voltage carries a memory of what happened before. Kirchhoff’s loop rule for a source V driving R and C in series gives V = R·dq/dt + q/C.',
+          'A capacitor holds charge q = C·v, and the current is the rate at which that charge changes, i = dq/dt. It stores energy in its electric field, and a charged capacitor tends to stay charged, so its voltage carries a memory of what happened before. Kirchhoff’s loop rule for a source V driving R and C in series gives V = R·dq/dt + q/C.',
         ],
       },
     },
@@ -363,7 +364,7 @@ export const CONCEPTS: Concept[] = [
     views: [CIRCUITS_VIEW],
     terms: ['time-constant', 'capacitance-term'],
     sources: ['mit-802-ch7-dc-circuits', 'mit-6002-l12-rc', 'utexas-fitzpatrick-rc-circuit', 'hyperphysics-capacitor-charging',
-      'hyperphysics-capacitor-discharge', 'physics-info-rc-circuits'],
+      'hyperphysics-capacitor-discharge', 'physics-info-rc-circuits', 'kuphaldt-dc-ch13-capacitors', 'fitzpatrick-316-capacitance'],
     crossField: [
       {
         discipline: 'physics',
