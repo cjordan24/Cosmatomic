@@ -1,0 +1,1230 @@
+{
+  "sources": [
+    {
+      "id": "nist-binary-prefixes",
+      "kind": "database",
+      "citation": "National Institute of Standards and Technology. Prefixes for binary multiples. NIST Reference on Constants, Units, and Uncertainty. https://physics.nist.gov/cuu/Units/binary.html",
+      "title": "Prefixes for binary multiples",
+      "authors": "NIST Physical Measurement Laboratory",
+      "year": null,
+      "institution": "National Institute of Standards and Technology",
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "license": "U.S. Government work (NIST) — not subject to copyright in the United States. Note: the page's \"Historical context\" section is adapted from IEEE material (copyright 1997 IEEE) and was NOT excerpted.",
+      "authorBio": null,
+      "usedFor": [
+        "binary vs decimal prefixes",
+        "why a 1 TB drive shows less"
+      ]
+    },
+    {
+      "id": "nist-sp800-88r1",
+      "kind": "report",
+      "citation": "Kissel, R., Regenscheid, A., Scholl, M., & Stine, K. (2014). Guidelines for Media Sanitization (NIST Special Publication 800-88 Rev. 1). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-88r1 (withdrawn September 26, 2025; superseded by SP 800-88 Rev. 2)",
+      "title": "Guidelines for Media Sanitization (SP 800-88 Rev. 1)",
+      "authors": "Richard Kissel; Andrew Regenscheid; Matthew Scholl; Kevin Stine",
+      "year": 2014,
+      "institution": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r1.pdf",
+      "doi": "10.6028/NIST.SP.800-88r1",
+      "license": "U.S. Government work (NIST) — not subject to copyright in the United States",
+      "authorBio": null,
+      "usedFor": [
+        "magnetic vs flash media trends",
+        "superparamagnetic limit",
+        "SSD adoption"
+      ]
+    },
+    {
+      "id": "nist-sp800-88r2",
+      "kind": "report",
+      "citation": "Chandramouli, R., & Hibbard, E. A. (2025). Guidelines for Media Sanitization (NIST Special Publication 800-88 Rev. 2). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-88r2",
+      "title": "Guidelines for Media Sanitization (SP 800-88r2)",
+      "authors": "Ramaswamy Chandramouli; Eric A. Hibbard",
+      "year": 2025,
+      "institution": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf",
+      "doi": "10.6028/NIST.SP.800-88r2",
+      "license": "NIST Special Publication (U.S. Government publication; NIST states its publications are not subject to U.S. copyright). Co-author E. A. Hibbard is affiliated with Samsung Semiconductor, Inc. per the title page.",
+      "authorBio": null,
+      "usedFor": [
+        "flash spare cells and wear levelling",
+        "overwrite passes history"
+      ]
+    },
+    {
+      "id": "us-patent-4531203",
+      "kind": "report",
+      "citation": "Masuoka, F., & Iizuka, H. (1985). Semiconductor memory device and method for manufacturing the same (U.S. Patent No. 4,531,203). Assignee: Tokyo Shibaura Electric Co Ltd. Filed 1981-11-13; priority 1980-12-20; issued 1985-07-23.",
+      "title": "Semiconductor memory device and method for manufacturing the same",
+      "authors": "Fujio Masuoka; Hisakazu Iizuka",
+      "year": 1985,
+      "institution": "Tokyo Shibaura Electric Co Ltd (Toshiba); U.S. Patent and Trademark Office",
+      "url": "https://patents.google.com/patent/US4531203A/en",
+      "license": "U.S. patent text (USPTO publication; patent text is generally not subject to copyright)",
+      "authorBio": null,
+      "usedFor": [
+        "floating gate / erase gate origin of flash memory"
+      ]
+    },
+    {
+      "id": "goda-2021-3d-nand",
+      "kind": "journal-article",
+      "citation": "Goda, A. (2021). Recent Progress on 3D NAND Flash Technologies. Electronics, 10(24), 3156. https://doi.org/10.3390/electronics10243156",
+      "title": "Recent Progress on 3D NAND Flash Technologies",
+      "authors": "Akira Goda",
+      "year": 2021,
+      "institution": "Micron Memory Japan",
+      "url": "https://www.mdpi.com/2079-9292/10/24/3156",
+      "doi": "10.3390/electronics10243156",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "authorBio": null,
+      "usedFor": [
+        "bits per cell TLC/QLC/PLC",
+        "floating gate vs charge-trap",
+        "write bandwidth formula"
+      ]
+    },
+    {
+      "id": "alahmadi-chung-2023-ftl",
+      "kind": "journal-article",
+      "citation": "Alahmadi, A., & Chung, T. S. (2023). Crash Recovery Techniques for Flash Storage Devices Leveraging Flash Translation Layer: A Review. Electronics, 12(6), 1422. https://doi.org/10.3390/electronics12061422",
+      "title": "Crash Recovery Techniques for Flash Storage Devices Leveraging Flash Translation Layer: A Review",
+      "authors": "Abdulhadi Alahmadi; Tae Sun Chung",
+      "year": 2023,
+      "institution": "MDPI Electronics",
+      "url": "https://www.mdpi.com/2079-9292/12/6/1422",
+      "doi": "10.3390/electronics12061422",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "authorBio": null,
+      "usedFor": [
+        "NAND structure",
+        "flash translation layer",
+        "wear-leveling",
+        "page/block timing"
+      ]
+    },
+    {
+      "id": "skrzekut-2023-platters",
+      "kind": "journal-article",
+      "citation": "Skrzekut, T., Wędrychowicz, M., & Piotrowicz, A. (2023). Recycling of Hard Disk Drive Platters via Plastic Consolidation. Materials, 16(20), 6745. https://doi.org/10.3390/ma16206745",
+      "title": "Recycling of Hard Disk Drive Platters via Plastic Consolidation",
+      "authors": "Tomasz Skrzekut; Maciej Wędrychowicz; Andrzej Piotrowicz",
+      "year": 2023,
+      "institution": "MDPI Materials",
+      "url": "https://www.mdpi.com/1996-1944/16/20/6745",
+      "doi": "10.3390/ma16206745",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "authorBio": null,
+      "usedFor": [
+        "HDD platters and spindle speed"
+      ]
+    },
+    {
+      "id": "hossain-rahman-2019-hdd-actuators",
+      "kind": "journal-article",
+      "citation": "Hossain, A., & Rahman, M. A. (2019). Comparative Analysis among Single-Stage, Dual-Stage, and Triple-Stage Actuator Systems Applied to a Hard Disk Drive Servo System. Actuators, 8(3), 65. https://doi.org/10.3390/act8030065",
+      "title": "Comparative Analysis among Single-Stage, Dual-Stage, and Triple-Stage Actuator Systems Applied to a Hard Disk Drive Servo System",
+      "authors": "Alamgir Hossain; Md. Arifur Rahman",
+      "year": 2019,
+      "institution": "MDPI Actuators",
+      "url": "https://www.mdpi.com/2076-0825/8/3/65",
+      "doi": "10.3390/act8030065",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "authorBio": null,
+      "usedFor": [
+        "HDD read/write head and actuators"
+      ]
+    },
+    {
+      "id": "zhao-zhang-2023-hamr",
+      "kind": "journal-article",
+      "citation": "Zhao, Y., & Zhang, G. (2023). Thermal Effect of the Back Radiation from Disk to Head after Laser Heating in HAMR. Applied Sciences, 13(17), 9730. https://doi.org/10.3390/app13179730",
+      "title": "Thermal Effect of the Back Radiation from Disk to Head after Laser Heating in HAMR",
+      "authors": "Yu Zhao; Guangyu Zhang",
+      "year": 2023,
+      "institution": "MDPI Applied Sciences",
+      "url": "https://www.mdpi.com/2076-3417/13/17/9730",
+      "doi": "10.3390/app13179730",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "authorBio": null,
+      "usedFor": [
+        "heat-assisted magnetic recording",
+        "head flying height"
+      ]
+    },
+    {
+      "id": "jongjaihan-2022-hamr-jitter",
+      "kind": "journal-article",
+      "citation": "Jongjaihan, C., & Kaewrawang, A. (2022). Micromagnetic Simulation of L10-FePt-Based Transition Jitter of Heat-Assisted Magnetic Recording at Ultrahigh Areal Density. Micromachines, 13(10), 1559. https://doi.org/10.3390/mi13101559",
+      "title": "Micromagnetic Simulation of L10-FePt-Based Transition Jitter of Heat-Assisted Magnetic Recording at Ultrahigh Areal Density",
+      "authors": "Chavakon Jongjaihan; Arkom Kaewrawang",
+      "year": 2022,
+      "institution": "MDPI Micromachines",
+      "url": "https://www.mdpi.com/2072-666X/13/10/1559",
+      "doi": "10.3390/mi13101559",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "authorBio": null,
+      "usedFor": [
+        "areal density, superparamagnetic effect, HAMR"
+      ]
+    },
+    {
+      "id": "nara-machine-readable-media",
+      "kind": "report",
+      "citation": "U.S. National Archives and Records Administration. Machine-Readable Media (Holdings Maintenance). https://www.archives.gov/preservation/holdings-maintenance/machine-readable",
+      "title": "Machine-Readable Media",
+      "authors": "National Archives and Records Administration, Preservation Programs",
+      "year": null,
+      "institution": "U.S. National Archives and Records Administration",
+      "url": "https://www.archives.gov/preservation/holdings-maintenance/machine-readable",
+      "license": "U.S. Government work (NARA) — public domain",
+      "authorBio": null,
+      "usedFor": [
+        "LTO tape",
+        "optical discs",
+        "solid-state media",
+        "magnetic media storage"
+      ]
+    },
+    {
+      "id": "loc-optical-longevity",
+      "kind": "report",
+      "citation": "Library of Congress, Preservation Research and Testing Division. CD-R and DVD-R RW Longevity Research. https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html",
+      "title": "CD-R and DVD-R RW Longevity Research",
+      "authors": "Library of Congress Preservation Directorate",
+      "year": null,
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html",
+      "license": "U.S. Government work (Library of Congress) — public domain",
+      "authorBio": null,
+      "usedFor": [
+        "optical disc structure and longevity (NIST/LoC study)"
+      ]
+    },
+    {
+      "id": "doe-explains-exascale",
+      "kind": "report",
+      "citation": "U.S. Department of Energy, Office of Science. DOE Explains...Exascale Computing (last updated March 11, 2026). https://www.energy.gov/science/doe-explainsexascale-computing",
+      "title": "DOE Explains...Exascale Computing",
+      "authors": "U.S. Department of Energy Office of Science",
+      "year": 2026,
+      "institution": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/science/doe-explainsexascale-computing",
+      "license": "U.S. Government work (DOE) — public domain",
+      "authorBio": null,
+      "usedFor": [
+        "FLOPS",
+        "prefixes giga/tera/exa",
+        "supercomputer history"
+      ]
+    },
+    {
+      "id": "llnl-intro-parallel-computing",
+      "kind": "report",
+      "citation": "Barney, B., & Frederick, D. Introduction to Parallel Computing Tutorial (June 16, 2026 version). Lawrence Livermore National Laboratory. https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial",
+      "title": "Introduction to Parallel Computing Tutorial",
+      "authors": "Blaise Barney; Donald Frederick",
+      "year": 2026,
+      "institution": "Lawrence Livermore National Laboratory (DOE national laboratory)",
+      "url": "https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial",
+      "license": "DOE national laboratory educational web page; no explicit licence stated on page (\"provided for educational purposes only\"). LLNL is operated by Lawrence Livermore National Security, LLC for DOE/NNSA.",
+      "authorBio": null,
+      "usedFor": [
+        "parallel computing",
+        "SIMD/GPU",
+        "Amdahl's law formula and table"
+      ]
+    },
+    {
+      "id": "alshekh-2025-multicore",
+      "kind": "journal-article",
+      "citation": "AlShekh, R. H., Dawwd, S. A., & Qassabbashi, F. N. (2025). Comparative Review of Multicore Architectures: Intel, AMD, and ARM in the Modern Computing Era. Chips, 4(4), 44. https://doi.org/10.3390/chips4040044",
+      "title": "Comparative Review of Multicore Architectures: Intel, AMD, and ARM in the Modern Computing Era",
+      "authors": "Raghad H. AlShekh; Shefa A. Dawwd; Farah N. Qassabbashi",
+      "year": 2025,
+      "institution": "MDPI Chips",
+      "url": "https://www.mdpi.com/2674-0729/4/4/44",
+      "doi": "10.3390/chips4040044",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "authorBio": null,
+      "usedFor": [
+        "pipelining, superscalar, IPC, SMT"
+      ]
+    },
+    {
+      "id": "debenedictis-2017-moore-sandia",
+      "kind": "journal-article",
+      "citation": "DeBenedictis, E. P. (2017). It's Time to Redefine Moore's Law Again. Computer, 50(2), 72–75. https://doi.org/10.1109/MC.2017.34 (Sandia National Laboratories manuscript SAND2017-9005J via OSTI: https://www.osti.gov/servlets/purl/1377816)",
+      "title": "It's Time to Redefine Moore's Law Again",
+      "authors": "Erik P. DeBenedictis",
+      "year": 2017,
+      "institution": "Sandia National Laboratories",
+      "url": "https://www.osti.gov/servlets/purl/1377816",
+      "doi": "10.1109/MC.2017.34",
+      "license": "Sandia author manuscript hosted by OSTI, \"approved for unlimited unclassified release\"; published in IEEE Computer; no open licence stated — used for short numeric quotes only, no excerpt",
+      "authorBio": null,
+      "usedFor": [
+        "Dennard scaling end 2003",
+        "clock rate scaling"
+      ]
+    },
+    {
+      "id": "amdahl-1967",
+      "kind": "journal-article",
+      "citation": "Amdahl, G. M. (1967). Validity of the single processor approach to achieving large scale computing capabilities. In Proceedings of the April 18-20, 1967, Spring Joint Computer Conference (AFIPS '67 Spring), pp. 483–485. https://doi.org/10.1145/1465482.1465560",
+      "title": "Validity of the single processor approach to achieving large scale computing capabilities",
+      "authors": "Gene M. Amdahl",
+      "year": 1967,
+      "institution": "AFIPS Spring Joint Computer Conference",
+      "url": "https://doi.org/10.1145/1465482.1465560",
+      "doi": "10.1145/1465482.1465560",
+      "license": "Citation only (not fetched, no text used)",
+      "authorBio": null,
+      "usedFor": [
+        "Amdahl's law citation"
+      ]
+    },
+    {
+      "id": "moore-1965",
+      "kind": "journal-article",
+      "citation": "Moore, G. E. (1965). Cramming more components onto integrated circuits. Electronics, 38(8), 114–117.",
+      "title": "Cramming more components onto integrated circuits",
+      "authors": "Gordon E. Moore",
+      "year": 1965,
+      "institution": "Electronics magazine",
+      "url": "https://doi.org/10.1109/N-SSC.2006.4785860",
+      "doi": "10.1109/N-SSC.2006.4785860",
+      "license": "Citation only (not fetched, no text used); DOI is the 2006 IEEE SSCS Newsletter reprint",
+      "authorBio": null,
+      "usedFor": [
+        "Moore's law citation"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "prod-binary-prefixes",
+      "title": "Binary prefixes: kibi, mebi, gibi",
+      "pageTitle": "Definitions of the SI units: The binary prefixes",
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "source": "nist-binary-prefixes",
+      "license": "U.S. Government work (NIST) — not subject to copyright in the United States",
+      "citation": "National Institute of Standards and Technology. (n.d.). Definitions of the SI units: The binary prefixes. Retrieved 2026-12-12, from https://physics.nist.gov/cuu/Units/binary.html",
+      "sections": [
+        {
+          "heading": "Prefixes for binary multiples",
+          "paragraphs": [
+            "In December 1998 the International Electrotechnical Commission (IEC), the leading international organization for worldwide standardization in electrotechnology, approved as an IEC International Standard names and symbols for prefixes for binary multiples for use in the fields of data processing and data transmission. The prefixes are as follows:",
+            "It is important to recognize that the new prefixes for binary multiples are not part of the International System of Units (SI), the modern metric system. However, for ease of understanding and recall, they were derived from the SI prefixes for positive powers of ten. As can be seen from the above table, the name of each new prefix is derived from the name of the corresponding SI prefix by retaining the first two letters of the name of the SI prefix and adding the letters \"bi,\" which recalls the word \"binary.\" Similarly, the symbol of each new prefix is derived from the symbol of the corresponding SI prefix by adding the letter \"i,\" which again recalls the word \"binary.\" […]"
+          ]
+        }
+      ],
+      "omittedSentences": 1,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-storage-media-trends",
+      "title": "Magnetic disks, the superparamagnetic limit and SSDs",
+      "pageTitle": "NIST SP 800-88 Rev. 1, Guidelines for Media Sanitization (withdrawn Sept. 26, 2025)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r1.pdf",
+      "source": "nist-sp800-88r1",
+      "license": "U.S. Government work (NIST) — not subject to copyright in the United States",
+      "citation": "Kissel, R., Regenscheid, A., Scholl, M., & Stine, K. (2014). Guidelines for Media Sanitization (NIST SP 800-88 Rev. 1; withdrawn 2025, superseded by Rev. 2). Retrieved 2026-12-12, from https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r1.pdf",
+      "sections": [
+        {
+          "heading": "2.3 Trends in Data Storage Media",
+          "paragraphs": [
+            "Historical efforts to sanitize magnetic media have benefitted from the wide use of a single common type of storage medium implemented relatively similarly across vendors and models. The storage capacity of magnetic media has increased at a relatively constant rate and vendors have modified the technology as necessary to achieve higher capacities. As the technology approaches the superparamagnetic limit, or the limit at which magnetic state can be changed with existing media and recording approaches, additional new approaches and technologies will be necessary in order for storage vendors to produce higher capacity devices.",
+            "Alternative technologies such as flash memory-based storage devices, or Solid State Drives (SSDs), have also become prevalent due to falling costs, higher performance, and shock resistance. SSDs have already begun changing the norm in storage technology, and—at least from a sanitization perspective—the change is revolutionary (as opposed to evolutionary). Degaussing, a fundamental way to sanitize magnetic media, no longer applies in most cases for flash memory-based devices. Evolutionary changes in magnetic media will also have potential impacts on sanitization. New storage technologies, and even variations of magnetic storage, that are dramatically different from legacy magnetic media will clearly require sanitization research and require a reinvestigation of sanitization procedures to ensure efficacy.",
+            "Both revolutionary and evolutionary changes make sanitization decisions more difficult, as the storage device may not clearly indicate what type of media is used for data storage. The burden falls on the user to accurately determine the media type and apply the associated sanitization procedure."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-flash-wear-levelling-sanitization",
+      "title": "Why you cannot simply overwrite an SSD",
+      "pageTitle": "NIST SP 800-88r2, Guidelines for Media Sanitization",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf",
+      "source": "nist-sp800-88r2",
+      "license": "NIST Special Publication (U.S. Government publication; NIST states its publications are not subject to U.S. copyright). Co-author E. A. Hibbard is affiliated with Samsung Semiconductor, Inc. per the title page.",
+      "citation": "Chandramouli, R., & Hibbard, E. A. (2025). Guidelines for Media Sanitization (NIST SP 800-88r2). Retrieved 2026-12-12, from https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf",
+      "sections": [
+        {
+          "heading": "3.1.1. Clear Sanitization Method",
+          "paragraphs": [
+            "Overwriting cannot be used on a non-rewriteable ISM or one that is damaged to the point of being inoperable and, therefore, cannot address all areas of the ISM where sensitive data may be retained. The ISM’s type and size may also influence whether overwriting is a suitable sanitization method. For example, flash memory-based storage devices that contain spare cells and perform wear levelling make it infeasible for a user to sanitize all previous data using this approach because the device cannot support directly addressing all areas in which sensitive data has been stored using the native read and write interface.",
+            "Users who have become accustomed to relying on overwrite techniques on magnetic ISM and who have continued to apply these techniques as ISM types evolved (e.g., to flash memory-based devices) can be exposing their data to increased risk of unintentional disclosure. Although the host interface can be the same or very similar across ISM with varying underlying ISM types, sanitization techniques must be carefully matched to the ISM."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-hdd-platters",
+      "title": "Hard disk platters",
+      "pageTitle": "Recycling of Hard Disk Drive Platters via Plastic Consolidation",
+      "url": "https://www.mdpi.com/1996-1944/16/20/6745",
+      "source": "skrzekut-2023-platters",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "citation": "Skrzekut, T., Wędrychowicz, M., & Piotrowicz, A. (2023). Recycling of Hard Disk Drive Platters via Plastic Consolidation. Materials, 16(20), 6745. Retrieved 2026-12-12, from https://www.mdpi.com/1996-1944/16/20/6745",
+      "sections": [
+        {
+          "heading": "1. Introduction",
+          "paragraphs": [
+            "A hard disk drive (HDD) is the main and most popular storage medium for data and information in a computer, especially in laptops and any portable-type computers. The most important characteristics of the HDD are to store huge amounts of information (bytes, up to 22 TB and more [1]), it retains the saved data when the power supply is turned off, and it is able to read and write data countless times in a short period. The HDD is an extremely precise, durable, and advanced device [2].",
+            "The platter is one of the most important parts of HDD, because information is physically stored on it. It must be made of a lightweight yet rigid material (as opposed to the flexible materials used to make floppy disks), so aluminum alloys are the most suitable materials, although glass and glass composites have become popular in recent years [3]. The platter is covered with a magnetic layer on which magnetic impulses are recorded, which, thanks to the head, are read as single bits. The head and the surface of the platter are separated by a microscopic space, and the platter spins at a speed of between 5000 rpm and 7200 rpm [1]. These parameters mean that the surface of the platter must be perfectly flat and smooth, otherwise the surface of the platter or the head could be damaged, resulting in the loss of stored information. The method of applying the magnetic layer to the disk material is also important, as it translates into uniformity and surface roughness [4]."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-hdd-read-write-head",
+      "title": "The hard drive read/write head and its actuators",
+      "pageTitle": "Comparative Analysis among Single-Stage, Dual-Stage, and Triple-Stage Actuator Systems Applied to a Hard Disk Drive Servo System",
+      "url": "https://www.mdpi.com/2076-0825/8/3/65",
+      "source": "hossain-rahman-2019-hdd-actuators",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "citation": "Hossain, A., & Rahman, M. A. (2019). Comparative Analysis among Single-Stage, Dual-Stage, and Triple-Stage Actuator Systems Applied to a Hard Disk Drive Servo System. Actuators, 8(3), 65. Retrieved 2026-12-12, from https://www.mdpi.com/2076-0825/8/3/65",
+      "sections": [
+        {
+          "heading": "1. Introduction",
+          "paragraphs": [
+            "High precision is an essential part of every positioning control system. To achieve this goal, different actuator stages can be applied to enhance the performances. A hard disk drive (HDD) is a magnetic storage device used to record and retrieve digital information. It is the most important medium for data storage in computers and in data processing systems, where a high-precision control system is a must. Currently, the storage capacity of the HDD servo system has been increased tremendously, being almost eight times more than the previous capacity [1], and it will increase in the near future. Presently, dual-stage actuator systems of HDDs available on the market have a maximum capacity of 10 TB. Many scientists and researchers have already started to propose a modern HDD using a triple-stage actuation system. The main controlling part of an HDD is the magnetic read/write (R/W) head that is used to maintain a fixed position during read and write operations on the HDDs. The R/W head consists of a slider which is attached to the suspension [2]. In a single-stage HDD, only a voice coil motor (VCM) actuator is used for positioning, whereas in a dual-stage system, a VCM actuator is used as the primary stage and a piezoelectric micro-actuator usually made from lead zirconate titanate (PZT) is used as the secondary stage. At this time, a dual-stage actuation (DSA)-based HDD servo system is available on the market. This system performs competently to achieve superior track densities. As a result, the HDD’s data capacity becomes greater by growing the servo bandwidth [3]. […]",
+            "In a triple-stage system, the R/W head is controlled by three stages with the help of three actuators installed in different positions of the suspension—a VCM actuator used as the primary stage, a PZT micro-actuator used as the secondary stage, and a thermal positioning controller (TPC) actuator used as the tertiary stage [20,21,22,23,24,25,26]. The TPC actuator composed of heaters in a head slider was designed to develop an actuator with a positioning accuracy of less than 5 nm. To increase the track density, bandwidth, and speed of the future generation HDD, a high-precision servo system is needed where a triple-stage system can be introduced instead of a dual-stage one. […]"
+          ]
+        }
+      ],
+      "omittedSentences": 12,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-hamr",
+      "title": "Heat-assisted magnetic recording (HAMR)",
+      "pageTitle": "Thermal Effect of the Back Radiation from Disk to Head after Laser Heating in HAMR",
+      "url": "https://www.mdpi.com/2076-3417/13/17/9730",
+      "source": "zhao-zhang-2023-hamr",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "citation": "Zhao, Y., & Zhang, G. (2023). Thermal Effect of the Back Radiation from Disk to Head after Laser Heating in HAMR. Applied Sciences, 13(17), 9730. Retrieved 2026-12-12, from https://www.mdpi.com/2076-3417/13/17/9730",
+      "sections": [
+        {
+          "heading": "1. Introduction",
+          "paragraphs": [
+            "One of the effective methods to increase the storage density in a magnetic recording is to decrease the size of the magnetic particle. When the magnetic particle gets smaller, the coercivity of which gets higher and causes difficulty when writing data [1]. Heat-assisted magnetic recording (HAMR) is a new technique in which the magnetic recording media is heated by a focused laser to reduce the coercivity; hence, a high storage density can be achieved. It has great potential to increase the areal density in HAMR. The main challenge of HAMR is how to quantify the nanoscale near-field heat transfer and increase the reliability of the head/disk interface due to the back heating of the disk [2,3].",
+            "As we know, the disk, more specifically the magnetic recording layer, is heated by the focused laser to above the Curie temperature during the writing process. When the writing process is over, the disk is at a high temperature; meanwhile, the magnetic head and the air gap between the head and disk, i.e., the air bearing, are at a lower temperature. Thermal energy will transfer back from the disk to the magnetic head and the air bearing by conduction, convection, and radiation, though mainly by radiation. After absorbing the thermal energy from the hot disk, the slider can generate thermal deformation, which can change the flying height as well as the flying stability of the slider. Hence, it is very important to investigate the back heating of the HAMR disk."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-areal-density-superparamagnetic",
+      "title": "Areal density and the superparamagnetic effect",
+      "pageTitle": "Micromagnetic Simulation of L10-FePt-Based Transition Jitter of Heat-Assisted Magnetic Recording at Ultrahigh Areal Density",
+      "url": "https://www.mdpi.com/2072-666X/13/10/1559",
+      "source": "jongjaihan-2022-hamr-jitter",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "citation": "Jongjaihan, C., & Kaewrawang, A. (2022). Micromagnetic Simulation of L10-FePt-Based Transition Jitter of Heat-Assisted Magnetic Recording at Ultrahigh Areal Density. Micromachines, 13(10), 1559. Retrieved 2026-12-12, from https://www.mdpi.com/2072-666X/13/10/1559",
+      "sections": [
+        {
+          "heading": "1. Introduction",
+          "paragraphs": [
+            "The trend of the areal density (AD) in magnetic recording technology increases every year [1]. It can increase with increased bit density, increased track density, and reduced grain size [2,3]. However, the effects of reducing grain size decrease the thermal stability, which causes superparamagnetic effects. The thermal stability can increase by increasing the magnetocrystalline anisotropy constant, Ku. Magnetic materials are modified to accommodate increasing the areal density for the magnetic recording technology. The L10-FePt medium is currently selected as a candidate because of the suitability of the magnetic properties [4,5,6,7,8]. The high Ku, the high saturation magnetization, Ms, and the low curie temperature, Tc, are the magnetic properties of L10-FePt that have been optimized for the new technology of hard disks, such as MAMR [9] and HAMR [4,10,11,12,13,14,15]."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-flash-floating-gate-patent",
+      "title": "Masuoka's floating-gate flash memory patent",
+      "pageTitle": "US4531203A - Semiconductor memory device and method for manufacturing the same",
+      "url": "https://patents.google.com/patent/US4531203A/en",
+      "source": "us-patent-4531203",
+      "license": "U.S. patent text (USPTO publication; patent text is generally not subject to copyright)",
+      "citation": "Masuoka, F., & Iizuka, H. (1985). Semiconductor memory device and method for manufacturing the same (U.S. Patent No. 4,531,203). Retrieved 2026-12-12, from https://patents.google.com/patent/US4531203A/en",
+      "sections": [
+        {
+          "heading": "Abstract",
+          "paragraphs": [
+            "An erase gate is formed for erasing data from a floating gate in a semiconductor memory device having the floating gate and a control gate. Furthermore, in order to achieve electrical insulation between the erase gate and the control gate, an insulating film formed between the erase gate and the control gate is made thicker than an insulating film formed between the floating gate and the erase gate."
+          ]
+        },
+        {
+          "heading": "Description",
+          "paragraphs": [
+            "The present invention relates to a semiconductor memory device suitable for an electrically erasable and electrically programmable read-only memory.",
+            "Writing and erasing of data after manufacture is possible with an erasable and electrically programmable read-only memory (EP-ROM). The EP-ROMs are roughly classified into the ultraviolet ray erasable type and into the electrically erasable type. A high packaging density may be accomplished with an EP-ROM of the ultraviolet ray erasable type, since one transistor may comprise one memory cell. The ultravoilet ray erasable type EP-ROMs of 32 kbit and 64 kbit have been developed so far. However, the EP-ROMs of the ultraviolet ray erasable type are defective in that manufacturing cost becomes high since a package is required which transmits the ultravoilet rays. On the other hand, a satisfactory packaging density may not be accomplished with the electrically erasable and programmable read-only memory (E2 P-ROM) since at least two transistors constitute one memory cell. E2 P-ROMs of 16 kbit have so far been developed. However, the E2 P-ROMs of the electrically erasable type are advantageous in that manufacturing costs may be reduced by using a less expensive plastic material for the package."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-3d-nand-bits-per-cell",
+      "title": "3D NAND, floating gates, charge traps and bits per cell",
+      "pageTitle": "Recent Progress on 3D NAND Flash Technologies",
+      "url": "https://www.mdpi.com/2079-9292/10/24/3156",
+      "source": "goda-2021-3d-nand",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "citation": "Goda, A. (2021). Recent Progress on 3D NAND Flash Technologies. Electronics, 10(24), 3156. Retrieved 2026-12-12, from https://www.mdpi.com/2079-9292/10/24/3156",
+      "sections": [
+        {
+          "heading": "Abstract",
+          "paragraphs": [
+            "Since 3D NAND was introduced to the industry with 24 layers, the areal density has been successfully increased more than ten times, and has exceeded 10 Gb/mm2 with 176 layers. The physical scaling of XYZ dimensions including layer stacking and footprint scaling enabled the density scaling. Logical scaling has been successfully realized, too. TLC (triple-level cell, 3 bits per cell) is now the mainstream in 3D NAND, while QLC (quad-level cell, 4 bits per cell) is increasing the presence. Several attempts and partial demonstrations were made for PLC (penta-level cell, 5 bits per cell). CMOS under array (CuA) enabled the die size reduction and performance improvements. Program and erase schemes to address the technology challenges such as short-term data retention of the charge-trap cell and the large block size are being investigated."
+          ]
+        },
+        {
+          "heading": "3.1. Architectures of FG NAND and RG NAND",
+          "paragraphs": [
+            "In FG NAND, the FG storages are separated between cells because the FG is made of the conductive polysilicon material. The advanced cell integration scheme is adopted to realize the FG separation [33]. In this scheme, the cells are formed outside the pillar holes. Therefore, the diameter of the pillar etching needs to be aligned with the final channel diameter of the NAND string.",
+            "In RG NAND, charge-trap cells with a silicon-nitride (SiN) storage layer are employed [2]. Because the SiN storage is a dielectric material which can trap charges, the storage layer can be shared and continuous among the cells. The SiN storage film and other films composing the charge-trap cells are formed after the dry etching of the pillar holes. Therefore, the diameter of the pillar holes for etching can be larger than that of the final channel diameter by the thicknesses of the cell dielectrics. This is advantageous for the pillar etching, especially for the very tall pillar when many cells are stacked vertically. The word line is formed by tungsten metal by replacing the SiN films stacked originally [36]. Therefore, the technology is called replacement gate NAND. RG NAND is the combination of the replacement gate technology and the charge-trap cell technology."
+          ]
+        },
+        {
+          "heading": "5. 3D NAND Array Logical Scaling by Cell Device Engineering",
+          "paragraphs": [
+            "In addition to the physical cell density scaling, the logical density scaling (i.e., more bits per cell scaling) has been actively pursued in 3D NAND.",
+            "[…] 3D NAND started as MLC technology and rapidly transitioned to TLC, owing to the excellent cell characteristics and reliability. Recently, QLC technology has been introduced to mass production and the presence of the QLC technology has also been increasing in the publications. Currently, TLC is the mainstream for high-performance and high-endurance usages. QLC is becoming mainstream for the high-density and low-cost usages."
+          ]
+        }
+      ],
+      "omittedSentences": 1,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-ssd-ftl-wear-leveling",
+      "title": "NAND flash, SSDs and wear-leveling",
+      "pageTitle": "Crash Recovery Techniques for Flash Storage Devices Leveraging Flash Translation Layer: A Review",
+      "url": "https://www.mdpi.com/2079-9292/12/6/1422",
+      "source": "alahmadi-chung-2023-ftl",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "citation": "Alahmadi, A., & Chung, T. S. (2023). Crash Recovery Techniques for Flash Storage Devices Leveraging Flash Translation Layer: A Review. Electronics, 12(6), 1422. Retrieved 2026-12-12, from https://www.mdpi.com/2079-9292/12/6/1422",
+      "sections": [
+        {
+          "heading": "2.1. NAND Flash Memory",
+          "paragraphs": [
+            "The NAND flash is a category of nonvolatile memory technology that is commonly used in electronic devices. It is named after the NAND gate, which is a type of electronic gate that performs a NOT–AND operation. The NAND flash stores data using an array of floating-gate transistors. It has several advantages over traditional hard disk drives (HDDs). It is more durable because it has no moving parts, which makes it resistant to physical shock and vibration. It is also faster because data can be accessed directly from the memory, rather than having to be retrieved from a spinning disk. In addition, it is generally smaller and lighter than HDDs, which makes it more portable. Moreover, NAND is used in a wide range of electronic devices, including USB flash drives, mobile phones, solid-state drives (SSDs), and memory cards. It is also used in some external hard drives and in some computer systems as a replacement for traditional HDDs."
+          ]
+        },
+        {
+          "heading": "2.5. Flash Translation Layer",
+          "paragraphs": [
+            "A FTL is a software layer which is employed to oversee the storage and retrieval of data in a flash storage device, such as an SSD or a flash-based USB drive. In a flash-based device, data is stored on flash memory chips, which are nonvolatile, and can maintain data even when the power for the corresponding device is off. However, flash memory has some limitations, which make it more complex to manage compared to traditional magnetic storage media, such as hard drives. As an example, cells of the flash memory can only be written up to a controlled quantity of times before they wear out, and they can become slower as they fill up with data.",
+            "The FTL is responsible for managing these limitations and ensuring that the flash-based storage device performs optimally. It performs tasks such as wear-leveling, which spreads the writes evenly across the flash memory chips to extend their lifespan, and garbage collection, which reclaims space that has been freed-up by deleting files. The FTL also manages the mapping for logical block addresses (LBAs), used by the operating system to the physical locations [22,23,24] on the memory chips of flash, where the data is stored. The FTL is a valuable component of a flash-based storage device and plays a decisive role in maintaining its performance and reliability. It is typically implemented in firmware and is transparent to the operating system and the user. […]",
+            "Wear-leveling: the FTL assists to broaden the life for a SSD by distributing writes evenly across the entire device, a technique known as wear-leveling. This helps to prevent any single location on the device from being worn out due to excessive writing."
+          ]
+        },
+        {
+          "heading": "2.6. Flash Memory Operations Characteristics",
+          "paragraphs": [
+            "The read/write actions in flash are asymmetric in terms of processing speed. Since they are carried out at a coarser roughness for block, erase procedures are thought to be significantly slower compared to read, as well as write functions [25]. The access period for reads and writes is also asymmetrical. Additionally, the write delay that occurs during erase is typically greater from read latency (via a 4–5 factor). The writing process takes a longer time than reading as it takes longer to remove electrons from a flash cell, which is the main rationale for this. […]"
+          ]
+        }
+      ],
+      "omittedSentences": 12,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-archive-media-nara",
+      "title": "Tape, optical discs and solid-state media in the archive",
+      "pageTitle": "Machine-Readable Media | National Archives",
+      "url": "https://www.archives.gov/preservation/holdings-maintenance/machine-readable",
+      "source": "nara-machine-readable-media",
+      "license": "U.S. Government work (NARA) — public domain",
+      "citation": "U.S. National Archives and Records Administration. (n.d.). Machine-Readable Media. Retrieved 2026-12-12, from https://www.archives.gov/preservation/holdings-maintenance/machine-readable",
+      "sections": [
+        {
+          "heading": "Magnetic Media: Storage",
+          "paragraphs": [
+            "Magnetic storage media such as floppy disks (flexible and cartridge) and spinning disk hard drives have been widely used for storing data. Due to varied life expectancies and availability of equipment to read back the media, it is recommended to copy content into a current storage environment as soon as possible.",
+            "Magnetic data tapes such as Linear Tape-Open (LTO), 9-track, Digital Linear Tape (DLT), and 3480 tape are magnetic tapes that store digital information. Magnetic data tapes are now commonly housed in cartridges or cassettes, but used to be on open reels. Data tapes are frequently used for system backups and long-term storage due to their low cost and high storage density; however, like other magnetic formats they must be routinely migrated.",
+            "NARA randomly samples magnetic data tapes annually to check for readability."
+          ]
+        },
+        {
+          "heading": "Solid-State Media",
+          "paragraphs": [
+            "Solid-state media such as solid-state drives, USB flash drives, and digital camera memory cards are entirely solid with no moving parts. Life expectancies can vary based on the amount of use, and may last only a few years. It is recommended to copy content into a current storage environment as soon as possible."
+          ]
+        },
+        {
+          "heading": "Optical Discs",
+          "paragraphs": [
+            "Many types of optical discs, such as LaserDiscs, compact discs (CDs), digital video discs (DVDs), and Blu-Ray discs, are unstable and present long-term preservation challenges. Holdings maintenance includes proper storage, but should also assess the need to reformat content.",
+            "Dust, grit, fingerprints, other deposits, and scratches on the data surface can interfere with the laser reading the disc."
+          ]
+        },
+        {
+          "heading": "Longevity and Reformatting of Audio and Video Tapes",
+          "paragraphs": [
+            "Because it is difficult to determine the exact formulation of any particular tape, it is recommended that any audio or video magnetic tape be reformatted to preserve its informational content.",
+            "NARA recommends reformatting video tape older than five years, and audio tape older than 15 years. Deteriorating tapes with important content should be prioritized for reformatting.",
+            "Store magnetic tape in humidity conditions between 30 and 40% relative humidity (RH) to limit moisture that causes binder hydrolysis, or degradation of the binder, which is a significant factor determining the longevity of a tape.",
+            "Store magnetic tape in cooler temperatures between 50-65°F to slow deterioration of the magnetic pigments that record the information."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-optical-disc-longevity",
+      "title": "How long do recordable CDs and DVDs last?",
+      "pageTitle": "CD-R and DVD-R RW Longevity Research - Research Projects - Preservation Science (Preservation, Library of Congress)",
+      "url": "https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html",
+      "source": "loc-optical-longevity",
+      "license": "U.S. Government work (Library of Congress) — public domain",
+      "citation": "Library of Congress. (n.d.). CD-R and DVD-R RW Longevity Research. Retrieved 2026-12-12, from https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html",
+      "sections": [
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "Recordable optical discs can be convenient media for access and temporary storage. Recordable disc formats include CD-R, CD-RW, DVD-R, DVD-RW, DVD+R, and DVD+RW. Unfortunately, these media are machine-dependent, and continued access to the digital content is contingent on the availability of compatible hardware and software. Additionally, these media are subject to deterioration just like any other material.",
+            "Optical discs are composed of layers, based on the original CD-ROM construction, which consists of a polycarbonate substrate that has been stamped with data from a master, a metal reflective layer, and a protective top coating. Recordable formats, \"R\" media, are a type of Write Once, Read Many (WORM) technology. These media use a photosensitive organic dye as the data layer rather than stamping of the polycarbonate. Rewritable formats, \"RW\" media, use a phase-changing metal-alloy film sandwiched between two dielectric layers as the data layer. The chemical composition of these layers varies depending on when and where the disc was manufactured. Aging, storage environment, and handling can adversely affect disc materials, which can lead to loss of data. Research has shown that recordable media tend to degrade faster than ROM media"
+          ]
+        },
+        {
+          "heading": "Project Description",
+          "paragraphs": [
+            "In 2004, as a complement to the Library's research studies on the longevity of CD-ROM discs, the Preservation Directorate initiated a joint project between the Library of Congress and The Information Access Division of the National Institute of Standards and Technology (NIST) to perform a detailed investigation of the longevity of recordable Compact Disc (CD) and Digital Versatile Disc (DVD) media. This project used accelerated aging techniques and statistical analysis to estimate the life expectancy (LE) of currently available recordable DVD and CD media. The researchers at NIST based the study on the ISO 18927 test method for CD-R discs, making modifications to the stress conditions and the exposure intervals to accommodate shorter-lived media. Only the effects of temperature and relative humidity on the media were considered. The testing did not attempt to model degradation due to exposure to light, corrosive gases, contaminants, or mishandling, nor did it account for variations in the playback subsystem."
+          ]
+        },
+        {
+          "heading": "Outcomes/Findings",
+          "paragraphs": [
+            "The accelerated aging study conducted by NIST revealed significant variations in the predicted longevity for the different DVD products tested, although most life expectancies were greater than 30 years. All of the CD media tested had life expectancies greater than 30 years. The standardized life expectancy estimated using this model is defined for discs maintained at 25ºC and 50% RH, but can be applied to give an estimate of the life expectancy at any moderate storage conditions. Discs exposed to more severe conditions of temperature and humidity would be expected to experience a shorter life.",
+            "A greater percentage of CD products were predicted to achieve a long life expectancy relative to the DVD products. The reasons for these differences in longevity are related to the different size of the bit markings between the two media, the stability of the dyes used, and the maturity of the technology for CD media compared to DVD at the start of the study.",
+            "Different optical media products react to various exposure conditions in very different ways, depending on the stability of the materials used in the recording and substrate layers, and the relative sensitivity of the recording layer to the effects of heat, humidity, and light. Other factors that affect longevity are the quality of the manufacturing process; the amount and type of markings or labels attached; the compatibility of the media with the recording device and the quality of the initial recording; the age of the media at the time of recording; the storage conditions and the handling of the media during use. The relative effects of these multiple factors make predictions of the actual lifetime, or even average life expectancy, of these products difficult. This type of artificial aging testing only represents a broad estimate of the actual longevity of the media."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "storage"
+    },
+    {
+      "id": "prod-flops-exascale",
+      "title": "FLOPS: measuring computer speed",
+      "pageTitle": "DOE Explains...Exascale Computing | Department of Energy",
+      "url": "https://www.energy.gov/science/doe-explainsexascale-computing",
+      "source": "doe-explains-exascale",
+      "license": "U.S. Government work (DOE) — public domain",
+      "citation": "U.S. Department of Energy, Office of Science. (2026). DOE Explains...Exascale Computing. Retrieved 2026-12-12, from https://www.energy.gov/science/doe-explainsexascale-computing",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Exascale computing is the next milestone in the development of supercomputers. Able to process information much faster than today’s most powerful supercomputers, exascale computers will give scientists a new tool for addressing some of the biggest challenges facing our world, from climate change to understanding cancer to designing new kinds of materials.",
+            "How does exascale computing compare to other computers? One way scientists measure computer performance is in floating point operations per second (FLOPS). These involve simple arithmetic like addition and multiplication problems. In general, a person can solve addition problems with pen and paper at a speed of 1 FLOP. That means it takes us one second to do one simple addition problem. Computers are much faster than people. Their performance in FLOPS has so many zeros researchers instead use prefixes. For example, the “giga” prefix means a number with nine zeros. A modern personal computer processor can operate in the gigaflop range, at about 150,000,000,000 FLOPS, or 150 gigaFLOPS. “Tera” means 12 zeros. Computers hit the terascale milestone in 1996 with the Department of Energy’s (DOE) Intel ASCI Red supercomputer. ASCI Red’s peak performance was 1,340,000,000,000 FLOPS, or 1.34 teraFLOPS.",
+            "Exascale computing is unimaginably faster than that. “Exa” means 18 zeros. That means an exascale computer can perform more than 1,000,000,000,000,000,000 FLOPS, or 1 exaFLOP. That is more than one million times faster than ASCI Red’s peak performance in 1996.",
+            "Building a computer this powerful isn’t easy. When scientists started thinking seriously about exascale computers, they predicted these computers might need as much energy as up to 50 homes would use. That figure has been slashed, thanks to ongoing research with computer vendors. Scientists also need ways to ensure exascale computers are reliable, despite the huge number of components they contain. In addition, they must find ways to move data between processors and storage fast enough to prevent slowdowns."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "compute"
+    },
+    {
+      "id": "prod-parallel-computing-amdahl",
+      "title": "Parallel computing, GPUs and Amdahl's law",
+      "pageTitle": "Introduction to Parallel Computing Tutorial | HPC @ LLNL",
+      "url": "https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial",
+      "source": "llnl-intro-parallel-computing",
+      "license": "DOE national laboratory educational web page; no explicit licence stated on page (\"provided for educational purposes only\"). LLNL is operated by Lawrence Livermore National Security, LLC for DOE/NNSA.",
+      "citation": "Barney, B., & Frederick, D. (2026). Introduction to Parallel Computing Tutorial. Lawrence Livermore National Laboratory. Retrieved 2026-12-12, from https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial",
+      "sections": [
+        {
+          "heading": "Parallel Computing",
+          "paragraphs": [
+            "In the simplest sense, parallel computing is the simultaneous use of multiple compute resources to solve a computational problem:",
+            "A problem is broken into discrete parts that can be solved concurrently",
+            "Each part is further broken down to a series of instructions",
+            "Instructions from each part execute simultaneously on different processors"
+          ]
+        },
+        {
+          "heading": "Single Instruction, Multiple Data (SIMD)",
+          "paragraphs": [
+            "Single Instruction: All processing units execute the same instruction at any given clock cycle",
+            "Multiple Data: Each processing unit can operate on a different data element",
+            "Best suited for specialized problems characterized by a high degree of regularity, such as graphics/image processing.",
+            "Most modern computers have multiple cores with SIMD units and those with graphics processor units (GPUs) are capable of executing SIMD instructions."
+          ]
+        },
+        {
+          "heading": "Amdahl's Law",
+          "paragraphs": [
+            "Amdahl's Law states that potential program speedup is limited by the fraction of code (P) that can be parallelized:",
+            "If none of the code can be parallelized, P = 0 and the speedup = 1 (no speedup).",
+            "If 50% of the code can be parallelized, maximum speedup = 2, meaning the code will run twice as fast.",
+            "\"Famous\" quote: You can spend a lifetime getting 95% of your code to be parallel, and never achieve better than 20x speedup no matter how many processors you throw at it!"
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "compute"
+    },
+    {
+      "id": "prod-cpu-pipelining-superscalar",
+      "title": "Pipelines, superscalar cores and threads",
+      "pageTitle": "Comparative Review of Multicore Architectures: Intel, AMD, and ARM in the Modern Computing Era",
+      "url": "https://www.mdpi.com/2674-0729/4/4/44",
+      "source": "alshekh-2025-multicore",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "citation": "AlShekh, R. H., Dawwd, S. A., & Qassabbashi, F. N. (2025). Comparative Review of Multicore Architectures: Intel, AMD, and ARM in the Modern Computing Era. Chips, 4(4), 44. Retrieved 2026-12-12, from https://www.mdpi.com/2674-0729/4/4/44",
+      "sections": [
+        {
+          "heading": "4.4. Pipelining",
+          "paragraphs": [
+            "Intel processors heavily rely on pipelining, where instructions are broken down into stages and processed concurrently; this increases throughput by overlapping the execution of multiple instructions [31]."
+          ]
+        },
+        {
+          "heading": "4.5. Superscalar Execution",
+          "paragraphs": [
+            "Intel CPUs are superscalar, meaning that they can issue and execute multiple instructions per clock cycle; this is achieved through multiple execution units and sophisticated instruction scheduling logic. In-order instructions are executed in the order they appear in the program, while out-of-order instructions can be executed in a different order if dependencies allow this, thus improving performance [32]."
+          ]
+        },
+        {
+          "heading": "4.9. Simultaneous Multi-Threading",
+          "paragraphs": [
+            "Simultaneous Multi-Threading (SMT) is a technique used in modern processors that allows multiple independent threads to execute simultaneously within a single physical core. SMT improves processor throughput and resource utilization [36]."
+          ]
+        },
+        {
+          "heading": null,
+          "paragraphs": [
+            "Pipelining, virtualization, superscalar architecture, and out-of-order execution are fundamental techniques in modern CPUs that significantly enhance performance and efficiency. Pipelining allows overlapping execution stages—fetching, decoding, executing, and writing back—improving instruction throughput. Intel typically implements advanced pipelining with multiple stages, while AMD optimizes for reduced branch misprediction impacts, and ARM features a simpler structure for low power consumption. Virtualization has the ability to run multiple operating systems on a single physical machine concurrently, with Intel supporting it through technologies like VT-x, AMD through AMD-V, and ARM facilitating efficient multi-tenancy in cloud environments with its ARMv7 and ARMv8 architectures. Multiple instructions can be executed in a single clock cycle in a superscalar architecture, with Intel and AMD utilizing sophisticated out-of-order scheduling and multiple execution units, while ARM balances performance with power efficiency. Out-of-order execution further enhances throughput by enabling CPUs to process instructions based on resource availability rather than original program order, with Intel and AMD employing advanced mechanisms for dynamic scheduling, and ARM adopting this technique in its high-performance designs to efficiently handle complex workloads."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "compute"
+    }
+  ],
+  "facts": [
+    {
+      "id": "kibi-factor",
+      "value": 1024,
+      "unit": "bit per kibibit",
+      "quote": "1 Kibit = 2^10 bit = 1024 bit",
+      "where": "Examples and comparisons with SI prefixes table (exponent shown as superscript on page)",
+      "source": "nist-binary-prefixes"
+    },
+    {
+      "id": "kilobit-factor",
+      "value": 1000,
+      "unit": "bit per kilobit",
+      "quote": "1 kbit = 10^3 bit = 1000 bit",
+      "where": "Examples and comparisons with SI prefixes table",
+      "source": "nist-binary-prefixes"
+    },
+    {
+      "id": "byte-bits",
+      "value": 8,
+      "unit": "bit per byte",
+      "quote": "1 B = 2^3 bit = 8 bit",
+      "where": "Examples and comparisons with SI prefixes table",
+      "source": "nist-binary-prefixes"
+    },
+    {
+      "id": "mebibyte-bytes",
+      "value": 1048576,
+      "unit": "B",
+      "quote": "1 MiB = 2^20 B = 1 048 576 B",
+      "where": "Examples and comparisons with SI prefixes table",
+      "source": "nist-binary-prefixes"
+    },
+    {
+      "id": "megabyte-bytes",
+      "value": 1000000,
+      "unit": "B",
+      "quote": "1 MB = 10^6 B = 1 000 000 B",
+      "where": "Examples and comparisons with SI prefixes table",
+      "source": "nist-binary-prefixes"
+    },
+    {
+      "id": "gibibyte-bytes",
+      "value": 1073741824,
+      "unit": "B",
+      "quote": "1 GiB = 2^30 B = 1 073 741 824 B",
+      "where": "Examples and comparisons with SI prefixes table",
+      "source": "nist-binary-prefixes",
+      "note": "Ratio GiB/GB = 1.073741824; a \"1 TB\" (10^12 B) drive = 10^12/2^40 ≈ 0.909 TiB (derived, not stated on page)."
+    },
+    {
+      "id": "gigabyte-bytes",
+      "value": 1000000000,
+      "unit": "B",
+      "quote": "1 GB = 10^9 B = 1 000 000 000 B",
+      "where": "Examples and comparisons with SI prefixes table",
+      "source": "nist-binary-prefixes"
+    },
+    {
+      "id": "tebi-factor-exponent",
+      "value": 40,
+      "unit": "power of 2 (2^40)",
+      "quote": "2^40 | tebi | Ti | terabinary: (2^10)^4 | tera: (10^3)^4",
+      "where": "Prefixes for binary multiples table, row tebi",
+      "source": "nist-binary-prefixes"
+    },
+    {
+      "id": "iec-binary-prefix-year",
+      "value": 1998,
+      "unit": "year",
+      "quote": "In December 1998 the International Electrotechnical Commission (IEC), the leading international organization for worldwide standardization in electrotechnology, approved as an IEC International Standard names and symbols for prefixes for binary multiples for use in the fields of data processing and data transmission.",
+      "where": "Prefixes for binary multiples, first paragraph",
+      "source": "nist-binary-prefixes"
+    },
+    {
+      "id": "hdd-platter-rpm-min",
+      "value": 5000,
+      "unit": "rpm",
+      "quote": "The head and the surface of the platter are separated by a microscopic space, and the platter spins at a speed of between 5000 rpm and 7200 rpm [1].",
+      "where": "1. Introduction, para 2",
+      "source": "skrzekut-2023-platters",
+      "note": "No allowed source found stating 5400/10,000/15,000 rpm."
+    },
+    {
+      "id": "hdd-platter-rpm-max",
+      "value": 7200,
+      "unit": "rpm",
+      "quote": "The head and the surface of the platter are separated by a microscopic space, and the platter spins at a speed of between 5000 rpm and 7200 rpm [1].",
+      "where": "1. Introduction, para 2",
+      "source": "skrzekut-2023-platters",
+      "note": "Derived (not in source): one revolution at 7200 rpm = 60/7200 s = 8.33 ms; average rotational latency = half a revolution ≈ 4.17 ms."
+    },
+    {
+      "id": "hdd-capacity-22tb",
+      "value": 22,
+      "unit": "TB",
+      "quote": "The most important characteristics of the HDD are to store huge amounts of information (bytes, up to 22 TB and more [1]), it retains the saved data when the power supply is turned off, and it is able to read and write data countless times in a short period.",
+      "where": "1. Introduction, para 1",
+      "source": "skrzekut-2023-platters"
+    },
+    {
+      "id": "hdd-flying-height",
+      "value": 2,
+      "unit": "nm",
+      "quote": "The flying height, i.e., the distance between the head and disk, has been reduced to be around 2 nm, which is much smaller than the characteristic wavelength of the electromagnetic waves.",
+      "where": "1. Introduction, para 4",
+      "source": "zhao-zhang-2023-hamr"
+    },
+    {
+      "id": "hdd-tpc-positioning-accuracy",
+      "value": 5,
+      "unit": "nm",
+      "quote": "The TPC actuator composed of heaters in a head slider was designed to develop an actuator with a positioning accuracy of less than 5 nm.",
+      "where": "1. Introduction, para 2",
+      "source": "hossain-rahman-2019-hdd-actuators"
+    },
+    {
+      "id": "hamr-areal-density-max-sim",
+      "value": 8.9,
+      "unit": "Tb/in2",
+      "quote": "It was found that the lowest transition jitter average was 1.270 nm at an 8 nm track width and a 9 nm bit length, which achieved an ultrahigh areal density of 8.9 Tb/in2.",
+      "where": "Abstract",
+      "source": "jongjaihan-2022-hamr-jitter",
+      "note": "Simulation result, not a shipping product."
+    },
+    {
+      "id": "hamr-grain-size-sim",
+      "value": 5.1,
+      "unit": "nm",
+      "quote": "The average grain size was 5.1 nm, and the standard deviation was 0.08 nm.",
+      "where": "Abstract",
+      "source": "jongjaihan-2022-hamr-jitter",
+      "note": "Simulation parameter."
+    },
+    {
+      "id": "nand-tlc-bits",
+      "value": 3,
+      "unit": "bits per cell",
+      "quote": "TLC (triple-level cell, 3 bits per cell) is now the mainstream in 3D NAND, while QLC (quad-level cell, 4 bits per cell) is increasing the presence.",
+      "where": "Abstract",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "nand-qlc-bits",
+      "value": 4,
+      "unit": "bits per cell",
+      "quote": "TLC (triple-level cell, 3 bits per cell) is now the mainstream in 3D NAND, while QLC (quad-level cell, 4 bits per cell) is increasing the presence.",
+      "where": "Abstract",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "nand-plc-bits",
+      "value": 5,
+      "unit": "bits per cell",
+      "quote": "Several attempts and partial demonstrations were made for PLC (penta-level cell, 5 bits per cell).",
+      "where": "Abstract",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "nand-hlc-bits",
+      "value": 6,
+      "unit": "bits per cell",
+      "quote": "HLC (6 bits per cell) Vth distributions were experimentally shown at a cryogenic temperature of 77 K for charge-trap cells (Figure 15b) [47].",
+      "where": "5. 3D NAND Array Logical Scaling by Cell Device Engineering",
+      "source": "goda-2021-3d-nand",
+      "note": "Laboratory demonstration at 77 K only."
+    },
+    {
+      "id": "nand-qlc-levels",
+      "value": 16,
+      "unit": "threshold-voltage levels",
+      "quote": "As shown in Figure 22a, all 16 levels are programmed in the first pass with relatively wide distribution widths.",
+      "where": "6.2. QLC Program Schemes",
+      "source": "goda-2021-3d-nand",
+      "note": "Levels = 2^(bits per cell); 2^4 = 16."
+    },
+    {
+      "id": "nand-tlc-programmed-states",
+      "value": 7,
+      "unit": "programmed states",
+      "quote": "In TLC RG NAND, all seven programmed states are programmed in a single programming pass.",
+      "where": "6.1. Write Bandwidth for TLC",
+      "source": "goda-2021-3d-nand",
+      "note": "Seven programmed states plus the erased state = 8 = 2^3."
+    },
+    {
+      "id": "nand-layers-176",
+      "value": 176,
+      "unit": "layers",
+      "quote": "Since 3D NAND was introduced to the industry with 24 layers, the areal density has been successfully increased more than ten times, and has exceeded 10 Gb/mm2 with 176 layers.",
+      "where": "Abstract",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "nand-first-3d-layers",
+      "value": 24,
+      "unit": "layers",
+      "quote": "Since 3D NAND was introduced to the industry with 24 layers, the areal density has been successfully increased more than ten times, and has exceeded 10 Gb/mm2 with 176 layers.",
+      "where": "Abstract",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "nand-areal-density",
+      "value": 10,
+      "unit": "Gb/mm2",
+      "quote": "Since 3D NAND was introduced to the industry with 24 layers, the areal density has been successfully increased more than ten times, and has exceeded 10 Gb/mm2 with 176 layers.",
+      "where": "Abstract",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "nand-2d-scaling-limit",
+      "value": 15,
+      "unit": "nm",
+      "quote": "After 2D NAND reached the scaling limit around 15 nm in process node, 3D NAND was proposed as a solution for the continuous NAND scaling [1].",
+      "where": "1. Introduction",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "nand-tlc-tprog",
+      "value": 0.4,
+      "unit": "ms",
+      "quote": "So far, 1.6–2 msec tProg has been reported for QLC and ~0.4 msec tProg has been reported for TLC.",
+      "where": "6.2. QLC Program Schemes",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "nand-qlc-tprog",
+      "value": "1.6–2",
+      "unit": "ms",
+      "quote": "So far, 1.6–2 msec tProg has been reported for QLC and ~0.4 msec tProg has been reported for TLC.",
+      "where": "6.2. QLC Program Schemes",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "nand-write-bandwidth-formula",
+      "value": "Page size × number of planes/tProg",
+      "unit": "formula",
+      "quote": "Write bandwidth is provided by Page size × number of planes/tProg (1)",
+      "where": "6.1. Write Bandwidth for TLC, Equation (1)",
+      "source": "goda-2021-3d-nand"
+    },
+    {
+      "id": "flash-erase-block-time",
+      "value": 1.5,
+      "unit": "ms",
+      "quote": "At the block level, which consists of numerous pages that can meet up to 1.5 ms, an erase operation is carried out.",
+      "where": "1. Introduction, para 3",
+      "source": "alahmadi-chung-2023-ftl"
+    },
+    {
+      "id": "flash-page-read-time",
+      "value": 80,
+      "unit": "µs",
+      "quote": "In contrast, a page is the unit, where read and write operations are carried out, and it may match up to 80 µs and 200 µs incessantly, respectively [10].",
+      "where": "1. Introduction, para 3",
+      "source": "alahmadi-chung-2023-ftl"
+    },
+    {
+      "id": "flash-page-write-time",
+      "value": 200,
+      "unit": "µs",
+      "quote": "In contrast, a page is the unit, where read and write operations are carried out, and it may match up to 80 µs and 200 µs incessantly, respectively [10].",
+      "where": "1. Introduction, para 3",
+      "source": "alahmadi-chung-2023-ftl"
+    },
+    {
+      "id": "flash-write-vs-read-latency-factor",
+      "value": "4–5",
+      "unit": "times",
+      "quote": "Additionally, the write delay that occurs during erase is typically greater from read latency (via a 4–5 factor).",
+      "where": "2.6. Flash Memory Operations Characteristics",
+      "source": "alahmadi-chung-2023-ftl"
+    },
+    {
+      "id": "overwrite-passes-max-historical",
+      "value": 39,
+      "unit": "passes",
+      "quote": "The number of passes ranged from a single pass to as high as 39.",
+      "where": "3.1.1. Clear Sanitization Method",
+      "source": "nist-sp800-88r2"
+    },
+    {
+      "id": "eprom-uv-capacities",
+      "value": "32 and 64",
+      "unit": "kbit",
+      "quote": "The ultravoilet ray erasable type EP-ROMs of 32 kbit and 64 kbit have been developed so far.",
+      "where": "Description, para 2 (spelling \"ultravoilet\" as in source)",
+      "source": "us-patent-4531203"
+    },
+    {
+      "id": "e2prom-capacity-1980",
+      "value": 16,
+      "unit": "kbit",
+      "quote": "E2 P-ROMs of 16 kbit have so far been developed.",
+      "where": "Description, para 2",
+      "source": "us-patent-4531203"
+    },
+    {
+      "id": "masuoka-patent-priority-date",
+      "value": "1980-12-20",
+      "unit": "date",
+      "quote": "Priority date 1980-12-20; filed 1981-11-13; published 1985-07-23",
+      "where": "Google Patents bibliographic data (US4531203A)",
+      "source": "us-patent-4531203"
+    },
+    {
+      "id": "nara-video-reformat-age",
+      "value": 5,
+      "unit": "years",
+      "quote": "NARA recommends reformatting video tape older than five years, and audio tape older than 15 years.",
+      "where": "Longevity and Reformatting of Audio and Video Tapes",
+      "source": "nara-machine-readable-media"
+    },
+    {
+      "id": "nara-audio-reformat-age",
+      "value": 15,
+      "unit": "years",
+      "quote": "NARA recommends reformatting video tape older than five years, and audio tape older than 15 years.",
+      "where": "Longevity and Reformatting of Audio and Video Tapes",
+      "source": "nara-machine-readable-media"
+    },
+    {
+      "id": "nara-tape-rh",
+      "value": "30–40",
+      "unit": "% RH",
+      "quote": "Store magnetic tape in humidity conditions between 30 and 40% relative humidity (RH) to limit moisture that causes binder hydrolysis, or degradation of the binder, which is a significant factor determining the longevity of a tape.",
+      "where": "Longevity and Reformatting of Audio and Video Tapes",
+      "source": "nara-machine-readable-media"
+    },
+    {
+      "id": "nara-tape-temp",
+      "value": "50–65",
+      "unit": "°F",
+      "quote": "Store magnetic tape in cooler temperatures between 50-65°F to slow deterioration of the magnetic pigments that record the information.",
+      "where": "Longevity and Reformatting of Audio and Video Tapes",
+      "source": "nara-machine-readable-media"
+    },
+    {
+      "id": "nara-media-acclimate",
+      "value": 24,
+      "unit": "hours",
+      "quote": "Allow at least 24 hours for media to acclimate to room temperature and relative humidity before use.",
+      "where": "Magnetic Media: Storage",
+      "source": "nara-machine-readable-media"
+    },
+    {
+      "id": "loc-cd-life-expectancy",
+      "value": 30,
+      "unit": "years (greater than)",
+      "quote": "All of the CD media tested had life expectancies greater than 30 years.",
+      "where": "Outcomes/Findings",
+      "source": "loc-optical-longevity",
+      "note": "Standardized life expectancy defined for 25ºC and 50% RH storage."
+    },
+    {
+      "id": "loc-le-test-temp",
+      "value": 25,
+      "unit": "°C",
+      "quote": "The standardized life expectancy estimated using this model is defined for discs maintained at 25ºC and 50% RH, but can be applied to give an estimate of the life expectancy at any moderate storage conditions.",
+      "where": "Outcomes/Findings",
+      "source": "loc-optical-longevity"
+    },
+    {
+      "id": "human-flop-rate",
+      "value": 1,
+      "unit": "FLOPS",
+      "quote": "In general, a person can solve addition problems with pen and paper at a speed of 1 FLOP.",
+      "where": "DOE Explains, para 3",
+      "source": "doe-explains-exascale"
+    },
+    {
+      "id": "pc-gigaflops",
+      "value": 150,
+      "unit": "gigaFLOPS",
+      "quote": "A modern personal computer processor can operate in the gigaflop range, at about 150,000,000,000 FLOPS, or 150 gigaFLOPS.",
+      "where": "DOE Explains, para 3",
+      "source": "doe-explains-exascale"
+    },
+    {
+      "id": "asci-red-teraflops",
+      "value": 1.34,
+      "unit": "teraFLOPS",
+      "quote": "ASCI Red’s peak performance was 1,340,000,000,000 FLOPS, or 1.34 teraFLOPS.",
+      "where": "DOE Explains, para 3",
+      "source": "doe-explains-exascale"
+    },
+    {
+      "id": "exaflop",
+      "value": 1e+18,
+      "unit": "FLOPS",
+      "quote": "That means an exascale computer can perform more than 1,000,000,000,000,000,000 FLOPS, or 1 exaFLOP.",
+      "where": "DOE Explains, para 4",
+      "source": "doe-explains-exascale"
+    },
+    {
+      "id": "colossus-flops",
+      "value": 500000,
+      "unit": "FLOPS",
+      "quote": "Built in Britain during the Second World War, Colossus ran at 500,000 FLOPS.",
+      "where": "Fast Facts",
+      "source": "doe-explains-exascale"
+    },
+    {
+      "id": "cdc6600-megaflops",
+      "value": 3,
+      "unit": "megaFLOPS",
+      "quote": "CDC 6600 in 1964 was the first supercomputer with 3 megaFLOPS.",
+      "where": "Fast Facts",
+      "source": "doe-explains-exascale"
+    },
+    {
+      "id": "cray2-gigaflop",
+      "value": 1,
+      "unit": "gigaFLOP (over)",
+      "quote": "Cray-2 in 1985 was the first supercomputer to reach over 1 gigaFLOP.",
+      "where": "Fast Facts",
+      "source": "doe-explains-exascale"
+    },
+    {
+      "id": "roadrunner-petaflop",
+      "value": 1,
+      "unit": "petaFLOP",
+      "quote": "Roadrunner in 2008 first supercomputer to reach 1 petaFLOP.",
+      "where": "Fast Facts",
+      "source": "doe-explains-exascale"
+    },
+    {
+      "id": "amdahl-formula-basic",
+      "value": "speedup = 1 / (1 - P)",
+      "unit": "formula",
+      "quote": "Amdahl's Law states that potential program speedup is limited by the fraction of code (P) that can be parallelized: speedup = 1 / (1 - P)",
+      "where": "Amdahl's Law section (formula typeset as a fraction on the page)",
+      "source": "llnl-intro-parallel-computing",
+      "note": "Original citation: Amdahl (1967), source id amdahl-1967."
+    },
+    {
+      "id": "amdahl-formula-n",
+      "value": "speedup = 1 / (P/N + S)",
+      "unit": "formula",
+      "quote": "speedup = 1 / (P/N + S) ... where P = parallel fraction, N = number of processors and S = serial fraction.",
+      "where": "Amdahl's Law section (formula typeset as a fraction on the page)",
+      "source": "llnl-intro-parallel-computing"
+    },
+    {
+      "id": "amdahl-p90-n10",
+      "value": 5.26,
+      "unit": "x speedup",
+      "quote": "N = 10: P = .50 → 1.82; P = .90 → 5.26; P = .95 → 6.89; P = .99 → 9.17",
+      "where": "Amdahl's Law speedup table, row N = 10",
+      "source": "llnl-intro-parallel-computing"
+    },
+    {
+      "id": "amdahl-p95-n100000",
+      "value": 19.99,
+      "unit": "x speedup",
+      "quote": "N = 100,000: P = .50 → 1.99; P = .90 → 9.99; P = .95 → 19.99; P = .99 → 99.90",
+      "where": "Amdahl's Law speedup table, row N = 100,000",
+      "source": "llnl-intro-parallel-computing"
+    },
+    {
+      "id": "amdahl-95pct-limit",
+      "value": 20,
+      "unit": "x speedup (max)",
+      "quote": "\"Famous\" quote: You can spend a lifetime getting 95% of your code to be parallel, and never achieve better than 20x speedup no matter how many processors you throw at it!",
+      "where": "Amdahl's Law section",
+      "source": "llnl-intro-parallel-computing"
+    },
+    {
+      "id": "cpu-time-8-processors",
+      "value": 8,
+      "unit": "CPU hours",
+      "quote": "For example, a parallel code that runs in 1 hour on 8 processors actually uses 8 hours of total CPU time.",
+      "where": "Parallel Program Complexity / costs section",
+      "source": "llnl-intro-parallel-computing"
+    },
+    {
+      "id": "zen5-instructions-per-cycle",
+      "value": 8,
+      "unit": "instructions per cycle (up to)",
+      "quote": "AMD’s latest Zen 5 architecture (Figure 2), ... introduces a full front-end redesign with dual instruction fetch/decode paths, improved branch prediction, and support for up to eight instructions per cycle.",
+      "where": "3. (AMD architecture description)",
+      "source": "alshekh-2025-multicore"
+    },
+    {
+      "id": "zen5-ipc-uplift",
+      "value": 16,
+      "unit": "% IPC uplift vs Zen 4",
+      "quote": "Combined with better SMT (Simultaneous Multi-Threading), load/store efficiency, and energy optimizations, Zen 5 delivers about 16% IPC (Instructions Per Cycle) uplift over Zen 4 while enabling broader performance and efficiency gains across workloads [26].",
+      "where": "3. (AMD architecture description)",
+      "source": "alshekh-2025-multicore"
+    },
+    {
+      "id": "dennard-end-year",
+      "value": 2003,
+      "unit": "year",
+      "quote": "However, higher speeds for them were no longer technically feasible after Dennard scaling ended in 2003.",
+      "where": "The changing definition of Moore’s law",
+      "source": "debenedictis-2017-moore-sandia"
+    },
+    {
+      "id": "dennard-clock-rate-scaling",
+      "value": "κ",
+      "unit": "scaling factor of clock rate",
+      "quote": "In the second row, delay time is the inverse of clock rate. Thus, as delay time scales down from 1 to 1/κ, the clock rate would increase by a factor of κ, which is the square root of the transistor count’s κ2 increase.",
+      "where": "Projections versus possibilities, discussion of Table 1",
+      "source": "debenedictis-2017-moore-sandia"
+    },
+    {
+      "id": "moore-law-phrase-1979",
+      "value": 1979,
+      "unit": "year",
+      "quote": "Of course, microprocessors weren’t invented until 19714 and it wasn’t until 1979 that Carver Mead even coined the phrase “Moore’s law.”5",
+      "where": "The changing definition of Moore’s law (superscript reference numbers 4 and 5 run into the text)",
+      "source": "debenedictis-2017-moore-sandia"
+    }
+  ]
+}

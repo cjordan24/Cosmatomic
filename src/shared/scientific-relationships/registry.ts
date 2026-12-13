@@ -509,6 +509,26 @@ registerRelationship({ from: 'instrument:radiation-budget', to: 'instrument:sand
 registerEntity(E('instrument:met-validation', 'Model checks', '#/meteorology/validation', 'Reference checks of the Meteorology models, recomputed in the browser (Phase 26)'));
 registerRelationship({ from: 'instrument:met-validation', to: 'instrument:sandbox', type: 'explains', context: 'Equatorial gravity, sunlight and black-body temperatures checked against NSSDCA', source: 'nssdc-planetfact-notes' });
 
+// ---------------------------------------------------------------- Phase 27: production science (video, film, broadcast)
+registerEntity(E('instrument:production', 'Production science', '#/engineering/production', 'Light → image, wireless & broadcast, video data & internet, storage and computing speed for video, film and broadcast (Phase 27)'));
+for (const [tab, label, note] of [
+  ['light', 'Light → image (sensors and film)', 'Photons to electrons in a sensor pixel, the Bayer mosaic, and colour film'],
+  ['wireless', 'Wireless & broadcast', 'Wireless microphones and video links against AM/FM radio and television in the spectrum, with a link budget'],
+  ['internet', 'Video data & internet speed', 'Uncompressed and coded video rates, connection speed, latency and the TCP window'],
+  ['storage', 'Storage for footage', 'Hard disks, flash cells, binary prefixes and archive media'],
+  ['compute', 'Computing speed', 'Clock, cores, instructions per cycle and Amdahl’s law against video pixel rates'],
+] as const) {
+  registerEntity(E(`instrument:production-${tab}`, label, `#/engineering/production?tab=${tab}`, note));
+}
+registerRelationship({ from: 'instrument:semiconductors', to: 'instrument:production-light', type: 'explains', context: '“the generation of electron-hole pairs” in silicon photodiodes (Gounella et al. 2024)', source: 'gounella-2024-optical-sensors-cmos' });
+registerRelationship({ from: 'wave:em-visible', to: 'instrument:production-light', type: 'drives', context: '“The photons entering the pixel are converted to electrons” (NASA Spinoff 2010)', source: 'nasa-spinoff-2010-image-sensors' });
+registerRelationship({ from: 'wave:em-radio', to: 'instrument:production-wireless', type: 'drives', context: 'AM 535–1705 kHz, FM 88–108 MHz, TV in 6 MHz channels, wireless microphones and unlicensed 2.4/5/6 GHz links (47 CFR)', source: 'ecfr-47-cfr' });
+registerRelationship({ from: 'instrument:modulation-lab', to: 'instrument:production-wireless', type: 'explains', context: '“a frequency deviation of ±75kHz is defined as 100% modulation” (47 CFR §73.310)', source: 'ecfr-47-cfr' });
+registerRelationship({ from: 'instrument:network', to: 'instrument:production-internet', type: 'explains', context: '“Bandwidth-Delay Product (BDP) refers to the product of a data link’s capacity … and its end-to-end delay” (RFC 6349)', source: 'rfc-6349' });
+registerRelationship({ from: 'instrument:production-internet', to: 'instrument:production-storage', type: 'drives', context: 'footage bit rate × duration = bytes to store', source: 'loc-fdd-h264' });
+registerRelationship({ from: 'instrument:architecture', to: 'instrument:production-compute', type: 'explains', context: '“A modern personal computer processor can operate in the gigaflop range” (DOE)', source: 'doe-explains-exascale' });
+registerRelationship({ from: 'instrument:production-compute', to: 'instrument:datacentres', type: 'part-of', context: 'rendering and encoding at scale run in data centres', source: 'lbnl-2025-datacentre' });
+
 export const getEntity = (id: string) => REGISTRY.get(id);
 export const allEntities = () => [...REGISTRY.values()];
 export const relationshipsFrom = (id: string) => RELATIONSHIPS.filter((r) => r.from === id);

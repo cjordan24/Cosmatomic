@@ -1,0 +1,1066 @@
+{
+  "sources": [
+    {
+      "id": "nasa-spinoff-2017-cmos",
+      "kind": "report",
+      "citation": "NASA Spinoff. (2017). CMOS Sensors Enable Phone Cameras, HD Video. NASA Technology Transfer Program, Spinoff 2017. https://spinoff.nasa.gov/Spinoff2017/cg_1.html",
+      "title": "CMOS Sensors Enable Phone Cameras, HD Video",
+      "authors": "NASA Spinoff (NASA Technology Transfer Program)",
+      "year": 2017,
+      "institution": "NASA",
+      "url": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html",
+      "license": "U.S. Government work (NASA), public domain",
+      "authorBio": null,
+      "usedFor": [
+        "CCD vs CMOS readout",
+        "correlated double sampling",
+        "CMOS history"
+      ]
+    },
+    {
+      "id": "nasa-spinoff-2010-image-sensors",
+      "kind": "report",
+      "citation": "NASA Spinoff. (2010). Image Sensors Enhance Camera Technologies. NASA Technology Transfer Program, Spinoff 2010. https://spinoff.nasa.gov/Spinoff2010/cg_3.html",
+      "title": "Image Sensors Enhance Camera Technologies",
+      "authors": "NASA Spinoff (NASA Technology Transfer Program)",
+      "year": 2010,
+      "institution": "NASA",
+      "url": "https://spinoff.nasa.gov/Spinoff2010/cg_3.html",
+      "license": "U.S. Government work (NASA), public domain",
+      "authorBio": null,
+      "usedFor": [
+        "pixels convert photons to electrons",
+        "CMOS active-pixel sensor"
+      ]
+    },
+    {
+      "id": "gounella-2024-optical-sensors-cmos",
+      "kind": "journal-article",
+      "citation": "Gounella, R.; Ferreira, G. M.; Amorim, M. L. M.; Soares, J. N.; Carmo, J. P. (2024). A Review of Optical Sensors in CMOS. Electronics, 13(4), 691. https://doi.org/10.3390/electronics13040691",
+      "title": "A Review of Optical Sensors in CMOS",
+      "authors": "Rodrigo Gounella, Gabriel M. Ferreira, Marcio L. M. Amorim, João Navarro Soares, João Paulo Carmo",
+      "year": 2024,
+      "institution": "MDPI Electronics",
+      "url": "https://www.mdpi.com/2079-9292/13/4/691",
+      "doi": "10.3390/electronics13040691",
+      "license": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)",
+      "authorBio": null,
+      "usedFor": [
+        "photoelectric conversion in silicon",
+        "quantum efficiency",
+        "shot noise",
+        "CCD vs CMOS readout"
+      ]
+    },
+    {
+      "id": "sim-jun-2026-wdr-cis",
+      "kind": "journal-article",
+      "citation": "Sim, S.; Jun, J. (2026). Advancements in Active-Pixel-Type CMOS Image Sensor Design Techniques and Architectures for Wide Dynamic Range. Sensors, 26(2), 489. https://doi.org/10.3390/s26020489",
+      "title": "Advancements in Active-Pixel-Type CMOS Image Sensor Design Techniques and Architectures for Wide Dynamic Range",
+      "authors": "Sangwoong Sim, Jaehoon Jun",
+      "year": 2026,
+      "institution": "MDPI Sensors",
+      "url": "https://www.mdpi.com/1424-8220/26/2/489",
+      "doi": "10.3390/s26020489",
+      "license": "Creative Commons Attribution (CC BY) license",
+      "authorBio": null,
+      "usedFor": [
+        "rolling vs global shutter",
+        "dynamic range formula",
+        "full-well capacity and read noise values"
+      ]
+    },
+    {
+      "id": "bayer-us3971065",
+      "kind": "report",
+      "citation": "Bayer, B. E. (1976). Color imaging array. U.S. Patent 3,971,065, filed 1975-03-05, issued 1976-07-20, assigned to Eastman Kodak Company. https://patents.google.com/patent/US3971065A/en",
+      "title": "Color imaging array (US 3,971,065)",
+      "authors": "Bryce E. Bayer",
+      "year": 1976,
+      "institution": "United States Patent and Trademark Office (assignee: Eastman Kodak Company)",
+      "url": "https://patents.google.com/patent/US3971065A/en",
+      "license": "U.S. patent text (public domain)",
+      "authorBio": null,
+      "usedFor": [
+        "Bayer colour filter array",
+        "green/red/blue sampling proportions"
+      ]
+    },
+    {
+      "id": "nara-photographic-prints",
+      "kind": "database",
+      "citation": "National Archives and Records Administration. Photographic Prints in the Still Picture Branch. https://www.archives.gov/research/still-pictures/still-picture-photographic-prints",
+      "title": "Photographic Prints in the Still Picture Branch",
+      "authors": "U.S. National Archives and Records Administration, Still Picture Branch",
+      "year": null,
+      "institution": "National Archives (NARA)",
+      "url": "https://www.archives.gov/research/still-pictures/still-picture-photographic-prints",
+      "license": "U.S. Government work (NARA), public domain",
+      "authorBio": null,
+      "usedFor": [
+        "silver halide in gelatin",
+        "chromogenic colour dyes"
+      ]
+    },
+    {
+      "id": "nara-motion-picture-def",
+      "kind": "database",
+      "citation": "National Archives and Records Administration. Motion Picture (Preservation: format definitions). https://www.archives.gov/preservation/products/definitions/mopix-def",
+      "title": "Motion Picture",
+      "authors": "U.S. National Archives and Records Administration, Preservation Programs",
+      "year": null,
+      "institution": "National Archives (NARA)",
+      "url": "https://www.archives.gov/preservation/products/definitions/mopix-def",
+      "license": "U.S. Government work (NARA), public domain",
+      "authorBio": null,
+      "usedFor": [
+        "definition of motion picture film",
+        "24 frames per second"
+      ]
+    },
+    {
+      "id": "nps-cog-14-8",
+      "kind": "report",
+      "citation": "National Park Service. Conserve O Gram 14/8: Caring For Cellulose Nitrate Film. NPS Museum Management Program. https://www.nps.gov/articles/000/cog-14-8-nitrate-film-care.htm",
+      "title": "Conserve O Gram 14/8: Caring For Cellulose Nitrate Film",
+      "authors": "National Park Service, Museum Management Program",
+      "year": null,
+      "institution": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/cog-14-8-nitrate-film-care.htm",
+      "license": "U.S. Government work (NPS), public domain",
+      "authorBio": null,
+      "usedFor": [
+        "nitrate film",
+        "storage temperatures"
+      ]
+    },
+    {
+      "id": "nps-cog-14-9",
+      "kind": "report",
+      "citation": "National Park Service. (1999). Conserve O Gram 14/9: Identification Of Film-Base Photographic Materials. https://www.nps.gov/subjects/museums/upload/14-09_508.pdf",
+      "title": "Conserve O Gram 14/9: Identification Of Film-Base Photographic Materials",
+      "authors": "National Park Service, Museum Management Program",
+      "year": 1999,
+      "institution": "U.S. National Park Service",
+      "url": "https://www.nps.gov/subjects/museums/upload/14-09_508.pdf",
+      "license": "U.S. Government work (NPS), public domain",
+      "authorBio": null,
+      "usedFor": [
+        "nitrate vs acetate (safety) vs polyester film bases"
+      ]
+    },
+    {
+      "id": "loc-film-formats-2023",
+      "kind": "report",
+      "citation": "O'Dell, C. (2023, October 18). For Your Consideration: All About Film Formats! Now See Hear! (Library of Congress blog). https://blogs.loc.gov/now-see-hear/2023/10/for-your-consideration-all-about-film-formats/",
+      "title": "For Your Consideration: All About Film Formats!",
+      "authors": "Cary O'Dell (Library of Congress, Motion Picture, Broadcasting and Recorded Sound Division)",
+      "year": 2023,
+      "institution": "Library of Congress",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/10/for-your-consideration-all-about-film-formats/",
+      "license": "Library of Congress staff blog post; U.S. Government work, public domain (no licence statement on page)",
+      "authorBio": null,
+      "usedFor": [
+        "35mm film gauge, four perforations per frame",
+        "16mm, 8mm",
+        "nitrate"
+      ]
+    },
+    {
+      "id": "loc-silent-cal-2016",
+      "kind": "report",
+      "citation": "Mashon, M. (2016, November 3). Silent Cal, Not So Silent. Now See Hear! (Library of Congress blog). https://blogs.loc.gov/now-see-hear/2016/11/silent-cal-not-so-silent/",
+      "title": "Silent Cal, Not So Silent",
+      "authors": "Mike Mashon (Library of Congress)",
+      "year": 2016,
+      "institution": "Library of Congress",
+      "url": "https://blogs.loc.gov/now-see-hear/2016/11/silent-cal-not-so-silent/",
+      "license": "Library of Congress staff blog post; U.S. Government work, public domain (no licence statement on page)",
+      "authorBio": null,
+      "usedFor": [
+        "24 fps sound standard by late 1920s"
+      ]
+    },
+    {
+      "id": "loc-film-care",
+      "kind": "report",
+      "citation": "Library of Congress Preservation Directorate. Care, Handling, and Storage of Motion Picture Film. https://www.loc.gov/preservation/care/film.html",
+      "title": "Care, Handling, and Storage of Motion Picture Film",
+      "authors": "Library of Congress, Preservation Directorate",
+      "year": null,
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/care/film.html",
+      "license": "U.S. Government work (Library of Congress), public domain",
+      "authorBio": null,
+      "usedFor": [
+        "nitrate and acetate film hazards",
+        "storage conditions"
+      ]
+    },
+    {
+      "id": "nps-cog-14-6",
+      "kind": "report",
+      "citation": "National Park Service. (1998). Conserve O Gram 14/6: Caring For Color Photographs. https://www.nps.gov/subjects/museums/upload/14-06_508.pdf",
+      "title": "Conserve O Gram 14/6: Caring For Color Photographs",
+      "authors": "National Park Service, Museum Management Program",
+      "year": 1998,
+      "institution": "U.S. National Park Service",
+      "url": "https://www.nps.gov/subjects/museums/upload/14-06_508.pdf",
+      "license": "U.S. Government work (NPS), public domain",
+      "authorBio": null,
+      "usedFor": [
+        "colour photograph structure",
+        "cold storage of colour dyes"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "prod-pixels-photons-to-electrons",
+      "title": "How a pixel turns light into an electrical signal",
+      "pageTitle": "Image Sensors Enhance Camera Technologies",
+      "url": "https://spinoff.nasa.gov/Spinoff2010/cg_3.html",
+      "source": "nasa-spinoff-2010-image-sensors",
+      "license": "U.S. Government work (NASA), public domain",
+      "citation": "NASA. (2010). Image Sensors Enhance Camera Technologies. Retrieved 2026-12-12, from https://spinoff.nasa.gov/Spinoff2010/cg_3.html",
+      "sections": [
+        {
+          "heading": "Originating Technology/NASA Contribution",
+          "paragraphs": [
+            "In the 1990s, a JPL team led by Eric Fossum researched ways of improving complementary metal-oxide semiconductor (CMOS) image sensors in order to significantly miniaturize cameras on interplanetary spacecraft yet maintain scientific image quality. An image sensor contains an array of photodetectors called pixels that collect single particles of light, or photons. (The word “pixel”—short for picture element—was first published in 1965 by JPL engineer Frederic Billingsley.) The photons entering the pixel are converted to electrons, forming an electrical signal a processor then assembles into a picture. CMOS sensors represented a number of appealing qualities for NASA compared to the charge coupled device (CCD), the prevalent image sensor at the time. Crafted by the same process used to build microprocessors and other semiconductor devices, the CMOS image sensors can be manufactured more easily than CCDs and at lower cost. The CMOS sensor components are integrated onto a single chip, unlike CCDs, which have off-chip components. This integrated setup consumes as much as 100 times less power than CCDs, allows for smaller camera systems, and can be designed with radiation-hard pixel architectures for space applications.",
+            "At JPL, Fossum invented the CMOS active-pixel sensor (CMOS-APS), which integrates active amplifiers inside each pixel that boost the electrical output generated by the collected photons. The CMOS-APS featured improved image quality over passive-pixel sensors (without amplifiers) and included a number of on-chip functions, providing for complete miniature imaging systems that operate quickly with low power demands. JPL validated the technology through a series of prototypes."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "camera"
+    },
+    {
+      "id": "prod-ccd-vs-cmos-nasa",
+      "title": "CCD vs CMOS: moving charge vs reading each pixel",
+      "pageTitle": "CMOS Sensors Enable Phone Cameras, HD Video",
+      "url": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html",
+      "source": "nasa-spinoff-2017-cmos",
+      "license": "U.S. Government work (NASA), public domain",
+      "citation": "NASA. (2017). CMOS Sensors Enable Phone Cameras, HD Video. Retrieved 2026-12-12, from https://spinoff.nasa.gov/Spinoff2017/cg_1.html",
+      "sections": [
+        {
+          "heading": "CMOS Sensors Enable Phone Cameras, HD Video",
+          "paragraphs": [
+            "Instead, a different imaging technology, using sensors based on the charge coupled device (CCD), allowed high-quality digital photography to come of age by the late 1980s. These image sensors comprise an array of photodetecting pixels that collect charges when exposed to light and transfer those charges, pixel to pixel, to the corner of the array, where they are amplified and measured.",
+            "While CCD sensors are capable of producing scientific-grade images, though, they require a lot of power and extremely high charge-transfer efficiency. These difficulties are compounded when the number of pixels is increased for higher resolution or when video frame rates are sped up.",
+            "CMOS technology in general had improved since earlier attempts at using it for image-sensing, and Fossum hit on an approach to reduce the signal noise that had plagued earlier imagers, applying a technique called intra-pixel charge transfer with correlated double sampling—something already used in CCDs. Using this technique, he measured a pixel’s voltage both before and after an exposure. “It’s like when you go to the deli counter, and they weigh the container, then weigh it again with the food,” he explains. The sampling corrected for the slight thermal charges and transistor fluctuations that are latent in photodetector readout, and it resulted in a clearer image.",
+            "Because CMOS pixels are signal amplifiers themselves, they can each read out their own signals, rather than transferring all the charges to a single amplifier. This lowered voltage requirements and eliminated charge transfer-efficiency issues. And it had the added benefit of allowing almost all the other camera electronics to be integrated onto the computer chip with the pixel array using conventional CMOS production processes, a development that would make CMOS-APS imagers more compact, reliable, and inexpensive."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "camera"
+    },
+    {
+      "id": "prod-photodiode-quantum-efficiency",
+      "title": "Photons, electron-hole pairs and quantum efficiency in silicon",
+      "pageTitle": "A Review of Optical Sensors in CMOS",
+      "url": "https://www.mdpi.com/2079-9292/13/4/691",
+      "source": "gounella-2024-optical-sensors-cmos",
+      "license": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)",
+      "citation": "Gounella, R., Ferreira, G. M., Amorim, M. L. M., Soares, J. N., & Carmo, J. P. (2024). A Review of Optical Sensors in CMOS. Electronics, 13(4), 691. Retrieved 2026-12-12, from https://www.mdpi.com/2079-9292/13/4/691",
+      "sections": [
+        {
+          "heading": "2.1. Quantum Effects",
+          "paragraphs": [
+            "The photonic penetration depth on silicon, i.e., the light absorption, depends on the wavelength. This means that the longer the wavelength λ [m] of a photon, the lower is its energy, and the further it can delve into silicon [18]. […] The bandgap energy of silicon is ≈1.12 eV. The higher the energy, the lower the wavelength. The electron-hole collection that produces a photo-current is improved when a PN junction is used. […] The pairs will be collected within the depletion region due to the presence of an inherent electrical field Vbi [V] in the PN junction [19]. The pairs formed beyond the depletion zone may recombine again prior to crossing the depletion barrier. These losses decrease the quantum efficiency of the photodetector."
+          ]
+        },
+        {
+          "heading": "2.3. Noise",
+          "paragraphs": [
+            "Photon shot noise occurs due to the unpredictable arrival of photons. As a result, uncertainties in the sensor’s output arise from random fluctuations during the photon capture process by the photodiode [40]. Photon shot noise can be modeled by a Poisson random process and, unlike other noise sources on photodetectors, photon shot noise is a unique noise which has a constant relationship to the illumination level."
+          ]
+        },
+        {
+          "heading": "3.1. CCD Imagers",
+          "paragraphs": [
+            "The charge-coupled device (CCD) imager was invented by Willard Boyle and George Smith in 1969 [61,62,63] and was the reason why they were awarded with the Nobel Prize for Physics in 2009 [64]. Since then, it has become one of the most prolific imaging sensors with use in a wide range of applications. The CCD imager is a semiconductor sensor made of silicon and roughly composed of a matrix of coupled capacitors. […] The MOS capacitors act as photodetectors and are located above the photo-active region, while a shift-register controls the charge flow in the transmission region. The MOS capacitors receive a positive voltage bias directed to the gate electrode. This voltage causes holes to be pushed away from the region underneath the electrode, thereby forming a depletion region. A pair of electric charges is generated when a photon impinges the depletion region of silicon, with the electron being stored on the capacitor on top.",
+            "[…] The stored charge in the different capacitors (e.g., the transduction data) across the array is transferred sequentially between adjacent capacitors into the output of the array towards the last capacitor. A charge-to-voltage conversion is carried out in the last capacitor to allow its conversion into the digital domain. In conclusion, since the data are transferred serially out of the array, it is not possible to read a random capacitor in the array other than the one in the last position [65]."
+          ]
+        },
+        {
+          "heading": "3.2. CMOS Imagers",
+          "paragraphs": [
+            "[…] This architecture is very similar to random access memory (RAM) architecture in terms of its simplicity. Contrary to what happens in a CCD, these photodetectors can be accessed and read randomly. In a CMOS, the charge-to-voltage conversion is achieved at the photodetector level, followed by a multiplexer. […]"
+          ]
+        }
+      ],
+      "omittedSentences": 10,
+      "topic": "camera"
+    },
+    {
+      "id": "prod-rolling-global-shutter-dynamic-range",
+      "title": "Rolling vs global shutter, and sensor dynamic range",
+      "pageTitle": "Advancements in Active-Pixel-Type CMOS Image Sensor Design Techniques and Architectures for Wide Dynamic Range",
+      "url": "https://www.mdpi.com/1424-8220/26/2/489",
+      "source": "sim-jun-2026-wdr-cis",
+      "license": "Creative Commons Attribution (CC BY) license",
+      "citation": "Sim, S., & Jun, J. (2026). Advancements in Active-Pixel-Type CMOS Image Sensor Design Techniques and Architectures for Wide Dynamic Range. Sensors, 26(2), 489. Retrieved 2026-12-12, from https://www.mdpi.com/1424-8220/26/2/489",
+      "sections": [
+        {
+          "heading": "2.2. Readout Mechanism",
+          "paragraphs": [
+            "CISs can be classified into two types based on their readout mechanism. […] The rolling shutter offers higher resolution, lower manufacturing costs, and lower RN compared to the global shutter, resulting in higher image quality. However, the rolling shutter causes distortions when capturing fast-moving objects, known as motion artifacts. For this reason, the global shutter readout, another type of CIS, can be employed. The global shutter exposes all row pixels simultaneously and reads them out row by row. This mechanism eliminates distortion as all pixels capture the image at the same time, and it provides faster readout than the rolling shutter. To implement the global shutter, each pixel must have in-pixel storage to preserve its charges. […]"
+          ]
+        },
+        {
+          "heading": "1. Introduction",
+          "paragraphs": [
+            "The DR is defined as the ratio of the highest detectable illumination level to the lowest detectable illumination level, which varies depending on the pixel configuration and the exposure time. At the pixel level, extending full-well capacity (FWC) allows more photons to be accumulated under bright conditions, while increasing conversion gain (CG) improves sensitivity under dark conditions. Similarly, in terms of the exposure time, a short exposure prevents saturation in bright areas, whereas a long exposure enables the capture of dark objects. […]"
+          ]
+        },
+        {
+          "heading": "2.3. Dynamic Range",
+          "paragraphs": [
+            "The DR represents the range of light intensity that can be captured in the CIS. The upper limit of light intensity requires expanding the FWC or the short exposure, while the lower limit demands increasing the CG or the long exposure for high sensitivity. As previously mentioned, because the FWC and CG are inversely correlated, conventional single-exposure CISs are limited to a DR of 65–75 dB. […]"
+          ]
+        }
+      ],
+      "omittedSentences": 20,
+      "topic": "camera"
+    },
+    {
+      "id": "prod-bayer-colour-filter-array",
+      "title": "The Bayer colour filter array (US Patent 3,971,065)",
+      "pageTitle": "US3971065A - Color imaging array - Google Patents",
+      "url": "https://patents.google.com/patent/US3971065A/en",
+      "source": "bayer-us3971065",
+      "license": "U.S. patent text (public domain)",
+      "citation": "Bayer, B. E. (1976). US3971065A - Color imaging array (U.S. Patent 3,971,065, Eastman Kodak Company). Retrieved 2026-12-12, from https://patents.google.com/patent/US3971065A/en",
+      "sections": [
+        {
+          "heading": "Abstract",
+          "paragraphs": [
+            "A sensing array for color imaging includes individual luminance- and chrominance-sensitive elements that are so intermixed that each type of element (i.e., according to sensitivity characteristics) occurs in a repeated pattern with luminance elements dominating the array. Preferably, luminance elements occur at every other element position to provide a relatively high frequency sampling pattern which is uniform in two perpendicular directions (e.g., horizontal and vertical). The chrominance patterns are interlaid therewith and fill the remaining element positions to provide relatively lower frequencies of sampling. In a presently preferred implementation, a mosaic of selectively transmissive filters is superposed in registration with a solid state imaging array having a broad range of light sensitivity, the distribution of filter types in the mosaic being in accordance with the above-described patterns."
+          ]
+        },
+        {
+          "heading": "SUMMARY OF THE INVENTION",
+          "paragraphs": [
+            "In providing for a dominance of luminance sampling, recognition is taken of the human visual system's relatively greater ability to discern luminance detail. By arranging the luminance elements of the color image sensing array to occur at every other array position, a dominance of luminance elements is achieved in a pattern which has the special advantage of uniformity in two orthogonal directions (e.g., horizontal and vertical). […]",
+            "Preferably, to produce an element array according to the invention, a solid state sensor array of broad wavelength sensitivity is provided with a superposed filter mosaic. Filters of the mosaic are arranged in one-to-one registration with elements of the sensor array and have light passing characteristics in accordance with the above-described interlaid pattens. Filters which are selectively transparent in the green region of the spectrum are preferably employed in producing luminance-type elements, and filters which are selectively transparent in the red and blue spectral regions, respectively, are preferably employed in producing chrominance-type elements. (The term \"luminance\" is herein used in a broad sense to refer to the color vector which is the major contributor of luminance information. The term \"chrominance\" refers to those color vectors other than the luminance color vectors which provide a basis for defining an image.)"
+          ]
+        },
+        {
+          "heading": null,
+          "paragraphs": [
+            "[…] The pattern 2 (hereinafter referred to as the luminance pattern) has the highest element population, and is made up of luminance-sensitive elements (denoted Y), which are arranged at every other element position. With this pattern, it will be appreciated, luminance elements (and hence luminance samples) occur at half of the element positions of the array and are uniformly distributed over the entire array. First and second chrominance patterns 4 and 6 alternate with the luminance pattern in alternate rows, respectively, to provide a composite sampling array devoid of overlapping. […]"
+          ]
+        }
+      ],
+      "omittedSentences": 4,
+      "topic": "camera"
+    },
+    {
+      "id": "prod-silver-gelatin-chromogenic",
+      "title": "Silver halides in gelatin, and colour from dye couplers",
+      "pageTitle": "Photographic Prints in the Still Picture Branch",
+      "url": "https://www.archives.gov/research/still-pictures/still-picture-photographic-prints",
+      "source": "nara-photographic-prints",
+      "license": "U.S. Government work (NARA), public domain",
+      "citation": "National Archives (NARA). (n.d.). Photographic Prints in the Still Picture Branch. Retrieved 2026-12-12, from https://www.archives.gov/research/still-pictures/still-picture-photographic-prints",
+      "sections": [
+        {
+          "heading": "Silver Gelatin Developing-Out",
+          "paragraphs": [
+            "Silver Gelatin Developing-Out Papers (DOPs) made their first appearance in the mid-1880s and became the dominant printing process of the 20th century. Silver gelatin DOP is based on the light sensitivity of silver halides, which are suspended in a gelatin binder on a baryta paper support."
+          ]
+        },
+        {
+          "heading": "Subtractive Color Chromogenic Print",
+          "paragraphs": [
+            "Chromogenic was the dominant color photographic process of the 20th century for prints, negatives, and transparencies. As a subtractive color process, it is based on dye couplers (chemical compounds) reacting with an oxidized developing agent to form cyan, magenta, or yellow dyes where silver is present. Subtractive color prints combine these subtractive colors (cyan, magenta, and yellow) to result in a full color image.",
+            "These subtractive dyes or pigments are present in every color print, usually in thin discrete layers. When viewed under magnification, the small cloud of color, otherwise known as dye clouds, can be seen. […]"
+          ]
+        }
+      ],
+      "omittedSentences": 3,
+      "topic": "film"
+    },
+    {
+      "id": "prod-motion-picture-film-24fps",
+      "title": "What motion picture film is (and its 24 frames per second)",
+      "pageTitle": "Motion Picture | National Archives",
+      "url": "https://www.archives.gov/preservation/products/definitions/mopix-def",
+      "source": "nara-motion-picture-def",
+      "license": "U.S. Government work (NARA), public domain",
+      "citation": "National Archives (NARA). (n.d.). Motion Picture | National Archives. Retrieved 2026-12-12, from https://www.archives.gov/preservation/products/definitions/mopix-def",
+      "sections": [
+        {
+          "heading": "Motion Picture",
+          "paragraphs": [
+            "Federal copyright law (17 USC 101) defines motion pictures as “audiovisual works consisting of a series of related images which, when shown in succession, impart an impression of motion, together with accompanying sounds, if any.” In typical use, “motion picture” more precisely refers to a plastic film coated with photographic emulsion containing a sequential series of eye-readable images. Audio information may also be present adjacent to the image.",
+            "When a motion picture film is viewed with a projector or other playback equipment, usually at a speed of 24 frames per second, you will see a moving image. Motion picture film should not be confused with video, which typically encodes an electronic signal on magnetic tape or as a digital video file. Digital motion picture formats like DPX capture a sequence of discrete digital image files to represent the individual image frames of a motion picture film."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "film"
+    },
+    {
+      "id": "prod-film-gauges-35mm",
+      "title": "Film gauges: 35mm, 16mm and the perforations that identify them",
+      "pageTitle": "For Your Consideration: All About Film Formats! | Now See Hear!",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/10/for-your-consideration-all-about-film-formats/",
+      "source": "loc-film-formats-2023",
+      "license": "Library of Congress staff blog post; U.S. Government work, public domain (no licence statement on page)",
+      "citation": "Cary O'Dell. (2023). For Your Consideration: All About Film Formats! | Now See Hear!. Retrieved 2026-12-12, from https://blogs.loc.gov/now-see-hear/2023/10/for-your-consideration-all-about-film-formats/",
+      "sections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "First… Pretty much since the dawn of film, film has been named/identified according to its measured width. And, bucking the norm of the American-preferred inches, these widths (or “gauges”) have almost always been measured using the metric system, from 8mm to 35mm."
+          ]
+        },
+        {
+          "heading": "35mm",
+          "paragraphs": [
+            "The first truly enduring format arrived via Thomas Edison and William Dickson and was developed around 1892. It was 35mm.",
+            "35mm: Since its introduction in the late 1800’s, 35mm has been the dominant film type preferred by Hollywood both in terms of shooting films and projecting them in your local movie theater. 35mm would endure in all the filmmaking capitals of the world until the early part of the 21st century when digital production and digital projection (more on this later) took over.",
+            "One can identify 35mm not only due to its size but also to its standardized four perforations (holes) per frame (or image) panel alongside its edge.",
+            "35mm endured so solidly because it proved to be so adaptable. It was later able to successfully include sound, capture color, and accommodate various widescreen applications."
+          ]
+        },
+        {
+          "heading": "16mm",
+          "paragraphs": [
+            "16mm: As its name implies, 16mm film is 16 millimeters wide. This gauge of film was first introduced in 1923. Along with its size, 16mm is hallmarked with its two perforations per frame."
+          ]
+        },
+        {
+          "heading": "Nitrate",
+          "paragraphs": [
+            "NITRATE: If you’ve watched any stories or read any articles about film preservation over the years, you’ve probably come across the word “nitrate.” In the world of film preservation, it is practically a curse word. Nitrate—short for nitrocellulose–is a type of film base i.e. the stuff that the film is actually made out of just as your car is made out of metal or your house is made out of wood, etc. Nitrate was one of the very first film bases used, it was most prevalent during the silent film era. Nitrate is almost exclusively 35mm. Unfortunately, nitrate is extremely flammable. Back in the early days of going to the movies, it was not uncommon for the film booth and projector to catch fire as the heat from the projector ignited the nitrate. To make matters worse, when nitrate burns it creates its own oxygen, thereby making it very difficult to extinguish. Then, to add insult to injury, nitrate does not age well. In time, nitrate not only emits a flammable gas but it becomes sticky and begins to ooze into liquid. The good news is that nitrate film stopped being used, largely, around 1951."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "film"
+    },
+    {
+      "id": "prod-nitrate-film",
+      "title": "Cellulose nitrate film: the flammable early film base",
+      "pageTitle": "Conserve O Gram 14/8: Caring For Cellulose Nitrate Film",
+      "url": "https://www.nps.gov/articles/000/cog-14-8-nitrate-film-care.htm",
+      "source": "nps-cog-14-8",
+      "license": "U.S. Government work (NPS), public domain",
+      "citation": "U.S. National Park Service. (n.d.). Conserve O Gram 14/8: Caring For Cellulose Nitrate Film. Retrieved 2026-12-12, from https://www.nps.gov/articles/000/cog-14-8-nitrate-film-care.htm",
+      "sections": [
+        {
+          "heading": "What is Cellulose Nitrate Film?",
+          "paragraphs": [
+            "Cellulose nitrate (nitrate) refers to a family of transparent, light, flexible, and easy to handle film supports used for motion picture film and still photographic negatives. This material was most common between about 1910-1950. Nitrate can hold a black-and-white negative or positive still photographic image. It was also used as the base for black-and-white or color motion picture film negative or positive images. Paper-based photographs are never nitrate. If deteriorated, nitrate may be yellowed, tan colored, stained, bleached, sticky, brittle, blistered, pungent-smelling, or powdery, depending upon the stage of deterioration. […] During the 20th century, amateur and professional photographers used cellulose nitrate more frequently than any other film support to hold the emulsions of their negative and motion picture film images."
+          ]
+        },
+        {
+          "heading": "The Problems of Nitrate",
+          "paragraphs": [
+            "Unless stored at a very low temperature, cellulose nitrate motion picture and still photographic film self-destructs at an unpredictable rate over time. As it deteriorates, nitrate gives off acidic by-products (nitric oxide, nitrogen dioxide). These acidic gases are deep lung irritants. Repeated exposure may cause eye irritation, rashes and sores on the face and skin, vertigo, nausea, headaches, swollen glands, and respiratory irritation. By-products from nitrate film also damage surrounding museum materials, causing embrittlement of paper and film and cumulative damage to many organic materials and metals. Deteriorated nitrate film is highly flammable and can burn under water. Once ignited, nitrate fires are almost impossible to put out. The toxic gases produced by burning nitrate are lethal. […]"
+          ]
+        }
+      ],
+      "omittedSentences": 5,
+      "topic": "film"
+    },
+    {
+      "id": "prod-film-base-types",
+      "title": "Three film bases: nitrate, acetate (\"safety\") and polyester",
+      "pageTitle": "Conserve O Gram 14/9: Identification Of Film-Base Photographic Materials",
+      "url": "https://www.nps.gov/subjects/museums/upload/14-09_508.pdf",
+      "source": "nps-cog-14-9",
+      "license": "U.S. Government work (NPS), public domain",
+      "citation": "U.S. National Park Service. (1999). Conserve O Gram 14/9: Identification Of Film-Base Photographic Materials. Retrieved 2026-12-12, from https://www.nps.gov/subjects/museums/upload/14-09_508.pdf",
+      "sections": [
+        {
+          "heading": "Types of Film-Base Photographic Material",
+          "paragraphs": [
+            "Manufacturers have produced three common types of film bases: cellulose nitrate, the cellulose acetates (acetate, diacetate, and triacetate), and polyester. While polyester is stable, cellulose nitrate and the cellulose acetates are not. Degrading cellulose nitrate emits toxic fumes, and becomes increasingly more dangerous as it deteriorates. Prolonged storage at high temperatures greatly increases the risk of combustion. (See Conserve O Gram 14/8, \"Caring for Cellulose Nitrate Film.\") Furthermore, cellulose nitrate deterioration ruins the image carried on the film base, destroying the historic information that it contains. Cellulose acetate - \"safety film\" - emits acetic acid fumes (vinegar syndrome) as it deteriorates. These fumes will cause damage to adjacent materials, but unlike cellulose nitrate, the deterioration products will not cause image deterioration."
+          ]
+        },
+        {
+          "heading": "Edge Markings",
+          "paragraphs": [
+            "Edge markings are words printed by the manufacturer on the border of some film to identify the film type. Some manufacturers marked the film by type, like \"nitrate,\" while others include their brand name, like \"Kodak Nitrate Film.\" The words to look for are \"nitrate,\" \"safety,\" \"safety film,\" \"Estar,\" and \"Cronar.\" Remember that there may be no edge marking at all."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "film"
+    },
+    {
+      "id": "prod-nitrate-acetate-care-loc",
+      "title": "Nitrate and acetate (\"safety\") motion picture film",
+      "pageTitle": "Care, Handling, and Storage of Motion Picture Film - Collections Care (Preservation, Library of Congress)",
+      "url": "https://www.loc.gov/preservation/care/film.html",
+      "source": "loc-film-care",
+      "license": "U.S. Government work (Library of Congress), public domain",
+      "citation": "Library of Congress. (n.d.). Care, Handling, and Storage of Motion Picture Film - Collections Care (Preservation, Library of Congress). Retrieved 2026-12-12, from https://www.loc.gov/preservation/care/film.html",
+      "sections": [
+        {
+          "heading": "Identifying Film",
+          "paragraphs": [
+            "Cellulose nitrate and cellulose acetate film bases are chemically unstable and require special action to minimize the risk of total loss as well as the risk of collateral damage to surrounding collections."
+          ]
+        },
+        {
+          "heading": "General Guidelines for the Proper Storage of Motion Picture Film",
+          "paragraphs": [
+            "Motion picture films and especially the silver particles or color dyes that constitute the image are highly sensitive to inappropriate environmental conditions; good storage is arguably the best preservation measure one can take:"
+          ]
+        },
+        {
+          "heading": "Dealing with Nitrate Film",
+          "paragraphs": [
+            "Nitrate-base film is highly flammable (can self-ignite at ambient temperatures around 100 degrees F), cannot be extinguished once ignited, and is therefore a serious a fire hazard. Quantities of nitrate film in excess of 25 pounds are subject to storage and handling standards prescribed by the National Fire Protection Association (NFPA 40: Standard for the Storage and Handling of Cellulose Nitrate Film )."
+          ]
+        },
+        {
+          "heading": "Dealing with Cellulose Acetate Film",
+          "paragraphs": [
+            "Cellulose acetate film, also known as \"safety\" film, is not flammable like cellulose nitrate film, but it is also unstable and undergoes an autocatalytic degradation mechanism that results in embrittlement, shrinkage, and eventual total loss of the image. Like nitrate film, degrading cellulose acetate produces gases that are harmful to other collection items."
+          ]
+        }
+      ],
+      "omittedSentences": 0,
+      "topic": "film"
+    }
+  ],
+  "facts": [
+    {
+      "id": "silicon-bandgap",
+      "value": 1.12,
+      "unit": "eV",
+      "quote": "The bandgap energy of silicon is ≈1.12 eV.",
+      "where": "Section 2.1 Quantum Effects",
+      "source": "gounella-2024-optical-sensors-cmos",
+      "note": "Photons with less energy than this cannot create electron-hole pairs in silicon."
+    },
+    {
+      "id": "visible-range-min",
+      "value": 390,
+      "unit": "nm",
+      "quote": "Figure 3 also shows the boundaries of the visible range of the electromagnetic spectrum between 390 nm and 760 nm [14].",
+      "where": "Section 2.1 Quantum Effects",
+      "source": "gounella-2024-optical-sensors-cmos",
+      "note": "Upper bound 760 nm; quote mentions a figure, used here only for the numbers."
+    },
+    {
+      "id": "visible-range-max",
+      "value": 760,
+      "unit": "nm",
+      "quote": "Figure 3 also shows the boundaries of the visible range of the electromagnetic spectrum between 390 nm and 760 nm [14].",
+      "where": "Section 2.1 Quantum Effects",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "photocurrent-formula",
+      "value": null,
+      "unit": null,
+      "quote": "where Iph [A] is the photocurrent, e [C] is the elementary charge, λ [m] is the wavelength of the incident light, QE [%] is the quantum efficiency, Pi [W] is the incident optical power, h [J.Hz−1] is Plank’s constant, and c [m.s−1] is the velocity of light in a vacuum.",
+      "where": "Section 2.1, Equation (1)",
+      "source": "gounella-2024-optical-sensors-cmos",
+      "note": "Equation (1) as given (rendered from MathML): Iph = e × QE × λ × Pi / (h c) = e × QE × Pi / (h ν)."
+    },
+    {
+      "id": "qe-definition",
+      "value": null,
+      "unit": null,
+      "quote": "Formally, the quantum efficiency is determined by the ratio of the generated electrons Ne to the incident photons Nph within the photodetector [21]:",
+      "where": "Section 2.1, Equation (2)",
+      "source": "gounella-2024-optical-sensors-cmos",
+      "note": "Equation (2): QE = Ne / Nph (the equation body is MathML on the page; the sentence defines it)."
+    },
+    {
+      "id": "qe-cmos-photodiode-470nm",
+      "value": 35,
+      "unit": "%",
+      "quote": "both photodiodes were characterized and presented a maximum quantum efficiency of 35% (at 470 nm) and 45% (at 640 nm) for the P+/N-well and N+/P-epilayer photodiodes, respectively.",
+      "where": "Section 5 applications (GI dysplasia microsystem)",
+      "source": "gounella-2024-optical-sensors-cmos",
+      "note": "Example measured QE of CMOS photodiodes, 0.7 µm process."
+    },
+    {
+      "id": "qe-cmos-photodiode-640nm",
+      "value": 45,
+      "unit": "%",
+      "quote": "both photodiodes were characterized and presented a maximum quantum efficiency of 35% (at 470 nm) and 45% (at 640 nm) for the P+/N-well and N+/P-epilayer photodiodes, respectively.",
+      "where": "Section 5 applications (GI dysplasia microsystem)",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "qe-cmos-photodiode-570nm",
+      "value": 25,
+      "unit": "%",
+      "quote": "The photodiodes, with an active area of 100 μm × 100 μm, presented a maximum quantum efficiency of 25% at 570 nm.",
+      "where": "Section 5 applications (malaria microsystem)",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "qe-xray-cmos-detector-540nm",
+      "value": 50,
+      "unit": "%",
+      "quote": "The quantum efficiency is about 50% at 540 nm. The readout electronics contain an ADC with a resolution of 14 bits.",
+      "where": "Section 5 applications (X-ray CMOS detector, Lassena)",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "adc-bits-example-14",
+      "value": 14,
+      "unit": "bits",
+      "quote": "The readout electronics contain an ADC with a resolution of 14 bits.",
+      "where": "Section 5 applications (X-ray CMOS detector, Lassena)",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "pixel-pitch-example-50um",
+      "value": 50,
+      "unit": "µm",
+      "quote": "This CMOS sensor is also composed of a matrix of 2786 × 2400 pixels in an area of 24 cm × 14 cm, and a pitch of 50 µm.",
+      "where": "Section 5 applications (X-ray CMOS detector, Lassena)",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "pixel-size-example-11um",
+      "value": 11,
+      "unit": "µm",
+      "quote": "with an array of 2048 × 2048 pixels, a pixel size of 11 × 11 µm per pixel, and a physical size of 22.5 mm × 22.5 mm, creating a four-megapixel sensor",
+      "where": "Section 5 applications (sCMOS-BSI camera)",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "image-depth-example-16",
+      "value": 16,
+      "unit": "bits",
+      "quote": "a 1024 × 1280 pixel sensor with a size of 41 cm × 41 cm, and a pixel pitch of 172 µm with an image depth of 16 bits.",
+      "where": "Section 5 applications (Elekta iviewGT)",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "ccd-fill-factor",
+      "value": 100,
+      "unit": "%",
+      "quote": "The fill factor is the ratio of the photo-sensitive area to the total area and it is 100% in the case of a CCD [70].",
+      "where": "Section 3.1 CCD Imagers",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "ccd-invented-year",
+      "value": 1969,
+      "unit": "year",
+      "quote": "The charge-coupled device (CCD) imager was invented by Willard Boyle and George Smith in 1969 [61,62,63] and was the reason why they were awarded with the Nobel Prize for Physics in 2009 [64].",
+      "where": "Section 3.1 CCD Imagers",
+      "source": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "id": "shot-noise-poisson",
+      "value": null,
+      "unit": null,
+      "quote": "Photon shot noise can be modeled by a Poisson random process",
+      "where": "Section 2.3 Noise",
+      "source": "gounella-2024-optical-sensors-cmos",
+      "note": "Statistical model only; no numeric value (shot noise = sqrt(N) is not stated on this page)."
+    },
+    {
+      "id": "rolling-shutter-definition",
+      "value": null,
+      "unit": null,
+      "quote": "One operates as the rolling shutter readout, which exposes and reads each row of pixels sequentially, as depicted in Figure 4.",
+      "where": "Section 2.2 Readout Mechanism",
+      "source": "sim-jun-2026-wdr-cis",
+      "note": "Definition sentence omitted from the entry because it references a figure."
+    },
+    {
+      "id": "dr-formula",
+      "value": null,
+      "unit": null,
+      "quote": "DRC = 20log [FWC/(NFPN + Nreset + NRN + Nshot)]",
+      "where": "Section 2.3 Dynamic Range, Equation (1)",
+      "source": "sim-jun-2026-wdr-cis",
+      "note": "FWC = full-well capacity; noise terms are fixed-pattern, reset, read and shot noise. Result in dB."
+    },
+    {
+      "id": "dr-formula-voltage",
+      "value": null,
+      "unit": null,
+      "quote": "DRC = 20log (VMAX/VMIN)",
+      "where": "Section 2.3 Dynamic Range, Equation (2)",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "dr-conventional-3t-4t",
+      "value": 60,
+      "unit": "dB",
+      "quote": "However, conventional CISs based on 3-transistor (3T) and 4-transistor (4T) types provide a DR of around 60 dB, which is insufficient for capturing images in extremely bright and dark conditions.",
+      "where": "Section 1 Introduction",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "dr-single-exposure-min",
+      "value": 65,
+      "unit": "dB",
+      "quote": "conventional single-exposure CISs are limited to a DR of 65–75 dB.",
+      "where": "Section 2.3 Dynamic Range",
+      "source": "sim-jun-2026-wdr-cis",
+      "note": "Range 65–75 dB."
+    },
+    {
+      "id": "dr-single-exposure-max",
+      "value": 75,
+      "unit": "dB",
+      "quote": "conventional single-exposure CISs are limited to a DR of 65–75 dB.",
+      "where": "Section 2.3 Dynamic Range",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "dr-multiple-exposure-formula",
+      "value": null,
+      "unit": null,
+      "quote": "DRM = DRC + 20log (Tlong/Tshort)",
+      "where": "Section 3, multiple exposure",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "dr-exposure-ratio-10",
+      "value": 20,
+      "unit": "dB",
+      "quote": "For example, an exposure ratio of 10 improves the DR by 20 dB.",
+      "where": "Section 3, multiple exposure",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "fwc-high-gain",
+      "value": 1300,
+      "unit": "e−",
+      "quote": "For example, at a high gain of ×30, an FWC of 1300 e− with an RN of 0.909 e−rms is achieved [88].",
+      "where": "Section 6 (low-illumination DR)",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "read-noise-high-gain",
+      "value": 0.909,
+      "unit": "e− rms",
+      "quote": "For example, at a high gain of ×30, an FWC of 1300 e− with an RN of 0.909 e−rms is achieved [88].",
+      "where": "Section 6 (low-illumination DR)",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "fwc-low-gain",
+      "value": 37000,
+      "unit": "e−",
+      "quote": "At a low gain of ×1, the FWC increases to 37,000 e−, while the RN rises to 7.7 e−rms.",
+      "where": "Section 6 (low-illumination DR)",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "read-noise-low-gain",
+      "value": 7.7,
+      "unit": "e− rms",
+      "quote": "At a low gain of ×1, the FWC increases to 37,000 e−, while the RN rises to 7.7 e−rms.",
+      "where": "Section 6 (low-illumination DR)",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "dr-dual-conversion-gain",
+      "value": 90,
+      "unit": "dB",
+      "quote": "This DCG architecture achieves a WDR of about 90 dB [18,19,20] by adding only one transistor in the 4T APS while maintaining the high fill factor and QE [21].",
+      "where": "Section 3, dual conversion gain",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "dr-lofic",
+      "value": 100,
+      "unit": "dB",
+      "quote": "This allows the LOFIC architectures to have high sensitivity and much higher FWC over the DCG structure, achieving DRs of 100 dB [32,33,34,35,36].",
+      "where": "Section 4, LOFIC",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "dr-logarithmic",
+      "value": 120,
+      "unit": "dB",
+      "quote": "CISs with a logarithmic response have the DRs of 120 dB due to the relatively small output voltage variation in response to photocurrent caused by weak inversion.",
+      "where": "Section 5, logarithmic response",
+      "source": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "id": "cmos-power-vs-ccd",
+      "value": 100,
+      "unit": "times less power",
+      "quote": "This integrated setup consumes as much as 100 times less power than CCDs, allows for smaller camera systems, and can be designed with radiation-hard pixel architectures for space applications.",
+      "where": "Originating Technology/NASA Contribution",
+      "source": "nasa-spinoff-2010-image-sensors"
+    },
+    {
+      "id": "pixel-word-first-published",
+      "value": 1965,
+      "unit": "year",
+      "quote": "(The word “pixel”—short for picture element—was first published in 1965 by JPL engineer Frederic Billingsley.)",
+      "where": "Originating Technology/NASA Contribution",
+      "source": "nasa-spinoff-2010-image-sensors"
+    },
+    {
+      "id": "cmos-sensors-per-year-2013",
+      "value": 1000000000,
+      "unit": "sensors per year",
+      "quote": "By 2013, more than a billion CMOS image sensors were manufactured every year, and by 2015, the technology’s market, which also includes applications in the automotive, surveillance, and medical industries, reached nearly $10 billion.",
+      "where": "Main article",
+      "source": "nasa-spinoff-2017-cmos",
+      "note": "\"more than a billion\""
+    },
+    {
+      "id": "gopro-frame-rate",
+      "value": 240,
+      "unit": "frames per second",
+      "quote": "The company’s devices are designed to be mounted, usually on the body, to capture action sequences in video or still images, some at up to 240 frames per second.",
+      "where": "Main article",
+      "source": "nasa-spinoff-2017-cmos"
+    },
+    {
+      "id": "fossum-hired-jpl",
+      "value": 1990,
+      "unit": "year",
+      "quote": "Fossum was an expert in CCD technology—it was why JPL hired him in 1990—but he believed he could make digital images with smaller and lighter machinery using CMOS technology",
+      "where": "Main article",
+      "source": "nasa-spinoff-2017-cmos"
+    },
+    {
+      "id": "bayer-green-fraction",
+      "value": 50,
+      "unit": "% of element positions",
+      "quote": "With this pattern, it will be appreciated, luminance elements (and hence luminance samples) occur at half of the element positions of the array and are uniformly distributed over the entire array.",
+      "where": "Detailed description (FIGS. 1A/1B)",
+      "source": "bayer-us3971065",
+      "note": "Green = luminance (claim 2). The patent states \"half\" for luminance; it does NOT state 25% red / 25% blue explicitly — that follows from the remaining half being split by the two chrominance patterns alternating in alternate rows (derived, not quoted)."
+    },
+    {
+      "id": "bayer-green-red-blue-claim",
+      "value": null,
+      "unit": null,
+      "quote": "A device in accordance with claim 1 wherein said luminance-type elements are sensitive in the green region of the spectrum, and the two types of chrominance elements are sensitive in the red and blue regions of the spectrum, respectively.",
+      "where": "Claim 2",
+      "source": "bayer-us3971065"
+    },
+    {
+      "id": "bayer-alt-blue-eighth",
+      "value": 12.5,
+      "unit": "% of element population",
+      "quote": "By this arrangement, blue elements contribute only one-eighth of the element population",
+      "where": "Detailed description (FIG. 6 alternative)",
+      "source": "bayer-us3971065",
+      "note": "Alternative pattern only (not the standard Bayer pattern). 1/8 = 12.5%."
+    },
+    {
+      "id": "bayer-filing-date",
+      "value": 1975,
+      "unit": "year",
+      "quote": "1975-03-05",
+      "where": "Patent metadata: application/priority date 1975-03-05; publication date 1976-07-20",
+      "source": "bayer-us3971065",
+      "note": "Publication (issue) date 1976-07-20 from the same page."
+    },
+    {
+      "id": "bayer-issue-year",
+      "value": 1976,
+      "unit": "year",
+      "quote": "1976-07-20",
+      "where": "Patent metadata: publication date",
+      "source": "bayer-us3971065"
+    },
+    {
+      "id": "film-projection-24fps",
+      "value": 24,
+      "unit": "frames per second",
+      "quote": "When a motion picture film is viewed with a projector or other playback equipment, usually at a speed of 24 frames per second, you will see a moving image.",
+      "where": "Motion Picture definition",
+      "source": "nara-motion-picture-def"
+    },
+    {
+      "id": "sound-standard-24fps-late-1920s",
+      "value": 24,
+      "unit": "frames per second",
+      "quote": "By the late 1920s, 24 frames-per-second had been established as the standard for both film sound recording and projection, but when DeForest was making his Phonofilms, that standard was still in flux.",
+      "where": "Blog post body",
+      "source": "loc-silent-cal-2016"
+    },
+    {
+      "id": "phonofilm-coolidge-21fps",
+      "value": 21,
+      "unit": "frames per second",
+      "quote": "For instance, President Coolidge was filmed at about 21 frames-per-second, meaning it can’t be projected using modern equipment.",
+      "where": "Blog post body",
+      "source": "loc-silent-cal-2016"
+    },
+    {
+      "id": "35mm-perfs-per-frame",
+      "value": 4,
+      "unit": "perforations per frame",
+      "quote": "One can identify 35mm not only due to its size but also to its standardized four perforations (holes) per frame (or image) panel alongside its edge.",
+      "where": "35mm section",
+      "source": "loc-film-formats-2023"
+    },
+    {
+      "id": "35mm-introduced",
+      "value": 1892,
+      "unit": "year (approx.)",
+      "quote": "The first truly enduring format arrived via Thomas Edison and William Dickson and was developed around 1892.",
+      "where": "35mm section",
+      "source": "loc-film-formats-2023"
+    },
+    {
+      "id": "16mm-perfs-per-frame",
+      "value": 2,
+      "unit": "perforations per frame",
+      "quote": "Along with its size, 16mm is hallmarked with its two perforations per frame.",
+      "where": "16mm section",
+      "source": "loc-film-formats-2023"
+    },
+    {
+      "id": "16mm-introduced",
+      "value": 1923,
+      "unit": "year",
+      "quote": "This gauge of film was first introduced in 1923.",
+      "where": "16mm section",
+      "source": "loc-film-formats-2023"
+    },
+    {
+      "id": "8mm-introduced",
+      "value": 1932,
+      "unit": "year",
+      "quote": "It was first manufactured and made available in 1932, about 10 years after 16mm emerged.",
+      "where": "8mm section",
+      "source": "loc-film-formats-2023"
+    },
+    {
+      "id": "super8-introduced",
+      "value": 1965,
+      "unit": "year",
+      "quote": "Super 8: Super 8 film was introduced in 1965 and had the plus of being sound-friendly from the start.",
+      "where": "8mm section",
+      "source": "loc-film-formats-2023"
+    },
+    {
+      "id": "super16-introduced",
+      "value": 1969,
+      "unit": "year",
+      "quote": "Super 16 is a 16mm variant with just one sprocket hole and gives the filmmaker/user a wider width of picture or image. It was developed in 1969.",
+      "where": "16mm section",
+      "source": "loc-film-formats-2023"
+    },
+    {
+      "id": "imax-width",
+      "value": 70,
+      "unit": "mm",
+      "quote": "IMAX film stock is 70mm wide.",
+      "where": "IMAX section",
+      "source": "loc-film-formats-2023"
+    },
+    {
+      "id": "first-film-format-width",
+      "value": 90,
+      "unit": "mm",
+      "quote": "This format measured an impressive 90mm across and was developed by Etienne-Jules Marey, a Franco scientist.",
+      "where": "Introduction",
+      "source": "loc-film-formats-2023",
+      "note": "Created in France in 1888 per the preceding sentence."
+    },
+    {
+      "id": "nitrate-end-year",
+      "value": 1951,
+      "unit": "year (approx.)",
+      "quote": "The good news is that nitrate film stopped being used, largely, around 1951.",
+      "where": "NITRATE section",
+      "source": "loc-film-formats-2023"
+    },
+    {
+      "id": "nitrate-era-start",
+      "value": 1910,
+      "unit": "year",
+      "quote": "This material was most common between about 1910-1950.",
+      "where": "What is Cellulose Nitrate Film?",
+      "source": "nps-cog-14-8",
+      "note": "End year 1950."
+    },
+    {
+      "id": "nitrate-storage-temp",
+      "value": 40,
+      "unit": "°F",
+      "quote": "Store nitrate in cold dark storage in a vault or frost-free freezer at <40° F (<4.4 ° C), 20-30% RH.",
+      "where": "To Care for Your Nitrate table",
+      "source": "nps-cog-14-8",
+      "note": "Below 40 °F (4.4 °C), 20–30% RH."
+    },
+    {
+      "id": "nitrate-deterioration-doubling",
+      "value": 10,
+      "unit": "°F rise doubles deterioration rate",
+      "quote": "For every 10° F rise in temperature the deterioration rate doubles.",
+      "where": "To Care for Your Nitrate table",
+      "source": "nps-cog-14-8"
+    },
+    {
+      "id": "nitrate-self-ignition",
+      "value": 100,
+      "unit": "°F",
+      "quote": "Nitrate-base film is highly flammable (can self-ignite at ambient temperatures around 100 degrees F), cannot be extinguished once ignited, and is therefore a serious a fire hazard.",
+      "where": "Dealing with Nitrate Film",
+      "source": "loc-film-care"
+    },
+    {
+      "id": "nitrate-nfpa-threshold",
+      "value": 25,
+      "unit": "pounds",
+      "quote": "Quantities of nitrate film in excess of 25 pounds are subject to storage and handling standards prescribed by the National Fire Protection Association (NFPA 40: Standard for the Storage and Handling of Cellulose Nitrate Film ).",
+      "where": "Dealing with Nitrate Film",
+      "source": "loc-film-care"
+    },
+    {
+      "id": "film-storage-rh",
+      "value": null,
+      "unit": "% RH",
+      "quote": "A relatively dry (30-50% relative humidity), cool (room temperature or below), clean, and stable environment",
+      "where": "General Guidelines for the Proper Storage of Motion Picture Film",
+      "source": "loc-film-care",
+      "note": "30–50% RH."
+    },
+    {
+      "id": "color-photo-cold-storage",
+      "value": 14,
+      "unit": "°F",
+      "quote": "Keep original images in cold dark storage at 14°F (-10°C), 20-50% RH",
+      "where": "Cold Storage (p. 2)",
+      "source": "nps-cog-14-6"
+    },
+    {
+      "id": "color-life-doubling",
+      "value": 10,
+      "unit": "°F cut doubles life",
+      "quote": "Each 10°F cut in temperature will double the life expectancy of color images.",
+      "where": "Cold Storage (p. 2)",
+      "source": "nps-cog-14-6"
+    },
+    {
+      "id": "chromogenic-paper-introduced",
+      "value": 1942,
+      "unit": "year",
+      "quote": "When first introduced in 1942, these papers had fiber-based supports consisting of a paper support, thick baryta layer, and the emulsion layers.",
+      "where": "Subtractive Color Chromogenic Print",
+      "source": "nara-photographic-prints"
+    },
+    {
+      "id": "silver-gelatin-dop-introduced",
+      "value": 1880,
+      "unit": "decade (mid-1880s)",
+      "quote": "Silver Gelatin Developing-Out Papers (DOPs) made their first appearance in the mid-1880s and became the dominant printing process of the 20th century.",
+      "where": "Silver Gelatin Developing-Out",
+      "source": "nara-photographic-prints"
+    }
+  ]
+}

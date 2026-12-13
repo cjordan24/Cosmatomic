@@ -1,0 +1,973 @@
+{
+ "sources": [
+  {
+   "id": "fcc-2024-section-706-report",
+   "kind": "report",
+   "citation": "Federal Communications Commission. (2024). 2024 Section 706 Report, GN Docket No. 22-270, FCC 24-27 (adopted March 14, 2024; released March 18, 2024). https://docs.fcc.gov/public/attachments/FCC-24-27A1.pdf",
+   "title": "2024 Section 706 Report (FCC 24-27)",
+   "authors": "Federal Communications Commission",
+   "year": 2024,
+   "institution": "Federal Communications Commission",
+   "url": "https://docs.fcc.gov/public/attachments/FCC-24-27A1.pdf",
+   "license": "Public domain (U.S. Government work)",
+   "authorBio": null,
+   "usedFor": [
+    "fixed broadband speed benchmark 100/20 Mbps",
+    "long-term 1000/500 Mbps goal",
+    "latency definition and 100 ms standard",
+    "household 4K streaming speeds"
+   ]
+  },
+  {
+   "id": "fcc-mba-13th-fixed-report",
+   "kind": "report",
+   "citation": "Federal Communications Commission, Office of Engineering and Technology. (2023). Thirteenth Measuring Broadband America Fixed Broadband Report: A Report on Consumer Fixed Broadband Performance in the United States. https://data.fcc.gov/download/measuring-broadband-america/2023/2023-Fixed-Measuring-Broadband-America-Report.pdf",
+   "title": "Thirteenth Measuring Broadband America Fixed Broadband Report",
+   "authors": "Federal Communications Commission, Office of Engineering and Technology",
+   "year": 2023,
+   "institution": "Federal Communications Commission",
+   "url": "https://data.fcc.gov/download/measuring-broadband-america/2023/2023-Fixed-Measuring-Broadband-America-Report.pdf",
+   "license": "Public domain (U.S. Government work)",
+   "authorBio": null,
+   "usedFor": [
+    "latency and packet loss definitions",
+    "measured idle latency by technology"
+   ]
+  },
+  {
+   "id": "ntia-broadband-deployment-engineering",
+   "kind": "report",
+   "citation": "National Telecommunications and Information Administration, BroadbandUSA. (2025). Broadband Network Deployment Engineering: An Overview. https://broadbandusa.ntia.gov/sites/default/files/2025-10/Broadband_Network_Deployment_Engineering.pdf",
+   "title": "Broadband Network Deployment Engineering: An Overview",
+   "authors": "NTIA BroadbandUSA",
+   "year": 2025,
+   "institution": "National Telecommunications and Information Administration (U.S. Department of Commerce)",
+   "url": "https://broadbandusa.ntia.gov/sites/default/files/2025-10/Broadband_Network_Deployment_Engineering.pdf",
+   "license": "Public domain (U.S. Government work)",
+   "authorBio": null,
+   "usedFor": [
+    "fiber, HFC cable, DSL, fixed wireless, satellite descriptions"
+   ]
+  },
+  {
+   "id": "rfc-6349",
+   "kind": "standard",
+   "citation": "Constantine, B., Forget, G., Geib, R., & Schrage, R. (2011). Framework for TCP Throughput Testing. RFC 6349, Internet Engineering Task Force. https://www.rfc-editor.org/rfc/rfc6349",
+   "title": "Framework for TCP Throughput Testing (RFC 6349)",
+   "authors": "B. Constantine, G. Forget, R. Geib, R. Schrage",
+   "year": 2011,
+   "institution": "Internet Engineering Task Force (IETF)",
+   "url": "https://www.rfc-editor.org/rfc/rfc6349",
+   "doi": "10.17487/RFC6349",
+   "license": "IETF Trust; Simplified BSD License for code components (short quotes only)",
+   "authorBio": null,
+   "usedFor": [
+    "bandwidth-delay product definition and formula",
+    "example BDP and transfer-time tables"
+   ]
+  },
+  {
+   "id": "rfc-7323",
+   "kind": "standard",
+   "citation": "Borman, D., Braden, B., Jacobson, V., & Scheffenegger, R., Ed. (2014). TCP Extensions for High Performance. RFC 7323, Internet Engineering Task Force. https://www.rfc-editor.org/rfc/rfc7323",
+   "title": "TCP Extensions for High Performance (RFC 7323)",
+   "authors": "D. Borman, B. Braden, V. Jacobson, R. Scheffenegger (Ed.)",
+   "year": 2014,
+   "institution": "Internet Engineering Task Force (IETF)",
+   "url": "https://www.rfc-editor.org/rfc/rfc7323",
+   "doi": "10.17487/RFC7323",
+   "license": "IETF Trust (short quotes only)",
+   "authorBio": null,
+   "usedFor": [
+    "64 KiB unscaled window limit",
+    "window scale maximum 1 GiB"
+   ]
+  },
+  {
+   "id": "itu-r-bt-709-6",
+   "kind": "standard",
+   "citation": "International Telecommunication Union, Radiocommunication Sector. (2015). Recommendation ITU-R BT.709-6 (06/2015): Parameter values for the HDTV standards for production and international programme exchange. Geneva: ITU. https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf",
+   "title": "Recommendation ITU-R BT.709-6: Parameter values for the HDTV standards for production and international programme exchange",
+   "authors": "ITU-R",
+   "year": 2015,
+   "institution": "International Telecommunication Union",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf",
+   "license": "© ITU 2015, all rights reserved (short numeric table quotes only)",
+   "authorBio": null,
+   "usedFor": [
+    "HDTV samples per line, lines, bit depth, picture rates, sampling frequencies"
+   ]
+  },
+  {
+   "id": "itu-r-bt-2020-2",
+   "kind": "standard",
+   "citation": "International Telecommunication Union, Radiocommunication Sector. (2015). Recommendation ITU-R BT.2020-2 (10/2015): Parameter values for ultra-high definition television systems for production and international programme exchange. Geneva: ITU. https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf",
+   "title": "Recommendation ITU-R BT.2020-2: Parameter values for ultra-high definition television systems for production and international programme exchange",
+   "authors": "ITU-R",
+   "year": 2015,
+   "institution": "International Telecommunication Union",
+   "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf",
+   "license": "© ITU 2015, all rights reserved (short numeric table quotes only)",
+   "authorBio": null,
+   "usedFor": [
+    "UHDTV pixel counts, frame frequencies, bit depth, 4:4:4/4:2:2/4:2:0 definitions"
+   ]
+  },
+  {
+   "id": "loc-fdd-h264",
+   "kind": "database",
+   "citation": "Library of Congress. (2024). MPEG-4, Advanced Video Coding (Part 10) (H.264). Sustainability of Digital Formats: Planning for Library of Congress Collections. https://www.loc.gov/preservation/digital/formats/fdd/fdd000081.shtml",
+   "title": "MPEG-4, Advanced Video Coding (Part 10) (H.264)",
+   "authors": "Library of Congress, Digital Preservation",
+   "year": 2024,
+   "institution": "Library of Congress",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000081.shtml",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "authorBio": null,
+   "usedFor": [
+    "H.264/AVC description"
+   ]
+  },
+  {
+   "id": "loc-fdd-hevc",
+   "kind": "database",
+   "citation": "Library of Congress. (2022). High Efficiency Video Coding (HEVC) Family, H.265, MPEG-H Part 2. Sustainability of Digital Formats: Planning for Library of Congress Collections. https://www.loc.gov/preservation/digital/formats/fdd/fdd000530.shtml",
+   "title": "High Efficiency Video Coding (HEVC) Family, H.265, MPEG-H Part 2",
+   "authors": "Library of Congress, Digital Preservation",
+   "year": 2022,
+   "institution": "Library of Congress",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000530.shtml",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "authorBio": null,
+   "usedFor": [
+    "HEVC description and compression efficiency figures"
+   ]
+  },
+  {
+   "id": "loc-fdd-prores-422",
+   "kind": "database",
+   "citation": "Library of Congress. (2024). Apple ProRes 422 Codec Family. Sustainability of Digital Formats: Planning for Library of Congress Collections. https://www.loc.gov/preservation/digital/formats/fdd/fdd000389.shtml",
+   "title": "Apple ProRes 422 Codec Family",
+   "authors": "Library of Congress, Digital Preservation",
+   "year": 2024,
+   "institution": "Library of Congress",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000389.shtml",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "authorBio": null,
+   "usedFor": [
+    "ProRes description, chroma ratio notation"
+   ]
+  },
+  {
+   "id": "loc-fdd-ycbcr-422",
+   "kind": "database",
+   "citation": "Library of Congress. (2021). Uncompressed YCbCr Video Picture Stream Family (4:2:2). Sustainability of Digital Formats: Planning for Library of Congress Collections. https://www.loc.gov/preservation/digital/formats/fdd/fdd000352.shtml",
+   "title": "Uncompressed YCbCr Video Picture Stream Family (4:2:2)",
+   "authors": "Library of Congress, Digital Preservation",
+   "year": 2021,
+   "institution": "Library of Congress",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000352.shtml",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "authorBio": null,
+   "usedFor": [
+    "4:2:2 chroma subsampling explanation, video levels"
+   ]
+  },
+  {
+   "id": "loc-fdd-v210",
+   "kind": "database",
+   "citation": "Library of Congress. (2021). V210 Video Picture Encoding. Sustainability of Digital Formats: Planning for Library of Congress Collections. https://www.loc.gov/preservation/digital/formats/fdd/fdd000353.shtml",
+   "title": "V210 Video Picture Encoding",
+   "authors": "Library of Congress, Digital Preservation",
+   "year": 2021,
+   "institution": "Library of Congress",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000353.shtml",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "authorBio": null,
+   "usedFor": [
+    "10-bit 4:2:2 packing"
+   ]
+  },
+  {
+   "id": "loc-fdd-dpx",
+   "kind": "database",
+   "citation": "Library of Congress. (2024). Digital Moving-Picture Exchange (DPX), Version 2.0. Sustainability of Digital Formats: Planning for Library of Congress Collections. https://www.loc.gov/preservation/digital/formats/fdd/fdd000178.shtml",
+   "title": "Digital Moving-Picture Exchange (DPX), Version 2.0",
+   "authors": "Library of Congress, Digital Preservation",
+   "year": 2024,
+   "institution": "Library of Congress",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000178.shtml",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "authorBio": null,
+   "usedFor": [
+    "DPX description"
+   ]
+  },
+  {
+   "id": "loc-fdd-mxf",
+   "kind": "database",
+   "citation": "Library of Congress. (2024). Material Exchange Format (MXF). Sustainability of Digital Formats: Planning for Library of Congress Collections. https://www.loc.gov/preservation/digital/formats/fdd/fdd000013.shtml",
+   "title": "Material Exchange Format (MXF)",
+   "authors": "Library of Congress, Digital Preservation",
+   "year": 2024,
+   "institution": "Library of Congress",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000013.shtml",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "authorBio": null,
+   "usedFor": [
+    "MXF description"
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "id": "prod-fcc-broadband-speed-benchmark",
+   "title": "What a broadband speed benchmark means (100/20 Mbps)",
+   "pageTitle": "2024 Section 706 Report (FCC 24-27), paras. 22, 34, 118 and n. 4",
+   "url": "https://docs.fcc.gov/public/attachments/FCC-24-27A1.pdf",
+   "source": "fcc-2024-section-706-report",
+   "license": "Public domain (U.S. Government work)",
+   "citation": "Federal Communications Commission. (2024). 2024 Section 706 Report (FCC 24-27), paras. 22, 34, 118 and n. 4. Retrieved 2026-12-12, from https://docs.fcc.gov/public/attachments/FCC-24-27A1.pdf",
+   "sections": [
+    {
+     "heading": "Speed Benchmark",
+     "paragraphs": [
+      "We increase the fixed broadband speed benchmark from 25/3 Mbps to 100/20 Mbps based on the current state of broadband needs, usage, and deployment. We also adopt a long-term goal of 1,000 Mbps, or 1 gigabit per second (Gbps), download speed paired with 500 Mbps upload speed. The speed benchmark for determining whether broadband service constitutes advanced telecommunications capability is indisputably an evolving standard, which the Commission has previously raised on two separate occasions. […] We find that having “advanced telecommunications capability” for fixed broadband service requires access to download speeds of at least 100 Mbps and upload speeds of at least 20 Mbps.",
+      "When this Report presents broadband speed figures, both download and upload speeds are used. In the case of 100/20 Mbps, for example, we refer to broadband service that has a download speed of 100 Mbps and an upload speed of 20 Mbps."
+     ]
+    },
+    {
+     "heading": null,
+     "paragraphs": [
+      "Changes in the use of remote applications are not the only drivers of higher speed requirements. A combination of remote applications, streaming, and other needs play a role in household broadband use. Services such as video and music streaming applications necessitate access to higher speeds. For example, as 4K video increases in popularity, individual households may have an increasing number of 25 Mbps video streams serving applications such as video conferencing, telehealth, and remote learning, in addition to streaming of video entertainment and gaming.",
+      "Latency, which is the measure of the time it takes a packet of data to travel from one point in the network to another, and which is typically measured by round-trip time in milliseconds (ms), is an important and often-measured aspect of service quality. As a measurement of advanced telecommunications capability, latency can be critical because it affects a consumer’s ability to use real-time applications, including voice over Internet Protocol (VoIP), video calling, distance learning applications, and online gaming."
+     ]
+    }
+   ],
+   "omittedSentences": 1,
+   "topic": "internet"
+  },
+  {
+   "id": "prod-fcc-mba-latency-packet-loss",
+   "title": "Latency and packet loss: what else affects your connection",
+   "pageTitle": "Thirteenth Measuring Broadband America Fixed Broadband Report, Section C",
+   "url": "https://data.fcc.gov/download/measuring-broadband-america/2023/2023-Fixed-Measuring-Broadband-America-Report.pdf",
+   "source": "fcc-mba-13th-fixed-report",
+   "license": "Public domain (U.S. Government work)",
+   "citation": "Federal Communications Commission, Office of Engineering and Technology. (2023). Thirteenth Measuring Broadband America Fixed Broadband Report, Section C. Retrieved 2026-12-12, from https://data.fcc.gov/download/measuring-broadband-america/2023/2023-Fixed-Measuring-Broadband-America-Report.pdf",
+   "sections": [
+    {
+     "heading": "Use of Other Performance Metrics",
+     "paragraphs": [
+      "Although download and upload speeds remain the network performance metric of greatest interest to the typical consumer, we also spotlight two other key network performance metrics in this report: latency and packet loss. These metrics can affect significantly the customer’s overall service experience.",
+      "Latency is the roundtrip time it takes for a data packet to travel from one point across a network to another then for the response to travel back. High latencies may affect the perceived quality of some interactive services such as phone calls over the Internet, video chat and video conferencing, or online multiplayer games. All network access technologies have a minimum latency that is largely determined by the real-time service constraints of the technology. There are many other factors that affect latency though, including the location of the server with which one is communicating, the route and number of hops taken to reach the server, and whether or not there is any congestion on that route.",
+      "Packet loss measures the fraction of data packets sent that fail to be delivered to the intended destination. Packet loss may affect the perceived quality of applications that do not incorporate retransmission of lost packets, such as phone calls over the Internet, video chat, certain online multiplayer games, and certain video streaming services. During network congestion, both latency and packet loss typically increase. High packet loss degrades the achievable throughput and reliability of download and streaming applications. However, packet loss of a few tenths of a percent, for example, is common and is unlikely to affect significantly the perceived quality of most Internet applications."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "internet"
+  },
+  {
+   "id": "prod-ntia-broadband-technologies",
+   "title": "Fiber, cable, DSL, fixed wireless and satellite",
+   "pageTitle": "Broadband Network Deployment Engineering: An Overview (p. 4 technology table)",
+   "url": "https://broadbandusa.ntia.gov/sites/default/files/2025-10/Broadband_Network_Deployment_Engineering.pdf",
+   "source": "ntia-broadband-deployment-engineering",
+   "license": "Public domain (U.S. Government work)",
+   "citation": "NTIA BroadbandUSA. (2025). Broadband Network Deployment Engineering: An Overview (p. 4 technology table). Retrieved 2026-12-12, from https://broadbandusa.ntia.gov/sites/default/files/2025-10/Broadband_Network_Deployment_Engineering.pdf",
+   "sections": [
+    {
+     "heading": "Fiber",
+     "paragraphs": [
+      "Transmits data as pulses of light through fiber-optic cable made from glass or plastic",
+      "Speed: Fastest download and upload speeds on average"
+     ]
+    },
+    {
+     "heading": "Hybrid Fiber Coaxial (HFC)",
+     "paragraphs": [
+      "Transmits data through fiber that feeds into coaxial lines to the end user",
+      "Speed: Varies based on number of end users on coax segment; upload speed often slower than download speed under DOCSIS"
+     ]
+    },
+    {
+     "heading": "Digital Subscriber Line (DSL)",
+     "paragraphs": [
+      "Transmits data over existing copper phone lines",
+      "Speed: Slower on average; depends on length and quality of copper"
+     ]
+    },
+    {
+     "heading": "Wireless broadband",
+     "paragraphs": [
+      "Fixed Wireless Access (FWA) transmits data over radio waves between two fixed points",
+      "Low Earth Orbit (LEO) Satellite transmits data over radio waves using constellations of satellites <1k miles above earth",
+      "Geosynchronous Equatorial Orbit (GEO) Satellite transmits data over radio waves using several geostationary satellites 22k miles above earth"
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "internet"
+  },
+  {
+   "id": "prod-loc-h264-avc",
+   "title": "H.264 / AVC video compression",
+   "pageTitle": "MPEG-4, Advanced Video Coding (Part 10) (H.264)",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000081.shtml",
+   "source": "loc-fdd-h264",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "citation": "Library of Congress. (2024). MPEG-4, Advanced Video Coding (Part 10) (H.264). Retrieved 2026-12-12, from https://www.loc.gov/preservation/digital/formats/fdd/fdd000081.shtml",
+   "sections": [
+    {
+     "heading": "Description",
+     "paragraphs": [
+      "Compression encoding for video identical to ITU-T (International Telecommunications Union-Telecommunication Standardization Sector) recommendation ITU-T H.264. MPEG-4_V based on H.263 is a sibling that appears to be less widely adopted. In order to distinguish the two, technical writers sometimes call this encoding H.264 video and the other MPEG-4 video. An overview of AVC encoding is provided in Notes below."
+     ]
+    },
+    {
+     "heading": "Production phase",
+     "paragraphs": [
+      "Generally a final-state (end-user delivery) format, although the FRExt additions will serve middle-state postproduction and archiving uses."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "video-format"
+  },
+  {
+   "id": "prod-loc-hevc-h265",
+   "title": "HEVC / H.265 video compression",
+   "pageTitle": "High Efficiency Video Coding (HEVC) Family, H.265, MPEG-H Part 2",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000530.shtml",
+   "source": "loc-fdd-hevc",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "citation": "Library of Congress. (2022). High Efficiency Video Coding (HEVC) Family, H.265, MPEG-H Part 2. Retrieved 2026-12-12, from https://www.loc.gov/preservation/digital/formats/fdd/fdd000530.shtml",
+   "sections": [
+    {
+     "heading": "Description",
+     "paragraphs": [
+      "High Efficiency Video Coding (HEVC) is an international standard defined jointly by ISO/IEC (as ISO/IEC 23008-2) and ITU-T (as H.265) and also referred to as MPEG-H Part 2. It was first published in 2013. HEVC was seen as an evolution of earlier video coding specifications, namely ITU-T H.261 (MPEG-1), ITU-T H.262 (MPEG-2), ITU-T H.263 (MPEG-4, Visual Coding) and ITU-T H.264 (MPEG-4, Advanced Video Coding). HEVC was developed in response to the growing need for higher compression of moving pictures for various applications such as streaming, videoconferencing, digital storage media and television broadcasting. The HEVC syntax was designed to enable the use of the coded video representation in a flexible manner for a wide variety of network environments and to enable a high compression capability for a desired image or video quality.",
+      "HEVC is a important advance on AVC (H.264), in that it supports higher bit depths and enhanced chroma formats, including the use of full-resolution chroma (4:4:4). It might be assumed that a greater number of pixels in the source data signal leads to larger files and greater demand for transmission bandwidth. However, key innovations designed to support efficient compression mean that this is not necessarily the case. Chapter 9 of High Efficiency Video Coding (HEVC): Algorithms and Architectures describes in detail comparisons using objective and subjective measures in compression performance of the reference software for HEVC and AVC for a varied test set of video sequences. The objective evaluation used average differences of R-D (rate-distortion) curves based on PSNR (peak signal to noise ratio) measured against bit rate. Based on this objective measure, an overall performance improvement of of HEVC over AVC was between 22% and 43% for four different choices of coding parameters aimed at different use cases. Results of subjective evaluation tests indicated that an even higher bit rate saving in the ranges of 55–87% could be achieved. A separate objective evaluation of video sequences in the larger 4k resolution (3,840 x 2,160 pixels) showed up to 76% improvement.",
+      "One of the major features that contribute significantly to the coding efficiency of H.265 (HEVC), particularly for high resolution formats, is the usage of flexible block sizes for coding and transforms. Unlike H.264 (AVC), where the basic coding block is a macroblock of fixed size 16x16, H.265 (HEVC) defines a Coding Tree Unit (CTU) of a maximum size of 64x64. Each CTU can be divided into smaller units in a hierarchical manner (known as a quad-tree) and can represent smaller blocks of size 4x4. Similarly, the transforms used in H.265 (HEVC) can have different sizes, starting from 4x4 and going up to 32x32."
+     ]
+    },
+    {
+     "heading": "Production phase",
+     "paragraphs": [
+      "Can be used at any phase of video production. Incorporated into some cameras and mobile devices for capture (initial state). Employed in formats used for end-user delivery (final-state), particularly for streaming. Can also serve middle-state postproduction and archiving uses. Has profiles to support different use cases."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "video-format"
+  },
+  {
+   "id": "prod-loc-apple-prores-422",
+   "title": "Apple ProRes 422: an editing (intermediate) codec",
+   "pageTitle": "Apple ProRes 422 Codec Family",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000389.shtml",
+   "source": "loc-fdd-prores-422",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "citation": "Library of Congress. (2024). Apple ProRes 422 Codec Family. Retrieved 2026-12-12, from https://www.loc.gov/preservation/digital/formats/fdd/fdd000389.shtml",
+   "sections": [
+    {
+     "heading": "Description",
+     "paragraphs": [
+      "Apple ProRes is a family of proprietary, lossy compressed, high quality video intermediate codecs primarily supported by the Final Cut Pro (FCP) suite of post-production and editing software programs. There are two main branches of Apple ProRes: the Apple ProRes 422 Codec Family (described here) and the Apple ProRes 4444 Codec Family.",
+      "The three digits in the name represent the chroma values. Chroma subsampling is usually expressed as a three-part ratio (4:2:2 in the case of ProRes422) although it may also include a fourth part (e.g., 4:4:4:4), when alpha or transparency data is part of the stream as is the case for ProRes4444. […] The three key parts of the ratio are as follows, omitting the alpha channel:"
+     ]
+    },
+    {
+     "heading": null,
+     "paragraphs": [
+      "J: horizontal sampling reference (width of the conceptual region). Usually and in this case: 4.",
+      "a: number of chrominance samples (Cr, Cb) in the first row of J pixels. In this case: 2.",
+      "b: number of (additional) chrominance samples (Cr, Cb) in the second row of J pixels. In this case: 2.",
+      "ProRes was designed to be a high quality intermediate codec that keeps post-production workflow data at 10-bit quality, with a bandwidth low enough to be usable for the majority of FCP users."
+     ]
+    }
+   ],
+   "omittedSentences": 1,
+   "topic": "video-format"
+  },
+  {
+   "id": "prod-loc-chroma-subsampling-422",
+   "title": "Chroma subsampling: what 4:2:2 means",
+   "pageTitle": "Uncompressed YCbCr Video Picture Stream Family (4:2:2)",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000352.shtml",
+   "source": "loc-fdd-ycbcr-422",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "citation": "Library of Congress. (2021). Uncompressed YCbCr Video Picture Stream Family (4:2:2). Retrieved 2026-12-12, from https://www.loc.gov/preservation/digital/formats/fdd/fdd000352.shtml",
+   "sections": [
+    {
+     "heading": "Description",
+     "paragraphs": [
+      "A digital, color-difference component video picture stream in which the two chroma components are sampled at half the rate of luma. Reducing the horizontal chroma resolution by one-half reduces the bandwidth of the uncompressed video signal by one-third with little visual impact. As noted in the Vid_Unc_Pix format description, broadcast professionals designate the three components as YCbCr (or Y'CbCr), while specialists in data networks and computer applications tend to use the term YUV (or Y'UV).",
+      "Chroma subsampling is usually expressed as a three-part ratio (in this case 4:2:2) although it may also include a fourth part (e.g., 4:2:2:4), when alpha or transparency data is part of the stream. […] The three key parts of the ratio are as follows, omitting the alpha channel:"
+     ]
+    },
+    {
+     "heading": null,
+     "paragraphs": [
+      "J: horizontal sampling reference (width of the conceptual region). Usually and in this case: 4.",
+      "a: number of chrominance samples (Cr, Cb) in the first row of J pixels. In this case: 2.",
+      "b: number of (additional) chrominance samples (Cr, Cb) in the second row of J pixels. In this case: 2.",
+      "For 4:2:2 picture data, the conceptual region consists of a block of eight pixels that \"contains\" 12 samples: 8 luma and 4 chroma."
+     ]
+    }
+   ],
+   "omittedSentences": 1,
+   "topic": "video-format"
+  },
+  {
+   "id": "prod-loc-dpx",
+   "title": "DPX: frame-by-frame image files for film",
+   "pageTitle": "Digital Moving-Picture Exchange (DPX), Version 2.0",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000178.shtml",
+   "source": "loc-fdd-dpx",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "citation": "Library of Congress. (2024). Digital Moving-Picture Exchange (DPX), Version 2.0. Retrieved 2026-12-12, from https://www.loc.gov/preservation/digital/formats/fdd/fdd000178.shtml",
+   "sections": [
+    {
+     "heading": "Description",
+     "paragraphs": [
+      "File format for the exchange of resolution-independent, pixel-based (bitmapped) images, intended for very high quality moving image content for theatrical distribution; DPX masters provide the input for film recording (digital images back to film for projection) or D-Cinema digital projection systems. Each DPX file represents a single image with a single component, e.g., luma, or multiple components, e.g., red, green, blue; or Cb, Y, Cr (chroma-luma data). Many variations in multiple component data are supported. DPX images may be produced by scanning film or by using a camera that produces a DPX output.",
+      "DPX is intended to carry picture data; its developers assumed that sound would be carried in separate formats, e.g., WAVE files, and this is the general practice. Nevertheless, a few organizations scan an image area large enough to include optical soundtracks and at least one software application (AEO Light) can convert this image data to sound."
+     ]
+    },
+    {
+     "heading": "Production phase",
+     "paragraphs": [
+      "Typically a middle-state format for material exchange, \"post-production\" in movie industry parlance, or archiving; in some circumstances may be a initial state format, i.e., \"production,\" when digital cameras are employed."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "video-format"
+  },
+  {
+   "id": "prod-loc-mxf",
+   "title": "MXF: the professional video wrapper",
+   "pageTitle": "Material Exchange Format (MXF)",
+   "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000013.shtml",
+   "source": "loc-fdd-mxf",
+   "license": "Public domain (U.S. Government work, Library of Congress)",
+   "citation": "Library of Congress. (2024). Material Exchange Format (MXF). Retrieved 2026-12-12, from https://www.loc.gov/preservation/digital/formats/fdd/fdd000013.shtml",
+   "sections": [
+    {
+     "heading": "Description",
+     "paragraphs": [
+      "Object-based file format that wraps video, audio, and other bitstreams (\"essences\"), optimized for content interchange or archiving by creators and/or distributors, and intended for implementation in devices ranging from cameras and video recorders to computer systems. In effect, the format bundles the essences and what amounts to an \"edit decision list\" (data used by audio-visual content editing systems) in an unambiguous way that is essence-agnostic and metadata-aware.",
+      "Although the specification allows for complex, multipart objects, most commentators say \"MXF should be seen as the 'digital equivalent of videotape,'\" an allusion to videotape's simple, linear structure. See Notes for a comparison to MXF's supertype, AAF_1_1, which most commentators describe as \"allowing for the expression of complex relationships between parts\" and \"wrapping all elements of a project for continued production or archiving.\"",
+      "Essences are wrapped in containers, implementations of the MXF_GC (MXF Format Generic Container) for specific encodings. Essences are generally internal (within the MXF file); they may be external (and identified by reference), although this is discouraged. [Must external essences be in the same types of containers? Comments welcome.]"
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "video-format"
+  }
+ ],
+ "facts": [
+  {
+   "id": "fcc-fixed-benchmark-download",
+   "value": 100,
+   "unit": "Mbps",
+   "quote": "We increase the fixed broadband speed benchmark from 25/3 Mbps to 100/20 Mbps based on the current state of broadband needs, usage, and deployment.",
+   "where": "Section IV.A.1.a, para. 22",
+   "source": "fcc-2024-section-706-report",
+   "note": "Download half of the 100/20 Mbps benchmark"
+  },
+  {
+   "id": "fcc-fixed-benchmark-upload",
+   "value": 20,
+   "unit": "Mbps",
+   "quote": "We increase the fixed broadband speed benchmark from 25/3 Mbps to 100/20 Mbps based on the current state of broadband needs, usage, and deployment.",
+   "where": "Section IV.A.1.a, para. 22",
+   "source": "fcc-2024-section-706-report",
+   "note": "Upload half of the 100/20 Mbps benchmark"
+  },
+  {
+   "id": "fcc-previous-benchmark-download",
+   "value": 25,
+   "unit": "Mbps",
+   "quote": "We increase the fixed broadband speed benchmark from 25/3 Mbps to 100/20 Mbps based on the current state of broadband needs, usage, and deployment.",
+   "where": "para. 22",
+   "source": "fcc-2024-section-706-report",
+   "note": "Previous (2015) benchmark 25/3 Mbps"
+  },
+  {
+   "id": "fcc-previous-benchmark-upload",
+   "value": 3,
+   "unit": "Mbps",
+   "quote": "We increase the fixed broadband speed benchmark from 25/3 Mbps to 100/20 Mbps based on the current state of broadband needs, usage, and deployment.",
+   "where": "para. 22",
+   "source": "fcc-2024-section-706-report"
+  },
+  {
+   "id": "fcc-long-term-goal-download",
+   "value": 1000,
+   "unit": "Mbps",
+   "quote": "We also adopt a long-term goal of 1,000 Mbps, or 1 gigabit per second (Gbps), download speed paired with 500 Mbps upload speed.",
+   "where": "para. 22",
+   "source": "fcc-2024-section-706-report"
+  },
+  {
+   "id": "fcc-long-term-goal-upload",
+   "value": 500,
+   "unit": "Mbps",
+   "quote": "We also adopt a long-term goal of 1,000 Mbps, or 1 gigabit per second (Gbps), download speed paired with 500 Mbps upload speed.",
+   "where": "para. 22",
+   "source": "fcc-2024-section-706-report"
+  },
+  {
+   "id": "fcc-4k-stream",
+   "value": 25,
+   "unit": "Mbps",
+   "quote": "For example, as 4K video increases in popularity, individual households may have an increasing number of 25 Mbps video streams serving applications such as video conferencing, telehealth, and remote learning, in addition to streaming of video entertainment and gaming.",
+   "where": "para. 34",
+   "source": "fcc-2024-section-706-report"
+  },
+  {
+   "id": "fcc-4k-live-upload-min",
+   "value": 8,
+   "unit": "Mbps",
+   "quote": "4K live streams can require between 8 Mbps and 50 Mbps upload depending on, among other things, frame rate.",
+   "where": "para. 40",
+   "source": "fcc-2024-section-706-report"
+  },
+  {
+   "id": "fcc-4k-live-upload-max",
+   "value": 50,
+   "unit": "Mbps",
+   "quote": "4K live streams can require between 8 Mbps and 50 Mbps upload depending on, among other things, frame rate.",
+   "where": "para. 40",
+   "source": "fcc-2024-section-706-report"
+  },
+  {
+   "id": "fcc-720p-call-upload",
+   "value": 1.2,
+   "unit": "Mbps",
+   "quote": "Zoom suggests 1.2 Mbps upload for a single 720p one-on-one video call and far more for higher quality video (3.8 Mbps) and video calls with groups of people (2.6-3.8 Mbps).",
+   "where": "para. 40",
+   "source": "fcc-2024-section-706-report",
+   "note": "FCC citing Zoom"
+  },
+  {
+   "id": "fcc-graphics-telework",
+   "value": 45,
+   "unit": "Mbps",
+   "quote": "Graphics-intensive telework, alone, can require 45 Mbps or more.",
+   "where": "para. 33",
+   "source": "fcc-2024-section-706-report"
+  },
+  {
+   "id": "fcc-latency-standard",
+   "value": 100,
+   "unit": "ms",
+   "quote": "the Commission has operationalized this standard for performance measurement purposes to mean that 95% or more of all peak period measurements (also referred to as observations) of network round trip latency are at or below 100 milliseconds (ms).",
+   "where": "para. 118",
+   "source": "fcc-2024-section-706-report"
+  },
+  {
+   "id": "fcc-unserved-100-20-share",
+   "value": 7,
+   "unit": "%",
+   "quote": "100/20 Mbps terrestrial fixed broadband service has not been physically deployed to approximately 7% of Americans.",
+   "where": "Section I, para. 4",
+   "source": "fcc-2024-section-706-report",
+   "note": "Footnote marker '4' removed after 'service'"
+  },
+  {
+   "id": "mba-idle-latency-dsl-range",
+   "value": "23–34",
+   "unit": "ms",
+   "quote": "Measured idle latencies for DSL (between 23 ms to 34 ms) were slightly higher than those for cable (12 ms to 24 ms), and idle latencies were lowest for fiber ISPs (7 ms to 14 ms).",
+   "where": "Section on latency, Chart 6 discussion",
+   "source": "fcc-mba-13th-fixed-report",
+   "note": "min 23, max 34"
+  },
+  {
+   "id": "mba-idle-latency-cable-range",
+   "value": "12–24",
+   "unit": "ms",
+   "quote": "Measured idle latencies for DSL (between 23 ms to 34 ms) were slightly higher than those for cable (12 ms to 24 ms), and idle latencies were lowest for fiber ISPs (7 ms to 14 ms).",
+   "where": "Chart 6 discussion",
+   "source": "fcc-mba-13th-fixed-report",
+   "note": "min 12, max 24"
+  },
+  {
+   "id": "mba-idle-latency-fiber-range",
+   "value": "7–14",
+   "unit": "ms",
+   "quote": "Measured idle latencies for DSL (between 23 ms to 34 ms) were slightly higher than those for cable (12 ms to 24 ms), and idle latencies were lowest for fiber ISPs (7 ms to 14 ms).",
+   "where": "Chart 6 discussion",
+   "source": "fcc-mba-13th-fixed-report",
+   "note": "min 7, max 14"
+  },
+  {
+   "id": "mba-weighted-avg-advertised-download",
+   "value": 467,
+   "unit": "Mbps",
+   "quote": "The weighted average advertised download speed of the participating ISPs was 467 Mbps, representing an increase of 52% from the Twelfth Report and 141% from the Eleventh Report.",
+   "where": "Section A, Major Findings",
+   "source": "fcc-mba-13th-fixed-report",
+   "note": "Footnote marker '5' removed after 'average'"
+  },
+  {
+   "id": "mba-4k-bitrate",
+   "value": "15–18",
+   "unit": "Mbps",
+   "quote": "This technology has such an effect because the bit rate for 4K video at about 15 to 18 Mbps is more than double the HD video bit rate and nine times more than Standard-Definition (SD) video bit rate.",
+   "where": "Footnote 10 (FCC quoting Cisco Annual Internet Report 2018-2023)",
+   "source": "fcc-mba-13th-fixed-report",
+   "note": "Quoted by FCC from Cisco; vendor origin—use with attribution"
+  },
+  {
+   "id": "rfc6349-bdp-formula",
+   "value": "BDP (bits) = RTT (sec) X BB (bps)",
+   "unit": "formula",
+   "quote": "BDP (bits) = RTT (sec) X BB (bps)",
+   "where": "Section 3.3.1",
+   "source": "rfc-6349",
+   "note": "BB = Bottleneck Bandwidth, the lowest bandwidth along the complete path"
+  },
+  {
+   "id": "rfc6349-bdp-definition",
+   "value": null,
+   "unit": "definition",
+   "quote": "Bandwidth-Delay Product (BDP) refers to the product of a data link's capacity (in bits per second) and its end-to-end delay (in seconds).",
+   "where": "Section 1.1 Terminology",
+   "source": "rfc-6349"
+  },
+  {
+   "id": "rfc6349-min-rwnd-formula",
+   "value": "Minimum required TCP RWND = BDP / 8",
+   "unit": "formula",
+   "quote": "Minimum required TCP RWND = BDP / 8",
+   "where": "Section 3.3.1",
+   "source": "rfc-6349",
+   "note": "Result in bytes"
+  },
+  {
+   "id": "rfc6349-t3-example-bdp",
+   "value": 1105000,
+   "unit": "bits",
+   "quote": "As an example, on a T3 link with 25-ms RTT, the BDP would equal ~1,105,000 bits, and the minimum required TCP RWND would be ~138 KB.",
+   "where": "Section 3.3.1",
+   "source": "rfc-6349"
+  },
+  {
+   "id": "rfc6349-adsl-downstream-bdp",
+   "value": 450000,
+   "unit": "bits",
+   "quote": "An asymmetrical-path example would be a 90-ms RTT ADSL line with 5 Mbps downstream and 640 Kbps upstream. The downstream BDP would equal ~450,000 bits, while the upstream one would be only ~57,600 bits.",
+   "where": "Section 3.3.1",
+   "source": "rfc-6349"
+  },
+  {
+   "id": "rfc6349-table-100mbps-1ms-bdp",
+   "value": 100000,
+   "unit": "bits",
+   "quote": "100.000         1.00          100,000             12.50",
+   "where": "Table 3.3.1 (Link Speed Mbps, RTT ms, BDP bits, Min TCP RWND KBytes)",
+   "source": "rfc-6349"
+  },
+  {
+   "id": "rfc6349-table-1gbps-1ms-bdp",
+   "value": 1000000,
+   "unit": "bits",
+   "quote": "1,000.000         1.00        1,000,000            125.00",
+   "where": "Table 3.3.1",
+   "source": "rfc-6349"
+  },
+  {
+   "id": "rfc6349-table-10gbps-0.3ms-bdp",
+   "value": 3000000,
+   "unit": "bits",
+   "quote": "10,000.000         0.30        3,000,000            375.00",
+   "where": "Table 3.3.1",
+   "source": "rfc-6349"
+  },
+  {
+   "id": "rfc6349-100mb-file-100mbps",
+   "value": 9.0,
+   "unit": "s",
+   "quote": "100.000     2.00        25.0           94.9               9.0",
+   "where": "Table 4.1.2 (Link Speed Mbps, RTT ms, BDP KBytes, Max Achievable TCP Throughput Mbps, Ideal TCP Transfer Time s for a 100-MB file)",
+   "source": "rfc-6349"
+  },
+  {
+   "id": "rfc6349-100mb-file-1gbps",
+   "value": 1.0,
+   "unit": "s",
+   "quote": "1,000.000     1.00       125.0          949.2               1.0",
+   "where": "Table 4.1.2",
+   "source": "rfc-6349"
+  },
+  {
+   "id": "rfc6349-100mb-in-bits",
+   "value": 800,
+   "unit": "Mbit",
+   "quote": "For a 100-MB file (100 X 8 = 800 Mbits), the Ideal TCP Transfer Time is derived as follows:",
+   "where": "Section 4.1.2",
+   "source": "rfc-6349",
+   "note": "Formula: Ideal TCP Transfer Time = 800 Mbits / Maximum Achievable TCP Throughput"
+  },
+  {
+   "id": "rfc7323-unscaled-window",
+   "value": 65536,
+   "unit": "bytes",
+   "quote": "The TCP header uses a 16-bit field to report the receive window size to the sender. Therefore, the largest window that can be used is 2^16 = 64 KiB.",
+   "where": "Section 1.1 (1) Window Size Limit",
+   "source": "rfc-7323",
+   "note": "Maximum unscaled window value is 2^16 - 1 = 65,535 bytes ('at most 2^16 - 1 (the maximum unscaled window)', Section 2.3)"
+  },
+  {
+   "id": "rfc7323-max-scaled-window",
+   "value": 1073741824,
+   "unit": "bytes",
+   "quote": "The maximum scale exponent is limited to 14 for a maximum permissible receive window size of 1 GiB (2^(14+16)).",
+   "where": "Section 2.2",
+   "source": "rfc-7323"
+  },
+  {
+   "id": "rfc7323-max-shift",
+   "value": 14,
+   "unit": "exponent",
+   "quote": "Thus, the shift count MUST be limited to 14 (which allows windows of 2^30 = 1 GiB).",
+   "where": "Section 2.3",
+   "source": "rfc-7323"
+  },
+  {
+   "id": "bt709-samples-per-active-line",
+   "value": 1920,
+   "unit": "samples",
+   "quote": "2.2 Samples per active line 1 920",
+   "where": "Part 2, Table item 2.2 Picture characteristics",
+   "source": "itu-r-bt-709-6"
+  },
+  {
+   "id": "bt709-active-lines",
+   "value": 1080,
+   "unit": "lines",
+   "quote": "2.4 Active lines per picture 1 080",
+   "where": "Part 2, item 2.4",
+   "source": "itu-r-bt-709-6"
+  },
+  {
+   "id": "bt709-chroma-samples-per-line",
+   "value": 960,
+   "unit": "samples",
+   "quote": "4.4 Number of active samples per line – R, G, B, Y – CB, CR 1 920 960",
+   "where": "Part 2, item 4.4 (4:2:2 colour-difference samples)",
+   "source": "itu-r-bt-709-6"
+  },
+  {
+   "id": "bt709-bit-depth",
+   "value": "8 or 10",
+   "unit": "bits/component",
+   "quote": "4.5 Coding format Linear 8 or 10 bits/component",
+   "where": "Part 2, item 4.5",
+   "source": "itu-r-bt-709-6"
+  },
+  {
+   "id": "bt709-picture-rates",
+   "value": "60, 60/1.001, 50, 30, 30/1.001, 25, 24, 24/1.001",
+   "unit": "Hz",
+   "quote": "5.5 Picture rate (Hz) 60, 60/1.001 30, 30/1.001 50 25 24, 24/1.001",
+   "where": "Part 2, item 5.5 Picture scanning characteristics",
+   "source": "itu-r-bt-709-6"
+  },
+  {
+   "id": "bt709-total-lines",
+   "value": 1125,
+   "unit": "lines",
+   "quote": "5.2 Total number of lines 1 125",
+   "where": "Part 2, item 5.2",
+   "source": "itu-r-bt-709-6"
+  },
+  {
+   "id": "bt709-luma-sampling-60p",
+   "value": 148.5,
+   "unit": "MHz",
+   "quote": "5.8 Sampling frequency – R, G, B, Y (MHz) 148.5, 148.5/1.001 74.25, 74.25/1.001 148.5 74.25 74.25, 74.25/1.001",
+   "where": "Part 2, item 5.8 (148.5 MHz for 60/P and 50/P systems)",
+   "source": "itu-r-bt-709-6"
+  },
+  {
+   "id": "bt709-samples-full-line-60",
+   "value": 2200,
+   "unit": "samples",
+   "quote": "5.6 Samples per full line – R, G, B, Y – CB, CR 2 200 1 100 2 640 1 320 2 750 1 375",
+   "where": "Part 2, item 5.6 (2 200 for 60/30 Hz systems)",
+   "source": "itu-r-bt-709-6"
+  },
+  {
+   "id": "bt2020-pixel-count-8k",
+   "value": "7680 × 4320",
+   "unit": "pixels",
+   "quote": "Pixel count Horizontal × vertical 7 680 × 4 320 3 840 × 2 160",
+   "where": "Table 1 Picture spatial characteristics",
+   "source": "itu-r-bt-2020-2"
+  },
+  {
+   "id": "bt2020-pixel-count-4k",
+   "value": "3840 × 2160",
+   "unit": "pixels",
+   "quote": "Pixel count Horizontal × vertical 7 680 × 4 320 3 840 × 2 160",
+   "where": "Table 1",
+   "source": "itu-r-bt-2020-2"
+  },
+  {
+   "id": "bt2020-frame-frequencies",
+   "value": "120, 120/1.001, 100, 60, 60/1.001, 50, 30, 30/1.001, 25, 24, 24/1.001",
+   "unit": "Hz",
+   "quote": "Frame frequency (Hz) 120, 120/1.001, 100, 60, 60/1.001, 50, 30, 30/1.001, 25, 24, 24/1.001",
+   "where": "Table 2 Picture temporal characteristics",
+   "source": "itu-r-bt-2020-2",
+   "note": "Scan mode: Progressive"
+  },
+  {
+   "id": "bt2020-bit-depth",
+   "value": "10 or 12",
+   "unit": "bits per component",
+   "quote": "Coding format 10 or 12 bits per component",
+   "where": "Table 5 Digital representation",
+   "source": "itu-r-bt-2020-2"
+  },
+  {
+   "id": "bt2020-422-definition",
+   "value": null,
+   "unit": "definition",
+   "quote": "4:2:2 system: Horizontally subsampled by a factor of two with respect to the Y' (Y'C) component.",
+   "where": "Table 5, Sampling lattice C'B, C'R",
+   "source": "itu-r-bt-2020-2",
+   "note": "Table cell; column header '4:2:2 system' joined to its cell text"
+  },
+  {
+   "id": "bt2020-420-definition",
+   "value": null,
+   "unit": "definition",
+   "quote": "4:2:0 system: Horizontally and vertically subsampled by a factor of two with respect to the Y' (Y'C) component.",
+   "where": "Table 5",
+   "source": "itu-r-bt-2020-2",
+   "note": "Table cell; column header joined"
+  },
+  {
+   "id": "bt2020-444-definition",
+   "value": null,
+   "unit": "definition",
+   "quote": "4:4:4 system: Each has the same number of horizontal samples as the Y' (Y'C) component.",
+   "where": "Table 5",
+   "source": "itu-r-bt-2020-2",
+   "note": "Table cell; column header joined"
+  },
+  {
+   "id": "loc-422-bandwidth-saving",
+   "value": 0.3333,
+   "unit": "fraction",
+   "quote": "Reducing the horizontal chroma resolution by one-half reduces the bandwidth of the uncompressed video signal by one-third with little visual impact.",
+   "where": "Description",
+   "source": "loc-fdd-ycbcr-422"
+  },
+  {
+   "id": "loc-422-samples-per-8-pixels",
+   "value": 12,
+   "unit": "samples per 8 pixels",
+   "quote": "For 4:2:2 picture data, the conceptual region consists of a block of eight pixels that \"contains\" 12 samples: 8 luma and 4 chroma.",
+   "where": "Description",
+   "source": "loc-fdd-ycbcr-422"
+  },
+  {
+   "id": "loc-video-range-luma",
+   "value": "16-235",
+   "unit": "8-bit code values",
+   "quote": "These levels carry values from 16-235 for Y and 16-240 for Cr and Cb, assuming 8 bits per sample (higher values if 10-bit).",
+   "where": "Description",
+   "source": "loc-fdd-ycbcr-422"
+  },
+  {
+   "id": "loc-bt601-samples",
+   "value": 720,
+   "unit": "luminance samples per line",
+   "quote": "BT.601 encoding of North American 525-line 60 Hz and European (and other) 625-line 50 Hz signals (both interlaced) yields 720 luminance samples and 360 chrominance samples per line (non-square pixels).",
+   "where": "Description",
+   "source": "loc-fdd-ycbcr-422"
+  },
+  {
+   "id": "loc-hevc-objective-gain",
+   "value": "22–43",
+   "unit": "% improvement over AVC",
+   "quote": "Based on this objective measure, an overall performance improvement of of HEVC over AVC was between 22% and 43% for four different choices of coding parameters aimed at different use cases.",
+   "where": "Description",
+   "source": "loc-fdd-hevc",
+   "note": "'of of' is verbatim in source"
+  },
+  {
+   "id": "loc-hevc-subjective-saving",
+   "value": "55–87",
+   "unit": "% bit-rate saving",
+   "quote": "Results of subjective evaluation tests indicated that an even higher bit rate saving in the ranges of 55–87% could be achieved.",
+   "where": "Description",
+   "source": "loc-fdd-hevc"
+  },
+  {
+   "id": "loc-hevc-4k-gain",
+   "value": 76,
+   "unit": "% (up to)",
+   "quote": "A separate objective evaluation of video sequences in the larger 4k resolution (3,840 x 2,160 pixels) showed up to 76% improvement.",
+   "where": "Description",
+   "source": "loc-fdd-hevc"
+  },
+  {
+   "id": "loc-hevc-ctu-size",
+   "value": 64,
+   "unit": "pixels (64x64 max CTU)",
+   "quote": "Unlike H.264 (AVC), where the basic coding block is a macroblock of fixed size 16x16, H.265 (HEVC) defines a Coding Tree Unit (CTU) of a maximum size of 64x64.",
+   "where": "Description",
+   "source": "loc-fdd-hevc"
+  },
+  {
+   "id": "loc-hevc-first-published",
+   "value": 2013,
+   "unit": "year",
+   "quote": "It was first published in 2013.",
+   "where": "Description",
+   "source": "loc-fdd-hevc"
+  },
+  {
+   "id": "loc-prores-bit-depth",
+   "value": 10,
+   "unit": "bits",
+   "quote": "ProRes was designed to be a high quality intermediate codec that keeps post-production workflow data at 10-bit quality, with a bandwidth low enough to be usable for the majority of FCP users.",
+   "where": "Description",
+   "source": "loc-fdd-prores-422"
+  },
+  {
+   "id": "loc-prores-compression-ratio-max",
+   "value": 5.5,
+   "unit": ":1",
+   "quote": "ProRes is approximately a 5.5:1 compression ratio at its maximum and slightly more than 3:1 at its minimum compression level for SD content.",
+   "where": "Notes, General (LoC quoting Gary Adcock)",
+   "source": "loc-fdd-prores-422",
+   "note": "Quoted commentator inside LoC page"
+  },
+  {
+   "id": "loc-prores-hq-vs-proxy",
+   "value": 5,
+   "unit": "× data rate (nearly)",
+   "quote": "PSNR for Apple ProRes 422 HQ is 15–20 dB higher than that for Apple ProRes 422 Proxy, but the Apple ProRes 422 HQ stream has nearly five times the data rate of the Apple ProRes 422 Proxy stream.",
+   "where": "Notes, General (LoC quoting Apple ProRes White Paper)",
+   "source": "loc-fdd-prores-422"
+  },
+  {
+   "id": "loc-v210-packing",
+   "value": 12,
+   "unit": "10-bit components per 4 × 32-bit words",
+   "quote": "This format's structure consists of twelve 10-bit unsigned components packed into four 32-bit little-endian words, with 8 zero bits as padding.",
+   "where": "Description",
+   "source": "loc-fdd-v210"
+  }
+ ]
+}

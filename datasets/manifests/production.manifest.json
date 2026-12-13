@@ -1,0 +1,341 @@
+{
+  "dataset": "production",
+  "version": "1.0.0",
+  "records": 254,
+  "sources": [
+    {
+      "institution": "NASA",
+      "url": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html",
+      "license": "U.S. Government work (NASA), public domain",
+      "notes": "nasa-spinoff-2017-cmos"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://spinoff.nasa.gov/Spinoff2010/cg_3.html",
+      "license": "U.S. Government work (NASA), public domain",
+      "notes": "nasa-spinoff-2010-image-sensors"
+    },
+    {
+      "institution": "MDPI Electronics",
+      "url": "https://www.mdpi.com/2079-9292/13/4/691",
+      "license": "Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/)",
+      "notes": "gounella-2024-optical-sensors-cmos"
+    },
+    {
+      "institution": "MDPI Sensors",
+      "url": "https://www.mdpi.com/1424-8220/26/2/489",
+      "license": "Creative Commons Attribution (CC BY) license",
+      "notes": "sim-jun-2026-wdr-cis"
+    },
+    {
+      "institution": "United States Patent and Trademark Office (assignee: Eastman Kodak Company)",
+      "url": "https://patents.google.com/patent/US3971065A/en",
+      "license": "U.S. patent text (public domain)",
+      "notes": "bayer-us3971065"
+    },
+    {
+      "institution": "National Archives (NARA)",
+      "url": "https://www.archives.gov/research/still-pictures/still-picture-photographic-prints",
+      "license": "U.S. Government work (NARA), public domain",
+      "notes": "nara-photographic-prints"
+    },
+    {
+      "institution": "National Archives (NARA)",
+      "url": "https://www.archives.gov/preservation/products/definitions/mopix-def",
+      "license": "U.S. Government work (NARA), public domain",
+      "notes": "nara-motion-picture-def"
+    },
+    {
+      "institution": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/cog-14-8-nitrate-film-care.htm",
+      "license": "U.S. Government work (NPS), public domain",
+      "notes": "nps-cog-14-8"
+    },
+    {
+      "institution": "U.S. National Park Service",
+      "url": "https://www.nps.gov/subjects/museums/upload/14-09_508.pdf",
+      "license": "U.S. Government work (NPS), public domain",
+      "notes": "nps-cog-14-9"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://blogs.loc.gov/now-see-hear/2023/10/for-your-consideration-all-about-film-formats/",
+      "license": "Library of Congress staff blog post; U.S. Government work, public domain (no licence statement on page)",
+      "notes": "loc-film-formats-2023"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://blogs.loc.gov/now-see-hear/2016/11/silent-cal-not-so-silent/",
+      "license": "Library of Congress staff blog post; U.S. Government work, public domain (no licence statement on page)",
+      "notes": "loc-silent-cal-2016"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/care/film.html",
+      "license": "U.S. Government work (Library of Congress), public domain",
+      "notes": "loc-film-care"
+    },
+    {
+      "institution": "U.S. National Park Service",
+      "url": "https://www.nps.gov/subjects/museums/upload/14-06_508.pdf",
+      "license": "U.S. Government work (NPS), public domain",
+      "notes": "nps-cog-14-6"
+    },
+    {
+      "institution": "National Archives Office of the Federal Register / GPO",
+      "url": "https://www.ecfr.gov/current/title-47",
+      "license": "U.S. Government work (public domain)",
+      "notes": "ecfr-47-cfr"
+    },
+    {
+      "institution": "Federal Communications Commission",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-371281A1.pdf",
+      "license": "U.S. Government work (public domain)",
+      "notes": "fcc-wmas-nprm-factsheet-2021"
+    },
+    {
+      "institution": "FCC Office of Engineering and Technology",
+      "url": "https://transition.fcc.gov/Bureaus/Engineering_Technology/Documents/reports/dtvreprt.pdf",
+      "license": "U.S. Government work (public domain)",
+      "notes": "fcc-oet-99-2-cofdm-8vsb"
+    },
+    {
+      "institution": "Federal Communications Commission",
+      "url": "https://docs.fcc.gov/public/attachments/FCC-17-158A1.pdf",
+      "license": "U.S. Government work (public domain)",
+      "notes": "fcc-17-158-atsc3"
+    },
+    {
+      "institution": "Federal Communications Commission",
+      "url": "https://docs.fcc.gov/public/attachments/FCC-20-51A1.pdf",
+      "license": "U.S. Government work (public domain)",
+      "notes": "fcc-20-51-6ghz"
+    },
+    {
+      "institution": "NTIA, U.S. Department of Commerce",
+      "url": "https://www.ntia.gov/book-page/spectrum-defined",
+      "license": "U.S. Government work (public domain)",
+      "notes": "ntia-spectrum-defined"
+    },
+    {
+      "institution": "NTIA, U.S. Department of Commerce",
+      "url": "https://www.ntia.gov/book-page/how-spectrum-shared",
+      "license": "U.S. Government work (public domain)",
+      "notes": "ntia-how-spectrum-shared"
+    },
+    {
+      "institution": "NTIA, U.S. Department of Commerce",
+      "url": "https://www.ntia.gov/page/united-states-frequency-allocation-chart",
+      "license": "U.S. Government work (public domain)",
+      "notes": "ntia-us-frequency-allocation-chart"
+    },
+    {
+      "institution": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/2020/03/spectrum_101_0.pdf",
+      "license": "U.S. Government work (public domain); marked \"Authorized for Public Release\"",
+      "notes": "nasa-spectrum-101"
+    },
+    {
+      "institution": "Federal Communications Commission",
+      "url": "https://docs.fcc.gov/public/attachments/FCC-24-27A1.pdf",
+      "license": "Public domain (U.S. Government work)",
+      "notes": "fcc-2024-section-706-report"
+    },
+    {
+      "institution": "Federal Communications Commission",
+      "url": "https://data.fcc.gov/download/measuring-broadband-america/2023/2023-Fixed-Measuring-Broadband-America-Report.pdf",
+      "license": "Public domain (U.S. Government work)",
+      "notes": "fcc-mba-13th-fixed-report"
+    },
+    {
+      "institution": "National Telecommunications and Information Administration (U.S. Department of Commerce)",
+      "url": "https://broadbandusa.ntia.gov/sites/default/files/2025-10/Broadband_Network_Deployment_Engineering.pdf",
+      "license": "Public domain (U.S. Government work)",
+      "notes": "ntia-broadband-deployment-engineering"
+    },
+    {
+      "institution": "Internet Engineering Task Force (IETF)",
+      "url": "https://www.rfc-editor.org/rfc/rfc6349",
+      "license": "IETF Trust; Simplified BSD License for code components (short quotes only)",
+      "notes": "rfc-6349"
+    },
+    {
+      "institution": "Internet Engineering Task Force (IETF)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7323",
+      "license": "IETF Trust (short quotes only)",
+      "notes": "rfc-7323"
+    },
+    {
+      "institution": "International Telecommunication Union",
+      "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf",
+      "license": "© ITU 2015, all rights reserved (short numeric table quotes only)",
+      "notes": "itu-r-bt-709-6"
+    },
+    {
+      "institution": "International Telecommunication Union",
+      "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf",
+      "license": "© ITU 2015, all rights reserved (short numeric table quotes only)",
+      "notes": "itu-r-bt-2020-2"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000081.shtml",
+      "license": "Public domain (U.S. Government work, Library of Congress)",
+      "notes": "loc-fdd-h264"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000530.shtml",
+      "license": "Public domain (U.S. Government work, Library of Congress)",
+      "notes": "loc-fdd-hevc"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000389.shtml",
+      "license": "Public domain (U.S. Government work, Library of Congress)",
+      "notes": "loc-fdd-prores-422"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000352.shtml",
+      "license": "Public domain (U.S. Government work, Library of Congress)",
+      "notes": "loc-fdd-ycbcr-422"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000353.shtml",
+      "license": "Public domain (U.S. Government work, Library of Congress)",
+      "notes": "loc-fdd-v210"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000178.shtml",
+      "license": "Public domain (U.S. Government work, Library of Congress)",
+      "notes": "loc-fdd-dpx"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000013.shtml",
+      "license": "Public domain (U.S. Government work, Library of Congress)",
+      "notes": "loc-fdd-mxf"
+    },
+    {
+      "institution": "National Institute of Standards and Technology",
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "license": "U.S. Government work (NIST) — not subject to copyright in the United States. Note: the page's \"Historical context\" section is adapted from IEEE material (copyright 1997 IEEE) and was NOT excerpted.",
+      "notes": "nist-binary-prefixes"
+    },
+    {
+      "institution": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r1.pdf",
+      "license": "U.S. Government work (NIST) — not subject to copyright in the United States",
+      "notes": "nist-sp800-88r1"
+    },
+    {
+      "institution": "National Institute of Standards and Technology",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf",
+      "license": "NIST Special Publication (U.S. Government publication; NIST states its publications are not subject to U.S. copyright). Co-author E. A. Hibbard is affiliated with Samsung Semiconductor, Inc. per the title page.",
+      "notes": "nist-sp800-88r2"
+    },
+    {
+      "institution": "Tokyo Shibaura Electric Co Ltd (Toshiba); U.S. Patent and Trademark Office",
+      "url": "https://patents.google.com/patent/US4531203A/en",
+      "license": "U.S. patent text (USPTO publication; patent text is generally not subject to copyright)",
+      "notes": "us-patent-4531203"
+    },
+    {
+      "institution": "Micron Memory Japan",
+      "url": "https://www.mdpi.com/2079-9292/10/24/3156",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "notes": "goda-2021-3d-nand"
+    },
+    {
+      "institution": "MDPI Electronics",
+      "url": "https://www.mdpi.com/2079-9292/12/6/1422",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "notes": "alahmadi-chung-2023-ftl"
+    },
+    {
+      "institution": "MDPI Materials",
+      "url": "https://www.mdpi.com/1996-1944/16/20/6745",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "notes": "skrzekut-2023-platters"
+    },
+    {
+      "institution": "MDPI Actuators",
+      "url": "https://www.mdpi.com/2076-0825/8/3/65",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "notes": "hossain-rahman-2019-hdd-actuators"
+    },
+    {
+      "institution": "MDPI Applied Sciences",
+      "url": "https://www.mdpi.com/2076-3417/13/17/9730",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "notes": "zhao-zhang-2023-hamr"
+    },
+    {
+      "institution": "MDPI Micromachines",
+      "url": "https://www.mdpi.com/2072-666X/13/10/1559",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "notes": "jongjaihan-2022-hamr-jitter"
+    },
+    {
+      "institution": "U.S. National Archives and Records Administration",
+      "url": "https://www.archives.gov/preservation/holdings-maintenance/machine-readable",
+      "license": "U.S. Government work (NARA) — public domain",
+      "notes": "nara-machine-readable-media"
+    },
+    {
+      "institution": "Library of Congress",
+      "url": "https://www.loc.gov/preservation/scientists/projects/cd-r_dvd-r_rw_longevity.html",
+      "license": "U.S. Government work (Library of Congress) — public domain",
+      "notes": "loc-optical-longevity"
+    },
+    {
+      "institution": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/science/doe-explainsexascale-computing",
+      "license": "U.S. Government work (DOE) — public domain",
+      "notes": "doe-explains-exascale"
+    },
+    {
+      "institution": "Lawrence Livermore National Laboratory (DOE national laboratory)",
+      "url": "https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial",
+      "license": "DOE national laboratory educational web page; no explicit licence stated on page (\"provided for educational purposes only\"). LLNL is operated by Lawrence Livermore National Security, LLC for DOE/NNSA.",
+      "notes": "llnl-intro-parallel-computing"
+    },
+    {
+      "institution": "MDPI Chips",
+      "url": "https://www.mdpi.com/2674-0729/4/4/44",
+      "license": "Creative Commons Attribution (CC BY) 4.0 — \"This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license\"",
+      "notes": "alshekh-2025-multicore"
+    },
+    {
+      "institution": "Sandia National Laboratories",
+      "url": "https://www.osti.gov/servlets/purl/1377816",
+      "license": "Sandia author manuscript hosted by OSTI, \"approved for unlimited unclassified release\"; published in IEEE Computer; no open licence stated — used for short numeric quotes only, no excerpt",
+      "notes": "debenedictis-2017-moore-sandia"
+    },
+    {
+      "institution": "AFIPS Spring Joint Computer Conference",
+      "url": "https://doi.org/10.1145/1465482.1465560",
+      "license": "Citation only (not fetched, no text used)",
+      "notes": "amdahl-1967"
+    },
+    {
+      "institution": "Electronics magazine",
+      "url": "https://doi.org/10.1109/N-SSC.2006.4785860",
+      "license": "Citation only (not fetched, no text used); DOI is the 2006 IEEE SSCS Newsletter reprint",
+      "notes": "moore-1965"
+    }
+  ],
+  "adapter": "scripts/ingestion/curated-production.ts",
+  "warnings": [
+    "ITU-R, IETF and other copyrighted sources are used for short numeric quotes only.",
+    "Where a formula is set with superscripts or stacked fractions, the quote is retyped with ^ and / and its \"where\" field says so.",
+    "Simulation results (e.g. HAMR areal density) are labelled as such in the source quote; they are not product specifications."
+  ],
+  "output": "datasets/engineering/production.json",
+  "retrievedAt": "2026-12-13T03:59:21.127Z",
+  "bytes": 76537,
+  "sha256": "ae57dd280968a6c0bbaa57361a598c6f6af08211ca504450258cb1e9c7d6e53c"
+}

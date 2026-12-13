@@ -3,7 +3,8 @@
  * for. Nothing here is written by Voyager; each entry is quoted from a source in the Source index, with
  * its own citation, link and licence. Omitted sentences are marked […].
  *
- * Categories: radiation (E.1, NASA), celestial objects (E.2a, NASA), elements (E.2b, Los Alamos National
+ * Categories: radiation (E.1, NASA), celestial objects (E.2a, NASA), video/film/broadcast science (Phase 27: FCC, NIST, NASA,
+ * Library of Congress, U.S. patents, CC BY papers), elements (E.2b, Los Alamos National
  * Laboratory) and molecules (E.2c, PubChem descriptions from ChEBI / NCI Thesaurus). Radiation and celestial
  * entries are bundled; the larger element and molecule sets are loaded on first use (`loadEncyclopedia`,
  * `useEncyclopedia`) and appended to ENTRIES, so every lookup sees them once loaded.
@@ -13,7 +14,7 @@ import radiation from '@datasets/encyclopedia/em-radiation.json';
 import celestial from '@datasets/encyclopedia/celestial.json';
 import { CONVENTIONS, bandsAt } from '@/modes/spectral/atlas/bands';
 
-export type EncyclopediaCategory = 'radiation' | 'element' | 'molecule' | 'celestial';
+export type EncyclopediaCategory = 'radiation' | 'element' | 'molecule' | 'celestial' | 'production';
 
 export interface EncyclopediaSection { heading: string | null; paragraphs: string[] }
 export interface EncyclopediaEntry {
@@ -44,6 +45,7 @@ export const CATEGORIES: { id: EncyclopediaCategory; label: string; status: 'ava
   { id: 'element', label: 'Elements', status: 'available' },
   { id: 'molecule', label: 'Molecules', status: 'available' },
   { id: 'celestial', label: 'Celestial objects', status: 'available' },
+  { id: 'production', label: 'Video, film & broadcast science', status: 'available' },
 ];
 
 /** Gate E.1 radiation (NASA Tour of the EM Spectrum) + Gate E.2a celestial objects (NASA Science Facts pages). */
@@ -53,11 +55,11 @@ export const ENTRIES: EncyclopediaEntry[] = [...(radiation as unknown as { entri
 let loaded = false, version = 0;
 let pending: Promise<void> | null = null;
 const listeners = new Set<() => void>();
-/** Load the element and molecule entries (two lazy chunks) and append them to ENTRIES once. */
+/** Load the element, molecule and production-science entries (three lazy chunks) and append them to ENTRIES once. */
 export function loadEncyclopedia(): Promise<void> {
   if (loaded) return Promise.resolve();
-  pending ??= Promise.all([import('@datasets/encyclopedia/elements.json'), import('@datasets/encyclopedia/molecules.json')]).then(([el, mol]) => {
-    for (const d of [el, mol]) ENTRIES.push(...((d.default ?? d) as unknown as { entries: EncyclopediaEntry[] }).entries);
+  pending ??= Promise.all([import('@datasets/encyclopedia/elements.json'), import('@datasets/encyclopedia/molecules.json'), import('@datasets/encyclopedia/production.json')]).then(([el, mol, prod]) => {
+    for (const d of [el, mol, prod]) ENTRIES.push(...((d.default ?? d) as unknown as { entries: EncyclopediaEntry[] }).entries);
     loaded = true; version++; listeners.forEach((l) => l());
   });
   return pending;

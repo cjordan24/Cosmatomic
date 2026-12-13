@@ -69,8 +69,8 @@ describe('wavelength → entries (through ISO 21348 / ITU-R V.431 bands only)', 
 });
 
 describe('menu, search and registry', () => {
-  it('all four categories are available', () => {
-    expect(CATEGORIES.map((c) => [c.id, c.status])).toEqual([['radiation', 'available'], ['element', 'available'], ['molecule', 'available'], ['celestial', 'available']]);
+  it('all five categories are available', () => {
+    expect(CATEGORIES.map((c) => [c.id, c.status])).toEqual([['radiation', 'available'], ['element', 'available'], ['molecule', 'available'], ['celestial', 'available'], ['production', 'available']]);
   });
   it('search finds text inside the bundled entries before the lazy categories load', () => {
     expect(searchEntries('Herschel').map((e) => e.id)).toEqual(['em-infrared', 'celestial-uranus']); // William Herschel: infrared (1800) and Uranus (1781)

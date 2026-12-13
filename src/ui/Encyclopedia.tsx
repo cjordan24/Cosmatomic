@@ -72,7 +72,7 @@ export default function EncyclopediaDrawer() {
   if (!enc) return null;
   const entry = enc !== 'index' ? getEntry(enc) : undefined;
   const hits = new Set(searchEntries(q).map((e) => e.id));
-  const route = entry?.category === 'radiation' ? `/spectral?lambda=${entry.exampleWavelengthM}` : entry?.category === 'celestial' ? `/cosmic/${entry.entity.split(':')[1]}` : entry?.category === 'element' ? `/atomic/element/${entry.entity.split(':')[1]}` : entry?.category === 'molecule' ? `/atomic/molecules/${entry.entity.split(':')[1]}` : null;
+  const route = entry?.category === 'radiation' ? `/spectral?lambda=${entry.exampleWavelengthM}` : entry?.category === 'celestial' ? `/cosmic/${entry.entity.split(':')[1]}` : entry?.category === 'element' ? `/atomic/element/${entry.entity.split(':')[1]}` : entry?.category === 'molecule' ? `/atomic/molecules/${entry.entity.split(':')[1]}` : entry?.category === 'production' ? `/engineering/production?tab=${entry.entity.split(':')[1].replace('production-', '')}` : null;
   const openRoute = (r: string) => { const sep = r.includes('?') ? '&' : '?'; navigate(`${r}${sep}enc=${entry!.id}`); };
   return (
     <aside className={`panel enc-drawer ${collapsed ? 'collapsed' : ''}`} aria-label="Encyclopedia drawer">
@@ -86,7 +86,7 @@ export default function EncyclopediaDrawer() {
         {entry ? (
           <>
             <h2 style={{ margin: '0 0 6px', fontWeight: 400 }}>{entry.title}</h2>
-            {route && `#${route}`.split('?')[0] !== `#/${path.join('/')}` && <button className="chip" onClick={() => openRoute(route)}>{entry!.category === 'radiation' ? 'Show in the Spectral atlas →' : entry!.category === 'celestial' ? 'Open in Cosmic mode →' : 'Open in Atomic mode →'}</button>}
+            {route && `#${route}`.split('?')[0] !== `#/${path.join('/')}` && <button className="chip" onClick={() => openRoute(route)}>{entry!.category === 'radiation' ? 'Show in the Spectral atlas →' : entry!.category === 'celestial' ? 'Open in Cosmic mode →' : entry!.category === 'production' ? 'Open in Production science →' : 'Open in Atomic mode →'}</button>}
             {route && path[0] === 'spectral' && (path[1] ?? '') === '' && <button className="chip" onClick={() => openRoute(route)}>Go to a typical wavelength →</button>}
             <EntryBody entry={entry} />
             {entry.seeAlso.length > 0 && <>

@@ -1,0 +1,940 @@
+{
+ "sources": [
+  {
+   "id": "ecfr-47-cfr",
+   "kind": "database",
+   "citation": "Electronic Code of Federal Regulations, Title 47 (Telecommunication), Parts 15, 73 and 74, as up to date on 2026-12-10. Office of the Federal Register / U.S. Government Publishing Office. https://www.ecfr.gov/current/title-47",
+   "title": "eCFR Title 47 — Telecommunication",
+   "authors": "Office of the Federal Register; Federal Communications Commission (rules)",
+   "year": 2026,
+   "institution": "National Archives Office of the Federal Register / GPO",
+   "url": "https://www.ecfr.gov/current/title-47",
+   "license": "U.S. Government work (public domain)",
+   "authorBio": null,
+   "usedFor": [
+    "wireless microphone power and bands (§74.861, §15.236)",
+    "AM/FM band plans (§73.14, §73.201, §73.310)",
+    "TV channel table (§73.603)",
+    "2.4/5/6 GHz unlicensed limits (§15.247, §15.407)"
+   ]
+  },
+  {
+   "id": "fcc-wmas-nprm-factsheet-2021",
+   "kind": "report",
+   "citation": "Federal Communications Commission. (2021, April 1). Fact Sheet: Amendment of Parts 15 and 74 of the Rules for Wireless Microphones in the TV Bands, 600 MHz Guard Band, 600 MHz Duplex Gap, and the 941.5-944 MHz, 944-952 MHz, 952.850-956.250 MHz, 956.45-959.85 MHz, 1435-1525 MHz, 6875-6900 MHz and 7100-7125 MHz Bands, Notice of Proposed Rulemaking, ET Docket No. 21-115 (DOC-371281).",
+   "title": "FACT SHEET: Amendment of Parts 15 and 74 of the Rules for Wireless Microphones ... (ET Docket No. 21-115)",
+   "authors": "Federal Communications Commission",
+   "year": 2021,
+   "institution": "Federal Communications Commission",
+   "url": "https://docs.fcc.gov/public/attachments/DOC-371281A1.pdf",
+   "license": "U.S. Government work (public domain)",
+   "authorBio": null,
+   "usedFor": [
+    "licensed vs unlicensed wireless microphone bands"
+   ]
+  },
+  {
+   "id": "fcc-oet-99-2-cofdm-8vsb",
+   "kind": "report",
+   "citation": "Franca, B., Stillwell, A., Bromery, R., Eckert, R., & Davis, M. (1999, September 30). DTV Report on COFDM and 8-VSB Performance (OET Report FCC/OET 99-2). Federal Communications Commission, Office of Engineering and Technology.",
+   "title": "DTV Report on COFDM and 8-VSB Performance (FCC/OET 99-2)",
+   "authors": "Bruce Franca, Alan Stillwell, Robert Bromery, Robert Eckert, Michael Davis",
+   "year": 1999,
+   "institution": "FCC Office of Engineering and Technology",
+   "url": "https://transition.fcc.gov/Bureaus/Engineering_Technology/Documents/reports/dtvreprt.pdf",
+   "license": "U.S. Government work (public domain)",
+   "authorBio": null,
+   "usedFor": [
+    "8-VSB vs COFDM explanation",
+    "ATSC 1.0 19.39 Mbps data rate"
+   ]
+  },
+  {
+   "id": "fcc-17-158-atsc3",
+   "kind": "report",
+   "citation": "Federal Communications Commission. (2017, November 20). Authorizing Permissive Use of the \"Next Generation\" Broadcast Television Standard, Report and Order and Further Notice of Proposed Rulemaking, GN Docket No. 16-142, FCC 17-158.",
+   "title": "Authorizing Permissive Use of the \"Next Generation\" Broadcast Television Standard (FCC 17-158)",
+   "authors": "Federal Communications Commission",
+   "year": 2017,
+   "institution": "Federal Communications Commission",
+   "url": "https://docs.fcc.gov/public/attachments/FCC-17-158A1.pdf",
+   "license": "U.S. Government work (public domain)",
+   "authorBio": null,
+   "usedFor": [
+    "ATSC 3.0 / Next Gen TV",
+    "COFDM replaces 8-VSB"
+   ]
+  },
+  {
+   "id": "fcc-20-51-6ghz",
+   "kind": "report",
+   "citation": "Federal Communications Commission. (2020, April 24). Unlicensed Use of the 6 GHz Band; Expanding Flexible Use in Mid-Band Spectrum Between 3.7 and 24 GHz, Report and Order and Further Notice of Proposed Rulemaking, ET Docket No. 18-295, GN Docket No. 17-183, FCC 20-51.",
+   "title": "Unlicensed Use of the 6 GHz Band, Report and Order (FCC 20-51)",
+   "authors": "Federal Communications Commission",
+   "year": 2020,
+   "institution": "Federal Communications Commission",
+   "url": "https://docs.fcc.gov/public/attachments/FCC-20-51A1.pdf",
+   "license": "U.S. Government work (public domain)",
+   "authorBio": null,
+   "usedFor": [
+    "6 GHz unlicensed (Wi-Fi 6E) band"
+   ]
+  },
+  {
+   "id": "ntia-spectrum-defined",
+   "kind": "report",
+   "citation": "National Telecommunications and Information Administration. (n.d.). The Spectrum Defined. U.S. Department of Commerce. https://www.ntia.gov/book-page/spectrum-defined",
+   "title": "The Spectrum Defined",
+   "authors": "National Telecommunications and Information Administration",
+   "year": null,
+   "institution": "NTIA, U.S. Department of Commerce",
+   "url": "https://www.ntia.gov/book-page/spectrum-defined",
+   "license": "U.S. Government work (public domain)",
+   "authorBio": null,
+   "usedFor": [
+    "what spectrum is; carrier modulation"
+   ]
+  },
+  {
+   "id": "ntia-how-spectrum-shared",
+   "kind": "report",
+   "citation": "National Telecommunications and Information Administration. (n.d.). How the Spectrum is Shared. U.S. Department of Commerce. https://www.ntia.gov/book-page/how-spectrum-shared",
+   "title": "How the Spectrum is Shared",
+   "authors": "National Telecommunications and Information Administration",
+   "year": null,
+   "institution": "NTIA, U.S. Department of Commerce",
+   "url": "https://www.ntia.gov/book-page/how-spectrum-shared",
+   "license": "U.S. Government work (public domain)",
+   "authorBio": null,
+   "usedFor": [
+    "allocation overview: ~800 bands, 34 services"
+   ]
+  },
+  {
+   "id": "ntia-us-frequency-allocation-chart",
+   "kind": "database",
+   "citation": "National Telecommunications and Information Administration. (2025, September). United States Frequency Allocations: The Radio Spectrum Chart (data as of March 2025). https://www.ntia.gov/page/united-states-frequency-allocation-chart",
+   "title": "United States Frequency Allocation Chart",
+   "authors": "National Telecommunications and Information Administration",
+   "year": 2025,
+   "institution": "NTIA, U.S. Department of Commerce",
+   "url": "https://www.ntia.gov/page/united-states-frequency-allocation-chart",
+   "license": "U.S. Government work (public domain)",
+   "authorBio": null,
+   "usedFor": [
+    "chart description/date"
+   ]
+  },
+  {
+   "id": "nasa-spectrum-101",
+   "kind": "report",
+   "citation": "National Aeronautics and Space Administration. (2016, February). Spectrum 101: An Introduction to National Aeronautics and Space Administration Spectrum Management. https://www.nasa.gov/wp-content/uploads/2020/03/spectrum_101_0.pdf",
+   "title": "Spectrum 101: An Introduction to NASA Spectrum Management",
+   "authors": "National Aeronautics and Space Administration",
+   "year": 2016,
+   "institution": "NASA",
+   "url": "https://www.nasa.gov/wp-content/uploads/2020/03/spectrum_101_0.pdf",
+   "license": "U.S. Government work (public domain); marked \"Authorized for Public Release\"",
+   "authorBio": null,
+   "usedFor": [
+    "frequency definition; propagation vs data capacity"
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "id": "prod-wireless-mic-licensed-unlicensed",
+   "title": "Where wireless microphones may operate",
+   "pageTitle": "FACT SHEET: Amendment of Parts 15 and 74 of the Rules for Wireless Microphones (ET Docket No. 21-115), April 1, 2021",
+   "url": "https://docs.fcc.gov/public/attachments/DOC-371281A1.pdf",
+   "source": "fcc-wmas-nprm-factsheet-2021",
+   "license": "U.S. Government work (public domain)",
+   "citation": "Federal Communications Commission. (2021). Fact Sheet: Amendment of Parts 15 and 74 of the Rules for Wireless Microphones, ET Docket No. 21-115. Retrieved 2026-12-12, from https://docs.fcc.gov/public/attachments/DOC-371281A1.pdf",
+   "sections": [
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "Wireless microphones are permitted to operate on a licensed basis under Part 74 of the Commission’s rules in a number of frequency bands – including the TV bands, a 4-megahertz portion of the 600 MHz duplex gap, and in the 900 MHz, 1.4 GHz, and 7 GHz bands. They also may operate on an unlicensed basis under Part 15 of the Commission’s rules in the TV bands, a 2-megahertz portion of the 600 MHz guard band and in the upper 6-megahertz portion of the 600 MHz duplex gap where use is shared with unlicensed white space devices. Recently, a new wireless microphone technology has emerged – “Wireless Multi-Channel Audio System” (WMAS) – which operates with a wider bandwidth than the Commission’s rules currently allow and would enable more wireless microphones to operate in the spectrum available (i.e., more microphones per megahertz of spectrum). WMAS already is permitted in Europe under the applicable European Telecommunications Standards Institute (ETSI) standards. The NPRM aims to enhance wireless microphone spectral efficiency. It is not intended to alter the existing spectrum rights – or expectations regarding access and availability of spectrum – vis-à-vis other authorized users (e.g., broadcast licensees, white space device users, the wireless microphone users themselves, or others) that share use of the frequency bands with wireless microphone operations."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "wireless"
+  },
+  {
+   "id": "prod-wireless-mic-definition",
+   "title": "Wireless microphones under Part 15",
+   "pageTitle": "47 CFR § 15.236 Operation of wireless microphones in the bands 54-72 MHz, 76-88 MHz, 174-216 MHz, 470-608 MHz, 614-616 MHz and 657-663 MHz",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-C/section-15.236",
+   "source": "ecfr-47-cfr",
+   "license": "U.S. Government work (public domain)",
+   "citation": "Office of the Federal Register. (2026). 47 CFR § 15.236 (eCFR, up to date as of 2026-12-10). Retrieved 2026-12-12, from https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-C/section-15.236",
+   "sections": [
+    {
+     "heading": "(a) Definitions",
+     "paragraphs": [
+      "600 MHz duplex gap. An 11 megahertz guard band at 652-663 MHz that separates part 27 600 MHz service uplink and downlink frequencies.",
+      "600 MHz guard band. Designated frequency band at 614-617 MHz that prevents interference between licensed services in the 600 MHz service band and channel 37.",
+      "Wireless Microphone. An intentional radiator that converts sound into electrical audio signals that are transmitted using radio signals to a receiver which converts the radio signals back into audio signals that are sent through a sound recording or amplifying system. Wireless microphones may be used for cue and control communications and synchronization of TV camera signals as defined in § 74.801 of this chapter. Wireless microphones do not include auditory assistance devices as defined in § 15.3(a) of this part.",
+      "Wireless Multichannel Audio Systems. Wireless audio transmission systems using broadband digital transmission techniques for microphone and in-ear monitor system applications and other multichannel audio use."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "wireless"
+  },
+  {
+   "id": "prod-am-fm-band-definitions",
+   "title": "AM and FM broadcast bands defined",
+   "pageTitle": "47 CFR § 73.14 AM broadcast definitions; § 73.310 FM technical definitions",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-C/part-73",
+   "source": "ecfr-47-cfr",
+   "license": "U.S. Government work (public domain)",
+   "citation": "Office of the Federal Register. (2026). 47 CFR §§ 73.14, 73.310 (eCFR, up to date as of 2026-12-10). Retrieved 2026-12-12, from https://www.ecfr.gov/current/title-47/chapter-I/subchapter-C/part-73",
+   "sections": [
+    {
+     "heading": "§ 73.14 AM broadcast definitions",
+     "paragraphs": [
+      "AM broadcast band. The band of frequencies extending from 535 to 1705 kHz.",
+      "AM broadcast channel. The band of frequencies occupied by the carrier and the upper and lower sidebands of an AM broadcast signal with the carrier frequency at the center. Channels are designated by their assigned carrier frequencies. The 117 carrier frequencies assigned to AM broadcast stations begin at 540 kHz and progress in 10 kHz steps to 1700 kHz. (See § 73.21 for the classification of AM broadcast channels)."
+     ]
+    },
+    {
+     "heading": "§ 73.310 FM technical definitions",
+     "paragraphs": [
+      "FM broadcast channel. A band of frequencies 200 kHz wide and designated by its center frequency. Channels for FM broadcast stations begin at 88.1 MHz and continue in successive steps of 200 kHz to and including 107.9 MHz.",
+      "Frequency modulation. A system of modulation where the instantaneous radio frequency varies in proportion to the instantaneous amplitude of the modulating signal (amplitude of modulating signal to be measured after pre-emphasis, if used) and the instantaneous radio frequency is independent of the frequency of the modulating signal.",
+      "Percentage modulation. The ratio of the actual frequency deviation to the frequency deviation defined as 100% modulation, expressed in percentage. For FM broadcast stations, a frequency deviation of ±75kHz is defined as 100% modulation."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "broadcast"
+  },
+  {
+   "id": "prod-8vsb-vs-cofdm",
+   "title": "8-VSB versus COFDM digital TV transmission",
+   "pageTitle": "DTV Report on COFDM and 8-VSB Performance (FCC/OET 99-2), September 30, 1999",
+   "url": "https://transition.fcc.gov/Bureaus/Engineering_Technology/Documents/reports/dtvreprt.pdf",
+   "source": "fcc-oet-99-2-cofdm-8vsb",
+   "license": "U.S. Government work (public domain)",
+   "citation": "Franca, B., et al. / FCC Office of Engineering and Technology. (1999). DTV Report on COFDM and 8-VSB Performance (FCC/OET 99-2). Retrieved 2026-12-12, from https://transition.fcc.gov/Bureaus/Engineering_Technology/Documents/reports/dtvreprt.pdf",
+   "sections": [
+    {
+     "heading": "8-VSB and COFDM",
+     "paragraphs": [
+      "The ATSC 8-VSB system uses a layered digital system architecture consisting of: 1) picture layer that supports a number of different video formats; 2) compression layer that transforms the raw video and audio samples into a coded bit stream; 3) transport layer that “packetizes” data; and 4) radio frequency (RF) transmission layer. The ATSC 8-VSB transmission system is a single carrier frequency technology that employs vestigial sideband (VSB) modulation similar to that used by conventional analog television. The transmission layer modulates a serial bit stream into a signal that can be transmitted over a 6 MHz television channel. The ATSC 8-VSB system transmits data in a method that uses trellis-coding with 8 discrete levels of signal amplitude. A pilot tone is provided to facilitate rapid acquisition of the signal by receivers. Complex coding techniques and adaptive equalization are used to make reception more robust to propagation impairments such as multipath, noise and interference. The 6 MHz ATSC 8-VSB system transmits data at a rate of 19.4 Mbps.",
+      "By contrast, the OFDM system is a multicarrier technology. The principle of OFDM is to break a single data stream into many parallel, lower rate data streams. OFDM then uses many subcarriers to transmit these lower rate streams of data simultaneously. To ensure that the subcarriers do not interfere with one another, the frequency spacing between subcarriers is carefully chosen so that each subcarrier is orthogonal to one another. The individual subcarriers are typically modulated using a form of either quadrature amplitude modulation (QAM) or quadrature phase shift keying (QPSK). Coding techniques (the “C” in COFDM) can be used to improve performance.",
+      "The multicarrier design of COFDM makes it resistant to transmission channel impairments, such as, multipath propagation, narrowband interference and frequency selective fading. COFDM avoids interference from multipath echoes by increasing the length of the signal samples, so that it is greater than the temporal spread of the multipath, and by applying a “guard interval” between data symbols where the receiver does not look for information. Guard intervals can be designed so that most multipath echoes arrive within the guard period and therefore do not interfere with the reception of data symbols. This permits COFDM to successfully operate with echoes as large as the main signal, i.e., 0 dB. Further, because information is spread among many carriers, if narrowband interference or fading occurs, only a small amount of information is lost.",
+      "The Sinclair demonstrations used a COFDM system based upon the European Terrestrial Digital Video Broadcasting (DVB-T) standard using equipment that was modified to operate in the traditional 6 MHz channel used in the United States. That system operated with 1705 subcarriers and 64 QAM, and provided a useable data rate of 18.66 Mbps."
+     ]
+    },
+    {
+     "heading": "Executive Summary",
+     "paragraphs": [
+      "The study finds that each system has its unique advantages and disadvantages. The 8-VSB system, in general, has better threshold or carrier-to-noise (C/N) performance, has a higher data rate capability, requires less transmitter power for equivalent coverage, and is more robust to impulse and phase noise. The COFDM system, on the other hand, has better performance in dynamic and high level static multipath situations, and offers advantages for single frequency networks and mobile reception."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "broadcast"
+  },
+  {
+   "id": "prod-atsc3-next-gen-tv",
+   "title": "ATSC 3.0 (Next Gen TV)",
+   "pageTitle": "Authorizing Permissive Use of the \"Next Generation\" Broadcast Television Standard, Report and Order (FCC 17-158), released November 20, 2017",
+   "url": "https://docs.fcc.gov/public/attachments/FCC-17-158A1.pdf",
+   "source": "fcc-17-158-atsc3",
+   "license": "U.S. Government work (public domain)",
+   "citation": "Federal Communications Commission. (2017). Authorizing Permissive Use of the \"Next Generation\" Broadcast Television Standard (FCC 17-158). Retrieved 2026-12-12, from https://docs.fcc.gov/public/attachments/FCC-17-158A1.pdf",
+   "sections": [
+    {
+     "heading": "I. Introduction",
+     "paragraphs": [
+      "In this Report and Order, we authorize television broadcasters to use the “Next Generation” broadcast television (Next Gen TV) transmission standard, also called “ATSC 3.0” or “3.0,” on a voluntary, market-driven basis. This authorization is subject to broadcasters continuing to deliver current-generation digital television (DTV) service, using the ATSC 1.0 transmission standard, also called “ATSC 1.0” or “1.0,” to their viewers. ATSC 3.0 is the new TV transmission standard developed by Advanced Television Systems Committee as the world’s first Internet Protocol (IP)-based broadcast transmission platform. It merges the capabilities of over-the-air (OTA) broadcasting with the broadband viewing and information delivery methods of the Internet, using the same 6 MHz channels presently allocated for DTV service. This new TV transmission standard promises to allow broadcasters to innovate, improve service, and use their spectrum more efficiently. It also has the potential to enable broadcasters to provide consumers with a more immersive and enjoyable television viewing experience on both home and mobile screens. In addition, ATSC 3.0 will allow broadcasters to offer enhanced public safety capabilities, such as geo-targeting of emergency alerts to tailor information to particular communities and emergency alerting capable of waking up sleeping devices to warn consumers of imminent emergencies, and advanced accessibility options. With today’s action, we aim to facilitate private sector innovation and promote American leadership in the global broadcast industry."
+     ]
+    },
+    {
+     "heading": null,
+     "paragraphs": [
+      "Coded orthogonal frequency-division multiplexing, or COFDM, is the scheme used to modulate ATSC 3.0 signals. It replaces the 8-VSB modulation scheme upon which the ATSC 1.0 standard relies."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "broadcast"
+  },
+  {
+   "id": "prod-6ghz-unlicensed",
+   "title": "Opening the 6 GHz band to unlicensed Wi-Fi",
+   "pageTitle": "Unlicensed Use of the 6 GHz Band, Report and Order (FCC 20-51), released April 24, 2020",
+   "url": "https://docs.fcc.gov/public/attachments/FCC-20-51A1.pdf",
+   "source": "fcc-20-51-6ghz",
+   "license": "U.S. Government work (public domain)",
+   "citation": "Federal Communications Commission. (2020). Unlicensed Use of the 6 GHz Band, Report and Order (FCC 20-51). Retrieved 2026-12-12, from https://docs.fcc.gov/public/attachments/FCC-20-51A1.pdf",
+   "sections": [
+    {
+     "heading": "I. Introduction",
+     "paragraphs": [
+      "Unlicensed devices that employ Wi-Fi and other unlicensed standards have become indispensable for providing low-cost wireless connectivity in countless products used by American consumers. In this Report and Order, we seize the opportunity to expand unlicensed broadband operations into the 6 GHz band to benefit the American public. In creating this opportunity for innovators to provide new and advanced services, we are also ensuring that licensed incumbent operations in the band are protected from harmful interference and continue to deliver the high value services on which Americans rely. In making broad swaths of 6 GHz band spectrum available for unlicensed use, we envision new innovative technologies and services that will advance the Commission’s goal of making broadband connectivity available to all Americans, especially those in rural and underserved areas. Unlicensed devices operating in this band are expected to work in concert with new licensed 5G services by providing consumers’ ubiquitous connectivity to a full range of services regardless of location. Our actions taken in this Report and Order will help secure U.S. leadership in the next generation of wireless services."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "wireless"
+  },
+  {
+   "id": "prod-spectrum-defined",
+   "title": "What the radio spectrum is",
+   "pageTitle": "The Spectrum Defined",
+   "url": "https://www.ntia.gov/book-page/spectrum-defined",
+   "source": "ntia-spectrum-defined",
+   "license": "U.S. Government work (public domain)",
+   "citation": "National Telecommunications and Information Administration. (n.d.). The Spectrum Defined. Retrieved 2026-12-12, from https://www.ntia.gov/book-page/spectrum-defined",
+   "sections": [
+    {
+     "heading": null,
+     "paragraphs": [
+      "The Spectrum is a conceptual tool used to organize and map the physical phenomena of electromagnetic waves. These waves propagate through space at different radio frequencies, and the set of all possible frequencies is called the electromagnetic spectrum.",
+      "The electromagnetic spectrum (or more commonly known as the radio airwaves) extends in both directions from the visible range. Shorter-wavelength, higher frequency \"light\" includes ultraviolet, x-rays, and cosmic rays. Longer-wavelength, lower-frequency \"light\" includes first infrared light then, as wavelengths become longer and longer, radio waves. The early physicists also found that electrons travelling through wires are surrounded by both electric and magnetic fields, and that a wire carrying an alternating current is surrounded by electric and magnetic fields varying in intensity at the same frequency as the electric current. Furthermore, the wire radiates energy that propagates just as do light waves with a frequency and wavelength corresponding to the frequency of the alternating current in the wire.",
+      "The basic developments of Hertz and Marconi in the waning years of the 19th century preceded radio transmission of voice and music signals by only a decade. Commercial broadcasting began in 1920 when KDKA in Pittsburgh was granted a license. All that was required to use radio techniques for these purposes was to develop ways to achieve the following: first, add the voice or music signals to a suitable alternating current called the carrier (modulating the carrier with the information signal); second, generate an electromagnetic wave capable of detection at a distant site using Hertz's and Marconi's findings; third, remove the information signal from the carrier (demodulating the carrier); and finally, convert the electrical signals to sound waves that the listener can hear. These technical achievements were being pursued in the telephone and recording industries, and thus, were quickly available for broadcasting."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "broadcast"
+  },
+  {
+   "id": "prod-spectrum-shared",
+   "title": "How U.S. spectrum is divided",
+   "pageTitle": "How the Spectrum is Shared",
+   "url": "https://www.ntia.gov/book-page/how-spectrum-shared",
+   "source": "ntia-how-spectrum-shared",
+   "license": "U.S. Government work (public domain)",
+   "citation": "National Telecommunications and Information Administration. (n.d.). How the Spectrum is Shared. Retrieved 2026-12-12, from https://www.ntia.gov/book-page/how-spectrum-shared",
+   "sections": [
+    {
+     "heading": null,
+     "paragraphs": [
+      "NTIA and the FCC manage their respective constituents' uses of the spectrum; however, both must keep in mind the overall best interests of the public. The two spectrum managers have divided the usable radio spectrum (0-300 GHz) into about 800 frequency bands, and have allocated these bands to 34 radio services (e.g., fixed, radionavigation, mobile, broadcasting, and various satellite services). The allocation plan continues to change to meet evolving domestic and international spectrum needs."
+     ]
+    }
+   ],
+   "omittedSentences": 0,
+   "topic": "wireless"
+  },
+  {
+   "id": "prod-frequency-propagation",
+   "title": "Frequency, range and data capacity",
+   "pageTitle": "Spectrum 101: An Introduction to National Aeronautics and Space Administration Spectrum Management (February 2016)",
+   "url": "https://www.nasa.gov/wp-content/uploads/2020/03/spectrum_101_0.pdf",
+   "source": "nasa-spectrum-101",
+   "license": "U.S. Government work (public domain); marked \"Authorized for Public Release\"",
+   "citation": "National Aeronautics and Space Administration. (2016). Spectrum 101: An Introduction to NASA Spectrum Management. Retrieved 2026-12-12, from https://www.nasa.gov/wp-content/uploads/2020/03/spectrum_101_0.pdf",
+   "sections": [
+    {
+     "heading": "What is Spectrum?",
+     "paragraphs": [
+      "The basic building block of radio communications are radio waves. The key characteristics of spectrum are the propagation features and the amount of information that signals can carry. A signal is broadly defined as a detectable quantity (e.g., current, voltage, electromagnetic field) that varies in time. An important signal for radio communications is one where the quantity varies as a periodic sine wave. Frequency is the number of cycles that occur in one second and is defined in units of Hertz (Hz), which is another name for cycle per second. The frequency of a signal is the reciprocal of its period. The amplitude of the signal is half the peak- to-peak separation of the quantity that is changing with time, e.g., voltage. In general, signals sent using the higher frequencies have lower propagation distances but a higher data-carrying capacity and the opposite for longer wavelengths with lower frequencies makes up for the Radiofrequency (RF) spectrum. The range from 3 kiloHertz (kHz) to 300 GigaHertz (GHz) that may be used for wireless communication. Shorter wavelengths with higher frequencies make up the optical spectrum, while the part of the spectrum that can be seen is the visible spectrum. […]"
+     ]
+    },
+    {
+     "heading": "1.2 What is Spectrum and Why Is It Important?",
+     "paragraphs": [
+      "[…] This is because the propagation characteristics that make certain bands useful for government purposes also make them similarly useful for commercial wireless services. These properties include the ability of radiowaves to penetrate terrain, travel long distances or pass through buildings or cloud cover. While signals at lower frequency bands (e.g., below 3 GHz) can propagate for miles and pass with relative ease through structures, millimeter wave signals (e.g., above 30 GHz) can travel only a few miles and do not penetrate buildings well for terrestrial applications."
+     ]
+    }
+   ],
+   "omittedSentences": 2,
+   "topic": "wireless"
+  }
+ ],
+ "facts": [
+  {
+   "id": "am-band-lower-edge",
+   "value": 535,
+   "unit": "kHz",
+   "quote": "AM broadcast band. The band of frequencies extending from 535 to 1705 kHz.",
+   "where": "47 CFR § 73.14 (AM broadcast definitions)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "am-band-upper-edge",
+   "value": 1705,
+   "unit": "kHz",
+   "quote": "AM broadcast band. The band of frequencies extending from 535 to 1705 kHz.",
+   "where": "47 CFR § 73.14",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "am-first-carrier",
+   "value": 540,
+   "unit": "kHz",
+   "quote": "The 117 carrier frequencies assigned to AM broadcast stations begin at 540 kHz and progress in 10 kHz steps to 1700 kHz.",
+   "where": "47 CFR § 73.14, \"AM broadcast channel\"",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "am-last-carrier",
+   "value": 1700,
+   "unit": "kHz",
+   "quote": "The 117 carrier frequencies assigned to AM broadcast stations begin at 540 kHz and progress in 10 kHz steps to 1700 kHz.",
+   "where": "47 CFR § 73.14",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "am-channel-step",
+   "value": 10,
+   "unit": "kHz",
+   "quote": "The 117 carrier frequencies assigned to AM broadcast stations begin at 540 kHz and progress in 10 kHz steps to 1700 kHz.",
+   "where": "47 CFR § 73.14",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "am-carrier-count",
+   "value": 117,
+   "unit": "carrier frequencies",
+   "quote": "The 117 carrier frequencies assigned to AM broadcast stations begin at 540 kHz and progress in 10 kHz steps to 1700 kHz.",
+   "where": "47 CFR § 73.14",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "am-audio-main-channel-max",
+   "value": 10000,
+   "unit": "Hz",
+   "quote": "Main channel. The band of audio frequencies from 50 to 10,000 Hz which amplitude modulates the carrier.",
+   "where": "47 CFR § 73.14",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "fm-band-lower-edge",
+   "value": 88,
+   "unit": "MHz",
+   "quote": "The FM broadcast band consists of that portion of the radio frequency spectrum between 88 MHz and 108 MHz. It is divided into 100 channels of 200 kHz each.",
+   "where": "47 CFR § 73.201",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "fm-band-upper-edge",
+   "value": 108,
+   "unit": "MHz",
+   "quote": "The FM broadcast band consists of that portion of the radio frequency spectrum between 88 MHz and 108 MHz. It is divided into 100 channels of 200 kHz each.",
+   "where": "47 CFR § 73.201",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "fm-channel-count",
+   "value": 100,
+   "unit": "channels",
+   "quote": "The FM broadcast band consists of that portion of the radio frequency spectrum between 88 MHz and 108 MHz. It is divided into 100 channels of 200 kHz each.",
+   "where": "47 CFR § 73.201",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "fm-channel-width",
+   "value": 200,
+   "unit": "kHz",
+   "quote": "FM broadcast channel. A band of frequencies 200 kHz wide and designated by its center frequency.",
+   "where": "47 CFR § 73.310(a)(11)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "fm-first-channel-centre",
+   "value": 88.1,
+   "unit": "MHz",
+   "quote": "Frequency (Mc/s) 88.1 | Channel No. 201",
+   "where": "47 CFR § 73.201, table (first row)",
+   "source": "ecfr-47-cfr",
+   "note": "Channel 201 = 88.1 MHz; Channels for FM broadcast stations begin at 88.1 MHz and continue in successive steps of 200 kHz to and including 107.9 MHz."
+  },
+  {
+   "id": "fm-last-channel-centre",
+   "value": 107.9,
+   "unit": "MHz",
+   "quote": "Channels for FM broadcast stations begin at 88.1 MHz and continue in successive steps of 200 kHz to and including 107.9 MHz.",
+   "where": "47 CFR § 73.310(a)(11)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "fm-deviation-100pct",
+   "value": 75,
+   "unit": "kHz (±)",
+   "quote": "For FM broadcast stations, a frequency deviation of ±75kHz is defined as 100% modulation.",
+   "where": "47 CFR § 73.310(a)(20)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "fm-audio-main-channel-max",
+   "value": 15000,
+   "unit": "Hz",
+   "quote": "Main channel. The band of frequencies from 50 to 15,000 Hz which frequency-modulate the main carrier.",
+   "where": "47 CFR § 73.310(b)(5)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "fm-stereo-subchannel",
+   "value": [
+    23,
+    99
+   ],
+   "unit": "kHz",
+   "quote": "Stereophonic sound subchannel. The band of frequencies from 23 kHz to 99 kHz containing sound subcarriers and their associated sidebands.",
+   "where": "47 CFR § 73.310(b)(10)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "tv-ch2",
+   "value": [
+    54,
+    60
+   ],
+   "unit": "MHz",
+   "quote": "2 | 54-60",
+   "where": "47 CFR § 73.603(a) table",
+   "source": "ecfr-47-cfr",
+   "note": "Low VHF channels 2-4: 54-72 MHz; channels 5-6: 76-88 MHz (5 | 76-82; 6 | 82-88)."
+  },
+  {
+   "id": "tv-ch7",
+   "value": [
+    174,
+    180
+   ],
+   "unit": "MHz",
+   "quote": "7 | 174-180",
+   "where": "47 CFR § 73.603(a) table",
+   "source": "ecfr-47-cfr",
+   "note": "High VHF channels 7-13 span 174-216 MHz (13 | 210-216)."
+  },
+  {
+   "id": "tv-ch14",
+   "value": [
+    470,
+    476
+   ],
+   "unit": "MHz",
+   "quote": "14 | 470-476",
+   "where": "47 CFR § 73.603(a) table",
+   "source": "ecfr-47-cfr",
+   "note": "UHF begins at channel 14."
+  },
+  {
+   "id": "tv-ch36",
+   "value": [
+    602,
+    608
+   ],
+   "unit": "MHz",
+   "quote": "36 | 602-608",
+   "where": "47 CFR § 73.603(a) table",
+   "source": "ecfr-47-cfr",
+   "note": "Highest TV channel listed after the 600 MHz repack is 36; channel 37 follows."
+  },
+  {
+   "id": "tv-ch37-radio-astronomy",
+   "value": [
+    608,
+    614
+   ],
+   "unit": "MHz",
+   "quote": "Channel 37, 608-614 MHz is reserved exclusively for the radio astronomy service.",
+   "where": "47 CFR § 73.603(c)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "tv-channel-width",
+   "value": 6,
+   "unit": "MHz",
+   "quote": "It merges the capabilities of over-the-air (OTA) broadcasting with the broadband viewing and information delivery methods of the Internet, using the same 6 MHz channels presently allocated for DTV service.",
+   "where": "FCC 17-158, para. 1",
+   "source": "fcc-17-158-atsc3",
+   "note": "Each § 73.603 table row is also 6 MHz wide (e.g., 2 | 54-60)."
+  },
+  {
+   "id": "atsc1-8vsb-data-rate",
+   "value": 19.39,
+   "unit": "Mb/s",
+   "quote": "A server was used to provide high definition program material for the 8-VSB signal at a data rate of 19.39 Mbps.",
+   "where": "FCC/OET 99-2, \"The Sinclair Demonstration Tests\" (p. 11 approx.)",
+   "source": "fcc-oet-99-2-cofdm-8vsb",
+   "note": "Also: \"This provided an effective data rate for the system of 18.66 Mbps or 4 percent less than the 19.39 Mbps for 8-VSB.\" The overview section rounds it: \"The 6 MHz ATSC 8-VSB system transmits data at a rate of 19.4 Mbps.\""
+  },
+  {
+   "id": "dvbt-cofdm-demo-data-rate",
+   "value": 18.66,
+   "unit": "Mb/s",
+   "quote": "That system operated with 1705 subcarriers and 64 QAM, and provided a useable data rate of 18.66 Mbps.",
+   "where": "FCC/OET 99-2, \"8-VSB and COFDM\"",
+   "source": "fcc-oet-99-2-cofdm-8vsb"
+  },
+  {
+   "id": "dvbt-2k-subcarriers",
+   "value": 1705,
+   "unit": "subcarriers",
+   "quote": "The DVB standard provides for two modes of operation, a 2K mode with 1705 subcarriers, and an 8K mode with 6817 subcarriers.",
+   "where": "FCC/OET 99-2, footnote 6",
+   "source": "fcc-oet-99-2-cofdm-8vsb"
+  },
+  {
+   "id": "dvbt-8k-subcarriers",
+   "value": 6817,
+   "unit": "subcarriers",
+   "quote": "The DVB standard provides for two modes of operation, a 2K mode with 1705 subcarriers, and an 8K mode with 6817 subcarriers.",
+   "where": "FCC/OET 99-2, footnote 6",
+   "source": "fcc-oet-99-2-cofdm-8vsb"
+  },
+  {
+   "id": "8vsb-occupied-bandwidth",
+   "value": 5.38,
+   "unit": "MHz",
+   "quote": "The bandwidth occupancy was 5.7 MHz for COFDM and 5.38 MHz for 8-VSB.",
+   "where": "FCC/OET 99-2, \"The Sinclair Demonstration Tests\"",
+   "source": "fcc-oet-99-2-cofdm-8vsb"
+  },
+  {
+   "id": "cofdm-demo-occupied-bandwidth",
+   "value": 5.7,
+   "unit": "MHz",
+   "quote": "The bandwidth occupancy was 5.7 MHz for COFDM and 5.38 MHz for 8-VSB.",
+   "where": "FCC/OET 99-2, \"The Sinclair Demonstration Tests\"",
+   "source": "fcc-oet-99-2-cofdm-8vsb"
+  },
+  {
+   "id": "8vsb-equalizer-training-interval",
+   "value": 24,
+   "unit": "ms",
+   "quote": "The ATSC 8-VSB system provides “equalizer training sequences” every 24 milliseconds (ms) to assist the adaptive equalizer in the receiver to correct for fading and multipath.",
+   "where": "FCC/OET 99-2, footnote 1",
+   "source": "fcc-oet-99-2-cofdm-8vsb"
+  },
+  {
+   "id": "multipath-echo-delay",
+   "value": "a few tens of",
+   "unit": "μs",
+   "quote": "Multipath echoes generally arrive within a few tens of microseconds (μs) of the main signal.",
+   "where": "FCC/OET 99-2, footnote 4",
+   "source": "fcc-oet-99-2-cofdm-8vsb",
+   "note": "Qualitative value, not a single number."
+  },
+  {
+   "id": "8vsb-min-equalizer-range",
+   "value": 22,
+   "unit": "μs",
+   "quote": "It has been suggested that a value of 22 μs seems to be a reasonable minimum equalizer range, but that longer ghost canceling ranges may be beneficial.",
+   "where": "FCC/OET 99-2, Executive Summary",
+   "source": "fcc-oet-99-2-cofdm-8vsb"
+  },
+  {
+   "id": "lpas-tv-vhf-power",
+   "value": 50,
+   "unit": "mW EIRP",
+   "quote": "(i) 54-72, 76-88, and 174-216 MHz bands: 50 mW EIRP",
+   "where": "47 CFR § 74.861(e)(1)(i)",
+   "source": "ecfr-47-cfr",
+   "note": "Licensed (Part 74 Subpart H) wireless mics in VHF TV bands."
+  },
+  {
+   "id": "lpas-tv-uhf-power",
+   "value": 250,
+   "unit": "mW conducted",
+   "quote": "(ii) 470-608 MHz band: 250 mW conducted power",
+   "where": "47 CFR § 74.861(e)(1)(ii)",
+   "source": "ecfr-47-cfr",
+   "note": "Licensed wireless mics in UHF TV band."
+  },
+  {
+   "id": "lpas-duplex-gap-power",
+   "value": 20,
+   "unit": "mW EIRP",
+   "quote": "(iii) 653-657 MHz band: 20 mW EIRP",
+   "where": "47 CFR § 74.861(e)(1)(iii)",
+   "source": "ecfr-47-cfr",
+   "note": "Licensed segment of the 600 MHz duplex gap."
+  },
+  {
+   "id": "lpas-non-tv-band-power",
+   "value": 1,
+   "unit": "W",
+   "quote": "For all bands except the 1435-1525 MHz band, the maximum transmitter power which will be authorized is 1 watt. In the 1435-1525 MHz band, the maximum transmitter power which will be authorized is 250 milliwatts.",
+   "where": "47 CFR § 74.861(d)(1)",
+   "source": "ecfr-47-cfr",
+   "note": "Applies to LPAS bands other than TV bands (e.g., 941.5-960 MHz segments, 6875-6900 and 7100-7125 MHz)."
+  },
+  {
+   "id": "lpas-1435-power",
+   "value": 250,
+   "unit": "mW",
+   "quote": "In the 1435-1525 MHz band, the maximum transmitter power which will be authorized is 250 milliwatts.",
+   "where": "47 CFR § 74.861(d)(1)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "lpas-other-bands-list",
+   "value": "941.5-944, 944-952, 952.850-956.250, 956.45-959.85, 1435-1525, 6875-6900, 7100-7125",
+   "unit": "MHz",
+   "quote": "(4) The following emission limits apply in the 941.5-944 MHz, 944-952 MHz, 952.850-956.250 MHz, 956.45-959.85 MHz, 1435-1525 MHz, 6875-6900 MHz and 7100-7125 MHz bands.",
+   "where": "47 CFR § 74.861(d)(4)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "wireless-mic-fm-deviation",
+   "value": 75,
+   "unit": "kHz (±)",
+   "quote": "A maximum deviation of ±75 kHz is permitted when frequency modulation is employed.",
+   "where": "47 CFR § 74.861(e)(3)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "wireless-mic-max-bandwidth",
+   "value": 200,
+   "unit": "kHz",
+   "quote": "The operating bandwidth shall not exceed 200 kilohertz, except that a wireless multichannel audio system must have an operating bandwidth not exceeding 6 megahertz in the TV bands or 4 megahertz in the 653-657 MHz band",
+   "where": "47 CFR § 74.861(e)(5)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "wireless-mic-frequency-tolerance",
+   "value": 0.005,
+   "unit": "%",
+   "quote": "The frequency tolerance of the transmitter shall be 0.005 percent.",
+   "where": "47 CFR § 74.861(e)(4)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "part15-mic-tv-band-power",
+   "value": 50,
+   "unit": "mW EIRP",
+   "quote": "(i) Wireless microphones: 50 mW EIRP.",
+   "where": "47 CFR § 15.236(d)(1)(i)",
+   "source": "ecfr-47-cfr",
+   "note": "Unlicensed operation in TV bands."
+  },
+  {
+   "id": "part15-wmas-wide-power",
+   "value": 100,
+   "unit": "mW EIRP",
+   "quote": "(iii) Wireless multichannel audio systems with a bandwidth greater than 1 MHz: 100 mW EIRP.",
+   "where": "47 CFR § 15.236(d)(1)(iii)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "part15-guard-duplex-power",
+   "value": 20,
+   "unit": "mW EIRP",
+   "quote": "(2) In the 600 MHz guard band and the 600 MHz duplex gap: 20 mW EIRP.",
+   "where": "47 CFR § 15.236(d)(2)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "part15-mic-bands",
+   "value": "54-72, 76-88, 174-216, 470-608, 614-616, 657-663",
+   "unit": "MHz",
+   "quote": "§ 15.236 Operation of wireless microphones in the bands 54-72 MHz, 76-88 MHz, 174-216 MHz, 470-608 MHz, 614-616 MHz and 657-663 MHz.",
+   "where": "47 CFR § 15.236 section heading",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "duplex-gap",
+   "value": [
+    652,
+    663
+   ],
+   "unit": "MHz",
+   "quote": "600 MHz duplex gap. An 11 megahertz guard band at 652-663 MHz that separates part 27 600 MHz service uplink and downlink frequencies.",
+   "where": "47 CFR § 15.236(a)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "guard-band-600",
+   "value": [
+    614,
+    617
+   ],
+   "unit": "MHz",
+   "quote": "600 MHz guard band. Designated frequency band at 614-617 MHz that prevents interference between licensed services in the 600 MHz service band and channel 37.",
+   "where": "47 CFR § 15.236(a)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "part15-mic-step",
+   "value": 25,
+   "unit": "kHz",
+   "quote": "The frequency selection shall be offset from the upper or lower band limits by 25 kHz or an integral multiple thereof.",
+   "where": "47 CFR § 15.236(f)(1)(i)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "part15-mic-co-channel-distance",
+   "value": 4,
+   "unit": "km",
+   "quote": "Operation is limited to locations at least four kilometers outside the following protected service contours of co-channel TV stations:",
+   "where": "47 CFR § 15.236(e)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "ism-2400-band",
+   "value": [
+    2400,
+    2483.5
+   ],
+   "unit": "MHz",
+   "quote": "§ 15.247 Operation within the bands 902-928 MHz, 2400-2483.5 MHz, and 5725-5850 MHz.",
+   "where": "47 CFR § 15.247 section heading",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "ism-5725-band",
+   "value": [
+    5725,
+    5850
+   ],
+   "unit": "MHz",
+   "quote": "§ 15.247 Operation within the bands 902-928 MHz, 2400-2483.5 MHz, and 5725-5850 MHz.",
+   "where": "47 CFR § 15.247 section heading",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "ism-digital-mod-power",
+   "value": 1,
+   "unit": "W",
+   "quote": "(3) For systems using digital modulation in the 902-928 MHz, 2400-2483.5 MHz, and 5725-5850 MHz bands: 1 Watt.",
+   "where": "47 CFR § 15.247(b)(3)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "ism-antenna-gain-ref",
+   "value": 6,
+   "unit": "dBi",
+   "quote": "The conducted output power limit specified in paragraph (b) of this section is based on the use of antennas with directional gains that do not exceed 6 dBi.",
+   "where": "47 CFR § 15.247(b)(4)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "ism-digital-min-bw",
+   "value": 500,
+   "unit": "kHz",
+   "quote": "The minimum 6 dB bandwidth shall be at least 500 kHz.",
+   "where": "47 CFR § 15.247(a)(2)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "unii1-indoor-ap-power",
+   "value": 1,
+   "unit": "W",
+   "quote": "(ii) For an indoor access point operating in the band 5.15-5.25 GHz, the maximum conducted output power over the frequency band of operation shall not exceed 1 W provided the maximum antenna gain does not exceed 6 dBi.",
+   "where": "47 CFR § 15.407(a)(1)(ii)",
+   "source": "ecfr-47-cfr",
+   "note": "U-NII-1 band 5.15-5.25 GHz."
+  },
+  {
+   "id": "unii2-power",
+   "value": 250,
+   "unit": "mW",
+   "quote": "(2) For the 5.25-5.35 GHz and 5.47-5.725 GHz bands, the maximum conducted output power over the frequency bands of operation shall not exceed the lesser of 250 mW or 11 dBm + 10 log B, where B is the 26 dB emission bandwidth in megahertz.",
+   "where": "47 CFR § 15.407(a)(2)",
+   "source": "ecfr-47-cfr",
+   "note": "U-NII-2A (5.25-5.35 GHz) and U-NII-2C (5.47-5.725 GHz). Formula: lesser of 250 mW or 11 dBm + 10 log B."
+  },
+  {
+   "id": "unii3-power",
+   "value": 1,
+   "unit": "W",
+   "quote": "(3)(i) For the band 5.725-5.850 GHz, the maximum conducted output power over the frequency band of operation shall not exceed 1 W.",
+   "where": "47 CFR § 15.407(a)(3)(i)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "unii4-indoor-eirp",
+   "value": 36,
+   "unit": "dBm EIRP",
+   "quote": "In addition, the maximum e.i.r.p. over the frequency band of operation must not exceed 36 dBm.",
+   "where": "47 CFR § 15.407(a)(3)(ii), indoor AP in 5.850-5.895 GHz",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "6ghz-lpi-ap-eirp",
+   "value": 30,
+   "unit": "dBm EIRP",
+   "quote": "(5) For an indoor access point operating in the 5.925-7.125 GHz band, the maximum power spectral density must not exceed 5 dBm e.i.r.p. in any 1-megahertz band. In addition, the maximum e.i.r.p. over the frequency band of operation must not exceed 30 dBm.",
+   "where": "47 CFR § 15.407(a)(5)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "6ghz-standard-power-eirp",
+   "value": 36,
+   "unit": "dBm EIRP",
+   "quote": "(4) For a standard power access point and fixed client device operating in the 5.925-6.425 GHz and 6.525-6.875 GHz bands, the maximum power spectral density must not exceed 23 dBm e.i.r.p in any 1-megahertz band. In addition, the maximum e.i.r.p. over the frequency band of operation must not exceed 36 dBm.",
+   "where": "47 CFR § 15.407(a)(4)",
+   "source": "ecfr-47-cfr"
+  },
+  {
+   "id": "6ghz-unlicensed-total",
+   "value": 1200,
+   "unit": "MHz",
+   "quote": "To meet this demand, we are adopting rules to make 1200 megahertz of spectrum available for unlicensed use in the 6 gigahertz (GHz) band (5.925-7.125 GHz).",
+   "where": "FCC 20-51, para. 2",
+   "source": "fcc-20-51-6ghz"
+  },
+  {
+   "id": "wmas-min-density",
+   "value": 3,
+   "unit": "audio channels per MHz",
+   "quote": "Propose to require WMAS to operate with at least three audio channels per megahertz of spectrum to ensure that spectrum is used efficiently.",
+   "where": "FCC fact sheet (2021), \"What the Notice of Proposed Rulemaking Would Do\"",
+   "source": "fcc-wmas-nprm-factsheet-2021",
+   "note": "Later adopted: § 15.236(f)(2) \"must have a mode of operation in which it is capable of operating with at least three audio channels per megahertz.\""
+  },
+  {
+   "id": "usable-spectrum-upper",
+   "value": 300,
+   "unit": "GHz",
+   "quote": "The two spectrum managers have divided the usable radio spectrum (0-300 GHz) into about 800 frequency bands, and have allocated these bands to 34 radio services (e.g., fixed, radionavigation, mobile, broadcasting, and various satellite services).",
+   "where": "NTIA, How the Spectrum is Shared",
+   "source": "ntia-how-spectrum-shared"
+  },
+  {
+   "id": "us-frequency-bands-count",
+   "value": 800,
+   "unit": "bands (about)",
+   "quote": "The two spectrum managers have divided the usable radio spectrum (0-300 GHz) into about 800 frequency bands, and have allocated these bands to 34 radio services (e.g., fixed, radionavigation, mobile, broadcasting, and various satellite services).",
+   "where": "NTIA, How the Spectrum is Shared",
+   "source": "ntia-how-spectrum-shared"
+  },
+  {
+   "id": "us-radio-services-count",
+   "value": 34,
+   "unit": "radio services",
+   "quote": "The two spectrum managers have divided the usable radio spectrum (0-300 GHz) into about 800 frequency bands, and have allocated these bands to 34 radio services (e.g., fixed, radionavigation, mobile, broadcasting, and various satellite services).",
+   "where": "NTIA, How the Spectrum is Shared",
+   "source": "ntia-how-spectrum-shared"
+  },
+  {
+   "id": "allocation-chart-date",
+   "value": 2025,
+   "unit": "year",
+   "quote": "The United States Frequency Allocations: The Radio Spectrum Chart was updated in September 2025, using data as of March 2025.",
+   "where": "NTIA United States Frequency Allocation Chart page",
+   "source": "ntia-us-frequency-allocation-chart"
+  },
+  {
+   "id": "rf-spectrum-range",
+   "value": [
+    3,
+    300000000
+   ],
+   "unit": "kHz",
+   "quote": "The range from 3 kiloHertz (kHz) to 300 GigaHertz (GHz) that may be used for wireless communication.",
+   "where": "NASA Spectrum 101, sec. 1, \"What is Spectrum?\"",
+   "source": "nasa-spectrum-101",
+   "note": "3 kHz to 300 GHz."
+  },
+  {
+   "id": "first-commercial-broadcast",
+   "value": 1920,
+   "unit": "year",
+   "quote": "Commercial broadcasting began in 1920 when KDKA in Pittsburgh was granted a license.",
+   "where": "NTIA, The Spectrum Defined",
+   "source": "ntia-spectrum-defined"
+  }
+ ]
+}
