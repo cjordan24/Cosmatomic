@@ -17,7 +17,7 @@ merge of those four files later (both sides are append-only blocks).
 ## Verification block (run before trusting anything below)
 ```sh
 cd "/Users/astro-man/Desktop/voyager ventures/Cosmatomic" && export PATH=~/.local/bin:$PATH
-git status --short                       # expect the Phase 28 files listed under "Files" as modified/untracked
+git log --oneline -1                     # expect 85829eb Phase 28 … (or later)
 npx tsc -b                               # expect no output
 npx vitest run --maxWorkers=4            # expect 96 files, 1234 tests passed
 npm run data:validate                    # expect all OK
@@ -34,7 +34,7 @@ larger galaxy, and beyond." The map is `#/cosmic/map` (Gate 10.8, `src/modes/cos
 
 Repo: `/Users/astro-man/Desktop/voyager ventures/Cosmatomic` (GitHub `cjordan24/Cosmatomic`, branch `main`).
 Node: `export PATH=~/.local/bin:$PATH`. Last pushed commit before this phase: `b05166d` (Phase 27 fix). Phase 28 is
-**not committed yet** (check `git status`).
+committed and pushed as `85829eb` (not yet deployed).
 
 ## Stage status
 
@@ -49,7 +49,8 @@ Node: `export PATH=~/.local/bin:$PATH`. Last pushed commit before this phase: `b
 | 7. Visual review | **Done** — VERIFIED by viewing 148a, 148c, 148f, 148g, 150 | fixes applied: 2MRS dimmed (k 0.4, size 1.3), cosmic-web stop z 24.8, distant objects show "comoving distance ÷ c" not "light-travel time", phone tour card moved under the top bar (`.map-tour` rule at end of `src/ui/theme.css`) |
 | 8. Docs | **Done** — VERIFIED (files written) | KNOWN_LIMITATIONS (Phase 28 bullet under Gate 10.8), STATUS_REPORT (map line), DEVELOPMENT_ROADMAP (row 28 under 10.8), BUILD_LOG (Phase 28 section at end), `research/SOURCE_NOTES_PHASE28.md`; new science tests `tests/science/universeMapDeep.test.ts` (14) |
 | 9. Full regression | **Done** — VERIFIED | `tsc -b` clean; vitest 96 files / 1,234 tests; `data:validate` OK; build OK; Playwright phase10 + phase27 + phase28 = 14 passed. Unrelated screenshot churn restored with `git checkout` |
-| 10. Commit / push / deploy | **Waiting for the user** | nothing committed; user must ask ("pushit" pattern). Deploy: `npx vercel deploy --prod --yes --project voyager-ventures` (Vercel login is `lodestar404`, done 2026-12-13) |
+| 10. Commit / push | **Done** — VERIFIED | commit `85829eb` pushed to `origin/main` (`b05166d..85829eb`) |
+| 11. Deploy | **Not done** — user to run or ask | `npx vercel deploy --prod --yes --project voyager-ventures` from this folder (Vercel CLI logged in as `lodestar404`). Then check https://voyager-ventures.vercel.app/#/cosmic/map?tour=0 |
 
 ## What the map now draws (by scale, log₁₀ R in metres)
 - 12–15: Voyager trajectories + 4 boundary markers (termination shock, heliopause; NASA dates evaluated on JPL Horizons
