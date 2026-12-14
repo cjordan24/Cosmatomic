@@ -53,6 +53,7 @@ const TelescopesView = lazy(() => import('@/modes/spectral/telescopes/Telescopes
 const AtmosphereView = lazy(() => import('@/modes/spectral/atmosphere/AtmosphereView'));
 const UniverseMapView = lazy(() => import('@/modes/cosmic/universe-map/UniverseMapView'));
 const SourcesView = lazy(() => import('@/ui/SourcesView'));
+const ExploreView = lazy(() => import('@/modes/explore/ExploreView'));
 const MaterialsView = lazy(() => import('@/modes/atomic/materials/MaterialsView'));
 const PhasesView = lazy(() => import('@/modes/atomic/phases/PhasesView'));
 const ReactionsView = lazy(() => import('@/modes/atomic/reactions/ReactionsView'));
@@ -127,7 +128,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = mode === 'atomic' ? 'Atomic · Voyager Ventures' : mode === 'cosmic' ? 'Cosmic · Voyager Ventures' : mode === 'spectral' ? 'Spectral · Voyager Ventures' : mode === 'biologic' ? 'Biologic · Voyager Ventures' : mode === 'engineering' ? 'Engineering · Voyager Ventures' : mode === 'meteorology' ? 'Meteorology · Voyager Ventures' : mode === 'scale' ? 'Scale · Voyager Ventures' : mode === 'relations' ? 'Relationships · Voyager Ventures' : mode === 'index' ? 'Index · Voyager Ventures' : mode === 'sim' ? 'Simulation · Voyager Ventures' : 'Voyager Ventures';
+    document.title = mode === 'atomic' ? 'Atomic · Voyager Ventures' : mode === 'cosmic' ? 'Cosmic · Voyager Ventures' : mode === 'spectral' ? 'Spectral · Voyager Ventures' : mode === 'biologic' ? 'Biologic · Voyager Ventures' : mode === 'engineering' ? 'Engineering · Voyager Ventures' : mode === 'meteorology' ? 'Meteorology · Voyager Ventures' : mode === 'scale' ? 'Scale · Voyager Ventures' : mode === 'relations' ? 'Relationships · Voyager Ventures' : mode === 'index' ? 'Index · Voyager Ventures' : mode === 'sim' ? 'Simulation · Voyager Ventures' : mode === 'explore' ? 'Data explorer · Voyager Ventures' : 'Voyager Ventures';
   }, [mode]);
 
   let view;
@@ -154,6 +155,7 @@ export default function App() {
   else if (mode === 'sources') view = <SourcesView id={path[1] ?? null} />;
   else if (mode === 'index') view = <IndexView path={path} />;
   else if (mode === 'sim') view = <SimView />;
+  else if (mode === 'explore') view = <ExploreView />;
   else view = <Landing />;
 
   // fade between views: keyed by the view, not the full path, so picking a planet or an element does not remount a 3D scene

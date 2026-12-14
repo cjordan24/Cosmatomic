@@ -1116,3 +1116,11 @@ Requested: the cosmic-scale zoom technique applied to every element and major mo
 - View `src/modes/atomic/scale/` (`ScaleView.tsx`, `scaleChain.ts`), route `#/atomic/scale`, menu entry Matter → Atom to object.
 - Tests: `tests/science/scaleChain.test.ts` (6; drawn size = quoted size, no mass/volume/count drawn), `tests/e2e/phase30.spec.ts` (155–157, screenshots in `screenshots/phase-30/`).
 - Gate: tsc clean; vitest 1,258 passed; data:validate 0 failures; build ok; Playwright phase10/12/27/28/29/30 = 27 passed.
+
+## Cosmatomic expansion: six more spacecraft, 3D models, Data explorer (`#/explore`), 2026-12-14
+Requested by the user: keep researching, add things that fit the subcategories, propose other ways to organise and visualise large data sets, and add more interactive 3D models.
+- **Fleet** (`scripts/ingestion/curated-space.ts` → `datasets/engineering/space.json`, 18 craft): Juno, Parker Solar Probe, Dawn, MESSENGER, OSIRIS-REx and TESS from NASA mission pages (6 sources added); gaps recorded as warnings.
+- **3D models:** 12 glTF files from NASA 3D Resources in `public/models/spacecraft/` (≈6.9 MB after gltf-transform prune → resize 1024 → Draco), size and SHA-256 recorded per craft; viewer `src/modes/engineering/space/SpacecraftModel.tsx` (orbit, wireframe, sun direction, reset); Draco decoder copied to `public/vendor/draco` at build by `scripts/build/copy-vendor.mjs`.
+- **Data explorer** (`src/modes/explore/`): six catalogues as one interface (`datasets.ts`), 3D scatter with log axes, category/number colouring, search, legend filtering, correlation and missing-value counts, deep-linkable state.
+- **Tests:** `tests/science/explore.test.ts` (8). Gate: tsc clean; vitest 1,517 passed; data:validate 0 failures; build ok. Playwright not run (browser download failed in this environment).
+
