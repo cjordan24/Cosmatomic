@@ -1116,3 +1116,23 @@ Requested: the cosmic-scale zoom technique applied to every element and major mo
 - View `src/modes/atomic/scale/` (`ScaleView.tsx`, `scaleChain.ts`), route `#/atomic/scale`, menu entry Matter → Atom to object.
 - Tests: `tests/science/scaleChain.test.ts` (6; drawn size = quoted size, no mass/volume/count drawn), `tests/e2e/phase30.spec.ts` (155–157, screenshots in `screenshots/phase-30/`).
 - Gate: tsc clean; vitest 1,258 passed; data:validate 0 failures; build ok; Playwright phase10/12/27/28/29/30 = 27 passed.
+
+## Phase 31: four environments (Time, Alternate Dimensions, Psychology & Perception, Magic, Religion, Sorcery & Mysticism), 2026-12-14
+
+Branch `phase31/four-environments` (local). Not committed to main, pushed or deployed when this was written; see `research/phase31/HANDOFF_PHASE31_3.md`.
+
+- **Build** (earlier sessions, handoffs 1–2): environments list (`src/shared/environments.ts`), hubs and routing, four landing portals, Index environment row, top-bar environment chip, 14 simulations in `src/modes/sim/{time,dimensions,perception}/`, traditions timeline (35 records), 70 concepts, 121 glossary terms, 225 sources. Research R1–R10 with quote checks (`research/phase31/MANIFEST.md`).
+- **Visual review** (handoff 3, fix 1): every hub, simulation and page crawled at 1440 px and 390 px. Fixes:
+  - Top bar: environment hubs overflowed 1440 px (icon row ended at 1761–1812 px). `many-chips` layout applied in environments; now ends at 1426 px, as on Atomic.
+  - Landing: source caption overlapped the new ENTER buttons (1280 and 1440 px). Fixed 96 px grid row under the portals; text shadow on the four new labels.
+  - Slider readouts: `SimShell` prints four significant figures (were running past the panel edge).
+  - Timeline: 1000 BCE tick removed (labels ran together on the log axis).
+  - Reaction-time and Müller-Lyer status line: in flow instead of an overlay covering the chips at 390 px.
+- **Top-bar check** (fix 2): environment chip shows the right name on all 4 hubs and 14 simulations at 1440 px; the bar stays inside the viewport on each.
+- **Bundle** (fix 3), Vite build output, pre-Phase-31 `d6f45f3` against this branch:
+  - Entry chunk `index-*.js`: 849.41 kB (214.63 kB gzip) → 851.37 kB (215.36 kB gzip), +1.96 kB raw, +0.73 kB gzip.
+  - CSS: 42.18 kB (9.30 kB gzip) → 45.99 kB (10.08 kB gzip).
+  - Environment content, simulations, timeline and the source/concept registries are separate lazy chunks (checked by locating their strings in `dist/assets`).
+- **Tests:** Playwright full suite 163/163 (13.6 min, log in scratchpad) on the build before the regression tests were added; `tests/e2e/phase31.spec.ts` 17/17 after adding five regression tests (fit, landing caption, perception status line, slider readouts, timeline axis). The five new tests were not run against the pre-fix build, so they have not been seen to fail there. Vitest 112 files / 1549 tests; `tsc -b` clean.
+- **Screenshot side effect** (fix 4): the e2e runs regenerated 346 tracked files under `screenshots/` (all phases, not only phase-01). Restored with `git checkout -- screenshots`. `screenshots/phase-31/` is untracked and kept.
+- **Not fixed:** `#/index` top bar is wider than 1440 px on the pre-Phase-31 build too (Sources chip clipped). Shared "Simulation ›" mobile button overlaps some sims' content at 390 px. `time-near-black-holes` has no evidence; research gaps listed in `MANIFEST.md`. All in KNOWN_LIMITATIONS.

@@ -2,6 +2,8 @@
 
 *Kept up to date by Claude during the autonomous run. Last updated: **2026-11-28, end of Phase 26 (Meteorology expansion complete)**.*
 
+**Phase 31 (four environments: Time, Alternate Dimensions, Psychology & Perception, Magic, Religion, Sorcery & Mysticism) is built on the local branch `phase31/four-environments` as of 2026-12-14: not committed, pushed, merged or deployed.** See `research/phase31/MANIFEST.md`, the Phase 31 entries in `BUILD_LOG.md`, and KNOWN_LIMITATIONS.
+
 Live site: https://voyager-ventures.vercel.app — **production still serves the build from 2026-11-27** (Phase 10 + universe map + interface pass). Nothing from Phases 11–14 is deployed: you asked for no deploys until Phase 14 is finished. The deploy command is at the bottom.
 
 ---
