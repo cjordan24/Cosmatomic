@@ -16,3 +16,4 @@ playwright-report/
 
 # copied from node_modules at build time
 public/vendor/
+.env*
