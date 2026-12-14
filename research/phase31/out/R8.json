@@ -1,0 +1,2554 @@
+{
+ "agent": "R8",
+ "sources": [
+  {
+   "id": "frontiers-kuhn-2014-misdirection-taxonomy",
+   "kind": "journal-article",
+   "title": "A psychologically-based taxonomy of misdirection",
+   "authors": "Gustav Kuhn, Hugo A. Caffaratti, Robert Teszka, Ronald A. Rensink",
+   "year": 2014,
+   "institution": "Frontiers in Psychology 5:1392",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.01392/full",
+   "doi": "10.3389/fpsyg.2014.01392",
+   "citation": "Gustav Kuhn, Hugo A. Caffaratti, Robert Teszka, Ronald A. Rensink (2014). A psychologically-based taxonomy of misdirection. Frontiers in Psychology 5:1392. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.01392/full",
+   "usedFor": [
+    "definition of misdirection",
+    "perception/memory/reasoning taxonomy",
+    "looking without seeing"
+   ],
+   "caveats": "Hypothesis and theory article (a framework), not an empirical study."
+  },
+  {
+   "id": "nature-macknik-2008-stage-magic",
+   "kind": "journal-article",
+   "title": "Attention and awareness in stage magic: turning tricks into research",
+   "authors": "Stephen L. Macknik, Mac King, James Randi, Apollo Robbins, Teller, John Thompson, Susana Martinez-Conde",
+   "year": 2008,
+   "institution": "Nature Reviews Neuroscience 9: 871-879",
+   "url": "https://www.nature.com/articles/nrn2473",
+   "citation": "Stephen L. Macknik, Mac King, James Randi, Apollo Robbins, Teller, John Thompson, Susana Martinez-Conde (2008). Attention and awareness in stage magic: turning tricks into research. Nature Reviews Neuroscience 9: 871-879. https://www.nature.com/articles/nrn2473",
+   "usedFor": [
+    "proposal that magic techniques can be research tools for attention and awareness"
+   ],
+   "caveats": "Only the abstract is openly readable; the full text is paywalled."
+  },
+  {
+   "id": "uoregon-luebke-witch-prosecution-trends",
+   "kind": "database",
+   "title": "Trends in Witch Prosecution (course overheads)",
+   "authors": "David Luebke, University of Oregon (tables compiled from Levack, Midelfort, Behringer)",
+   "year": "n.d.",
+   "institution": "University of Oregon",
+   "url": "https://pages.uoregon.edu/dluebke/Witches442/Trends&Statistics.html",
+   "citation": "David Luebke, University of Oregon (tables compiled from Levack, Midelfort, Behringer) (n.d.). Trends in Witch Prosecution (course overheads). University of Oregon. https://pages.uoregon.edu/dluebke/Witches442/Trends&Statistics.html",
+   "usedFor": [
+    "regional execution rates from Levack 1995",
+    "share of accused who were women"
+   ],
+   "caveats": "Course teaching page reproducing published tables; regional samples only, not a Europe-wide total."
+  },
+  {
+   "id": "uva-salem-overview",
+   "kind": "database",
+   "title": "Overview of the Salem Witch Trials",
+   "authors": "Benjamin Ray, Salem Witch Trials Documentary Archive and Transcription Project",
+   "year": 2002,
+   "institution": "University of Virginia",
+   "url": "https://salem.lib.virginia.edu/overview.html",
+   "citation": "Benjamin Ray, Salem Witch Trials Documentary Archive and Transcription Project (2002). Overview of the Salem Witch Trials. University of Virginia. https://salem.lib.virginia.edu/overview.html",
+   "usedFor": [
+    "dates, deaths, accusations and end of the Salem trials"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "unl-egp-ghost-dance",
+   "kind": "book",
+   "title": "Ghost Dance (Encyclopedia of the Great Plains)",
+   "authors": "Todd M. Kerstetter",
+   "year": 2011,
+   "institution": "University of Nebraska-Lincoln",
+   "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.rel.023.html",
+   "citation": "Todd M. Kerstetter (2011). Ghost Dance (Encyclopedia of the Great Plains). University of Nebraska-Lincoln. https://plainshumanities.unl.edu/encyclopedia/doc/egp.rel.023.html",
+   "usedFor": [
+    "origins of the Ghost Dance 1869-70 and 1889",
+    "Wovoka's teaching",
+    "survival and revival",
+    "resistance and cultural preservation"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "unl-egp-wounded-knee",
+   "kind": "book",
+   "title": "Wounded Knee Massacre (Encyclopedia of the Great Plains)",
+   "authors": "Encyclopedia of the Great Plains (ed. David J. Wishart)",
+   "year": 2011,
+   "institution": "University of Nebraska-Lincoln",
+   "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html",
+   "citation": "Encyclopedia of the Great Plains (ed. David J. Wishart) (2011). Wounded Knee Massacre (Encyclopedia of the Great Plains). University of Nebraska-Lincoln. https://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056.html",
+   "usedFor": [
+    "date, casualties and context of Wounded Knee",
+    "officials' fear of the Ghost Dance"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "unl-egp-trickster",
+   "kind": "book",
+   "title": "Trickster (Encyclopedia of the Great Plains)",
+   "authors": "Anthony Farrington",
+   "year": 2011,
+   "institution": "University of Nebraska-Lincoln",
+   "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.fol.044.html",
+   "citation": "Anthony Farrington (2011). Trickster (Encyclopedia of the Great Plains). University of Nebraska-Lincoln. https://plainshumanities.unl.edu/encyclopedia/doc/egp.fol.044.html",
+   "usedFor": [
+    "trickster traits and social role",
+    "Plains trickster names"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nlm-native-voices-wounded-knee",
+   "kind": "database",
+   "title": "1890: U.S. Cavalry massacres Lakota at Wounded Knee (Native Voices timeline)",
+   "authors": "U.S. National Library of Medicine",
+   "year": "n.d.",
+   "institution": "National Library of Medicine, NIH",
+   "url": "https://nlm.nih.gov/nativevoices/timeline/377.html",
+   "citation": "U.S. National Library of Medicine (n.d.). 1890: U.S. Cavalry massacres Lakota at Wounded Knee (Native Voices timeline). National Library of Medicine, NIH. https://nlm.nih.gov/nativevoices/timeline/377.html",
+   "usedFor": [
+    "Wounded Knee date and casualties",
+    "Ghost Dance as hope amid ration cuts and epidemics"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-mencius",
+   "kind": "book",
+   "title": "Mencius (Stanford Encyclopedia of Philosophy)",
+   "authors": "Bryan Van Norden (SEP entry author)",
+   "year": 2024,
+   "institution": "Stanford University",
+   "url": "https://plato.stanford.edu/entries/mencius/",
+   "citation": "Bryan Van Norden (SEP entry author) (2024). Mencius (Stanford Encyclopedia of Philosophy). Stanford University. https://plato.stanford.edu/entries/mencius/",
+   "usedFor": [
+    "Zhou founders' claim that Heaven mandated their rule",
+    "Eastern Zhou loss of Heaven's favour",
+    "debate over Mencius and popular authority"
+   ],
+   "caveats": "Author name taken from SEP's standard attribution for this entry; the fetched text shows revision date 2024."
+  },
+  {
+   "id": "cambridge-haklay-gopher-2020-gobekli",
+   "kind": "journal-article",
+   "title": "Geometry and Architectural Planning at Göbekli Tepe, Turkey",
+   "authors": "Gil Haklay, Avi Gopher",
+   "year": 2020,
+   "institution": "Cambridge Archaeological Journal 30(2), Cambridge University Press",
+   "url": "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/geometry-and-architectural-planning-at-gobekli-tepe-turkey/2CBAF416E33AFE6496B73710A2F42FF9",
+   "citation": "Gil Haklay, Avi Gopher (2020). Geometry and Architectural Planning at Göbekli Tepe, Turkey. Cambridge Archaeological Journal 30(2), Cambridge University Press. https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/geometry-and-architectural-planning-at-gobekli-tepe-turkey/2CBAF416E33AFE6496B73710A2F42FF9",
+   "usedFor": [
+    "dating of Göbekli Tepe enclosures",
+    "excavators' ritual interpretation",
+    "hunter-gatherer builders"
+   ],
+   "caveats": "The radiocarbon dates are quoted from the excavators' publications; the paper itself is an architectural analysis."
+  },
+  {
+   "id": "iranica-zoroaster-general-survey",
+   "kind": "book",
+   "title": "Zoroaster ii. General Survey (Encyclopaedia Iranica)",
+   "authors": "Encyclopaedia Iranica",
+   "year": "n.d.",
+   "institution": "Encyclopaedia Iranica Foundation",
+   "url": "https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/",
+   "citation": "Encyclopaedia Iranica (n.d.). Zoroaster ii. General Survey (Encyclopaedia Iranica). Encyclopaedia Iranica Foundation. https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/",
+   "usedFor": [
+    "contested date of Zarathustra"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "doaks-maya-timekeeping",
+   "kind": "database",
+   "title": "The Ancient Future: Mesoamerican and Andean Timekeeping — Maya",
+   "authors": "Dumbarton Oaks Research Library and Collection",
+   "year": "n.d.",
+   "institution": "Dumbarton Oaks (Harvard University)",
+   "url": "https://doaks.org/resources/online-exhibits/the-ancient-future-mesoamerican-and-andean-timekeeping/maya",
+   "citation": "Dumbarton Oaks Research Library and Collection (n.d.). The Ancient Future: Mesoamerican and Andean Timekeeping — Maya. Dumbarton Oaks (Harvard University). https://doaks.org/resources/online-exhibits/the-ancient-future-mesoamerican-and-andean-timekeeping/maya",
+   "usedFor": [
+    "tzolk'in, haab, Calendar Round and Long Count base date"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "pdx-malleus-maleficarum",
+   "kind": "database",
+   "title": "Malleus Maleficarum (1490 edition), Special Collections",
+   "authors": "Portland State University Library",
+   "year": "n.d.",
+   "institution": "Portland State University",
+   "url": "https://pdxscholar.library.pdx.edu/mmft_malleus/",
+   "citation": "Portland State University Library (n.d.). Malleus Maleficarum (1490 edition), Special Collections. Portland State University. https://pdxscholar.library.pdx.edu/mmft_malleus/",
+   "usedFor": [
+    "authorship and dates of the Malleus Maleficarum",
+    "local dynamics in Lorraine witch trials"
+   ],
+   "caveats": "The page's claim of 'hundreds of thousands' executed is quoted from a book dealer's notes and is not used here."
+  },
+  {
+   "id": "newton-project-alchemical-papers",
+   "kind": "database",
+   "title": "Introducing Newton's Alchemical Papers",
+   "authors": "The Newton Project",
+   "year": "n.d.",
+   "institution": "The Newton Project (University of Oxford)",
+   "url": "https://www.newtonproject.ox.ac.uk/texts/newtons-works/alchemical",
+   "citation": "The Newton Project (n.d.). Introducing Newton's Alchemical Papers. The Newton Project (University of Oxford). https://www.newtonproject.ox.ac.uk/texts/newtons-works/alchemical",
+   "usedFor": [
+    "dates of Newton's alchemical manuscripts",
+    "Chymistry of Isaac Newton project at Indiana"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nps-free-african-society",
+   "kind": "database",
+   "title": "Preamble and Articles of Association for the Free African Society",
+   "authors": "U.S. National Park Service",
+   "year": 2024,
+   "institution": "National Park Service",
+   "url": "https://www.nps.gov/articles/000/inde-preamble-and-articles-of-association-for-the-free-african-society.htm",
+   "citation": "U.S. National Park Service (2024). Preamble and Articles of Association for the Free African Society. National Park Service. https://www.nps.gov/articles/000/inde-preamble-and-articles-of-association-for-the-free-african-society.htm",
+   "usedFor": [
+    "Free African Society 1787 as mutual aid",
+    "St. Thomas 1793 and Mother Bethel 1794"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "temple-free-african-society",
+   "kind": "database",
+   "title": "Free African Society (William Still exhibit)",
+   "authors": "Aslaku Berhanu, Temple University Libraries",
+   "year": "n.d.",
+   "institution": "Temple University",
+   "url": "https://exhibits.temple.edu/s/william-still/page/free-african-society",
+   "citation": "Aslaku Berhanu, Temple University Libraries (n.d.). Free African Society (William Still exhibit). Temple University. https://exhibits.temple.edu/s/william-still/page/free-african-society",
+   "usedFor": [
+    "Free African Society led to first independent Black churches"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nps-montgomery-bus-boycott",
+   "kind": "database",
+   "title": "Montgomery Bus Boycott",
+   "authors": "U.S. National Park Service",
+   "year": "n.d.",
+   "institution": "National Park Service",
+   "url": "https://www.nps.gov/articles/montgomery-bus-boycott.htm",
+   "citation": "U.S. National Park Service (n.d.). Montgomery Bus Boycott. National Park Service. https://www.nps.gov/articles/montgomery-bus-boycott.htm",
+   "usedFor": [
+    "church role in boycott",
+    "carpool mutual aid",
+    "dates and court rulings"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "stanford-king-dexter-avenue",
+   "kind": "database",
+   "title": "Dexter Avenue Baptist Church (Montgomery, Alabama)",
+   "authors": "Martin Luther King, Jr. Research and Education Institute",
+   "year": "n.d.",
+   "institution": "Stanford University",
+   "url": "https://kinginstitute.stanford.edu/dexter-avenue-baptist-church-montgomery-alabama",
+   "citation": "Martin Luther King, Jr. Research and Education Institute (n.d.). Dexter Avenue Baptist Church (Montgomery, Alabama). Stanford University. https://kinginstitute.stanford.edu/dexter-avenue-baptist-church-montgomery-alabama",
+   "usedFor": [
+    "church founding 1877",
+    "2 December 1955 basement meeting",
+    "King's pastorship 1954"
+   ],
+   "caveats": "Gives 2 December 1955 for the church meeting, while the NPS page names a 4 December meeting; both are reported as stated."
+  },
+  {
+   "id": "delphi-site-history",
+   "kind": "database",
+   "title": "History of Delphi",
+   "authors": "Ephorate of Antiquities of Phocis, Hellenic Ministry of Culture",
+   "year": "n.d.",
+   "institution": "Archaeological Site and Museum of Delphi",
+   "url": "https://delphi.culture.gr/archaelogical-site/site-history",
+   "citation": "Ephorate of Antiquities of Phocis, Hellenic Ministry of Culture (n.d.). History of Delphi. Archaeological Site and Museum of Delphi. https://delphi.culture.gr/archaelogical-site/site-history",
+   "usedFor": [
+    "dating of Apollo's cult at Delphi",
+    "oracle's political role",
+    "Amphictyony",
+    "scholarly doubt about Gaia-oracle prehistory"
+   ],
+   "caveats": "Official heritage site; some passages (e.g. trance-inducing gas) are presented as possibilities, not established facts, and are not used."
+  },
+  {
+   "id": "warwick-stanway-clarke-third-law",
+   "kind": "report",
+   "title": "Clarke's Third Law (Cosmic Stories)",
+   "authors": "Elizabeth Stanway, University of Warwick Astronomy and Astrophysics Group",
+   "year": "n.d.",
+   "institution": "University of Warwick",
+   "url": "https://www.warwick.ac.uk/cosmicstories/clarkes_third_law",
+   "citation": "Elizabeth Stanway, University of Warwick Astronomy and Astrophysics Group (n.d.). Clarke's Third Law (Cosmic Stories). University of Warwick. https://www.warwick.ac.uk/cosmicstories/clarkes_third_law",
+   "usedFor": [
+    "text and date of Clarke's third law",
+    "technology-as-magic and technology-as-religion in fiction"
+   ],
+   "caveats": "Faculty-written outreach blog, not peer-reviewed; other sources date the law's first appearance differently."
+  },
+  {
+   "id": "hraf-dasilva-tehrani-2016",
+   "kind": "journal-article",
+   "title": "Comparative phylogenetic analyses uncover the ancient roots of Indo-European folktales (HRAF summary)",
+   "authors": "Sara Graça da Silva, Jamshid J. Tehrani",
+   "year": 2016,
+   "institution": "Royal Society Open Science 3(1); summarised by Human Relations Area Files (Yale)",
+   "url": "https://hraf.yale.edu/ehc/documents/1116",
+   "citation": "Sara Graça da Silva, Jamshid J. Tehrani (2016). Comparative phylogenetic analyses uncover the ancient roots of Indo-European folktales (HRAF summary). Royal Society Open Science 3(1); summarised by Human Relations Area Files (Yale). https://hraf.yale.edu/ehc/documents/1116",
+   "usedFor": [
+    "vertical transmission of folktales",
+    "sample of 275 tales of magic"
+   ],
+   "caveats": "HRAF abstract of the paper; the publisher page could not be fetched."
+  },
+  {
+   "id": "harvard-witzel-laurasian",
+   "kind": "report",
+   "title": "Comparing myths, comparing mythologies: a Laurasian approach",
+   "authors": "Michael Witzel",
+   "year": "n.d.",
+   "institution": "Harvard University, Department of Sanskrit and Indian Studies",
+   "url": "https://sites.harvard.edu/witzel/?p=385",
+   "citation": "Michael Witzel (n.d.). Comparing myths, comparing mythologies: a Laurasian approach. Harvard University, Department of Sanskrit and Indian Studies. https://sites.harvard.edu/witzel/?p=385",
+   "usedFor": [
+    "diffusion vs archetype explanations",
+    "Laurasian hypothesis"
+   ],
+   "caveats": "A single scholar's project description; the hypothesis is strongly contested (see Thompson review)."
+  },
+  {
+   "id": "iu-jfrr-thompson-witzel-review",
+   "kind": "journal-article",
+   "title": "Review of E.J. Michael Witzel, The Origins of the World's Mythologies",
+   "authors": "Tok Thompson",
+   "year": "n.d.",
+   "institution": "Journal of Folklore Research Reviews, Indiana University",
+   "url": "https://scholarworks.iu.edu/journals/index.php/jfrr/article/view/38998",
+   "citation": "Tok Thompson (n.d.). Review of E.J. Michael Witzel, The Origins of the World's Mythologies. Journal of Folklore Research Reviews, Indiana University. https://scholarworks.iu.edu/journals/index.php/jfrr/article/view/38998",
+   "usedFor": [
+    "critique of Laurasian hypothesis",
+    "rejection of Jungian universals",
+    "flood myth not universal"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "asianart-shang-intro",
+   "kind": "database",
+   "title": "An Introduction to the Shang Dynasty (approx. 1500-1050 BCE)",
+   "authors": "Asian Art Museum of San Francisco, Education",
+   "year": "n.d.",
+   "institution": "Asian Art Museum of San Francisco",
+   "url": "https://education.asianart.org/?p=227",
+   "citation": "Asian Art Museum of San Francisco, Education (n.d.). An Introduction to the Shang Dynasty (approx. 1500-1050 BCE). Asian Art Museum of San Francisco. https://education.asianart.org/?p=227",
+   "usedFor": [
+    "oracle bone dating",
+    "discovery at Anyang",
+    "divination inscriptions"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "asianart-buddhism-intro",
+   "kind": "database",
+   "title": "An Introduction to Buddhism",
+   "authors": "Asian Art Museum of San Francisco, Education",
+   "year": "n.d.",
+   "institution": "Asian Art Museum of San Francisco",
+   "url": "https://education.asianart.org/?p=21",
+   "citation": "Asian Art Museum of San Francisco, Education (n.d.). An Introduction to Buddhism. Asian Art Museum of San Francisco. https://education.asianart.org/?p=21",
+   "usedFor": [
+    "approximate dates of Siddhartha Gautama"
+   ],
+   "caveats": "Page gives both 'lived around the fifth century BCE' and 'born around the 6th century BCE'."
+  },
+  {
+   "id": "rubin-hinduism-glossary",
+   "kind": "database",
+   "title": "Hinduism (Project Himalayan Art glossary)",
+   "authors": "Rubin Museum of Art",
+   "year": "n.d.",
+   "institution": "Rubin Museum of Art",
+   "url": "https://rubinmuseum.org/projecthimalayanart/glossary/hinduism/",
+   "citation": "Rubin Museum of Art (n.d.). Hinduism (Project Himalayan Art glossary). Rubin Museum of Art. https://rubinmuseum.org/projecthimalayanart/glossary/hinduism/",
+   "usedFor": [
+    "Vedas dated c. 1500-900 BCE"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "stanford-spice-buddhism",
+   "kind": "report",
+   "title": "Introduction to Buddhism",
+   "authors": "Waka Takahashi Brown",
+   "year": 2002,
+   "institution": "Stanford Program on International and Cross-Cultural Education (SPICE)",
+   "url": "https://spice.fsi.stanford.edu/docs/116",
+   "citation": "Waka Takahashi Brown (2002). Introduction to Buddhism. Stanford Program on International and Cross-Cultural Education (SPICE). https://spice.fsi.stanford.edu/docs/116",
+   "usedFor": [
+    "Buddhism reached China by the second century CE",
+    "Chinese adaptation of Buddhism"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "uw-silkroad-ashoka-pillar",
+   "kind": "database",
+   "title": "Pillar edict of Emperor Asoka",
+   "authors": "University of Washington Silk Road exhibit (text from British Museum)",
+   "year": "n.d.",
+   "institution": "University of Washington",
+   "url": "https://depts.washington.edu/silkroad/exhibit/mauryans/ps273686.html",
+   "citation": "University of Washington Silk Road exhibit (text from British Museum) (n.d.). Pillar edict of Emperor Asoka. University of Washington. https://depts.washington.edu/silkroad/exhibit/mauryans/ps273686.html",
+   "usedFor": [
+    "c. 238 BCE pillar edict and tolerance policy"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "thetorah-day-flood-origin",
+   "kind": "report",
+   "title": "The Mesopotamian Origin of the Biblical Flood Story",
+   "authors": "John Day (Professor Emeritus of Old Testament Studies, University of Oxford)",
+   "year": 2020,
+   "institution": "TheTorah.com",
+   "url": "https://www.thetorah.com/article/the-mesopotamian-origin-of-the-biblical-flood-story",
+   "citation": "John Day (Professor Emeritus of Old Testament Studies, University of Oxford) (2020). The Mesopotamian Origin of the Biblical Flood Story. TheTorah.com. https://www.thetorah.com/article/the-mesopotamian-origin-of-the-biblical-flood-story",
+   "usedFor": [
+    "Atrahasis as source of the Genesis flood story",
+    "dating of the Sippar Atrahasis tablet"
+   ],
+   "caveats": "Published on an educational Jewish-studies site; the fetched page shows the abstract, caption and footnotes, not the full argument."
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "comparative-mythology",
+   "title": "Comparative mythology",
+   "aliases": [
+    "comparative study of myth",
+    "cross-cultural myth comparison"
+   ],
+   "discipline": "anthropology",
+   "taxonomy": [
+    "anthropology",
+    "myth-narrative",
+    "comparative-mythology"
+   ],
+   "summary": {
+    "text": "Comparing myths across cultures: scholars debate whether shared themes come from spread, common descent or shared minds, and reject grand universal schemes.",
+    "cite": [
+     {
+      "src": "harvard-witzel-laurasian",
+      "quote": "Similarities in myth are usually explained by diffusion or by archetypes. Thus, either a gradual dispersion of motifs from a known or assumed center, or a common psychic inheritance of Homo sapiens."
+     }
+    ]
+   },
+   "status": "supported-unresolved",
+   "foundational": [
+    {
+     "text": "When myths from different places look alike, scholars have usually offered two explanations: the stories spread from a centre, or all humans share a common mental inheritance.",
+     "cite": [
+      {
+       "src": "harvard-witzel-laurasian",
+       "quote": "Similarities in myth are usually explained by diffusion or by archetypes. Thus, either a gradual dispersion of motifs from a known or assumed center, or a common psychic inheritance of Homo sapiens."
+      }
+     ]
+    },
+    {
+     "text": "A third explanation is descent: stories can be handed down from parent cultures to daughter cultures, the way languages are.",
+     "cite": [
+      {
+       "src": "hraf-dasilva-tehrani-2016",
+       "quote": "indicating that vertical transmission is more influential on folktale distribution than horizontal transmission through spatial proximity"
+      }
+     ]
+    },
+    {
+     "text": "Recurring themes that comparativists track include the origin of the world, a great flood, the end of the world and the emergence of humans.",
+     "cite": [
+      {
+       "src": "harvard-witzel-laurasian",
+       "quote": "Its narrational scheme encompasses, in succession, the ultimate of origins of the universe and the world, subsequent generations of the gods, an age of semi-divine heroes, the emergence of humans"
+      }
+     ]
+    },
+    {
+     "text": "The trickster is a widespread character type: a rule-breaking, funny, deceitful figure who is also a creator and culture hero.",
+     "cite": [
+      {
+       "src": "unl-egp-trickster",
+       "quote": "He is a divine buffoon, a hero who breaks taboos, a rebel, a coward, and a creator. Trickster helps establish social rules, and he deliberately flouts them."
+      }
+     ]
+    },
+    {
+     "text": "In Native American traditions tricksters are often animal spirits such as Coyote, Rabbit or Raven, and their stories can be both sacred myth and everyday folk tale.",
+     "cite": [
+      {
+       "src": "unl-egp-trickster",
+       "quote": "Native American tricksters tend to be associated with animal spirits (such as Coyote, Rabbit, or Raven). Their tales are both sacred myths and simple folk tales."
+      }
+     ]
+    },
+    {
+     "text": "Tricksters are also transformers: they die and come back, change sex, and in some stories create the Earth or reshape animals.",
+     "cite": [
+      {
+       "src": "unl-egp-trickster",
+       "quote": "he cross-dresses and becomes temporarily a woman; he dies and is reborn"
+      },
+      {
+       "src": "unl-egp-trickster",
+       "quote": "In some narratives, he creates the Earth; he creates animals or substantially alters their bodies"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "A 2016 study compared 275 'tales of magic' from 50 Indo-European-speaking populations with the family tree of their languages.",
+     "cite": [
+      {
+       "src": "hraf-dasilva-tehrani-2016",
+       "quote": "n = 275 'Tales of Magic' from 50 Indo-European-speaking populations"
+      }
+     ]
+    },
+    {
+     "text": "It found that which tales a society tells matches its language ancestry more closely than its geographic neighbours, and that some tales may be far older than written literature.",
+     "cite": [
+      {
+       "src": "hraf-dasilva-tehrani-2016",
+       "quote": "A stronger association is found between folktale frequency and language phylogeny than has been proposed in earlier literature studies"
+      },
+      {
+       "src": "hraf-dasilva-tehrani-2016",
+       "quote": "suggesting that folktales are representative of broader features of culture, rather than recent literary inventions"
+      }
+     ]
+    },
+    {
+     "text": "Harvard Sanskritist Michael Witzel proposed that most Eurasian and Amerindian mythologies share one 'Laurasian' story line, distinct from 'Gondwana' mythologies of Australia, Papua and much of sub-Saharan Africa.",
+     "cite": [
+      {
+       "src": "harvard-witzel-laurasian",
+       "quote": "this project assumes a common origin of most of Eurasian and Amerindian, thus of “Laurasian” mythology"
+      },
+      {
+       "src": "harvard-witzel-laurasian",
+       "quote": "the mythologies of Australia and Papua, as well as that of most of sub-Saharan Africa, represent distinct types that are very different from the Laurasian one"
+      }
+     ]
+    },
+    {
+     "text": "Folklorist Tok Thompson rejected that framework as built on outdated scholarship and as ranking peoples, calling its central claim racist.",
+     "cite": [
+      {
+       "src": "iu-jfrr-thompson-witzel-review",
+       "quote": "The Origin of the World’s Mythology utilizes completely out of date and highly questionable scholarship to claim a grand scientific discovery"
+      },
+      {
+       "src": "iu-jfrr-thompson-witzel-review",
+       "quote": "The book’s main claim is explicitly racist."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "supported-unresolved",
+     "text": "Language-tree methods suggest descent shapes folktale distribution in Indo-European societies, but this covers one language family and one story genre.",
+     "caveat": "One language family; 'tales of magic' only; HRAF abstract rather than full text read.",
+     "cite": [
+      {
+       "src": "hraf-dasilva-tehrani-2016",
+       "quote": "There will be a significant effect of vertical transmission through common descent on folktale distribution. (2) Supported"
+      }
+     ]
+    },
+    {
+     "status": "unsupported",
+     "text": "Claims that particular myth motifs are universal archetypes of a shared unconscious are not supported by folklore data, according to critics.",
+     "caveat": "Reported in a review citing Dundes (2005); not a systematic review.",
+     "cite": [
+      {
+       "src": "iu-jfrr-thompson-witzel-review",
+       "quote": "Jung’s theories have long been derided in scholarship on mythology, and the data have been shown not to support his claims of universals (Dundes, 2005)."
+      }
+     ]
+    },
+    {
+     "status": "theoretical",
+     "text": "The Laurasian/Gondwana model of world mythology remains a single-author hypothesis that its own author says must be tested against counter-evidence.",
+     "caveat": "Strongly contested by folklorists.",
+     "cite": [
+      {
+       "src": "harvard-witzel-laurasian",
+       "quote": "has been pursued on and off since (see MT VI), with special focus on the counter-indications that would falsify it"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Every culture has a flood myth, so the motif must be universal.",
+     "correction": "Folklorists dispute that the flood myth is universal; even the scholar who once called it uniquely 'Laurasian' changed position after reading Alan Dundes's collection, and critics say universality is still wrong.",
+     "cite": [
+      {
+       "src": "iu-jfrr-thompson-witzel-review",
+       "quote": "Taking pains to explain this change, the author now claims the flood myth \"is universal\" (wrongly: see Dundes 2005)"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Early-20th-century debate set Leo Frobenius's diffusion against Carl Jung's universal archetypes; critics say that framing is now a straw man.",
+     "cite": [
+      {
+       "src": "iu-jfrr-thompson-witzel-review",
+       "quote": "derived from a sort of straw man contest between ethnologist Leo Frobenius (1873-1938), representing monogenesis and diffusion, and Freud’s errant disciple Carl Jung (1875-1961)"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "How far back can shared stories be traced, and can methods borrowed from linguistics reliably date them?",
+     "cite": [
+      {
+       "src": "hraf-dasilva-tehrani-2016",
+       "quote": "the frequencies of certain folktales appear to trace the ancestral divergences of Indo-European languages to a much deeper level than previously though"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "mesopotamian-flood-narratives-and-transmission",
+    "myth-in-modern-fiction"
+   ],
+   "terms": [
+    "myth",
+    "flood-myth",
+    "trickster",
+    "archetype-universalism"
+   ],
+   "keywords": [
+    "myth",
+    "diffusion",
+    "archetype",
+    "folktale phylogeny",
+    "trickster",
+    "Coyote",
+    "Laurasian",
+    "flood myth"
+   ]
+  },
+  {
+   "slug": "mesopotamian-flood-narratives-and-transmission",
+   "title": "Mesopotamian flood narratives and the Genesis flood",
+   "aliases": [
+    "Atrahasis",
+    "Gilgamesh flood",
+    "Noah and Utnapishtim"
+   ],
+   "discipline": "anthropology",
+   "taxonomy": [
+    "anthropology",
+    "myth-narrative",
+    "comparative-mythology"
+   ],
+   "summary": {
+    "text": "Many scholars think the Genesis flood story drew on Mesopotamian tales; one argues the older Atrahasis epic, used by Gilgamesh, is the source.",
+    "cite": [
+     {
+      "src": "thetorah-day-flood-origin",
+      "quote": "However, a good case can be made that an even more ancient tale, the Atrahasis epic, on which the flood story in Gilgamesh draws, is the source of the biblical flood story."
+     }
+    ]
+   },
+   "status": "supported-unresolved",
+   "foundational": [
+    {
+     "text": "In the Epic of Gilgamesh, a survivor named Utanapishti tells the hero Gilgamesh how he lived through a great flood.",
+     "cite": [
+      {
+       "src": "thetorah-day-flood-origin",
+       "quote": "In the Gilgamesh epic, Utanapishti tells Gilgamesh the story of the great flood and how he survived it."
+      }
+     ]
+    },
+    {
+     "text": "Scholars have long held that this Mesopotamian story lies behind the biblical account of Noah.",
+     "cite": [
+      {
+       "src": "thetorah-day-flood-origin",
+       "quote": "Scholars have often held that this story lies behind the biblical account of Noah and the flood."
+      }
+     ]
+    },
+    {
+     "text": "The Gilgamesh flood episode itself draws on an older poem, the Atrahasis epic.",
+     "cite": [
+      {
+       "src": "thetorah-day-flood-origin",
+       "quote": "the Atrahasis epic, on which the flood story in Gilgamesh draws"
+      }
+     ]
+    },
+    {
+     "text": "A copy of Atrahasis found at Sippar dates from the reign of King Ammisaduqa of Babylon, about 1635 BCE, and is now in the British Museum.",
+     "cite": [
+      {
+       "src": "thetorah-day-flood-origin",
+       "quote": "Part of the Epic of Atrahasis, found in Sippar, dating from the reign of King Ammisaduqa of Babylon (ca. 1635 B.C.E.). British Museum (Museum #78941)."
+      }
+     ]
+    },
+    {
+     "text": "This is a case of documented textual relationship: scholars argue for dependence by comparing written texts, not merely similar themes.",
+     "cite": [
+      {
+       "src": "thetorah-day-flood-origin",
+       "quote": "For evidence of dependence, see Jeffrey H. Tigay, The Evolution of the Gilgamesh Epic (Philadelphia: University of Pennsylvania Press, 1982), 214–229."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "supported-unresolved",
+     "text": "That Genesis depends on Mesopotamian flood tradition is widely held; whether its direct source is Gilgamesh or Atrahasis is argued case by case.",
+     "caveat": "Single scholar's argument as read; full article body not available in the fetched page.",
+     "cite": [
+      {
+       "src": "thetorah-day-flood-origin",
+       "quote": "Scholars have often held that this story lies behind the biblical account of Noah and the flood."
+      }
+     ]
+    },
+    {
+     "status": "unsupported",
+     "text": "A thesis that Genesis depended on the Hellenistic writer Berossus and was compiled only in the third century BCE is rejected by this author.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "thetorah-day-flood-origin",
+       "quote": "We may safely dismiss the audacious thesis of Russel E. Gmirkin, Berossus and Genesis, Manetho and Exodus"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Any two flood stories that look alike must be copies of each other.",
+     "correction": "Textual borrowing is claimed for specific Mesopotamian and biblical texts on detailed evidence; folklorists warn against assuming all flood myths share one origin or are universal.",
+     "cite": [
+      {
+       "src": "iu-jfrr-thompson-witzel-review",
+       "quote": "the author now claims the flood myth \"is universal\" (wrongly: see Dundes 2005)"
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [
+    {
+     "text": "Which Mesopotamian version, and by what route, reached the biblical writers remains debated.",
+     "cite": [
+      {
+       "src": "thetorah-day-flood-origin",
+       "quote": "a good case can be made that an even more ancient tale, the Atrahasis epic"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "comparative-mythology"
+   ],
+   "related": [
+    "comparative-mythology"
+   ],
+   "terms": [
+    "flood-myth"
+   ],
+   "keywords": [
+    "Atrahasis",
+    "Gilgamesh",
+    "Utnapishtim",
+    "Utanapishti",
+    "Noah",
+    "Genesis",
+    "Sippar",
+    "flood"
+   ]
+  },
+  {
+   "slug": "myth-in-modern-fiction",
+   "title": "Myth, magic and technology in modern fiction",
+   "aliases": [
+    "Clarke's third law",
+    "technology as magic in fiction"
+   ],
+   "discipline": "anthropology",
+   "taxonomy": [
+    "anthropology",
+    "myth-narrative",
+    "myth-in-fiction"
+   ],
+   "summary": {
+    "text": "Science fiction often shows advanced technology being taken for magic or religion, an idea Arthur C. Clarke summed up in his 'third law'.",
+    "cite": [
+     {
+      "src": "warwick-stanway-clarke-third-law",
+      "quote": "But by far the best known of these adages is Clarke’s Third Law: Any sufficiently advanced technology is indistinguishable from magic."
+     }
+    ]
+   },
+   "status": "cultural-record",
+   "foundational": [
+    {
+     "text": "Arthur C. Clarke stated three 'laws' linking science and science fiction; the third says that sufficiently advanced technology cannot be told apart from magic.",
+     "cite": [
+      {
+       "src": "warwick-stanway-clarke-third-law",
+       "quote": "Writing in the 1973 revision of his book of essays Profiles of the Future, Arthur C Clarke identified three ‘laws’ connecting science and science fiction."
+      }
+     ]
+    },
+    {
+     "text": "The idea is older than Clarke: in the 13th century Roger Bacon noted that people without learning took secrets of art and nature for magic.",
+     "cite": [
+      {
+       "src": "warwick-stanway-clarke-third-law",
+       "quote": "The medieval monk and early scientific investigator Roger Bacon noted that “many secrets of art and nature are thought by the unlearned to be magical\" in the 13th century."
+      }
+     ]
+    },
+    {
+     "text": "Mark Twain's 1889 novel A Connecticut Yankee in King Arthur's Court has a 19th-century engineer pass himself off as a wizard.",
+     "cite": [
+      {
+       "src": "warwick-stanway-clarke-third-law",
+       "quote": "As early as 1889, Mark Twain published his novel A Connecticut Yankee in King Arthur’s Court."
+      }
+     ]
+    },
+    {
+     "text": "Other stories turn technology into religion: in Isaac Asimov's Foundation (1951), priests deliver medical technology to societies that have lost it.",
+     "cite": [
+      {
+       "src": "warwick-stanway-clarke-third-law",
+       "quote": "the Foundation was able to exert influence by creating a religion in which technologies such as medical care were delivered by priests rather than technicians"
+      }
+     ]
+    },
+    {
+     "text": "Roger Zelazny's 1967 novel Lord of Light combines Clarke's idea with religion.",
+     "cite": [
+      {
+       "src": "warwick-stanway-clarke-third-law",
+       "quote": "Roger Zelazny also combined Clarke’s Third Law with religion in his 1967 novel Lord of Light."
+      }
+     ]
+    },
+    {
+     "text": "Modern writers also reuse the mythic trickster to define and criticise dominant cultural practices.",
+     "cite": [
+      {
+       "src": "unl-egp-trickster",
+       "quote": "many contemporary authors use tricksterlike characters as creative forces that both define and critique dominant cultural practices"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "cultural-record",
+     "text": "Clarke's third law is a literary adage, not a scientific law; sources even disagree on when it first appeared.",
+     "caveat": "Warwick gives the 1973 revision of Profiles of the Future; other sources give earlier dates.",
+     "cite": [
+      {
+       "src": "warwick-stanway-clarke-third-law",
+       "quote": "Catchy as Clarke’s phrasing was [1], this wasn’t a new idea but one built on the history of science fiction"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [],
+   "related": [
+    "comparative-mythology",
+    "stage-magic-and-misdirection"
+   ],
+   "terms": [
+    "trickster"
+   ],
+   "keywords": [
+    "Clarke's third law",
+    "science fiction",
+    "magic",
+    "technology",
+    "Twain",
+    "Asimov",
+    "Zelazny",
+    "trickster"
+   ]
+  },
+  {
+   "slug": "religion-and-political-authority",
+   "title": "Religion and political authority",
+   "aliases": [
+    "sacred authority",
+    "Mandate of Heaven",
+    "divine kingship"
+   ],
+   "discipline": "anthropology",
+   "taxonomy": [
+    "anthropology",
+    "religion-society",
+    "sacred-authority"
+   ],
+   "summary": {
+    "text": "Rulers have often claimed sacred backing, as with China's Mandate of Heaven; the same ideas could also be used to judge or limit rulers.",
+    "cite": [
+     {
+      "src": "sep-mencius",
+      "quote": "The founders of the Zhou dynasty had justified their rule by claiming that it was mandated by Heaven (tiān)."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "The founders of China's Zhou dynasty (c. 1040–221 BCE) justified their rule by saying Heaven had mandated it.",
+     "cite": [
+      {
+       "src": "sep-mencius",
+       "quote": "Mencius lived in the second half of the Zhou dynasty (c. 1040–221 BCE), a period of great social and intellectual ferment."
+      },
+      {
+       "src": "sep-mencius",
+       "quote": "The founders of the Zhou dynasty had justified their rule by claiming that it was mandated by Heaven (tiān)."
+      }
+     ]
+    },
+    {
+     "text": "Heaven was thought to guide history and to favour rulers with virtue, so a mandate could be lost.",
+     "cite": [
+      {
+       "src": "sep-mencius",
+       "quote": "Heaven is a higher power that is responsible for the general course of history, and that favors those with Virtue (dé)."
+      }
+     ]
+    },
+    {
+     "text": "In the Eastern Zhou period (770–221 BCE) it seemed the Zhou had lost Heaven's favour, as their king became a figurehead.",
+     "cite": [
+      {
+       "src": "sep-mencius",
+       "quote": "However, during the Eastern Zhou period (770–221 BCE), it seemed increasingly clear that the Zhou dynasty had lost Heaven’s favor. The Zhou king had become merely a figurehead"
+      }
+     ]
+    },
+    {
+     "text": "At Delphi in Greece, Apollo was believed to speak through the Pythia, and the god's oracle came to regulate political and social life.",
+     "cite": [
+      {
+       "src": "delphi-site-history",
+       "quote": "Apollo was incarnated through Pythia and gave the oracles himself. In extension of this power he had, Apollo became the regulator of the political and social life."
+      }
+     ]
+    },
+    {
+     "text": "Greek cities, by tradition, asked the Delphic oracle where to found their colonies.",
+     "cite": [
+      {
+       "src": "delphi-site-history",
+       "quote": "According to tradition, the Greek cities asked the oracle of Delphi to suggest a location for the establishment of their colonies."
+      }
+     ]
+    },
+    {
+     "text": "In India, the emperor Ashoka's inscribed pillars carried both religious and royal meaning; one edict of about 238 BCE announces tolerance towards all religious sects and social classes.",
+     "cite": [
+      {
+       "src": "uw-silkroad-ashoka-pillar",
+       "quote": "The pillars had both religious and secular meanings; they were venerated for their Buddhist associations, but also honored as symbols of the Emperor."
+      },
+      {
+       "src": "uw-silkroad-ashoka-pillar",
+       "quote": "the text does not mention Buddhist specifically, but instead refers to the Emperor's policy of tolerance towards all religious sects and social classes"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Confucian thinkers argued that rulers should lead by moral example and ritual rather than force and punishment.",
+     "cite": [
+      {
+       "src": "sep-mencius",
+       "quote": "In place of penal sanctions, Confucius advocated leading the people by moral inspiration and by the subtle but ubiquitous effect of social mores"
+      }
+     ]
+    },
+    {
+     "text": "Mencius said rulers who punish starving people for crime are trapping them, placing duties on those in power.",
+     "cite": [
+      {
+       "src": "sep-mencius",
+       "quote": "When they thereupon sink into crime, to go and punish the people is to trap them. When there are benevolent persons in positions of authority, how is it possible for them to trap the people?"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "supported-unresolved",
+     "text": "Whether Mencius supports popular sovereignty or a right of rebellion is debated by modern scholars.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-mencius",
+       "quote": "Mencius has been invoked as providing a potential foundation for democracy (Bai 2008), but others have cautioned about overestimating the extent to which he champions the will of the people"
+      }
+     ]
+    },
+    {
+     "status": "cultural-record",
+     "text": "Stories of a pre-Apollo oracle of the Earth goddess Gaia at Delphi are doubted by current scholarship as later myth-making.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "delphi-site-history",
+       "quote": "Current scholarship questions the historical validity of the myth, considering that dating"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Sacred kingship meant rulers could do anything they wanted.",
+     "correction": "In the Chinese tradition the mandate depended on virtue and could be lost, and Confucian thinkers set moral duties for rulers.",
+     "cite": [
+      {
+       "src": "sep-mencius",
+       "quote": "Heaven is a higher power that is responsible for the general course of history, and that favors those with Virtue (dé)."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Archaeology dates the cult of Apollo at Delphi to about 1000–800 BC, with the site attested as a cult centre from 860 BC.",
+     "cite": [
+      {
+       "src": "delphi-site-history",
+       "quote": "Archaeological data point to the establishment of the cult of Apollo in ca. 1000-800 B.C. The function of the site as a cult centre is archaeologically attested since 860 B.C."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [],
+   "related": [
+    "religious-movements-resistance-and-mutual-aid",
+    "witch-trials-and-persecution"
+   ],
+   "terms": [
+    "mandate-of-heaven",
+    "oracle"
+   ],
+   "keywords": [
+    "Mandate of Heaven",
+    "tianming",
+    "Zhou",
+    "Mencius",
+    "Delphi",
+    "Pythia",
+    "Ashoka",
+    "sacred authority"
+   ]
+  },
+  {
+   "slug": "witch-trials-and-persecution",
+   "title": "Witch trials and persecution",
+   "aliases": [
+    "witch hunts",
+    "Salem witch trials",
+    "Malleus Maleficarum"
+   ],
+   "discipline": "anthropology",
+   "taxonomy": [
+    "anthropology",
+    "religion-society",
+    "persecution"
+   ],
+   "summary": {
+    "text": "Early modern courts in Europe and its colonies tried thousands for witchcraft; Salem in 1692–93 left at least 25 dead.",
+    "cite": [
+     {
+      "src": "uva-salem-overview",
+      "quote": "The Salem witchcraft events began in late February 1692 and lasted through April, 1693. All told, at least twenty-five people died"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "The Malleus Maleficarum ('Hammer of Witches') was written in 1486 by the inquisitor Heinrich Kramer and first printed in 1487.",
+     "cite": [
+      {
+       "src": "pdx-malleus-maleficarum",
+       "quote": "The Malleus Maleficarum (\"Hammer of Witches\") is a famous treatise on witches written in 1486 by Heinrich Kramer, an Inquisitor of the Catholic Church."
+      },
+      {
+       "src": "pdx-malleus-maleficarum",
+       "quote": "The Malleus Maleficarum was first published by Peter Drach in Speier, Germany, in 1487."
+      }
+     ]
+    },
+    {
+     "text": "It aimed to refute doubts that witchcraft existed, claimed witches were more often women, and taught magistrates how to convict them.",
+     "cite": [
+      {
+       "src": "pdx-malleus-maleficarum",
+       "quote": "claim that witches were more often women than men, and educate magistrates on the procedures that could find them out and convict them"
+      }
+     ]
+    },
+    {
+     "text": "Witch trials were run by courts, and outcomes varied widely by region: in Scotland (1563–1727) 216 of 402 accused were executed, in Hungary (1520–1777) 449 of 932.",
+     "cite": [
+      {
+       "src": "uoregon-luebke-witch-prosecution-trends",
+       "quote": "Scotland 1563-1727 402 216 54% Hungary 1520-1777 932 449 48%"
+      }
+     ]
+    },
+    {
+     "text": "Local relationships and social class could shape how individual trials unfolded.",
+     "cite": [
+      {
+       "src": "pdx-malleus-maleficarum",
+       "quote": "local dynamics, including personal relationships between accused witches and their accusers, as well as the accused’s social class, could affect trial proceedings and outcomes"
+      }
+     ]
+    },
+    {
+     "text": "At Salem, Massachusetts, 19 people were hanged, one was tortured to death and at least five died in jail.",
+     "cite": [
+      {
+       "src": "uva-salem-overview",
+       "quote": "nineteen were executed by hanging, one was tortured to death, and at least five died in jail due to harsh conditions"
+      }
+     ]
+    },
+    {
+     "text": "Over 160 people were accused at Salem, and nearly fifty confessed, most to escape immediate trial.",
+     "cite": [
+      {
+       "src": "uva-salem-overview",
+       "quote": "Over 160 people were accused of witchcraft, most were jailed, and many deprived of property and legal rights."
+      },
+      {
+       "src": "uva-salem-overview",
+       "quote": "Nearly fifty people confessed to witchcraft, most to save themselves from immediate trial."
+      }
+     ]
+    },
+    {
+     "text": "Governor William Phips ended the special court in October 1692, and after Salem no one was convicted of witchcraft in New England.",
+     "cite": [
+      {
+       "src": "uva-salem-overview",
+       "quote": "In October 1692, Governor William Phips ended the special witchcraft court in Salem."
+      },
+      {
+       "src": "uva-salem-overview",
+       "quote": "After Salem trials, no one was convicted of witchcraft in New England."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Most people accused in the regions tabulated by historians were women, though shares varied: 82% in southwestern Germany but 32% in Russia.",
+     "caveat": "Regional samples compiled from published studies.",
+     "cite": [
+      {
+       "src": "uoregon-luebke-witch-prosecution-trends",
+       "quote": "Southwestern Germany 1562-1684 238 1050 82%"
+      },
+      {
+       "src": "uoregon-luebke-witch-prosecution-trends",
+       "quote": "Finland 1520-1699 316 325 51% Russia 1622-1700 93 43 32%"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Everyone accused of witchcraft was executed.",
+     "correction": "Regional records show execution rates ranging from 16% in Finland to 90% in the Pays de Vaud.",
+     "cite": [
+      {
+       "src": "uoregon-luebke-witch-prosecution-trends",
+       "quote": "Neuchâtel 1568-1677 341 214 63% Pays de Vaud 1537-1630 102 90 90%"
+      },
+      {
+       "src": "uoregon-luebke-witch-prosecution-trends",
+       "quote": "Norway 1551-1760 730 280 38% Finland 1520-1699 710 115 16%"
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [],
+   "related": [
+    "religion-and-political-authority"
+   ],
+   "terms": [
+    "witch-hunt"
+   ],
+   "keywords": [
+    "witch trials",
+    "witch hunt",
+    "Salem 1692",
+    "Malleus Maleficarum",
+    "Kramer",
+    "execution rates"
+   ]
+  },
+  {
+   "slug": "religious-movements-resistance-and-mutual-aid",
+   "title": "Religious movements: resistance, mutual aid and cultural survival",
+   "aliases": [
+    "Ghost Dance",
+    "Black church and civil rights",
+    "Free African Society"
+   ],
+   "discipline": "anthropology",
+   "taxonomy": [
+    "anthropology",
+    "religion-society",
+    "religious-movements"
+   ],
+   "summary": {
+    "text": "Religious communities have organised mutual aid and resistance, from Philadelphia's Free African Society (1787) to the Ghost Dance and the Montgomery boycott.",
+    "cite": [
+     {
+      "src": "nps-free-african-society",
+      "quote": "In April 1787 Richard Allen and Absalom Jones formed the Free African Society, a mutual aid organization to service the Black American community of Philadelphia"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "In 1787 Richard Allen and Absalom Jones founded the Free African Society in Philadelphia to care for the sick, support bereaved families and find apprenticeships for children.",
+     "cite": [
+      {
+       "src": "nps-free-african-society",
+       "quote": "It was established to help care for the sick and infirmed, provide financial assistance for the families of the deceased, and find apprenticeships for children."
+      }
+     ]
+    },
+    {
+     "text": "The society led to the first independent Black churches in the United States, including Mother Bethel AME Church, founded by Allen in 1794.",
+     "cite": [
+      {
+       "src": "temple-free-african-society",
+       "quote": "The Free African Society's most important impact was that it led to the establishment of the first independent Black Churches in the United States."
+      },
+      {
+       "src": "nps-free-african-society",
+       "quote": "Richard Allen continued to minister to the community through his formation of (Mother) Bethel African Methodist Episcopal Church in 1794."
+      }
+     ]
+    },
+    {
+     "text": "The Ghost Dance, a Native American religious movement, began in Nevada around 1870 and re-emerged in 1888–89.",
+     "cite": [
+      {
+       "src": "unl-egp-ghost-dance",
+       "quote": "The Ghost Dance, a messianic Native American religious movement, originated in Nevada around 1870, faded, reemerged in its bestknown form in the winter of 1888–89"
+      }
+     ]
+    },
+    {
+     "text": "The Paiute prophet Wovoka revived it in 1889, preaching peaceful coexistence and teaching songs and dances.",
+     "cite": [
+      {
+       "src": "unl-egp-ghost-dance",
+       "quote": "Wovoka experienced a vision of the Supreme Being in 1889, after which he preached peaceful coexistence and a strong work ethic"
+      }
+     ]
+    },
+    {
+     "text": "For Lakota people suffering cut rations and epidemics, the Ghost Dance offered hope; officials instead saw it as a threat.",
+     "cite": [
+      {
+       "src": "nlm-native-voices-wounded-knee",
+       "quote": "Though the U.S. government has cut food rations guaranteed by treaty in return for lands taken, and epidemics are killing the Lakota, the sacred promises of the Ghost Dance give the band hope."
+      },
+      {
+       "src": "unl-egp-ghost-dance",
+       "quote": "The Lakotas' white neighbors and reservation officials viewed the movement as a threat to U.S. Indian policy"
+      }
+     ]
+    },
+    {
+     "text": "On 29 December 1890 the US Seventh Cavalry killed Big Foot and at least 145 followers at Wounded Knee; estimates run above 300.",
+     "cite": [
+      {
+       "src": "unl-egp-ghost-dance",
+       "quote": "on December 29, 1890, members of the Seventh Cavalry killed Big Foot and at least 145 of his followers (casualty estimates range to higher than 300) in the Wounded Knee Massacre"
+      }
+     ]
+    },
+    {
+     "text": "In the 1955–56 Montgomery bus boycott, churches hosted fundraising mass meetings and donated station wagons for the volunteer carpool.",
+     "cite": [
+      {
+       "src": "nps-montgomery-bus-boycott",
+       "quote": "To help fund the car pool, the MIA held mass gatherings at various African American churches where donations were collected"
+      },
+      {
+       "src": "nps-montgomery-bus-boycott",
+       "quote": "Some took station-wagon \"rolling taxis\" donated by local churches."
+      }
+     ]
+    },
+    {
+     "text": "Martin Luther King Jr., pastor of Dexter Avenue Baptist Church from 1954, led the boycott as president of the Montgomery Improvement Association.",
+     "cite": [
+      {
+       "src": "stanford-king-dexter-avenue",
+       "quote": "In 1954, Martin Luther King began his first full-time pastorship at Dexter Avenue Baptist Church in Montgomery, Alabama. While at Dexter, King became president of the Montgomery Improvement Association (MIA)"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "The Ghost Dance did not end at Wounded Knee: a Dakota community in Canada practised it into the 1960s, and it was revived in the 1970s.",
+     "cite": [
+      {
+       "src": "unl-egp-ghost-dance",
+       "quote": "The Ghost Dance died out among the Lakotas after Wounded Knee, but it survived elsewhere in the Plains. A Dakota Sioux community in Canada, for instance, practiced the Ghost Dance into the 1960s."
+      }
+     ]
+    },
+    {
+     "text": "Many see the Ghost Dance as resistance to US policy and a rallying point for preserving traditional culture.",
+     "cite": [
+      {
+       "src": "unl-egp-ghost-dance",
+       "quote": "To many, the Ghost Dance represented resistance to U.S. Indian policy and American culture and was a rallying point for preserving traditional Indian culture."
+      }
+     ]
+    },
+    {
+     "text": "Before Wounded Knee, frightened officials and rumour-filled newspapers misread the dance as a war dance.",
+     "cite": [
+      {
+       "src": "unl-egp-wounded-knee",
+       "quote": "But in Royer's paranoid mind the Ghost Dance was a war dance that threatened imminent bloodshed."
+      },
+      {
+       "src": "unl-egp-wounded-knee",
+       "quote": "In this manner, the press became an important factor in stoking the anxiety both on and off the reservation."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Death tolls for Wounded Knee differ between sources: more than 153 Lakota (NLM), more than 250 and possibly 300 (Encyclopedia of the Great Plains).",
+     "caveat": "Counts depend on records and on who is included.",
+     "cite": [
+      {
+       "src": "nlm-native-voices-wounded-knee",
+       "quote": "More than 153 Lakota men, women, and children are killed, as well as 25 U.S. soldiers."
+      },
+      {
+       "src": "unl-egp-wounded-knee",
+       "quote": "a tangle of events resulted in the deaths of more than 250, and possibly as many as 300, Native Americans"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Sources differ on the date of the Dexter Avenue meeting that launched the boycott organisation: 2 December (Stanford) vs 4 December 1955 (NPS).",
+     "caveat": "Possibly different meetings; reported as each source states.",
+     "cite": [
+      {
+       "src": "stanford-king-dexter-avenue",
+       "quote": "On 2 December 1955, King conducted a meeting in the basement of the Dexter Avenue Church, which resulted in the decision to launch the Montgomery bus boycott"
+      },
+      {
+       "src": "nps-montgomery-bus-boycott",
+       "quote": "E.D. Nixon, a local labor leader, organized a December 4 meeting at Dexter Avenue Baptist Church"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "The Ghost Dance was a war dance.",
+     "correction": "Wovoka preached peaceful coexistence; the war-dance reading came from a fearful agent and alarmed officials.",
+     "cite": [
+      {
+       "src": "unl-egp-ghost-dance",
+       "quote": "Wovoka experienced a vision of the Supreme Being in 1889, after which he preached peaceful coexistence and a strong work ethic"
+      },
+      {
+       "src": "unl-egp-wounded-knee",
+       "quote": "But in Royer's paranoid mind the Ghost Dance was a war dance that threatened imminent bloodshed."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "The bus company desegregated only after the Supreme Court ruled Alabama's bus segregation laws unconstitutional on 13 November 1956.",
+     "cite": [
+      {
+       "src": "nps-montgomery-bus-boycott",
+       "quote": "The company reluctantly desegregated its buses only after November 13, 1956, when the Supreme Court ruled Alabama's bus segregation laws unconstitutional"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [],
+   "related": [
+    "religion-and-political-authority",
+    "witch-trials-and-persecution"
+   ],
+   "terms": [
+    "mutual-aid-society",
+    "ghost-dance"
+   ],
+   "keywords": [
+    "Ghost Dance",
+    "Wovoka",
+    "Wounded Knee",
+    "Free African Society",
+    "Black church",
+    "Montgomery bus boycott",
+    "mutual aid"
+   ]
+  },
+  {
+   "slug": "stage-magic-and-misdirection",
+   "title": "Stage magic and the science of misdirection",
+   "aliases": [
+    "science of magic",
+    "misdirection",
+    "conjuring psychology"
+   ],
+   "discipline": "history",
+   "taxonomy": [
+    "history",
+    "science-and-magic",
+    "stage-magic"
+   ],
+   "summary": {
+    "text": "Magicians use misdirection to hide their methods; psychologists now study it to learn how perception, memory and reasoning can be steered.",
+    "cite": [
+     {
+      "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+      "quote": "Magicians use misdirection to prevent you from realizing the methods used to create a magical effect, thereby allowing you to experience an apparently impossible event."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Misdirection means steering the audience away from the real cause of a magic effect, and is seen as central to conjuring.",
+     "cite": [
+      {
+       "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+       "quote": "Misdirection—manipulating the spectator away from the cause of a magic effect—is widely considered a central element of the practice of magic"
+      }
+     ]
+    },
+    {
+     "text": "Older magicians' definitions focused on attention, for example 'intentional deflection of attention for the purpose of disguise'.",
+     "cite": [
+      {
+       "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+       "quote": "Its main focus is on misdirection, defined as the “intentional deflection of attention for the purpose of disguise” (p. 47)"
+      }
+     ]
+    },
+    {
+     "text": "Kuhn and colleagues proposed sorting misdirection by the mental process it targets: perception, memory or reasoning.",
+     "cite": [
+      {
+       "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+       "quote": "Our psychologically-based taxonomy has three basic categories, corresponding to the types of psychological mechanisms affected: perception, memory, and reasoning."
+      }
+     ]
+    },
+    {
+     "text": "Looking at something is not the same as seeing it: people can look at an event without noticing it.",
+     "cite": [
+      {
+       "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+       "quote": "research has shown that you can look at things without seeing them (Mack and Rock, 1998)"
+      }
+     ]
+    },
+    {
+     "text": "Misdirection works partly because our visual experience is sparser than it feels, with attention deciding what we become aware of.",
+     "cite": [
+      {
+       "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+       "quote": "our visual representations are relatively sparse, with attention being the critical element in visual awareness (Rensink, 2002, 2013)"
+      }
+     ]
+    },
+    {
+     "text": "Neuroscientists working with professional magicians argued that magic tricks can become laboratory tools for studying attention and awareness.",
+     "cite": [
+      {
+       "src": "nature-macknik-2008-stage-magic",
+       "quote": "By studying magicians and their techniques, neuroscientists can learn powerful methods to manipulate attention and awareness in the laboratory."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Magicians exploit object permanence: we keep perceiving an object as present even when it is hidden from view.",
+     "cite": [
+      {
+       "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+       "quote": "Here the magician exploits the concept of object permanence, whereby we continue to perceive objects as present even when they are not directly visible."
+      }
+     ]
+    },
+    {
+     "text": "Memory is another target, because remembering is selective and reconstructive.",
+     "cite": [
+      {
+       "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+       "quote": "there is no guarantee you the spectator will accurately remember it later on—our memories are very selective, and based on reconstructions"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "theoretical",
+     "text": "The three-part taxonomy is a proposed framework, and its authors expect it to change as research advances.",
+     "caveat": "Hypothesis-and-theory article, not an experiment.",
+     "cite": [
+      {
+       "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+       "quote": "aspects of this taxonomy will change. But we envisage that it will help the dialog between magicians and scientists"
+      }
+     ]
+    },
+    {
+     "status": "speculative",
+     "text": "Using magic methods to study the neural basis of consciousness itself is a proposal, not an achieved result.",
+     "caveat": "Stated as possibility in a 2008 perspective article.",
+     "cite": [
+      {
+       "src": "nature-macknik-2008-stage-magic",
+       "quote": "Such methods could be exploited to directly study the behavioural and neural basis of consciousness itself"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "If you watch the magician's hands closely, you cannot be fooled.",
+     "correction": "Where the eyes point and what is attended can come apart, so looking directly at the method does not guarantee seeing it.",
+     "cite": [
+      {
+       "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+       "quote": "eye movements are only one of several forms of attention, which are not always co-ordinated with each other (Rensink, 2013)"
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [],
+   "related": [
+    "myth-in-modern-fiction"
+   ],
+   "terms": [
+    "misdirection"
+   ],
+   "keywords": [
+    "misdirection",
+    "stage magic",
+    "attention",
+    "inattentional blindness",
+    "Kuhn",
+    "Macknik",
+    "Martinez-Conde",
+    "Teller"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "slug": "myth",
+   "term": "Myth",
+   "discipline": "anthropology",
+   "concept": "comparative-mythology",
+   "definition": "A traditional story, often sacred, about origins, gods or heroes; in some traditions the same tale works as both sacred myth and folk tale.",
+   "cite": [
+    {
+     "src": "unl-egp-trickster",
+     "quote": "Their tales are both sacred myths and simple folk tales."
+    }
+   ]
+  },
+  {
+   "slug": "flood-myth",
+   "term": "Flood myth",
+   "discipline": "anthropology",
+   "concept": "mesopotamian-flood-narratives-and-transmission",
+   "definition": "A story of a great flood that destroys most life, like the one Utanapishti tells Gilgamesh; folklorists dispute that it is universal.",
+   "cite": [
+    {
+     "src": "thetorah-day-flood-origin",
+     "quote": "In the Gilgamesh epic, Utanapishti tells Gilgamesh the story of the great flood and how he survived it."
+    }
+   ]
+  },
+  {
+   "slug": "trickster",
+   "term": "Trickster",
+   "discipline": "anthropology",
+   "concept": "comparative-mythology",
+   "definition": "A mythic rule-breaker who is funny, deceitful and amoral, yet also a creator and culture hero who crosses boundaries.",
+   "cite": [
+    {
+     "src": "unl-egp-trickster",
+     "quote": "The trickster is the embodiment of lawlessness and paradox."
+    }
+   ]
+  },
+  {
+   "slug": "archetype-universalism",
+   "term": "Archetype universalism",
+   "discipline": "anthropology",
+   "concept": "comparative-mythology",
+   "definition": "The idea that similar myths everywhere come from a shared human psyche; folklorists report that the data do not support such universals.",
+   "cite": [
+    {
+     "src": "harvard-witzel-laurasian",
+     "quote": "Similarities in myth are usually explained by diffusion or by archetypes."
+    },
+    {
+     "src": "iu-jfrr-thompson-witzel-review",
+     "quote": "the data have been shown not to support his claims of universals (Dundes, 2005)"
+    }
+   ]
+  },
+  {
+   "slug": "mandate-of-heaven",
+   "term": "Mandate of Heaven",
+   "discipline": "anthropology",
+   "concept": "religion-and-political-authority",
+   "definition": "The Zhou dynasty's claim that Heaven authorised its rule; since Heaven favours virtue, a dynasty could lose the mandate.",
+   "cite": [
+    {
+     "src": "sep-mencius",
+     "quote": "The founders of the Zhou dynasty had justified their rule by claiming that it was mandated by Heaven (tiān)."
+    }
+   ]
+  },
+  {
+   "slug": "oracle",
+   "term": "Oracle",
+   "discipline": "anthropology",
+   "concept": "religion-and-political-authority",
+   "definition": "A sacred site or person through which a god is believed to answer questions; at Delphi, Apollo was thought to speak through the Pythia.",
+   "cite": [
+    {
+     "src": "delphi-site-history",
+     "quote": "Apollo was incarnated through Pythia and gave the oracles himself."
+    }
+   ]
+  },
+  {
+   "slug": "witch-hunt",
+   "term": "Witch hunt",
+   "discipline": "history",
+   "concept": "witch-trials-and-persecution",
+   "definition": "A campaign of accusation and trial against supposed witches, such as the Salem events of 1692–93.",
+   "cite": [
+    {
+     "src": "uva-salem-overview",
+     "quote": "During the Salem trials, more people were accused and executed than in all the previous witchcraft trials in New England."
+    }
+   ]
+  },
+  {
+   "slug": "misdirection",
+   "term": "Misdirection",
+   "discipline": "psychology",
+   "concept": "stage-magic-and-misdirection",
+   "definition": "Steering a spectator's perception, memory or reasoning away from how a magic effect is really done.",
+   "cite": [
+    {
+     "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+     "quote": "Misdirection—manipulating the spectator away from the cause of a magic effect—is widely considered a central element of the practice of magic"
+    }
+   ]
+  },
+  {
+   "slug": "mutual-aid-society",
+   "term": "Mutual aid society",
+   "discipline": "history",
+   "concept": "religious-movements-resistance-and-mutual-aid",
+   "definition": "A community group whose members support each other, e.g. caring for the sick and the families of the dead, as Philadelphia's Free African Society did.",
+   "cite": [
+    {
+     "src": "nps-free-african-society",
+     "quote": "It was established to help care for the sick and infirmed, provide financial assistance for the families of the deceased, and find apprenticeships for children."
+    }
+   ]
+  },
+  {
+   "slug": "ghost-dance",
+   "term": "Ghost Dance",
+   "discipline": "anthropology",
+   "concept": "religious-movements-resistance-and-mutual-aid",
+   "definition": "A Native American religious movement from Nevada, revived by Wovoka in 1889, whose ceremonial circular dance gave it its name.",
+   "cite": [
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "taught followers to perform a ceremonial circular dance that contributed to the movement earning the Ghost Dance label"
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "kind": "event",
+   "id": "gobekli-tepe-enclosures",
+   "label": "Göbekli Tepe megalithic enclosures",
+   "start": -10000,
+   "end": -8001,
+   "dateNote": "tenth and ninth millennia cal. BC, as stated",
+   "region": "Anatolia (southeast Turkey)",
+   "place": "Göbekli Tepe, Şanlıurfa Province",
+   "lat": null,
+   "lon": null,
+   "recordType": "archaeological",
+   "theme": "ritual",
+   "summary": "Megalithic pillared enclosures were built here, and excavators suggest ritual may have taken place between the central pillars.",
+   "cite": [
+    {
+     "src": "cambridge-haklay-gopher-2020-gobekli",
+     "quote": "yielded megalithic architecture dated to the twelfth and eleventh millennia cal. bp (tenth and ninth millennia cal. bc"
+    },
+    {
+     "src": "cambridge-haklay-gopher-2020-gobekli",
+     "quote": "a ritual may have taken place in the space between the twin pillars"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "gobekli-tepe-enclosure-d-date",
+   "label": "Göbekli Tepe Enclosure D dated",
+   "start": -9745,
+   "end": -9314,
+   "dateNote": "calibrated radiocarbon range on clay mortar",
+   "region": "Anatolia (southeast Turkey)",
+   "place": "Göbekli Tepe",
+   "lat": null,
+   "lon": null,
+   "recordType": "archaeological",
+   "theme": "ritual",
+   "summary": "Wall plaster from Enclosure D gave one of the oldest radiocarbon dates for the site's monumental phase.",
+   "cite": [
+    {
+     "src": "cambridge-haklay-gopher-2020-gobekli",
+     "quote": "enclosure D (9745–9314 cal. BC. Clay mortar. Sample recovered from the wall plaster between pillars 41 and 42)"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "maya-long-count-base-date",
+   "label": "Maya Long Count base date",
+   "start": -3114,
+   "end": -3114,
+   "dateNote": "calendar base date August 12, 3114 BC (a reckoning, not an observed event)",
+   "region": "Mesoamerica",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "scholarly-interpretation",
+   "theme": "ritual",
+   "summary": "The Maya Long Count runs from a base date whose significance scholars have not determined; Maya calendars were used to plan ritual events.",
+   "cite": [
+    {
+     "src": "doaks-maya-timekeeping",
+     "quote": "The Maya base date is August 12, 3114 BC. Scholars have not yet determined the significance of this date."
+    },
+    {
+     "src": "doaks-maya-timekeeping",
+     "quote": "Because it was used to plan religious and ritual events, it is also called the Divinatory Calendar."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "atrahasis-sippar-tablet",
+   "label": "Atrahasis epic tablet from Sippar",
+   "start": -1635,
+   "end": -1635,
+   "dateNote": "ca. 1635 BCE, reign of Ammisaduqa",
+   "region": "Mesopotamia",
+   "place": "Sippar",
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "mythology",
+   "summary": "A Babylonian copy of the Atrahasis flood epic, an older tale that the Gilgamesh flood story draws on.",
+   "cite": [
+    {
+     "src": "thetorah-day-flood-origin",
+     "quote": "Part of the Epic of Atrahasis, found in Sippar, dating from the reign of King Ammisaduqa of Babylon (ca. 1635 B.C.E.)."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "vedas-composed",
+   "label": "Vedic hymns composed",
+   "start": -1500,
+   "end": -900,
+   "dateNote": "around 1500–900 BCE",
+   "region": "South Asia",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "religion",
+   "summary": "The Vedas, ritual and mythological hymns with fire-sacrifice instructions, are Hinduism's earliest readable texts.",
+   "cite": [
+    {
+     "src": "rubin-hinduism-glossary",
+     "quote": "the earliest decipherable texts of Hinduism are the Vedas, ritual-mythological hymns and instructions for fire-sacrifice from around 1500–900 BCE"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "shang-oracle-bones",
+   "label": "Shang oracle-bone divination",
+   "start": -1300,
+   "end": -1050,
+   "dateNote": "museum object dated approx. 1300–1050 BCE",
+   "region": "China",
+   "place": "Anyang, Henan province",
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "divination",
+   "summary": "The Shang used inscribed bones for divination; this museum fragment dates to about 1300–1050 BCE.",
+   "cite": [
+    {
+     "src": "asianart-shang-intro",
+     "quote": "Fragment of oracle bone, approx. 1300–1050. China; Henan province."
+    },
+    {
+     "src": "asianart-shang-intro",
+     "quote": "inscriptions on oracle bones used by the Shang for divination"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "zhou-mandate-of-heaven",
+   "label": "Zhou claim to Heaven's mandate",
+   "start": -1040,
+   "end": -1040,
+   "dateNote": "Zhou dynasty began c. 1040 BCE",
+   "region": "China",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "religion",
+   "summary": "The Zhou founders justified their rule by claiming Heaven had mandated it.",
+   "cite": [
+    {
+     "src": "sep-mencius",
+     "quote": "Mencius lived in the second half of the Zhou dynasty (c. 1040–221 BCE)"
+    },
+    {
+     "src": "sep-mencius",
+     "quote": "The founders of the Zhou dynasty had justified their rule by claiming that it was mandated by Heaven (tiān)."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "zoroaster-date-contested",
+   "label": "Zarathustra's date (contested)",
+   "start": -1100,
+   "end": -900,
+   "dateNote": "rough consensus ca. 1000 BCE ± a century; proposals range from ca. 1750 BCE to '258 years before Alexander'",
+   "region": "Iran / Central Asia",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "scholarly-interpretation",
+   "theme": "religion",
+   "summary": "Scholars have no firm date for the prophet Zarathustra; the nearest thing to consensus is about 1000 BCE.",
+   "cite": [
+    {
+     "src": "iranica-zoroaster-general-survey",
+     "quote": "If anything approaching a consensus exists, it is that he lived ca. 1000 BCE give or take a century or so, though reputable scholars have proposed dates as widely apart as ca.1750 BCE"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "delphi-apollo-cult",
+   "label": "Cult of Apollo established at Delphi",
+   "start": -1000,
+   "end": -800,
+   "dateNote": "ca. 1000–800 B.C.; cult centre attested from 860 B.C.",
+   "region": "Greece",
+   "place": "Delphi",
+   "lat": null,
+   "lon": null,
+   "recordType": "archaeological",
+   "theme": "divination",
+   "summary": "Archaeology dates the beginnings of Apollo's cult at Delphi, later home of the famous oracle.",
+   "cite": [
+    {
+     "src": "delphi-site-history",
+     "quote": "Archaeological data point to the establishment of the cult of Apollo in ca. 1000-800 B.C. The function of the site as a cult centre is archaeologically attested since 860 B.C."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "eastern-zhou-loss-of-favour",
+   "label": "Eastern Zhou: Heaven's favour seen as lost",
+   "start": -770,
+   "end": -221,
+   "dateNote": "Eastern Zhou period 770–221 BCE",
+   "region": "China",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "scholarly-interpretation",
+   "theme": "religion",
+   "summary": "As the Zhou king became a figurehead, it seemed the dynasty had lost Heaven's favour.",
+   "cite": [
+    {
+     "src": "sep-mencius",
+     "quote": "However, during the Eastern Zhou period (770–221 BCE), it seemed increasingly clear that the Zhou dynasty had lost Heaven’s favor."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "delphi-amphictyony",
+   "label": "Delphi becomes Amphictyony seat",
+   "start": -700,
+   "end": -601,
+   "dateNote": "from the 7th century B.C., after the First Sacred War",
+   "region": "Greece",
+   "place": "Delphi",
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "religion",
+   "summary": "A league of Greek states moved its seat to Apollo's temple at Delphi.",
+   "cite": [
+    {
+     "src": "delphi-site-history",
+     "quote": "From the 7th century B.C. and after the First Sacred War the seat was transferred to the temple of Apollo at Delphi"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "upanishadic-thinkers",
+   "label": "New philosophical ideas in Hinduism",
+   "start": -800,
+   "end": -300,
+   "dateNote": "from around 800 to 300 BCE",
+   "region": "South Asia",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "scholarly-interpretation",
+   "theme": "religion",
+   "summary": "New thinkers stressed philosophical ideas within the Vedic tradition.",
+   "cite": [
+    {
+     "src": "rubin-hinduism-glossary",
+     "quote": "From around 800 to 300 BCE, new thinkers emphasized philosophical ideas"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "buddha-lifetime",
+   "label": "Lifetime of Siddhartha Gautama",
+   "start": -600,
+   "end": -401,
+   "dateNote": "museum gives both 'born around the 6th century BCE' and 'lived around the fifth century BCE'",
+   "region": "South Asia",
+   "place": "Kapilavastu",
+   "lat": null,
+   "lon": null,
+   "recordType": "scholarly-interpretation",
+   "theme": "religion",
+   "summary": "Buddhism is based on the teachings of Siddhartha Gautama, whose exact dates are uncertain.",
+   "cite": [
+    {
+     "src": "asianart-buddhism-intro",
+     "quote": "It is based on the teachings of a historical figure, Siddhartha Gautama, who lived around the fifth century BCE."
+    },
+    {
+     "src": "asianart-buddhism-intro",
+     "quote": "Siddhartha Gautama, was born around the 6th century BCE into royalty at Kapilavastu"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "mencius-fourth-century",
+   "label": "Mencius teaches",
+   "start": -400,
+   "end": -301,
+   "dateNote": "fourth century BCE",
+   "region": "China",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "religion",
+   "summary": "The Confucian philosopher Mencius was active in the fourth century BCE.",
+   "cite": [
+    {
+     "src": "sep-mencius",
+     "quote": "Mencius (fourth century BCE) was a Confucian philosopher."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "ashoka-pillar-edict",
+   "label": "Ashoka pillar edict on tolerance",
+   "start": -238,
+   "end": -238,
+   "dateNote": "around 238 BCE",
+   "region": "South Asia",
+   "place": "probably Meerut Pillar, Uttar Pradesh",
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "religion",
+   "summary": "A Mauryan pillar edict proclaims the emperor's tolerance towards all religious sects and social classes.",
+   "cite": [
+    {
+     "src": "uw-silkroad-ashoka-pillar",
+     "quote": "Pillar edict of Emperor Asoka Mauryan dynasty, around 238 BCE"
+    },
+    {
+     "src": "uw-silkroad-ashoka-pillar",
+     "quote": "refers to the Emperor's policy of tolerance towards all religious sects and social classes"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "buddhism-reaches-china",
+   "label": "Buddhism reaches China",
+   "start": 100,
+   "end": 199,
+   "dateNote": "by the second century C.E.",
+   "region": "China",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "scholarly-interpretation",
+   "theme": "religion",
+   "summary": "Merchants, traders and pilgrims carried Buddhist ideas to China.",
+   "cite": [
+    {
+     "src": "stanford-spice-buddhism",
+     "quote": "Merchants, traders, and Buddhist pilgrims helped spread Buddhist ideas to China by the second century C.E."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "malleus-maleficarum",
+   "label": "Malleus Maleficarum written and printed",
+   "start": 1486,
+   "end": 1487,
+   "dateNote": "written 1486; first printed 1487",
+   "region": "Holy Roman Empire",
+   "place": "Speyer (Speier)",
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "persecution",
+   "summary": "Inquisitor Heinrich Kramer's witch-hunting treatise argued witchcraft was real and taught magistrates how to convict.",
+   "cite": [
+    {
+     "src": "pdx-malleus-maleficarum",
+     "quote": "is a famous treatise on witches written in 1486 by Heinrich Kramer, an Inquisitor of the Catholic Church"
+    },
+    {
+     "src": "pdx-malleus-maleficarum",
+     "quote": "The Malleus Maleficarum was first published by Peter Drach in Speier, Germany, in 1487."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "hungary-witch-trials",
+   "label": "Witch trials in Hungary",
+   "start": 1520,
+   "end": 1777,
+   "dateNote": "1520–1777 (regional study)",
+   "region": "Central Europe",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "persecution",
+   "summary": "Of 932 people tried for witchcraft in Hungary in this period, 449 were executed.",
+   "cite": [
+    {
+     "src": "uoregon-luebke-witch-prosecution-trends",
+     "quote": "Scotland 1563-1727 402 216 54% Hungary 1520-1777 932 449 48%"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "scotland-witch-trials",
+   "label": "Witch trials in Scotland",
+   "start": 1563,
+   "end": 1727,
+   "dateNote": "1563–1727 (regional study)",
+   "region": "Western Europe",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "persecution",
+   "summary": "Of 402 people tried for witchcraft in Scotland in this period, 216 were executed.",
+   "cite": [
+    {
+     "src": "uoregon-luebke-witch-prosecution-trends",
+     "quote": "Scotland 1563-1727 402 216 54% Hungary 1520-1777 932 449 48%"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "newton-alchemy-manuscripts",
+   "label": "Newton's alchemical manuscripts",
+   "start": 1664,
+   "end": 1696,
+   "dateNote": "notebook c. 1664-1696; dated papers from late 1660s to 1696",
+   "region": "England",
+   "place": "Cambridge",
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "science",
+   "summary": "Isaac Newton wrote extensive alchemical notes and experiment reports, now edited by the Chymistry of Isaac Newton project.",
+   "cite": [
+    {
+     "src": "newton-project-alchemical-papers",
+     "quote": "Newton’s alchemical works are being transcribed by our sister project, The Chymistry of Isaac Newton at the University of Indiana."
+    },
+    {
+     "src": "newton-project-alchemical-papers",
+     "quote": "Notebook containing notes and experimental reports Author: Isaac Newton Metadata: c. 1664-1696"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "salem-witch-trials",
+   "label": "Salem witch trials",
+   "start": 1692,
+   "end": 1693,
+   "dateNote": "late February 1692 to April 1693",
+   "region": "New England (North America)",
+   "place": "Salem and Salem Village (now Danvers), Massachusetts",
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "persecution",
+   "summary": "Witchcraft accusations and trials in Massachusetts in which at least 25 people died.",
+   "cite": [
+    {
+     "src": "uva-salem-overview",
+     "quote": "The Salem witchcraft events began in late February 1692 and lasted through April, 1693. All told, at least twenty-five people died"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "free-african-society",
+   "label": "Free African Society founded",
+   "start": 1787,
+   "end": 1787,
+   "dateNote": "April 1787",
+   "region": "North America",
+   "place": "Philadelphia, Pennsylvania",
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "movement",
+   "summary": "Richard Allen and Absalom Jones founded a mutual aid society for Philadelphia's Black community.",
+   "cite": [
+    {
+     "src": "nps-free-african-society",
+     "quote": "In April 1787 Richard Allen and Absalom Jones formed the Free African Society, a mutual aid organization to service the Black American community of Philadelphia"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "mother-bethel-ame",
+   "label": "Mother Bethel AME Church formed",
+   "start": 1794,
+   "end": 1794,
+   "dateNote": "1794",
+   "region": "North America",
+   "place": "Philadelphia, Pennsylvania",
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "movement",
+   "summary": "Richard Allen formed an independent Black church that continued the society's community ministry.",
+   "cite": [
+    {
+     "src": "nps-free-african-society",
+     "quote": "Richard Allen continued to minister to the community through his formation of (Mother) Bethel African Methodist Episcopal Church in 1794."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "first-ghost-dance-tavibo",
+   "label": "First Ghost Dance (Tävibo)",
+   "start": 1869,
+   "end": 1870,
+   "dateNote": "1869 or 1870",
+   "region": "North America (Great Basin)",
+   "place": "Nevada",
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "movement",
+   "summary": "Tävibo, a Northern Paiute, became the first Ghost Dance prophet.",
+   "cite": [
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "In 1869 or 1870, Tävibo, a Northern Paiute and first Ghost Dance prophet"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "dexter-avenue-church-founded",
+   "label": "Dexter Avenue church founded",
+   "start": 1877,
+   "end": 1877,
+   "dateNote": "1877",
+   "region": "North America",
+   "place": "Montgomery, Alabama",
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "movement",
+   "summary": "The congregation that became Dexter Avenue Baptist Church began as the Second Colored Baptist Church.",
+   "cite": [
+    {
+     "src": "stanford-king-dexter-avenue",
+     "quote": "Founded in 1877, Dexter was originally called the Second Colored Baptist Church."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "wovoka-ghost-dance",
+   "label": "Wovoka revives the Ghost Dance",
+   "start": 1889,
+   "end": 1889,
+   "dateNote": "1889",
+   "region": "North America (Great Basin)",
+   "place": "Nevada",
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "movement",
+   "summary": "After a vision, the Paiute prophet Wovoka preached peaceful coexistence and a strong work ethic.",
+   "cite": [
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "Wovoka experienced a vision of the Supreme Being in 1889, after which he preached peaceful coexistence and a strong work ethic"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "twain-connecticut-yankee",
+   "label": "A Connecticut Yankee published",
+   "start": 1889,
+   "end": 1889,
+   "dateNote": "1889",
+   "region": "North America",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "magic",
+   "summary": "In Twain's novel a time-displaced engineer uses technical knowledge to pass as a wizard.",
+   "cite": [
+    {
+     "src": "warwick-stanway-clarke-third-law",
+     "quote": "As early as 1889, Mark Twain published his novel A Connecticut Yankee in King Arthur’s Court."
+    },
+    {
+     "src": "warwick-stanway-clarke-third-law",
+     "quote": "who uses his advanced technical knowledge to establish himself as a wizard in the eyes of those around him"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "wounded-knee-massacre",
+   "label": "Wounded Knee Massacre",
+   "start": 1890,
+   "end": 1890,
+   "dateNote": "December 29, 1890",
+   "region": "North America (Great Plains)",
+   "place": "Wounded Knee Creek, South Dakota",
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "persecution",
+   "summary": "More than 250, possibly 300, Native Americans were killed on Wounded Knee Creek.",
+   "cite": [
+    {
+     "src": "unl-egp-wounded-knee",
+     "quote": "On December 29, 1890, on Wounded Knee Creek in southwestern South Dakota, a tangle of events resulted in the deaths of more than 250, and possibly as many as 300, Native Americans."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "montgomery-bus-boycott",
+   "label": "Montgomery bus boycott",
+   "start": 1955,
+   "end": 1956,
+   "dateNote": "December 1955 to the Supreme Court ruling of November 13, 1956",
+   "region": "North America",
+   "place": "Montgomery, Alabama",
+   "lat": null,
+   "lon": null,
+   "recordType": "institutional",
+   "theme": "movement",
+   "summary": "A church basement meeting launched the boycott, which lasted until a Supreme Court ruling against bus segregation.",
+   "cite": [
+    {
+     "src": "stanford-king-dexter-avenue",
+     "quote": "On 2 December 1955, King conducted a meeting in the basement of the Dexter Avenue Church, which resulted in the decision to launch the Montgomery bus boycott"
+    },
+    {
+     "src": "nps-montgomery-bus-boycott",
+     "quote": "The company reluctantly desegregated its buses only after November 13, 1956, when the Supreme Court ruled Alabama's bus segregation laws unconstitutional"
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "zelazny-lord-of-light",
+   "label": "Lord of Light published",
+   "start": 1967,
+   "end": 1967,
+   "dateNote": "1967",
+   "region": "North America",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "religion",
+   "summary": "Zelazny's novel combines the idea of technology-as-magic with religion.",
+   "cite": [
+    {
+     "src": "warwick-stanway-clarke-third-law",
+     "quote": "Roger Zelazny also combined Clarke’s Third Law with religion in his 1967 novel Lord of Light."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "ghost-dance-revival-1970s",
+   "label": "Ghost Dance revived in Red Power era",
+   "start": 1970,
+   "end": 1979,
+   "dateNote": "during the 1970s",
+   "region": "North America (Great Plains)",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "movement",
+   "summary": "Oglala Lakota holy man Leonard Crow Dog revived the Ghost Dance as part of the Red Power movement.",
+   "cite": [
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "During the 1970s, Leonard Crow Dog, an Oglala Lakota holy man affiliated with the American Indian Movement, revived the Ghost Dance as part of the Red Power movement."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "clarke-third-law",
+   "label": "Clarke's third law stated",
+   "start": 1973,
+   "end": 1973,
+   "dateNote": "1973 revision of Profiles of the Future, per this source; other sources date it earlier",
+   "region": "Global",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "textual",
+   "theme": "magic",
+   "summary": "Arthur C. Clarke wrote that any sufficiently advanced technology is indistinguishable from magic.",
+   "cite": [
+    {
+     "src": "warwick-stanway-clarke-third-law",
+     "quote": "Writing in the 1973 revision of his book of essays Profiles of the Future, Arthur C Clarke identified three ‘laws’ connecting science and science fiction."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "macknik-2008-magic-research",
+   "label": "Stage magic proposed as research tool",
+   "start": 2008,
+   "end": 2008,
+   "dateNote": "published 30 July 2008",
+   "region": "Global",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "scholarly-interpretation",
+   "theme": "science",
+   "summary": "Neuroscientists and magicians argued that magic techniques can be used to study attention and awareness in the lab.",
+   "cite": [
+    {
+     "src": "nature-macknik-2008-stage-magic",
+     "quote": "By studying magicians and their techniques, neuroscientists can learn powerful methods to manipulate attention and awareness in the laboratory."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "kuhn-2014-misdirection-taxonomy",
+   "label": "Psychological taxonomy of misdirection",
+   "start": 2014,
+   "end": 2014,
+   "dateNote": "published 09 December 2014",
+   "region": "Global",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "scholarly-interpretation",
+   "theme": "science",
+   "summary": "Psychologists classified misdirection by the mental process it targets: perception, memory or reasoning.",
+   "cite": [
+    {
+     "src": "frontiers-kuhn-2014-misdirection-taxonomy",
+     "quote": "Our psychologically-based taxonomy has three basic categories, corresponding to the types of psychological mechanisms affected: perception, memory, and reasoning."
+    }
+   ]
+  },
+  {
+   "kind": "event",
+   "id": "dasilva-tehrani-folktales-2016",
+   "label": "Folktale phylogeny study",
+   "start": 2016,
+   "end": 2016,
+   "dateNote": "published 2016",
+   "region": "Global",
+   "place": null,
+   "lat": null,
+   "lon": null,
+   "recordType": "scholarly-interpretation",
+   "theme": "mythology",
+   "summary": "A comparative study found Indo-European folktales follow language descent more than geography.",
+   "cite": [
+    {
+     "src": "hraf-dasilva-tehrani-2016",
+     "quote": "A stronger association is found between folktale frequency and language phylogeny than has been proposed in earlier literature studies"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Egyptian divine kingship / Pyramid Texts: Met Heilbrunn essays returned HTTP 429 throughout; UCL Digital Egypt and Petrie pages returned 403; no other acceptable page fetched.",
+  "Gilgamesh Tablet XI date and George Smith's 1872 identification: British Museum (403) and CDLI (bot wall) unread; Atrahasis covered via John Day instead.",
+  "Monomyth (Campbell) as a contested idea: no fetched acceptable page discusses Campbell's monomyth directly (Project MUSE and IU Press blocked); critique of archetype universalism is covered via Thompson/Dundes instead; no 'monomyth' term written.",
+  "Europe-wide witch-trial execution estimate: no fetched scholarly page states a total; only regional Levack tables. PDX page's 'hundreds of thousands' is a book dealer's claim and was not used.",
+  "Hebrew Bible compilation, Christianity, Islam (610/622) timeline records: Met, Mia (429), IAS (403) and Arizona Bible and Interpretation (404) unread.",
+  "Aztec Templo Mayor dates: Met (429) and INAH (404) unread; Aztec 260-day calendar is sourced (Dumbarton Oaks) but undated, so no record.",
+  "Shang oracle-bone details from PMC/Cambridge/Smithsonian: PMC returned a captcha, asia.si.edu 403; Asian Art Museum used instead.",
+  "Royal Society Open Science full text (da Silva & Tehrani 2016) returned 403; HRAF abstract used.",
+  "lat/lon: no gazetteer pages fetched, all null.",
+  "Smithsonian NMAAHC / NMAI and Library of Congress pages on Black churches and Ghost Dance not found in fetchable form; NPS, NLM, Stanford and University of Nebraska pages used."
+ ]
+}

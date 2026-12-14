@@ -1,0 +1,725 @@
+{
+ "auditor": "A3",
+ "items": [
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "summary",
+   "text": "Comparing myths across cultures: scholars debate whether shared themes come from spread, common descent or shared minds, and reject grand universal schemes.",
+   "verdict": "OVERREACH",
+   "why": "quote gives only diffusion and archetypes; 'common descent' and 'reject grand universal schemes' are not in the quote",
+   "rewrite": "Comparing myths across cultures: similarities are usually explained either by spread from a centre or by a mental inheritance shared by all humans."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "foundational",
+   "text": "A third explanation is descent: stories can be handed down from parent cultures to daughter cultures, the way languages are.",
+   "verdict": "OVERREACH",
+   "why": "quote says vertical transmission outweighs horizontal spread; the analogy 'the way languages are' and 'parent/daughter cultures' are not in the quote",
+   "rewrite": "Another explanation is inheritance: one study found folktales are passed down vertically through descent more than they spread between neighbouring groups."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "foundational",
+   "text": "Recurring themes that comparativists track include the origin of the world, a great flood, the end of the world and the emergence of humans.",
+   "verdict": "OVERREACH",
+   "why": "'great flood' and 'end of the world' are not in the quote; quote is one proposed (Laurasian) story line, not themes comparativists in general track",
+   "rewrite": "One proposed shared story line runs from the origin of the universe and world through generations of gods and an age of semi-divine heroes to the emergence of humans."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "foundational",
+   "text": "The trickster is a widespread character type: a rule-breaking, funny, deceitful figure who is also a creator and culture hero.",
+   "verdict": "OVERREACH",
+   "why": "'widespread', 'deceitful' and 'culture hero' are not in the quote",
+   "rewrite": "The trickster is a character described as a divine buffoon, a taboo-breaking hero, a rebel, a coward and a creator, who helps set social rules and also flouts them."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "intermediate",
+   "text": "A 2016 study compared 275 'tales of magic' from 50 Indo-European-speaking populations with the family tree of their languages.",
+   "verdict": "OVERREACH",
+   "why": "the year 2016 and the comparison 'with the family tree of their languages' are not in this item's quote",
+   "rewrite": "A study examined 275 'tales of magic' from 50 Indo-European-speaking populations."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "intermediate",
+   "text": "It found that which tales a society tells matches its language ancestry more closely than its geographic neighbours, and that some tales may be far older than written literature.",
+   "verdict": "OVERREACH",
+   "why": "quote compares the phylogeny link with earlier studies, not with geographic neighbours; 'far older than written literature' overstates 'rather than recent literary inventions'",
+   "rewrite": "It found a stronger link between which tales a society tells and its language family tree than earlier studies suggested, implying the tales are not recent literary inventions."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "intermediate",
+   "text": "Harvard Sanskritist Michael Witzel proposed that most Eurasian and Amerindian mythologies share one 'Laurasian' story line, distinct from 'Gondwana' mythologies of Australia, Papua and much of sub-Saharan Africa.",
+   "verdict": "OVERREACH",
+   "why": "'Harvard Sanskritist' is not in the quotes; quote says the project 'assumes' a common origin",
+   "rewrite": "One project assumes that most Eurasian and Amerindian mythologies share a common 'Laurasian' origin, very different from the mythologies of Australia, Papua and most of sub-Saharan Africa."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "intermediate",
+   "text": "Folklorist Tok Thompson rejected that framework as built on outdated scholarship and as ranking peoples, calling its central claim racist.",
+   "verdict": "OVERREACH",
+   "why": "'as ranking peoples' is not in the quotes",
+   "rewrite": "Folklorist Tok Thompson rejected the book as resting on out-of-date, highly questionable scholarship and called its main claim explicitly racist."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "evidence",
+   "text": "The Laurasian/Gondwana model of world mythology remains a single-author hypothesis that its own author says must be tested against counter-evidence.",
+   "verdict": "OVERREACH",
+   "why": "'single-author hypothesis' is not in the quote",
+   "rewrite": "The Laurasian/Gondwana model is a hypothesis that its proponent has pursued with a focus on the counter-indications that would falsify it."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "misconception",
+   "text": "Folklorists dispute that the flood myth is universal; even the scholar who once called it uniquely 'Laurasian' changed position after reading Alan Dundes's collection, and critics say universality is still wrong.",
+   "verdict": "OVERREACH",
+   "why": "quote shows the author moved TO claiming the flood myth is universal and the reviewer calls that wrong; 'once called it uniquely Laurasian' and 'after reading Dundes's collection' are not in the quote and invert the sequence",
+   "rewrite": "A folklorist reviewer says it is wrong to claim the flood myth is universal, citing Dundes (2005)."
+  },
+  {
+   "file": "R8",
+   "slug": "comparative-mythology",
+   "field": "history",
+   "text": "Early-20th-century debate set Leo Frobenius's diffusion against Carl Jung's universal archetypes; critics say that framing is now a straw man.",
+   "verdict": "OVERREACH",
+   "why": "'early-20th-century' is not stated (only life dates); Jung's 'universal archetypes' is not in the quote (truncated)",
+   "rewrite": "A reviewer calls the old contrast between ethnologist Leo Frobenius (1873–1938), representing monogenesis and diffusion, and Carl Jung (1875–1961) a kind of straw-man contest."
+  },
+  {
+   "file": "R8",
+   "slug": "mesopotamian-flood-narratives-and-transmission",
+   "field": "summary",
+   "text": "Many scholars think the Genesis flood story drew on Mesopotamian tales; one argues the older Atrahasis epic, used by Gilgamesh, is the source.",
+   "verdict": "OVERREACH",
+   "why": "'many scholars think' is not in the summary's quote, which gives one author's argument",
+   "rewrite": "One scholar argues that the biblical flood story's source is the older Atrahasis epic, on which the Gilgamesh flood story draws."
+  },
+  {
+   "file": "R8",
+   "slug": "mesopotamian-flood-narratives-and-transmission",
+   "field": "foundational",
+   "text": "Scholars have long held that this Mesopotamian story lies behind the biblical account of Noah.",
+   "verdict": "OVERREACH",
+   "why": "quote says 'often held', not 'long held'",
+   "rewrite": "Scholars have often held that this Mesopotamian story lies behind the biblical account of Noah."
+  },
+  {
+   "file": "R8",
+   "slug": "mesopotamian-flood-narratives-and-transmission",
+   "field": "foundational",
+   "text": "This is a case of documented textual relationship: scholars argue for dependence by comparing written texts, not merely similar themes.",
+   "verdict": "OVERREACH",
+   "why": "quote only points to Tigay for evidence of dependence; the claim about method ('by comparing written texts, not merely similar themes') is not in the quote",
+   "rewrite": "For evidence of literary dependence, the source points to Jeffrey H. Tigay's The Evolution of the Gilgamesh Epic (1982)."
+  },
+  {
+   "file": "R8",
+   "slug": "mesopotamian-flood-narratives-and-transmission",
+   "field": "evidence",
+   "text": "That Genesis depends on Mesopotamian flood tradition is widely held; whether its direct source is Gilgamesh or Atrahasis is argued case by case.",
+   "verdict": "OVERREACH",
+   "why": "'whether its direct source is Gilgamesh or Atrahasis is argued case by case' is not in the quote; 'widely' overstates 'often'",
+   "rewrite": "Scholars have often held that the Mesopotamian flood story lies behind the biblical account of Noah."
+  },
+  {
+   "file": "R8",
+   "slug": "mesopotamian-flood-narratives-and-transmission",
+   "field": "evidence",
+   "text": "A thesis that Genesis depended on the Hellenistic writer Berossus and was compiled only in the third century BCE is rejected by this author.",
+   "verdict": "OVERREACH",
+   "why": "'Hellenistic writer' and 'compiled only in the third century BCE' are not in the quote",
+   "rewrite": "Russell Gmirkin's thesis linking Genesis to Berossus is dismissed by this author as audacious."
+  },
+  {
+   "file": "R8",
+   "slug": "mesopotamian-flood-narratives-and-transmission",
+   "field": "misconception",
+   "text": "Textual borrowing is claimed for specific Mesopotamian and biblical texts on detailed evidence; folklorists warn against assuming all flood myths share one origin or are universal.",
+   "verdict": "OVERREACH",
+   "why": "quote says nothing about textual borrowing between Mesopotamian and biblical texts or 'detailed evidence'; it only rejects the claim that the flood myth is universal",
+   "rewrite": "A folklorist reviewer rejects the claim that the flood myth is universal (citing Dundes 2005)."
+  },
+  {
+   "file": "R8",
+   "slug": "myth-in-modern-fiction",
+   "field": "summary",
+   "text": "Science fiction often shows advanced technology being taken for magic or religion, an idea Arthur C. Clarke summed up in his 'third law'.",
+   "verdict": "OVERREACH",
+   "why": "'often' and 'or religion' (a recurring science-fiction pattern) are not in the quote",
+   "rewrite": "Arthur C. Clarke's best-known adage, his Third Law, says any sufficiently advanced technology is indistinguishable from magic."
+  },
+  {
+   "file": "R8",
+   "slug": "myth-in-modern-fiction",
+   "field": "foundational",
+   "text": "Arthur C. Clarke stated three 'laws' linking science and science fiction; the third says that sufficiently advanced technology cannot be told apart from magic.",
+   "verdict": "OVERREACH",
+   "why": "the wording of the third law is not in this item's quote (only that Clarke stated three laws in 1973)",
+   "rewrite": "In the 1973 revision of Profiles of the Future, Arthur C. Clarke set out three 'laws' connecting science and science fiction."
+  },
+  {
+   "file": "R8",
+   "slug": "myth-in-modern-fiction",
+   "field": "foundational",
+   "text": "Mark Twain's 1889 novel A Connecticut Yankee in King Arthur's Court has a 19th-century engineer pass himself off as a wizard.",
+   "verdict": "OVERREACH",
+   "why": "quote only says the novel was published in 1889; '19th-century engineer' and 'pass himself off as a wizard' are not in it",
+   "rewrite": "Mark Twain published his novel A Connecticut Yankee in King Arthur's Court as early as 1889."
+  },
+  {
+   "file": "R8",
+   "slug": "myth-in-modern-fiction",
+   "field": "foundational",
+   "text": "Other stories turn technology into religion: in Isaac Asimov's Foundation (1951), priests deliver medical technology to societies that have lost it.",
+   "verdict": "OVERREACH",
+   "why": "'Isaac Asimov', '(1951)' and 'societies that have lost it' are not in the quote",
+   "rewrite": "In the Foundation stories, the Foundation gained influence by creating a religion in which priests rather than technicians delivered technologies such as medical care."
+  },
+  {
+   "file": "R8",
+   "slug": "myth-in-modern-fiction",
+   "field": "foundational",
+   "text": "Modern writers also reuse the mythic trickster to define and criticise dominant cultural practices.",
+   "verdict": "OVERREACH",
+   "why": "resemblance presented as transmission: quote says authors use 'tricksterlike characters', not that they reuse the mythic trickster",
+   "rewrite": "Many contemporary authors use trickster-like characters as creative forces that both define and criticise dominant cultural practices."
+  },
+  {
+   "file": "R8",
+   "slug": "myth-in-modern-fiction",
+   "field": "evidence",
+   "text": "Clarke's third law is a literary adage, not a scientific law; sources even disagree on when it first appeared.",
+   "verdict": "OVERREACH",
+   "why": "'sources even disagree on when it first appeared' and 'not a scientific law' are not in the quote",
+   "rewrite": "Clarke's third law is a catchy adage rather than a new idea; it built on the history of science fiction."
+  },
+  {
+   "file": "R8",
+   "slug": "religion-and-political-authority",
+   "field": "summary",
+   "text": "Rulers have often claimed sacred backing, as with China's Mandate of Heaven; the same ideas could also be used to judge or limit rulers.",
+   "verdict": "OVERREACH",
+   "why": "generalisation 'rulers have often' and 'could also be used to judge or limit rulers' are not in the quote",
+   "rewrite": "The founders of China's Zhou dynasty justified their rule by claiming that Heaven had mandated it."
+  },
+  {
+   "file": "R8",
+   "slug": "religion-and-political-authority",
+   "field": "foundational",
+   "text": "Heaven was thought to guide history and to favour rulers with virtue, so a mandate could be lost.",
+   "verdict": "OVERREACH",
+   "why": "'so a mandate could be lost' is an inference not in the quote",
+   "rewrite": "Heaven was thought to be a higher power responsible for the course of history that favours those with virtue."
+  },
+  {
+   "file": "R8",
+   "slug": "religion-and-political-authority",
+   "field": "foundational",
+   "text": "In India, the emperor Ashoka's inscribed pillars carried both religious and royal meaning; one edict of about 238 BCE announces tolerance towards all religious sects and social classes.",
+   "verdict": "OVERREACH",
+   "why": "'about 238 BCE' and 'In India' are not in this item's quotes; quote says the text 'refers to' a tolerance policy",
+   "rewrite": "Emperor Ashoka's pillars had both religious and royal meaning; one pillar text refers to the emperor's policy of tolerance towards all religious sects and social classes."
+  },
+  {
+   "file": "R8",
+   "slug": "religion-and-political-authority",
+   "field": "intermediate",
+   "text": "Confucian thinkers argued that rulers should lead by moral example and ritual rather than force and punishment.",
+   "verdict": "OVERREACH",
+   "why": "quote is about Confucius alone, not 'Confucian thinkers'; 'ritual' and 'force' are not in the quote",
+   "rewrite": "Confucius urged leading people by moral inspiration and the influence of social custom instead of penal punishments."
+  },
+  {
+   "file": "R8",
+   "slug": "religion-and-political-authority",
+   "field": "intermediate",
+   "text": "Mencius said rulers who punish starving people for crime are trapping them, placing duties on those in power.",
+   "verdict": "OVERREACH",
+   "why": "'starving' is not in the quote; 'placing duties on those in power' is interpretation",
+   "rewrite": "Mencius said that punishing people after they sink into crime is to trap them, something benevolent people in authority would not do."
+  },
+  {
+   "file": "R8",
+   "slug": "religion-and-political-authority",
+   "field": "evidence",
+   "text": "Whether Mencius supports popular sovereignty or a right of rebellion is debated by modern scholars.",
+   "verdict": "OVERREACH",
+   "why": "'right of rebellion' is not in the quote, which concerns democracy and the will of the people",
+   "rewrite": "Whether Mencius offers a foundation for democracy is debated: some invoke him so, others warn against overstating how far he champions the will of the people."
+  },
+  {
+   "file": "R8",
+   "slug": "religion-and-political-authority",
+   "field": "evidence",
+   "text": "Stories of a pre-Apollo oracle of the Earth goddess Gaia at Delphi are doubted by current scholarship as later myth-making.",
+   "verdict": "OVERREACH",
+   "why": "'pre-Apollo oracle', 'Earth goddess Gaia' and 'later myth-making' are not in the quote",
+   "rewrite": "Current scholarship questions the historical validity of a myth about Delphi's early history, on grounds of dating."
+  },
+  {
+   "file": "R8",
+   "slug": "religion-and-political-authority",
+   "field": "misconception",
+   "text": "In the Chinese tradition the mandate depended on virtue and could be lost, and Confucian thinkers set moral duties for rulers.",
+   "verdict": "OVERREACH",
+   "why": "'could be lost' and 'Confucian thinkers set moral duties for rulers' are not in the quote",
+   "rewrite": "In the Chinese tradition Heaven was believed to favour those with virtue."
+  },
+  {
+   "file": "R8",
+   "slug": "witch-trials-and-persecution",
+   "field": "summary",
+   "text": "Early modern courts in Europe and its colonies tried thousands for witchcraft; Salem in 1692–93 left at least 25 dead.",
+   "verdict": "OVERREACH",
+   "why": "'early modern courts in Europe and its colonies tried thousands' is not in the quote",
+   "rewrite": "The Salem witchcraft events, from late February 1692 to April 1693, left at least 25 people dead."
+  },
+  {
+   "file": "R8",
+   "slug": "witch-trials-and-persecution",
+   "field": "foundational",
+   "text": "It aimed to refute doubts that witchcraft existed, claimed witches were more often women, and taught magistrates how to convict them.",
+   "verdict": "OVERREACH",
+   "why": "'aimed to refute doubts that witchcraft existed' is not in the quote",
+   "rewrite": "It claimed witches were more often women than men and taught magistrates procedures to find and convict them."
+  },
+  {
+   "file": "R8",
+   "slug": "witch-trials-and-persecution",
+   "field": "foundational",
+   "text": "Witch trials were run by courts, and outcomes varied widely by region: in Scotland (1563–1727) 216 of 402 accused were executed, in Hungary (1520–1777) 449 of 932.",
+   "verdict": "OVERREACH",
+   "why": "'run by courts' and 'varied widely' are not in the quote (the two quoted rates, 54% and 48%, are similar)",
+   "rewrite": "Regional tables give 216 executed of 402 accused in Scotland (1563–1727) and 449 of 932 in Hungary (1520–1777)."
+  },
+  {
+   "file": "R8",
+   "slug": "witch-trials-and-persecution",
+   "field": "evidence",
+   "text": "Most people accused in the regions tabulated by historians were women, though shares varied: 82% in southwestern Germany but 32% in Russia.",
+   "verdict": "OVERREACH",
+   "why": "'Most people accused ... were women' is a generalisation the quotes do not show (Russia 32%, Finland 51%)",
+   "rewrite": "In regional tables the share of accused who were women varied widely: 82% in southwestern Germany, 51% in Finland, 32% in Russia."
+  },
+  {
+   "file": "R8",
+   "slug": "religious-movements-resistance-and-mutual-aid",
+   "field": "summary",
+   "text": "Religious communities have organised mutual aid and resistance, from Philadelphia's Free African Society (1787) to the Ghost Dance and the Montgomery boycott.",
+   "verdict": "OVERREACH",
+   "why": "quote covers only the Free African Society, and calls it a mutual aid organisation, not a religious community; Ghost Dance and Montgomery are not in the quote",
+   "rewrite": "In April 1787 Richard Allen and Absalom Jones formed Philadelphia's Free African Society, a mutual aid organisation for the city's Black community."
+  },
+  {
+   "file": "R8",
+   "slug": "religious-movements-resistance-and-mutual-aid",
+   "field": "foundational",
+   "text": "In 1787 Richard Allen and Absalom Jones founded the Free African Society in Philadelphia to care for the sick, support bereaved families and find apprenticeships for children.",
+   "verdict": "OVERREACH",
+   "why": "'1787', 'Richard Allen and Absalom Jones' and 'Philadelphia' are not in this item's quote",
+   "rewrite": "The Free African Society was set up to care for the sick, give financial help to families of the dead and find apprenticeships for children."
+  },
+  {
+   "file": "R8",
+   "slug": "religious-movements-resistance-and-mutual-aid",
+   "field": "foundational",
+   "text": "The Paiute prophet Wovoka revived it in 1889, preaching peaceful coexistence and teaching songs and dances.",
+   "verdict": "OVERREACH",
+   "why": "'Paiute', 'revived it' and 'teaching songs and dances' are not in the quote",
+   "rewrite": "The prophet Wovoka had a vision in 1889, after which he preached peaceful coexistence and a strong work ethic."
+  },
+  {
+   "file": "R8",
+   "slug": "religious-movements-resistance-and-mutual-aid",
+   "field": "foundational",
+   "text": "In the 1955–56 Montgomery bus boycott, churches hosted fundraising mass meetings and donated station wagons for the volunteer carpool.",
+   "verdict": "OVERREACH",
+   "why": "the dates 1955–56 are not in the quotes",
+   "rewrite": "During the Montgomery bus boycott, mass meetings at African American churches raised money for the carpool, and local churches donated station wagons."
+  },
+  {
+   "file": "R8",
+   "slug": "religious-movements-resistance-and-mutual-aid",
+   "field": "foundational",
+   "text": "Martin Luther King Jr., pastor of Dexter Avenue Baptist Church from 1954, led the boycott as president of the Montgomery Improvement Association.",
+   "verdict": "OVERREACH",
+   "why": "'led the boycott' is not in the quote (only that he became MIA president)",
+   "rewrite": "Martin Luther King Jr. became pastor of Dexter Avenue Baptist Church in 1954 and while there became president of the Montgomery Improvement Association."
+  },
+  {
+   "file": "R8",
+   "slug": "religious-movements-resistance-and-mutual-aid",
+   "field": "intermediate",
+   "text": "The Ghost Dance did not end at Wounded Knee: a Dakota community in Canada practised it into the 1960s, and it was revived in the 1970s.",
+   "verdict": "OVERREACH",
+   "why": "'revived in the 1970s' is not in this item's quote",
+   "rewrite": "The Ghost Dance died out among the Lakotas after Wounded Knee but survived elsewhere on the Plains; a Dakota Sioux community in Canada practised it into the 1960s."
+  },
+  {
+   "file": "R8",
+   "slug": "religious-movements-resistance-and-mutual-aid",
+   "field": "intermediate",
+   "text": "Before Wounded Knee, frightened officials and rumour-filled newspapers misread the dance as a war dance.",
+   "verdict": "OVERREACH",
+   "why": "quote names one man (Royer) seeing a war dance; 'officials' plural and newspapers 'misreading' it as a war dance ('rumour-filled') are not in the quotes",
+   "rewrite": "Before Wounded Knee, Royer fearfully saw the Ghost Dance as a war dance, and the press stoked anxiety on and off the reservation."
+  },
+  {
+   "file": "R8",
+   "slug": "religious-movements-resistance-and-mutual-aid",
+   "field": "misconception",
+   "text": "Wovoka preached peaceful coexistence; the war-dance reading came from a fearful agent and alarmed officials.",
+   "verdict": "OVERREACH",
+   "why": "'agent' and 'alarmed officials' are not in the quotes",
+   "rewrite": "Wovoka preached peaceful coexistence; the war-dance view came from Royer, whom the source describes as paranoid."
+  },
+  {
+   "file": "R8",
+   "slug": "stage-magic-and-misdirection",
+   "field": "summary",
+   "text": "Magicians use misdirection to hide their methods; psychologists now study it to learn how perception, memory and reasoning can be steered.",
+   "verdict": "OVERREACH",
+   "why": "'psychologists now study it to learn how perception, memory and reasoning can be steered' is not in the quote",
+   "rewrite": "Magicians use misdirection to stop people realising how a magic effect is done, so it seems impossible."
+  },
+  {
+   "file": "R8",
+   "slug": "stage-magic-and-misdirection",
+   "field": "foundational",
+   "text": "Older magicians' definitions focused on attention, for example 'intentional deflection of attention for the purpose of disguise'.",
+   "verdict": "OVERREACH",
+   "why": "'older magicians' definitions' is not in the quote",
+   "rewrite": "One definition describes misdirection as the 'intentional deflection of attention for the purpose of disguise'."
+  },
+  {
+   "file": "R8",
+   "slug": "stage-magic-and-misdirection",
+   "field": "foundational",
+   "text": "Misdirection works partly because our visual experience is sparser than it feels, with attention deciding what we become aware of.",
+   "verdict": "OVERREACH",
+   "why": "the causal link 'misdirection works partly because' is not in the quote",
+   "rewrite": "Our visual representations are relatively sparse, and attention is the critical element in what we become visually aware of."
+  },
+  {
+   "file": "R8",
+   "slug": "stage-magic-and-misdirection",
+   "field": "foundational",
+   "text": "Neuroscientists working with professional magicians argued that magic tricks can become laboratory tools for studying attention and awareness.",
+   "verdict": "OVERREACH",
+   "why": "'working with professional magicians' is not in the quote",
+   "rewrite": "Neuroscientists argued that by studying magicians' techniques they can learn powerful methods to manipulate attention and awareness in the laboratory."
+  },
+  {
+   "file": "R8",
+   "slug": "term:myth",
+   "field": "term",
+   "text": "A traditional story, often sacred, about origins, gods or heroes; in some traditions the same tale works as both sacred myth and folk tale.",
+   "verdict": "OVERREACH",
+   "why": "'traditional', 'often sacred' and 'about origins, gods or heroes' are not in the quote",
+   "rewrite": "A sacred story; in some traditions the same tales are both sacred myths and simple folk tales."
+  },
+  {
+   "file": "R8",
+   "slug": "term:flood-myth",
+   "field": "term",
+   "text": "A story of a great flood that destroys most life, like the one Utanapishti tells Gilgamesh; folklorists dispute that it is universal.",
+   "verdict": "OVERREACH",
+   "why": "'destroys most life' and 'folklorists dispute that it is universal' are not in the quote",
+   "rewrite": "A story of a great flood and how someone survived it, such as the one Utanapishti tells Gilgamesh."
+  },
+  {
+   "file": "R8",
+   "slug": "term:trickster",
+   "field": "term",
+   "text": "A mythic rule-breaker who is funny, deceitful and amoral, yet also a creator and culture hero who crosses boundaries.",
+   "verdict": "OVERREACH",
+   "why": "quote gives only 'lawlessness and paradox'; funny, deceitful, amoral, creator, culture hero, crosses boundaries are not in it",
+   "rewrite": "A mythic figure who embodies lawlessness and paradox."
+  },
+  {
+   "file": "R8",
+   "slug": "term:archetype-universalism",
+   "field": "term",
+   "text": "The idea that similar myths everywhere come from a shared human psyche; folklorists report that the data do not support such universals.",
+   "verdict": "OVERREACH",
+   "why": "'shared human psyche' and 'everywhere' are not in the term's quotes (the archetype quote is truncated)",
+   "rewrite": "The idea that similarities in myth are explained by archetypes; critics say the data do not support claims of such universals."
+  },
+  {
+   "file": "R8",
+   "slug": "term:mandate-of-heaven",
+   "field": "term",
+   "text": "The Zhou dynasty's claim that Heaven authorised its rule; since Heaven favours virtue, a dynasty could lose the mandate.",
+   "verdict": "OVERREACH",
+   "why": "'since Heaven favours virtue, a dynasty could lose the mandate' is not in the quote",
+   "rewrite": "The Zhou dynasty founders' claim that Heaven (tiān) had mandated their rule."
+  },
+  {
+   "file": "R8",
+   "slug": "term:oracle",
+   "field": "term",
+   "text": "A sacred site or person through which a god is believed to answer questions; at Delphi, Apollo was thought to speak through the Pythia.",
+   "verdict": "OVERREACH",
+   "why": "general definition ('sacred site or person ... answer questions') is not in the quote",
+   "rewrite": "A channel for a god's pronouncements; at Delphi, Apollo was believed to be incarnated in the Pythia and to give the oracles himself."
+  },
+  {
+   "file": "R8",
+   "slug": "term:witch-hunt",
+   "field": "term",
+   "text": "A campaign of accusation and trial against supposed witches, such as the Salem events of 1692–93.",
+   "verdict": "OVERREACH",
+   "why": "'campaign' and '1692–93' are not in the quote",
+   "rewrite": "A wave of accusations and trials of supposed witches, such as the Salem trials, where more people were accused and executed than in all earlier New England witchcraft trials."
+  },
+  {
+   "file": "R8",
+   "slug": "term:misdirection",
+   "field": "term",
+   "text": "Steering a spectator's perception, memory or reasoning away from how a magic effect is really done.",
+   "verdict": "OVERREACH",
+   "why": "'perception, memory or reasoning' is not in this term's quote",
+   "rewrite": "Manipulating a spectator away from the cause of a magic effect."
+  },
+  {
+   "file": "R8",
+   "slug": "term:mutual-aid-society",
+   "field": "term",
+   "text": "A community group whose members support each other, e.g. caring for the sick and the families of the dead, as Philadelphia's Free African Society did.",
+   "verdict": "OVERREACH",
+   "why": "'whose members support each other' and the name 'Free African Society' / 'Philadelphia' are not in the quote",
+   "rewrite": "A group set up to care for the sick, help the families of the dead and find apprenticeships for children."
+  },
+  {
+   "file": "R8",
+   "slug": "term:ghost-dance",
+   "field": "term",
+   "text": "A Native American religious movement from Nevada, revived by Wovoka in 1889, whose ceremonial circular dance gave it its name.",
+   "verdict": "OVERREACH",
+   "why": "'from Nevada' and 'revived by Wovoka in 1889' are not in the quote",
+   "rewrite": "A Native American religious movement named for the ceremonial circular dance its followers performed."
+  },
+  {
+   "file": "R8",
+   "slug": "record:gobekli-tepe-enclosures",
+   "field": "record",
+   "text": "Megalithic pillared enclosures were built here, and excavators suggest ritual may have taken place between the central pillars.",
+   "verdict": "OVERREACH",
+   "why": "label/place: the site name 'Göbekli Tepe' and 'Şanlıurfa Province' and region 'southeast Turkey' are not in the quotes; summary 'central pillars' should be 'twin pillars'; 'excavators' not in quote",
+   "rewrite": "Megalithic architecture here dates to the tenth and ninth millennia BC, and the authors suggest a ritual may have taken place between the twin pillars."
+  },
+  {
+   "file": "R8",
+   "slug": "record:gobekli-tepe-enclosure-d-date",
+   "field": "record",
+   "text": "Wall plaster from Enclosure D gave one of the oldest radiocarbon dates for the site's monumental phase.",
+   "verdict": "OVERREACH",
+   "why": "summary 'one of the oldest radiocarbon dates for the site's monumental phase' not in quote; place 'Göbekli Tepe' not in quote",
+   "rewrite": "A clay mortar sample from the wall plaster of Enclosure D, between pillars 41 and 42, was dated to 9745–9314 cal. BC."
+  },
+  {
+   "file": "R8",
+   "slug": "record:maya-long-count-base-date",
+   "field": "record",
+   "text": "The Maya Long Count runs from a base date whose significance scholars have not determined; Maya calendars were used to plan ritual events.",
+   "verdict": "OVERREACH",
+   "why": "label 'Long Count' not in quotes; the ritual-planning quote refers to the Divinatory Calendar, not to the base date, so the summary's ritual link and theme 'ritual' are not supported for this record",
+   "rewrite": "The Maya base date is August 12, 3114 BC; scholars have not yet determined its significance."
+  },
+  {
+   "file": "R8",
+   "slug": "record:atrahasis-sippar-tablet",
+   "field": "record",
+   "text": "A Babylonian copy of the Atrahasis flood epic, an older tale that the Gilgamesh flood story draws on.",
+   "verdict": "OVERREACH",
+   "why": "resemblance/transmission: 'an older tale that the Gilgamesh flood story draws on' is not in this record's quote; 'flood' also not in quote",
+   "rewrite": "Part of the Epic of Atrahasis, found at Sippar and dating from the reign of King Ammisaduqa of Babylon (about 1635 BCE)."
+  },
+  {
+   "file": "R8",
+   "slug": "record:shang-oracle-bones",
+   "field": "record",
+   "text": "The Shang used inscribed bones for divination; this museum fragment dates to about 1300–1050 BCE.",
+   "verdict": "OVERREACH",
+   "why": "place 'Anyang' not in quotes (only Henan province)",
+   "rewrite": "The Shang used inscribed bones for divination; this museum fragment dates to about 1300–1050 BCE."
+  },
+  {
+   "file": "R8",
+   "slug": "record:zoroaster-date-contested",
+   "field": "record",
+   "text": "Scholars have no firm date for the prophet Zarathustra; the nearest thing to consensus is about 1000 BCE.",
+   "verdict": "OVERREACH",
+   "why": "dateNote ''258 years before Alexander'' not in quote; region 'Iran / Central Asia' not in quote",
+   "rewrite": "Scholars have no firm date for the prophet Zarathustra; the nearest thing to consensus is about 1000 BCE."
+  },
+  {
+   "file": "R8",
+   "slug": "record:delphi-apollo-cult",
+   "field": "record",
+   "text": "Archaeology dates the beginnings of Apollo's cult at Delphi, later home of the famous oracle.",
+   "verdict": "OVERREACH",
+   "why": "summary 'later home of the famous oracle' not in quote",
+   "rewrite": "Archaeology dates the establishment of Apollo's cult at Delphi to about 1000–800 BC, with the site attested as a cult centre from 860 BC."
+  },
+  {
+   "file": "R8",
+   "slug": "record:eastern-zhou-loss-of-favour",
+   "field": "record",
+   "text": "As the Zhou king became a figurehead, it seemed the dynasty had lost Heaven's favour.",
+   "verdict": "OVERREACH",
+   "why": "summary 'as the Zhou king became a figurehead' not in the record's quote",
+   "rewrite": "During the Eastern Zhou period it seemed increasingly clear that the dynasty had lost Heaven's favour."
+  },
+  {
+   "file": "R8",
+   "slug": "record:delphi-amphictyony",
+   "field": "record",
+   "text": "A league of Greek states moved its seat to Apollo's temple at Delphi.",
+   "verdict": "OVERREACH",
+   "why": "label 'Amphictyony' and summary 'a league of Greek states' not in quote (quote says only 'the seat'); end -601 implies an end date, but quote says 'from the 7th century'",
+   "rewrite": "From the 7th century BC, after the First Sacred War, a seat was transferred to the temple of Apollo at Delphi."
+  },
+  {
+   "file": "R8",
+   "slug": "record:upanishadic-thinkers",
+   "field": "record",
+   "text": "New thinkers stressed philosophical ideas within the Vedic tradition.",
+   "verdict": "OVERREACH",
+   "why": "label 'in Hinduism' and summary 'within the Vedic tradition' are not in the quote; 'Upanishadic' (id) not in quote",
+   "rewrite": "From around 800 to 300 BCE, new thinkers emphasised philosophical ideas."
+  },
+  {
+   "file": "R8",
+   "slug": "record:ashoka-pillar-edict",
+   "field": "record",
+   "text": "A Mauryan pillar edict proclaims the emperor's tolerance towards all religious sects and social classes.",
+   "verdict": "OVERREACH",
+   "why": "place 'probably Meerut Pillar, Uttar Pradesh' not in quotes",
+   "rewrite": "A Mauryan pillar edict proclaims the emperor's tolerance towards all religious sects and social classes."
+  },
+  {
+   "file": "R8",
+   "slug": "record:malleus-maleficarum",
+   "field": "record",
+   "text": "Inquisitor Heinrich Kramer's witch-hunting treatise argued witchcraft was real and taught magistrates how to convict.",
+   "verdict": "OVERREACH",
+   "why": "summary 'argued witchcraft was real' and 'taught magistrates how to convict' not in the record's quotes; region 'Holy Roman Empire' not in quotes (quote says Germany)",
+   "rewrite": "Heinrich Kramer, an inquisitor of the Catholic Church, wrote this treatise on witches in 1486; it was first published at Speier in 1487."
+  },
+  {
+   "file": "R8",
+   "slug": "record:newton-alchemy-manuscripts",
+   "field": "record",
+   "text": "Isaac Newton wrote extensive alchemical notes and experiment reports, now edited by the Chymistry of Isaac Newton project.",
+   "verdict": "OVERREACH",
+   "why": "summary 'extensive' and 'now edited' (quote: 'being transcribed') not in quotes; place 'Cambridge' not in quotes",
+   "rewrite": "Isaac Newton's notebook of alchemical notes and experimental reports (c. 1664–1696) is being transcribed by the Chymistry of Isaac Newton project."
+  },
+  {
+   "file": "R8",
+   "slug": "record:salem-witch-trials",
+   "field": "record",
+   "text": "Witchcraft accusations and trials in Massachusetts in which at least 25 people died.",
+   "verdict": "OVERREACH",
+   "why": "place 'Salem Village (now Danvers)' and 'Massachusetts' not in quote",
+   "rewrite": "Witchcraft events at Salem from late February 1692 to April 1693 in which at least 25 people died."
+  },
+  {
+   "file": "R8",
+   "slug": "record:mother-bethel-ame",
+   "field": "record",
+   "text": "Richard Allen formed an independent Black church that continued the society's community ministry.",
+   "verdict": "OVERREACH",
+   "why": "'independent' not in the record's quote",
+   "rewrite": "Richard Allen formed (Mother) Bethel African Methodist Episcopal Church in 1794, continuing his ministry to the community."
+  },
+  {
+   "file": "R8",
+   "slug": "record:first-ghost-dance-tavibo",
+   "field": "record",
+   "text": "Tävibo, a Northern Paiute, became the first Ghost Dance prophet.",
+   "verdict": "OVERREACH",
+   "why": "place 'Nevada' not in quote",
+   "rewrite": "Tävibo, a Northern Paiute, became the first Ghost Dance prophet."
+  },
+  {
+   "file": "R8",
+   "slug": "record:wovoka-ghost-dance",
+   "field": "record",
+   "text": "After a vision, the Paiute prophet Wovoka preached peaceful coexistence and a strong work ethic.",
+   "verdict": "OVERREACH",
+   "why": "label 'revives the Ghost Dance', summary 'Paiute' and place 'Nevada' not in quote",
+   "rewrite": "After a vision of the Supreme Being in 1889, Wovoka preached peaceful coexistence and a strong work ethic."
+  },
+  {
+   "file": "R8",
+   "slug": "record:twain-connecticut-yankee",
+   "field": "record",
+   "text": "In Twain's novel a time-displaced engineer uses technical knowledge to pass as a wizard.",
+   "verdict": "OVERREACH",
+   "why": "'time-displaced' and 'engineer' not in quotes",
+   "rewrite": "In Twain's 1889 novel a man uses advanced technical knowledge to establish himself as a wizard in the eyes of those around him."
+  },
+  {
+   "file": "R8",
+   "slug": "record:montgomery-bus-boycott",
+   "field": "record",
+   "text": "A church basement meeting launched the boycott, which lasted until a Supreme Court ruling against bus segregation.",
+   "verdict": "OVERREACH",
+   "why": "'lasted until a Supreme Court ruling' not in quotes (quote says the company desegregated after the ruling, not when the boycott ended)",
+   "rewrite": "A church basement meeting on 2 December 1955 led to the boycott; the bus company desegregated only after the Supreme Court ruling of 13 November 1956."
+  },
+  {
+   "file": "R8",
+   "slug": "record:clarke-third-law",
+   "field": "record",
+   "text": "Arthur C. Clarke wrote that any sufficiently advanced technology is indistinguishable from magic.",
+   "verdict": "OVERREACH",
+   "why": "summary (wording of the law) not in this record's quote; dateNote 'other sources date it earlier' not in quote",
+   "rewrite": "In the 1973 revision of Profiles of the Future, Arthur C. Clarke set out three 'laws' connecting science and science fiction."
+  },
+  {
+   "file": "R8",
+   "slug": "record:macknik-2008-magic-research",
+   "field": "record",
+   "text": "Neuroscientists and magicians argued that magic techniques can be used to study attention and awareness in the lab.",
+   "verdict": "OVERREACH",
+   "why": "dateNote 'published 30 July 2008' and 'and magicians' (as authors) not in quote",
+   "rewrite": "Neuroscientists argued that studying magicians' techniques can give powerful laboratory methods for manipulating attention and awareness."
+  },
+  {
+   "file": "R8",
+   "slug": "record:kuhn-2014-misdirection-taxonomy",
+   "field": "record",
+   "text": "Psychologists classified misdirection by the mental process it targets: perception, memory or reasoning.",
+   "verdict": "OVERREACH",
+   "why": "dateNote 'published 09 December 2014' not in quote",
+   "rewrite": "Psychologists classified misdirection by the mental process it targets: perception, memory or reasoning."
+  },
+  {
+   "file": "R8",
+   "slug": "record:dasilva-tehrani-folktales-2016",
+   "field": "record",
+   "text": "A comparative study found Indo-European folktales follow language descent more than geography.",
+   "verdict": "OVERREACH",
+   "why": "summary 'Indo-European' and 'more than geography' not in quote (quote compares with earlier studies); year 2016 not in quote",
+   "rewrite": "A comparative study found a stronger association between folktale frequency and language phylogeny than earlier studies had proposed."
+  }
+ ]
+}

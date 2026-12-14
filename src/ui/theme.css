@@ -431,3 +431,56 @@ svg g[role="button"]:focus-visible { outline: 1px dashed var(--accent); }
 
 /* Universe map tour card (Phase 28): on phones the panels fill the bottom of the screen, so the card sits under the top bar */
 @media (max-width: 900px) { .map-tour { top: 62px !important; bottom: auto !important; max-height: 40vh; overflow-y: auto; } }
+
+/* Phase 31: knowledge-status badges (src/ui/KnowledgeStatus.tsx). Text label + colour + border style per status. */
+.ks { display: inline-block; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; border: 1px solid currentColor; border-radius: 999px; padding: 1px 7px; vertical-align: middle; white-space: nowrap; }
+.ks-established { color: #5cf2a6; }
+.ks-supported-unresolved { color: #f5c76b; }
+.ks-theoretical { color: #82b1ff; }
+.ks-speculative { color: #ffab40; border-style: dashed; }
+.ks-philosophical { color: #c9b4ff; border-style: dotted; }
+.ks-cultural-record { color: #d2b48c; }
+.ks-reported-experience { color: #ff8a80; border-style: dashed; }
+.ks-unsupported { color: #9aa0a6; text-decoration: line-through; }
+.ks-legend { display: grid; grid-template-columns: 1fr; gap: 4px; margin: 6px 0; font-size: 12px; }
+.ks-legend > div { display: grid; grid-template-columns: 190px 1fr; gap: 10px; align-items: baseline; }
+.ks-legend dd { margin: 0; color: var(--text-dim); }
+.ks-ledger { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.ks-ledger li { border-left: 3px solid var(--line); padding: 2px 0 2px 10px; }
+.ks-ledger li .ks { margin-right: 6px; }
+.ks-ledger .ks-caveat { display: block; font-size: 12px; color: var(--text-dim); margin-top: 2px; }
+@media (max-width: 640px) { .ks-legend > div { grid-template-columns: 1fr; gap: 2px; } }
+
+/* Phase 31 environments: mode colours (src/shared/environments.ts) */
+.mode-time { --accent: #d4e157; --accent-2: #afb42b; --accent-3: #f0f4c3; --accent-glow: rgba(212, 225, 87, 0.3); --bg-2: #0e1006; }
+.mode-dimensions { --accent: #ea80fc; --accent-2: #c158dc; --accent-3: #f8d4ff; --accent-glow: rgba(234, 128, 252, 0.3); --bg-2: #120616; }
+.mode-perception { --accent: #ff8a80; --accent-2: #e5655b; --accent-3: #ffd6d2; --accent-glow: rgba(255, 138, 128, 0.3); --bg-2: #160707; }
+.mode-traditions { --accent: #d2b48c; --accent-2: #a98a5f; --accent-3: #f1e4cf; --accent-glow: rgba(210, 180, 140, 0.3); --bg-2: #120d06; }
+.mode-switch button.time.active, .mode-switch .env-menu.time button.chip { background: #d4e157; color: #10140a; }
+.mode-switch button.dimensions.active, .mode-switch .env-menu.dimensions button.chip { background: #ea80fc; color: #16061a; }
+.mode-switch button.perception.active, .mode-switch .env-menu.perception button.chip { background: #ff8a80; color: #1a0606; }
+.mode-switch button.traditions.active, .mode-switch .env-menu.traditions button.chip { background: #d2b48c; color: #140e06; }
+.mode-switch .env-menu { display: inline-flex; align-items: center; }
+.mode-switch .env-menu button.chip { letter-spacing: 0.12em; font-size: 11px; }
+
+/* Phase 31 landing: a third row of four environment portals (12-column grid; the first six keep a third of a row each). */
+.landing { grid-template-columns: repeat(12, 1fr); grid-template-rows: 1fr 1fr 0.9fr; }
+/* the source caption (up to 5 lines at 1000 px) gets a 96 px band of its own below the portals; before this it overlapped the new ENTER buttons.
+   A fixed row, not `bottom`, because .landing-foot is positioned inside .landing. */
+@media (min-width: 901px) { .landing { grid-template-rows: 1fr 1fr 0.9fr 96px; } }
+.portal.atomic, .portal.cosmic, .portal.spectral, .portal.biologic, .portal.engineering, .portal.meteorology { grid-column: span 4; }
+.portal.time, .portal.dimensions, .portal.perception, .portal.traditions { grid-column: span 3; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.portal.time { color: #d4e157; background: radial-gradient(circle at 50% 45%, #161a06 0%, #03050c 70%); border-left: 0; }
+.portal.dimensions { color: #ea80fc; background: radial-gradient(circle at 50% 45%, #1c0820 0%, #03050c 70%); }
+.portal.perception { color: #ff8a80; background: radial-gradient(circle at 50% 45%, #200a09 0%, #03050c 70%); }
+.portal.traditions { color: #d2b48c; background: radial-gradient(circle at 50% 45%, #1c140a 0%, #03050c 70%); }
+.portal.time svg.portal-canvas, .portal.dimensions svg.portal-canvas, .portal.perception svg.portal-canvas, .portal.traditions svg.portal-canvas { width: 100%; height: 100%; }
+.portal.time h2, .portal.dimensions h2, .portal.perception h2, .portal.traditions h2 { font-size: clamp(20px, 1.9vw, 36px); }
+.portal.time .portal-text, .portal.dimensions .portal-text, .portal.perception .portal-text, .portal.traditions .portal-text { bottom: calc(12% + 40px); text-shadow: 0 0 6px #03050c, 0 0 2px #03050c; }   /* the line art runs behind the copy here */
+@media (max-width: 900px) {
+  .landing { grid-template-columns: 1fr; grid-template-rows: repeat(10, minmax(30vh, 1fr)) auto; }
+  .portal.atomic, .portal.cosmic, .portal.spectral, .portal.biologic, .portal.engineering, .portal.meteorology,
+  .portal.time, .portal.dimensions, .portal.perception, .portal.traditions { grid-column: auto; }
+  .portal.time, .portal.dimensions, .portal.perception, .portal.traditions { border-left: 0; }
+  .portal.time .portal-text, .portal.dimensions .portal-text, .portal.perception .portal-text, .portal.traditions .portal-text { bottom: 10%; }
+}

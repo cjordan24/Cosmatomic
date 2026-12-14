@@ -13,6 +13,7 @@ import { useVoyager } from '@/shared/store';
 import { SCALE_LEVELS, type ScaleLevel } from '@/core/scale/scale';
 import { PHYSICS_MODULES } from '@/core/physics/modules';
 import { Logo, SearchGlyph } from './components';
+import { ENVIRONMENTS, isEnvironment } from '@/shared/environments';
 const EncyclopediaDrawer = lazy(() => import('./Encyclopedia'));
 
 /** Opens the encyclopedia corner menu (?enc=index); the drawer itself is lazy-loaded. Gate E.1. */
@@ -236,7 +237,8 @@ export function TopBar() {
   const [moreOpen, setMoreOpen] = useState(false);
   return (
     <>
-      <header className={`topbar ${mode === 'cosmic' || mode === 'atomic' || mode === 'spectral' || mode === 'biologic' || mode === 'engineering' || mode === 'meteorology' ? 'many-chips' : ''}`}>
+      {/* environments (Phase 31) get the compact bar too: their env chip and the icon row otherwise overflow 1440 px */}
+      <header className={`topbar ${mode === 'cosmic' || mode === 'atomic' || mode === 'spectral' || mode === 'biologic' || mode === 'engineering' || mode === 'meteorology' || isEnvironment(mode) ? 'many-chips' : ''}`}>
         <button className="brand" onClick={() => navigate('/')} aria-label="Voyager Ventures home"><Logo /><span className="wordmark">VOYAGER VENTURES</span></button>
         <nav className="mode-switch" aria-label="Mode">
           <button className={mode === 'atomic' ? 'active' : ''} onClick={() => navigate('/atomic')}>ATOMIC</button>
@@ -245,12 +247,20 @@ export function TopBar() {
           <button className={`biologic ${mode === 'biologic' ? 'active' : ''}`} onClick={() => navigate('/biologic')}>BIOLOGIC</button>
           <button className={`engineering ${mode === 'engineering' ? 'active' : ''}`} onClick={() => navigate('/engineering')}>ENGINEERING</button>
           <button className={`meteorology ${mode === 'meteorology' ? 'active' : ''}`} onClick={() => navigate('/meteorology')}>METEOROLOGY</button>
+          {/* Phase 31: inside an environment, one menu switches between the four (so the bar keeps its width at 1440 px;
+              the other modes reach the environments from the landing page) */}
+          {isEnvironment(mode) && (
+            <div className={`env-menu ${mode}`}>
+              <ChipMenu label={ENVIRONMENTS.find((e) => e.id === mode)!.label} items={ENVIRONMENTS.map((e) => ({ label: e.title, to: `/${e.id}`, active: mode === e.id }))} />
+            </div>
+          )}
         </nav>
         {/* Phones: four mode names do not fit in 390 px, so the switch becomes one menu (Gate 11.x fix) */}
         <div className="mobile-only mode-menu">
-          <ChipMenu label={({ atomic: 'ATOMIC', cosmic: 'COSMIC', spectral: 'SPECTRAL', biologic: 'BIOLOGIC', engineering: 'ENGINEERING', meteorology: 'METEOROLOGY' } as Record<string, string>)[mode] ?? 'MODE'} items={[
+          <ChipMenu label={({ atomic: 'ATOMIC', cosmic: 'COSMIC', spectral: 'SPECTRAL', biologic: 'BIOLOGIC', engineering: 'ENGINEERING', meteorology: 'METEOROLOGY', ...Object.fromEntries(ENVIRONMENTS.map((e) => [e.id, e.label])) } as Record<string, string>)[mode] ?? 'MODE'} items={[
             { label: 'Atomic', to: '/atomic', active: mode === 'atomic' }, { label: 'Cosmic', to: '/cosmic', active: mode === 'cosmic' },
             { label: 'Spectral', to: '/spectral', active: mode === 'spectral' }, { label: 'Biologic', to: '/biologic', active: mode === 'biologic' }, { label: 'Engineering', to: '/engineering', active: mode === 'engineering' }, { label: 'Meteorology', to: '/meteorology', active: mode === 'meteorology' },
+            ...ENVIRONMENTS.map((e) => ({ label: e.title, to: `/${e.id}`, active: mode === e.id })),
           ]} />
         </div>
         {mode === 'atomic' && (

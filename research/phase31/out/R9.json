@@ -1,0 +1,1120 @@
+{
+  "agent": "R9",
+  "sources": [
+    {
+      "id": "pogge-osu-gps-relativity",
+      "kind": "report",
+      "title": "Real-World Relativity: The GPS Navigation System",
+      "authors": "Richard W. Pogge",
+      "year": 2017,
+      "institution": "Department of Astronomy, The Ohio State University",
+      "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html",
+      "citation": "Richard W. Pogge (2017). Real-World Relativity: The GPS Navigation System. Department of Astronomy, The Ohio State University. https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html",
+      "usedFor": [
+        "GPS altitude ~20,000 km, ~12 h period",
+        "−7 µs/day (SR), +45 µs/day (GR), net +38 µs/day"
+      ],
+      "caveats": "Course lecture page (Astronomy 162), updated 2017 March 11; rounded textbook values."
+    },
+    {
+      "id": "gps-gov-archive-space-segment",
+      "kind": "report",
+      "title": "Space Segment",
+      "authors": "GPS.gov (U.S. government)",
+      "year": "n.d.",
+      "institution": "National Coordination Office for Space-Based Positioning, Navigation, and Timing (archive.gps.gov)",
+      "url": "https://archive.gps.gov/systems/gps/space/",
+      "citation": "GPS.gov (U.S. government) (n.d.). Space Segment. National Coordination Office for Space-Based Positioning, Navigation, and Timing (archive.gps.gov). https://archive.gps.gov/systems/gps/space/",
+      "usedFor": [
+        "GPS orbital altitude ≈ 20,200 km; two orbits per day"
+      ],
+      "caveats": "Archived GPS.gov page; the live www.gps.gov path returned 404."
+    },
+    {
+      "id": "esa-navipedia-gps-space-segment",
+      "kind": "report",
+      "title": "GPS Space Segment",
+      "authors": "ESA Navipedia",
+      "year": "n.d.",
+      "institution": "European Space Agency (GSSC Navipedia)",
+      "url": "https://gssc.esa.int/navipedia/index.php/GPS_Space_Segment",
+      "citation": "ESA Navipedia (n.d.). GPS Space Segment. European Space Agency (GSSC Navipedia). https://gssc.esa.int/navipedia/index.php/GPS_Space_Segment",
+      "usedFor": [
+        "GPS semi-major axis 26 560 km, altitude 20 200 km, speed 3.9 km/s, period 11 h 58 m 2 s"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "esa-navipedia-relativistic-clock-correction",
+      "kind": "report",
+      "title": "Relativistic Clock Correction",
+      "authors": "ESA Navipedia",
+      "year": "n.d.",
+      "institution": "European Space Agency (GSSC Navipedia)",
+      "url": "https://gssc.esa.int/navipedia/index.php/Relativistic_Clock_Correction",
+      "citation": "ESA Navipedia (n.d.). Relativistic Clock Correction. European Space Agency (GSSC Navipedia). https://gssc.esa.int/navipedia/index.php/Relativistic_Clock_Correction",
+      "usedFor": [
+        "fractional frequency offset ≈ −4.464·10⁻¹⁰ = ½(v/c)² + ΔU/c²; satellite clock appears ≈38 µs/day fast; factory frequency 10.22999999543 MHz"
+      ],
+      "caveats": "Page text contains MediaWiki math markup; quotes copied as extracted."
+    },
+    {
+      "id": "stanford-gpb-time-dilation-faq",
+      "kind": "report",
+      "title": "Does time pass for all massive bodies at the same rate? (Gravity Probe B Special & General Relativity Questions and Answers)",
+      "authors": "Gravity Probe B team",
+      "year": "n.d.",
+      "institution": "Stanford University (Gravity Probe B)",
+      "url": "https://einstein.stanford.edu/content/relativity/q993.html",
+      "citation": "Gravity Probe B team (n.d.). Does time pass for all massive bodies at the same rate? (Gravity Probe B Special & General Relativity Questions and Answers). Stanford University (Gravity Probe B). https://einstein.stanford.edu/content/relativity/q993.html",
+      "usedFor": [
+        "Schwarzschild static-clock factor (1 − 2GM/(rc²))^1/2",
+        "Pound–Rebka confirmation"
+      ],
+      "caveats": "Q&A page; formula shown in ASCII."
+    },
+    {
+      "id": "ucr-physics-faq-clock-postulate",
+      "kind": "report",
+      "title": "The Relativistic Clock Postulate (Physics FAQ)",
+      "authors": "Physics FAQ (math.ucr.edu, edited by John Baez)",
+      "year": "n.d.",
+      "institution": "University of California, Riverside (hosted)",
+      "url": "https://math.ucr.edu/home/baez/physics/Relativity/SR/clock.html",
+      "citation": "Physics FAQ (math.ucr.edu, edited by John Baez) (n.d.). The Relativistic Clock Postulate (Physics FAQ). University of California, Riverside (hosted). https://math.ucr.edu/home/baez/physics/Relativity/SR/clock.html",
+      "usedFor": [
+        "gamma factor 1/√(1−v²/c²)"
+      ],
+      "caveats": "Usenet Physics FAQ hosted at UCR; the gamma expression is written in units with c = 1 in one place."
+    },
+    {
+      "id": "sep-spacetime-iframes",
+      "kind": "book",
+      "title": "Space and Time: Inertial Frames (Stanford Encyclopedia of Philosophy)",
+      "authors": "Robert DiSalle",
+      "year": 2020,
+      "institution": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/spacetime-iframes/",
+      "citation": "Robert DiSalle (2020). Space and Time: Inertial Frames (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/spacetime-iframes/",
+      "usedFor": [
+        "Lorentz transformation x′ = (x − vt)/√(1−v²/c²), t′ = (t − vx/c²)/√(1−v²/c²)",
+        "relativity of simultaneity"
+      ],
+      "caveats": "Equation given in LaTeX source in the extracted text."
+    },
+    {
+      "id": "sep-spacetime-bebecome",
+      "kind": "book",
+      "title": "Being and Becoming in Modern Physics (Stanford Encyclopedia of Philosophy)",
+      "authors": "Steven Savitt",
+      "year": 2021,
+      "institution": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/spacetime-bebecome/",
+      "citation": "Steven Savitt (2021). Being and Becoming in Modern Physics (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/spacetime-bebecome/",
+      "usedFor": [
+        "light cone; timelike/lightlike/spacelike separation and causal reach"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "sep-statphys-statmech",
+      "kind": "book",
+      "title": "Philosophy of Statistical Mechanics (Stanford Encyclopedia of Philosophy)",
+      "authors": "Roman Frigg",
+      "year": 2023,
+      "institution": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/statphys-statmech/",
+      "citation": "Roman Frigg (2023). Philosophy of Statistical Mechanics (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/statphys-statmech/",
+      "usedFor": [
+        "Boltzmann entropy S_B = k log μ",
+        "Poincaré recurrence time; recurrence time longer than age of universe",
+        "Ehrenfest flea model mention"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "sep-statphys-boltzmann",
+      "kind": "book",
+      "title": "Boltzmann's Work in Statistical Physics (Stanford Encyclopedia of Philosophy)",
+      "authors": "Jos Uffink",
+      "year": 2024,
+      "institution": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/statphys-Boltzmann/",
+      "citation": "Jos Uffink (2024). Boltzmann's Work in Statistical Physics (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/statphys-Boltzmann/",
+      "usedFor": [
+        "S = k log W",
+        "Zermelo recurrence objection"
+      ],
+      "caveats": "Notes Boltzmann never actually wrote the formula down."
+    },
+    {
+      "id": "lancaster-math332-ehrenfest",
+      "kind": "report",
+      "title": "4.7 Ehrenfest model of diffusion and its invariant distribution (MATH332 Stochastic Processes lecture notes)",
+      "authors": "Lancaster University, MATH332 lecture notes",
+      "year": "n.d.",
+      "institution": "Lancaster University",
+      "url": "https://www.lancaster.ac.uk/~prendivs/accessible/math332/lec332.tex/Ch4.S7.html",
+      "citation": "Lancaster University, MATH332 lecture notes (n.d.). 4.7 Ehrenfest model of diffusion and its invariant distribution (MATH332 Stochastic Processes lecture notes). Lancaster University. https://www.lancaster.ac.uk/~prendivs/accessible/math332/lec332.tex/Ch4.S7.html",
+      "usedFor": [
+        "urn rule: ball drawn at random and switched",
+        "stationary distribution Binomial(m, 1/2)"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "hitachi-double-slit",
+      "kind": "report",
+      "title": "Double-slit experiment (Quantum Measurement)",
+      "authors": "Hitachi, Ltd. Research & Development",
+      "year": "n.d.",
+      "institution": "Hitachi, Ltd.",
+      "url": "https://www.hitachi.com/rd/research/materials/quantum/doubleslit/index.html",
+      "citation": "Hitachi, Ltd. Research & Development (n.d.). Double-slit experiment (Quantum Measurement). Hitachi, Ltd.. https://www.hitachi.com/rd/research/materials/quantum/doubleslit/index.html",
+      "usedFor": [
+        "single-electron build-up: 50,000 V, ~40% of c, 10 electrons/s, fringes after 20 min"
+      ],
+      "caveats": "Corporate R&D page of the lab that ran the experiment (primary account). The PNAS profile gives about an hour for build-up; timing differs between accounts."
+    },
+    {
+      "id": "pnas-profile-tonomura",
+      "kind": "journal-article",
+      "title": "Profile of Akira Tonomura",
+      "authors": "Philip Downey",
+      "year": 2005,
+      "institution": "Proceedings of the National Academy of Sciences (PMC1257714)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1257714/",
+      "citation": "Philip Downey (2005). Profile of Akira Tonomura. Proceedings of the National Academy of Sciences (PMC1257714). https://pmc.ncbi.nlm.nih.gov/articles/PMC1257714/",
+      "usedFor": [
+        "biprism double-slit; single-electron build-up took about an hour; Am. J. Phys. 57, 117–120 (1989)"
+      ],
+      "caveats": "Journalistic profile, not a research article."
+    },
+    {
+      "id": "compadre-pqp-section-5-4",
+      "kind": "book",
+      "title": "Physlet Quantum Physics, Section 5.4: Wave Diffraction and Interference",
+      "authors": "Mario Belloni, Wolfgang Christian, Anne J. Cox",
+      "year": "n.d.",
+      "institution": "ComPADRE / Davidson College",
+      "url": "https://www.compadre.org/PQP/quantum-need/section5_4.cfm",
+      "citation": "Mario Belloni, Wolfgang Christian, Anne J. Cox (n.d.). Physlet Quantum Physics, Section 5.4: Wave Diffraction and Interference. ComPADRE / Davidson College. https://www.compadre.org/PQP/quantum-need/section5_4.cfm",
+      "usedFor": [
+        "two-source intensity I = Imax cos²(πyd/λL); double slit = cos² term within sin²β/β² envelope"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "mit-ashrstnv-interference-notes",
+      "kind": "report",
+      "title": "Interference/diffraction notes",
+      "authors": "Author of personal MIT page (ashrstnv)",
+      "year": "n.d.",
+      "institution": "Massachusetts Institute of Technology (personal web space)",
+      "url": "https://www.mit.edu/~ashrstnv/interference.html",
+      "citation": "Author of personal MIT page (ashrstnv) (n.d.). Interference/diffraction notes. Massachusetts Institute of Technology (personal web space). https://www.mit.edu/~ashrstnv/interference.html",
+      "usedFor": [
+        "I = I₀ sinc²(aπ sinθ/λ) cos²(πd sinθ/λ)"
+      ],
+      "caveats": "Personal course notes on mit.edu; author/role not stated. Use as secondary to ComPADRE."
+    },
+    {
+      "id": "york-davies-wave-properties",
+      "kind": "report",
+      "title": "1.5 Wave properties of particles (Introduction to Quantum Physics)",
+      "authors": "Paul Davies",
+      "year": 2022,
+      "institution": "University of York",
+      "url": "https://www-users.york.ac.uk/~pjd113/notebooks/1_5_ElectronDiffraction.html",
+      "citation": "Paul Davies (2022). 1.5 Wave properties of particles (Introduction to Quantum Physics). University of York. https://www-users.york.ac.uk/~pjd113/notebooks/1_5_ElectronDiffraction.html",
+      "usedFor": [
+        "λ = h/p = h/√(2mK)",
+        "electrons accelerated through V gain kinetic energy qV"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "nobel-1929-de-broglie-facts",
+      "kind": "report",
+      "title": "Louis de Broglie – Facts",
+      "authors": "Nobel Prize Outreach",
+      "year": "n.d.",
+      "institution": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/1929/broglie/facts/",
+      "citation": "Nobel Prize Outreach (n.d.). Louis de Broglie – Facts. NobelPrize.org. https://www.nobelprize.org/prizes/physics/1929/broglie/facts/",
+      "usedFor": [
+        "de Broglie 1924 wave nature of electrons"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "sep-qm-decoherence",
+      "kind": "book",
+      "title": "The Role of Decoherence in Quantum Mechanics (Stanford Encyclopedia of Philosophy)",
+      "authors": "Guido Bacciagaluppi",
+      "year": 2025,
+      "institution": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qm-decoherence/",
+      "citation": "Guido Bacciagaluppi (2025). The Role of Decoherence in Quantum Mechanics (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/qm-decoherence/",
+      "usedFor": [
+        "interference term; suppression of interference by entanglement with environment = decoherence",
+        "dust-speck time scales"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "sep-qm",
+      "kind": "book",
+      "title": "Quantum Mechanics (Stanford Encyclopedia of Philosophy)",
+      "authors": "Jenann Ismael",
+      "year": 2025,
+      "institution": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/qm/",
+      "citation": "Jenann Ismael (2025). Quantum Mechanics (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/qm/",
+      "usedFor": [
+        "Born's rule Pr(b_i) = |⟨A|B=b_i⟩|²"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "mpifr-freire-polychora",
+      "kind": "report",
+      "title": "Polychora (4-D polytopes)",
+      "authors": "Paulo Freire",
+      "year": "n.d.",
+      "institution": "Max-Planck-Institut für Radioastronomie (staff page)",
+      "url": "https://www3.mpifr-bonn.mpg.de/staff/pfreire/polyhedra/polychora.htm",
+      "citation": "Paulo Freire (n.d.). Polychora (4-D polytopes). Max-Planck-Institut für Radioastronomie (staff page). https://www3.mpifr-bonn.mpg.de/staff/pfreire/polyhedra/polychora.htm",
+      "usedFor": [
+        "tesseract: 8 cubic cells, 16 vertices, 32 edges, 24 square faces",
+        "perspective projection: cube within a cube"
+      ],
+      "caveats": "Personal staff page of a research astronomer (hobby geometry site), not peer reviewed."
+    },
+    {
+      "id": "berkeley-hypercube-revealed",
+      "kind": "report",
+      "title": "The Hypercube Revealed / Rotations and Projections",
+      "authors": "stat.berkeley.edu ~evans/shapiro pages (author not named on page)",
+      "year": "n.d.",
+      "institution": "University of California, Berkeley (hosted)",
+      "url": "https://www.stat.berkeley.edu/~evans/shapiro/introduction.html",
+      "citation": "stat.berkeley.edu ~evans/shapiro pages (author not named on page) (n.d.). The Hypercube Revealed / Rotations and Projections. University of California, Berkeley (hosted). https://www.stat.berkeley.edu/~evans/shapiro/introduction.html",
+      "usedFor": [
+        "xw-rotation acts like xy-rotation",
+        "w-perspective projection from 4-D to 3-D"
+      ],
+      "caveats": "Author not stated on the extracted page."
+    },
+    {
+      "id": "borbely-2022-two-process-beginnings",
+      "kind": "journal-article",
+      "title": "The two-process model of sleep regulation: Beginnings and outlook",
+      "authors": "Alexander A. Borbély",
+      "year": 2022,
+      "institution": "Journal of Sleep Research (PMC9540767)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9540767/",
+      "citation": "Alexander A. Borbély (2022). The two-process model of sleep regulation: Beginnings and outlook. Journal of Sleep Research (PMC9540767). https://pmc.ncbi.nlm.nih.gov/articles/PMC9540767/",
+      "usedFor": [
+        "Process S saturating exponential rise in wake, exponential decline in sleep; Process C sine; thresholds"
+      ],
+      "caveats": "Personal historical review by the model's originator."
+    },
+    {
+      "id": "skeldon-dijk-2025-two-process-math",
+      "kind": "journal-article",
+      "title": "The complexity and commonness of the two-process model of sleep regulation from a mathematical perspective",
+      "authors": "Anne C. Skeldon, Derk-Jan Dijk",
+      "year": 2025,
+      "institution": "npj Biological Timing and Sleep (PMC12176636)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12176636/",
+      "doi": "10.1038/s44323-025-00039-z",
+      "citation": "Anne C. Skeldon, Derk-Jan Dijk (2025). The complexity and commonness of the two-process model of sleep regulation from a mathematical perspective. npj Biological Timing and Sleep (PMC12176636). https://pmc.ncbi.nlm.nih.gov/articles/PMC12176636/",
+      "usedFor": [
+        "χw = 18.2 h, χs = 4.2 h, H0+ = 0.67, H0− = 0.17, a = 0.12, μ = 1",
+        "H(t) equations; Tsleep 5.8 h, Twake 16.8 h"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "cicchini-2012-percussionists",
+      "kind": "journal-article",
+      "title": "Optimal Encoding of Interval Timing in Expert Percussionists",
+      "authors": "Guido Marco Cicchini, Roberto Arrighi, Luca Cecchetti et al.",
+      "year": 2012,
+      "institution": "Journal of Neuroscience (PMC6621155)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6621155/",
+      "citation": "Guido Marco Cicchini, Roberto Arrighi, Luca Cecchetti et al. (2012). Optimal Encoding of Interval Timing in Expert Percussionists. Journal of Neuroscience (PMC6621155). https://pmc.ncbi.nlm.nih.gov/articles/PMC6621155/",
+      "usedFor": [
+        "central tendency (regression to the mean) in reproduction; Bayesian prior; regression index"
+      ],
+      "caveats": "Small expert groups."
+    },
+    {
+      "id": "bangert-2010-dissecting-clock",
+      "kind": "journal-article",
+      "title": "Dissecting the Clock: Understanding the mechanisms of timing across tasks and temporal intervals",
+      "authors": "Ashley S. Bangert, Patricia A. Reuter-Lorenz, Rachael D. Seidler",
+      "year": 2010,
+      "institution": "Acta Psychologica (PMC3019300)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3019300/",
+      "citation": "Ashley S. Bangert, Patricia A. Reuter-Lorenz, Rachael D. Seidler (2010). Dissecting the Clock: Understanding the mechanisms of timing across tasks and temporal intervals. Acta Psychologica (PMC3019300). https://pmc.ncbi.nlm.nih.gov/articles/PMC3019300/",
+      "usedFor": [
+        "Vierordt's law: over-reproduce short, under-reproduce long",
+        "scalar property violations"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "lewis-miall-2009-precision-temporal",
+      "kind": "journal-article",
+      "title": "The precision of temporal judgement: milliseconds, many minutes, and beyond",
+      "authors": "P. A. Lewis, R. C. Miall",
+      "year": 2009,
+      "institution": "Phil. Trans. R. Soc. B (PMC2685820)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2685820/",
+      "citation": "P. A. Lewis, R. C. Miall (2009). The precision of temporal judgement: milliseconds, many minutes, and beyond. Phil. Trans. R. Soc. B (PMC2685820). https://pmc.ncbi.nlm.nih.gov/articles/PMC2685820/",
+      "usedFor": [
+        "scalar property: SD scales with mean; constant CV (Weber's law for time)"
+      ],
+      "caveats": "Same paper reports a shallow logarithmic decrease in CV (non-scalar) across 68 ms–16.7 min."
+    },
+    {
+      "id": "mcdougle-collins-2021-rt-model",
+      "kind": "journal-article",
+      "title": "Modeling the influence of working memory, reinforcement, and action uncertainty on reaction time and choice during instrumental learning",
+      "authors": "Samuel D. McDougle, Anne G. E. Collins",
+      "year": 2021,
+      "institution": "Psychonomic Bulletin & Review (PMC7854965)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7854965/",
+      "citation": "Samuel D. McDougle, Anne G. E. Collins (2021). Modeling the influence of working memory, reinforcement, and action uncertainty on reaction time and choice during instrumental learning. Psychonomic Bulletin & Review (PMC7854965). https://pmc.ncbi.nlm.nih.gov/articles/PMC7854965/",
+      "usedFor": [
+        "Hick's law: logarithmic increase of RT with number of options; slope vs log2(set size); practice attenuates"
+      ],
+      "caveats": "Does not state RT = a + b·log2(n+1) explicitly."
+    },
+    {
+      "id": "denton-2020-conformity-anticonformity",
+      "kind": "journal-article",
+      "title": "Cultural evolution of conformity and anticonformity",
+      "authors": "Kaleda K. Denton, Yoav Ram, Uri Liberman, Marcus W. Feldman",
+      "year": 2020,
+      "institution": "PNAS (PMC7306811)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7306811/",
+      "citation": "Kaleda K. Denton, Yoav Ram, Uri Liberman, Marcus W. Feldman (2020). Cultural evolution of conformity and anticonformity. PNAS (PMC7306811). https://pmc.ncbi.nlm.nih.gov/articles/PMC7306811/",
+      "usedFor": [
+        "Boyd–Richerson p′ = p + D p(1−p)(2p−1); D>0 conformity, D<0 anticonformity"
+      ],
+      "caveats": "Shows richer dynamics for more than three role models."
+    },
+    {
+      "id": "denton-2021-random-conformity",
+      "kind": "journal-article",
+      "title": "On randomly changing conformity bias in cultural transmission",
+      "authors": "Kaleda K. Denton, Uri Liberman, Marcus W. Feldman",
+      "year": 2021,
+      "institution": "PNAS (PMC8403876)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403876/",
+      "citation": "Kaleda K. Denton, Uri Liberman, Marcus W. Feldman (2021). On randomly changing conformity bias in cultural transmission. PNAS (PMC8403876). https://pmc.ncbi.nlm.nih.gov/articles/PMC8403876/",
+      "usedFor": [
+        "p′ = p + D p(1−p)(2p−1) and stochastic D_t"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "nhlbi-sleep-phases-stages",
+      "kind": "report",
+      "title": "How Sleep Works – Sleep Phases and Stages",
+      "authors": "National Heart, Lung, and Blood Institute",
+      "year": "n.d.",
+      "institution": "NHLBI, National Institutes of Health",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "citation": "National Heart, Lung, and Blood Institute (n.d.). How Sleep Works – Sleep Phases and Stages. NHLBI, National Institutes of Health. https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "usedFor": [
+        "cycle 80–100 min; 4–6 cycles per night; more REM later; deep sleep early"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "ninds-brain-basics-sleep",
+      "kind": "report",
+      "title": "Brain Basics: Understanding Sleep",
+      "authors": "National Institute of Neurological Disorders and Stroke",
+      "year": "n.d.",
+      "institution": "NINDS, National Institutes of Health",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "citation": "National Institute of Neurological Disorders and Stroke (n.d.). Brain Basics: Understanding Sleep. NINDS, National Institutes of Health. https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "usedFor": [
+        "REM first ~90 min after sleep onset; longer REM later; most time in N2; N3 longer in first half"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "spatstat-clarkevans-doc",
+      "kind": "standard",
+      "title": "clarkevans: Clark and Evans Aggregation Index (spatstat.explore R documentation)",
+      "authors": "spatstat authors (Baddeley, Rubak, Turner et al.)",
+      "year": "n.d.",
+      "institution": "CRAN (R Project)",
+      "url": "https://search.r-project.org/CRAN/refmans/spatstat.explore/html/clarkevans.html",
+      "citation": "spatstat authors (Baddeley, Rubak, Turner et al.) (n.d.). clarkevans: Clark and Evans Aggregation Index (spatstat.explore R documentation). CRAN (R Project). https://search.r-project.org/CRAN/refmans/spatstat.explore/html/clarkevans.html",
+      "usedFor": [
+        "R = observed mean NN distance / Poisson expectation; R>1 regular, R<1 clustered"
+      ],
+      "caveats": "Software documentation; does not print 1/(2√ρ)."
+    },
+    {
+      "id": "huebner-2022-position-biases",
+      "kind": "journal-article",
+      "title": "Position biases in sequential location selection: Effects of region, choice history, and visibility of previous selections",
+      "authors": "Ronald Hübner",
+      "year": 2022,
+      "institution": "PLOS ONE (PMC9565670)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9565670/",
+      "citation": "Ronald Hübner (2022). Position biases in sequential location selection: Effects of region, choice history, and visibility of previous selections. PLOS ONE (PMC9565670). https://pmc.ncbi.nlm.nih.gov/articles/PMC9565670/",
+      "usedFor": [
+        "people's 'random' patterns too regular; real random patterns look more clustered"
+      ],
+      "caveats": "Secondary statement in the introduction citing Ross & Weiner and ref. 35."
+    },
+    {
+      "id": "shaqiri-2018-sex-differences-vision",
+      "kind": "journal-article",
+      "title": "Sex-related differences in vision are heterogeneous",
+      "authors": "Albulena Shaqiri et al.",
+      "year": 2018,
+      "institution": "Scientific Reports (PMC5951855)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5951855/",
+      "doi": "10.1038/s41598-018-25298-8",
+      "citation": "Albulena Shaqiri et al. (2018). Sex-related differences in vision are heterogeneous. Scientific Reports (PMC5951855). https://pmc.ncbi.nlm.nih.gov/articles/PMC5951855/",
+      "usedFor": [
+        "Müller-Lyer by adjustment; illusion magnitude = mean difference / reference ×100"
+      ],
+      "caveats": "Numeric ML magnitudes are only in a figure, not in the text."
+    },
+    {
+      "id": "msstate-epsych-muller-lyer",
+      "kind": "report",
+      "title": "Müller-Lyer illusion experiment (ePsych)",
+      "authors": "ePsych, Mississippi State University",
+      "year": "n.d.",
+      "institution": "Mississippi State University",
+      "url": "https://epsych.msstate.edu/descriptive/Vision/DepthValley/muller_ly/9.html",
+      "citation": "ePsych, Mississippi State University (n.d.). Müller-Lyer illusion experiment (ePsych). Mississippi State University. https://epsych.msstate.edu/descriptive/Vision/DepthValley/muller_ly/9.html",
+      "usedFor": [
+        "percent effect = |standard − comparison|/standard × 100 (method of adjustment)"
+      ],
+      "caveats": "Teaching demo; the 5% is a worked example, not a measured norm."
+    },
+    {
+      "id": "msstate-epsych-muller-lyer-intro",
+      "kind": "report",
+      "title": "Müller-Lyer illusion experiment – Introduction (ePsych)",
+      "authors": "ePsych, Mississippi State University",
+      "year": "n.d.",
+      "institution": "Mississippi State University",
+      "url": "https://epsych.msstate.edu/descriptive/Vision/DepthValley/muller_ly/5.html",
+      "citation": "ePsych, Mississippi State University (n.d.). Müller-Lyer illusion experiment – Introduction (ePsych). Mississippi State University. https://epsych.msstate.edu/descriptive/Vision/DepthValley/muller_ly/5.html",
+      "usedFor": [
+        "method of adjustment procedure"
+      ],
+      "caveats": "Teaching demo."
+    }
+  ],
+  "concepts": [],
+  "terms": [],
+  "records": [
+    {
+      "kind": "model",
+      "sim": "relativistic-clocks",
+      "item": "Lorentz factor γ = 1/√(1−v²/c²)",
+      "expr": "γ = 1/√(1 − v²/c²); moving clock Δt = Δt′/√(1 − v²/c²)",
+      "cite": [
+        {
+          "src": "ucr-physics-faq-clock-postulate",
+          "quote": "seen from the platform, is greater by a factor of $1/\\sqrt{1 - v^2/c^2}$ than the time $\\Delta t'$ taken on the"
+        },
+        {
+          "src": "sep-spacetime-iframes",
+          "quote": "x' = \\frac{x-vt}{\\sqrt{1-v^2/c^2}} \\quad y'=y \\quad z'=z \\quad t'=\\frac{t-vx/c^2}{\\sqrt{1-v^2/c^2}}"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "relativistic-clocks",
+      "item": "Gravitational time dilation (Schwarzschild static clock)",
+      "expr": "T(inside) = t(outside)·(1 − 2GM/(rc²))^½ — clocks deeper in the field run slow",
+      "cite": [
+        {
+          "src": "stanford-gpb-time-dilation-faq",
+          "quote": "two clocks in which one is inside a gravitational field and one is deep inside"
+        },
+        {
+          "src": "stanford-gpb-time-dilation-faq",
+          "quote": "If two clocks are subject to different gravitational fields, they will appear to run at different rates."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "relativistic-clocks",
+      "item": "Weak-field GPS satellite fractional frequency offset (SR + GR combined)",
+      "expr": "(f₀′ − f₀)/f₀ = ½(v/c)² + ΔU/c² ≃ −4.464·10⁻¹⁰ (factory offset); satellite clock appears ≈ 38 µs/day fast",
+      "cite": [
+        {
+          "src": "esa-navipedia-relativistic-clock-correction",
+          "quote": "That is, the clock on satellite appear to run faster ([math]\\displaystyle{ \\simeq 38 \\mu s/day }[/math]) than on ground"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "relativistic-clocks",
+      "item": "GPS orbit altitude / radius / speed / period",
+      "expr": "altitude ≈ 20,200 km; semi-major axis 26,560 km; speed 3.9 km/s; period 11 h 58 m 2 s (½ sidereal day); 2 orbits/day",
+      "cite": [
+        {
+          "src": "gps-gov-archive-space-segment",
+          "quote": "GPS satellites fly in medium Earth orbit (MEO) at an altitude of approximately 20,200 km (12,550 miles). Each satellite circles the Earth twice a day."
+        },
+        {
+          "src": "esa-navipedia-gps-space-segment",
+          "quote": "a semi-major axis of 26 560 km, i.e. an altitude of 20 200 km. Orbits in this height are referred to as MEO – medium earth orbit. The satellites have a speed of 3.9 km per second and a nominal period of 12 h sidereal time (11 h 58m 2 s)"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "relativistic-clocks",
+      "item": "GPS velocity (SR) clock offset",
+      "expr": "≈ −7 µs/day (satellite clock falls behind ground)",
+      "cite": [
+        {
+          "src": "pogge-osu-gps-relativity",
+          "quote": "the ground by about 7 microseconds per day because of the slower ticking rate due to the time dilation effect of their relative motion"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "relativistic-clocks",
+      "item": "GPS gravitational (GR) clock offset",
+      "expr": "≈ +45 µs/day (satellite clock gets ahead)",
+      "cite": [
+        {
+          "src": "pogge-osu-gps-relativity",
+          "quote": "the clocks in each GPS satellite should get ahead of ground-based clocks by 45 microseconds per day"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "relativistic-clocks",
+      "item": "GPS net clock offset",
+      "expr": "≈ +38 µs/day (45 − 7 = 38)",
+      "cite": [
+        {
+          "src": "pogge-osu-gps-relativity",
+          "quote": "the ground by about 38 microseconds per day (45-7=38)! This sounds small, but the high-precision required of the GPS system requires nanosecond accuracy"
+        },
+        {
+          "src": "esa-navipedia-relativistic-clock-correction",
+          "quote": "That is, the clock on satellite appear to run faster ([math]\\displaystyle{ \\simeq 38 \\mu s/day }[/math]) than on ground"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "spacetime-diagram",
+      "item": "Lorentz transformation",
+      "expr": "x′ = (x − vt)/√(1 − v²/c²), y′ = y, z′ = z, t′ = (t − vx/c²)/√(1 − v²/c²)",
+      "cite": [
+        {
+          "src": "sep-spacetime-iframes",
+          "quote": "x' = \\frac{x-vt}{\\sqrt{1-v^2/c^2}} \\quad y'=y \\quad z'=z \\quad t'=\\frac{t-vx/c^2}{\\sqrt{1-v^2/c^2}}"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "spacetime-diagram",
+      "item": "Relativity of simultaneity",
+      "expr": "frames in relative motion agree on c only by disagreeing on simultaneity; Lorentz transformations do not preserve simultaneity",
+      "cite": [
+        {
+          "src": "sep-spacetime-iframes",
+          "quote": "frames in relative motion can agree on the velocity of light only if they disagree on simultaneity. Only the relativity of simultaneity makes possible the invariance of the velocity of light."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "spacetime-diagram",
+      "item": "Invariant interval",
+      "expr": "an invariant spatio-temporal interval exists between any two events (Minkowski spacetime)",
+      "cite": [
+        {
+          "src": "sep-spacetime-iframes",
+          "quote": "Instead of an invariant spatial interval between simultaneous events, there is an invariant spatio-temporal interval between any two points in space-time."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "spacetime-diagram",
+      "item": "Light-cone causal classification",
+      "expr": "inside cone: timelike (reachable at v < c); on cone: lightlike; outside: spacelike (no causal influence either way)",
+      "cite": [
+        {
+          "src": "sep-spacetime-bebecome",
+          "quote": "Second, there are the points inside (rather than on) the future or past light cone of \\(\\mathbf{O}\\). We say that these points are timelike separated from \\(\\mathbf{O}\\)."
+        },
+        {
+          "src": "sep-spacetime-bebecome",
+          "quote": "Finally, there are the points of the spacetime that are neither in nor on the light cone of \\(\\mathbf{O}\\). We say that such points are spacelike separated from \\(\\mathbf{O}\\)."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "entropy-urn",
+      "item": "Ehrenfest urn update rule and equilibrium",
+      "expr": "each step: one of m balls chosen uniformly and switched; stationary distribution πᵢ = C(m,i)/2^m (Binomial(m, ½)); X ≈ m/2 at equilibrium",
+      "cite": [
+        {
+          "src": "lancaster-math332-ehrenfest",
+          "quote": "Consider an urn containing m balls each of which is either of colour A or colour B. A ball is drawn from the urn at random and is replaced by a ball of the other colour."
+        },
+        {
+          "src": "lancaster-math332-ehrenfest",
+          "quote": "which is the binomial probability with parameters m and 1/2."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "entropy-urn",
+      "item": "Boltzmann entropy",
+      "expr": "S = k log W  (S_B(M) = k log μ(X_M))",
+      "cite": [
+        {
+          "src": "sep-statphys-boltzmann",
+          "quote": "The celebrated formula \\(S = k \\log W\\), expressing a relation between entropy \\(S\\) and probability \\(W\\) has been engraved on his tombstone"
+        },
+        {
+          "src": "sep-statphys-statmech",
+          "quote": "where \\(k\\) is the so-called Boltzmann constant. Since the logarithm is a monotonic function, the larger the measure \\(\\mu\\) of a macro-region, the larger the entropy"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "entropy-urn",
+      "item": "Recurrence time (qualitative)",
+      "expr": "systems return arbitrarily close to their initial state; recurrence time for typical SM systems exceeds age of universe",
+      "cite": [
+        {
+          "src": "sep-statphys-statmech",
+          "quote": "The time that it takes the system to return close to its initial condition is called the recurrence time."
+        },
+        {
+          "src": "sep-statphys-statmech",
+          "quote": "recurrence can be tamed by noting that the recurrence time for a typical SM system is larger than age of the universe"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "electron-double-slit",
+      "item": "Double-slit Fraunhofer intensity",
+      "expr": "I = I₀ sinc²(πa sinθ/λ)·cos²(πd sinθ/λ); small-angle: cos²(πyd/λL) inside sin²β/β², β = πDy/λL",
+      "cite": [
+        {
+          "src": "compadre-pqp-section-5-4",
+          "quote": "the double slit combines these two descriptions as the cos2(α) interference term (where α = πyd/λL) falls within an envelope given by the diffraction term of sin2(β)/β2 where β = πDy/λL"
+        },
+        {
+          "src": "mit-ashrstnv-interference-notes",
+          "quote": "When we have two thin slits, the result is a product of the previous two results. The width of the slits determines the large-scale pattern, while the distance between them determines the small-scale oscillations."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "electron-double-slit",
+      "item": "de Broglie wavelength with non-relativistic momentum from accelerating voltage",
+      "expr": "λ = h/p = h/√(2mK), K = qV (e.g. 54 eV → 0.165 nm)",
+      "cite": [
+        {
+          "src": "york-davies-wave-properties",
+          "quote": "where \\(\\lambda\\) is called the de Broglie wavelength, \\(h\\) is Planck’s constant, and \\(p\\) is the momentum of the particle."
+        },
+        {
+          "src": "york-davies-wave-properties",
+          "quote": "\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mK}}"
+        },
+        {
+          "src": "york-davies-wave-properties",
+          "quote": "In the experiment electrons are accelerated through a potential difference of \\(V\\) and gain kinetic energy \\(qV\\) where \\(q\\) is the electron charge"
+        },
+        {
+          "src": "nobel-1929-de-broglie-facts",
+          "quote": "In 1924 Louis de Broglie introduced the idea that particles, such as electrons, could be described not only as particles but also as waves."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "electron-double-slit",
+      "item": "Hitachi (Tonomura) single-electron build-up parameters",
+      "expr": "50 kV accelerating voltage (~0.4c, 120,000 km/s); ≈10 electrons/s so ≤1 electron in column; biprism filament < 1 µm; clear fringes after 20 min (PNAS profile: about an hour)",
+      "cite": [
+        {
+          "src": "hitachi-double-slit",
+          "quote": "These electrons were accelerated to 50,000 V, and therefore the speed is about 40 % of the speed of the light, i. e., it is 120,000 km/second."
+        },
+        {
+          "src": "hitachi-double-slit",
+          "quote": "because there is no more than one electron in the microscope at one time, since only 10 electrons are emitted per second."
+        },
+        {
+          "src": "hitachi-double-slit",
+          "quote": "Clear interference fringes can be seen in the last scene of the experiment after 20 minutes (Fig. 2(d))."
+        },
+        {
+          "src": "pnas-profile-tonomura",
+          "quote": "it took about an hour to build up the interference pattern demonstrating the electrons' wave nature"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "electron-double-slit",
+      "item": "Which-path information destroys interference (qualitative)",
+      "expr": "entanglement of path with environment removes the interference term; screen statistics become as if detected at slits",
+      "cite": [
+        {
+          "src": "sep-qm-decoherence",
+          "quote": "the resulting probabilities of detection at the screen are as if we had performed a detection at the slits."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "decoherence-qubit",
+      "item": "Born rule",
+      "expr": "Pr(bᵢ) = |⟨A|B=bᵢ⟩|²",
+      "cite": [
+        {
+          "src": "sep-qm",
+          "quote": "Which particular \\(B\\)-eigenstate it collapses into is a matter of probability, and the probabilities are given by a rule known as Born’s Rule:"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "decoherence-qubit",
+      "item": "Decoherence = suppression of interference via entanglement; time scales",
+      "expr": "phase relation becomes defined only for system+environment; dust speck a = 10⁻⁵ cm: coherence length reached after ~1 µs in air",
+      "cite": [
+        {
+          "src": "sep-qm-decoherence",
+          "quote": "Such a phenomenon of suppression of interference is what is called decoherence."
+        },
+        {
+          "src": "sep-qm-decoherence",
+          "quote": "This coherence length is reached after a microsecond of exposure to air, and suppression of interference on a length scale of \\(10^{-12}\\)cm is achieved already after a"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "hypercube-projection",
+      "item": "Tesseract element counts",
+      "expr": "8 cubic cells, 24 square faces, 32 edges, 16 vertices (dual: 16-cell)",
+      "cite": [
+        {
+          "src": "mpifr-freire-polychora",
+          "quote": "Its dual, the Tesseract, is the 4-D analogue of the Cube. This is bounded by 8 Cubic cells and has 16 vertices with Tetrahedral vertex figures. It has 32 edges with Triangular figures and 24 Square faces."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "hypercube-projection",
+      "item": "4-D plane rotation",
+      "expr": "xw-rotation: (x, w) rotate as in an ordinary xy-rotation; other coordinates unchanged",
+      "cite": [
+        {
+          "src": "berkeley-hypercube-revealed",
+          "quote": "with xw-rotation every point's x and w coordinates are changing in exactly the way that x and y change when you do an xy-rotation"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "hypercube-projection",
+      "item": "Perspective projection 4-D → 3-D",
+      "expr": "ray from viewpoint q (offset along w) through each point to an xyz hyperplane; tesseract appears as cube within a cube (farther cell smaller)",
+      "cite": [
+        {
+          "src": "berkeley-hypercube-revealed",
+          "quote": "One places a viewpoint q so that the 4-cube lies in the positive w direction from (i.e. \"in front of\") it, places a 3-dimensional xyz hyperplane in front of q"
+        },
+        {
+          "src": "mpifr-freire-polychora",
+          "quote": "A perspective projection of the Tesseract in 3-D space, a 3-dimensional Schlegel diagram, represented with the Zometool. The more distant Cube appears smaller than the closer one."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "circadian-two-process",
+      "item": "Process S equations",
+      "expr": "wake: H(t) = μw + (H(toff) − μw)·exp(−(t − toff)/χw); sleep: H(t) = μs + (H(ton) − μs)·exp(−(t − ton)/χs); dH/dt = −H/χ + μ/χ",
+      "cite": [
+        {
+          "src": "skeldon-dijk-2025-two-process-math",
+          "quote": "Rate of dissipation is modelled as proportional to the instantaneous sleep pressure with rate constants 1/χs h−1 and 1/χw h−1 during sleep and wake respectively"
+        },
+        {
+          "src": "borbely-2022-two-process-beginnings",
+          "quote": "The time course of S is based on SWA exhibiting an exponential decline in baseline sleep as well as in recovery sleep after sleep deprivation. A saturating exponential function, not yet based on empirical data, represents the rise in sleep pressure during waking."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "circadian-two-process",
+      "item": "Daan–Beersma–Borbély standard parameters",
+      "expr": "χw = 18.2 h (rise), χs = 4.2 h (decline), H0+ = 0.67, H0− = 0.17, circadian amplitude a = 0.12, μ = 1 (non-dimensional; μs = 0)",
+      "cite": [
+        {
+          "src": "skeldon-dijk-2025-two-process-math",
+          "quote": "Parameter values: χs = 4.2 h, χw = 18.2 h, H0+= 0.67, H0−= 0.17, a = 0.12, μ = 1."
+        },
+        {
+          "src": "skeldon-dijk-2025-two-process-math",
+          "quote": "Typical values for the homeostatic rise and fall time constants in humans have been reported as 18.2 h and 4.2 h respectively"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "circadian-two-process",
+      "item": "Process C and thresholds",
+      "expr": "C is a (skewed) sine; S oscillates between upper (sleep-onset) and lower (wake) thresholds modulated by C",
+      "cite": [
+        {
+          "src": "borbely-2022-two-process-beginnings",
+          "quote": "Process C is represented by a sine function whose phase position is derived from vigilance rhythm data during prolonged sleep deprivation."
+        },
+        {
+          "src": "borbely-2022-two-process-beginnings",
+          "quote": "This threshold was incorporated in the new version of our model, where Process S as a “somnostat” oscillates between two thresholds."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "circadian-two-process",
+      "item": "Check values with zero circadian amplitude",
+      "expr": "Tsleep = 5.8 h, Twake = 16.8 h, natural period 22.6 h (~26% asleep)",
+      "cite": [
+        {
+          "src": "skeldon-dijk-2025-two-process-math",
+          "quote": "For the standard parameters, Tsleep = 5.8 h, Twake = 16.8 h, giving a natural period Tnat = 22.6 h in which approximately 26% is spent asleep."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "time-reproduction",
+      "item": "Vierordt's law / central tendency",
+      "expr": "short intervals over-reproduced, long intervals under-reproduced; reproduction regresses toward the mean of the stimulus set (Bayesian prior)",
+      "cite": [
+        {
+          "src": "bangert-2010-dissecting-clock",
+          "quote": "Though individuals tended to over-reproduce short durations and under-reproduce long durations, they were generally accurate. This pattern, known as Vierordt’s Law"
+        },
+        {
+          "src": "cicchini-2012-percussionists",
+          "quote": "The behavior of all three groups in both modalities is well explained by a Bayesian model that seeks to minimize reproduction errors by incorporating a central tendency prior"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "time-reproduction",
+      "item": "Regression index",
+      "expr": "ρ = 1 − slope of reproduced vs presented (0 veridical, 1 complete regression)",
+      "cite": [
+        {
+          "src": "cicchini-2012-percussionists",
+          "quote": "We define a regression index (ρ) as the difference in slope between the best linear fit and the equality line"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "time-reproduction",
+      "item": "Scalar property (Weber's law for time)",
+      "expr": "SD ∝ mean; CV = SD/mean constant",
+      "cite": [
+        {
+          "src": "lewis-miall-2009-precision-temporal",
+          "quote": "The principle that the standard deviation of estimates scales with the mean estimate, commonly known as the scalar property, is one of the most broadly accepted fundamentals of interval timing."
+        },
+        {
+          "src": "lewis-miall-2009-precision-temporal",
+          "quote": "This property is measured using the coefficient of variation (CV) calculated as the ratio between the standard deviation and the mean."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "reaction-time",
+      "item": "Hick's law (logarithmic set-size effect)",
+      "expr": "RT increases linearly with log₂(set size)",
+      "cite": [
+        {
+          "src": "mcdougle-collins-2021-rt-model",
+          "quote": "the set size effect, where increasing the number of choice options drives a logarithmic increase in RT (“Hick's Law\"; Hick, 1952; Rabbitt, 1968)"
+        },
+        {
+          "src": "mcdougle-collins-2021-rt-model",
+          "quote": "This can be quantified as a decrease in the slope of a linear function, where the x-variable is defined as log2(set size) and the y-variable is the average RT in each set size."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "clustering-illusion",
+      "item": "Clark–Evans ratio definition",
+      "expr": "R = r̄_obs / E_Poisson[r̄]; R > 1 regular, R < 1 clustered",
+      "cite": [
+        {
+          "src": "spatstat-clarkevans-doc",
+          "quote": "It is the ratio of the observed mean nearest neighbour distance in the pattern to that expected for a Poisson point process of the same intensity."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "clustering-illusion",
+      "item": "People judge random patterns as clustered",
+      "expr": "produced 'random' patterns too regular; truly random ones look more clustered",
+      "cite": [
+        {
+          "src": "huebner-2022-position-biases",
+          "quote": "Specifically, the produced patterns were too regular. Interestingly, such patterns are liked more than real random ones, which often look more clustered"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "muller-lyer",
+      "item": "Illusion-magnitude metric for adjustment task",
+      "expr": "effect % = |standard − comparison| / standard × 100",
+      "cite": [
+        {
+          "src": "msstate-epsych-muller-lyer",
+          "quote": "Second, divide this difference by the length of the standard line (i.e., | Standard - Comparison | / Standard). Third, multiply the result by 100 to convert from proportion to percent."
+        },
+        {
+          "src": "shaqiri-2018-sex-differences-vision",
+          "quote": "Illusion magnitudes were calculated as the mean difference between the adjustable target and the reference element. This difference was divided by the reference value and multiplied by 100."
+        },
+        {
+          "src": "msstate-epsych-muller-lyer-intro",
+          "quote": "This experiment will use the method of adjustment to determine how much the Müller-Lyer illusion may distort your perception of relative line lengths."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "sleep-hypnogram",
+      "item": "Cycle length and count",
+      "expr": "NREM–REM cycle repeats every 80–100 min; 4–6 cycles per night; first REM ≈ 90 min after sleep onset",
+      "cite": [
+        {
+          "src": "nhlbi-sleep-phases-stages",
+          "quote": "The cycle starts over every 80 to 100 minutes. Usually there are four to six cycles per night."
+        },
+        {
+          "src": "ninds-brain-basics-sleep",
+          "quote": "REM sleep first occurs about 90 minutes after falling asleep."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "sleep-hypnogram",
+      "item": "REM rises and N3 falls across the night",
+      "expr": "longer REM later; N3 concentrated in first half; N2 largest share",
+      "cite": [
+        {
+          "src": "ninds-brain-basics-sleep",
+          "quote": "You cycle through non-REM and REM sleep several times during a typical night, with increasingly longer, deeper REM periods occurring later in the sleep session."
+        },
+        {
+          "src": "ninds-brain-basics-sleep",
+          "quote": "It occurs in longer periods during the first half of the night."
+        },
+        {
+          "src": "ninds-brain-basics-sleep",
+          "quote": "You spend more of your repeated sleep cycles in stage 2 sleep than in other sleep stages."
+        },
+        {
+          "src": "nhlbi-sleep-phases-stages",
+          "quote": "You usually have more REM sleep later in the night"
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "cultural-transmission",
+      "item": "Boyd–Richerson conformist recursion",
+      "expr": "p′ = p + D·p(1 − p)(2p − 1); D = 0 unbiased, D > 0 conformist, D < 0 anticonformist",
+      "cite": [
+        {
+          "src": "denton-2020-conformity-anticonformity",
+          "quote": "where the parameter D is a conformity coefficient that represents the departure from unbiased transmission; D>0 entails a bias in favor of the variant that is more common in the sampled role models—this is conformity bias."
+        },
+        {
+          "src": "denton-2021-random-conformity",
+          "quote": "D<0 entails anticonformity, D=0 entails random copying, and −2<D<1."
+        }
+      ]
+    },
+    {
+      "kind": "model",
+      "sim": "cultural-transmission",
+      "item": "Unbiased (random) copying baseline",
+      "expr": "with random copying a variant at frequency xₜ is adopted with probability xₜ (p′ = p)",
+      "cite": [
+        {
+          "src": "denton-2020-conformity-anticonformity",
+          "quote": "a variant with a population frequency xt at generation t is not simply adopted with probability xt by members of generation t+1, as would be the case with random copying"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "relativistic-clocks: weak-field form rate ≈ 1 + Φ/c² not found on a readable page (Navipedia gives ½(v/c)² + ΔU/c² combined offset with MediaWiki math; Einstein Online spotlight URLs returned 404/500). Earth GM and radius already in src/core/constants (IAU 2015 nominal GM⊕ = 3.986004e14, R_eE = 6.3781e6 m), so not re-sourced.",
+    "relativistic-clocks: www.gps.gov/systems/gps/space returned 404; used archive.gps.gov copy (fetched 200).",
+    "spacetime-diagram: explicit sign convention for Δs² (c²Δt² − Δx²) not found on a readable page; SEP gives the classification geometrically (inside/on/outside light cone). Oregon State 'Spacetime Intervals' page had no formula text.",
+    "entropy-urn: Kac mean recurrence time 2^N (to all-in-one-urn state) only found in arXiv/Wikipedia; not cited. A sim can use Kac's lemma (mean return = 1/πᵢ with πᵢ = C(m,i)/2^m from Lancaster notes) but that inference is ours, not quoted. No dog–flea wording page read beyond SEP's brief 'Ehrenfest flea model' mention.",
+    "electron-double-slit: Englert 1996 D² + V² ≤ 1 / Greenberger–Yasin — APS page 403, other sources arXiv/PDF/Wikipedia only; unsourced.",
+    "electron-double-slit: explicit p = √(2meV) with e only as 'qV' and h/√(2mK) (York); relativistic correction at 50 kV not sourced.",
+    "decoherence-qubit: off-diagonal decay ρ01(t) = ρ01(0)·e^(−t/T2) not found on an acceptable readable page (candidates were arXiv, NII PDF, Wikipedia, vendor glossary).",
+    "hypercube-projection: explicit 4-D perspective formula (x,y,z)·d/(d−w) and rotation matrix not on an acceptable page; only qualitative descriptions (Berkeley, MPIfR).",
+    "time-reproduction: no numeric prior/likelihood parameters (Jazayeri & Shadlen 2010 full text not readable); Lewis & Miall report scalar-property violation (log decrease in CV) — note as caveat.",
+    "reaction-time: explicit RT = a + b·log₂(n+1) (or a + b·log₂ n) with fitted a, b not found on an acceptable readable page (Proctor & Schneider 2018 review not OA; Kaufman et al. on Springer blocked).",
+    "clustering-illusion: expected CSR mean nearest-neighbour distance 0.5/√ρ not printed on any readable page (Clark & Evans 1954 PDF, Dixon and UPenn notes are PDFs; spatstat doc gives only the ratio definition). Primary experiment showing random dot patterns judged clustered not read; only a PLOS ONE intro statement.",
+    "muller-lyer: no readable source gives a typical percent illusion size for the adjustment task (PMC5951855 gives values only in a figure; msstate 5% is a worked example; Wikipedia's 1.4–20.3% not citable).",
+    "sleep-hypnogram: adult stage percentages (N1 ~5%, N2 ~45–55%, N3, REM 20–25%) — NCBI Bookshelf (StatPearls NBK526132, NBK19956) returned reCAPTCHA = unread; no other acceptable page found.",
+    "cultural-transmission: Boyd & Richerson 1985 primary text not read; recursion cited via two PNAS papers that restate it."
+  ]
+}

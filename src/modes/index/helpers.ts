@@ -11,11 +11,12 @@ export type IndexTab = 'toc' | 'az' | 'glossary' | 'sims' | 'concept';
 
 export const LEVELS: Level[] = ['foundational', 'intermediate', 'advanced'];
 
-export const DISCIPLINES: Discipline[] = ['physics', 'astronomy', 'chemistry', 'biology', 'earth', 'atmosphere', 'mathematics', 'engineering'];
+export const DISCIPLINES: Discipline[] = ['physics', 'astronomy', 'chemistry', 'biology', 'earth', 'atmosphere', 'mathematics', 'engineering', 'psychology', 'philosophy', 'anthropology', 'history'];
 
 export const DISCIPLINE_LABEL: Record<Discipline, string> = {
   physics: 'Physics', astronomy: 'Astronomy', chemistry: 'Chemistry', biology: 'Biology',
   earth: 'Earth science', atmosphere: 'Atmosphere and weather', mathematics: 'Mathematics', engineering: 'Engineering',
+  psychology: 'Psychology and neuroscience', philosophy: 'Philosophy', anthropology: 'Anthropology and religious studies', history: 'History and chronology',
 };
 
 export const FIDELITY_LABEL: Record<Fidelity, string> = {

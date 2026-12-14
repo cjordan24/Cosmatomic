@@ -8,12 +8,19 @@ import { SPECS as ELECTRICITY_SPECS } from './electricity/specs';
 import { SPECS as ATMOSPHERE_SPECS } from './atmosphere/specs';
 import { SPECS as ADDITIONAL_SPECS } from './additional/specs';
 import { EXISTING_SIMS } from './existing';
+// Phase 31 environments
+import { SPECS as TIME_SPECS } from './time/specs';
+import { SPECS as DIMENSIONS_SPECS } from './dimensions/specs';
+import { SPECS as PERCEPTION_SPECS } from './perception/specs';
 
 export const SIMULATIONS: SimulationSpec[] = [
   ...BIOLOGY_SPECS,
   ...ELECTRICITY_SPECS,
   ...ATMOSPHERE_SPECS,
   ...ADDITIONAL_SPECS,
+  ...TIME_SPECS,
+  ...DIMENSIONS_SPECS,
+  ...PERCEPTION_SPECS,
   ...EXISTING_SIMS,
 ];
 

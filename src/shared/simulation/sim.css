@@ -45,6 +45,8 @@
 
 /* not-found / pointer page */
 .sim-message { position: absolute; inset: 0; overflow: auto; padding: 22px max(20px, 8vw) 60px; }
+/* a status line in the panel flow (Phase 31 perception views); the overlay above would cover the controls around it */
+.sim-message.inline { position: static; inset: auto; overflow: visible; padding: 8px 0; }
 .sim-message h1 { margin: 0 0 10px; font-weight: 300; font-size: 22px; letter-spacing: 0.04em; }
 
 @media (max-width: 900px) {

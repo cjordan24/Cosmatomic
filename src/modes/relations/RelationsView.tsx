@@ -19,9 +19,13 @@ import {
 import { Panel } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
+import { ENVIRONMENTS, type EnvironmentId } from '@/shared/environments';
 
-const MODE_COL: Record<EntityMode, string> = { atomic: '#7df9ff', cosmic: '#b18cff', spectral: '#f5c76b', biologic: '#5cf2a6', engineering: '#ff8a65', meteorology: '#82b1ff', index: '#f48fb1', planned: '#7d8597' };
-const MODE_LABEL: Record<EntityMode, string> = { atomic: 'Atomic', cosmic: 'Cosmic', spectral: 'Spectral', biologic: 'Biologic', engineering: 'Engineering', meteorology: 'Meteorology', index: 'Index & simulations', planned: 'Planned (no view yet)' };
+// Phase 31: the four environments take their colours and names from src/shared/environments.ts
+const ENV_COL = Object.fromEntries(ENVIRONMENTS.map((e) => [e.id, e.colour])) as Record<EnvironmentId, string>;
+const ENV_LABEL = Object.fromEntries(ENVIRONMENTS.map((e) => [e.id, e.title])) as Record<EnvironmentId, string>;
+const MODE_COL: Record<EntityMode, string> = { atomic: '#7df9ff', cosmic: '#b18cff', spectral: '#f5c76b', biologic: '#5cf2a6', engineering: '#ff8a65', meteorology: '#82b1ff', ...ENV_COL, index: '#f48fb1', planned: '#7d8597' };
+const MODE_LABEL: Record<EntityMode, string> = { atomic: 'Atomic', cosmic: 'Cosmic', spectral: 'Spectral', biologic: 'Biologic', engineering: 'Engineering', meteorology: 'Meteorology', ...ENV_LABEL, index: 'Index & simulations', planned: 'Planned (no view yet)' };
 const TYPE_COL: Record<RelationshipType, string> = {
   'participates-in': '#5cf2a6', produces: '#9be564', consumes: '#e5c364', emits: '#ffb36b', absorbs: '#ff7a90', 'has-spectrum': '#f5c76b',
   'has-property': '#7df9ff', 'observed-with': '#c38cff', 'located-in': '#8fb5ff', 'part-of': '#6fd6ff', drives: '#ff9fd2', explains: '#b18cff',

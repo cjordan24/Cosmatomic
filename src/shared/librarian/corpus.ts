@@ -5,6 +5,7 @@
  * its own except the four Index sections fixed by manifest D6.
  */
 import type { LibDoc } from './contract';
+import { ENVIRONMENTS } from '@/shared/environments';
 import { CONCEPTS, GLOSSARY, SIMULATIONS, TAXONOMY } from '@/shared/knowledge';
 import type { Concept, GlossaryTerm, SimulationSpec, TaxonomyNode } from '@/shared/knowledge/schema';
 import { conceptRoute, glossaryRoute, simulationRoute } from '@/shared/knowledge/schema';
@@ -70,6 +71,8 @@ function navViews(views: Map<string, LibDoc>) {
   for (const g of SPECTRAL_GROUPS) add(g.items, 'spectral', g.label);
   for (const g of METEOROLOGY_GROUPS) add(g.items, 'meteorology', g.label);
   add(METEOROLOGY_CHIPS, 'meteorology', 'Meteorology');
+  // Phase 31: the four environment hubs (their simulations come in through the simulation registry)
+  for (const e of ENVIRONMENTS) addView(views, e.title, `#/${e.id}`, e.id, [e.label.toLowerCase(), e.tagline]);
 }
 
 export function entityDoc(e: Entity): LibDoc | null {

@@ -1,0 +1,2651 @@
+{
+ "agent": "R6",
+ "sources": [
+  {
+   "id": "ninds-brain-basics-understanding-sleep",
+   "kind": "report",
+   "title": "Brain Basics: Understanding Sleep",
+   "authors": "National Institute of Neurological Disorders and Stroke",
+   "year": "n.d.",
+   "institution": "NINDS, National Institutes of Health",
+   "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+   "citation": "National Institute of Neurological Disorders and Stroke (n.d.). Brain Basics: Understanding Sleep. NINDS, National Institutes of Health. https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+   "usedFor": [
+    "NREM stages 1-3 and REM",
+    "first REM about 90 minutes after sleep onset",
+    "dreaming about two hours a night",
+    "sleep need by age"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nhlbi-how-sleep-works-stages",
+   "kind": "report",
+   "title": "How Sleep Works: Sleep Phases and Stages",
+   "authors": "National Heart, Lung, and Blood Institute",
+   "year": 2022,
+   "institution": "NHLBI, National Institutes of Health",
+   "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+   "citation": "National Heart, Lung, and Blood Institute (2022). How Sleep Works: Sleep Phases and Stages. NHLBI, National Institutes of Health. https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+   "usedFor": [
+    "cycle length 80-100 minutes",
+    "four to six cycles per night",
+    "slow-wave sleep changes with age"
+   ],
+   "caveats": "Page last updated March 24, 2022."
+  },
+  {
+   "id": "peyrache-seibt-2020-sleep-spindles",
+   "kind": "journal-article",
+   "title": "A mechanism for learning with sleep spindles",
+   "authors": "Peyrache A, Seibt J",
+   "year": 2020,
+   "institution": "Philosophical Transactions of the Royal Society B 375(1799):20190230 (PMC7209910)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7209910/",
+   "doi": "10.1098/rstb.2019.0230",
+   "citation": "Peyrache A, Seibt J (2020). A mechanism for learning with sleep spindles. Philosophical Transactions of the Royal Society B 375(1799):20190230 (PMC7209910). https://pmc.ncbi.nlm.nih.gov/articles/PMC7209910/",
+   "usedFor": [
+    "slow-wave and spindle frequency bands",
+    "spindles prevail in N2, slow waves in N3",
+    "thalamic generation of spindles",
+    "spindles and memory"
+   ],
+   "caveats": "Review with a mechanistic hypothesis; the memory role is partly based on correlational and animal work."
+  },
+  {
+   "id": "sep-neuroscience-of-consciousness",
+   "kind": "book",
+   "title": "The Neuroscience of Consciousness (Stanford Encyclopedia of Philosophy)",
+   "authors": "Wu W, Morales J",
+   "year": 2024,
+   "institution": "Stanford Encyclopedia of Philosophy, Metaphysics Research Lab, Stanford University",
+   "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/",
+   "citation": "Wu W, Morales J (2024). The Neuroscience of Consciousness (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy, Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/consciousness-neuroscience/",
+   "usedFor": [
+    "global neuronal workspace",
+    "recurrent processing theory",
+    "higher-order theory",
+    "integrated information theory",
+    "hard problem"
+   ],
+   "caveats": "First published 2018; substantive revision 3 April 2024."
+  },
+  {
+   "id": "sep-consciousness-entry",
+   "kind": "book",
+   "title": "Consciousness (Stanford Encyclopedia of Philosophy)",
+   "authors": "Stanford Encyclopedia of Philosophy",
+   "year": 2014,
+   "institution": "Stanford Encyclopedia of Philosophy, Metaphysics Research Lab, Stanford University",
+   "url": "https://plato.stanford.edu/entries/consciousness/",
+   "citation": "Stanford Encyclopedia of Philosophy (2014). Consciousness (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy, Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/consciousness/",
+   "usedFor": [
+    "lack of an agreed theory of consciousness"
+   ],
+   "caveats": "Substantive revision dated 2014."
+  },
+  {
+   "id": "cogitate-2025-adversarial-gnwt-iit",
+   "kind": "journal-article",
+   "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+   "authors": "Cogitate Consortium, Ferrante O, Gorska-Klimowska U, Henin S, et al.",
+   "year": 2025,
+   "institution": "Nature (open access)",
+   "url": "https://www.nature.com/articles/s41586-025-08888-1",
+   "citation": "Cogitate Consortium, Ferrante O, Gorska-Klimowska U, Henin S, et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. Nature (open access). https://www.nature.com/articles/s41586-025-08888-1",
+   "usedFor": [
+    "preregistered adversarial collaboration, n = 256",
+    "results challenge both IIT and GNWT"
+   ],
+   "caveats": "One paradigm (suprathreshold visual stimuli); some null results may reflect methodological limits, as the authors note."
+  },
+  {
+   "id": "pae-2025-empirical-theories-consciousness",
+   "kind": "journal-article",
+   "title": "Reflective analysis on empirical theories in consciousness",
+   "authors": "Pae H",
+   "year": 2025,
+   "institution": "Frontiers in Psychology 16:1571098 (PMC12507897)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507897/",
+   "doi": "10.3389/fpsyg.2025.1571098",
+   "citation": "Pae H (2025). Reflective analysis on empirical theories in consciousness. Frontiers in Psychology 16:1571098 (PMC12507897). https://pmc.ncbi.nlm.nih.gov/articles/PMC12507897/",
+   "usedFor": [
+    "predictive coding/processing account of consciousness"
+   ],
+   "caveats": "Conceptual/philosophical analysis, not an empirical test."
+  },
+  {
+   "id": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+   "kind": "journal-article",
+   "title": "The cognitive neuroscience of lucid dreaming",
+   "authors": "Baird B, Mota-Rolim SA, Dresler M",
+   "year": 2019,
+   "institution": "Neuroscience & Biobehavioral Reviews 100:305-323 (PMC6451677)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451677/",
+   "doi": "10.1016/j.neubiorev.2019.03.008",
+   "citation": "Baird B, Mota-Rolim SA, Dresler M (2019). The cognitive neuroscience of lucid dreaming. Neuroscience & Biobehavioral Reviews 100:305-323 (PMC6451677). https://pmc.ncbi.nlm.nih.gov/articles/PMC6451677/",
+   "usedFor": [
+    "lucid dream definition",
+    "eye-signal verification (LRLR)",
+    "NREM dream reports up to 70%",
+    "lucid dream frequency estimates"
+   ],
+   "caveats": "Review notes small samples, conflicting EEG findings, and a single-subject fMRI study."
+  },
+  {
+   "id": "sharpless-barber-2011-sleep-paralysis-prevalence",
+   "kind": "journal-article",
+   "title": "Lifetime Prevalence Rates of Sleep Paralysis: A Systematic Review",
+   "authors": "Sharpless BA, Barber JP",
+   "year": 2011,
+   "institution": "Sleep Medicine Reviews 15(5):311-315 (PMC3156892)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156892/",
+   "doi": "10.1016/j.smrv.2011.01.007",
+   "citation": "Sharpless BA, Barber JP (2011). Lifetime Prevalence Rates of Sleep Paralysis: A Systematic Review. Sleep Medicine Reviews 15(5):311-315 (PMC3156892). https://pmc.ncbi.nlm.nih.gov/articles/PMC3156892/",
+   "usedFor": [
+    "sleep paralysis definition",
+    "lifetime prevalence by sample type",
+    "REM-related explanation",
+    "cultural interpretations"
+   ],
+   "caveats": "Measures varied widely across studies; some subgroup samples were small."
+  },
+  {
+   "id": "deleede-smith-2013-avh-review",
+   "kind": "journal-article",
+   "title": "A comprehensive review of auditory verbal hallucinations: lifetime prevalence, correlates and mechanisms in healthy and clinical individuals",
+   "authors": "de Leede-Smith S, Barkus E",
+   "year": 2013,
+   "institution": "Frontiers in Human Neuroscience 7:367 (PMC3712258)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3712258/",
+   "doi": "10.3389/fnhum.2013.00367",
+   "citation": "de Leede-Smith S, Barkus E (2013). A comprehensive review of auditory verbal hallucinations: lifetime prevalence, correlates and mechanisms in healthy and clinical individuals. Frontiers in Human Neuroscience 7:367 (PMC3712258). https://pmc.ncbi.nlm.nih.gov/articles/PMC3712258/",
+   "usedFor": [
+    "AVH definition",
+    "AVH prevalence 5-28% in general population",
+    "hypnagogic/hypnopompic prevalence"
+   ],
+   "caveats": "Prevalence estimates depend heavily on how questions are asked."
+  },
+  {
+   "id": "johns-2014-avh-need-for-care",
+   "kind": "journal-article",
+   "title": "Auditory Verbal Hallucinations in Persons With and Without a Need for Care",
+   "authors": "Johns LC, Kompus K, Connell M, et al.",
+   "year": 2014,
+   "institution": "Schizophrenia Bulletin 40(Suppl 4):S255-S264 (PMC4141313)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4141313/",
+   "doi": "10.1093/schbul/sbu005",
+   "citation": "Johns LC, Kompus K, Connell M, et al. (2014). Auditory Verbal Hallucinations in Persons With and Without a Need for Care. Schizophrenia Bulletin 40(Suppl 4):S255-S264 (PMC4141313). https://pmc.ncbi.nlm.nih.gov/articles/PMC4141313/",
+   "usedFor": [
+    "continuum view of hallucinations"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "badcock-2017-hallucinations-older-adults",
+   "kind": "journal-article",
+   "title": "Hallucinations in Healthy Older Adults: An Overview of the Literature and Perspectives for Future Research",
+   "authors": "Badcock JC, Dehon H, Larøi F",
+   "year": 2017,
+   "institution": "Frontiers in Psychology 8:1134",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01134/full",
+   "doi": "10.3389/fpsyg.2017.01134",
+   "citation": "Badcock JC, Dehon H, Larøi F (2017). Hallucinations in Healthy Older Adults: An Overview of the Literature and Perspectives for Future Research. Frontiers in Psychology 8:1134. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01134/full",
+   "usedFor": [
+    "broad definition of hallucination",
+    "Charles Bonnet syndrome",
+    "factors linked to hallucinations in older adults"
+   ],
+   "caveats": "Narrative overview; few studies target non-clinical older adults."
+  },
+  {
+   "id": "kovoor-2024-nde-cardiac-arrest-scoping",
+   "kind": "journal-article",
+   "title": "Near-death experiences after cardiac arrest: a scoping review",
+   "authors": "Kovoor JG, et al.",
+   "year": 2024,
+   "institution": "Discover Mental Health 4(1):19 (PMC11133272)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11133272/",
+   "doi": "10.1007/s44192-024-00072-7",
+   "citation": "Kovoor JG, et al. (2024). Near-death experiences after cardiac arrest: a scoping review. Discover Mental Health 4(1):19 (PMC11133272). https://pmc.ncbi.nlm.nih.gov/articles/PMC11133272/",
+   "usedFor": [
+    "NDE incidence 6.3-39.3%",
+    "most commonly reported NDE features",
+    "proposed physiological correlates",
+    "disconnected consciousness"
+   ],
+   "caveats": "11 studies, samples of 28-344; content measures reflect questionnaire wording; associations underpowered."
+  },
+  {
+   "id": "pfeiffer-2014-vestibular-bodily-self",
+   "kind": "journal-article",
+   "title": "The vestibular system: a spatial reference for bodily self-consciousness",
+   "authors": "Pfeiffer C, Serino A, Blanke O",
+   "year": 2014,
+   "institution": "Frontiers in Integrative Neuroscience 8:31",
+   "url": "https://www.frontiersin.org/journals/integrative-neuroscience/articles/10.3389/fnint.2014.00031/full",
+   "doi": "10.3389/fnint.2014.00031",
+   "citation": "Pfeiffer C, Serino A, Blanke O (2014). The vestibular system: a spatial reference for bodily self-consciousness. Frontiers in Integrative Neuroscience 8:31. https://www.frontiersin.org/journals/integrative-neuroscience/articles/10.3389/fnint.2014.00031/full",
+   "usedFor": [
+    "out-of-body experience features",
+    "TPJ damage/stimulation linked to OBEs",
+    "body illusions in healthy people"
+   ],
+   "caveats": "Evidence for brain mechanisms comes largely from small numbers of neurological patients."
+  },
+  {
+   "id": "nccih-placebo-effect",
+   "kind": "report",
+   "title": "Placebo Effect",
+   "authors": "National Center for Complementary and Integrative Health",
+   "year": "n.d.",
+   "institution": "NCCIH, National Institutes of Health",
+   "url": "https://www.nccih.nih.gov/health/placebo-effect",
+   "citation": "National Center for Complementary and Integrative Health (n.d.). Placebo Effect. NCCIH, National Institutes of Health. https://www.nccih.nih.gov/health/placebo-effect",
+   "usedFor": [
+    "placebo definition",
+    "placebo-controlled trial definition",
+    "open-label placebo research"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "cochrane-hrobjartsson-gotzsche-placebo",
+   "kind": "journal-article",
+   "title": "Placebo interventions for all clinical conditions",
+   "authors": "Hróbjartsson A, Gøtzsche PC",
+   "year": 2022,
+   "institution": "Cochrane Database of Systematic Reviews 2022, Issue 4, CD003974 (abstract page, cochrane.org)",
+   "url": "https://www.cochrane.org/evidence/CD003974_placebo-interventions-all-clinical-conditions",
+   "doi": "10.1002/14651858.CD003974.pub3",
+   "citation": "Hróbjartsson A, Gøtzsche PC (2022). Placebo interventions for all clinical conditions. Cochrane Database of Systematic Reviews 2022, Issue 4, CD003974 (abstract page, cochrane.org). https://www.cochrane.org/evidence/CD003974_placebo-interventions-all-clinical-conditions",
+   "usedFor": [
+    "202 trials of placebo vs no treatment",
+    "effects mainly on patient-reported outcomes",
+    "pain effect variability"
+   ],
+   "caveats": "The page lists the 2022 issue, but the search dates shown run to March 2008; newer trials may not be included. Only 16 trials (8%) had low risk of bias."
+  },
+  {
+   "id": "colloca-2023-nocebo-effect",
+   "kind": "journal-article",
+   "title": "The Nocebo Effect",
+   "authors": "Colloca L",
+   "year": 2023,
+   "institution": "Annual Review of Pharmacology and Toxicology 64:171-190 (PMC10868531)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10868531/",
+   "doi": "10.1146/annurev-pharmtox-022723-112425",
+   "citation": "Colloca L (2023). The Nocebo Effect. Annual Review of Pharmacology and Toxicology 64:171-190 (PMC10868531). https://pmc.ncbi.nlm.nih.gov/articles/PMC10868531/",
+   "usedFor": [
+    "nocebo definition",
+    "Kennedy 1961 coined term",
+    "statin trial example"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "tu-2022-placebo-nocebo-review",
+   "kind": "journal-article",
+   "title": "Placebo and nocebo effects: from observation to harnessing and clinical application",
+   "authors": "Tu Y, Zhang L, Kong J",
+   "year": 2022,
+   "institution": "Translational Psychiatry 12:524 (PMC9789123)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9789123/",
+   "doi": "10.1038/s41398-022-02293-2",
+   "citation": "Tu Y, Zhang L, Kong J (2022). Placebo and nocebo effects: from observation to harnessing and clinical application. Translational Psychiatry 12:524 (PMC9789123). https://pmc.ncbi.nlm.nih.gov/articles/PMC9789123/",
+   "usedFor": [
+    "expectation and learning mechanisms",
+    "naloxone blocks placebo analgesia",
+    "most studies used healthy volunteers"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "berthet-2021-measuring-cognitive-biases",
+   "kind": "journal-article",
+   "title": "The Measurement of Individual Differences in Cognitive Biases: A Review and Improvement",
+   "authors": "Berthet V",
+   "year": 2021,
+   "institution": "Frontiers in Psychology 12:630177 (PMC7930832)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+   "doi": "10.3389/fpsyg.2021.630177",
+   "citation": "Berthet V (2021). The Measurement of Individual Differences in Cognitive Biases: A Review and Improvement. Frontiers in Psychology 12:630177 (PMC7930832). https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+   "usedFor": [
+    "confirmation bias definition (Nickerson 1998)",
+    "aspects of confirmation bias",
+    "lack of reliable measure"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "satya-murti-2015-bias-neurology",
+   "kind": "journal-article",
+   "title": "Recognizing and reducing cognitive bias in clinical and forensic neurology",
+   "authors": "Satya-Murti S, Lockhart J",
+   "year": 2015,
+   "institution": "Neurology: Clinical Practice 5(5):389-396 (PMC5762024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5762024/",
+   "doi": "10.1212/CPJ.0000000000000181",
+   "citation": "Satya-Murti S, Lockhart J (2015). Recognizing and reducing cognitive bias in clinical and forensic neurology. Neurology: Clinical Practice 5(5):389-396 (PMC5762024). https://pmc.ncbi.nlm.nih.gov/articles/PMC5762024/",
+   "usedFor": [
+    "confirmation bias in forensic fields"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "siebert-2023-belief-perseverance",
+   "kind": "journal-article",
+   "title": "Effective mitigation of the belief perseverance bias after the retraction of misinformation: Awareness training and counter-speech",
+   "authors": "Siebert J, Siebert JU",
+   "year": 2023,
+   "institution": "PLOS ONE 18(3):e0282202 (PMC9994702)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9994702/",
+   "doi": "10.1371/journal.pone.0282202",
+   "citation": "Siebert J, Siebert JU (2023). Effective mitigation of the belief perseverance bias after the retraction of misinformation: Awareness training and counter-speech. PLOS ONE 18(3):e0282202 (PMC9994702). https://pmc.ncbi.nlm.nih.gov/articles/PMC9994702/",
+   "usedFor": [
+    "belief perseverance definition",
+    "role of causal explanations",
+    "retraction paradigm"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "chan-2017-debunking-meta-analysis",
+   "kind": "journal-article",
+   "title": "Debunking: A Meta-Analysis of the Psychological Efficacy of Messages Countering Misinformation",
+   "authors": "Chan MS, Jones CR, Hall Jamieson K, Albarracín D",
+   "year": 2017,
+   "institution": "Psychological Science 28(11):1531-1546 (PMC5673564)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/",
+   "doi": "10.1177/0956797617714579",
+   "citation": "Chan MS, Jones CR, Hall Jamieson K, Albarracín D (2017). Debunking: A Meta-Analysis of the Psychological Efficacy of Messages Countering Misinformation. Psychological Science 28(11):1531-1546 (PMC5673564). https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/",
+   "usedFor": [
+    "persistence of misinformation after debunking (k = 52)"
+   ],
+   "caveats": "Laboratory studies; effect sizes are for the included experimental paradigms."
+  },
+  {
+   "id": "vaidis-bran-2019-dissonance-challenges",
+   "kind": "journal-article",
+   "title": "Respectable Challenges to Respectable Theory: Cognitive Dissonance Theory Requires Conceptualization Clarification and Operational Tools",
+   "authors": "Vaidis DC, Bran A",
+   "year": 2019,
+   "institution": "Frontiers in Psychology 10:1189",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.01189/full",
+   "doi": "10.3389/fpsyg.2019.01189",
+   "citation": "Vaidis DC, Bran A (2019). Respectable Challenges to Respectable Theory: Cognitive Dissonance Theory Requires Conceptualization Clarification and Operational Tools. Frontiers in Psychology 10:1189. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.01189/full",
+   "usedFor": [
+    "Festinger 1957 core claim",
+    "replication status as of 2019",
+    "confounds in classic paradigms"
+   ],
+   "caveats": "Written before the 2024 multilab replication (not read here)."
+  },
+  {
+   "id": "van-elk-2015-perceptual-biases-paranormal",
+   "kind": "journal-article",
+   "title": "Perceptual Biases in Relation to Paranormal and Conspiracy Beliefs",
+   "authors": "van Elk M",
+   "year": 2015,
+   "institution": "PLOS ONE 10(6):e0130422 (PMC4482736)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4482736/",
+   "doi": "10.1371/journal.pone.0130422",
+   "citation": "van Elk M (2015). Perceptual Biases in Relation to Paranormal and Conspiracy Beliefs. PLOS ONE 10(6):e0130422 (PMC4482736). https://pmc.ncbi.nlm.nih.gov/articles/PMC4482736/",
+   "usedFor": [
+    "HADD proposal",
+    "no agency-detection bias in categorisation task",
+    "HADD lacks clear empirical support"
+   ],
+   "caveats": "Experiment 1 had 55 participants recruited at paranormal fairs; exploratory, some effects marginal."
+  },
+  {
+   "id": "eddy-2026-magical-thinking-review",
+   "kind": "journal-article",
+   "title": "The many manifestations of magical thinking: a systematic review",
+   "authors": "Eddy CM",
+   "year": 2026,
+   "institution": "Frontiers in Psychiatry 17",
+   "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1759906/full",
+   "doi": "10.3389/fpsyt.2026.1759906",
+   "citation": "Eddy CM (2026). The many manifestations of magical thinking: a systematic review. Frontiers in Psychiatry 17. https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1759906/full",
+   "usedFor": [
+    "magical thinking definition",
+    "normal in childhood 2-7 years",
+    "thought-action fusion",
+    "decline with age"
+   ],
+   "caveats": "191 studies, few with children; little data from Africa or Asia."
+  },
+  {
+   "id": "magical-thinking-four-countries-2022",
+   "kind": "journal-article",
+   "title": "Does Magical Thinking Bind or Separate Us? A Re-analysis of Data from Germany, India, South Korea, and Turkey",
+   "authors": "Namdiero-Walsh A, Massoumi R, Szarata V, Watzlawik M",
+   "year": 2022,
+   "institution": "Human Arenas (PMC9483281)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9483281/",
+   "doi": "10.1007/s42087-022-00309-3",
+   "citation": "Namdiero-Walsh A, Massoumi R, Szarata V, Watzlawik M (2022). Does Magical Thinking Bind or Separate Us? A Re-analysis of Data from Germany, India, South Korea, and Turkey. Human Arenas (PMC9483281). https://pmc.ncbi.nlm.nih.gov/articles/PMC9483281/",
+   "usedFor": [
+    "everyday rituals in adults (baseball players)"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "franzen-mader-2023-asch-replication",
+   "kind": "journal-article",
+   "title": "The power of social influence: A replication and extension of the Asch experiment",
+   "authors": "Franzen A, Mader S",
+   "year": 2023,
+   "institution": "PLOS ONE 18(11)",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0294325",
+   "citation": "Franzen A, Mader S (2023). The power of social influence: A replication and extension of the Asch experiment. PLOS ONE 18(11). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0294325",
+   "usedFor": [
+    "Asch original 36.8% error rate",
+    "Bond & Smith meta-study 25%",
+    "2023 replication 33%; incentives 25%"
+   ],
+   "caveats": "Single-site student sample (University of Bern, N = 210)."
+  },
+  {
+   "id": "denton-2020-conformity-anticonformity",
+   "kind": "journal-article",
+   "title": "Cultural evolution of conformity and anticonformity",
+   "authors": "Denton KK, et al.",
+   "year": 2020,
+   "institution": "PNAS 117(24):13603-13614 (PMC7306811)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7306811/",
+   "doi": "10.1073/pnas.2004102117",
+   "citation": "Denton KK, et al. (2020). Cultural evolution of conformity and anticonformity. PNAS 117(24):13603-13614 (PMC7306811). https://pmc.ncbi.nlm.nih.gov/articles/PMC7306811/",
+   "usedFor": [
+    "cultural transmission definitions",
+    "frequency-dependent and conformist bias",
+    "conformity in animals"
+   ],
+   "caveats": "Theoretical modelling paper."
+  },
+  {
+   "id": "denton-2021-random-conformity",
+   "kind": "journal-article",
+   "title": "On randomly changing conformity bias in cultural transmission",
+   "authors": "Denton KK, Liberman U, Feldman MW",
+   "year": 2021,
+   "institution": "PNAS 118(34):e2107204118 (PMC8403876)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403876/",
+   "doi": "10.1073/pnas.2107204118",
+   "citation": "Denton KK, Liberman U, Feldman MW (2021). On randomly changing conformity bias in cultural transmission. PNAS 118(34):e2107204118 (PMC8403876). https://pmc.ncbi.nlm.nih.gov/articles/PMC8403876/",
+   "usedFor": [
+    "Boyd & Richerson conformity equation",
+    "other transmission biases"
+   ],
+   "caveats": "Theoretical modelling paper."
+  },
+  {
+   "id": "brown-kouri-hirst-2012-collective-memory",
+   "kind": "journal-article",
+   "title": "Memory's Malleability: Its Role in Shaping Collective Memory and Social Identity",
+   "authors": "Brown AD, Kouri N, Hirst W",
+   "year": 2012,
+   "institution": "Frontiers in Psychology 3:257",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00257/full",
+   "doi": "10.3389/fpsyg.2012.00257",
+   "citation": "Brown AD, Kouri N, Hirst W (2012). Memory's Malleability: Its Role in Shaping Collective Memory and Social Identity. Frontiers in Psychology 3:257. https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00257/full",
+   "usedFor": [
+    "collective memory definition",
+    "socially shared retrieval-induced forgetting"
+   ],
+   "caveats": ""
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "theories-of-consciousness",
+   "title": "Scientific theories of consciousness",
+   "aliases": [
+    "global workspace theory",
+    "integrated information theory",
+    "higher-order theory",
+    "recurrent processing theory",
+    "predictive processing"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "consciousness-states",
+    "consciousness"
+   ],
+   "summary": {
+    "text": "Rival theories propose which brain processes make a state conscious; a large preregistered test challenged both theories it compared.",
+    "cite": [
+     {
+      "src": "cogitate-2025-adversarial-gnwt-iit",
+      "quote": "These results align with some predictions of IIT and GNWT, while substantially challenging key tenets of both theories."
+     }
+    ]
+   },
+   "status": "supported-unresolved",
+   "foundational": [
+    {
+     "text": "There is still no agreed theory of what consciousness is, even though most researchers think a full account of the mind needs one.",
+     "cite": [
+      {
+       "src": "sep-consciousness-entry",
+       "quote": "Despite the lack of any agreed upon theory of consciousness, there is a widespread, if less than universal, consensus that an adequate account of mind requires a clear understanding of it"
+      }
+     ]
+    },
+    {
+     "text": "Philosopher David Chalmers called it the 'hard problem': we can study how the brain processes information, but it is unexplained why that processing feels like anything at all.",
+     "cite": [
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "David Chalmers presents the hard problem as follows:"
+      },
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "It is widely agreed that experience arises from a physical basis, but we have no good explanation of why and how it so arises."
+      }
+     ]
+    },
+    {
+     "text": "Global workspace theory, first proposed by Bernard Baars and developed in neural form by Stanislas Dehaene and colleagues, says content becomes conscious when it is broadcast across a brain-wide network so many systems can use it.",
+     "cite": [
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "Bernard Baars first proposed the global workspace theory as a cognitive/computational model (Baars 1988), but we will focus on the neural version of Stanislas Dehaene and colleagues"
+      },
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "This activity accounts for the idea of global broadcast in that workspace contents are accessible to further systems."
+      }
+     ]
+    },
+    {
+     "text": "Recurrent processing theory, associated with Victor Lamme, says that feedback loops inside sensory areas are enough for perceptual experience, without a brain-wide broadcast.",
+     "cite": [
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "Victor Lamme (2006, 2010) argues that recurrent processing is necessary and sufficient for consciousness."
+      },
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "For Recurrent Processing Theory, a type of recurrent processing in sensory areas is necessary and sufficient for perceptual consciousness, so entry into the Workspace is not necessary."
+      }
+     ]
+    },
+    {
+     "text": "Higher-order theories say a mental state is conscious only when the mind also represents itself as being in that state, and they usually link this to the prefrontal cortex.",
+     "cite": [
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "A long-standing approach to conscious states holds that one is in a conscious state if and only if one relevantly represents oneself as being in such a state."
+      },
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "higher-order theories merge with empirical work by tying high-order representations with brain activity, typically in the prefrontal cortex"
+      }
+     ]
+    },
+    {
+     "text": "Integrated information theory starts from features of experience and claims that consciousness is integrated information, a quantity it writes as Φ (phi).",
+     "cite": [
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "Information Integration Theory of Consciousness (IIT) draws on the notion of integrated information, symbolized by Φ, as a way to explain generic consciousness"
+      },
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "starts from phenomenology and makes use of thought experiments to claim that consciousness is integrated information"
+      }
+     ]
+    },
+    {
+     "text": "Predictive processing views treat the brain as a prediction machine and conscious experience as shaped by its best models of the causes of sensory input.",
+     "cite": [
+      {
+       "src": "pae-2025-empirical-theories-consciousness",
+       "quote": "PCT suggests that the brain operates as a hierarchical prediction machine, constantly generating and updating internal models to minimize the mismatch between sensory inputs and prior expectations"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "In a theory's own terms, the global workspace is not a fixed structure but a changing network of long-range neurons that become active together.",
+     "cite": [
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "The workspace then is not a rigid neural structure but a rapidly changing neural network, typically only a proper subset of all workspace neurons."
+      }
+     ]
+    },
+    {
+     "text": "In IIT, a system carries integrated information when the whole carries more information than the sum of its parts.",
+     "cite": [
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "The system carries integrated information if the effective informational content of the whole is greater than the sum of the informational content of the parts."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "supported-unresolved",
+     "text": "In an adversarial collaboration, supporters of IIT and of global neuronal workspace theory agreed and preregistered rival predictions before 256 people were tested with fMRI, MEG and intracranial EEG.",
+     "caveat": "One visual paradigm with clearly visible stimuli; results may not generalise to other kinds of experience.",
+     "cite": [
+      {
+       "src": "cogitate-2025-adversarial-gnwt-iit",
+       "quote": "The theory proponents and the consortium developed and preregistered the experimental design, divergent predictions, expected outcomes and interpretation thereof"
+      },
+      {
+       "src": "cogitate-2025-adversarial-gnwt-iit",
+       "quote": "Human participants (n = 256) viewed suprathreshold stimuli for variable durations while neural activity was measured with functional magnetic resonance imaging, magnetoencephalography and intracranial electroencephalography."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "The results challenged key claims of both theories: IIT's predicted sustained synchronisation in the back of the brain was missing, and the workspace theory's predicted 'ignition' when a stimulus disappeared was not found.",
+     "caveat": "The authors note some null results could reflect methodological limits, such as sparse electrode coverage.",
+     "cite": [
+      {
+       "src": "cogitate-2025-adversarial-gnwt-iit",
+       "quote": "For IIT, a lack of sustained synchronization within the posterior cortex contradicts the claim that network connectivity specifies consciousness."
+      },
+      {
+       "src": "cogitate-2025-adversarial-gnwt-iit",
+       "quote": "GNWT is challenged by the general lack of ignition at stimulus offset and limited representation of certain conscious dimensions in the prefrontal cortex."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "The same challenges may apply to other theories, such as some higher-order theories, that share the tested predictions about the prefrontal cortex.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "cogitate-2025-adversarial-gnwt-iit",
+       "quote": "the prediction of GNWT about PFC is shared by those higher-order theories of consciousness that hypothesize that PFC actually supplies the content of visual consciousness"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Neuroscience has already identified the brain mechanism that produces consciousness.",
+     "correction": "Several theories compete and none is agreed; a major preregistered test found problems for both theories it compared.",
+     "cite": [
+      {
+       "src": "sep-consciousness-entry",
+       "quote": "Despite the lack of any agreed upon theory of consciousness"
+      },
+      {
+       "src": "cogitate-2025-adversarial-gnwt-iit",
+       "quote": "These results align with some predictions of IIT and GNWT, while substantially challenging key tenets of both theories."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Bernard Baars proposed the global workspace theory as a cognitive model in 1988.",
+     "cite": [
+      {
+       "src": "sep-neuroscience-of-consciousness",
+       "quote": "Bernard Baars first proposed the global workspace theory as a cognitive/computational model (Baars 1988)"
+      }
+     ]
+    },
+    {
+     "text": "The Cogitate adversarial collaboration published its first head-to-head test of IIT and global neuronal workspace theory in Nature in April 2025.",
+     "cite": [
+      {
+       "src": "cogitate-2025-adversarial-gnwt-iit",
+       "quote": "Open access Published: 30 April 2025 Adversarial testing of global neuronal workspace"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Researchers say the field needs a quantitative framework for testing and building theories systematically.",
+     "cite": [
+      {
+       "src": "cogitate-2025-adversarial-gnwt-iit",
+       "quote": "highlight the need for a quantitative framework for systematic theory testing and building"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "action-potential",
+    "synaptic-transmission"
+   ],
+   "related": [
+    "sleep-stages",
+    "dreaming-rem-and-lucid-dreams",
+    "hallucinations-and-altered-states"
+   ],
+   "terms": [
+    "consciousness"
+   ],
+   "keywords": [
+    "consciousness",
+    "global workspace",
+    "integrated information",
+    "IIT",
+    "higher-order theory",
+    "recurrent processing",
+    "predictive processing",
+    "hard problem",
+    "adversarial collaboration"
+   ]
+  },
+  {
+   "slug": "sleep-stages",
+   "title": "Sleep stages and sleep cycles",
+   "aliases": [
+    "sleep architecture",
+    "NREM and REM sleep"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "consciousness-states",
+    "sleep-dreams"
+   ],
+   "summary": {
+    "text": "Sleep alternates between three non-REM stages and REM sleep in repeating cycles of roughly 80-100 minutes through the night.",
+    "cite": [
+     {
+      "src": "nhlbi-how-sleep-works-stages",
+      "quote": "When you sleep, you cycle through two phases of sleep: rapid eye movement (REM) and non-REM sleep. The cycle starts over every 80 to 100 minutes."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Sleep has two basic types, REM (rapid eye movement) sleep and non-REM sleep, and non-REM sleep is divided into three stages.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "There are two basic types of sleep: rapid eye movement (REM) sleep and non-REM sleep. Within non-REM sleep, scientists have identified three different stages."
+      }
+     ]
+    },
+    {
+     "text": "Stage 1 is the brief shift from waking into light sleep, usually lasting a few minutes, as brain waves start to slow.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Stage 1 non-REM sleep is the changeover from wakefulness to sleep."
+      },
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Your brain waves begin to slow from their daytime wakefulness patterns. This stage usually lasts several minutes."
+      }
+     ]
+    },
+    {
+     "text": "Stage 2 is light sleep with slower brain waves interrupted by short bursts of activity, and we spend more of the night in it than in any other stage.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Brain wave activity slows but is marked by brief bursts of electrical activity. You spend more of your repeated sleep cycles in stage 2 sleep than in other sleep stages."
+      }
+     ]
+    },
+    {
+     "text": "Stage 3 is deep, slow-wave sleep, which comes in longer stretches early in the night.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Stage 3 non-REM sleep is the period of deep sleep that you need to feel refreshed in the morning. It occurs in longer periods during the first half of the night."
+      },
+      {
+       "src": "nhlbi-how-sleep-works-stages",
+       "quote": "This stage is called deep sleep or slow-wave sleep, after a particular pattern that appears in measurements of brain activity."
+      }
+     ]
+    },
+    {
+     "text": "REM sleep first arrives about 90 minutes after falling asleep; brain activity looks close to waking, while the limb muscles are temporarily paralysed.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "REM sleep first occurs about 90 minutes after falling asleep."
+      },
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Mixed frequency brain wave activity becomes closer to that seen in wakefulness."
+      },
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Your arm and leg muscles become temporarily paralyzed, which prevents you from acting out your dreams."
+      }
+     ]
+    },
+    {
+     "text": "A full non-REM-to-REM cycle repeats every 80 to 100 minutes, usually four to six times a night, with REM periods getting longer later in the night.",
+     "cite": [
+      {
+       "src": "nhlbi-how-sleep-works-stages",
+       "quote": "The cycle starts over every 80 to 100 minutes. Usually there are four to six cycles per night."
+      },
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "You cycle through non-REM and REM sleep several times during a typical night, with increasingly longer, deeper REM periods occurring later in the sleep session."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Researchers split slow waves into slow oscillations below 1 Hz and delta waves of 1-4 Hz.",
+     "cite": [
+      {
+       "src": "peyrache-seibt-2020-sleep-spindles",
+       "quote": "SWs are typically divided into slow oscillations (SOs less than 1 Hz) and delta (1–4 Hz), sometimes grouped into slow wave activity (SWA: 0.5–4 Hz)."
+      }
+     ]
+    },
+    {
+     "text": "Sleep spindles occur throughout non-REM sleep but dominate stage 2, while slow-wave activity increases in stage 3.",
+     "cite": [
+      {
+       "src": "peyrache-seibt-2020-sleep-spindles",
+       "quote": "Although spindles are found across all NREM sleep stages, spindle activity prevails in stage 2 (light sleep) while SWA increases in stage 3 (deep sleep, also called slow-wave sleep, SWS)"
+      }
+     ]
+    },
+    {
+     "text": "In humans spindles come in fast (12-15 Hz) and slow (9-12 Hz) types, and they are generated by circuits in the thalamus.",
+     "cite": [
+      {
+       "src": "peyrache-seibt-2020-sleep-spindles",
+       "quote": "In humans, spindles are readily visible in the EEG and can be divided into fast (12–15 Hz) and slow (9–12 Hz) spindles based on distinct peaks in the NREM power spectra"
+      },
+      {
+       "src": "peyrache-seibt-2020-sleep-spindles",
+       "quote": "spindles are generated by the interplay between the inhibitory cells of the thalamic reticular nucleus (TRN) of the thalamus and thalamocortical neurons in the dorsal thalamus"
+      }
+     ]
+    },
+    {
+     "text": "Slow-wave sleep peaks in early childhood, falls sharply in the teenage years and keeps declining through adulthood.",
+     "cite": [
+      {
+       "src": "nhlbi-how-sleep-works-stages",
+       "quote": "The amount of slow-wave sleep peaks in early childhood and then drops sharply in the teenage years. Slow-wave sleep continues to decrease through adulthood"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Sleep stages are classified in sleep studies from recordings of brain waves, eye movements and muscle activity.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "nhlbi-how-sleep-works-stages",
+       "quote": "Sleep studies use sensors to record eye movements and brain activity, which are used to classify sleep phases and stages."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Spindles are linked to memory consolidation, but much of the evidence is correlational and the mechanism in the cortex is still unclear.",
+     "caveat": "Correlational studies dominate; causal manipulation studies are fewer.",
+     "cite": [
+      {
+       "src": "peyrache-seibt-2020-sleep-spindles",
+       "quote": "While correlative studies cannot unequivocally address this issue, it can be addressed via direct manipulations of these oscillations."
+      },
+      {
+       "src": "peyrache-seibt-2020-sleep-spindles",
+       "quote": "However, how neuronal plasticity is induced and regulated during spindles in vivo remains to be determined."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Memory consolidation most likely needs both non-REM and REM sleep, while the overall biological purpose of sleep is still unknown.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Memory consolidation most likely requires both non-REM and REM sleep."
+      },
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Everyone needs sleep, but its biological purpose remains a mystery."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "The brain switches off during sleep.",
+     "correction": "Brain and body stay very active in sleep, and REM brain activity looks close to waking activity.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "In fact, your brain and body stay remarkably active while you sleep."
+      },
+      {
+       "src": "nhlbi-how-sleep-works-stages",
+       "quote": "Brain activity measured during REM sleep is similar to your brain’s activity during waking hours."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Whether lack of sleep causes certain disorders, or the disorders cause poor sleep, is still an open research question.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Does the lack of sleep lead to certain disorders, or do certain diseases cause a lack of sleep?"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "action-potential"
+   ],
+   "related": [
+    "dreaming-rem-and-lucid-dreams",
+    "theories-of-consciousness",
+    "homeostasis"
+   ],
+   "terms": [
+    "nrem-sleep",
+    "rem-sleep",
+    "sleep-spindle",
+    "slow-wave-sleep"
+   ],
+   "keywords": [
+    "sleep stages",
+    "N1",
+    "N2",
+    "N3",
+    "REM",
+    "sleep cycle",
+    "90 minutes",
+    "EEG",
+    "spindles",
+    "delta waves",
+    "slow-wave sleep"
+   ]
+  },
+  {
+   "slug": "dreaming-rem-and-lucid-dreams",
+   "title": "Dreaming, lucid dreams and sleep paralysis",
+   "aliases": [
+    "REM dreams",
+    "lucid dreaming",
+    "sleep paralysis"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "consciousness-states",
+    "sleep-dreams"
+   ],
+   "summary": {
+    "text": "Dreams happen in all sleep stages but are most vivid in REM; lucid dreams have been verified in the lab with pre-agreed eye signals.",
+    "cite": [
+     {
+      "src": "ninds-brain-basics-understanding-sleep",
+      "quote": "Dreams can be experienced in all stages of sleep but usually are most vivid in REM sleep."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "People spend about two hours a night dreaming but forget most of it, and dreams are usually most vivid in REM sleep.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "You spend about two hours each night dreaming but may not remember most of your dreams."
+      },
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Dreams can be experienced in all stages of sleep but usually are most vivid in REM sleep."
+      }
+     ]
+    },
+    {
+     "text": "Dreaming was once tied only to REM sleep, but people woken from non-REM sleep report dreams or dream-like thoughts in up to 70% of awakenings.",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "participants report dreams or related forms of sleep mentation in up to 70% of awakenings from NREM sleep"
+      }
+     ]
+    },
+    {
+     "text": "Non-REM dreams tend to be less emotional, less visual and more like thinking.",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "NREM dreams tend to be less emotional and visually vivid, as well as more thought-like"
+      }
+     ]
+    },
+    {
+     "text": "A lucid dream is one in which the sleeper becomes aware that they are dreaming while still asleep.",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "Lucid dreaming refers to the phenomenon of becoming aware of the fact that one is dreaming during ongoing sleep."
+      }
+     ]
+    },
+    {
+     "text": "In the late 1970s and early 1980s, lucid dreamers proved they were lucid by moving their eyes in a pre-agreed pattern during REM sleep, which shows up on eye-movement recordings.",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "This began to change in the late 1970s and early 1980s, however, with the first validation of lucid dreaming as an objectively verifiable phenomenon occurring during rapid eye movement (REM) sleep."
+      },
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "lucid dreamers were asked to move their eyes in a distinct pre-agreed upon sequence (full-scale up-down or left-right movements) as soon as they became lucid"
+      }
+     ]
+    },
+    {
+     "text": "In sleep paralysis a person is awake but cannot move their body, though eye movements and breathing work, often with vivid hallucinations at sleep onset or waking.",
+     "cite": [
+      {
+       "src": "sharpless-barber-2011-sleep-paralysis-prevalence",
+       "quote": "Sleep paralysis (SP) is characterized by a discrete period of time during which voluntary muscle movement is inhibited, yet ocular and respiratory movements are intact and ones sensorium remains clear"
+      },
+      {
+       "src": "sharpless-barber-2011-sleep-paralysis-prevalence",
+       "quote": "Some of the more notable aspects of SP are the vivid hypnogogic (sleep onset) or hypnopompic (sleep offset) hallucinations that often accompany episodes."
+      }
+     ]
+    },
+    {
+     "text": "Sleep studies explain sleep paralysis as REM-sleep activity carrying over into the transition to or from waking.",
+     "cite": [
+      {
+       "src": "sharpless-barber-2011-sleep-paralysis-prevalence",
+       "quote": "Contemporary medical explanations for the genesis of SP are not so colorful, with sleep studies locating SP's genesis in a perseveration of REM activity into normal sleep transitions"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "The standard signal is left-right-left-right eye movements, which make a distinctive large trace on the electrooculogram during verified REM sleep.",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "the LRLR signal is readily discernable in the horizontal EOG, which exhibits a distinctive shape containing four consecutive full-scale eye movements that have larger amplitude compared to typical REMs"
+      }
+     ]
+    },
+    {
+     "text": "Many people never have a lucid dream (estimates of about 40-50%), about 20% have them monthly, and a few report them several times a week.",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "ranging, by current estimates, from never (approximately 40-50%) to monthly (approximately 20%) to a small percentage of people that report lucid dreams several times per week"
+      }
+     ]
+    },
+    {
+     "text": "During REM sleep the thalamus is active and sends the cortex images and sounds that fill dreams.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "But during REM sleep, the thalamus is active, sending the cortex images, sounds, and other sensations that fill our dreams."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Lucid dreams are mostly a REM-sleep phenomenon.",
+     "caveat": "Verified by eye signals in laboratory polysomnography, mostly in small samples of skilled lucid dreamers.",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "Research suggests that lucid dreams, on the other hand, are predominantly a REM sleep phenomenon"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "A few eye-signalled lucid dreams have been reported in light non-REM sleep, but more objective evidence is needed and none has been recorded in deep N3 sleep.",
+     "caveat": "Case reports; stage scoring uncertain in several cases.",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "However, additional studies providing objective evidence of NREM lucid dreams confirmed by eye-signaling, particularly in N2 sleep, are needed."
+      },
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "Currently there are no reports of lucid dreams recorded during NREM stage 3"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "The only fMRI study of lucid REM sleep is a single-subject case study, so its brain-activation findings are tentative.",
+     "caveat": "n = 1.",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "At the current time, there is only one fMRI study of lucid REM sleep, and it is a case study"
+      }
+     ]
+    },
+    {
+     "status": "speculative",
+     "text": "Claims by some meditation practitioners of keeping lucid awareness through the whole night, including dreamless sleep, have not been confirmed with physiological measures.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+       "quote": "these claims have not been corroborated with physiological measures"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "A systematic review of 36,533 people found that 7.6% of the general population, 28.3% of students and 31.9% of psychiatric patients had at least one episode of sleep paralysis.",
+     "caveat": "Measures varied widely, and some cases may have occurred alongside narcolepsy or other conditions.",
+     "cite": [
+      {
+       "src": "sharpless-barber-2011-sleep-paralysis-prevalence",
+       "quote": "Aggregating across studies (total N = 36533), 7.6% of the general population, 28.3% of students, and 31.9% of psychiatric patients experienced at least one episode of sleep paralysis."
+      }
+     ]
+    },
+    {
+     "status": "cultural-record",
+     "text": "Frightening sleep-paralysis experiences have been interpreted in many cultures through explanations ranging from witchcraft and evil spirits to aliens.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sharpless-barber-2011-sleep-paralysis-prevalence",
+       "quote": "These potentially frightening experiences have been interpreted in a number of culturally-specific contexts, with variegated spiritual and supernatural explanations ranging from witchcraft and malevolent spirits to extra-terrestrials"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Dreams only happen during REM sleep.",
+     "correction": "Dreams can occur in every sleep stage; REM dreams are just usually more vivid.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Most of your dreaming occurs during REM sleep, although some can also occur in non-REM sleep."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "The exact purpose of dreaming is not known; one idea is that it helps process emotions.",
+     "cite": [
+      {
+       "src": "ninds-brain-basics-understanding-sleep",
+       "quote": "Its exact purpose isn’t known, but dreaming may help you process your emotions."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "sleep-stages"
+   ],
+   "related": [
+    "hallucinations-and-altered-states",
+    "theories-of-consciousness"
+   ],
+   "terms": [
+    "lucid-dream",
+    "sleep-paralysis",
+    "rem-sleep"
+   ],
+   "keywords": [
+    "dreams",
+    "REM",
+    "NREM dreams",
+    "lucid dreaming",
+    "eye signal",
+    "LRLR",
+    "sleep paralysis",
+    "atonia"
+   ]
+  },
+  {
+   "slug": "hallucinations-and-altered-states",
+   "title": "Hallucinations, near-death and out-of-body experiences",
+   "aliases": [
+    "hallucinations",
+    "hypnagogic imagery",
+    "near-death experience",
+    "out-of-body experience"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "consciousness-states",
+    "altered-states"
+   ],
+   "summary": {
+    "text": "Hallucinations occur in illness and in healthy people; near-death and out-of-body reports are studied as experiences, with brain explanations under study.",
+    "cite": [
+     {
+      "src": "deleede-smith-2013-avh-review",
+      "quote": "Epidemiological studies have estimated the prevalence of AVH to be between 5 and 28% in the general population"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "At the broadest level a hallucination is perceiving something that is not there, though no single definition is agreed.",
+     "cite": [
+      {
+       "src": "badcock-2017-hallucinations-older-adults",
+       "quote": "At the broadest level, hallucinations are characterized as the abnormal perception of something not present"
+      },
+      {
+       "src": "badcock-2017-hallucinations-older-adults",
+       "quote": "Hallucinations are hard to pin down, with a standard definition remaining elusive"
+      }
+     ]
+    },
+    {
+     "text": "Hearing voices is most common in psychotic disorders such as schizophrenia, but also happens in bipolar disorder, intoxication and dementia.",
+     "cite": [
+      {
+       "src": "deleede-smith-2013-avh-review",
+       "quote": "AVH are at their most prevalent in diagnosed psychotic disorders such as schizophrenia and schizoaffective disorder (Sartorius et al., 1986) but also occur in other disorders including bipolar disorder, substance intoxication and organic dementias."
+      }
+     ]
+    },
+    {
+     "text": "Surveys estimate that between 5% and 28% of the general population have heard voices.",
+     "cite": [
+      {
+       "src": "deleede-smith-2013-avh-review",
+       "quote": "Epidemiological studies have estimated the prevalence of AVH to be between 5 and 28% in the general population"
+      }
+     ]
+    },
+    {
+     "text": "Many healthy people hallucinate while falling asleep (hypnagogic) or waking up (hypnopompic); one review found rates of 25% and 18%.",
+     "cite": [
+      {
+       "src": "deleede-smith-2013-avh-review",
+       "quote": "One of the most common instances in which healthy individuals experience AVH is during the reduced level of consciousness associated with falling asleep (hypnagogic) and waking up (hypnopompic)"
+      },
+      {
+       "src": "deleede-smith-2013-avh-review",
+       "quote": "Ohayon (2000) found that 25% of people from the general population reported having a hypnagogic experience, whilst 18% reported a hypnopompic experience."
+      }
+     ]
+    },
+    {
+     "text": "In Charles Bonnet syndrome, people without mental illness see formed visual hallucinations while knowing they are not real.",
+     "cite": [
+      {
+       "src": "badcock-2017-hallucinations-older-adults",
+       "quote": "Typically involves the experience of formed visual hallucinations, with insight that the experience is not real"
+      }
+     ]
+    },
+    {
+     "text": "Among people who report a near-death experience, the most common features in the largest study were peace, light and a sense of being outside the body.",
+     "cite": [
+      {
+       "src": "kovoor-2024-nde-cardiac-arrest-scoping",
+       "quote": "In the largest of these studies, the most commonly endorsed experience were a feeling of peace (85%), seeing/feeling surrounded by light (70%), and a sense of being outside of the physical body (70%)"
+      }
+     ]
+    },
+    {
+     "text": "In an out-of-body experience people feel located outside and above their physical body, looking back down at it.",
+     "cite": [
+      {
+       "src": "pfeiffer-2014-vestibular-bodily-self",
+       "quote": "During an out-of-body experience patients typically identify with an illusory body in external space (disembodied self-identification), feel to be elevated above their physical body"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "A dimensional view places voice-hearing on a continuum with ordinary experience rather than as all-or-nothing.",
+     "cite": [
+      {
+       "src": "johns-2014-avh-need-for-care",
+       "quote": "A dimensional view posits that (1) AVH and other psychotic experiences lie on a continuum with normal experience"
+      }
+     ]
+    },
+    {
+     "text": "In older adults, hallucinations are linked to declining senses or cognition, poor sleep, and stressors like loneliness and bereavement.",
+     "cite": [
+      {
+       "src": "badcock-2017-hallucinations-older-adults",
+       "quote": "Current evidence points to a range of factors associated with hallucinations in older adults including decline in sensory or cognitive functioning, poor sleep, and psychosocial stressors"
+      }
+     ]
+    },
+    {
+     "text": "Researchers have proposed treating near-death experiences as 'disconnected consciousness': reduced wakefulness and awareness of the surroundings, with awareness of self kept.",
+     "cite": [
+      {
+       "src": "kovoor-2024-nde-cardiac-arrest-scoping",
+       "quote": "Near-death experiences have been postulated to represent a type of disconnected consciousness, which is a state of reduced wakefulness, reduced awareness of the environment, and preserved awareness of the self"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "reported-experience",
+     "text": "In prospective studies of cardiac-arrest survivors, between 6.3% and 39.3% reported a near-death experience.",
+     "caveat": "11 studies; incidence depends on definitions and questionnaires used.",
+     "cite": [
+      {
+       "src": "kovoor-2024-nde-cardiac-arrest-scoping",
+       "quote": "Incidence of near-death experiences in the included studies varied from 6.3% to 39.3%; with variation between in-hospital (6.3–39.3%) versus out-of-hospital (18.9–21.2%) cardiac arrest."
+      }
+     ]
+    },
+    {
+     "status": "reported-experience",
+     "text": "The recorded content of near-death experiences tends to echo the wording of the questionnaires used, not the participants' own words.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "kovoor-2024-nde-cardiac-arrest-scoping",
+       "quote": "Reported content of near-death experiences tended to reflect the language of the questionnaires used, rather than the true language used by individual study participants."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Bursts of gamma brain activity and connectivity have been recorded in the first minutes after cardiac arrest and are proposed as a possible physical correlate of near-death recollections.",
+     "caveat": "Small samples, including a study of four dying patients; correlation, not shown to cause the experiences.",
+     "cite": [
+      {
+       "src": "kovoor-2024-nde-cardiac-arrest-scoping",
+       "quote": "Increased gamma oscillations and functional connectivity have been observed in electroencephalograms in the first five minutes after cardiac arrest"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Experiences similar to near-death experiences have been linked to ketamine, DMT, meditation, REM-sleep intrusion and fainting.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "kovoor-2024-nde-cardiac-arrest-scoping",
+       "quote": "In addition to ketamine [26], N,N-Dimethyltryptamine (DMT) [28], meditation [29, 30], REM sleep intrusion [31], and syncope[32], are among variables that have been linked with the induction of experiences similar to those within near-death experiences"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Out-of-body experiences in some neurological patients followed damage to, dysfunction of, or electrical stimulation at the temporoparietal junction, a region that receives balance (vestibular) signals.",
+     "caveat": "Based on small numbers of patients.",
+     "cite": [
+      {
+       "src": "pfeiffer-2014-vestibular-bodily-self",
+       "quote": "Out-of-body experience in some neurological patients were caused by damage (Ionta et al., 2011), dysfunction (Blanke et al., 2004), or electrical stimulation (Blanke et al., 2002) at the TPJ"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Similar shifts in the felt location of the self can be produced in healthy people with body illusions.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "pfeiffer-2014-vestibular-bodily-self",
+       "quote": "Similar changes in bodily self-consciousness can be studied in healthy humans using different body illusions, such as the body-swap illusion"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Only people with serious mental illness hallucinate.",
+     "correction": "Hallucinations also occur in healthy people, especially when falling asleep or waking.",
+     "cite": [
+      {
+       "src": "deleede-smith-2013-avh-review",
+       "quote": "One of the most common instances in which healthy individuals experience AVH is during the reduced level of consciousness associated with falling asleep (hypnagogic) and waking up (hypnopompic)"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "The frequency, causes and consequences of near-death experiences remain incompletely understood.",
+     "cite": [
+      {
+       "src": "kovoor-2024-nde-cardiac-arrest-scoping",
+       "quote": "Despite decades of research and scientific discourse on the subject, the frequency, causes, and consequences of near-death experiences remain incompletely understood"
+      }
+     ]
+    },
+    {
+     "text": "Researchers have not yet directly stimulated the balance organs during an out-of-body experience, so the role of vestibular signals is not fully tested.",
+     "cite": [
+      {
+       "src": "pfeiffer-2014-vestibular-bodily-self",
+       "quote": "the vestibular peripheral system was never been directly stimulated during an out-of-body experience and a full-body illusion"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "sleep-stages"
+   ],
+   "related": [
+    "dreaming-rem-and-lucid-dreams",
+    "theories-of-consciousness",
+    "placebo-and-nocebo-effects"
+   ],
+   "terms": [
+    "hallucination",
+    "hypnagogic",
+    "near-death-experience"
+   ],
+   "keywords": [
+    "hallucination",
+    "voices",
+    "hypnagogic",
+    "hypnopompic",
+    "Charles Bonnet",
+    "near-death experience",
+    "out-of-body experience",
+    "temporoparietal junction"
+   ]
+  },
+  {
+   "slug": "placebo-and-nocebo-effects",
+   "title": "Placebo and nocebo effects",
+   "aliases": [
+    "placebo response",
+    "nocebo response"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "social-cultural",
+    "expectation-placebo"
+   ],
+   "summary": {
+    "text": "Expecting help can bring modest benefits, mainly in self-reported outcomes like pain; expecting harm can bring side effects (nocebo).",
+    "cite": [
+     {
+      "src": "cochrane-hrobjartsson-gotzsche-placebo",
+      "quote": "In general, placebo treatments produced no major health benefits, although on average they had a modest effect on outcomes reported by patients, such as pain."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "The placebo effect is a health benefit that comes from expecting a treatment to help.",
+     "cite": [
+      {
+       "src": "nccih-placebo-effect",
+       "quote": "The placebo effect is a beneficial health outcome resulting from a person’s anticipation that an intervention will help."
+      }
+     ]
+    },
+    {
+     "text": "In placebo-controlled trials volunteers are randomly given either the real treatment or a look-alike inactive placebo, so results can be compared.",
+     "cite": [
+      {
+       "src": "nccih-placebo-effect",
+       "quote": "volunteers are randomly assigned to a test group receiving the experimental intervention or a control group receiving a placebo (an inactive substance that looks like the drug or treatment being tested)"
+      }
+     ]
+    },
+    {
+     "text": "A Cochrane review compared placebo with no treatment in 202 trials covering 60 health problems.",
+     "cite": [
+      {
+       "src": "cochrane-hrobjartsson-gotzsche-placebo",
+       "quote": "We studied the effect of placebo treatments by reviewing 202 trials comparing placebo treatment with no treatment covering 60 healthcare problems."
+      }
+     ]
+    },
+    {
+     "text": "Nocebo responses are side effects reported by people given placebos, often matching those of the real drug.",
+     "cite": [
+      {
+       "src": "colloca-2023-nocebo-effect",
+       "quote": "Nocebo responses are adverse responses to placebo interventions in placebo-controlled trials."
+      },
+      {
+       "src": "colloca-2023-nocebo-effect",
+       "quote": "Patients receiving placebos in randomized clinical trials often report side effects that mirror those reported by patients receiving active medical treatment."
+      }
+     ]
+    },
+    {
+     "text": "Negative expectations behind nocebo effects can come from warnings, past experience, watching others and how clinicians communicate.",
+     "cite": [
+      {
+       "src": "colloca-2023-nocebo-effect",
+       "quote": "These negative effects can occur because of negative expectancies due to verbal suggestions, prior learning-based experiences, social observation"
+      }
+     ]
+    },
+    {
+     "text": "Expectation and learning, including conditioning, are the two most studied mechanisms of placebo and nocebo effects.",
+     "cite": [
+      {
+       "src": "tu-2022-placebo-nocebo-review",
+       "quote": "Expectations and learning are two frequently studied behavioral mechanisms associated with placebo and nocebo effects"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Placebo pain relief can be blocked by naloxone, pointing to the body's own opioid system.",
+     "cite": [
+      {
+       "src": "tu-2022-placebo-nocebo-review",
+       "quote": "Earlier studies have shown that placebo analgesia can be blocked by naloxone, indicating that the endogenous opioid and descending pain modulatory system (DPMS) play a crucial role in placebo analgesia"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Across continuous outcomes, placebo had a small effect on patient-reported outcomes (SMD -0.26) and a smaller one on observer-reported outcomes (SMD -0.13).",
+     "caveat": "Only 16 trials (8%) had low risk of bias; small trials showed larger effects, so pooling is questionable.",
+     "cite": [
+      {
+       "src": "cochrane-hrobjartsson-gotzsche-placebo",
+       "quote": "The SMD for patient-reported outcomes was -0.26 (95% CI -0.32 to -0.19), and for observer-reported outcomes, SMD -0.13 (95% CI -0.24 to -0.02)."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Placebo can influence patient-reported pain and nausea, but these effects are hard to separate from biased reporting, and pain effects ranged from negligible to clinically important.",
+     "caveat": "Effect size varied widely even among well-conducted trials.",
+     "cite": [
+      {
+       "src": "cochrane-hrobjartsson-gotzsche-placebo",
+       "quote": "in certain settings placebo interventions can influence patient-reported outcomes, especially pain and nausea, though it is difficult to distinguish patient-reported effects of placebo from biased reporting"
+      },
+      {
+       "src": "cochrane-hrobjartsson-gotzsche-placebo",
+       "quote": "The effect on pain varied, even among trials with low risk of bias, from negligible to clinically important."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Bigger placebo effects were seen with physical placebos such as sham acupuncture, outcomes involving the patient, and small trials.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "cochrane-hrobjartsson-gotzsche-placebo",
+       "quote": "Meta-regression analyses showed that larger effects of placebo interventions were associated with physical placebo interventions (e.g. sham acupuncture), patient-involved outcomes"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "In a large statin trial, extra muscle side effects appeared only when patients and doctors knew the drug was being given, consistent with a nocebo effect.",
+     "caveat": "Comes from the non-randomised, non-blinded extension phase of the trial.",
+     "cite": [
+      {
+       "src": "colloca-2023-nocebo-effect",
+       "quote": "the authors proposed that the excess rate of muscle-related side effects (a well-known side effect of statins) occurred only when patients and their physicians knew that atorvastatin was being administered"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "NIH-supported research has suggested placebos may help even when patients know they are taking one.",
+     "caveat": "Single-study level evidence as summarised by NCCIH.",
+     "cite": [
+      {
+       "src": "nccih-placebo-effect",
+       "quote": "a third suggested that placebos may be helpful even if patients know they’re receiving placebos"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Most pharmacological studies of placebo and nocebo effects used healthy volunteers, so their clinical relevance is still open.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "tu-2022-placebo-nocebo-review",
+       "quote": "One is that most of them recruited healthy participants, not patients"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Placebos produce large improvements in most medical conditions.",
+     "correction": "The Cochrane review did not find important clinical effects in general; effects are mostly modest and on self-reported symptoms.",
+     "cite": [
+      {
+       "src": "cochrane-hrobjartsson-gotzsche-placebo",
+       "quote": "We did not find that placebo interventions have important clinical effects in general."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "The word nocebo was introduced by Kennedy in 1961 as the negative counterpart of the placebo reaction.",
+     "cite": [
+      {
+       "src": "colloca-2023-nocebo-effect",
+       "quote": "The term nocebo was introduced by Kennedy (1) in 1961 to specifically denote the nocebo reaction as the negative counterpart of the positive placebo reaction"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "confirmation-bias-and-belief-formation",
+    "hallucinations-and-altered-states"
+   ],
+   "terms": [
+    "placebo",
+    "nocebo"
+   ],
+   "keywords": [
+    "placebo",
+    "nocebo",
+    "expectation",
+    "Cochrane",
+    "sham",
+    "conditioning",
+    "side effects",
+    "pain"
+   ]
+  },
+  {
+   "slug": "confirmation-bias-and-belief-formation",
+   "title": "Confirmation bias, belief perseverance and cognitive dissonance",
+   "aliases": [
+    "confirmation bias",
+    "belief perseverance",
+    "cognitive dissonance",
+    "myside bias"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "cognition",
+    "reasoning-biases"
+   ],
+   "summary": {
+    "text": "People tend to seek and favour evidence for what they already believe, and beliefs can outlast the evidence that created them.",
+    "cite": [
+     {
+      "src": "berthet-2021-measuring-cognitive-biases",
+      "quote": "Confirmation bias is the tendency to search for, to interpret, to favor, and to recall information that confirms or supports one's prior personal beliefs"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Confirmation bias is the tendency to search for, interpret, favour and remember information that supports what we already believe.",
+     "cite": [
+      {
+       "src": "berthet-2021-measuring-cognitive-biases",
+       "quote": "Confirmation bias is the tendency to search for, to interpret, to favor, and to recall information that confirms or supports one's prior personal beliefs"
+      }
+     ]
+    },
+    {
+     "text": "It includes seeking evidence that fits an earlier decision and giving confirming evidence more weight than disconfirming evidence.",
+     "cite": [
+      {
+       "src": "berthet-2021-measuring-cognitive-biases",
+       "quote": "seeking evidence consistent with a previously-made decision or with a previously formulated hypothesis; assigning greater weight to evidence that is consistent with a prior hypothesis or belief than to disconfirming evidence"
+      }
+     ]
+    },
+    {
+     "text": "A classic test gives people a hypothesis about someone's personality and sees whether they choose interview questions that can only confirm it.",
+     "cite": [
+      {
+       "src": "berthet-2021-measuring-cognitive-biases",
+       "quote": "participants are provided with a hypothesis regarding an interviewee's personality (e.g., the candidate is extroverted) and then select which questions to ask to the interviewee to evaluate the hypothesis"
+      }
+     ]
+    },
+    {
+     "text": "The bias appears in expert work too, including fingerprint analysis and DNA assessment.",
+     "cite": [
+      {
+       "src": "satya-murti-2015-bias-neurology",
+       "quote": "Confirmation bias has been found to operate in such diverse fields as fingerprint analysis, forensic anthropology, and assessment of DNA admixtures."
+      }
+     ]
+    },
+    {
+     "text": "Belief perseverance is clinging to a belief even after its basis has been contradicted or withdrawn.",
+     "cite": [
+      {
+       "src": "siebert-2023-belief-perseverance",
+       "quote": "the tendency to cling to one’s initial belief even after receiving new information that contradicts or disconfirms the basis of that belief"
+      }
+     ]
+    },
+    {
+     "text": "One reason is that people build causal explanations for a claim, and these explanations stay in memory after the claim is retracted.",
+     "cite": [
+      {
+       "src": "siebert-2023-belief-perseverance",
+       "quote": "These causal explanations become accessible in memory and independent of the original claim or the observed event on which they were based."
+      }
+     ]
+    },
+    {
+     "text": "Festinger's 1957 theory of cognitive dissonance says inconsistent thoughts create discomfort that pushes people to change one of them.",
+     "cite": [
+      {
+       "src": "vaidis-bran-2019-dissonance-challenges",
+       "quote": "Festinger (1957) states that non-fitting relations among cognitions generate a state of discomfort, now generally considered as involving negative arousal, that motivates people to cope with this situation, typically by adjusting one cognition to the other."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "A meta-analysis of 52 studies (6,878 people) found that misinformation persisted strongly even after it was debunked.",
+     "caveat": "Laboratory paradigms; large effect sizes may not transfer directly to everyday settings.",
+     "cite": [
+      {
+       "src": "chan-2017-debunking-meta-analysis",
+       "quote": "This meta-analysis (k = 52, N = 6,878) revealed large effects for presenting misinformation (ds = 2.41–3.08), debunking (ds = 1.14–1.33), and the persistence of misinformation in the face of debunking (ds = 0.75–1.06)."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Misinformation persisted more when people had generated their own reasons supporting it.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "chan-2017-debunking-meta-analysis",
+       "quote": "Persistence was stronger and the debunking effect was weaker when audiences generated reasons in support of the initial misinformation."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Confirmation bias is widely discussed, but a 2021 review found no study offering a reliable objective measure of individual differences in it.",
+     "caveat": "Measurement problem, not evidence against the bias.",
+     "cite": [
+      {
+       "src": "berthet-2021-measuring-cognitive-biases",
+       "quote": "our review revealed that no study has reported a reliable—objective—measure of this bias"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "As of 2019, large replication projects had not yet targeted dissonance theory, and reviewers argued its classic experiments mix up key variables.",
+     "caveat": "A 2024 multilab replication of the induced-compliance paradigm exists but its page could not be read for this record.",
+     "cite": [
+      {
+       "src": "vaidis-bran-2019-dissonance-challenges",
+       "quote": "Until now, replication projects have not yet focused on CDT and have spared this theory."
+      },
+      {
+       "src": "vaidis-bran-2019-dissonance-challenges",
+       "quote": "In this vein, the commitment variable is the archetype of a confounded variable."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Even the state of dissonance itself, the core of the theory, is poorly understood.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "vaidis-bran-2019-dissonance-challenges",
+       "quote": "In regard to current knowledge, we have to admit that despite CDS being the core of the model, we know very little about it."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Once false information is corrected, people stop relying on it.",
+     "correction": "Retracted information often keeps influencing beliefs; this belief perseverance is a well-studied effect.",
+     "cite": [
+      {
+       "src": "siebert-2023-belief-perseverance",
+       "quote": "Research has shown that individuals persevere in their biased beliefs and opinions even after the retraction of misinformation."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Leon Festinger introduced cognitive dissonance theory in 1957, and it has been studied for more than six decades.",
+     "cite": [
+      {
+       "src": "vaidis-bran-2019-dissonance-challenges",
+       "quote": "For more than six decades, CDT suggests that cognitive inconsistency leads to a motivational state that promotes regulation"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "agency-detection-and-magical-thinking",
+    "social-learning-and-cultural-transmission",
+    "placebo-and-nocebo-effects"
+   ],
+   "terms": [
+    "confirmation-bias",
+    "cognitive-dissonance"
+   ],
+   "keywords": [
+    "confirmation bias",
+    "belief perseverance",
+    "cognitive dissonance",
+    "Festinger",
+    "misinformation",
+    "debunking",
+    "replication"
+   ]
+  },
+  {
+   "slug": "agency-detection-and-magical-thinking",
+   "title": "Agency detection and magical thinking",
+   "aliases": [
+    "hyperactive agency detection device",
+    "HADD",
+    "magical thinking",
+    "thought-action fusion"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "social-cultural",
+    "cognitive-science-religion"
+   ],
+   "summary": {
+    "text": "A proposed over-sensitive 'agent detector' may feed belief in unseen agents, but tests are mixed; magical thinking is normal in young children.",
+    "cite": [
+     {
+      "src": "van-elk-2015-perceptual-biases-paranormal",
+      "quote": "So far this evolutionary claim about the origin of supernatural beliefs lacks clear empirical support"
+     }
+    ]
+   },
+   "status": "supported-unresolved",
+   "foundational": [
+    {
+     "text": "Some evolutionary accounts of religion propose a 'hyperactive agency detection device' (HADD) that errs toward seeing agents, because missing a real one was costlier.",
+     "cite": [
+      {
+       "src": "van-elk-2015-perceptual-biases-paranormal",
+       "quote": "According to evolutionary accounts of religion, a hyperactive agency detection device (HADD) may have conferred an adaptive advantage by over-estimating the presence of other agents in the environment."
+      }
+     ]
+    },
+    {
+     "text": "On this proposal, the false alarms of such a detector could underlie belief in supernatural agents.",
+     "cite": [
+      {
+       "src": "van-elk-2015-perceptual-biases-paranormal",
+       "quote": "It has been argued that the false positives generated by the HADD could be at the basis of belief in supernatural agents"
+      }
+     ]
+    },
+    {
+     "text": "Magical thinking means judging causes in ways that do not follow rational laws or known science, such as 'mind over matter'.",
+     "cite": [
+      {
+       "src": "eddy-2026-magical-thinking-review",
+       "quote": "The term magical thinking (MT) is used to refer to judgments about causal relationships that do not follow rational laws or known scientific principles"
+      }
+     ]
+    },
+    {
+     "text": "Magical thinking seems to be a normal part of childhood between about 2 and 7 years of age.",
+     "cite": [
+      {
+       "src": "eddy-2026-magical-thinking-review",
+       "quote": "Evidence for the inherent nature of MT can be drawn from the observation that it seems to be a normal part of childhood between 2–7 years of age."
+      }
+     ]
+    },
+    {
+     "text": "In adults it shows up in everyday superstitions such as lucky charms and omens.",
+     "cite": [
+      {
+       "src": "eddy-2026-magical-thinking-review",
+       "quote": "Outside of the clinical domain, the cognitive style reflected in MT may manifest in everyday superstitious beliefs about lucky charms, or omens"
+      }
+     ]
+    },
+    {
+     "text": "One studied form is thought-action fusion: the belief that thinking about an event makes it more likely to happen.",
+     "cite": [
+      {
+       "src": "eddy-2026-magical-thinking-review",
+       "quote": "TAF includes the belief that thinking about a specific event makes it more likely to occur"
+      }
+     ]
+    },
+    {
+     "text": "Researchers have also documented performance rituals, such as those used by American baseball players, intended to bring success.",
+     "cite": [
+      {
+       "src": "magical-thinking-four-countries-2022",
+       "quote": "Gmelch (1971) observed that American baseball players applied specific rituals"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "supported-unresolved",
+     "text": "Earlier detection studies found paranormal believers more likely to report seeing patterns in random noise.",
+     "caveat": "Signal-detection studies; could reflect a general 'yes'-saying tendency.",
+     "cite": [
+      {
+       "src": "van-elk-2015-perceptual-biases-paranormal",
+       "quote": "In these studies by using a signal detection analysis it was found that paranormal believers showed a response bias toward detecting illusory patterns in random noise."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "When believers had to classify ambiguous images as faces or houses, they showed no bias toward seeing agents; sceptics were the more biased group.",
+     "caveat": "55 participants recruited at paranormal fairs; exploratory study.",
+     "cite": [
+      {
+       "src": "van-elk-2015-perceptual-biases-paranormal",
+       "quote": "The present study indicates that when paranormal believers are directly asked to categorize a stimulus as representing an agent or a non-agent, no bias toward agency detection is observed."
+      }
+     ]
+    },
+    {
+     "status": "theoretical",
+     "text": "The claim that agency-detection errors are the origin of supernatural belief remains a hypothesis without clear empirical support.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "van-elk-2015-perceptual-biases-paranormal",
+       "quote": "So far this evolutionary claim about the origin of supernatural beliefs lacks clear empirical support"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "A few studies show magical thinking declining with age in typically developing children, but more research is needed.",
+     "caveat": "Only a couple of studies; few child samples in the review.",
+     "cite": [
+      {
+       "src": "eddy-2026-magical-thinking-review",
+       "quote": "A couple of studies have shown that MT tends to decrease with age in typically developing children, although further research is needed"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Agency-detection research has shown why people hold religious beliefs.",
+     "correction": "The agency-detection origin of supernatural belief is a proposal with mixed, unclear evidence, and the research does not test whether any belief is true.",
+     "cite": [
+      {
+       "src": "van-elk-2015-perceptual-biases-paranormal",
+       "quote": "So far this evolutionary claim about the origin of supernatural beliefs lacks clear empirical support"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Data from Africa and Asia are largely missing from magical-thinking research.",
+     "cite": [
+      {
+       "src": "eddy-2026-magical-thinking-review",
+       "quote": "Despite the breadth of studies and range of populations sampled, there is a stark lack of data involving participants from Africa or Asia."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "confirmation-bias-and-belief-formation",
+    "social-learning-and-cultural-transmission",
+    "hallucinations-and-altered-states"
+   ],
+   "terms": [
+    "agency-detection",
+    "magical-thinking"
+   ],
+   "keywords": [
+    "agency detection",
+    "HADD",
+    "cognitive science of religion",
+    "magical thinking",
+    "superstition",
+    "thought-action fusion",
+    "paranormal belief"
+   ]
+  },
+  {
+   "slug": "social-learning-and-cultural-transmission",
+   "title": "Social learning, conformity and cultural transmission",
+   "aliases": [
+    "conformity",
+    "Asch experiment",
+    "conformist bias",
+    "collective memory"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "social-cultural",
+    "social-learning"
+   ],
+   "summary": {
+    "text": "People copy others' behaviour and ideas; biases in who and what we copy, such as conformity, shape how culture spreads and persists.",
+    "cite": [
+     {
+      "src": "denton-2020-conformity-anticonformity",
+      "quote": "Cultural transmission occurs when individuals imitate, learn, or otherwise adopt the cultural variants of other individuals."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Cultural transmission happens when individuals imitate, learn or adopt the cultural variants of others, whether from parents, other adults or peers.",
+     "cite": [
+      {
+       "src": "denton-2020-conformity-anticonformity",
+       "quote": "Cultural transmission occurs when individuals imitate, learn, or otherwise adopt the cultural variants of other individuals."
+      }
+     ]
+    },
+    {
+     "text": "People are biased in which individuals or variants they copy; frequency-dependent bias depends on how common a variant is, not on its quality.",
+     "cite": [
+      {
+       "src": "denton-2020-conformity-anticonformity",
+       "quote": "During transmission, individuals may have biases concerning which members of their population, or which variants, they copy"
+      }
+     ]
+    },
+    {
+     "text": "Conformist bias means adopting a common variant more often than its frequency alone would predict.",
+     "cite": [
+      {
+       "src": "denton-2020-conformity-anticonformity",
+       "quote": "Conformist bias occurs when the probability of adopting a more common cultural variant in a population exceeds its frequency, and anticonformist bias occurs when the reverse is true."
+      }
+     ]
+    },
+    {
+     "text": "Models also include other biases, such as copying successful (payoff) or prestigious individuals.",
+     "cite": [
+      {
+       "src": "denton-2021-random-conformity",
+       "quote": "and other transmission biases, including payoff bias (36), direct bias, and prestige bias (37)"
+      }
+     ]
+    },
+    {
+     "text": "In Solomon Asch's 1950s experiments, a real participant judged line lengths after a group of planted confederates gave wrong answers.",
+     "cite": [
+      {
+       "src": "franzen-mader-2023-asch-replication",
+       "quote": "In Asch’s [2] original experiment 6 to 8 confederates gathered in an experimental room and were instructed to give false answers in matching a line with the length of three reference lines."
+      }
+     ]
+    },
+    {
+     "text": "Asch reported that participants went along with the wrong group answer on 36.8% of critical trials.",
+     "cite": [
+      {
+       "src": "franzen-mader-2023-asch-replication",
+       "quote": "Asch [2] reports a mean error rate of 36.8% of the 123 real subjects in the critical trials in which the group provided the wrong answer."
+      }
+     ]
+    },
+    {
+     "text": "Collective memories are a community's shared versions of the past that help shape group identity.",
+     "cite": [
+      {
+       "src": "brown-kouri-hirst-2012-collective-memory",
+       "quote": "Collective memories are a community's shared renderings of the past that help shape its collective identity (Halbwachs, 1950)."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Conformity has been seen in humans in perception tasks and in animals such as sticklebacks and great tits.",
+     "cite": [
+      {
+       "src": "denton-2021-random-conformity",
+       "quote": "Humans have exhibited conformity in mental rotation (5), line discrimination (6), and numerical discrimination tasks (7)."
+      },
+      {
+       "src": "denton-2021-random-conformity",
+       "quote": "In nonhuman animals, conformity has been observed in nine-spined sticklebacks choosing a feeder (15) and great tits solving a puzzle box"
+      }
+     ]
+    },
+    {
+     "text": "Conformist transmission is argued to help keep cultural differences between groups, since newcomers adopt the local majority variant.",
+     "cite": [
+      {
+       "src": "denton-2020-conformity-anticonformity",
+       "quote": "Henrich and Boyd (4) suggested that the combination of conformist transmission and population subdivision would allow the maintenance of between-group cultural variation, because migrants would adopt the most frequent cultural variant in their destination deme."
+      }
+     ]
+    },
+    {
+     "text": "Conversation shapes shared memory: when one person recalls some details, listeners also become less able to recall related details that were left out.",
+     "cite": [
+      {
+       "src": "brown-kouri-hirst-2012-collective-memory",
+       "quote": "when people converse about the past evidence of RIF patterns emerge not only for the person doing the recalling but for the person listening to the speaker as well"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "A meta-study of 44 strict replications of the Asch task found an average error rate of 25%.",
+     "caveat": "Most replications used male US university students.",
+     "cite": [
+      {
+       "src": "franzen-mader-2023-asch-replication",
+       "quote": "Bond and Smith [12] conducted a meta study including 44 strict replications, and report an average error rate of 25%."
+      },
+      {
+       "src": "franzen-mader-2023-asch-replication",
+       "quote": "the vast majority of these replications were conducted with male university students in the US"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "A 2023 replication with 210 participants found a 33% error rate, falling to 25% when correct answers earned money.",
+     "caveat": "Single university sample in Switzerland.",
+     "cite": [
+      {
+       "src": "franzen-mader-2023-asch-replication",
+       "quote": "We find an error rate of 33% for the standard length-of-line experiment which replicates the original findings by Asch (1951, 1955, 1956). Furthermore, in the incentivized condition the error rate decreases to 25%."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Apart from openness, personality traits tested did not convincingly predict who conformed.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "franzen-mader-2023-asch-replication",
+       "quote": "However, besides openness, none of the investigated personality traits are convincingly related to the susceptibility of group pressure."
+      }
+     ]
+    }
+   ],
+   "equations": [
+    {
+     "expr": "p′ = p + D·p·(1 − p)·(2p − 1)",
+     "name": "Boyd–Richerson conformist transmission (simplest model)",
+     "variables": [
+      {
+       "symbol": "p",
+       "meaning": "frequency of cultural variant A in the parental generation",
+       "unit": "dimensionless (0 to 1)"
+      },
+      {
+       "symbol": "p′",
+       "meaning": "frequency of variant A in the next (offspring) generation",
+       "unit": "dimensionless (0 to 1)"
+      },
+      {
+       "symbol": "D",
+       "meaning": "conformity coefficient: D > 0 conformity, D < 0 anticonformity, D = 0 random copying",
+       "unit": "dimensionless"
+      }
+     ],
+     "validity": "Two variants; each learner samples n = 3 role models; constant D with −2 < D < 1; no selection or individual learning. Larger samples of role models need a more general model.",
+     "cite": [
+      {
+       "src": "denton-2021-random-conformity",
+       "quote": "Boyd and Richerson (4) incorporated conformist and anticonformist bias through a conformity coefficient denoted by D."
+      },
+      {
+       "src": "denton-2021-random-conformity",
+       "quote": "D<0 entails anticonformity, D=0 entails random copying, and −2<D<1. In this model, each offspring samples the cultural variants of n=3 members of the parental generation"
+      },
+      {
+       "src": "denton-2021-random-conformity",
+       "quote": "then the frequency of variant A in the offspring generation, p′, is p′=p+Dp(1−p)(2p−1),"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Asch's conformity findings were a one-off that has never been reproduced.",
+     "correction": "Dozens of replications, including a 2023 study, found substantial conformity, though rates vary by sample and incentives.",
+     "cite": [
+      {
+       "src": "franzen-mader-2023-asch-replication",
+       "quote": "This result was replicated remarkably consistently."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "confirmation-bias-and-belief-formation",
+    "agency-detection-and-magical-thinking",
+    "natural-selection",
+    "genetic-drift"
+   ],
+   "terms": [
+    "social-learning",
+    "conformity"
+   ],
+   "keywords": [
+    "social learning",
+    "cultural transmission",
+    "conformity",
+    "Asch",
+    "conformist bias",
+    "prestige bias",
+    "Boyd and Richerson",
+    "collective memory"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "slug": "consciousness",
+   "term": "Consciousness",
+   "discipline": "psychology",
+   "concept": "theories-of-consciousness",
+   "definition": "Being awake and having experiences; researchers often split it into wakefulness (level) and awareness (content), which can be impaired separately.",
+   "cite": [
+    {
+     "src": "kovoor-2024-nde-cardiac-arrest-scoping",
+     "quote": "full consciousness is generally considered to require both wakefulness (level of consciousness) and awareness (content of consciousness), which can be impaired independently"
+    }
+   ]
+  },
+  {
+   "slug": "nrem-sleep",
+   "term": "NREM (non-REM) sleep",
+   "discipline": "psychology",
+   "concept": "sleep-stages",
+   "definition": "The part of sleep without rapid eye movements, divided into three stages from light to deep sleep.",
+   "cite": [
+    {
+     "src": "ninds-brain-basics-understanding-sleep",
+     "quote": "There are two basic types of sleep: rapid eye movement (REM) sleep and non-REM sleep. Within non-REM sleep, scientists have identified three different stages."
+    }
+   ]
+  },
+  {
+   "slug": "rem-sleep",
+   "term": "REM sleep",
+   "discipline": "psychology",
+   "concept": "sleep-stages",
+   "definition": "Sleep with rapid eye movements and near-waking brain activity, in which most vivid dreaming happens and limb muscles are temporarily paralysed.",
+   "cite": [
+    {
+     "src": "ninds-brain-basics-understanding-sleep",
+     "quote": "Your eyes move rapidly from side to side behind closed eyelids.  Mixed frequency brain wave activity becomes closer to that seen in wakefulness."
+    }
+   ]
+  },
+  {
+   "slug": "sleep-spindle",
+   "term": "Sleep spindle",
+   "discipline": "psychology",
+   "concept": "sleep-stages",
+   "definition": "A brief burst of 9-15 Hz brain waves during non-REM sleep, most common in stage 2 and generated by the thalamus.",
+   "cite": [
+    {
+     "src": "peyrache-seibt-2020-sleep-spindles",
+     "quote": "In humans, spindles are readily visible in the EEG and can be divided into fast (12–15 Hz) and slow (9–12 Hz) spindles based on distinct peaks in the NREM power spectra"
+    }
+   ]
+  },
+  {
+   "slug": "slow-wave-sleep",
+   "term": "Slow-wave sleep",
+   "discipline": "psychology",
+   "concept": "sleep-stages",
+   "definition": "Deep stage 3 non-REM sleep, named for its slow, large brain waves.",
+   "cite": [
+    {
+     "src": "nhlbi-how-sleep-works-stages",
+     "quote": "This stage is called deep sleep or slow-wave sleep, after a particular pattern that appears in measurements of brain activity."
+    }
+   ]
+  },
+  {
+   "slug": "lucid-dream",
+   "term": "Lucid dream",
+   "discipline": "psychology",
+   "concept": "dreaming-rem-and-lucid-dreams",
+   "definition": "A dream in which the sleeper knows they are dreaming while still asleep.",
+   "cite": [
+    {
+     "src": "baird-2019-cognitive-neuroscience-lucid-dreaming",
+     "quote": "Lucid dreaming refers to the phenomenon of becoming aware of the fact that one is dreaming during ongoing sleep."
+    }
+   ]
+  },
+  {
+   "slug": "sleep-paralysis",
+   "term": "Sleep paralysis",
+   "discipline": "psychology",
+   "concept": "dreaming-rem-and-lucid-dreams",
+   "definition": "A spell of being unable to move voluntarily while falling asleep or waking, with eye movements and breathing intact and the mind clear.",
+   "cite": [
+    {
+     "src": "sharpless-barber-2011-sleep-paralysis-prevalence",
+     "quote": "Sleep paralysis (SP) is characterized by a discrete period of time during which voluntary muscle movement is inhibited, yet ocular and respiratory movements are intact and ones sensorium remains clear"
+    }
+   ]
+  },
+  {
+   "slug": "hypnagogic",
+   "term": "Hypnagogic (and hypnopompic) experience",
+   "discipline": "psychology",
+   "concept": "hallucinations-and-altered-states",
+   "definition": "Hypnagogic experiences happen while falling asleep; hypnopompic ones happen while waking up.",
+   "cite": [
+    {
+     "src": "deleede-smith-2013-avh-review",
+     "quote": "associated with falling asleep (hypnagogic) and waking up (hypnopompic)"
+    }
+   ]
+  },
+  {
+   "slug": "hallucination",
+   "term": "Hallucination",
+   "discipline": "psychology",
+   "concept": "hallucinations-and-altered-states",
+   "definition": "At the broadest level, perceiving something that is not actually present.",
+   "cite": [
+    {
+     "src": "badcock-2017-hallucinations-older-adults",
+     "quote": "At the broadest level, hallucinations are characterized as the abnormal perception of something not present"
+    }
+   ]
+  },
+  {
+   "slug": "near-death-experience",
+   "term": "Near-death experience",
+   "discipline": "psychology",
+   "concept": "hallucinations-and-altered-states",
+   "definition": "An unusual experience reported by some people in mortal danger, often involving feelings of peace or transcendence.",
+   "cite": [
+    {
+     "src": "kovoor-2024-nde-cardiac-arrest-scoping",
+     "quote": "Near-death experiences are unusual phenomena that may occur at times of mortal peril. These experiences may include profound feelings of transcendence."
+    }
+   ]
+  },
+  {
+   "slug": "placebo",
+   "term": "Placebo",
+   "discipline": "psychology",
+   "concept": "placebo-and-nocebo-effects",
+   "definition": "An inactive substance or sham made to look like the real treatment, used as a comparison in trials.",
+   "cite": [
+    {
+     "src": "nccih-placebo-effect",
+     "quote": "a control group receiving a placebo (an inactive substance that looks like the drug or treatment being tested)"
+    }
+   ]
+  },
+  {
+   "slug": "nocebo",
+   "term": "Nocebo",
+   "discipline": "psychology",
+   "concept": "placebo-and-nocebo-effects",
+   "definition": "The negative counterpart of placebo: harmful effects or side effects that come from an inactive treatment or negative expectations.",
+   "cite": [
+    {
+     "src": "colloca-2023-nocebo-effect",
+     "quote": "The term nocebo was introduced by Kennedy (1) in 1961 to specifically denote the nocebo reaction as the negative counterpart of the positive placebo reaction"
+    }
+   ]
+  },
+  {
+   "slug": "confirmation-bias",
+   "term": "Confirmation bias",
+   "discipline": "psychology",
+   "concept": "confirmation-bias-and-belief-formation",
+   "definition": "The tendency to search for, interpret, favour and recall information that supports what one already believes.",
+   "cite": [
+    {
+     "src": "berthet-2021-measuring-cognitive-biases",
+     "quote": "Confirmation bias is the tendency to search for, to interpret, to favor, and to recall information that confirms or supports one's prior personal beliefs"
+    }
+   ]
+  },
+  {
+   "slug": "cognitive-dissonance",
+   "term": "Cognitive dissonance",
+   "discipline": "psychology",
+   "concept": "confirmation-bias-and-belief-formation",
+   "definition": "In Festinger's theory, the discomfort caused by inconsistent thoughts, which motivates people to reduce the inconsistency.",
+   "cite": [
+    {
+     "src": "vaidis-bran-2019-dissonance-challenges",
+     "quote": "Festinger (1957) defined cognitive dissonance as a state of psychological discomfort that motivates its regulation"
+    }
+   ]
+  },
+  {
+   "slug": "agency-detection",
+   "term": "Agency detection",
+   "discipline": "psychology",
+   "concept": "agency-detection-and-magical-thinking",
+   "definition": "Detecting the presence of other agents; the HADD proposal says this system over-detects agents.",
+   "cite": [
+    {
+     "src": "van-elk-2015-perceptual-biases-paranormal",
+     "quote": "a hyperactive agency detection device (HADD) may have conferred an adaptive advantage by over-estimating the presence of other agents in the environment"
+    }
+   ]
+  },
+  {
+   "slug": "magical-thinking",
+   "term": "Magical thinking",
+   "discipline": "psychology",
+   "concept": "agency-detection-and-magical-thinking",
+   "definition": "Believing thoughts or actions can influence events in ways that do not follow known causal laws.",
+   "cite": [
+    {
+     "src": "eddy-2026-magical-thinking-review",
+     "quote": "Magical thinking (MT) involves beliefs that thoughts or actions can influence events in unrealistic ways."
+    }
+   ]
+  },
+  {
+   "slug": "conformity",
+   "term": "Conformity (conformist bias)",
+   "discipline": "psychology",
+   "concept": "social-learning-and-cultural-transmission",
+   "definition": "Adopting the more common behaviour or opinion in a group more often than its frequency alone would predict.",
+   "cite": [
+    {
+     "src": "denton-2020-conformity-anticonformity",
+     "quote": "Conformist bias occurs when the probability of adopting a more common cultural variant in a population exceeds its frequency"
+    }
+   ]
+  },
+  {
+   "slug": "social-learning",
+   "term": "Social learning (cultural transmission)",
+   "discipline": "psychology",
+   "concept": "social-learning-and-cultural-transmission",
+   "definition": "Acquiring behaviours or ideas from other individuals by imitating, learning from or adopting what they do.",
+   "cite": [
+    {
+     "src": "denton-2020-conformity-anticonformity",
+     "quote": "Cultural transmission occurs when individuals imitate, learn, or otherwise adopt the cultural variants of other individuals."
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "kind": "sleep",
+   "quantity": "length of one NREM-REM cycle",
+   "value": "80 to 100 minutes",
+   "cite": [
+    {
+     "src": "nhlbi-how-sleep-works-stages",
+     "quote": "The cycle starts over every 80 to 100 minutes. Usually there are four to six cycles per night."
+    }
+   ]
+  },
+  {
+   "kind": "sleep",
+   "quantity": "number of cycles per night",
+   "value": "four to six",
+   "cite": [
+    {
+     "src": "nhlbi-how-sleep-works-stages",
+     "quote": "The cycle starts over every 80 to 100 minutes. Usually there are four to six cycles per night."
+    }
+   ]
+  },
+  {
+   "kind": "sleep",
+   "quantity": "time from sleep onset to first REM period",
+   "value": "about 90 minutes",
+   "cite": [
+    {
+     "src": "ninds-brain-basics-understanding-sleep",
+     "quote": "REM sleep first occurs about 90 minutes after falling asleep."
+    }
+   ]
+  },
+  {
+   "kind": "sleep",
+   "quantity": "duration of stage 1 (N1)",
+   "value": "several minutes",
+   "cite": [
+    {
+     "src": "ninds-brain-basics-understanding-sleep",
+     "quote": "Your brain waves begin to slow from their daytime wakefulness patterns. This stage usually lasts several minutes."
+    }
+   ]
+  },
+  {
+   "kind": "sleep",
+   "quantity": "time spent dreaming per night",
+   "value": "about two hours",
+   "cite": [
+    {
+     "src": "ninds-brain-basics-understanding-sleep",
+     "quote": "You spend about two hours each night dreaming but may not remember most of your dreams."
+    }
+   ]
+  },
+  {
+   "kind": "sleep",
+   "quantity": "sleep need, most adults",
+   "value": "7-9 hours a night",
+   "cite": [
+    {
+     "src": "ninds-brain-basics-understanding-sleep",
+     "quote": "Most adults need 7-9 hours of sleep a night, even older people."
+    }
+   ]
+  },
+  {
+   "kind": "sleep",
+   "quantity": "sleep need, school-age children and teens",
+   "value": "about 9.5 hours per night",
+   "cite": [
+    {
+     "src": "ninds-brain-basics-understanding-sleep",
+     "quote": "School-age children and teens on average need about 9.5 hours of sleep per night."
+    }
+   ]
+  },
+  {
+   "kind": "sleep",
+   "quantity": "sleep spindle frequency",
+   "value": "fast 12–15 Hz; slow 9–12 Hz",
+   "cite": [
+    {
+     "src": "peyrache-seibt-2020-sleep-spindles",
+     "quote": "can be divided into fast (12–15 Hz) and slow (9–12 Hz) spindles based on distinct peaks in the NREM power spectra"
+    }
+   ]
+  },
+  {
+   "kind": "sleep",
+   "quantity": "slow-wave frequency bands",
+   "value": "slow oscillations < 1 Hz; delta 1–4 Hz; SWA 0.5–4 Hz",
+   "cite": [
+    {
+     "src": "peyrache-seibt-2020-sleep-spindles",
+     "quote": "SWs are typically divided into slow oscillations (SOs less than 1 Hz) and delta (1–4 Hz), sometimes grouped into slow wave activity (SWA: 0.5–4 Hz)."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "cognitive dissonance 2024 multilab replication (Vaidis et al., AMPPS, induced-compliance paradigm): every readable copy (SAGE, APS, university Pure portals, Tilburg repository, UvA PDF) was blocked by robots.txt, 403, login or PDF; not cited. Only its existence is noted in a caveat; its results are not reported.",
+  "Festinger 1957 original book and Nickerson 1998 review: not open access (UCSD PDF not extractable); cited only via secondary reviews.",
+  "sleep stage percentages of total sleep time (e.g. share of N2/N3/REM) and K-complexes: StatPearls (NCBI Bookshelf) returned a reCAPTCHA page; no other fetched source stated them.",
+  "AASM scoring manual details of EEG waveforms for N1 (theta, vertex waves): not found in a readable source.",
+  "predictive processing as a consciousness theory: only one conceptual PMC review read (Pae 2025); Seth & Bayne 2022 review (Nature Reviews Neuroscience) not open access here.",
+  "adversarial collaborations other than Cogitate (e.g. tests of higher-order vs recurrent processing theories): not sourced.",
+  "magical thinking in children experimental work (Subbotsky; Rozin and Nemeroff on contagion/similarity laws): no open-access primary source read.",
+  "hyperactive agency detection: later critiques (van Leeuwen & van Elk 2019; Maij et al. 2019) are on PhilArchive/Taylor & Francis; not fetched/cited.",
+  "Bond & Smith (1996) and Bond (2005) Asch meta-analyses: cited only as reported in Franzen & Mader 2023.",
+  "NIMH page on hallucinations/psychosis: not fetched; clinical framing relies on PMC reviews."
+ ]
+}

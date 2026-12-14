@@ -9,6 +9,7 @@ import { SourceLinks } from '@/ui/SourcesView';
 import { getConcept, getSimulation, getTerm, trailFor } from './data';
 import { DISCIPLINE_LABEL, LEVELS, resolveLevel } from './helpers';
 import { Breadcrumbs, Empty, FidelityBadge } from './parts';
+import { StatusBadge } from '@/ui/KnowledgeStatus';
 
 const LEVEL_LABEL: Record<Level, string> = { foundational: 'Foundational', intermediate: 'Intermediate', advanced: 'Advanced' };
 
@@ -51,6 +52,7 @@ export default function ConceptPage({ slug, level: requested }: { slug: string; 
         <h1 id="ix-concept-title">{c.title}</h1>
         {c.aliases.length > 0 && <p className="note">Also called: {c.aliases.join(', ')}</p>}
         <p className="ix-summary">{c.summary}</p>
+        {c.status && <p className="note">Status of this subject: <StatusBadge status={c.status} /></p>}
         <p className="ix-authorship">Explanation written for Voyager Ventures · {DISCIPLINE_LABEL[c.discipline]}</p>
       </header>
 
@@ -171,6 +173,16 @@ function ConceptExtras({ c }: { c: Concept }) {
         <section aria-labelledby="ix-hist">
           <h2 id="ix-hist">History</h2>
           <ul>{c.history.map((h, i) => <li key={i}>{h.text} <SourceLinks ids={[h.source]} /></li>)}</ul>
+        </section>
+      ) : null}
+      {c.evidence?.length ? (
+        <section aria-labelledby="ix-evidence">
+          <h2 id="ix-evidence">Status of knowledge</h2>
+          <p className="note">Each statement is labelled with how settled it is. Established findings and open or interpretive claims are kept apart.</p>
+          <ul className="ks-ledger">{c.evidence.map((e, i) => (
+            <li key={i} className={`ks-row-${e.status}`}><StatusBadge status={e.status} />{e.text} <SourceLinks ids={e.sources} />
+              {e.caveat ? <span className="ks-caveat">Limits: {e.caveat}</span> : null}</li>
+          ))}</ul>
         </section>
       ) : null}
       {c.openQuestions?.length ? (

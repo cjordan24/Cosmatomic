@@ -1,0 +1,2185 @@
+{
+  "agent": "R7",
+  "sources": [
+    {
+      "id": "oea-benussi-magic",
+      "kind": "book",
+      "title": "Magic (Open Encyclopedia of Anthropology; facsimile of The Cambridge Encyclopedia of Anthropology)",
+      "authors": "Matteo Benussi",
+      "year": "2019/2023",
+      "institution": "University of Cambridge, Open Encyclopedia of Anthropology",
+      "url": "https://www.anthroencyclopedia.com/entry/magic",
+      "citation": "Matteo Benussi (2019/2023). Magic (Open Encyclopedia of Anthropology; facsimile of The Cambridge Encyclopedia of Anthropology). University of Cambridge, Open Encyclopedia of Anthropology. https://www.anthroencyclopedia.com/entry/magic",
+      "usedFor": [
+        "history of scholarly definitions of magic (Tylor, Frazer, Durkheim, Malinowski, Evans-Pritchard)",
+        "modern critique of magic/religion/science boundaries"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "oea-swancutt-animism",
+      "kind": "book",
+      "title": "Animism (Open Encyclopedia of Anthropology; facsimile of The Cambridge Encyclopedia of Anthropology)",
+      "authors": "Katherine Swancutt",
+      "year": "2019/2023",
+      "institution": "University of Cambridge, Open Encyclopedia of Anthropology",
+      "url": "https://www.anthroencyclopedia.com/entry/animism",
+      "citation": "Katherine Swancutt (2019/2023). Animism (Open Encyclopedia of Anthropology; facsimile of The Cambridge Encyclopedia of Anthropology). University of Cambridge, Open Encyclopedia of Anthropology. https://www.anthroencyclopedia.com/entry/animism",
+      "usedFor": [
+        "Tylor's animism and its social-evolutionist framing",
+        "new animism; animism as ontology",
+        "ethnographic examples (Yukaghir, urban Swedish shamans)"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "oea-espirito-santo-divination",
+      "kind": "book",
+      "title": "Divination (Open Encyclopedia of Anthropology; facsimile of The Cambridge Encyclopedia of Anthropology)",
+      "authors": "Diana Espírito Santo",
+      "year": "2019/2023",
+      "institution": "University of Cambridge, Open Encyclopedia of Anthropology",
+      "url": "https://www.anthroencyclopedia.com/entry/divination",
+      "citation": "Diana Espírito Santo (2019/2023). Divination (Open Encyclopedia of Anthropology; facsimile of The Cambridge Encyclopedia of Anthropology). University of Cambridge, Open Encyclopedia of Anthropology. https://www.anthroencyclopedia.com/entry/divination",
+      "usedFor": [
+        "definition and varieties of divination; Cicero's distinction",
+        "anthropological approaches; shamans vs diviners"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "singh-2018-cultural-evolution-shamanism",
+      "kind": "journal-article",
+      "title": "The cultural evolution of shamanism",
+      "authors": "Manvir Singh",
+      "year": 2018,
+      "institution": "Harvard University / Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/cultural-evolution-of-shamanism/6942421013C692541D1D460503F9FA42",
+      "citation": "Manvir Singh (2018). The cultural evolution of shamanism. Behavioral and Brain Sciences 41, e66. https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/cultural-evolution-of-shamanism/6942421013C692541D1D460503F9FA42",
+      "usedFor": [
+        "abstract only: recurrence of shamanism and a cultural-evolutionary theory of it"
+      ],
+      "caveats": "Only the abstract was readable; target article with open peer commentary; a theory, not a settled account."
+    },
+    {
+      "id": "iep-carls-durkheim",
+      "kind": "book",
+      "title": "Émile Durkheim (1858–1917)",
+      "authors": "Paul Carls",
+      "year": "n.d.",
+      "institution": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/durkheim/",
+      "citation": "Paul Carls (n.d.). Émile Durkheim (1858–1917). Internet Encyclopedia of Philosophy. https://iep.utm.edu/durkheim/",
+      "usedFor": [
+        "Durkheim's definition of religion",
+        "collective effervescence and the need to repeat rituals"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "rennung-goritz-2016-synchrony-meta",
+      "kind": "journal-article",
+      "title": "Prosocial Consequences of Interpersonal Synchrony: A Meta-Analysis",
+      "authors": "Miriam Rennung; Anja S. Göritz",
+      "year": 2016,
+      "institution": "University of Freiburg",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137339/",
+      "citation": "Miriam Rennung; Anja S. Göritz (2016). Prosocial Consequences of Interpersonal Synchrony: A Meta-Analysis. Zeitschrift für Psychologie 224(3). https://pmc.ncbi.nlm.nih.gov/articles/PMC5137339/",
+      "usedFor": [
+        "meta-analysis of 60 experiments: medium effect of synchrony on prosociality",
+        "Durkheim roots of synchrony-bonding idea"
+      ],
+      "caveats": "Experimenter effects and intentionality moderated the effects; mostly laboratory experiments.",
+      "doi": "10.1027/2151-2604/a000252"
+    },
+    {
+      "id": "pizarro-2022-collective-effervescence-meta",
+      "kind": "journal-article",
+      "title": "Emotional processes, collective behavior, and social movements: A meta-analytic review of collective effervescence outcomes during collective gatherings and demonstrations",
+      "authors": "José J. Pizarro; Larraitz N. Zumeta; Pierre Bouchat; Anna Włodarczyk; Bernard Rimé; Nekane Basabe; Alberto Amutio; Darío Páez",
+      "year": 2022,
+      "institution": "Frontiers in Psychology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9473704/",
+      "citation": "José J. Pizarro; Larraitz N. Zumeta; Pierre Bouchat; Anna Włodarczyk; Bernard Rimé; Nekane Basabe; Alberto Amutio; Darío Páez (2022). Emotional processes, collective behavior, and social movements: A meta-analytic review of collective effervescence outcomes during collective gatherings and demonstrations. Frontiers in Psychology 13:974683. https://pmc.ncbi.nlm.nih.gov/articles/PMC9473704/",
+      "usedFor": [
+        "definition of collective effervescence; Durkheim's account",
+        "meta-analysis k = 50, N = 182,738 of associations"
+      ],
+      "caveats": "Associations are largely from cross-sectional and convenience samples; correlational, not causal.",
+      "doi": "10.3389/fpsyg.2022.974683"
+    },
+    {
+      "id": "sep-jones-mysticism",
+      "kind": "book",
+      "title": "Mysticism",
+      "authors": "Richard Jones",
+      "year": "2004, rev. 2026",
+      "institution": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mysticism/",
+      "citation": "Richard Jones (2004, rev. 2026). Mysticism. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/mysticism/",
+      "usedFor": [
+        "James's influence; noetic quality and ineffability",
+        "Stace's typology; constructivism vs essentialism",
+        "scientific studies and evaluation of neuroscientific explanations"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "barrett-griffiths-2018-hallucinogens-mystical",
+      "kind": "journal-article",
+      "title": "Classic Hallucinogens and Mystical Experiences: Phenomenology and Neural Correlates",
+      "authors": "Frederick S. Barrett; Roland R. Griffiths",
+      "year": 2018,
+      "institution": "Johns Hopkins University School of Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6707356/",
+      "citation": "Frederick S. Barrett; Roland R. Griffiths (2018). Classic Hallucinogens and Mystical Experiences: Phenomenology and Neural Correlates. Current Topics in Behavioral Neurosciences 36. https://pmc.ncbi.nlm.nih.gov/articles/PMC6707356/",
+      "usedFor": [
+        "psilocybin studies of mystical-type experience; Good Friday experiment limitations",
+        "default mode network proposals"
+      ],
+      "caveats": "Small, screened volunteer samples; outcomes are questionnaire self-reports; authors are leading proponents of this research line.",
+      "doi": "10.1007/7854_2017_474"
+    },
+    {
+      "id": "shi-tuttle-2012-jabir",
+      "kind": "report",
+      "title": "What's in a Name?",
+      "authors": "Kelly Tuttle",
+      "year": 2012,
+      "institution": "Science History Institute (Distillations)",
+      "url": "https://www.sciencehistory.org/stories/magazine/whats-in-a-name/",
+      "citation": "Kelly Tuttle (2012). What's in a Name?. Science History Institute (Distillations). https://www.sciencehistory.org/stories/magazine/whats-in-a-name/",
+      "usedFor": [
+        "Jābir's uncertain identity; Mercury–Sulfur theory of metals; alchemical practice"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "shi-principe-2013-secrets-of-alchemy",
+      "kind": "report",
+      "title": "The Secrets of Alchemy (excerpt)",
+      "authors": "Lawrence M. Principe",
+      "year": 2013,
+      "institution": "Science History Institute (Distillations)",
+      "url": "https://www.sciencehistory.org/stories/magazine/the-secrets-of-alchemy/",
+      "citation": "Lawrence M. Principe (2013). The Secrets of Alchemy (excerpt). Science History Institute (Distillations). https://www.sciencehistory.org/stories/magazine/the-secrets-of-alchemy/",
+      "usedFor": [
+        "alchemy's origins in Greco-Roman Egypt; Zosimos; Maria",
+        "philosophers' stone; alchemy as heritage of chemistry; Tiffereau"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "shi-drago-2020-paracelsus",
+      "kind": "report",
+      "title": "Paracelsus, the Alchemist Who Wed Medicine to Magic",
+      "authors": "Elisabeth Berry Drago",
+      "year": 2020,
+      "institution": "Science History Institute (Distillations)",
+      "url": "https://www.sciencehistory.org/stories/magazine/paracelsus-the-alchemist-who-wed-medicine-to-magic/",
+      "citation": "Elisabeth Berry Drago (2020). Paracelsus, the Alchemist Who Wed Medicine to Magic. Science History Institute (Distillations). https://www.sciencehistory.org/stories/magazine/paracelsus-the-alchemist-who-wed-medicine-to-magic/",
+      "usedFor": [
+        "Paracelsus's medicine, alchemy and magic (review of Moran's biography)"
+      ],
+      "caveats": "Book review summarising Bruce Moran's biography."
+    },
+    {
+      "id": "shi-boyle-biography",
+      "kind": "report",
+      "title": "Robert Boyle",
+      "authors": "Science History Institute",
+      "year": "n.d.",
+      "institution": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/robert-boyle/",
+      "citation": "Science History Institute (n.d.). Robert Boyle. Science History Institute. https://www.sciencehistory.org/education/scientific-biographies/robert-boyle/",
+      "usedFor": [
+        "Boyle's corpuscularism and lifelong alchemy"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "shi-meyer-2016-newton-starkey",
+      "kind": "report",
+      "title": "Isaac Newton and the American Alchemist",
+      "authors": "Michal Meyer",
+      "year": 2016,
+      "institution": "Science History Institute (Distillations)",
+      "url": "https://www.sciencehistory.org/stories/magazine/isaac-newton-and-the-american-alchemist/",
+      "citation": "Michal Meyer (2016). Isaac Newton and the American Alchemist. Science History Institute (Distillations). https://www.sciencehistory.org/stories/magazine/isaac-newton-and-the-american-alchemist/",
+      "usedFor": [
+        "Starkey/Philalethes; Newton's alchemical manuscripts; end of transmutational alchemy in chemistry"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "rochberg-2018-science-ancient-mesopotamia",
+      "kind": "book",
+      "title": "Science and Ancient Mesopotamia (Chapter 1, The Cambridge History of Science vol. 1)",
+      "authors": "Francesca Rochberg",
+      "year": 2018,
+      "institution": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/C48D6E70188ED938863F479B692D465B/core-reader",
+      "citation": "Francesca Rochberg (2018). Science and Ancient Mesopotamia (Chapter 1, The Cambridge History of Science vol. 1). Cambridge University Press. https://www.cambridge.org/core/product/C48D6E70188ED938863F479B692D465B/core-reader",
+      "usedFor": [
+        "Mesopotamian omen series (Enūma Anu Enlil), extispicy",
+        "links between divination, horoscopes and Babylonian mathematical astronomy"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "sinica-oracle-bone-inscriptions",
+      "kind": "report",
+      "title": "The Hidden Messages from the Ancient Chinese Civilization - Oracle Bone Inscriptions",
+      "authors": "Museum of the Institute of History and Philology, Academia Sinica",
+      "year": 2006,
+      "institution": "Academia Sinica",
+      "url": "https://museum.sinica.edu.tw/en/exhibitions/13/",
+      "citation": "Museum of the Institute of History and Philology, Academia Sinica (2006). The Hidden Messages from the Ancient Chinese Civilization - Oracle Bone Inscriptions. Academia Sinica. https://museum.sinica.edu.tw/en/exhibitions/13/",
+      "usedFor": [
+        "Shang oracle bones: materials, use, dates, YH127 find"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "carlson-1985-double-blind-astrology",
+      "kind": "journal-article",
+      "title": "A double-blind test of astrology",
+      "authors": "Shawn Carlson",
+      "year": 1985,
+      "institution": "University of California, Berkeley",
+      "url": "https://www.nature.com/articles/318419a0",
+      "citation": "Shawn Carlson (1985). A double-blind test of astrology. Nature 318, 419–425. https://www.nature.com/articles/318419a0",
+      "usedFor": [
+        "existence and design of the double-blind tests (abstract only)"
+      ],
+      "caveats": "Only the one-sentence abstract was readable; results not recorded from this page. The study's interpretation has been disputed by astrology proponents.",
+      "doi": "10.1038/318419a0"
+    },
+    {
+      "id": "cam-hps-starry-astrology",
+      "kind": "report",
+      "title": "Starry Messenger: Astrology",
+      "authors": "Sachiko Kusukawa",
+      "year": 1999,
+      "institution": "Department of History and Philosophy of Science, University of Cambridge",
+      "url": "https://www.sites.hps.cam.ac.uk/starry/astrology.html",
+      "citation": "Sachiko Kusukawa (1999). Starry Messenger: Astrology. Department of History and Philosophy of Science, University of Cambridge. https://www.sites.hps.cam.ac.uk/starry/astrology.html",
+      "usedFor": [
+        "astrology as context for astronomy; Latin West; medicine; critics"
+      ],
+      "caveats": "Site no longer updated."
+    },
+    {
+      "id": "cam-hps-starry-ptolemy-astrology",
+      "kind": "report",
+      "title": "Starry Messenger: Ptolemy on Astrology",
+      "authors": "Sachiko Kusukawa",
+      "year": 1999,
+      "institution": "Department of History and Philosophy of Science, University of Cambridge",
+      "url": "https://www.sites.hps.cam.ac.uk/starry/ptolastrol.html",
+      "citation": "Sachiko Kusukawa (1999). Starry Messenger: Ptolemy on Astrology. Department of History and Philosophy of Science, University of Cambridge. https://www.sites.hps.cam.ac.uk/starry/ptolastrol.html",
+      "usedFor": [
+        "Tetrabiblos and its relation to the Syntaxis (Almagest)"
+      ],
+      "caveats": "Site no longer updated."
+    },
+    {
+      "id": "cam-hps-starry-kepler-astrology",
+      "kind": "report",
+      "title": "Starry Messenger: Kepler and Astrology",
+      "authors": "Sachiko Kusukawa",
+      "year": 1999,
+      "institution": "Department of History and Philosophy of Science, University of Cambridge",
+      "url": "https://www.sites.hps.cam.ac.uk/starry/keplerastrol.html",
+      "citation": "Sachiko Kusukawa (1999). Starry Messenger: Kepler and Astrology. Department of History and Philosophy of Science, University of Cambridge. https://www.sites.hps.cam.ac.uk/starry/keplerastrol.html",
+      "usedFor": [
+        "Kepler's horoscopes and astrological beliefs"
+      ],
+      "caveats": "Site no longer updated."
+    },
+    {
+      "id": "sep-kepler",
+      "kind": "book",
+      "title": "Johannes Kepler",
+      "authors": "Daniel A. Di Liscia",
+      "year": "2011, rev. 2025",
+      "institution": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/kepler/",
+      "citation": "Daniel A. Di Liscia (2011, rev. 2025). Johannes Kepler. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/kepler/",
+      "usedFor": [
+        "Kepler's reformed astrology of aspects"
+      ],
+      "caveats": ""
+    },
+    {
+      "id": "bps-barrett-burdett-2011-csr",
+      "kind": "report",
+      "title": "The cognitive science of religion",
+      "authors": "Justin L. Barrett; Emily Reed Burdett",
+      "year": 2011,
+      "institution": "The Psychologist (British Psychological Society)",
+      "url": "https://www.bps.org.uk/psychologist/cognitive-science-religion",
+      "citation": "Justin L. Barrett; Emily Reed Burdett (2011). The cognitive science of religion. The Psychologist (British Psychological Society). https://www.bps.org.uk/psychologist/cognitive-science-religion",
+      "usedFor": [
+        "scope of CSR; teleology bias; MCI theory and mixed evidence; HADD; prosociality accounts"
+      ],
+      "caveats": "Magazine review by researchers in the field, written 2011 — before later replication work on religious priming; the first author is a proponent of CSR theories."
+    },
+    {
+      "id": "porubanova-2014-expectation-violating",
+      "kind": "journal-article",
+      "title": "Memory for Expectation-Violating Concepts: The Effects of Agents and Cultural Familiarity",
+      "authors": "Michaela Porubanova; Daniel Joel Shaw; Ryan McKay; Dimitris Xygalatas",
+      "year": 2014,
+      "institution": "PLOS ONE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3979650/",
+      "citation": "Michaela Porubanova; Daniel Joel Shaw; Ryan McKay; Dimitris Xygalatas (2014). Memory for Expectation-Violating Concepts: The Effects of Agents and Cultural Familiarity. PLOS ONE 9(4): e90684. https://pmc.ncbi.nlm.nih.gov/articles/PMC3979650/",
+      "usedFor": [
+        "counter-schematic vs ontological violations in memory"
+      ],
+      "caveats": "Single study; specific populations and stimuli.",
+      "doi": "10.1371/journal.pone.0090684"
+    },
+    {
+      "id": "banerjee-2013-mci-children",
+      "kind": "journal-article",
+      "title": "Melting lizards and crying mailboxes: Children's preferential recall of minimally counterintuitive concepts",
+      "authors": "Konika Banerjee; Omar S. Haque; Elizabeth S. Spelke",
+      "year": 2013,
+      "institution": "Harvard University",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3769480/",
+      "citation": "Konika Banerjee; Omar S. Haque; Elizabeth S. Spelke (2013). Melting lizards and crying mailboxes: Children's preferential recall of minimally counterintuitive concepts. Cognitive Science 37(7). https://pmc.ncbi.nlm.nih.gov/articles/PMC3769480/",
+      "usedFor": [
+        "children's recall of concepts with one, two or three violations"
+      ],
+      "caveats": "Children aged 7–9 in story context; one research group.",
+      "doi": "10.1111/cogs.12037"
+    },
+    {
+      "id": "van-elk-2015-religious-priming",
+      "kind": "journal-article",
+      "title": "Meta-analyses are no substitute for registered replications: a skeptical perspective on religious priming",
+      "authors": "Michiel van Elk; Dora Matzke; Quentin F. Gronau; Maime Guan; Joachim Vandekerckhove; Eric-Jan Wagenmakers",
+      "year": 2015,
+      "institution": "Frontiers in Psychology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4569810/",
+      "citation": "Michiel van Elk; Dora Matzke; Quentin F. Gronau; Maime Guan; Joachim Vandekerckhove; Eric-Jan Wagenmakers (2015). Meta-analyses are no substitute for registered replications: a skeptical perspective on religious priming. Frontiers in Psychology 6:1365. https://pmc.ncbi.nlm.nih.gov/articles/PMC4569810/",
+      "usedFor": [
+        "re-analysis of religious-priming meta-analysis; conflicting bias corrections"
+      ],
+      "caveats": "",
+      "doi": "10.3389/fpsyg.2015.01365"
+    },
+    {
+      "id": "bu-whitney-2008-sosis-review",
+      "kind": "report",
+      "title": "Review of five articles by Richard Sosis (Religious Experience Resources)",
+      "authors": "Lawrence A. Whitney",
+      "year": 2008,
+      "institution": "Boston University (Wesley Wildman's Religious Experience Resources)",
+      "url": "https://people.bu.edu/wwildman/relexp/reviews/review_sosis01.htm",
+      "citation": "Lawrence A. Whitney (2008). Review of five articles by Richard Sosis (Religious Experience Resources). Boston University (Wesley Wildman's Religious Experience Resources). https://people.bu.edu/wwildman/relexp/reviews/review_sosis01.htm",
+      "usedFor": [
+        "summary of costly signalling theory of religion and kibbutz field studies"
+      ],
+      "caveats": "Secondary summary of Sosis's papers, not the primary articles; primary studies are correlational field studies."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "defining-magic-religion-and-sorcery",
+      "title": "Defining magic, religion and sorcery",
+      "aliases": [
+        "magic vs religion",
+        "anthropology of magic"
+      ],
+      "discipline": "anthropology",
+      "taxonomy": [
+        "anthropology",
+        "magic-religion",
+        "magic-sorcery"
+      ],
+      "summary": {
+        "text": "Scholars long defined magic by contrast with religion and science; today most see those borders as drawn by cultures, not found in nature.",
+        "cite": [
+          {
+            "src": "oea-benussi-magic",
+            "quote": "magic is often understood against what supposedly it is not: typically, ‘proper’ religion and ‘rational’ science"
+          }
+        ]
+      },
+      "status": "theoretical",
+      "foundational": [
+        {
+          "text": "Victorian anthropologist E. B. Tylor defined religion as belief in spiritual beings, and was reluctant to rank magic alongside it.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "E.B. Tylor, who famously defined religion as ‘belief in Spiritual Beings’"
+            },
+            {
+              "src": "oea-benussi-magic",
+              "quote": "Scholars like Tylor, however, were reluctant to put religion – a respectable sphere of contemplation and worship – on the same footing as ‘base’ magic."
+            }
+          ]
+        },
+        {
+          "text": "James Frazer treated magic as a failed form of science: both assume the world runs on impersonal forces that can be manipulated, but magic gets those forces wrong.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "Frazer came to consider magic a failed attempt at science, as both systems were thought to share the idea that the universe is regulated by impersonal forces"
+            }
+          ]
+        },
+        {
+          "text": "Frazer also split magic into imitative magic (like affects like) and contagious magic (things once in contact keep a link), a distinction still widely used.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "Frazer’s typological distinction between imitative magic, based on similarity, and contagious magic, based on contact"
+            },
+            {
+              "src": "oea-benussi-magic",
+              "quote": "This distinction has become a staple in magical studies and even within magical milieus."
+            }
+          ]
+        },
+        {
+          "text": "Émile Durkheim separated magic from religion because magic is mostly a private undertaking that does not build a shared moral community, or 'Church'.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "being chiefly an individual endeavour, magic fails to generate proper ‘Churches’"
+            }
+          ]
+        },
+        {
+          "text": "Fieldworker Bronislaw Malinowski argued that people turn to magic when facing uncertainty and the unknown, as a buffer against anxiety.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "Malinowski thereby suggested that magic becomes psychologically salient when humans are confronted with the problem of the unknown"
+            }
+          ]
+        },
+        {
+          "text": "In his 1930s study of the Azande, E. E. Evans-Pritchard described witchcraft as the power to harm others by mystical means, sometimes without meaning to.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "The concept of witchcraft, i.e. the capability to cause harm to others through mystical means either deliberately or unwittingly"
+            }
+          ]
+        },
+        {
+          "text": "Later scholars increasingly doubt that clear lines between magic, religion and science can be objectively drawn, seeing them as cultural boundary-making.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "has more to do with cultural boundary-making and social normativities than with any ‘objective’ reality"
+            }
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "text": "The Azande knew perfectly well that, for example, termites could weaken a building; witchcraft answered a different question — why the collapse harmed this person rather than another.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "The Azande, however, were perfectly aware of non-magical causal links."
+            },
+            {
+              "src": "oea-benussi-magic",
+              "quote": "magic offered a framework to explain why something happened to a particular person and not someone else"
+            }
+          ]
+        },
+        {
+          "text": "Evans-Pritchard called this the 'second spear': the elephant that kills a hunter is the first cause, and witchcraft explains why it struck him.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "Evans-Pritchard famously described this as the theory of the ‘second spear’."
+            }
+          ]
+        },
+        {
+          "text": "Western categories translate poorly: the Islamic idea of siḥr, often rendered 'magic' or 'sorcery', also covers slander and malicious gossip.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "Islamic notion of siḥr, usually translated as magic or sorcery"
+            },
+            {
+              "src": "oea-benussi-magic",
+              "quote": "siḥr also includes slander, malicious gossip"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "status": "cultural-record",
+          "text": "Evans-Pritchard's Azande ethnography portrays witchcraft beliefs as a coherent way of explaining misfortune that also discouraged hostile behaviour.",
+          "caveat": "Interpretation of one 1930s ethnography; functionalist reading.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "Azande witchcraft theory thus inhibited socially disruptive behaviours"
+            },
+            {
+              "src": "oea-benussi-magic",
+              "quote": "framing it as a socially appropriate and culturally meaningful answer to the problem of a negative unknown"
+            }
+          ]
+        },
+        {
+          "status": "theoretical",
+          "text": "Historians have argued that the Victorian ranking of magic below religion drew on Protestant hostility to occult practice and on classical Greek categories.",
+          "caveat": "Argument associated with Stanley Tambiah; an interpretation, not a test.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "evolutionistic ideas of magic as distinct from and inferior to religion were likely fuelled by Protestantism’s deep dislike of occult practices"
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [
+        {
+          "claim": "Magic is a sign of irrational or 'primitive' minds.",
+          "correction": "Historical and ethnographic research finds that many lucid, sophisticated people practised magic, and anthropologists reject 'primitive' as a misleading label.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "Despite widespread prejudice, most specialists nowadays think this is not the case."
+            },
+            {
+              "src": "oea-benussi-magic",
+              "quote": "many reasonable, lucid, and intellectually sophisticated people, including great philosophers and artists of the past, dabbled in magic"
+            }
+          ]
+        },
+        {
+          "claim": "European witch-hunts were a medieval phenomenon.",
+          "correction": "Scholars place the witch-hunts in early modern Europe; medieval church authorities were often dismissive of magical threats.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "during the actual Middle Age, ecclesiastical authorities were dismissive of magical threats"
+            }
+          ]
+        }
+      ],
+      "history": [
+        {
+          "text": "Evans-Pritchard's work opened a long-running debate among anthropologists, psychologists and philosophers about the 'rationality' of magic.",
+          "cite": [
+            {
+              "src": "oea-benussi-magic",
+              "quote": "This realization led to the emergence of sustained debates on the ‘rationality’ of magic"
+            }
+          ]
+        }
+      ],
+      "openQuestions": [],
+      "prerequisites": [],
+      "related": [
+        "animism-and-shamanism",
+        "ritual-and-social-cohesion",
+        "divination-and-astrology",
+        "cognitive-science-of-religion"
+      ],
+      "terms": [
+        "sorcery",
+        "witchcraft-anthropological"
+      ],
+      "keywords": [
+        "magic",
+        "religion",
+        "sorcery",
+        "witchcraft",
+        "Frazer",
+        "Tylor",
+        "Durkheim",
+        "Malinowski",
+        "Evans-Pritchard",
+        "Azande",
+        "Golden Bough"
+      ]
+    },
+    {
+      "slug": "animism-and-shamanism",
+      "title": "Animism and shamanism",
+      "aliases": [
+        "new animism",
+        "shamans"
+      ],
+      "discipline": "anthropology",
+      "taxonomy": [
+        "anthropology",
+        "ritual-practice",
+        "shamanism-animism"
+      ],
+      "summary": {
+        "text": "Animism, Tylor's term, now names ways of treating other beings as sentient; 'shaman' is a comparative label for spirit specialists.",
+        "cite": [
+          {
+            "src": "oea-swancutt-animism",
+            "quote": "Animism is a particular sensibility and way of relating to various beings in the world."
+          }
+        ]
+      },
+      "status": "cultural-record",
+      "foundational": [
+        {
+          "text": "Animism involves treating other beings — animals, plants, spirits, places, even machines — as having awareness.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "It involves attributing sentience to other beings that may include persons, animals, plants, spirits, the environment, or even items of technology"
+            }
+          ]
+        },
+        {
+          "text": "Edward B. Tylor brought the word into anthropology, borrowing it from the eighteenth-century chemist and physician Georg Ernst Stahl.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "Tylor borrowed it from George Ernst Stahl, an eighteenth-century chemist and physician"
+            }
+          ]
+        },
+        {
+          "text": "Tylor proposed that the idea of souls came from reflecting on death and on figures seen in dreams and visions.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "he hypothesised that persons adopt an animistic sensibility when reflecting on ‘the differences between a living body and a dead one’"
+            }
+          ]
+        },
+        {
+          "text": "Tylor fitted animism into a social-evolutionist ladder from 'primitive' to 'modern' life, an idea that fieldwork later cast serious doubt on.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "Tylor championed the social evolutionary approach in anthropology"
+            },
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "obtained findings that cast serious doubt on the idea that societies represent levels of linear human progress"
+            }
+          ]
+        },
+        {
+          "text": "There is no single agreed definition of animism, and recent work treats it as one 'ontology' — a way of being in the world — among several.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "There is no set definition for animism, just as there is no set definition for spirits or souls."
+            },
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "Recently, anthropologists have approached animism as a particular ‘ontology’ in the world"
+            }
+          ]
+        },
+        {
+          "text": "Graham Harvey's label 'new animism' covers anthropologists who know their concepts differ from those of early scholars.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "many current anthropological works on animism are subsumed under what Graham Harvey, in a neo-pagan and eco-friendly vein, dubs the ‘new animism’"
+            }
+          ]
+        },
+        {
+          "text": "Shamans are usually described as go-betweens between worlds who often enter trance, unlike diviners, who need no special powers.",
+          "cite": [
+            {
+              "src": "oea-espirito-santo-divination",
+              "quote": "Shamans, while they can also practice divination, are considered intermediaries of sorts between worlds, and in most cases can fall into trance states."
+            }
+          ]
+        },
+        {
+          "text": "Comparative researchers group medicine men, mediums and prophets of religious movements under 'shaman' and note such figures recur across societies.",
+          "cite": [
+            {
+              "src": "singh-2018-cultural-evolution-shamanism",
+              "quote": "Shamans, including medicine men, mediums, and the prophets of religious movements, recur across human societies."
+            }
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "text": "An elderly Yukaghir hunter in Siberia told an anthropologist that animals, trees and rivers are 'people like us' because they move, grow and breathe.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "Vasili Shalugin, told me that animals, trees, and rivers are “people like us”"
+            },
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "It is these shared souls that imbue animals, trees, and rivers with a sentience that enables them like humans to move, grow, and breathe."
+            }
+          ]
+        },
+        {
+          "text": "Urban shamans in Stockholm, by contrast, treat everything as alive and filled with Spirit, so animist outlooks vary widely.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "Urban shamans in Stockholm tend to approach the world with an animistic sensibility"
+            },
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "‘everything is alive and permeated with “Spirit”’"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "status": "theoretical",
+          "text": "Manvir Singh proposes that shamanism recurs because practices evolve culturally to convince people a practitioner can influence unpredictable events.",
+          "caveat": "A target-article theory with commentaries; only the abstract was read.",
+          "cite": [
+            {
+              "src": "singh-2018-cultural-evolution-shamanism",
+              "quote": "shamanism is a set of traditions developed through cultural evolution that adapts to people's intuitions to convince observers that a practitioner can influence otherwise unpredictable, significant events"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "Singh reports that shamanism existed among nearly all documented hunter-gatherers.",
+          "caveat": "Depends on how broadly 'shaman' is defined; the category is comparative.",
+          "cite": [
+            {
+              "src": "singh-2018-cultural-evolution-shamanism",
+              "quote": "Shamanism also existed among nearly all documented hunter-gatherers"
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [
+        {
+          "claim": "Animism is just an early stage that religions grow out of.",
+          "correction": "That ladder was Tylor's social-evolutionist framing; animism can be studied without it, and modern technologies and science also appear in animistic worlds.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "it is possible to study animism without the comparative evolutionary angle"
+            },
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "Contemporary anthropological approaches show that modern technologies and science are also incorporated into animistic worlds."
+            }
+          ]
+        }
+      ],
+      "history": [
+        {
+          "text": "Social evolutionism lost influence in anthropology in the early twentieth century, though it never fully disappeared from popular thinking.",
+          "cite": [
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "The influence of social evolutionism waned in anthropology in the early twentieth century"
+            },
+            {
+              "src": "oea-swancutt-animism",
+              "quote": "social evolutionism never entirely disappeared from anthropology or from popular understandings"
+            }
+          ]
+        }
+      ],
+      "openQuestions": [],
+      "prerequisites": [],
+      "related": [
+        "defining-magic-religion-and-sorcery",
+        "divination-and-astrology",
+        "cognitive-science-of-religion"
+      ],
+      "terms": [
+        "animism",
+        "shamanism"
+      ],
+      "keywords": [
+        "animism",
+        "new animism",
+        "Tylor",
+        "shaman",
+        "shamanism",
+        "Yukaghir",
+        "ontology",
+        "spirits",
+        "souls"
+      ]
+    },
+    {
+      "slug": "ritual-and-social-cohesion",
+      "title": "Ritual and social cohesion",
+      "aliases": [
+        "collective effervescence",
+        "synchrony and bonding"
+      ],
+      "discipline": "anthropology",
+      "taxonomy": [
+        "anthropology",
+        "ritual-practice",
+        "ritual"
+      ],
+      "summary": {
+        "text": "Durkheim argued shared ritual unites groups through 'collective effervescence'; experiments link moving in sync to kinder behaviour, with caveats.",
+        "cite": [
+          {
+            "src": "rennung-goritz-2016-synchrony-meta",
+            "quote": "The notion that synchrony fosters social bonding dates back as far as Durkheim (1912)."
+          }
+        ]
+      },
+      "status": "supported-unresolved",
+      "foundational": [
+        {
+          "text": "Durkheim defined a religion as beliefs and practices about sacred things that bind followers into one moral community.",
+          "cite": [
+            {
+              "src": "iep-carls-durkheim",
+              "quote": "A religion is a unified system of beliefs and practices relative to sacred things"
+            }
+          ]
+        },
+        {
+          "text": "He called the charged moments when a group gathers to perform a ritual 'collective effervescence'.",
+          "cite": [
+            {
+              "src": "iep-carls-durkheim",
+              "quote": "Collective effervescence refers to moments in societal life when the group of individuals that makes up a society comes together in order to perform a religious ritual."
+            }
+          ]
+        },
+        {
+          "text": "For Durkheim, rituals must be repeated to renew a group's sense of unity.",
+          "cite": [
+            {
+              "src": "iep-carls-durkheim",
+              "quote": "religious rituals must be repeated in order to reaffirm the collective unity of a society"
+            }
+          ]
+        },
+        {
+          "text": "His 1912 theory rested on earlier ethnographies of Aboriginal Australian peoples by Spencer and Gillen.",
+          "cite": [
+            {
+              "src": "pizarro-2022-collective-effervescence-meta",
+              "quote": "based on the ethnographies conducted by Spencer and Gillen (1898) with native tribes of Australia"
+            }
+          ]
+        },
+        {
+          "text": "Modern psychologists describe collective effervescence as intense shared emotion and a sense of unison at rituals, ceremonies, celebrations and demonstrations.",
+          "cite": [
+            {
+              "src": "pizarro-2022-collective-effervescence-meta",
+              "quote": "a state of intense shared emotional activation and sense of unison that emerges during instances of collective behavior, like demonstrations, rituals, ceremonies, celebrations, and others"
+            }
+          ]
+        },
+        {
+          "text": "Interpersonal synchrony — people's movements or sensations lining up in time — is common in rituals as well as everyday life.",
+          "cite": [
+            {
+              "src": "rennung-goritz-2016-synchrony-meta",
+              "quote": "interpersonal synchrony is part of many rituals and also occurs in mundane events"
+            }
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "text": "Sociologist Randall Collins extended these ideas into an 'interaction ritual' theory of social life.",
+          "cite": [
+            {
+              "src": "pizarro-2022-collective-effervescence-meta",
+              "quote": "Collins' (2004) developed an interaction ritual theory"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "status": "supported-unresolved",
+          "text": "A meta-analysis of 60 experiments found a medium-sized effect of acting in synchrony on prosocial attitudes and behaviour.",
+          "caveat": "Experimenter effects and intentionality moderated the effect; mainly lab experiments, not real rituals.",
+          "cite": [
+            {
+              "src": "rennung-goritz-2016-synchrony-meta",
+              "quote": "meta-analyzed 60 published and unpublished experiments"
+            },
+            {
+              "src": "rennung-goritz-2016-synchrony-meta",
+              "quote": "The results reveal a medium effect of interpersonal synchrony on prosociality with regard to both attitudes and behaviors."
+            },
+            {
+              "src": "rennung-goritz-2016-synchrony-meta",
+              "quote": "experimenter effects and intentionality moderate these effects"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "A 2022 meta-analysis of 50 studies (182,738 participants) found collective effervescence strongly associated with self-transcendent emotions and group identity.",
+          "caveat": "Associations, not causal tests; designs were cross-sectional and longitudinal across varied gatherings.",
+          "cite": [
+            {
+              "src": "pizarro-2022-collective-effervescence-meta",
+              "quote": "meta-analytical integration (k = 50, N = 182,738)"
+            },
+            {
+              "src": "pizarro-2022-collective-effervescence-meta",
+              "quote": "Results indicate that CE strongly associates with Individual Emotions –in particular, Self-Transcendent Emotions– and Communal Sharing constructs"
+            },
+            {
+              "src": "pizarro-2022-collective-effervescence-meta",
+              "quote": "The studies involved various designs (cross-sectional and longitudinal)"
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [],
+      "history": [],
+      "openQuestions": [],
+      "prerequisites": [],
+      "related": [
+        "defining-magic-religion-and-sorcery",
+        "cognitive-science-of-religion",
+        "mysticism-and-mystical-experience"
+      ],
+      "terms": [
+        "ritual",
+        "collective-effervescence"
+      ],
+      "keywords": [
+        "ritual",
+        "Durkheim",
+        "collective effervescence",
+        "synchrony",
+        "social bonding",
+        "prosociality",
+        "meta-analysis"
+      ]
+    },
+    {
+      "slug": "divination-and-astrology",
+      "title": "Divination and astrology",
+      "aliases": [
+        "omens",
+        "oracles",
+        "oracle bones"
+      ],
+      "discipline": "anthropology",
+      "taxonomy": [
+        "anthropology",
+        "ritual-practice",
+        "divination"
+      ],
+      "summary": {
+        "text": "Divination — seeking answers or forecasts by reading signs — is documented worldwide, from Mesopotamian omen lists to Shang oracle bones.",
+        "cite": [
+          {
+            "src": "oea-espirito-santo-divination",
+            "quote": "Divination is a widespread cultural practice that takes varied forms worldwide."
+          }
+        ]
+      },
+      "status": "cultural-record",
+      "foundational": [
+        {
+          "text": "Divination can diagnose a problem, forecast events, or aim to change a person's fate.",
+          "cite": [
+            {
+              "src": "oea-espirito-santo-divination",
+              "quote": "It can be diagnostic, forecasting, and interventionist"
+            }
+          ]
+        },
+        {
+          "text": "In 44 BC the Roman writer Cicero split divination into inspired kinds, like dreams, and skilled kinds, like astrology.",
+          "cite": [
+            {
+              "src": "oea-espirito-santo-divination",
+              "quote": "written in 44 BC, the Roman philosopher Cicero distinguishes between inspirational kinds of divination, such as visions or dreams, and those requiring some form of trained skill, such as astrology"
+            }
+          ]
+        },
+        {
+          "text": "Under that scheme, the oracles, seers and prophets of ancient Greece belong to the inspired kind.",
+          "cite": [
+            {
+              "src": "oea-espirito-santo-divination",
+              "quote": "Oracles, seers, or prophets in Ancient Greece would be considered part of the first lot."
+            }
+          ]
+        },
+        {
+          "text": "Babylonian scholars wrote omens as 'If P then Q' rules, reading signs in the sky and in the organs of sacrificed sheep.",
+          "cite": [
+            {
+              "src": "rochberg-2018-science-ancient-mesopotamia",
+              "quote": "particularly those from the heavens and from the exta of sacrificed sheep, were typically formulated in the casuistic, or case form “If P then Q,” style"
+            }
+          ]
+        },
+        {
+          "text": "The omen series Enūma Anu Enlil grew to cover the moon, sun, planets, fixed stars and weather, and the bārû specialised in reading livers and entrails.",
+          "cite": [
+            {
+              "src": "rochberg-2018-science-ancient-mesopotamia",
+              "quote": "Eventually the canonical Enūma Anu Enlil encompassed a range of phenomena of the moon, sun, planets, fixed stars, and weather."
+            },
+            {
+              "src": "rochberg-2018-science-ancient-mesopotamia",
+              "quote": "(bārû), i.e., the diviner expert in extispicy"
+            }
+          ]
+        },
+        {
+          "text": "In late Shang China (about 1300–1050 BC), inscriptions carved on turtle shells and animal shoulder blades recorded divinations and events.",
+          "cite": [
+            {
+              "src": "sinica-oracle-bone-inscriptions",
+              "quote": "the ancient Chinese characters carved on tortoise shells and animal scapulas (shoulder blades)"
+            },
+            {
+              "src": "sinica-oracle-bone-inscriptions",
+              "quote": "The oracle bone inscriptions were mainly used for divination and keeping records of events happened in the late Shang Dynasty (~1300 BC - 1050 BC)."
+            }
+          ]
+        },
+        {
+          "text": "Divination is not confined to 'traditional' societies; for many peoples it is a trusted way of knowing and deciding.",
+          "cite": [
+            {
+              "src": "oea-espirito-santo-divination",
+              "quote": "Importantly, divination does not just belong to ‘traditional’ societies."
+            },
+            {
+              "src": "oea-espirito-santo-divination",
+              "quote": "both a way of knowing, and a trusted means of decision-making"
+            }
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "text": "Many anthropologists set aside whether oracles 'work' and study instead how diviners interpret results using social knowledge.",
+          "cite": [
+            {
+              "src": "oea-espirito-santo-divination",
+              "quote": "The assumption of some anthropologists is that oracular systems don’t really work, and that what matters about them is interpretation, not divine or mystical intervention of any kind."
+            }
+          ]
+        },
+        {
+          "text": "Omar Khayyam Moore argued that Naskapi shoulder-blade divination helped hunters by making their choices effectively random.",
+          "cite": [
+            {
+              "src": "oea-espirito-santo-divination",
+              "quote": "Omar Khayyam Moore argued that divination is instrumental in the tribe’s life-supporting hunting endeavours because it randomises human behaviour"
+            }
+          ]
+        },
+        {
+          "text": "Rochberg notes that systematic omen lists are one reason historians link Mesopotamian divination to the history of science.",
+          "cite": [
+            {
+              "src": "rochberg-2018-science-ancient-mesopotamia",
+              "quote": "Compilations of omens in lists represent the result of scholarly systematization and theorization about the meaning of signs, thus establishing in our minds their connection to science."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "status": "established",
+          "text": "The discovery of the Shang oracle bones gave the first archaeological confirmation that the Shang dynasty, described in Sima Qian's history, existed.",
+          "caveat": "Museum exhibition text.",
+          "cite": [
+            {
+              "src": "sinica-oracle-bone-inscriptions",
+              "quote": "The discovery of oracle bone inscriptions provides the first scientific verification of Sima Qian's historiography and proves the existence of the Shang Dynasty."
+            }
+          ]
+        },
+        {
+          "status": "established",
+          "text": "Astrology's claims have been put to controlled tests: a 1985 Nature paper reported two double-blind tests of whether natal charts describe personality.",
+          "caveat": "Only the abstract was read, so the result is not reported here.",
+          "cite": [
+            {
+              "src": "carlson-1985-double-blind-astrology",
+              "quote": "Two double-blind tests were made of the thesis that astrological ‘natal charts’ can be used to describe accurately personality traits of test subjects."
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [],
+      "history": [
+        {
+          "text": "A single 1936 pit at Xiaotun (YH127) yielded 17,096 inscribed oracle-bone pieces.",
+          "cite": [
+            {
+              "src": "sinica-oracle-bone-inscriptions",
+              "quote": "The oracle bones with inscriptions unearthed out of this pit amount to 17,096 pieces."
+            }
+          ]
+        }
+      ],
+      "openQuestions": [],
+      "prerequisites": [],
+      "related": [
+        "astrology-and-the-history-of-astronomy",
+        "animism-and-shamanism",
+        "defining-magic-religion-and-sorcery"
+      ],
+      "terms": [
+        "divination",
+        "omen",
+        "astrology"
+      ],
+      "keywords": [
+        "divination",
+        "oracle",
+        "omen",
+        "extispicy",
+        "Enuma Anu Enlil",
+        "oracle bones",
+        "Shang",
+        "Cicero",
+        "astrology test",
+        "Carlson"
+      ]
+    },
+    {
+      "slug": "mysticism-and-mystical-experience",
+      "title": "Mysticism and mystical experience",
+      "aliases": [
+        "mystical experience",
+        "religious experience"
+      ],
+      "discipline": "anthropology",
+      "taxonomy": [
+        "anthropology",
+        "magic-religion",
+        "mysticism"
+      ],
+      "summary": {
+        "text": "Mysticism spans practices, texts and experiences aimed at transformation; scientists study reported mystical experiences without settling what they mean.",
+        "cite": [
+          {
+            "src": "sep-jones-mysticism",
+            "quote": "a constellation of distinctive practices, discourses, texts, institutions, traditions, and experiences aimed at human transformation"
+          }
+        ]
+      },
+      "status": "reported-experience",
+      "foundational": [
+        {
+          "text": "William James's Varieties of Religious Experience steered philosophers toward 'mystical experiences' that are claimed to give knowledge.",
+          "cite": [
+            {
+              "src": "sep-jones-mysticism",
+              "quote": "Under the influence of William James’ Varieties of Religious Experience, philosophical interest in mysticism has primarily focused on distinctive, allegedly knowledge-giving “mystical experiences.”"
+            }
+          ]
+        },
+        {
+          "text": "Such experiences are described as 'noetic' — felt to give real insight — and James also held ineffability, being beyond words, to be essential.",
+          "cite": [
+            {
+              "src": "sep-jones-mysticism",
+              "quote": "Both introvertive and extrovertive mystical experiences are allegedly “noetic,” i.e., giving knowledge of what a subject apprehends"
+            },
+            {
+              "src": "sep-jones-mysticism",
+              "quote": "deemed absolute ineffability or indescribability to be an essential mark of mysticism"
+            }
+          ]
+        },
+        {
+          "text": "Walter Stace distinguished 'extrovertive' experiences, which include the senses, from 'introvertive' ones, which do not.",
+          "cite": [
+            {
+              "src": "sep-jones-mysticism",
+              "quote": "Walter Stace (1960) fixed the distinction between “extrovertive” and “introvertive” mystical experiences in philosophy of mysticism."
+            }
+          ]
+        },
+        {
+          "text": "Reports go back centuries or more, from Plotinus to Rumi and Teresa of Avila, and also occur outside any religious setting.",
+          "cite": [
+            {
+              "src": "barrett-griffiths-2018-hallucinogens-mystical",
+              "quote": "Reports of mystical-type experiences date back many centuries (e.g. in the case of Rumi or St. Teresa of Avila), if not millennia (i.e. in the case of Plotinus)"
+            },
+            {
+              "src": "barrett-griffiths-2018-hallucinogens-mystical",
+              "quote": "experiences identified as mystical have been encountered in secular contexts outside of the framework of any traditional religious or spiritual practice or interpretation"
+            }
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "text": "Essentialists hold that mystical experiences share a common core across traditions, while constructivists say culture shapes the experience itself.",
+          "cite": [
+            {
+              "src": "sep-jones-mysticism",
+              "quote": "essentialists argue either that there is only one type of mystical experience or that all types of mystical experiences share common phenomenological features"
+            },
+            {
+              "src": "sep-jones-mysticism",
+              "quote": "assert the conceptual “construction” of mystical experiences by cultural influences"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "status": "supported-unresolved",
+          "text": "In a double-blind study of 36 volunteers, 61% met criteria for a 'complete mystical experience' after psilocybin, versus 11% after methylphenidate.",
+          "caveat": "Small screened sample in a controlled lab; outcomes are questionnaire self-reports; not a recommendation of drug use.",
+          "cite": [
+            {
+              "src": "barrett-griffiths-2018-hallucinogens-mystical",
+              "quote": "which were administered in separate sessions to each of 36 participants individually"
+            },
+            {
+              "src": "barrett-griffiths-2018-hallucinogens-mystical",
+              "quote": "during psilocybin sessions (61% of participants), but not during methylphenidate sessions (11% of participants)"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "Neuroscientists have found different brain-activity patterns for different kinds of mystical experience and meditation.",
+          "caveat": "Neural correlates are proposals; links to specific features remain tentative.",
+          "cite": [
+            {
+              "src": "sep-jones-mysticism",
+              "quote": "neuroscientists have found different patterns of activity in the brain for different types of mystical experiences and meditative practices"
+            }
+          ]
+        },
+        {
+          "status": "theoretical",
+          "text": "Barrett and Griffiths propose that changes in the brain's default mode network relate to feelings of unity and timelessness.",
+          "caveat": "A proposed model, not an established mechanism.",
+          "cite": [
+            {
+              "src": "barrett-griffiths-2018-hallucinogens-mystical",
+              "quote": "changes in the default mode network (DMN) of the brain as they relate to the experiences of unity and transcendence of time and space"
+            }
+          ]
+        },
+        {
+          "status": "philosophical",
+          "text": "Identifying the brain activity during a mystical experience does not by itself confirm or refute mystics' claims.",
+          "caveat": "",
+          "cite": [
+            {
+              "src": "sep-jones-mysticism",
+              "quote": "merely identifying the activity does not discredit mystical claims"
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [
+        {
+          "claim": "A brain scan can prove mystical experiences are 'just' brain activity — or prove they are real contact with the divine.",
+          "correction": "Philosophers note that neuroscientific accounts of brain activity during these experiences are neutral on that question.",
+          "cite": [
+            {
+              "src": "sep-jones-mysticism",
+              "quote": "neuroscientific accounts of activity occurring in the brain during mystical experiences are neutral to whether that activity is all there is to producing the experiences"
+            }
+          ]
+        }
+      ],
+      "history": [
+        {
+          "text": "The 1960s 'Good Friday experiment' was an early drug study of mystical experience, but it had major flaws, including a narrow sample of seminary students.",
+          "cite": [
+            {
+              "src": "barrett-griffiths-2018-hallucinogens-mystical",
+              "quote": "the Good Friday experiment had significant limitations, including limited generality due to the highly selective demographics of the participants (seminary students)"
+            }
+          ]
+        }
+      ],
+      "openQuestions": [],
+      "prerequisites": [],
+      "related": [
+        "ritual-and-social-cohesion",
+        "cognitive-science-of-religion",
+        "animism-and-shamanism"
+      ],
+      "terms": [
+        "mysticism"
+      ],
+      "keywords": [
+        "mysticism",
+        "mystical experience",
+        "William James",
+        "ineffable",
+        "noetic",
+        "Stace",
+        "constructivism",
+        "psilocybin",
+        "default mode network"
+      ]
+    },
+    {
+      "slug": "alchemy-and-the-origins-of-chemistry",
+      "title": "Alchemy and the origins of chemistry",
+      "aliases": [
+        "chymistry",
+        "philosophers' stone"
+      ],
+      "discipline": "history",
+      "taxonomy": [
+        "history",
+        "science-and-magic",
+        "alchemy"
+      ],
+      "summary": {
+        "text": "Alchemy sought to transform matter, famously base metals into gold; historians now see its practical lab work as part of chemistry's heritage.",
+        "cite": [
+          {
+            "src": "shi-principe-2013-secrets-of-alchemy",
+            "quote": "Alchemy is now increasingly recognized as a fundamental part of the heritage of chemistry"
+          }
+        ]
+      },
+      "status": "established",
+      "foundational": [
+        {
+          "text": "Alchemy arose in Greco-Roman Egypt, probably in the third century AD, when craft and philosophical traditions merged.",
+          "cite": [
+            {
+              "src": "shi-principe-2013-secrets-of-alchemy",
+              "quote": "Their merger—probably in the third century AD—gave rise to the independent discipline of alchemy."
+            }
+          ]
+        },
+        {
+          "text": "Its central dream was the philosophers' stone, a substance said to turn base metals into gold.",
+          "cite": [
+            {
+              "src": "shi-principe-2013-secrets-of-alchemy",
+              "quote": "the philosophers’ stone—a material supposedly able to transmute base metals into gold"
+            }
+          ]
+        },
+        {
+          "text": "Zosimos of Panopolis, active around 300 AD, described stills and other apparatus, and credited an earlier alchemist, Maria, with gentle water-bath heating.",
+          "cite": [
+            {
+              "src": "shi-principe-2013-secrets-of-alchemy",
+              "quote": "Zosimos was active around 300 AD. He was born in the Upper Egyptian city of Panopolis, now called Akhmim."
+            },
+            {
+              "src": "shi-principe-2013-secrets-of-alchemy",
+              "quote": "Maria’s techniques include a method of gentle, even heating using a bath of hot water rather than an open flame."
+            }
+          ]
+        },
+        {
+          "text": "Writings attributed to Jābir ibn Hayyān treated all metals as mixes of idealised 'Mercury' and 'Sulfur', so in theory any metal could be purified into gold.",
+          "cite": [
+            {
+              "src": "shi-tuttle-2012-jabir",
+              "quote": "Jābir understood all metals to be a blend of the abstract elements Mercury and Sulfur"
+            },
+            {
+              "src": "shi-tuttle-2012-jabir",
+              "quote": "they could be transformed into gold by manipulating and purifying the combination"
+            }
+          ]
+        },
+        {
+          "text": "Alchemists also made dyes, inks, imitation gems, explosives and acids, using methods like distillation and crystallisation.",
+          "cite": [
+            {
+              "src": "shi-tuttle-2012-jabir",
+              "quote": "Alchemists were not only concerned with producing gold: they made dyes, inks, imitation gemstones, explosives, acids, and the like."
+            }
+          ]
+        },
+        {
+          "text": "Paracelsus (c. 1493–1541) argued for drugs that target a disease, yet his embrace of magic was just as sincere.",
+          "cite": [
+            {
+              "src": "shi-drago-2020-paracelsus",
+              "quote": "his argument for targeted drugs that would attack a disease rather than merely rebalance the humors"
+            },
+            {
+              "src": "shi-drago-2020-paracelsus",
+              "quote": "Paracelsus’s embrace of magic was as sincere and as deeply embedded as any other aspect of his practice."
+            }
+          ]
+        },
+        {
+          "text": "Robert Boyle, a founder of experimental chemistry, practised alchemy all his life and believed he had witnessed transmutation.",
+          "cite": [
+            {
+              "src": "shi-boyle-biography",
+              "quote": "Indeed he practiced alchemy until the end of his life, believed that he had witnessed transmutation"
+            }
+          ]
+        },
+        {
+          "text": "Isaac Newton left about a million words of alchemical writing in his own hand.",
+          "cite": [
+            {
+              "src": "shi-meyer-2016-newton-starkey",
+              "quote": "left a million words of alchemical material written in his own hand"
+            }
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "text": "Jābir's very identity is uncertain: thousands of works carry his name, but no surviving manuscript is in his own hand.",
+          "cite": [
+            {
+              "src": "shi-tuttle-2012-jabir",
+              "quote": "Thousands of works have been attributed to him, and hundreds of manuscripts have survived, though none written in his own hand."
+            }
+          ]
+        },
+        {
+          "text": "Boyle explained matter as particles in motion (corpuscularism), replacing Aristotle's four elements and Paracelsus's salt, sulfur and mercury.",
+          "cite": [
+            {
+              "src": "shi-boyle-biography",
+              "quote": "corpuscularism discussed reality and change in terms of particles and their motion"
+            }
+          ]
+        },
+        {
+          "text": "Historian William Newman showed that 'Eirenaeus Philalethes', an alchemical author read by Boyle and Newton, was the American George Starkey.",
+          "cite": [
+            {
+              "src": "shi-meyer-2016-newton-starkey",
+              "quote": "Eirenaeus Philalethes—who produced some of the most significant writings on alchemy in the 17th century and who influenced Boyle and Newton—was Starkey’s alter ego."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "status": "established",
+          "text": "Lead cannot be turned into gold by chemical means; it would take a particle accelerator.",
+          "caveat": "",
+          "cite": [
+            {
+              "src": "shi-drago-2020-paracelsus",
+              "quote": "lead cannot become gold (at least not without a particle accelerator)"
+            }
+          ]
+        },
+        {
+          "status": "established",
+          "text": "Nineteenth-century transmutation claims by Cyprien Tiffereau failed when he and others tried to repeat them in Paris.",
+          "caveat": "",
+          "cite": [
+            {
+              "src": "shi-principe-2013-secrets-of-alchemy",
+              "quote": "neither he nor others could replicate his results in Paris"
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [
+        {
+          "claim": "Alchemists stumbled about mixing things at random.",
+          "correction": "Historians find guiding theories and a coherent research programme in alchemical texts such as those of Zosimos.",
+          "cite": [
+            {
+              "src": "shi-principe-2013-secrets-of-alchemy",
+              "quote": "Today there is a common misconception that alchemists worked more or less blindly"
+            },
+            {
+              "src": "shi-principe-2013-secrets-of-alchemy",
+              "quote": "Guiding theories are certainly discernible in his writings."
+            }
+          ]
+        },
+        {
+          "claim": "Alchemists were simply modern chemists born too early.",
+          "correction": "Figures like Paracelsus combined chemistry with theology and magic, and those parts cannot be stripped away.",
+          "cite": [
+            {
+              "src": "shi-drago-2020-paracelsus",
+              "quote": "Paracelsus dealt simultaneously with theology, medicine, humanity, chemistry, and magic"
+            }
+          ]
+        }
+      ],
+      "history": [
+        {
+          "text": "Gold-making remained part of chemistry until the 1720s, when making medicines proved more rewarding.",
+          "cite": [
+            {
+              "src": "shi-meyer-2016-newton-starkey",
+              "quote": "remained a part of chemistry until the 1720s, when alchemists found something even more valuable—drugs"
+            }
+          ]
+        }
+      ],
+      "openQuestions": [],
+      "prerequisites": [],
+      "related": [
+        "periodic-table-organisation",
+        "astrology-and-the-history-of-astronomy",
+        "defining-magic-religion-and-sorcery"
+      ],
+      "terms": [
+        "alchemy",
+        "philosophers-stone",
+        "transmutation"
+      ],
+      "keywords": [
+        "alchemy",
+        "chymistry",
+        "philosophers' stone",
+        "transmutation",
+        "Jabir",
+        "Geber",
+        "Paracelsus",
+        "Boyle",
+        "Newton",
+        "Zosimos",
+        "Starkey"
+      ]
+    },
+    {
+      "slug": "astrology-and-the-history-of-astronomy",
+      "title": "Astrology and the history of astronomy",
+      "aliases": [
+        "astrology vs astronomy"
+      ],
+      "discipline": "history",
+      "taxonomy": [
+        "history",
+        "science-and-magic",
+        "astrology-astronomy-history"
+      ],
+      "summary": {
+        "text": "For most of history astrology and astronomy were intertwined: omen-reading drove Babylonian sky records, and Ptolemy and Kepler practised both.",
+        "cite": [
+          {
+            "src": "cam-hps-starry-astrology",
+            "quote": "is one of the most important historical contexts in which astronomy developed"
+          }
+        ]
+      },
+      "status": "established",
+      "foundational": [
+        {
+          "text": "Astrology — belief that the planets physically influence Earth — gave astronomers both motives and paid work.",
+          "cite": [
+            {
+              "src": "cam-hps-starry-astrology",
+              "quote": "Astrology served as a motivation as well as a means of gainful employment for astronomers."
+            }
+          ]
+        },
+        {
+          "text": "Babylonian scholars carefully recorded Venus's positions because they read it as an omen for weather, war, famine and kings.",
+          "cite": [
+            {
+              "src": "cam-hps-starry-astrology",
+              "quote": "The Babylonians meticulously compiled tablets of the position of Venus, as it was believed to signify omens for weather, war, famine, diseases, rulers and kingdoms."
+            }
+          ]
+        },
+        {
+          "text": "In Mesopotamia, mathematical models for predicting the sky seem to have arisen together with reading the sky as signs.",
+          "cite": [
+            {
+              "src": "rochberg-2018-science-ancient-mesopotamia",
+              "quote": "the development of mathematical models for their prediction seem to have arisen together with the attention to the phenomena as signs"
+            }
+          ]
+        },
+        {
+          "text": "Babylonian base-60 numbering passed into Western astronomy and survives in how we measure degrees of arc and time.",
+          "cite": [
+            {
+              "src": "rochberg-2018-science-ancient-mesopotamia",
+              "quote": "Babylonian sexagesimal place value notation entered the stream of the Western scientific astronomical tradition"
+            }
+          ]
+        },
+        {
+          "text": "Ptolemy presented his astrology book, the Tetrabiblos, as the second part of astronomy, after the Syntaxis (Almagest).",
+          "cite": [
+            {
+              "src": "cam-hps-starry-ptolemy-astrology",
+              "quote": "It is, indeed, presented as the second part of the study of astronomy of which the Syntaxis was the first"
+            }
+          ]
+        },
+        {
+          "text": "In the medieval Latin West the words 'astrology' and 'astronomy' were long used interchangeably.",
+          "cite": [
+            {
+              "src": "cam-hps-starry-astrology",
+              "quote": "In the Latin West, the terms astrology and astronomy were interchangeable for a long time."
+            }
+          ]
+        },
+        {
+          "text": "Kepler drew up at least 800 surviving horoscopes, and one historian argues his planetary astronomy grew partly from his astrology.",
+          "cite": [
+            {
+              "src": "cam-hps-starry-kepler-astrology",
+              "quote": "At least 800 horoscopes drawn up by Kepler are still extant"
+            },
+            {
+              "src": "cam-hps-starry-kepler-astrology",
+              "quote": "had he not been an astrologer he would very probably have failed to produced his planetary astronomy in the form we have it"
+            }
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "text": "Late Babylonian horoscopes took their planetary positions from astronomical Almanacs and Diaries.",
+          "cite": [
+            {
+              "src": "rochberg-2018-science-ancient-mesopotamia",
+              "quote": "These same astronomical texts, namely the Almanacs and Diaries, were very likely used as sources for the zodiacal positions of the planets quoted in cuneiform horoscopes."
+            }
+          ]
+        },
+        {
+          "text": "Kepler harshly criticised traditional astrology and kept only the 'aspects', the angles between planets, Moon and Sun.",
+          "cite": [
+            {
+              "src": "sep-kepler",
+              "quote": "are all he wishes to save from the old astrology, which he harshly criticizes"
+            }
+          ]
+        },
+        {
+          "text": "Astrology was tied to medicine: medical students at Bologna studied astrology for four years, including Ptolemy's Almagest.",
+          "cite": [
+            {
+              "src": "cam-hps-starry-astrology",
+              "quote": "students of medicine at Bologna, for instance, learnt astrology for four years, including grounding in Euclid's geometry and Ptolemy's Almagest"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "status": "established",
+          "text": "Modern scientists have tested astrology directly, for example with double-blind tests of natal charts published in Nature in 1985.",
+          "caveat": "Only the abstract was read; the outcome is not reported here.",
+          "cite": [
+            {
+              "src": "carlson-1985-double-blind-astrology",
+              "quote": "Two double-blind tests were made of the thesis that astrological ‘natal charts’ can be used to describe accurately personality traits of test subjects."
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [
+        {
+          "claim": "Astrology was always seen as separate from, and opposed to, real astronomy.",
+          "correction": "For centuries the two were taught and practised together, by figures including Ptolemy and Kepler.",
+          "cite": [
+            {
+              "src": "cam-hps-starry-astrology",
+              "quote": "In the Latin West, the terms astrology and astronomy were interchangeable for a long time."
+            }
+          ]
+        }
+      ],
+      "history": [
+        {
+          "text": "Astrology also had long-standing critics: the emperor Constantine made divination a capital offence in 357, and later critics included Oresme, Pico della Mirandola and Luther.",
+          "cite": [
+            {
+              "src": "cam-hps-starry-astrology",
+              "quote": "Constantine thus made divination a capital offence in 357, a ban repeated in 373 and 409"
+            },
+            {
+              "src": "cam-hps-starry-astrology",
+              "quote": "Important critiques of astrology in the Latin West included Nicole Oresme, Thomas Bradwardine, Giovanni Pico della Mirandola, and Martin Luther."
+            }
+          ]
+        }
+      ],
+      "openQuestions": [],
+      "prerequisites": [],
+      "related": [
+        "keplers-laws-of-planetary-motion",
+        "divination-and-astrology",
+        "alchemy-and-the-origins-of-chemistry"
+      ],
+      "terms": [
+        "astrology",
+        "horoscope"
+      ],
+      "keywords": [
+        "astrology",
+        "astronomy",
+        "Babylonian astronomy",
+        "Enuma Anu Enlil",
+        "Ptolemy",
+        "Tetrabiblos",
+        "Almagest",
+        "Kepler",
+        "horoscope",
+        "sexagesimal"
+      ]
+    },
+    {
+      "slug": "cognitive-science-of-religion",
+      "title": "Cognitive science of religion",
+      "aliases": [
+        "CSR",
+        "minimally counterintuitive concepts",
+        "costly signalling"
+      ],
+      "discipline": "psychology",
+      "taxonomy": [
+        "psychology",
+        "social-cultural",
+        "cognitive-science-religion"
+      ],
+      "summary": {
+        "text": "Cognitive science of religion asks why religious ideas are so widespread and how ordinary thinking makes them easy to learn and pass on.",
+        "cite": [
+          {
+            "src": "bps-barrett-burdett-2011-csr",
+            "quote": "attempting to understand the reasons for initial acquisition, recurrence, and continued transmission of religious concepts and behaviour"
+          }
+        ]
+      },
+      "status": "theoretical",
+      "foundational": [
+        {
+          "text": "Experiments suggest young children tend to see natural things as purposefully designed, which may make creator ideas feel intuitive.",
+          "cite": [
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "have propensities to see things in the natural world as purposefully designed"
+            },
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "Kelemen suggests that children may be particularly receptive to the idea of a creator deity"
+            }
+          ]
+        },
+        {
+          "text": "Pascal Boyer argued that 'minimally counterintuitive' ideas — ordinary except for one or two odd twists — spread best.",
+          "cite": [
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "ideas that are mostly intuitive but have just a little tweak or two are the best candidates for transmission"
+            }
+          ]
+        },
+        {
+          "text": "A carpet that behaves normally except that it can fly is a classic example of such an idea.",
+          "cite": [
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "An example would be a carpet that behaves in all respects like a normal carpet, except that it can fly."
+            }
+          ]
+        },
+        {
+          "text": "Stewart Guthrie proposed that an evolved readiness to detect human-like agents may encourage belief in gods; this idea has been little tested.",
+          "cite": [
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "Stewart Guthrie's argument that an evolved system for detecting human-like intentional agency in our environments may encourage belief in gods"
+            },
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "may encourage belief in gods (Guthrie, 1993), has been under-studied"
+            }
+          ]
+        },
+        {
+          "text": "Other researchers argue religion persisted because it makes communities more cooperative.",
+          "cite": [
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "religious ideas and practices somehow yield communities of people that are more cooperative or prosocial than they would be otherwise"
+            }
+          ]
+        },
+        {
+          "text": "Costly signalling theory says demanding religious practices show commitment, signalling who can be trusted to cooperate.",
+          "cite": [
+            {
+              "src": "bu-whitney-2008-sosis-review",
+              "quote": "Costly behaviors then function as signals to other members of the group that the person is committed and therefore trustworthy and suitable for cooperation."
+            }
+          ]
+        }
+      ],
+      "intermediate": [],
+      "evidence": [
+        {
+          "status": "supported-unresolved",
+          "text": "Early studies found slightly counterintuitive ideas easier to remember, but later studies gave mixed results.",
+          "caveat": "Debate over how to define and code 'counterintuitive'.",
+          "cite": [
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "subsequent studies provided more mixed results"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "Children aged 7 to 9 recalled story concepts with one or two violations of expectation better than ordinary ones, but not those with three.",
+          "caveat": "Single research group; story-based stimuli.",
+          "cite": [
+            {
+              "src": "banerjee-2013-mci-children",
+              "quote": "Seven-to-nine-year old children who listened to a story including both intuitive and counterintuitive concepts"
+            },
+            {
+              "src": "banerjee-2013-mci-children",
+              "quote": "recalled the counterintuitive concepts containing one (Experiment 1) or two (Experiment 2) but not three (Experiment 3) violations"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "Another study found that concepts breaking cultural expectations were remembered better than those breaking ontological ones, complicating the MCI story.",
+          "caveat": "Single study.",
+          "cite": [
+            {
+              "src": "porubanova-2014-expectation-violating",
+              "quote": "Concepts that violate cultural expectations, or counter-schematic, were remembered to a greater extent compared with concepts that violate ontological expectations and with intuitive concepts"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "Whether religious 'priming' boosts prosocial behaviour is disputed: one bias correction erased the effect, another kept it.",
+          "caveat": "Authors call for a large preregistered replication.",
+          "cite": [
+            {
+              "src": "van-elk-2015-religious-priming",
+              "quote": "suggests that the effect of religious priming is driven solely by publication bias"
+            },
+            {
+              "src": "van-elk-2015-religious-priming",
+              "quote": "an analysis using Bayesian bias correction suggests the presence of a religious priming effect"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "In field studies of Israeli kibbutzim, the most religious communities showed the highest cooperation, as costly signalling predicts.",
+          "caveat": "Correlational field studies, summarised in a secondary review.",
+          "cite": [
+            {
+              "src": "bu-whitney-2008-sosis-review",
+              "quote": "the most religious, and therefore most highly committed, show the highest levels of cooperation"
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [
+        {
+          "claim": "Cognitive science of religion proves religious beliefs are false (or true).",
+          "correction": "Its researchers study how minds acquire and pass on ideas; that question is separate from whether any belief is true.",
+          "cite": [
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "Whether any given religious beliefs are true or false, helpful or harmful, to be realised and successfully transmitted they must enjoy some support by human cognitive systems."
+            }
+          ]
+        }
+      ],
+      "history": [],
+      "openQuestions": [
+        {
+          "text": "Researchers say the teleology findings still need replication with new stimuli, methods and cultures.",
+          "cite": [
+            {
+              "src": "bps-barrett-burdett-2011-csr",
+              "quote": "These intriguing findings would certainly be strengthened by replications with additional stimuli sets, alternative methods, and with different cultural populations."
+            }
+          ]
+        }
+      ],
+      "prerequisites": [],
+      "related": [
+        "animism-and-shamanism",
+        "ritual-and-social-cohesion",
+        "mysticism-and-mystical-experience",
+        "defining-magic-religion-and-sorcery"
+      ],
+      "terms": [
+        "minimally-counterintuitive-concept"
+      ],
+      "keywords": [
+        "cognitive science of religion",
+        "CSR",
+        "minimally counterintuitive",
+        "Boyer",
+        "agency detection",
+        "HADD",
+        "teleology",
+        "costly signalling",
+        "Sosis",
+        "religious priming"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "slug": "animism",
+      "term": "animism",
+      "discipline": "anthropology",
+      "concept": "animism-and-shamanism",
+      "definition": "A way of relating to the world that treats animals, plants, places, spirits or even objects as having awareness; the term entered anthropology through E. B. Tylor.",
+      "cite": [
+        {
+          "src": "oea-swancutt-animism",
+          "quote": "It involves attributing sentience to other beings that may include persons, animals, plants, spirits, the environment, or even items of technology"
+        }
+      ]
+    },
+    {
+      "slug": "shamanism",
+      "term": "shamanism",
+      "discipline": "anthropology",
+      "concept": "animism-and-shamanism",
+      "definition": "A comparative label for traditions of specialists who act as go-betweens with other worlds, usually through trance.",
+      "cite": [
+        {
+          "src": "oea-espirito-santo-divination",
+          "quote": "Shamans, while they can also practice divination, are considered intermediaries of sorts between worlds, and in most cases can fall into trance states."
+        }
+      ]
+    },
+    {
+      "slug": "ritual",
+      "term": "ritual",
+      "discipline": "anthropology",
+      "concept": "ritual-and-social-cohesion",
+      "definition": "Repeated, shared actions; in Durkheim's account a group performing a ritual shares the same thoughts and actions, which unifies it.",
+      "cite": [
+        {
+          "src": "iep-carls-durkheim",
+          "quote": "the group comes together and communicates in the same thought and participates in the same action, which serves to unify a group of individuals"
+        }
+      ]
+    },
+    {
+      "slug": "collective-effervescence",
+      "term": "collective effervescence",
+      "discipline": "anthropology",
+      "concept": "ritual-and-social-cohesion",
+      "definition": "Durkheim's term for the intense shared emotion and sense of unity felt when a group gathers for ritual.",
+      "cite": [
+        {
+          "src": "pizarro-2022-collective-effervescence-meta",
+          "quote": "a state of intense shared emotional activation and sense of unison that emerges during instances of collective behavior"
+        }
+      ]
+    },
+    {
+      "slug": "divination",
+      "term": "divination",
+      "discipline": "anthropology",
+      "concept": "divination-and-astrology",
+      "definition": "Practices for gaining answers, diagnoses or forecasts by reading signs or consulting other-than-human sources.",
+      "cite": [
+        {
+          "src": "oea-espirito-santo-divination",
+          "quote": "It can be diagnostic, forecasting, and interventionist"
+        }
+      ]
+    },
+    {
+      "slug": "astrology",
+      "term": "astrology",
+      "discipline": "history",
+      "concept": "astrology-and-the-history-of-astronomy",
+      "definition": "The belief that the positions of the planets and stars influence events and people on Earth, and the practice of interpreting them.",
+      "cite": [
+        {
+          "src": "cam-hps-starry-astrology",
+          "quote": "Astrology - belief in the physical influence of planetary rays on earth"
+        }
+      ]
+    },
+    {
+      "slug": "horoscope",
+      "term": "horoscope",
+      "discipline": "history",
+      "concept": "astrology-and-the-history-of-astronomy",
+      "definition": "A chart of where the planets stood at a given moment, often a birth, used for astrological interpretation; the oldest known come from Babylonia.",
+      "cite": [
+        {
+          "src": "rochberg-2018-science-ancient-mesopotamia",
+          "quote": "used as sources for the zodiacal positions of the planets quoted in cuneiform horoscopes"
+        },
+        {
+          "src": "cam-hps-starry-astrology",
+          "quote": "horoscopes were cast for new-born children, prospective spouses and political enemies"
+        }
+      ]
+    },
+    {
+      "slug": "omen",
+      "term": "omen",
+      "discipline": "anthropology",
+      "concept": "divination-and-astrology",
+      "definition": "A sign taken to indicate a future event; Mesopotamian scholars wrote them as 'if this sign, then this outcome' rules.",
+      "cite": [
+        {
+          "src": "rochberg-2018-science-ancient-mesopotamia",
+          "quote": "associated a protasis (if-clause) with an apodosis (then-clause)"
+        }
+      ]
+    },
+    {
+      "slug": "sorcery",
+      "term": "sorcery",
+      "discipline": "anthropology",
+      "concept": "defining-magic-religion-and-sorcery",
+      "definition": "Usually, magic used deliberately to cause harm; the word is a rough translation of local concepts such as the Islamic siḥr, which covers more than Western 'magic'.",
+      "cite": [
+        {
+          "src": "oea-benussi-magic",
+          "quote": "Islamic notion of siḥr, usually translated as magic or sorcery"
+        },
+        {
+          "src": "oea-benussi-magic",
+          "quote": "Maleficium (causing evil through occult means)"
+        }
+      ]
+    },
+    {
+      "slug": "witchcraft-anthropological",
+      "term": "witchcraft (anthropological sense)",
+      "discipline": "anthropology",
+      "concept": "defining-magic-religion-and-sorcery",
+      "definition": "In anthropology, following Evans-Pritchard's Azande study, the believed capacity to harm others by mystical means, deliberately or without knowing it.",
+      "cite": [
+        {
+          "src": "oea-benussi-magic",
+          "quote": "The concept of witchcraft, i.e. the capability to cause harm to others through mystical means either deliberately or unwittingly"
+        }
+      ]
+    },
+    {
+      "slug": "mysticism",
+      "term": "mysticism",
+      "discipline": "anthropology",
+      "concept": "mysticism-and-mystical-experience",
+      "definition": "A cluster of practices, texts, traditions and experiences aimed at personal transformation, often including experiences felt to give direct insight.",
+      "cite": [
+        {
+          "src": "sep-jones-mysticism",
+          "quote": "a constellation of distinctive practices, discourses, texts, institutions, traditions, and experiences aimed at human transformation"
+        }
+      ]
+    },
+    {
+      "slug": "alchemy",
+      "term": "alchemy",
+      "discipline": "history",
+      "concept": "alchemy-and-the-origins-of-chemistry",
+      "definition": "The art, begun in Greco-Roman Egypt, of transforming materials — above all making gold — that also produced practical knowledge of matter.",
+      "cite": [
+        {
+          "src": "shi-principe-2013-secrets-of-alchemy",
+          "quote": "Alchemists developed practical knowledge about matter as well as sophisticated theories about its hidden nature and transformations."
+        }
+      ]
+    },
+    {
+      "slug": "philosophers-stone",
+      "term": "philosopher's stone",
+      "discipline": "history",
+      "concept": "alchemy-and-the-origins-of-chemistry",
+      "definition": "The legendary alchemical substance said to turn base metals into gold or silver.",
+      "cite": [
+        {
+          "src": "shi-principe-2013-secrets-of-alchemy",
+          "quote": "the philosophers’ stone—a material supposedly able to transmute base metals into gold"
+        }
+      ]
+    },
+    {
+      "slug": "transmutation",
+      "term": "transmutation",
+      "discipline": "history",
+      "concept": "alchemy-and-the-origins-of-chemistry",
+      "definition": "In alchemy, turning one metal into another, especially base metal into gold, by purifying its supposed ingredients.",
+      "cite": [
+        {
+          "src": "shi-tuttle-2012-jabir",
+          "quote": "they could be transformed into gold by manipulating and purifying the combination"
+        }
+      ]
+    },
+    {
+      "slug": "minimally-counterintuitive-concept",
+      "term": "minimally counterintuitive concept",
+      "discipline": "psychology",
+      "concept": "cognitive-science-of-religion",
+      "definition": "An idea that fits ordinary expectations except for one or two violations, such as a flying carpet; proposed to be especially memorable.",
+      "cite": [
+        {
+          "src": "bps-barrett-burdett-2011-csr",
+          "quote": "ideas that are mostly intuitive but have just a little tweak or two are the best candidates for transmission"
+        }
+      ]
+    }
+  ],
+  "records": [],
+  "gaps": [
+    "Marcel Mauss's theory of magic: no readable source found that describes it (magic entry did not cover Mauss).",
+    "Evans-Pritchard's Azande distinction between witchcraft (inherited substance) and sorcery (learned use of medicines): only secondary/paywalled sources (SAGE, Cambridge 'Defining Magic', encyclopedia.com) found; none readable/allowed, so the distinction is not stated.",
+    "Miracle as a category distinct from magic: not covered by any fetched source.",
+    "Shamanism as a contested comparative category (Tungus origin of 'saman', critiques of Eliade's universal model): candidate openedition page returned near-empty text; SAGE encyclopedia not accessible.",
+    "Greek oracles in detail (Delphi, Pythia): only Wikipedia/World History Encyclopedia found; only the general Cicero/Greek oracle statement from the divination entry is used.",
+    "Carlson 1985 Nature results: only the abstract was readable (results paywalled; eScholarship copy is a PDF), so the outcome is not stated.",
+    "Separation of astrology from astronomy (when and why in the 17th–18th centuries): no fetched source states it.",
+    "By-product theories of religion by name, and replication status of HADD: only the 2011 BPS piece (HADD under-studied) was readable; tandfonline critique returned 403.",
+    "Neuroscience of mystical experience outside psychedelic/meditation work (e.g., temporal-lobe claims): not sourced.",
+    "Synchrony–bonding registered replications: no registered replication report found; only the 2016 meta-analysis.",
+    "Metropolitan Museum Heilbrunn Timeline pages: HTTP 429 (unread); Penn Museum and Smithsonian Asian Art oracle-bone pages: HTTP 403 (unread); SEP 'cognitive-science-religion' and IEP entries tried returned 404."
+  ]
+}

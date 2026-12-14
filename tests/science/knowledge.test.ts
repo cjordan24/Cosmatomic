@@ -14,7 +14,7 @@ import { SOURCES } from '@/shared/sources/sources';
 import { allRelationships, getEntity } from '@/shared/scientific-relationships/registry';
 
 const KEBAB = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-const DISCIPLINES: Discipline[] = ['physics', 'astronomy', 'chemistry', 'biology', 'earth', 'atmosphere', 'mathematics', 'engineering'];
+const DISCIPLINES: Discipline[] = ['physics', 'astronomy', 'chemistry', 'biology', 'earth', 'atmosphere', 'mathematics', 'engineering', 'psychology', 'philosophy', 'anthropology', 'history'];
 const SOURCE_IDS = new Set([...SOURCES.map((s) => s.id), ...KNOWLEDGE_SOURCES.map((s) => s.id)]);
 
 const allNodes = (nodes: TaxonomyNode[]): TaxonomyNode[] => nodes.flatMap((n) => [n, ...allNodes(n.children ?? [])]);
@@ -45,7 +45,7 @@ function routeProblem(route: string): string | null {
 
 describe('App route parser (sanity)', () => {
   it('finds the known modes and rejects unknown views', () => {
-    for (const mode of ['atomic', 'cosmic', 'spectral', 'biologic', 'engineering', 'meteorology']) expect(MODE_SUBS.has(mode), mode).toBe(true);
+    for (const mode of ['atomic', 'cosmic', 'spectral', 'biologic', 'engineering', 'meteorology', 'time', 'dimensions', 'perception', 'traditions']) expect(MODE_SUBS.has(mode), mode).toBe(true);
     expect(routeProblem('#/biologic/cells')).toBeNull();
     expect(routeProblem('#/engineering/machines?tab=circuits')).toBeNull();
     expect(routeProblem('#/biologic/no-such-view')).not.toBeNull();
@@ -55,7 +55,7 @@ describe('App route parser (sanity)', () => {
 
 describe('taxonomy', () => {
   const nodes = allNodes(TAXONOMY);
-  it('has exactly the 8 schema disciplines as roots, each 2–3 levels below the root', () => {
+  it('has exactly the 12 schema disciplines as roots, each 2–3 levels below the root', () => {
     expect(TAXONOMY.map((n) => n.id)).toEqual(DISCIPLINES);
     for (const root of TAXONOMY) {
       const d = depth(root) - 1;

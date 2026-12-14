@@ -11,6 +11,7 @@ import { useId } from 'react';
 import type { Fidelity } from '@/shared/knowledge/schema';
 import { conceptRoute } from '@/shared/knowledge/schema';
 import { KV, Panel } from '@/ui/components';
+import { formatSig } from '@/core/units/units';
 import type { ControlDef, SimShellProps } from './contract';
 import { SIM_SPEEDS } from './useSimClock';
 import './sim.css';
@@ -48,7 +49,7 @@ function Control({ c }: { c: ControlDef }) {
           <span className="sim-control-label">{c.label}</span>
           <input type="range" min={c.min} max={c.max} step={c.step} value={c.value} aria-describedby={described}
             aria-valuetext={`${c.value}${c.unit ? ` ${c.unit}` : ''}`} onChange={(e) => c.onChange(Number(e.target.value))} />
-          <span className="sim-control-value">{c.value}{c.unit ? ` ${c.unit}` : ''}</span>
+          <span className="sim-control-value">{formatSig(c.value, 4)}{c.unit ? ` ${c.unit}` : ''}</span>
         </label>
         {hint}
       </div>

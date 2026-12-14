@@ -4,14 +4,14 @@
  * Rules (checked by tests/science/knowledge.test.ts):
  *  - Every node id is kebab-case and unique across the WHOLE tree (not just among siblings), so a
  *    node id alone identifies a heading. Ids are stable once published; content files depend on them.
- *  - The 8 roots are exactly the schema `Discipline` values.
+ *  - The 12 roots are exactly the schema `Discipline` values (Phase 31 added psychology, philosophy, anthropology, history).
  *  - A concept's `taxonomy` is the chain of ids from a root down to the node it sits under, e.g.
  *    ['biology', 'cell-biology', 'cell-reproduction'].
  *  - `views` point only at routes that src/App.tsx actually renders (manifest §4, STATUS_REPORT §3).
  */
 import type { Discipline, TaxonomyNode } from './schema';
 
-const DISCIPLINES: Discipline[] = ['physics', 'astronomy', 'chemistry', 'biology', 'earth', 'atmosphere', 'mathematics', 'engineering'];
+const DISCIPLINES: Discipline[] = ['physics', 'astronomy', 'chemistry', 'biology', 'earth', 'atmosphere', 'mathematics', 'engineering', 'psychology', 'philosophy', 'anthropology', 'history'];
 
 export const TAXONOMY: TaxonomyNode[] = [
   // ───────────────────────────── PHYSICS ─────────────────────────────
@@ -62,12 +62,24 @@ export const TAXONOMY: TaxonomyNode[] = [
         ],
       },
       {
+        // Phase 31
+        id: 'time-physics', label: 'Time', blurb: 'Time in physics: spacetime, clocks and the direction of time.', views: [{ label: 'Time', route: '#/time' }],
+        children: [
+          { id: 'spacetime-causality', label: 'Spacetime, simultaneity and causality', views: [{ label: 'Relativity', route: '#/cosmic/relativity' }] },
+          { id: 'arrow-of-time', label: 'Entropy and the arrow of time' },
+          { id: 'clocks-standards', label: 'Clocks and time standards' },
+        ],
+      },
+      {
         id: 'modern-physics', label: 'Modern physics',
         children: [
           { id: 'quantum-physics', label: 'Quantum physics', views: [{ label: 'Quantum laboratory', route: '#/atomic/quantum' }] },
           { id: 'nuclear-physics', label: 'Nuclei and radioactivity', views: [{ label: 'Nuclei', route: '#/atomic/nuclei' }] },
           { id: 'particle-physics', label: 'Particle physics', views: [{ label: 'Standard Model particles', route: '#/atomic/particles' }] },
           { id: 'relativity', label: 'Relativity', views: [{ label: 'Relativity', route: '#/cosmic/relativity' }, { label: 'Tests of general relativity', route: '#/cosmic/grtests' }] },
+          // Phase 31
+          { id: 'quantum-foundations', label: 'Measurement, decoherence and entanglement', views: [{ label: 'Alternate Dimensions', route: '#/dimensions' }] },
+          { id: 'extra-dimensions', label: 'Extra dimensions and unification', views: [{ label: 'Alternate Dimensions', route: '#/dimensions' }] },
         ],
       },
     ],
@@ -109,6 +121,7 @@ export const TAXONOMY: TaxonomyNode[] = [
           { id: 'cosmic-background', label: 'The cosmic microwave background', views: [{ label: 'CMB', route: '#/cosmic/cmb' }] },
           { id: 'dark-matter-energy', label: 'Dark matter and dark energy', views: [{ label: 'Dark matter', route: '#/cosmic/darkmatter' }, { label: 'Dark matter or modified gravity', route: '#/cosmic/models' }] },
           { id: 'gravitational-waves', label: 'Gravitational waves', views: [{ label: 'Gravitational waves', route: '#/cosmic/gw' }] },
+          { id: 'multiverse-proposals', label: 'Multiverse proposals', blurb: 'Speculative ideas; none has been observed.', views: [{ label: 'Alternate Dimensions', route: '#/dimensions' }] }, // Phase 31
         ],
       },
       {
@@ -219,6 +232,7 @@ export const TAXONOMY: TaxonomyNode[] = [
           { id: 'circulation-breathing', label: 'Circulation and breathing', views: [{ label: 'Circulation and breathing', route: '#/biologic/circulation' }] },
           { id: 'nervous-system', label: 'Nerves and senses', views: [{ label: 'Nerves', route: '#/biologic/nerves' }, { label: 'Senses and signals', route: '#/biologic/senses' }] },
           { id: 'plant-biology', label: 'Plants', views: [{ label: 'Plants and microbes', route: '#/biologic/plants' }] },
+          { id: 'biological-clocks', label: 'Circadian rhythms and biological clocks', views: [{ label: 'Time', route: '#/time' }] }, // Phase 31
         ],
       },
     ],
@@ -336,6 +350,7 @@ export const TAXONOMY: TaxonomyNode[] = [
           { id: 'geometry', label: 'Geometry' },
           { id: 'trigonometry', label: 'Trigonometry' },
           { id: 'vectors', label: 'Vectors' },
+          { id: 'higher-dimensions', label: 'Dimensions and higher-dimensional geometry', views: [{ label: 'Alternate Dimensions', route: '#/dimensions' }] }, // Phase 31
         ],
       },
       {
@@ -405,6 +420,136 @@ export const TAXONOMY: TaxonomyNode[] = [
         id: 'instrumentation', label: 'Measurement and media',
         children: [
           { id: 'sensors-imaging', label: 'Sensors and imaging', views: [{ label: 'Imaging the body', route: '#/biologic/imaging' }, { label: 'Production science', route: '#/engineering/production' }] },
+        ],
+      },
+    ],
+  },
+
+  // ─────────────────── PSYCHOLOGY (Phase 31) ───────────────────
+  {
+    id: 'psychology', label: 'Psychology and neuroscience', blurb: 'How brains and minds sense, remember, believe and experience.',
+    views: [{ label: 'Psychology & Perception', route: '#/perception' }],
+    children: [
+      {
+        id: 'perception-senses', label: 'Sensation and perception', views: [{ label: 'Senses and signals', route: '#/biologic/senses' }],
+        children: [
+          { id: 'sensory-processing', label: 'Sensory processing', views: [{ label: 'Nerves', route: '#/biologic/nerves' }] },
+          { id: 'illusions', label: 'Illusions' },
+          { id: 'attention', label: 'Attention and reaction time' },
+        ],
+      },
+      {
+        id: 'cognition', label: 'Cognition and memory',
+        children: [
+          { id: 'memory', label: 'Memory' },
+          { id: 'time-perception', label: 'Perceiving time', views: [{ label: 'Time', route: '#/time' }] },
+          { id: 'reasoning-biases', label: 'Belief, reasoning and bias' },
+        ],
+      },
+      {
+        id: 'consciousness-states', label: 'Consciousness, sleep and altered states',
+        children: [
+          { id: 'consciousness', label: 'Consciousness' },
+          { id: 'sleep-dreams', label: 'Sleep and dreams' },
+          { id: 'altered-states', label: 'Hallucinations and altered states' },
+        ],
+      },
+      {
+        id: 'social-cultural', label: 'Social and cultural psychology',
+        children: [
+          { id: 'social-learning', label: 'Social learning and transmission' },
+          { id: 'cognitive-science-religion', label: 'Cognitive science of religion', views: [{ label: 'Magic, Religion & Mysticism', route: '#/traditions' }] },
+          { id: 'expectation-placebo', label: 'Expectation, placebo and nocebo' },
+        ],
+      },
+    ],
+  },
+
+  // ─────────────────── PHILOSOPHY (Phase 31) ───────────────────
+  {
+    id: 'philosophy', label: 'Philosophy', blurb: 'Positions and arguments about time, physics and mind; not empirical findings.',
+    children: [
+      {
+        id: 'metaphysics-time', label: 'Philosophy of time', views: [{ label: 'Time', route: '#/time' }],
+        children: [
+          { id: 'time-theories', label: 'Presentism, eternalism and the block universe' },
+          { id: 'time-travel-paradoxes', label: 'Time travel and its paradoxes' },
+        ],
+      },
+      {
+        id: 'philosophy-physics', label: 'Philosophy of physics', views: [{ label: 'Alternate Dimensions', route: '#/dimensions' }],
+        children: [
+          { id: 'interpretations-qm', label: 'Interpretations of quantum mechanics' },
+          { id: 'testability', label: 'Testability and falsifiability' },
+        ],
+      },
+      {
+        id: 'philosophy-mind', label: 'Philosophy of mind',
+        children: [
+          { id: 'mind-body', label: 'Mind and body' },
+        ],
+      },
+    ],
+  },
+
+  // ─────────── ANTHROPOLOGY AND RELIGIOUS STUDIES (Phase 31) ───────────
+  {
+    id: 'anthropology', label: 'Anthropology and religious studies', blurb: 'Ritual, magic, religion and myth as people practise and record them.',
+    views: [{ label: 'Magic, Religion & Mysticism', route: '#/traditions' }],
+    children: [
+      {
+        id: 'ritual-practice', label: 'Ritual and practice',
+        children: [
+          { id: 'ritual', label: 'Ritual' },
+          { id: 'shamanism-animism', label: 'Animism and shamanism' },
+          { id: 'divination', label: 'Divination and astrology' },
+        ],
+      },
+      {
+        id: 'magic-religion', label: 'Magic, religion and sorcery',
+        children: [
+          { id: 'magic-sorcery', label: 'Magic and sorcery' },
+          { id: 'witchcraft', label: 'Witchcraft' },
+          { id: 'mysticism', label: 'Mysticism' },
+          { id: 'religious-forms', label: 'Forms of religion' },
+        ],
+      },
+      {
+        id: 'myth-narrative', label: 'Myth and narrative',
+        children: [
+          { id: 'comparative-mythology', label: 'Comparative mythology' },
+          { id: 'myth-in-fiction', label: 'Myth and magic in modern fiction' },
+        ],
+      },
+      {
+        id: 'religion-society', label: 'Religion and society',
+        children: [
+          { id: 'sacred-authority', label: 'Sacred authority and political power' },
+          { id: 'persecution', label: 'Persecution and witch trials' },
+          { id: 'religious-movements', label: 'Resistance, reform and mutual aid' },
+        ],
+      },
+    ],
+  },
+
+  // ─────────────────── HISTORY (Phase 31) ───────────────────
+  {
+    id: 'history', label: 'History and chronology', blurb: 'How people measured time and how magic, science and technology shaped each other.',
+    children: [
+      {
+        id: 'chronology', label: 'Calendars and chronology', views: [{ label: 'Time', route: '#/time' }],
+        children: [
+          { id: 'calendars', label: 'Calendars' },
+          { id: 'timekeeping-history', label: 'History of timekeeping' },
+        ],
+      },
+      {
+        id: 'science-and-magic', label: 'Science, magic and technology', views: [{ label: 'Magic, Religion & Mysticism', route: '#/traditions' }],
+        children: [
+          { id: 'alchemy', label: 'Alchemy and chemistry' },
+          { id: 'astrology-astronomy-history', label: 'Astrology and astronomy' },
+          { id: 'healing-traditions', label: 'Traditional healing and medicine' },
+          { id: 'stage-magic', label: 'Stage magic and misdirection' },
         ],
       },
     ],

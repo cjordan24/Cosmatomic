@@ -8,6 +8,9 @@
  *             Until Gate 11.1 this was a greyed-out "CELLULAR — Coming soon" placeholder.
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
+import type { ReactElement } from 'react';
+import { ENVIRONMENTS, type EnvironmentId } from '@/shared/environments';
+import { DimensionsPortalScene, PerceptionPortalScene, TimePortalScene, TraditionsPortalScene } from './envPortals';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { Viewport } from '@/rendering/Viewport';
@@ -182,7 +185,9 @@ function MeteorologyPortalScene() {
   );
 }
 
-type Live = 'atomic' | 'cosmic' | 'spectral' | 'biologic' | 'engineering' | 'meteorology';
+type Live = 'atomic' | 'cosmic' | 'spectral' | 'biologic' | 'engineering' | 'meteorology' | EnvironmentId;
+
+const ENV_SCENES: Record<EnvironmentId, () => ReactElement> = { time: TimePortalScene, dimensions: DimensionsPortalScene, perception: PerceptionPortalScene, traditions: TraditionsPortalScene };
 
 export default function Landing() {
   const [leaving, setLeaving] = useState<Live | null>(null);
@@ -246,7 +251,21 @@ export default function Landing() {
           <span className="cta">ENTER →</span>
         </div>
       </button>
-      <div className="landing-foot">Atomic: hydrogen 3d<sub>z²</sub> probability density (analytic ψ). Cosmic: planets at today's heliocentric longitudes (JPL elements), distances log-compressed. Spectral: analytic vacuum plane wave, E ⊥ B ⊥ k, |B| = |E|/c. Biologic: atoms of the B-DNA dodecamer 1BNA (Drew et al. 1981, Protein Data Bank). Engineering: a 5-bit ripple-carry adder evaluated gate by gate, adding today’s day and month. Meteorology: temperature against height in the U.S. Standard Atmosphere, 1976.</div>
+      {/* Phase 31: the four interdisciplinary environments */}
+      {ENVIRONMENTS.map((e) => {
+        const Scene = ENV_SCENES[e.id];
+        return (
+          <button key={e.id} className={`portal ${e.id} ${leaving === e.id ? 'zoom' : leaving ? 'fade' : ''}`} onClick={() => enter(e.id)} aria-label={`Enter ${e.title}`}>
+            <Scene />
+            <div className="portal-text">
+              <h2>{e.label}</h2>
+              <p>{e.tagline}</p>
+              <span className="cta">ENTER →</span>
+            </div>
+          </button>
+        );
+      })}
+      <div className="landing-foot">Atomic: hydrogen 3d<sub>z²</sub> probability density (analytic ψ). Cosmic: planets at today's heliocentric longitudes (JPL elements), distances log-compressed. Spectral: analytic vacuum plane wave, E ⊥ B ⊥ k, |B| = |E|/c. Biologic: atoms of the B-DNA dodecamer 1BNA (Drew et al. 1981, Protein Data Bank). Engineering: a 5-bit ripple-carry adder evaluated gate by gate, adding today’s day and month. Meteorology: temperature against height in the U.S. Standard Atmosphere, 1976. Time: a spacetime diagram, a clock at rest and one at 0.6c, ticks every unit of proper time. Dimensions: a 4-cube’s 16 vertices and 32 edges, projected from four dimensions. Perception: the Müller-Lyer figure; both shafts are the same length. Traditions: a circle in twelve 30° sectors and a second circle tilted 23.4°.</div>
     </div>
   );
 }
