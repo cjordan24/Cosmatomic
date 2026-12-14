@@ -12,7 +12,7 @@ An interactive, scientifically grounded sandbox for exploring the physical unive
 
 A **Source Index** (`#/sources`) lists every source with its link, institution and a verified note on its authors. Every value is traceable to a source and a reliability class (**Observed · Derived · Simulated · Illustrative · Hypothetical**). Missing data is shown as *unknown* — never invented.
 
-A **Data explorer** (`#/explore`, 📊 in the top bar) plots any three numeric fields of six bundled catalogues — elements, stars within 20 pc, exoplanets within 10 pc, gravitational-wave events, globular clusters and SPARC galaxies — as a rotatable 3D scatter, with log axes, colour by a category or a number, a search box, a correlation readout, a count of records left out for missing values, and a link from each point to its own view. The spacecraft fleet (`#/engineering/space`) shows an interactive 3D model for 15 of its 18 craft, from NASA 3D Resources.
+A **Data explorer** (`#/explore`, 📊 in the top bar) plots any three numeric fields of six bundled catalogues — elements, stars within 10 pc, exoplanets within 10 pc, gravitational-wave events, globular clusters and SPARC galaxies — as a rotatable 3D scatter, with log axes, colour by a category or a number, a search box, a correlation readout, a count of records left out for missing values, and a link from each point to its own view. The spacecraft fleet (`#/engineering/space`) shows an interactive 3D model for 15 of its 18 craft, from NASA 3D Resources.
 
 ---
 
