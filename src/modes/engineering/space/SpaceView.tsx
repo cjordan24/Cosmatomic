@@ -1,7 +1,8 @@
 /**
  * Spacecraft and space systems — #/engineering/space?tab=fleet|rocket|orbits|power|link|attitude|chain   (Phase 18)
  *
- *  fleet     twelve spacecraft from NASA, USGS and GPS.gov pages (launch, mass, power, where, instruments)
+ *  fleet     eighteen spacecraft from NASA, USGS and GPS.gov pages (launch, mass, power, where, instruments), fifteen with an
+ *            interactive 3D model (NASA 3D Resources; Voyager built here) — SpacecraftModel.tsx
  *  rocket    NASA Glenn's ideal rocket equation and specific impulse; its worked example (printed MR 10; inputs 9.2)
  *  orbits    NASA Glenn's circular-orbit speed; Moulton (1914) escape speed and vis-viva; a Hohmann transfer derived
  *  power     RTGs (NASA RPS; DOE half-life 87.7 y) and Voyager's real decline; sunlight falling with distance
@@ -9,9 +10,9 @@
  *  attitude  Hubble's reaction wheels and gyros; NASA's heat balance and an illustrative radiator temperature
  *  chain     from a photon on a detector to an archive, quoted step by step; an instrument encyclopedia
  */
-import { useMemo } from 'react';
+import { lazy, Suspense, useMemo } from 'react';
 import { navigate, setQuery, useRoute } from '@/shared/router';
-import { KV, Panel, ProvenanceBadge } from '@/ui/components';
+import { KV, Loading, Panel, ProvenanceBadge } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { LinePlot } from '@/ui/plots';
@@ -19,6 +20,8 @@ import { formatSig } from '@/core/units/units';
 import { CONSTANTS } from '@/core/constants/constants';
 import { circularSpeed, decay, deltaV, dishGain, escapeSpeed, friis, G0, hohmann, lightTime, period, sunlightAt, toDb } from '@/core/engineering/spaceflight';
 import data from '@datasets/engineering/space.json';
+
+const SpacecraftModel = lazy(() => import('./SpacecraftModel'));
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -33,7 +36,8 @@ const Related = ({ children }: { children?: React.ReactNode }) => (
   <Panel id="sp-detail" className="right-panel" title="Related">{children}<RelatedLinks id="instrument:space" limit={4} /></Panel>
 );
 
-interface Craft { id: string; name: string; src: string; launch: string; massKg: number | null; massNote?: string; power: string; powerKind: string; where: string; desc: string; status?: string; kit: string[]; map?: string; link?: string; disagree?: string; numbers?: string; instrumentStatus?: string; distAu?: number; distDate?: string }
+interface Craft { id: string; name: string; src: string; launch: string; massKg: number | null; massNote?: string; power: string; powerKind: string; where: string; desc: string; status?: string; kit: string[]; map?: string; link?: string; disagree?: string; numbers?: string; instrumentStatus?: string; distAu?: number; distDate?: string; size?: string; sizeNote?: string; firsts?: string[];
+  model?: { file: string; src: string; nasa3d: string | null; builtHere?: string; sameAs?: string; bytes?: number } }
 
 function Fleet() {
   const { query } = useRoute();
@@ -49,6 +53,12 @@ function Fleet() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>{c.name} <ProvenanceBadge cls="observed" title="Mission facts quoted from NASA, USGS and GPS.gov pages" /></h1>
           <p className="note">“{c.desc}” <SourceLinks ids={[c.src]} /></p></div>
+        {c.model ? (
+          <Suspense fallback={<Loading label="Loading 3D model" />}>
+            <SpacecraftModel file={c.model.file} title={c.name} craftId={c.id} />
+          </Suspense>
+        ) : <p className="note">No openly licensed 3D model of {c.name} was found in NASA 3D Resources.</p>}
+        {c.model ? <p className="note" data-testid="model-credit">3D model: {c.model.nasa3d ? <>NASA 3D Resources, “{c.model.nasa3d}”{c.model.sameAs ? <> (the model of its sister craft, {F.find((x) => x.id === c.model!.sameAs)?.name})</> : null}, free and without copyright</> : c.model.builtHere} <SourceLinks ids={[c.model.src]} />{c.model.bytes ? ` · ${formatSig(c.model.bytes / 1e6, 2)} MB` : ''}</p> : null}
         <dl className="kv" aria-label="Spacecraft facts" style={{ maxWidth: 640 }}>
           <KV k="Launch" v={c.launch} />
           <KV k="Mass" v={c.massKg ? `${c.massKg.toLocaleString('en-US')} kg` : 'not given on the source page'} title={c.massNote} />
@@ -61,6 +71,8 @@ function Fleet() {
         {c.instrumentStatus ? <p className="note">Finding: {c.instrumentStatus}</p> : null}
         {c.disagree ? <p className="note">Finding: {c.disagree}</p> : null}
         {c.massNote ? <p className="note">Mass: “{c.massNote}”.</p> : null}
+        {c.size ? <p className="note"><b>Size:</b> “{c.size}”{c.sizeNote ? ` (${c.sizeNote})` : null}</p> : null}
+        {c.firsts ? <p className="note"><b>Firsts:</b> {c.firsts.map((f) => `“${f}”`).join(' · ')}</p> : null}
         {c.distAu ? <p className="note">At {c.distAu} AU ({c.distDate}), light takes {formatSig(lightTime(c.distAu * AU) / 3600, 3)} hours to arrive (derived).</p> : null}
       </div>
       <Related>

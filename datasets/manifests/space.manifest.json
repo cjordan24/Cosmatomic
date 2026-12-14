@@ -1,7 +1,7 @@
 {
   "dataset": "space",
   "version": "1.0.0",
-  "records": 42,
+  "records": 48,
   "sources": [
     {
       "institution": "NASA (Science, Glenn, Goddard, Earthdata, DSN), USGS, GPS.gov, DOE",
@@ -14,6 +14,12 @@
       "url": "https://ntrs.nasa.gov/citations/19830013955",
       "license": "public domain / NTRS public use permitted",
       "notes": "read on page images"
+    },
+    {
+      "institution": "NASA 3D Resources (NASA Ames Research Center and contributors)",
+      "url": "https://github.com/nasa/NASA-3D-Resources",
+      "license": "free and without copyright (repository README); NASA media usage guidelines",
+      "notes": "GLB models of 12 fleet craft, copied to public/models/spacecraft"
     }
   ],
   "adapter": "scripts/ingestion/curated-space.ts",
@@ -24,10 +30,13 @@
     "Hubble altitude 483 km vs 560 km; array power ~5,500 W vs >5,200 W.",
     "Landsat 9: 750 vs 740 scenes per day.",
     "Voyager power 474 We (1977) → 225 We (2023) is not a steady 4 W/yr, and is below Pu-238 decay alone.",
-    "Voyager 1 instruments on: four (mission page) vs two (spacecraft status table)."
+    "Voyager 1 instruments on: four (mission page) vs two (spacecraft status table).",
+    "Juno launch mass: NSSDCA 1500 kg (unlabelled) vs “four-ton probe” (mission page); none shown.",
+    "TESS: no launch mass or size on any NASA page read.",
+    "Pioneer 11 shows the Pioneer 10 model (sister spacecraft)."
   ],
   "output": "datasets/engineering/space.json",
-  "retrievedAt": "2026-11-28T12:46:16.821Z",
-  "bytes": 21427,
-  "sha256": "da3a472453394f46a7643ec796531617805b9b0674565c072d8b074556b0c0f2"
+  "retrievedAt": "2026-12-14T06:25:55.438Z",
+  "bytes": 30998,
+  "sha256": "0853585e41b0391e26a7cc72e5c2e18966ccbe6e55258d817d588866f3005d3c"
 }

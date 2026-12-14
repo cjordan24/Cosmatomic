@@ -375,6 +375,7 @@ export function TopBar() {
           <button className={`icon-btn ${mode === 'index' ? 'active' : ''}`} aria-label="Index" onClick={() => navigate('/index')} title="Index: table of contents, A–Z, glossary and simulations">🗂 <span className="hide-mobile">Index</span></button>
           <EncyclopediaButton />
           <button className={`icon-btn ${mode === 'relations' ? 'active' : ''}`} aria-label="Relationships" onClick={() => navigate('/relations')} title="Relationship explorer: how every record links to the others, with sources">🔗</button>
+          <button className={`icon-btn ${mode === 'explore' ? 'active' : ''}`} aria-label="Data explorer" onClick={() => navigate('/explore')} title="Data explorer: any catalogue as a 3D scatter, with your choice of axes and colours">📊</button>
           <button className="icon-btn" aria-label="Sources" onClick={() => navigate('/sources')} title="Source index: every citation, link and author note">📚 <span className="hide-mobile">Sources</span></button>
           <NotebookMenu onSnapshot={() => setSnapOpen(true)} />
           <button className={`icon-btn ${scaleOpen ? 'active' : ''}`} onClick={() => setScaleOpen((o) => !o)} aria-pressed={scaleOpen} aria-label="Scale" title="Universal scale navigator">⟷ <span className="hide-mobile">Scale</span></button>
@@ -389,7 +390,7 @@ export function TopBar() {
                 <button key={to} role="menuitem" className={`/${path.join('/')}` === to ? 'active' : ''} onClick={() => { setMoreOpen(false); navigate(to); }}>☁ {label}</button>)}
               {mode === 'spectral' && ([['Atlas', '/spectral'], ...WAVE_ITEMS, ...RADIO_ITEMS, ...LIGHT_ITEMS, ['Fields', '/spectral/fields']] as [string, string][]).map(([label, to]) =>
                 <button key={to} role="menuitem" className={`/${path.join('/')}` === to ? 'active' : ''} onClick={() => { setMoreOpen(false); navigate(to); }}>〰 {label}</button>)}
-              {([['⌕ Librarian', () => window.dispatchEvent(new Event('librarian:open'))], ['🗂 Index', () => navigate('/index')], ['📖 Encyclopedia', () => setQuery({ enc: query.has('enc') ? null : 'index' })], ['🔗 Relationships', () => navigate('/relations')], ['📚 Sources', () => navigate('/sources')], ['📓 Notebook', () => navigate('/notebook')], ['📸 Snapshot this view', () => setSnapOpen(true)],
+              {([['⌕ Librarian', () => window.dispatchEvent(new Event('librarian:open'))], ['🗂 Index', () => navigate('/index')], ['📖 Encyclopedia', () => setQuery({ enc: query.has('enc') ? null : 'index' })], ['🔗 Relationships', () => navigate('/relations')], ['📊 Data explorer', () => navigate('/explore')], ['📚 Sources', () => navigate('/sources')], ['📓 Notebook', () => navigate('/notebook')], ['📸 Snapshot this view', () => setSnapOpen(true)],
                 ['⟷ Scale', () => setScaleOpen((o) => !o)], ['⚙ Settings', () => setSettingsOpen(true)]] as [string, () => void][]).map(([label, act]) =>
                 <button key={label} role="menuitem" onClick={() => { setMoreOpen(false); act(); }}>{label}</button>)}
             </div>
