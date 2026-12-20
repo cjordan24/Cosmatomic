@@ -1,0 +1,11 @@
+/* Scene3D (Phase 32): a nested 3D scene with an explicit size and a row of camera buttons under it. */
+.scene3d { position: relative; width: 100%; }
+.scene3d-view { position: relative; width: 100%; height: min(62vh, 540px); min-height: 280px; touch-action: none; }
+.scene3d-view:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.scene3d-canvas { position: absolute; inset: 0; }
+.scene3d-bar { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; border-top: 1px solid var(--line); background: rgba(0, 0, 0, 0.25); }
+.scene3d-bar .chip { min-width: 34px; min-height: 30px; justify-content: center; }
+.scene3d-bar .chip.active { color: var(--text); border-color: var(--accent); }
+.scene3d-fallback > canvas, .scene3d-fallback > svg { display: block; width: 100%; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (max-width: 900px) { .scene3d-view { height: min(48vh, 420px); min-height: 240px; } }

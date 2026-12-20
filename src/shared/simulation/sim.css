@@ -51,8 +51,15 @@
 
 @media (max-width: 900px) {
   .center-stage.sim-stage { left: 8px; }
+  /* Phase 32: on phones a simulation has no left panel, so its text runs to a docked "Simulation" bar at the bottom
+     instead of stopping at 40 % height with the floating button over the last lines (KNOWN_LIMITATIONS, Phase 31). */
+  .center-stage.sim-stage { bottom: 58px; }
+  .center-stage.sim-stage ~ .panel-mobile-toggle { left: 8px; right: 8px; bottom: 8px; justify-content: center; min-height: 40px; font-size: 13px; }
+  .center-stage.sim-stage ~ .panel-mobile-toggle.open { bottom: calc(46% + 14px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .sim-tooltip { transition: none; }
 }
 .reduced-motion .sim-tooltip { transition: none; }
+/* Phase 32: hypercube entry line */
+.hc-start { margin: 6px 8px; }

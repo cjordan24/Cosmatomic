@@ -12,6 +12,8 @@ import { EXISTING_SIMS } from './existing';
 import { SPECS as TIME_SPECS } from './time/specs';
 import { SPECS as DIMENSIONS_SPECS } from './dimensions/specs';
 import { SPECS as PERCEPTION_SPECS } from './perception/specs';
+// Phase 32
+import { SPECS as LIFE_SPECS } from './life/specs';
 
 export const SIMULATIONS: SimulationSpec[] = [
   ...BIOLOGY_SPECS,
@@ -21,6 +23,7 @@ export const SIMULATIONS: SimulationSpec[] = [
   ...TIME_SPECS,
   ...DIMENSIONS_SPECS,
   ...PERCEPTION_SPECS,
+  ...LIFE_SPECS,
   ...EXISTING_SIMS,
 ];
 

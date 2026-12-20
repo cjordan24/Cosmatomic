@@ -1,0 +1,179 @@
+/** Phase 32 browser checks: from hub text to a working 3D interaction and back. Offline and deterministic. */
+import { test, expect, type Page } from '@playwright/test';
+import { mkdirSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const OUT = join(dirname(fileURLToPath(import.meta.url)), '../../screenshots/phase-32');
+mkdirSync(OUT, { recursive: true });
+const shot = async (page: Page, name: string) => { await page.waitForTimeout(500); await page.screenshot({ path: join(OUT, `${name}.png`), animations: 'disabled' }); };
+
+const errors: string[] = [];
+test.beforeEach(({ page }) => {
+  errors.length = 0;
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (m) => { if (m.type() === 'error' && !/GPU stall|WebGL|THREE\.WebGLRenderer/i.test(m.text())) errors.push(m.text()); });
+});
+test.afterEach(() => { expect(errors, errors.join(' | ')).toEqual([]); });
+
+async function readNow(page: Page, label: string): Promise<string> {
+  return page.evaluate(`(() => { for (const dt of document.querySelectorAll('dl.kv dt')) if (dt.textContent.trim() === ${JSON.stringify(label)}) return (dt.nextElementSibling ? dt.nextElementSibling.textContent : '').trim(); return ''; })()`) as Promise<string>;
+}
+/** wait until the readout exists (views load lazily), then return its value */
+async function readoutValue(page: Page, label: string): Promise<string> {
+  await expect.poll(() => readNow(page, label), { timeout: 15_000 }).not.toBe('');
+  return readNow(page, label);
+}
+/** wait for a readout to reach a value */
+const expectReadout = (page: Page, label: string, value: string) => expect.poll(() => readNow(page, label), { timeout: 15_000 }).toBe(value);
+/** the 3D canvas drew something: some pixels differ from the corner colour */
+async function canvasNotBlank(page: Page) {
+  return page.evaluate(`(() => {
+    const c = document.querySelector('.scene3d-canvas canvas');
+    if (!c) return false;
+    const g = document.createElement('canvas'); g.width = 64; g.height = 64;
+    const x = g.getContext('2d'); x.drawImage(c, 0, 0, 64, 64);
+    const d = x.getImageData(0, 0, 64, 64).data; let diff = 0;
+    for (let i = 0; i < d.length; i += 4) if (Math.abs(d[i] - d[0]) + Math.abs(d[i + 1] - d[1]) + Math.abs(d[i + 2] - d[2]) > 30) diff++;
+    return diff > 20;
+  })()`) as Promise<boolean>;
+}
+
+test('32-01 dimensions hub: "Slice a tesseract" sits under the tagline and opens a working 3D slice', async ({ page }) => {
+  await page.goto('/#/dimensions');
+  const lead = page.locator('.env-lead a');
+  await expect(lead).toHaveText(/Slice a tesseract/);
+  // it comes before the long introduction
+  const order = await page.evaluate(`!!(document.querySelector('.env-lead').compareDocumentPosition(document.querySelector('.env-intro')) & Node.DOCUMENT_POSITION_FOLLOWING)`);
+  expect(order).toBe(true);
+  await lead.click();
+  await expect(page).toHaveURL(/#\/dimensions\/hypercube-projection\?.*do=slice/);
+  await expect(page.locator('.scene3d[data-renderer="3d"]')).toBeVisible();
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+  await expectReadout(page, 'Slice points', '8');
+  await expectReadout(page, 'Slice segments', '12');
+  // the clock starts paused
+  await expect(page.getByRole('button', { name: '▶ Play' })).toBeVisible();
+  await shot(page, '32-01-slice-3d');
+});
+
+test('32-02 slice at w = 1 is a whole cube; beyond the cube it is empty; reset and reload keep the address state', async ({ page }) => {
+  await page.goto('/#/dimensions/hypercube-projection?do=slice&mode=slice');
+  await page.getByRole('button', { name: /slice exactly on a cell/ }).click();
+  await expectReadout(page, 'Slice points', '8');
+  await expectReadout(page, 'Slice segments', '12');
+  await expect(page).toHaveURL(/c=1(&|$)/);
+  await page.reload();
+  await expectReadout(page, 'Slice points', '8');
+  const slider = page.getByRole('slider', { name: /Slice position c/ });
+  await slider.fill('1.5');
+  await expectReadout(page, 'Slice points', '0');
+  await page.getByRole('button', { name: 'Reset', exact: true }).click();
+  await expectReadout(page, 'Slice points', '8');
+  await expect(page).not.toHaveURL(/c=1\.5/);
+});
+
+test('32-03 camera moves leave coordinates alone; Rotate through W changes them', async ({ page }) => {
+  await page.goto('/#/dimensions/hypercube-projection?v=13');
+  await expect(page.locator('.scene3d[data-renderer="3d"]')).toBeVisible();
+  const before = await readoutValue(page, '#13 transformed');
+  expect(before).toBe('(1.00, -1.00, 1.00, 1.00)');
+  for (const name of ['Turn view left', 'Tilt view up', 'Zoom in']) await page.getByRole('button', { name }).click();
+  expect(await readoutValue(page, '#13 transformed')).toBe(before);
+  expect(await readoutValue(page, '#13 original')).toBe(before);
+  await page.getByRole('button', { name: 'Rotate through W' }).click();
+  await page.getByRole('button', { name: /Rotate 15° in the x–w plane/ }).click();
+  const after = await readoutValue(page, '#13 transformed');
+  expect(after).not.toBe(before);
+  expect(after).toMatch(/^\([-0-9.]+, -1\.00, 1\.00, [-0-9.]+\)$/); // y and z unchanged
+  await expect(page).toHaveURL(/a=xw15/);
+  // keyboard: arrows on the focused scene rotate through W while that mode is on
+  await page.locator('.scene3d-view').focus();
+  await page.keyboard.press('ArrowRight');
+  await expect(page).toHaveURL(/a=xw30/);
+  await shot(page, '32-03-rotate-w');
+});
+
+test('32-04 concept actions: lock axes, two-vertex vector; Back returns to the section', async ({ page }) => {
+  await page.goto('/#/dimensions');
+  await page.locator('#env-geometry').getByRole('link', { name: /Lock axes and count directions/ }).click();
+  await expect(page).toHaveURL(/do=axes/);
+  await expectReadout(page, 'Free directions', '3');
+  await expectReadout(page, 'Vertices left', '8');
+  await page.getByRole('checkbox', { name: 'Lock x at +1' }).check();
+  await expectReadout(page, 'Free directions', '2');
+  await expectReadout(page, 'Vertices left', '4');
+  await page.goBack();
+  await expect(page).toHaveURL(/#\/dimensions\?s=geometry/);
+  await expect(page.locator('#env-h-geometry')).toBeFocused();
+  await page.locator('#env-geometry').getByRole('link', { name: /Trace the vector/ }).click();
+  await expectReadout(page, 'Length', '4.000');
+  await expectReadout(page, '#0 → #15 components', '(2.00, 2.00, 2.00, 2.00)');
+});
+
+test('32-05 without WebGL the same state is drawn flat and stays interactive', async ({ page }) => {
+  await page.goto('/#/dimensions/hypercube-projection?gl=off&do=slice&mode=slice&c=0.5');
+  await expect(page.locator('.scene3d')).toHaveCount(0);
+  await expect(page.locator('.hc-wrap[data-renderer="2d"] canvas.sim-canvas')).toBeVisible();
+  await expectReadout(page, 'Slice points', '8');
+  await page.getByRole('button', { name: /Rotate 15° in the x–w plane/ }).click();
+  await expect(page).toHaveURL(/a=xw15/);
+});
+
+test('32-06 guided tour steps through five stages', async ({ page }) => {
+  await page.goto('/#/dimensions/hypercube-projection');
+  await page.getByRole('button', { name: /Guided tour/ }).click();
+  await expect(page.getByText('Stage 1 of 5')).toBeVisible();
+  await page.getByRole('button', { name: 'Next stage' }).click();
+  await page.getByRole('button', { name: 'Next stage' }).click();
+  await expect(page.getByText('Stage 3 of 5')).toBeVisible();
+  await expect(page).toHaveURL(/a=xw30/);
+});
+
+test('32-07 Life: the Dimensions experiment stacks generations and the cut recovers a past board', async ({ page }) => {
+  await page.goto('/#/dimensions');
+  await page.locator('#env-geometry').getByRole('link', { name: /Life experiment/ }).click();
+  await expect(page).toHaveURL(/#\/dimensions\/game-of-life\?p=dimensions-geometry/);
+  await expectReadout(page, 'Generation', '0');
+  const live0 = await readoutValue(page, 'Live cells');
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Advance one step' }).click();
+  await expectReadout(page, 'Generation', '4');
+  await page.getByRole('slider', { name: /Cut plane/ }).fill('0');
+  await expect(page.getByText('The cut: generation 0')).toBeVisible();
+  await page.getByRole('slider', { name: /Generation shown/ }).fill('0');
+  await expectReadout(page, 'Live cells', live0);
+  await shot(page, '32-07-life-stack');
+});
+
+test('32-08 Life classic: draw by keyboard, step, reseed replays exactly', async ({ page }) => {
+  await page.goto('/#/sim/game-of-life?p=classic&seed=7');
+  const a = await readoutValue(page, 'Live cells');
+  await page.getByRole('button', { name: 'Clear board' }).click();
+  await expectReadout(page, 'Live cells', '0');
+  const board = page.locator('canvas.life-canvas').first();
+  await board.focus();
+  for (const k of ['Space', 'ArrowRight', 'Space', 'ArrowRight', 'Space']) await page.keyboard.press(k);
+  await expectReadout(page, 'Live cells', '3');
+  await page.getByRole('button', { name: 'Advance one step' }).click();
+  await expectReadout(page, 'Live cells', '3'); // a blinker
+  await page.reload();
+  await expectReadout(page, 'Live cells', a);
+});
+
+for (const vp of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
+  test(`32-09 layout at ${vp.width}×${vp.height}: no sideways overflow; the Simulation bar does not cover the scene`, async ({ page }) => {
+    await page.setViewportSize(vp);
+    for (const route of ['/#/dimensions', '/#/dimensions/hypercube-projection?do=slice&mode=slice', '/#/dimensions/game-of-life?p=dimensions-geometry', '/#/perception/reaction-time']) {
+      await page.goto(route);
+      await page.waitForTimeout(400);
+      const over = (await page.evaluate('document.documentElement.scrollWidth - window.innerWidth')) as number;
+      expect(over, route).toBeLessThanOrEqual(1);
+      if (vp.width < 900 && route.includes('/', 3) && !route.endsWith('/dimensions')) {
+        const t = await page.locator('.panel-mobile-toggle').boundingBox();
+        const s = await page.locator('.center-stage.sim-stage').boundingBox();
+        expect(t && s && t.y >= s.y + s.height - 1, `${route}: toggle over content`).toBe(true);
+      }
+    }
+    await shot(page, `32-09-${vp.width}`);
+  });
+}

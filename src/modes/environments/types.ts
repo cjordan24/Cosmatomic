@@ -12,6 +12,15 @@ import type { EnvironmentId } from '@/shared/environments';
 
 export interface EnvView { label: string; route: string; note?: string }
 
+/**
+ * Phase 32: a specific thing to do, shown as an ordinary link ("Slice a tesseract"). `to` is a full hash route and
+ * must open a working interactive state directly (tests/science/phase32.test.ts checks that it resolves).
+ */
+export interface EnvAction { label: string; to: string }
+
+/** Phase 32: a section's own Game of Life experiment (a preset id in src/modes/sim/life/presets.ts) */
+export interface EnvLife { preset: string; question: string }
+
 export interface EnvSection {
   id: string;
   title: string;
@@ -26,6 +35,12 @@ export interface EnvSection {
   pages?: string[];
   /** research areas not covered yet (shown as such) */
   gaps?: string[];
+  /** Phase 32: the section's lead action, shown under its blurb */
+  action?: EnvAction;
+  /** Phase 32: one action per concept slug, shown beside the concept */
+  actions?: Record<Slug, EnvAction>;
+  /** Phase 32: the section's Game of Life experiment */
+  life?: EnvLife;
 }
 
 export interface EnvPage { slug: string; title: string; summary: string; load: () => Promise<{ default: ComponentType }> }
@@ -34,7 +49,9 @@ export interface EnvironmentSpec {
   id: EnvironmentId;
   intro: string[];
   /** distinctions the environment must keep visible (e.g. physical vs experienced time) */
-  distinctions?: { title: string; text: string }[];
+  distinctions?: { title: string; text: string; action?: EnvAction }[];
+  /** Phase 32: the one action shown under the tagline, before the introduction */
+  lead?: EnvAction;
   sections: EnvSection[];
   pages?: EnvPage[];
 }

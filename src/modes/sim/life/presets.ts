@@ -1,0 +1,109 @@
+/**
+ * Game of Life experiments (Phase 32). One per hub section, each with its own question, starting board, edge rule and
+ * presentation. Every preset says where the analogy with its section's subject stops: Life is a pattern experiment
+ * and never evidence about physics, biology, history or the mind.
+ *
+ * Presentations:
+ *   board    one board
+ *   stack    generations stacked as depth in 3D, with a cut plane that recovers any earlier generation
+ *   compare  two boards run side by side from related starts (or sampled differently); the difference is counted
+ *   mask     part of the board is hidden; the reader paints a guess, then reveals the real cells
+ */
+import { seedFromString } from '@/core/simulation/random';
+import { CONWAY, PATTERNS, makeGrid, place, seededGrid, type Boundary, type Cell, type LifeGrid, type LifeRule } from '@/core/simulation/life';
+
+export type Presentation = 'board' | 'stack' | 'compare' | 'mask';
+
+export interface CompareSpec {
+  /** names of the two boards */
+  labels: [string, string];
+  /** start of the second board (same as the first when omitted) */
+  second?: (w: number, h: number, seed: number) => LifeGrid;
+  /** show board B only every k-th generation (sampling); default 1 */
+  sampleEvery?: number;
+  /** edge rule for board B (default: the preset's) */
+  boundaryB?: Boundary;
+}
+
+export interface LifePreset {
+  id: string;
+  /** environment/section this experiment belongs to ('' for the classic board) */
+  key: string;
+  title: string;
+  /** the question the experiment asks */
+  question: string;
+  /** what to look for */
+  expect: string;
+  /** where the comparison with the section's subject breaks down */
+  breaks: string;
+  presentation: Presentation;
+  w: number; h: number;
+  boundary: Boundary;
+  rule: LifeRule;
+  seed: string;
+  start: (w: number, h: number, seed: number) => LifeGrid;
+  compare?: CompareSpec;
+  /** mask rectangle in cells (mask presentation) */
+  mask?: { x0: number; y0: number; x1: number; y1: number };
+}
+
+const GENERIC_BREAK = 'Life cells follow one invented local rule; nothing in this board measures or predicts anything in the world.';
+
+const gliders = (w: number, h: number, at: Cell[]) => at.reduce((g, [x, y]) => place(g, PATTERNS.glider, x, y), makeGrid(w, h));
+
+export const PRESETS: LifePreset[] = [
+  {
+    id: 'classic', key: '', title: 'Classic Conway board',
+    question: 'What does the classic rule do with a random start?',
+    expect: 'Most random boards settle into still lifes and blinkers within a few hundred generations; gliders escape and stop at the dead edge.',
+    breaks: GENERIC_BREAK, presentation: 'board', w: 48, h: 32, boundary: 'dead', rule: CONWAY, seed: 'classic',
+    start: (w, h, s) => seededGrid(w, h, s, 0.3),
+  },
+  {
+    id: 'dimensions-geometry', key: 'dimensions/geometry', title: 'History as a third axis',
+    question: 'If each generation is a layer, can a single cut through the stack recover any earlier board?',
+    expect: 'A glider becomes a diagonal staircase through the stack, a blinker a braid, a block a straight column. Every horizontal cut is exactly one past generation.',
+    breaks: 'Time here is a counter turned into a drawing axis. It is not a fourth spatial dimension and says nothing about how a tesseract looks.',
+    presentation: 'stack', w: 24, h: 24, boundary: 'dead', rule: CONWAY, seed: 'stack',
+    start: (w, h) => place(place(place(makeGrid(w, h), PATTERNS.glider, 2, 2), PATTERNS.blinker, 15, 6), PATTERNS.block, 16, 16),
+  },
+  {
+    id: 'time-relativity', key: 'time/relativity', title: 'One run, two sampling rates',
+    question: 'Does sampling the same run less often change the run, or only what is shown?',
+    expect: 'Board B shows every second generation of the same run, so a blinker looks frozen and a glider jumps. The live count at each shared generation is identical.',
+    breaks: 'Sampling a display is not time dilation. Relativistic clocks really tick at different rates; here only the screen updates less often. The clock calculations are in the relativistic-clocks simulation.',
+    presentation: 'compare', w: 24, h: 24, boundary: 'torus', rule: CONWAY, seed: 'clocks',
+    start: (w, h) => place(place(makeGrid(w, h), PATTERNS.blinker, 4, 4), PATTERNS.glider, 10, 10),
+    compare: { labels: ['Every generation', 'Every 2nd generation'], sampleEvery: 2 },
+  },
+  {
+    id: 'perception-memory', key: 'perception/memory', title: 'Mask and reconstruct',
+    question: 'After watching a board, can you repaint the part that was hidden?',
+    expect: 'Paint the cells you think are under the mask, then reveal. Hits, misses and extra cells are counted on this page only.',
+    breaks: 'Recalling cells on a grid is a puzzle, not a memory test. It diagnoses nothing, and the scores are not kept.',
+    presentation: 'mask', w: 20, h: 20, boundary: 'dead', rule: CONWAY, seed: 'memory',
+    start: (w, h, s) => seededGrid(w, h, s, 0.35, { x0: 3, y0: 3, x1: 16, y1: 16 }),
+    mask: { x0: 6, y0: 6, x1: 13, y1: 13 },
+  },
+  {
+    id: 'traditions-myth', key: 'traditions/myth', title: 'Copied or independent?',
+    question: 'Two boards end up looking alike. Does that tell you one was copied from the other?',
+    expect: 'Board A and board B start from different seeds yet often settle into the same common shapes (blocks, blinkers, beehives). Only the record of the starting seeds shows which pair was copied.',
+    breaks: 'Shapes that recur under one rule are not stories passed between people. Whether two traditions were in contact is a question for dated, cited records, not for resemblance.',
+    presentation: 'compare', w: 24, h: 24, boundary: 'dead', rule: CONWAY, seed: 'motif-a',
+    start: (w, h, s) => seededGrid(w, h, s, 0.33),
+    compare: { labels: ['Board A (seed motif-a)', 'Board B (independent seed motif-b)'], second: (w, h) => seededGrid(w, h, seedFromString('motif-b'), 0.33) },
+  },
+  {
+    id: 'traditions-origins', key: 'traditions/origins', title: 'Spacing and persistence',
+    question: 'Does the same motif last longer when copies are spaced further apart?',
+    expect: 'Board A packs four gliders close together; they collide and most of the pattern dies or turns to debris. Board B spaces them out and all four survive longer.',
+    breaks: 'How long a pattern lasts on a grid says nothing about how long a ritual, belief or institution lasts.',
+    presentation: 'compare', w: 30, h: 30, boundary: 'dead', rule: CONWAY, seed: 'spacing',
+    start: (w, h) => gliders(w, h, [[2, 2], [6, 3], [3, 7], [7, 7]]),
+    compare: { labels: ['Close spacing', 'Wide spacing'], second: (w, h) => gliders(w, h, [[1, 1], [14, 1], [1, 14], [14, 14]]) },
+  },
+];
+
+export const getPreset = (id: string | null | undefined): LifePreset => PRESETS.find((p) => p.id === id) ?? PRESETS[0];
+export const seedOf = (p: LifePreset) => seedFromString(p.seed);

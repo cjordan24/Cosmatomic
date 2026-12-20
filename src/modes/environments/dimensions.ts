@@ -3,11 +3,12 @@ import type { EnvironmentSpec } from './types';
 
 export const SPEC: EnvironmentSpec = {
   id: 'dimensions',
+  lead: { label: 'Slice a tesseract', to: '#/dimensions/hypercube-projection?do=slice&mode=slice' },
   intro: [
     'This environment covers four different things that are often run together: dimensions in mathematics; extra spatial dimensions proposed by physical theories; quantum phenomena and the rival interpretations of them; and things real but hard to detect, such as dark matter and neutrinos. Each is labelled with how settled it is.',
   ],
   distinctions: [
-    { title: 'Mathematical dimensions', text: 'A count of independent coordinates. Geometry in any number of dimensions is exact mathematics.' },
+    { title: 'Mathematical dimensions', text: 'A count of independent coordinates. Geometry in any number of dimensions is exact mathematics.', action: { label: 'Turn a cube through a fourth axis', to: '#/dimensions/hypercube-projection' } },
     { title: 'Proposed extra dimensions', text: 'Part of some physical theories. Experiments have searched for them and not found them.' },
     { title: 'Quantum interpretations', text: 'Different accounts of the same experiments. The standard interpretations make the same predictions; branching worlds have never been observed.' },
     { title: 'Hidden but physical', text: 'Dark matter, dark energy and neutrinos are physical quantities measured with instruments. None of them is another dimension or realm.' },
@@ -18,6 +19,13 @@ export const SPEC: EnvironmentSpec = {
       blurb: 'What a dimension is, and how 4-D objects can be seen through their shadows and slices.',
       concepts: ['dimensions-and-degrees-of-freedom', 'higher-dimensional-geometry', 'vectors'],
       sims: ['hypercube-projection'],
+      action: { label: 'Rotate a tesseract through W', to: '#/dimensions/hypercube-projection' },
+      actions: {
+        'dimensions-and-degrees-of-freedom': { label: 'Lock axes and count directions', to: '#/dimensions/hypercube-projection?do=axes&lock=w' },
+        'higher-dimensional-geometry': { label: 'Compare a slice with the shadow', to: '#/dimensions/hypercube-projection?do=slice&mode=slice&a=xw30' },
+        vectors: { label: 'Trace the vector between two vertices', to: '#/dimensions/hypercube-projection?do=vector&v=0&v2=15' },
+      },
+      life: { preset: 'dimensions-geometry', question: 'can one cut through a stack of generations recover any earlier board?' },
     },
     {
       id: 'quantum', title: 'Quantum phenomena',
