@@ -148,6 +148,32 @@ export function currentScaleId(path: string[], query: URLSearchParams): string |
   return null;
 }
 
+/** 🔗: the two cross-catalogue explorers (relationships, data explorer) share one button since the research merge,
+ *  so the top bar with Phase 31's environment chip still fits at 1440 px in the many-chip modes. */
+function ExploreMenu({ mode }: { mode: string }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    document.addEventListener('mousedown', close); document.addEventListener('keydown', esc);
+    return () => { document.removeEventListener('mousedown', close); document.removeEventListener('keydown', esc); };
+  }, [open]);
+  const here = mode === 'relations' || mode === 'explore';
+  return (
+    <div className="chip-menu" ref={ref}>
+      <button className={`icon-btn ${open || here ? 'active' : ''}`} aria-label="Explore" aria-haspopup="menu" aria-expanded={open} onClick={() => setOpen((o) => !o)} title="Relationship explorer and data explorer">🔗</button>
+      {open && (
+        <div className="chip-menu-list" role="menu" aria-label="Explore" style={{ right: 0, left: 'auto' }}>
+          <button role="menuitem" className={mode === 'relations' ? 'active' : ''} title="Relationship explorer: how every record links to the others, with sources" onClick={() => { setOpen(false); navigate('/relations'); }}>🔗 Relationships</button>
+          <button role="menuitem" className={mode === 'explore' ? 'active' : ''} title="Data explorer: any catalogue as a 3D scatter, with your choice of axes and colours" onClick={() => { setOpen(false); navigate('/explore'); }}>📊 Data explorer</button>
+        </div>
+      )}
+    </div>
+  );
+}
+
 /** 📓: open the notebook, or snapshot the current view into it (Gate 8.5). A menu, so the top bar does not grow. */
 function NotebookMenu({ onSnapshot }: { onSnapshot: () => void }) {
   const [open, setOpen] = useState(false);
@@ -384,8 +410,7 @@ export function TopBar() {
           <button className="icon-btn" aria-label="Ask the Librarian" onClick={() => window.dispatchEvent(new Event('librarian:open'))} title="The Librarian: ask for a concept, simulation or view (Ctrl/⌘+K)">⌕ <span className="hide-mobile">Librarian</span></button>
           <button className={`icon-btn ${mode === 'index' ? 'active' : ''}`} aria-label="Index" onClick={() => navigate('/index')} title="Index: table of contents, A–Z, glossary and simulations">🗂 <span className="hide-mobile">Index</span></button>
           <EncyclopediaButton />
-          <button className={`icon-btn ${mode === 'relations' ? 'active' : ''}`} aria-label="Relationships" onClick={() => navigate('/relations')} title="Relationship explorer: how every record links to the others, with sources">🔗</button>
-          <button className={`icon-btn ${mode === 'explore' ? 'active' : ''}`} aria-label="Data explorer" onClick={() => navigate('/explore')} title="Data explorer: any catalogue as a 3D scatter, with your choice of axes and colours">📊</button>
+          <ExploreMenu mode={mode} />
           <button className="icon-btn" aria-label="Sources" onClick={() => navigate('/sources')} title="Source index: every citation, link and author note">📚 <span className="hide-mobile">Sources</span></button>
           <NotebookMenu onSnapshot={() => setSnapOpen(true)} />
           <button className={`icon-btn ${scaleOpen ? 'active' : ''}`} onClick={() => setScaleOpen((o) => !o)} aria-pressed={scaleOpen} aria-label="Scale" title="Universal scale navigator">⟷ <span className="hide-mobile">Scale</span></button>

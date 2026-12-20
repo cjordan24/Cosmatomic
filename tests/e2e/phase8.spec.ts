@@ -71,7 +71,8 @@ test('72 scale explorer: sourced reference objects drawn to one linear scale fro
 // ---------------- Gate 8.2 ----------------
 test('73 relationship explorer: neighbourhood map, sourced path between two entities, all links and planned entities', async ({ page }) => {
   await page.goto('/#/cosmic');
-  await page.getByRole('button', { name: 'Relationships', exact: true }).click();
+  await page.getByRole('button', { name: 'Explore', exact: true }).click();
+  await page.getByRole('menuitem', { name: '🔗 Relationships' }).click();
   await expect(page).toHaveURL(/#\/relations$/);
   await expect(page.getByRole('heading', { name: 'Hydrogen' })).toBeVisible();
   await expect(page.getByRole('img', { name: 'Relationship neighbourhood of Hydrogen' })).toBeVisible();
