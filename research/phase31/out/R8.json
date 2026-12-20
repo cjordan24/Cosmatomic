@@ -485,6 +485,21 @@
    "caveats": "Single video paradigm.",
    "ref": "mys2-src-stage",
    "doi": "10.3389/fpsyg.2016.00761"
+  },
+  {
+   "id": "shelley-1818-frankenstein-gutenberg",
+   "kind": "book",
+   "title": "Frankenstein; or, The Modern Prometheus (1818 edition)",
+   "authors": "Shelley, M. W. (published anonymously)",
+   "year": "1818",
+   "institution": "Project Gutenberg (transcription of a photo-reprint of the 1818 edition)",
+   "url": "https://www.gutenberg.org/files/41445/41445-h/41445-h.htm",
+   "citation": "[Shelley, M. W.] (1818). Frankenstein; or, The Modern Prometheus. London: Lackington, Hughes, Harding, Mavor, & Jones. Project Gutenberg eBook 41445. https://www.gutenberg.org/files/41445/41445-h/41445-h.htm",
+   "usedFor": [
+    "the 1818 title page: subtitle and Paradise Lost epigraph"
+   ],
+   "caveats": "A volunteer transcription; the printed page itself was not read.",
+   "ref": "mys2-src-shelley"
   }
  ],
  "concepts": [
@@ -944,7 +959,30 @@
     }
    ],
    "misconceptions": [],
-   "history": [],
+   "history": [
+    {
+     "text": "The 1818 edition is titled Frankenstein; or, The Modern Prometheus, and its title page carries an epigraph from Paradise Lost: 'Did I request thee, Maker, from my clay / To mould me man?'",
+     "ref": "mys2-prometheus-paratext",
+     "cite": [
+      {
+       "src": "shelley-1818-frankenstein-gutenberg",
+       "quote": "This text was produced from a photo-reprint of the 1818 edition."
+      },
+      {
+       "src": "shelley-1818-frankenstein-gutenberg",
+       "quote": "FRANKENSTEIN; OR, THE MODERN PROMETHEUS. IN THREE VOLUMES."
+      },
+      {
+       "src": "shelley-1818-frankenstein-gutenberg",
+       "quote": "Did I request thee, Maker, from my clay"
+      },
+      {
+       "src": "shelley-1818-frankenstein-gutenberg",
+       "quote": "From darkness to promote me?—— Paradise Lost. London:"
+      }
+     ]
+    }
+   ],
    "openQuestions": [],
    "prerequisites": [],
    "related": [

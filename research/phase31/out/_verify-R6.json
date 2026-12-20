@@ -70,6 +70,11 @@
   "baird-2019-cognitive-neuroscience-lucid-dreaming||these claims have not been corroborated with physiological measures": "ok",
   "sharpless-barber-2011-sleep-paralysis-prevalence||Aggregating across studies (total N = 36533), 7.6% of the general population, 28.3% of students, and 31.9% of psychiatric patients experienced at least one episode of sleep paralysis.": "ok",
   "sharpless-barber-2011-sleep-paralysis-prevalence||These potentially frightening experiences have been interpreted in a number of culturally-specific contexts, with variegated spiritual and supernatural explanations ranging from witchcraft and malevolent spirits to extra-terrestrials": "ok",
+  "wong-2020-dream-catcher||the Data Team prepared 54 1-min polysomnograms of non-rapid eye movement sleep—27 of dreamful sleep and 27 of dreamless sleep (three of each condition from each of the nine participants)": "ok",
+  "wong-2020-dream-catcher||At no level of blindness did the Analysis Team perform significantly better than chance": "ok",
+  "konkoly-2021-two-way-communication-rem||We implemented our procedures for two-way communication during polysomnographically verified rapid-eye-movement (REM) sleep in 36 individuals.": "ok",
+  "konkoly-2021-two-way-communication-rem||Their responses included distinctive eye movements and selective facial muscle contractions, constituting correctly answered questions on 29 occasions across 6 of the individuals tested.": "ok",
+  "konkoly-2021-two-way-communication-rem||documented by four independent laboratory groups": "ok",
   "ninds-brain-basics-understanding-sleep||Most of your dreaming occurs during REM sleep, although some can also occur in non-REM sleep.": "ok",
   "ninds-brain-basics-understanding-sleep||Its exact purpose isn’t known, but dreaming may help you process your emotions.": "ok",
   "deleede-smith-2013-avh-review||Epidemiological studies have estimated the prevalence of AVH to be between 5 and 28% in the general population": "ok",
@@ -152,6 +157,9 @@
   "franzen-mader-2023-asch-replication||the vast majority of these replications were conducted with male university students in the US": "ok",
   "franzen-mader-2023-asch-replication||We find an error rate of 33% for the standard length-of-line experiment which replicates the original findings by Asch (1951, 1955, 1956). Furthermore, in the incentivized condition the error rate decreases to 25%.": "ok",
   "franzen-mader-2023-asch-replication||However, besides openness, none of the investigated personality traits are convincingly related to the susceptibility of group pressure.": "ok",
+  "reindl-2017-children-copy-tower-design||There were 2 demonstration conditions: a full demonstration (actions plus (end-)results) and an endstate- demonstration (end-results only). Children in both demonstration conditions built taller towers than those in the baseline. Crucially, in both demonstration conditions some children also copied the demonstrated tower.": "ok",
+  "reindl-2017-children-copy-tower-design||investigating whether 4- to 6-year-old children were able to copy cumulative technological design": "ok",
+  "reindl-2017-children-copy-tower-design||action information is not always necessary to transmit culture-dependent traits": "ok",
   "denton-2021-random-conformity||Boyd and Richerson (4) incorporated conformist and anticonformist bias through a conformity coefficient denoted by D.": "ok",
   "denton-2021-random-conformity||D<0 entails anticonformity, D=0 entails random copying, and −2<D<1. In this model, each offspring samples the cultural variants of n=3 members of the parental generation": "ok",
   "denton-2021-random-conformity||then the frequency of variant A in the offspring generation, p′, is p′=p+Dp(1−p)(2p−1),": "ok",
@@ -179,6 +187,8 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7209910/": "read",
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451677/": "read",
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156892/": "read",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7362719/": "read",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/": "read",
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3712258/": "read",
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01134/full": "read",
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11133272/": "read",
@@ -197,9 +207,10 @@
   "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1759906/full": "read",
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9483281/": "read",
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7306811/": "read",
-  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403876/": "read",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403876/": "failed: near-empty page (220 chars)",
   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0294325": "read",
-  "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00257/full": "read"
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00257/full": "read",
+  "https://www.nature.com/articles/s41598-017-01715-2": "read"
  },
  "sourceProblems": {}
 }

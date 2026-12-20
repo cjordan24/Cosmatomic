@@ -36,7 +36,15 @@
   "mys2-src-salem": "uva-salem-swp-063-sarah-good",
   "mys2-src-stage": "hergovich-2016-magic-misdirection-social-cues",
   "psy2-wardle": "wardle-2020-face-pareidolia-dynamics",
-  "psy2-mitchell": "mitchell-johnson-2009-source-monitoring"
+  "psy2-mitchell": "mitchell-johnson-2009-source-monitoring",
+  "psy-brewin-andrews-2017": "brewin-andrews-2017-false-childhood-memories",
+  "psy2-chesler": "chesler-2016-piezo2-human-mechanosensation",
+  "psy2-pelli": "pelli-bex-2013-measuring-contrast-sensitivity",
+  "psy-wong-2020": "wong-2020-dream-catcher",
+  "psy2-konkoly": "konkoly-2021-two-way-communication-rem",
+  "psy2-luhrmann": "luhrmann-2021-porosity-absorption",
+  "mys2-src-shelley": "shelley-1818-frankenstein-gutenberg",
+  "psy2-reindl": "reindl-2017-children-copy-tower-design"
  },
  "claims": {
   "time-si-second": {
@@ -262,7 +270,7 @@
   "psy-suggestion-memory": {
    "target": "reconstructive-memory-and-false-memory",
    "action": "add-evidence",
-   "state": "waiting for a readable copy of: psy-brewin-andrews-2017, psy-scoboria-2017"
+   "state": "imported: Brewin & Andrews half; the psy-scoboria-2017 half waits for a readable copy"
   },
   "psy2-source-memory": {
    "target": "reconstructive-memory-and-false-memory",
@@ -272,22 +280,22 @@
   "psy-dream-reports": {
    "target": "dreaming-rem-and-lucid-dreams",
    "action": "add-evidence",
-   "state": "waiting for a readable copy of: psy-wong-2020"
+   "state": "imported: Wong 2020 blinded result; psy-siclari-2017 not read"
   },
   "psy2-lucidity": {
    "target": "dreaming-rem-and-lucid-dreams",
    "action": "add-evidence",
-   "state": "waiting for a readable copy of: psy2-konkoly"
+   "state": "imported"
   },
   "psy2-touch": {
    "target": "sensory-transduction",
    "action": "add-evidence",
-   "state": "waiting for a readable copy of: psy2-chesler"
+   "state": "imported"
   },
   "psy2-contrast": {
    "target": "sensory-transduction",
    "action": "add-evidence",
-   "state": "waiting for a readable copy of: psy2-pelli"
+   "state": "imported"
   },
   "psy2-attention": {
    "target": "attention-and-inattentional-blindness",
@@ -312,12 +320,12 @@
   "psy2-culture-learning": {
    "target": "social-learning-and-cultural-transmission",
    "action": "add-evidence",
-   "state": "waiting for a readable copy of: psy2-luhrmann"
+   "state": "imported: Reindl 2017 half; the Luhrmann half is vv2-spiritual-reports"
   },
   "vv2-spiritual-reports": {
    "target": "mysticism-and-mystical-experience",
    "action": "add-evidence",
-   "state": "waiting for a readable copy of: psy2-luhrmann"
+   "state": "imported"
   },
   "mys-blombos-ochre-marking": {
    "target": "ritual-and-social-cohesion",
@@ -382,7 +390,7 @@
   "mys2-prometheus-paratext": {
    "target": "myth-in-modern-fiction",
    "action": "add-evidence",
-   "state": "waiting for a readable copy of: mys2-src-shelley"
+   "state": "imported"
   },
   "mys2-clockwork-friar": {
    "target": "myth-in-modern-fiction",

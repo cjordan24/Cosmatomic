@@ -65,8 +65,8 @@ See `HANDOFF_PHASE31_3.md` for the verification state.
 
 Claims from the Desktop package `Voyager_Ventures_Research_Complete` (71 claims) enter only as quote-verified items in the `R*.json` files; each imported item carries `ref` with the incoming claim id. `research/phase31/in/vv-crosswalk.json` maps every incoming claim and matched source to its local slug or id and records its state.
 
-- Imported: 12 claims as 13 evidence or history items, 12 new sources (counts now 70 concepts, 121 terms, 237 sources).
+- Imported: 20 claims as 21 evidence or history items, 20 new sources (counts now 70 concepts, 121 terms, 245 sources). The second batch (8 claims) used PubMed Central author manuscripts, Scientific Reports and Project Gutenberg.
 - No import: 19 claims that duplicate existing verified text.
-- Waiting: 35 claims whose sources `pagetext.py` could not read (PDF, robots.txt, 403, 429). They wait for a readable copy.
+- Waiting: 27 claims whose sources `pagetext.py` could not read (PDF, robots.txt, 403, 429). They wait for a readable copy.
 - Deferred: 5 claims (see the crosswalk for each reason).
-- `out/_carried-2026-12-20.json`: 13 quotes verified on 2026-12-13 whose pages failed to load on re-verification; their earlier result is kept. Re-run `verify31.py` for R1, R5 and R8 later.
+- `out/_carried-2026-12-20.json`: 25 quotes verified on 2026-12-13 whose pages failed to load on re-verification; their earlier result is kept. Re-run `verify31.py` for R1, R5, R6 and R8 later.

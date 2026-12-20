@@ -482,6 +482,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     ]
   },
   {
+    "id": "brewin-andrews-2017-false-childhood-memories",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Creating Memories for False Autobiographical Events in Childhood: A Systematic Review",
+    "authors": "Brewin, C. R., Andrews, B.",
+    "year": "2017",
+    "institution": "University College London; Royal Holloway, University of London",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5248593/",
+    "authorBio": null,
+    "citation": "Brewin, C. R., Andrews, B. (2017). Creating Memories for False Autobiographical Events in Childhood: A Systematic Review. Applied Cognitive Psychology 31(1), 2–23. https://pmc.ncbi.nlm.nih.gov/articles/PMC5248593/",
+    "usedFor": [
+      "how often suggested childhood events produce belief, recollective experience and full memories",
+      "Caveat: A systematic review of laboratory paradigms; rates depend on the paradigm and on who codes the reports."
+    ],
+    "doi": "10.1002/acp.3220"
+  },
+  {
     "id": "brown-kouri-hirst-2012-collective-memory",
     "kind": "journal-article",
     "verifiedOn": "2026-12-13",
@@ -750,6 +767,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "Caveat: Laboratory studies; effect sizes are for the included experimental paradigms."
     ],
     "doi": "10.1177/0956797617714579"
+  },
+  {
+    "id": "chesler-2016-piezo2-human-mechanosensation",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "The Role of PIEZO2 in Human Mechanosensation",
+    "authors": "Chesler, A. T., Szczot, M., Bharucha-Goebel, D., et al.",
+    "year": "2016",
+    "institution": "National Institutes of Health",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5911918/",
+    "authorBio": null,
+    "citation": "Chesler, A. T., Szczot, M., Bharucha-Goebel, D., et al. (2016). The Role of PIEZO2 in Human Mechanosensation. New England Journal of Medicine 375(14), 1355–1364. https://pmc.ncbi.nlm.nih.gov/articles/PMC5911918/",
+    "usedFor": [
+      "touch and proprioception in two people with inactivating PIEZO2 variants",
+      "Caveat: Author manuscript in PubMed Central. Two patients."
+    ],
+    "doi": "10.1056/NEJMoa1602812"
   },
   {
     "id": "cicchini-2012-percussionists",
@@ -1598,6 +1632,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     ]
   },
   {
+    "id": "konkoly-2021-two-way-communication-rem",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Real-time dialogue between experimenters and dreamers during REM sleep",
+    "authors": "Konkoly, K. R., Appel, K., Chabani, E., et al.",
+    "year": "2021",
+    "institution": "Northwestern University; Osnabrück University; Sorbonne Université; Radboud University",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/",
+    "authorBio": null,
+    "citation": "Konkoly, K. R., Appel, K., Chabani, E., et al. (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Current Biology 31(7), 1417–1427. https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/",
+    "usedFor": [
+      "two-way communication with lucid dreamers during verified REM sleep",
+      "Caveat: Author manuscript in PubMed Central. Most attempts produced no answer or an unclear one."
+    ],
+    "doi": "10.1016/j.cub.2021.01.026"
+  },
+  {
     "id": "kosak-hilbert-2021-passage-of-years",
     "kind": "journal-article",
     "verifiedOn": "2026-12-13",
@@ -1740,6 +1791,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "Caveat: Small qualitative study (20 participants); abstract only."
     ],
     "doi": "10.1111/bjso.12059"
+  },
+  {
+    "id": "luhrmann-2021-porosity-absorption",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Sensing the presence of gods and spirits across cultures and faiths",
+    "authors": "Luhrmann, T. M., Weisman, K., et al.",
+    "year": "2021",
+    "institution": "Stanford University",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7865123/",
+    "authorBio": null,
+    "citation": "Luhrmann, T. M., Weisman, K., et al. (2021). Sensing the presence of gods and spirits across cultures and faiths. PNAS 118(5), e2016649118. https://pmc.ncbi.nlm.nih.gov/articles/PMC7865123/",
+    "usedFor": [
+      "porosity, absorption and reports of spiritual presence in five countries",
+      "Caveat: Survey and interview samples, not national estimates; a published letter questioned overlap between the absorption and experience measures, and the authors replied with reanalyses."
+    ],
+    "doi": "10.1073/pnas.2016649118"
   },
   {
     "id": "maass-vanrijn-2018-one-second-productions",
@@ -2737,6 +2805,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     ]
   },
   {
+    "id": "pelli-bex-2013-measuring-contrast-sensitivity",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Measuring contrast sensitivity",
+    "authors": "Pelli, D. G., Bex, P.",
+    "year": "2013",
+    "institution": "New York University; Harvard Medical School",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3744596/",
+    "authorBio": null,
+    "citation": "Pelli, D. G., Bex, P. (2013). Measuring contrast sensitivity. Vision Research 90, 10–14. https://pmc.ncbi.nlm.nih.gov/articles/PMC3744596/",
+    "usedFor": [
+      "contrast threshold and why forced-choice tasks reduce criterion effects",
+      "Caveat: Author manuscript in PubMed Central; a methods review."
+    ],
+    "doi": "10.1016/j.visres.2013.04.015"
+  },
+  {
     "id": "peyrache-seibt-2020-sleep-spindles",
     "kind": "journal-article",
     "verifiedOn": "2026-12-13",
@@ -2861,6 +2946,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "Caveat: Single study; specific populations and stimuli."
     ],
     "doi": "10.1371/journal.pone.0090684"
+  },
+  {
+    "id": "reindl-2017-children-copy-tower-design",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Young children copy cumulative technological design in the absence of action information",
+    "authors": "Reindl, E., Apperly, I. A., Beck, S. R., Tennie, C.",
+    "year": "2017",
+    "institution": "University of Birmingham",
+    "url": "https://www.nature.com/articles/s41598-017-01715-2",
+    "authorBio": null,
+    "citation": "Reindl, E., Apperly, I. A., Beck, S. R., Tennie, C. (2017). Young children copy cumulative technological design in the absence of action information. Scientific Reports 7, 1788. https://www.nature.com/articles/s41598-017-01715-2",
+    "usedFor": [
+      "children copying a tower design from its end state alone",
+      "Caveat: One construction task with 4- to 6-year-olds; only a few children copied the design."
+    ],
+    "doi": "10.1038/s41598-017-01715-2"
   },
   {
     "id": "rennung-goritz-2016-synchrony-meta",
@@ -3406,6 +3508,22 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "Caveat: Measures varied widely across studies; some subgroup samples were small."
     ],
     "doi": "10.1016/j.smrv.2011.01.007"
+  },
+  {
+    "id": "shelley-1818-frankenstein-gutenberg",
+    "kind": "book",
+    "verifiedOn": "2026-12-13",
+    "title": "Frankenstein; or, The Modern Prometheus (1818 edition)",
+    "authors": "Shelley, M. W. (published anonymously)",
+    "year": "1818",
+    "institution": "Project Gutenberg (transcription of a photo-reprint of the 1818 edition)",
+    "url": "https://www.gutenberg.org/files/41445/41445-h/41445-h.htm",
+    "authorBio": null,
+    "citation": "[Shelley, M. W.] (1818). Frankenstein; or, The Modern Prometheus. London: Lackington, Hughes, Harding, Mavor, & Jones. Project Gutenberg eBook 41445. https://www.gutenberg.org/files/41445/41445-h/41445-h.htm",
+    "usedFor": [
+      "the 1818 title page: subtitle and Paradise Lost epigraph",
+      "Caveat: A volunteer transcription; the printed page itself was not read."
+    ]
   },
   {
     "id": "shi-boyle-biography",
@@ -3988,6 +4106,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "technology-as-magic and technology-as-religion in fiction",
       "Caveat: Faculty-written outreach blog, not peer-reviewed; other sources date the law's first appearance differently."
     ]
+  },
+  {
+    "id": "wong-2020-dream-catcher",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "The Dream Catcher experiment: blinded analyses failed to detect markers of dreaming consciousness in EEG spectral power",
+    "authors": "Wong, W., Noreika, V., Móró, L., et al.",
+    "year": "2020",
+    "institution": "University of Turku",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7362719/",
+    "authorBio": null,
+    "citation": "Wong, W., Noreika, V., Móró, L., et al. (2020). The Dream Catcher experiment: blinded analyses failed to detect markers of dreaming consciousness in EEG spectral power. Neuroscience of Consciousness 2020(1), niaa006. https://pmc.ncbi.nlm.nih.gov/articles/PMC7362719/",
+    "usedFor": [
+      "blinded test of whether EEG spectral power can tell dreamful from dreamless NREM sleep",
+      "Caveat: Nine participants, NREM sleep only, one family of EEG features."
+    ],
+    "doi": "10.1093/nc/niaa006"
   },
   {
     "id": "york-davies-wave-properties",

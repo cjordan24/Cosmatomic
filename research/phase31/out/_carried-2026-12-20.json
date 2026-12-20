@@ -58,6 +58,32 @@
     "quote": "iranica-zoroaster-general-survey||If anything approaching a consensus exists, it is that he lived ca. 1000 BCE give or take a century or so, though reputable scholars have proposed dates as widely apart as ca.1750 BCE",
     "reason": "failed: HTTP Error 403: Forbidden"
    }
+  ],
+  "R6": [
+   {
+    "quote": "denton-2021-random-conformity||and other transmission biases, including payoff bias (36), direct bias, and prestige bias (37)",
+    "reason": "failed: near-empty page (220 chars)"
+   },
+   {
+    "quote": "denton-2021-random-conformity||Humans have exhibited conformity in mental rotation (5), line discrimination (6), and numerical discrimination tasks (7).",
+    "reason": "failed: near-empty page (220 chars)"
+   },
+   {
+    "quote": "denton-2021-random-conformity||In nonhuman animals, conformity has been observed in nine-spined sticklebacks choosing a feeder (15) and great tits solving a puzzle box",
+    "reason": "failed: near-empty page (220 chars)"
+   },
+   {
+    "quote": "denton-2021-random-conformity||Boyd and Richerson (4) incorporated conformist and anticonformist bias through a conformity coefficient denoted by D.",
+    "reason": "failed: near-empty page (220 chars)"
+   },
+   {
+    "quote": "denton-2021-random-conformity||D<0 entails anticonformity, D=0 entails random copying, and −2<D<1. In this model, each offspring samples the cultural variants of n=3 members of the parental generation",
+    "reason": "failed: near-empty page (220 chars)"
+   },
+   {
+    "quote": "denton-2021-random-conformity||then the frequency of variant A in the offspring generation, p′, is p′=p+Dp(1−p)(2p−1),",
+    "reason": "failed: near-empty page (220 chars)"
+   }
   ]
  }
 }

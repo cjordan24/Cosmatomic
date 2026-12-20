@@ -417,7 +417,8 @@ export const CONCEPTS: Concept[] = [
           "In a study that gave 36 participants psilocybin and methylphenidate in separate sessions, the outcome occurred in 61% of participants during psilocybin sessions but only 11% during methylphenidate sessions. Limits: Small screened sample in a controlled lab; outcomes are questionnaire self-reports; not a recommendation of drug use.",
           "Neuroscientists have found different brain-activity patterns for different kinds of mystical experience and meditation. Limits: Neural correlates are proposals; links to specific features remain tentative.",
           "Barrett and Griffiths propose that changes in the brain's default mode network relate to feelings of unity and timelessness. Limits: A proposed model, not an established mechanism.",
-          "Merely identifying the brain activity during a mystical experience does not discredit mystics' claims."
+          "Merely identifying the brain activity during a mystical experience does not discredit mystics' claims.",
+          "Four studies with over 2,000 participants in the United States, Ghana, Thailand, China and Vanuatu found that 'porosity' (seeing the mind–world boundary as permeable) and 'absorption' (a tendency to become engrossed) played distinct roles in who reported vivid sensory experiences of what they took to be gods and spirits. Limits: Associations in reported experiences, not national prevalence or a cause; the study does not test whether the beings exist. A published letter questioned overlap between the absorption and experience measures, and the authors replied with reanalyses."
         ]
       }
     },
@@ -439,7 +440,8 @@ export const CONCEPTS: Concept[] = [
     ],
     "sources": [
       "sep-jones-mysticism",
-      "barrett-griffiths-2018-hallucinogens-mystical"
+      "barrett-griffiths-2018-hallucinogens-mystical",
+      "luhrmann-2021-porosity-absorption"
     ],
     "keywords": [
       "mysticism",
@@ -496,6 +498,14 @@ export const CONCEPTS: Concept[] = [
         "sources": [
           "sep-jones-mysticism"
         ]
+      },
+      {
+        "status": "supported-unresolved",
+        "text": "Four studies with over 2,000 participants in the United States, Ghana, Thailand, China and Vanuatu found that 'porosity' (seeing the mind–world boundary as permeable) and 'absorption' (a tendency to become engrossed) played distinct roles in who reported vivid sensory experiences of what they took to be gods and spirits.",
+        "sources": [
+          "luhrmann-2021-porosity-absorption"
+        ],
+        "caveat": "Associations in reported experiences, not national prevalence or a cause; the study does not test whether the beings exist. A published letter questioned overlap between the absorption and experience measures, and the authors replied with reanalyses."
       }
     ]
   },
@@ -1071,7 +1081,8 @@ export const CONCEPTS: Concept[] = [
     ],
     "sources": [
       "warwick-stanway-clarke-third-law",
-      "unl-egp-trickster"
+      "unl-egp-trickster",
+      "shelley-1818-frankenstein-gutenberg"
     ],
     "keywords": [
       "Clarke's third law",
@@ -1082,6 +1093,12 @@ export const CONCEPTS: Concept[] = [
       "Asimov",
       "Zelazny",
       "trickster"
+    ],
+    "history": [
+      {
+        "text": "The 1818 edition is titled Frankenstein; or, The Modern Prometheus, and its title page carries an epigraph from Paradise Lost: 'Did I request thee, Maker, from my clay / To mould me man?'",
+        "source": "shelley-1818-frankenstein-gutenberg"
+      }
     ],
     "status": "cultural-record",
     "evidence": [

@@ -25,7 +25,9 @@ export const CONCEPTS: Concept[] = [
       },
       "advanced": {
         "body": [
-          "An NIH page describes hearing as a series of steps that change sound waves in the air into electrical signals. Limits: This is physiology, not a behavioural finding; the NIH pages are simplified public summaries."
+          "An NIH page describes hearing as a series of steps that change sound waves in the air into electrical signals. Limits: This is physiology, not a behavioural finding; the NIH pages are simplified public summaries.",
+          "Two people with inactivating variants in the PIEZO2 gene, which encodes a stretch-gated ion channel, had a selective loss of discriminative touch and profoundly decreased proprioception, yet still responded to some gentle touch on hairy skin. Limits: Two patients. The touch they kept shows PIEZO2 is not the only mechanism behind every bodily sensation.",
+          "A contrast threshold is the contrast needed to see a target reliably. In yes–no detection, the threshold shifts with the observer's internal criterion; forced-choice tasks, which have a right answer, minimise that effect. Limits: A threshold belongs to a particular target, display and protocol; a website test cannot give a person's unaided threshold or a diagnosis."
         ]
       }
     },
@@ -53,7 +55,9 @@ export const CONCEPTS: Concept[] = [
     "sources": [
       "noba-privitera-sensation-perception",
       "nei-how-eyes-work-learn-page",
-      "nidcd-how-we-hear"
+      "nidcd-how-we-hear",
+      "chesler-2016-piezo2-human-mechanosensation",
+      "pelli-bex-2013-measuring-contrast-sensitivity"
     ],
     "keywords": [
       "transduction",
@@ -77,6 +81,22 @@ export const CONCEPTS: Concept[] = [
           "nidcd-how-we-hear"
         ],
         "caveat": "This is physiology, not a behavioural finding; the NIH pages are simplified public summaries."
+      },
+      {
+        "status": "established",
+        "text": "Two people with inactivating variants in the PIEZO2 gene, which encodes a stretch-gated ion channel, had a selective loss of discriminative touch and profoundly decreased proprioception, yet still responded to some gentle touch on hairy skin.",
+        "sources": [
+          "chesler-2016-piezo2-human-mechanosensation"
+        ],
+        "caveat": "Two patients. The touch they kept shows PIEZO2 is not the only mechanism behind every bodily sensation."
+      },
+      {
+        "status": "established",
+        "text": "A contrast threshold is the contrast needed to see a target reliably. In yes–no detection, the threshold shifts with the observer's internal criterion; forced-choice tasks, which have a right answer, minimise that effect.",
+        "sources": [
+          "pelli-bex-2013-measuring-contrast-sensitivity"
+        ],
+        "caveat": "A threshold belongs to a particular target, display and protocol; a website test cannot give a person's unaided threshold or a diagnosis."
       }
     ]
   },
@@ -609,7 +629,8 @@ export const CONCEPTS: Concept[] = [
           "The DRM false-memory effect is robust. Limits: A 2021 systematic review (40 articles) found that how long lure memories persist over delays is inconsistent across studies.",
           "Loftus and Palmer's 1974 car-crash wording study is famous, but a replication database records one conceptual replication, in a sport setting, as failed. Limits: That replication changed context (sport collisions), so it is not a direct test; large direct replications are still lacking in the sources read.",
           "A study extending Bartlett's 'War of the Ghosts' method found transformations of the story similar to earlier research. Limits: Small qualitative study of 20 participants working in pairs.",
-          "In the source-monitoring framework, mental experiences are attributed to sources such as perception, memory, dreaming or imagination, and mistaken and accurate source memories arise from the same mechanisms. Limits: A framework reviewed alongside brain-imaging studies. Neither brain signals nor confidence can prove that a particular memory is true."
+          "In the source-monitoring framework, mental experiences are attributed to sources such as perception, memory, dreaming or imagination, and mistaken and accurate source memories arise from the same mechanisms. Limits: A framework reviewed alongside brain-imaging studies. Neither brain signals nor confidence can prove that a particular memory is true.",
+          "A systematic review of studies that suggested false childhood events to adults found that memory implantation produced some recollective experience in 47% of participants on average, but only 15% had experiences likely to be rated as full memories; imagination and false-feedback methods raised belief only a little. Limits: Rates depend on the paradigm and on coding thresholds, and other reviews count differently. Believing an event happened and recollecting it are separate outcomes; lab results cannot settle whether one person's memory is true."
         ]
       }
     },
@@ -636,7 +657,8 @@ export const CONCEPTS: Concept[] = [
       "frontiers-coburn-2021-drm-review",
       "forrt-flora-loftus-palmer-1974",
       "lse-wagoner-gillespie-2013-bartlett",
-      "mitchell-johnson-2009-source-monitoring"
+      "mitchell-johnson-2009-source-monitoring",
+      "brewin-andrews-2017-false-childhood-memories"
     ],
     "keywords": [
       "false memory",
@@ -703,6 +725,14 @@ export const CONCEPTS: Concept[] = [
           "mitchell-johnson-2009-source-monitoring"
         ],
         "caveat": "A framework reviewed alongside brain-imaging studies. Neither brain signals nor confidence can prove that a particular memory is true."
+      },
+      {
+        "status": "supported-unresolved",
+        "text": "A systematic review of studies that suggested false childhood events to adults found that memory implantation produced some recollective experience in 47% of participants on average, but only 15% had experiences likely to be rated as full memories; imagination and false-feedback methods raised belief only a little.",
+        "sources": [
+          "brewin-andrews-2017-false-childhood-memories"
+        ],
+        "caveat": "Rates depend on the paradigm and on coding thresholds, and other reviews count differently. Believing an event happened and recollecting it are separate outcomes; lab results cannot settle whether one person's memory is true."
       }
     ]
   },
@@ -1163,7 +1193,9 @@ export const CONCEPTS: Concept[] = [
           "The only fMRI study of lucid REM sleep is a single-subject case study, so its brain-activation findings are tentative. Limits: n = 1.",
           "Certain claims about sustained lucid awareness during sleep have not been corroborated with physiological measures.",
           "Pooling studies with a total of 36,533 people, 7.6% of the general population, 28.3% of students and 31.9% of psychiatric patients had had at least one episode of sleep paralysis. Limits: Measures varied widely, and some cases may have occurred alongside narcolepsy or other conditions.",
-          "Frightening sleep-paralysis experiences have been interpreted in many cultures through explanations ranging from witchcraft and evil spirits to aliens."
+          "Frightening sleep-paralysis experiences have been interpreted in many cultures through explanations ranging from witchcraft and evil spirits to aliens.",
+          "In a blinded test, an analysis team tried to tell 27 dreamful from 27 dreamless one-minute recordings of non-REM sleep using EEG spectral power alone, and at no level of blindness did it do significantly better than chance. Limits: Nine participants and one family of EEG features; a negative result for this method, not proof that dreaming leaves no trace in brain activity.",
+          "Four independent laboratory groups tested two-way communication with 36 people during polysomnographically verified REM sleep; lucid dreamers answered questions with eye movements and facial muscle contractions, correctly on 29 occasions across 6 of the individuals. Limits: Most attempts drew no answer or an unclear one. A correct answer is not access to the dream narrative and says nothing about how common the ability is."
         ]
       }
     },
@@ -1189,7 +1221,9 @@ export const CONCEPTS: Concept[] = [
     "sources": [
       "ninds-brain-basics-sleep",
       "baird-2019-cognitive-neuroscience-lucid-dreaming",
-      "sharpless-barber-2011-sleep-paralysis-prevalence"
+      "sharpless-barber-2011-sleep-paralysis-prevalence",
+      "wong-2020-dream-catcher",
+      "konkoly-2021-two-way-communication-rem"
     ],
     "keywords": [
       "dreams",
@@ -1256,6 +1290,22 @@ export const CONCEPTS: Concept[] = [
         "sources": [
           "sharpless-barber-2011-sleep-paralysis-prevalence"
         ]
+      },
+      {
+        "status": "supported-unresolved",
+        "text": "In a blinded test, an analysis team tried to tell 27 dreamful from 27 dreamless one-minute recordings of non-REM sleep using EEG spectral power alone, and at no level of blindness did it do significantly better than chance.",
+        "sources": [
+          "wong-2020-dream-catcher"
+        ],
+        "caveat": "Nine participants and one family of EEG features; a negative result for this method, not proof that dreaming leaves no trace in brain activity."
+      },
+      {
+        "status": "supported-unresolved",
+        "text": "Four independent laboratory groups tested two-way communication with 36 people during polysomnographically verified REM sleep; lucid dreamers answered questions with eye movements and facial muscle contractions, correctly on 29 occasions across 6 of the individuals.",
+        "sources": [
+          "konkoly-2021-two-way-communication-rem"
+        ],
+        "caveat": "Most attempts drew no answer or an unclear one. A correct answer is not access to the dream narrative and says nothing about how common the ability is."
       }
     ]
   },
@@ -1785,7 +1835,8 @@ export const CONCEPTS: Concept[] = [
         "body": [
           "A meta-study of 44 strict replications of the Asch task found an average error rate of 25%. Limits: Most replications used male US university students.",
           "A replication found a 33% error rate in the standard line task, falling to 25% when correct answers were incentivised. Limits: Single university sample in Switzerland.",
-          "Apart from openness, personality traits tested did not convincingly predict who conformed."
+          "Apart from openness, personality traits tested did not convincingly predict who conformed.",
+          "In a spaghetti-tower task, 4- to 6-year-olds who saw only a finished tower built taller towers than children who saw no demonstration, and some copied the demonstrated design, so seeing how it was built was not always necessary. Limits: One task and age group, and only a few children reproduced the design. It shows a way culture can be passed on, not why anyone holds a particular belief."
         ]
       }
     },
@@ -1811,7 +1862,8 @@ export const CONCEPTS: Concept[] = [
       "denton-2020-conformity-anticonformity",
       "denton-2021-random-conformity",
       "franzen-mader-2023-asch-replication",
-      "brown-kouri-hirst-2012-collective-memory"
+      "brown-kouri-hirst-2012-collective-memory",
+      "reindl-2017-children-copy-tower-design"
     ],
     "keywords": [
       "social learning",
@@ -1876,6 +1928,14 @@ export const CONCEPTS: Concept[] = [
         "sources": [
           "franzen-mader-2023-asch-replication"
         ]
+      },
+      {
+        "status": "supported-unresolved",
+        "text": "In a spaghetti-tower task, 4- to 6-year-olds who saw only a finished tower built taller towers than children who saw no demonstration, and some copied the demonstrated design, so seeing how it was built was not always necessary.",
+        "sources": [
+          "reindl-2017-children-copy-tower-design"
+        ],
+        "caveat": "One task and age group, and only a few children reproduced the design. It shows a way culture can be passed on, not why anyone holds a particular belief."
       }
     ]
   }

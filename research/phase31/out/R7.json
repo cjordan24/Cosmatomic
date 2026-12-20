@@ -399,6 +399,22 @@
    "caveats": "No independent replication was assessed. Article figures are not licensed for reuse.",
    "ref": "mys-src-bish-newton",
    "doi": "10.1017/S0885715625100778"
+  },
+  {
+   "id": "luhrmann-2021-porosity-absorption",
+   "kind": "journal-article",
+   "title": "Sensing the presence of gods and spirits across cultures and faiths",
+   "authors": "Luhrmann, T. M., Weisman, K., et al.",
+   "year": "2021",
+   "institution": "Stanford University",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7865123/",
+   "citation": "Luhrmann, T. M., Weisman, K., et al. (2021). Sensing the presence of gods and spirits across cultures and faiths. PNAS 118(5), e2016649118. https://pmc.ncbi.nlm.nih.gov/articles/PMC7865123/",
+   "usedFor": [
+    "porosity, absorption and reports of spiritual presence in five countries"
+   ],
+   "caveats": "Survey and interview samples, not national estimates; a published letter questioned overlap between the absorption and experience measures, and the authors replied with reanalyses.",
+   "ref": "psy2-luhrmann",
+   "doi": "10.1073/pnas.2016649118"
   }
  ],
  "concepts": [
@@ -1315,6 +1331,26 @@
       {
        "src": "sep-jones-mysticism",
        "quote": "merely identifying the activity does not discredit mystical claims"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Four studies with over 2,000 participants in the United States, Ghana, Thailand, China and Vanuatu found that 'porosity' (seeing the mind–world boundary as permeable) and 'absorption' (a tendency to become engrossed) played distinct roles in who reported vivid sensory experiences of what they took to be gods and spirits.",
+     "caveat": "Associations in reported experiences, not national prevalence or a cause; the study does not test whether the beings exist. A published letter questioned overlap between the absorption and experience measures, and the authors replied with reanalyses.",
+     "ref": "vv2-spiritual-reports",
+     "cite": [
+      {
+       "src": "luhrmann-2021-porosity-absorption",
+       "quote": "In four studies with over 2,000 participants from many religious traditions in the United States, Ghana, Thailand, China, and Vanuatu, porosity and absorption played distinct roles in determining which people, in which cultural settings, were most likely to report vivid sensory experiences of what they took to be gods and spirits."
+      },
+      {
+       "src": "luhrmann-2021-porosity-absorption",
+       "quote": "the idea that the boundary between “the mind” and “the world” is permeable"
+      },
+      {
+       "src": "luhrmann-2021-porosity-absorption",
+       "quote": "an individual’s personal tendency to be engrossed in sensory or imagined events"
       }
      ]
     }

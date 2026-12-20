@@ -1,6 +1,6 @@
 # Research merge handoff (2026-12-20)
 
-Branch `phase31/research-merge`, worktree `~/Desktop/voyager ventures/Cosmatomic-research`. Local only: nothing pushed, nothing deployed. Do not push or deploy without the owner saying so.
+Branch `phase31/research-merge`, worktree `~/Desktop/voyager ventures/Cosmatomic-research`. The branch is on origin up to `5333874`; later commits are local. Nothing is deployed. Do not push or deploy without the owner saying so.
 
 ## Owner decisions (2026-12-20)
 
@@ -15,14 +15,17 @@ Branch `phase31/research-merge`, worktree `~/Desktop/voyager ventures/Cosmatomic
 | `dc7d345` | Merged `origin/main` (`9475f6e`, spacecraft models and data explorer). Conflicts in `src/App.tsx` and `BUILD_LOG.md` resolved by keeping both sides. |
 | `5b12093` | Pilot: `coordinated-universal-time` updated with the 2026 CGPM decision and IERS Bulletin C 72. |
 | `ac1ea44` | Ten more claims imported; crosswalk and `MANIFEST.md` updated. |
+| `c528cb9` | Top bar: Relationships and Data explorer folded into one Explore menu (browser suite 168/168). |
+| (this commit) | Batch 2: eight claims from open copies (PMC, Scientific Reports, Gutenberg): `psy-suggestion-memory` (Brewin half), `psy-dream-reports` (Wong half), `psy2-lucidity`, `psy2-touch`, `psy2-contrast`, `psy2-culture-learning` (Reindl half), `vv2-spiritual-reports`, `mys2-prometheus-paratext`. 12 older quotes whose pages failed to reload (Gilovich timeouts, Denton near-empty page, Iranica 403) carried. |
 
-Checks run after the last commit: `npm run typecheck` clean, `npm test` 1,557 of 1,557, `npm run data:validate` no failures (run after the merge), `npm run build` passes (run after the merge, before the content commits).
+Checks run after batch 2: `npm run typecheck` clean, `npm test` 1,557 of 1,557, `gen31.py` 70 concepts / 121 terms / 245 sources and idempotent, no p31 lines removed. Browser suite not re-run since `c528cb9`. Earlier checks: `npm run data:validate` no failures (run after the merge), `npm run build` passes (run after the merge, before the content commits).
 
 ## Not finished
 
 1. **Browser suite: fixed in `c528cb9`, 168 of 168 pass (13.7 min).** The 18 failures were the top bar's action icons running past 1440 px after the merge added the Data explorer button beside Phase 31's environment chip. Relationships and Data explorer now share one 🔗 Explore menu (`ExploreMenu` in `src/ui/TopBar.tsx`), and the many-chips search box is 116 px instead of 140. `tests/e2e/phase8.spec.ts` opens the menu before clicking Relationships.
 2. **Screenshots.** The browser suite rewrites tracked files under `screenshots/`. After every run: `git checkout -- screenshots`.
-3. **Remaining claims.** `research/phase31/in/vv-crosswalk.json` lists every incoming claim with its state: 12 imported, 19 no-import (duplicates), 35 waiting for a readable source, 5 deferred with a reason.
+3. **Remaining claims.** `research/phase31/in/vv-crosswalk.json` lists every incoming claim with its state: 20 imported, 19 no-import (duplicates), 27 waiting for a readable source, 5 deferred with a reason.
+4. **Where to look next for open copies.** Europe PMC's REST search (`https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%22<doi>%22&format=json&resultType=lite`) gives the PMCID; fetch `https://pmc.ncbi.nlm.nih.gov/articles/<PMCID>/` (the old `www.ncbi.nlm.nih.gov/pmc` host is blocked by robots.txt). On 2026-12-20 none of the other waiting DOIs had a PMC copy. `aanda.org` (Planck) and `maya.nmai.si.edu` return 403. Still open: Terhune letter and Luhrmann reply (PMC8364205, PMC8364134) could add the absorption critique to `vv2-spiritual-reports`; Siclari 2017 for the other half of `psy-dream-reports`.
 
 ## How to import one more claim (repeat for each)
 

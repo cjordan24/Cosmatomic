@@ -496,6 +496,54 @@
     "socially shared retrieval-induced forgetting"
    ],
    "caveats": ""
+  },
+  {
+   "id": "wong-2020-dream-catcher",
+   "kind": "journal-article",
+   "title": "The Dream Catcher experiment: blinded analyses failed to detect markers of dreaming consciousness in EEG spectral power",
+   "authors": "Wong, W., Noreika, V., Móró, L., et al.",
+   "year": "2020",
+   "institution": "University of Turku",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7362719/",
+   "citation": "Wong, W., Noreika, V., Móró, L., et al. (2020). The Dream Catcher experiment: blinded analyses failed to detect markers of dreaming consciousness in EEG spectral power. Neuroscience of Consciousness 2020(1), niaa006. https://pmc.ncbi.nlm.nih.gov/articles/PMC7362719/",
+   "usedFor": [
+    "blinded test of whether EEG spectral power can tell dreamful from dreamless NREM sleep"
+   ],
+   "caveats": "Nine participants, NREM sleep only, one family of EEG features.",
+   "ref": "psy-wong-2020",
+   "doi": "10.1093/nc/niaa006"
+  },
+  {
+   "id": "konkoly-2021-two-way-communication-rem",
+   "kind": "journal-article",
+   "title": "Real-time dialogue between experimenters and dreamers during REM sleep",
+   "authors": "Konkoly, K. R., Appel, K., Chabani, E., et al.",
+   "year": "2021",
+   "institution": "Northwestern University; Osnabrück University; Sorbonne Université; Radboud University",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/",
+   "citation": "Konkoly, K. R., Appel, K., Chabani, E., et al. (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Current Biology 31(7), 1417–1427. https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/",
+   "usedFor": [
+    "two-way communication with lucid dreamers during verified REM sleep"
+   ],
+   "caveats": "Author manuscript in PubMed Central. Most attempts produced no answer or an unclear one.",
+   "ref": "psy2-konkoly",
+   "doi": "10.1016/j.cub.2021.01.026"
+  },
+  {
+   "id": "reindl-2017-children-copy-tower-design",
+   "kind": "journal-article",
+   "title": "Young children copy cumulative technological design in the absence of action information",
+   "authors": "Reindl, E., Apperly, I. A., Beck, S. R., Tennie, C.",
+   "year": "2017",
+   "institution": "University of Birmingham",
+   "url": "https://www.nature.com/articles/s41598-017-01715-2",
+   "citation": "Reindl, E., Apperly, I. A., Beck, S. R., Tennie, C. (2017). Young children copy cumulative technological design in the absence of action information. Scientific Reports 7, 1788. https://www.nature.com/articles/s41598-017-01715-2",
+   "usedFor": [
+    "children copying a tower design from its end state alone"
+   ],
+   "caveats": "One construction task with 4- to 6-year-olds; only a few children copied the design.",
+   "ref": "psy2-reindl",
+   "doi": "10.1038/s41598-017-01715-2"
   }
  ],
  "concepts": [
@@ -1181,6 +1229,42 @@
       {
        "src": "sharpless-barber-2011-sleep-paralysis-prevalence",
        "quote": "These potentially frightening experiences have been interpreted in a number of culturally-specific contexts, with variegated spiritual and supernatural explanations ranging from witchcraft and malevolent spirits to extra-terrestrials"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "In a blinded test, an analysis team tried to tell 27 dreamful from 27 dreamless one-minute recordings of non-REM sleep using EEG spectral power alone, and at no level of blindness did it do significantly better than chance.",
+     "caveat": "Nine participants and one family of EEG features; a negative result for this method, not proof that dreaming leaves no trace in brain activity.",
+     "ref": "psy-dream-reports",
+     "cite": [
+      {
+       "src": "wong-2020-dream-catcher",
+       "quote": "the Data Team prepared 54 1-min polysomnograms of non-rapid eye movement sleep—27 of dreamful sleep and 27 of dreamless sleep (three of each condition from each of the nine participants)"
+      },
+      {
+       "src": "wong-2020-dream-catcher",
+       "quote": "At no level of blindness did the Analysis Team perform significantly better than chance"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Four independent laboratory groups tested two-way communication with 36 people during polysomnographically verified REM sleep; lucid dreamers answered questions with eye movements and facial muscle contractions, correctly on 29 occasions across 6 of the individuals.",
+     "caveat": "Most attempts drew no answer or an unclear one. A correct answer is not access to the dream narrative and says nothing about how common the ability is.",
+     "ref": "psy2-lucidity",
+     "cite": [
+      {
+       "src": "konkoly-2021-two-way-communication-rem",
+       "quote": "We implemented our procedures for two-way communication during polysomnographically verified rapid-eye-movement (REM) sleep in 36 individuals."
+      },
+      {
+       "src": "konkoly-2021-two-way-communication-rem",
+       "quote": "Their responses included distinctive eye movements and selective facial muscle contractions, constituting correctly answered questions on 29 occasions across 6 of the individuals tested."
+      },
+      {
+       "src": "konkoly-2021-two-way-communication-rem",
+       "quote": "documented by four independent laboratory groups"
       }
      ]
     }
@@ -2222,6 +2306,26 @@
       {
        "src": "franzen-mader-2023-asch-replication",
        "quote": "However, besides openness, none of the investigated personality traits are convincingly related to the susceptibility of group pressure."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "In a spaghetti-tower task, 4- to 6-year-olds who saw only a finished tower built taller towers than children who saw no demonstration, and some copied the demonstrated design, so seeing how it was built was not always necessary.",
+     "caveat": "One task and age group, and only a few children reproduced the design. It shows a way culture can be passed on, not why anyone holds a particular belief.",
+     "ref": "psy2-culture-learning",
+     "cite": [
+      {
+       "src": "reindl-2017-children-copy-tower-design",
+       "quote": "There were 2 demonstration conditions: a full demonstration (actions plus (end-)results) and an endstate- demonstration (end-results only). Children in both demonstration conditions built taller towers than those in the baseline. Crucially, in both demonstration conditions some children also copied the demonstrated tower."
+      },
+      {
+       "src": "reindl-2017-children-copy-tower-design",
+       "quote": "investigating whether 4- to 6-year-old children were able to copy cumulative technological design"
+      },
+      {
+       "src": "reindl-2017-children-copy-tower-design",
+       "quote": "action information is not always necessary to transmit culture-dependent traits"
       }
      ]
     }
