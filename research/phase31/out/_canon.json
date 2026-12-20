@@ -59,6 +59,8 @@
  "iep-time": "iep-time",
  "nist-sr-clock-2015": "nist-sr-clock-2015",
  "nist-yb-clock-2018": "nist-yb-clock-2018",
+ "bipm-cgpm-2026-res5": "bipm-cgpm-2026-res5",
+ "iers-bulletin-c-72": "iers-bulletin-c-72",
  "banchoff-beyond3d-meanings": "banchoff-beyond3d-meanings",
  "banchoff-beyond3d-coordinates": "banchoff-beyond3d-coordinates",
  "banchoff-beyond3d-flatland": "banchoff-beyond3d-flatland",

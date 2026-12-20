@@ -42,7 +42,7 @@
     "2022 decision to increase the UT1-UTC tolerance by 2035",
     "reasons for leap-second reform"
    ],
-   "caveats": "Page notes the official version of the Resolution is the French text. A draft follow-up was due at the 28th CGPM (2026); its outcome was not read."
+   "caveats": "Page notes the official version of the Resolution is the French text. Followed up by Resolution 5 of the 28th CGPM (2026), source bipm-cgpm-2026-res5."
   },
   {
    "id": "nist-si-second-intro",
@@ -344,6 +344,40 @@
     "Yb lattice clocks 1.4 parts in 10^18 systematic uncertainty"
    ],
    "caveats": "News release; extracted text renders 10^18 as '1018'."
+  },
+  {
+   "id": "bipm-cgpm-2026-res5",
+   "kind": "standard",
+   "title": "Resolution 5 of the 28th CGPM (2026): On the technical actions needed to ensure the continuity of UTC",
+   "authors": "CGPM",
+   "year": "2026",
+   "institution": "Bureau International des Poids et Mesures",
+   "url": "https://www.bipm.org/en/cgpm-2026/resolution-5",
+   "doi": "10.59161/CGPM2026RES5E",
+   "citation": "CGPM (2026). Resolution 5: On the technical actions needed to ensure the continuity of UTC. BIPM. https://www.bipm.org/en/cgpm-2026/resolution-5",
+   "usedFor": [
+    "2026 decision that continuous UTC becomes effective on 20 May 2027",
+    "one-hour maximum for |UT1−UTC|",
+    "2025 workshop estimate of negative-leap-second probability"
+   ],
+   "caveats": "Page notes the official version of the Resolution is the French text. An adopted decision with a future effective date when read on 2026-12-20; implementation details should be re-read before relying on them.",
+   "ref": "time2-bipm-2026-utc"
+  },
+  {
+   "id": "iers-bulletin-c-72",
+   "kind": "report",
+   "title": "Bulletin C 72: Information on UTC − TAI",
+   "authors": "IERS Earth Orientation Center",
+   "year": "2026",
+   "institution": "International Earth Rotation and Reference Systems Service, Observatoire de Paris",
+   "url": "https://datacenter.iers.org/data/html/bulletinc-072.html",
+   "citation": "IERS Earth Orientation Center (2026). Bulletin C 72: Information on UTC − TAI. Paris, 6 July 2026. https://datacenter.iers.org/data/html/bulletinc-072.html",
+   "usedFor": [
+    "UTC − TAI = −37 s from 1 January 2017 until further notice",
+    "no leap second at the end of December 2026"
+   ],
+   "caveats": "A dated operational bulletin, not a peer-reviewed article; a later bulletin replaces it every six months.",
+   "ref": "time2-iers-c72"
   }
  ],
  "concepts": [
@@ -768,11 +802,43 @@
     {
      "status": "established",
      "text": "In 2022 the CGPM decided that the maximum allowed difference UT1−UTC will be increased in, or before, 2035.",
-     "caveat": "The new maximum value was to be proposed for the 28th CGPM (2026); that outcome was not read for this entry.",
+     "caveat": "The 28th CGPM (2026) has since fixed the date and the new maximum; see the next entry.",
      "cite": [
       {
        "src": "bipm-cgpm-2022-res4",
        "quote": "decides that the maximum value for the difference (UT1-UTC) will be increased in, or before, 2035,"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "The CGPM has since decided that continuous UTC will become effective on 20 May 2027, with a maximum difference |UT1−UTC| of 3 600 seconds (1 hour).",
+     "caveat": "An adopted decision with a future effective date when read in December 2026. One hour is a ceiling, not the expected difference on that date, and leap-second tables are still needed for historical timestamps.",
+     "ref": "time2-utc-transition",
+     "cite": [
+      {
+       "src": "bipm-cgpm-2026-res5",
+       "quote": "continuous UTC will become effective on 20 May 2027,"
+      },
+      {
+       "src": "bipm-cgpm-2026-res5",
+       "quote": "the maximum value for the difference |UT1-UTC| will be 3 600 seconds (1 hour), ensuring the long term continuity for UTC for several centuries,"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "IERS Bulletin C 72 gives UTC − TAI = −37 s from 1 January 2017 until further notice, and announces that no leap second will be introduced at the end of December 2026.",
+     "caveat": "A dated operational bulletin; the offset is not a constant for all of history.",
+     "ref": "time2-utc-tai-ut1",
+     "cite": [
+      {
+       "src": "iers-bulletin-c-72",
+       "quote": "from 2017 January 1, 0h UTC, until further notice : UTC-TAI = -37 s"
+      },
+      {
+       "src": "iers-bulletin-c-72",
+       "quote": "NO leap second will be introduced at the end of December 2026."
       }
      ]
     },
@@ -795,6 +861,18 @@
       {
        "src": "bipm-cgpm-2022-res4",
        "quote": "recent observations on the rotation rate of the Earth indicate the possible need for the first negative leap second whose insertion has never been foreseen or tested"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "A workshop of Earth-rotation experts in March 2025 estimated that the probability of a negative leap second will rise rapidly, reaching 30 % by 2035.",
+     "caveat": "An expert estimate reported in the 2026 resolution, not a measurement.",
+     "ref": "time2-utc-transition",
+     "cite": [
+      {
+       "src": "bipm-cgpm-2026-res5",
+       "quote": "a workshop organized by the Consultative Committee for Time and Frequency (CCTF) and IERS in March 2025, which included experts on Earth rotation, estimated that the probability of a negative leap second will increase rapidly in the near future, reaching a 30 % probability by 2035,"
       }
      ]
     }
@@ -845,17 +923,7 @@
      ]
     }
    ],
-   "openQuestions": [
-    {
-     "text": "Exactly how large the new UT1−UTC tolerance should be, so that UTC stays continuous for at least a century, was left for later proposals.",
-     "cite": [
-      {
-       "src": "bipm-cgpm-2022-res4",
-       "quote": "propose a new maximum value for the difference (UT1-UTC) that will ensure the continuity of UTC for at least a century,"
-      }
-     ]
-    }
-   ],
+   "openQuestions": [],
    "prerequisites": [
     "atomic-clocks-and-the-si-second"
    ],

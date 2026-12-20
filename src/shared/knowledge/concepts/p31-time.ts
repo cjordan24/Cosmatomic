@@ -1404,9 +1404,12 @@ export const CONCEPTS: Concept[] = [
       },
       "advanced": {
         "body": [
-          "In 2022 the CGPM decided that the maximum allowed difference UT1−UTC will be increased in, or before, 2035. Limits: The new maximum value was to be proposed for the 28th CGPM (2026); that outcome was not read for this entry.",
+          "In 2022 the CGPM decided that the maximum allowed difference UT1−UTC will be increased in, or before, 2035. Limits: The 28th CGPM (2026) has since fixed the date and the new maximum; see the next entry.",
+          "The CGPM has since decided that continuous UTC will become effective on 20 May 2027, with a maximum difference |UT1−UTC| of 3 600 seconds (1 hour). Limits: An adopted decision with a future effective date when read in December 2026. One hour is a ceiling, not the expected difference on that date, and leap-second tables are still needed for historical timestamps.",
+          "IERS Bulletin C 72 gives UTC − TAI = −37 s from 1 January 2017 until further notice, and announces that no leap second will be introduced at the end of December 2026. Limits: A dated operational bulletin; the offset is not a constant for all of history.",
           "The reason given was that leap seconds create discontinuities risking malfunctions in satellite navigation, telecoms and energy systems.",
-          "Recent Earth-rotation observations suggest a first negative leap second might be needed, something never tested. Limits: Stated as a possibility in 2022."
+          "Recent Earth-rotation observations suggest a first negative leap second might be needed, something never tested. Limits: Stated as a possibility in 2022.",
+          "A workshop of Earth-rotation experts in March 2025 estimated that the probability of a negative leap second will rise rapidly, reaching 30 % by 2035. Limits: An expert estimate reported in the 2026 resolution, not a measurement."
         ]
       }
     },
@@ -1435,6 +1438,8 @@ export const CONCEPTS: Concept[] = [
       "nist-wtt-world-time-scales",
       "nist-leap-seconds",
       "bipm-time-metrology",
+      "bipm-cgpm-2026-res5",
+      "iers-bulletin-c-72",
       "usno-leap-years"
     ],
     "keywords": [
@@ -1468,9 +1473,6 @@ export const CONCEPTS: Concept[] = [
         "source": "nist-wtt-world-time-scales"
       }
     ],
-    "openQuestions": [
-      "Exactly how large the new UT1−UTC tolerance should be, so that UTC stays continuous for at least a century, was left for later proposals."
-    ],
     "evidence": [
       {
         "status": "established",
@@ -1478,7 +1480,23 @@ export const CONCEPTS: Concept[] = [
         "sources": [
           "bipm-cgpm-2022-res4"
         ],
-        "caveat": "The new maximum value was to be proposed for the 28th CGPM (2026); that outcome was not read for this entry."
+        "caveat": "The 28th CGPM (2026) has since fixed the date and the new maximum; see the next entry."
+      },
+      {
+        "status": "established",
+        "text": "The CGPM has since decided that continuous UTC will become effective on 20 May 2027, with a maximum difference |UT1−UTC| of 3 600 seconds (1 hour).",
+        "sources": [
+          "bipm-cgpm-2026-res5"
+        ],
+        "caveat": "An adopted decision with a future effective date when read in December 2026. One hour is a ceiling, not the expected difference on that date, and leap-second tables are still needed for historical timestamps."
+      },
+      {
+        "status": "established",
+        "text": "IERS Bulletin C 72 gives UTC − TAI = −37 s from 1 January 2017 until further notice, and announces that no leap second will be introduced at the end of December 2026.",
+        "sources": [
+          "iers-bulletin-c-72"
+        ],
+        "caveat": "A dated operational bulletin; the offset is not a constant for all of history."
       },
       {
         "status": "established",
@@ -1494,6 +1512,14 @@ export const CONCEPTS: Concept[] = [
           "bipm-cgpm-2022-res4"
         ],
         "caveat": "Stated as a possibility in 2022."
+      },
+      {
+        "status": "supported-unresolved",
+        "text": "A workshop of Earth-rotation experts in March 2025 estimated that the probability of a negative leap second will rise rapidly, reaching 30 % by 2035.",
+        "sources": [
+          "bipm-cgpm-2026-res5"
+        ],
+        "caveat": "An expert estimate reported in the 2026 resolution, not a measurement."
       }
     ]
   },

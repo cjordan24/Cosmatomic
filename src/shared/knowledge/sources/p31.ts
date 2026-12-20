@@ -343,8 +343,27 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     "usedFor": [
       "2022 decision to increase the UT1-UTC tolerance by 2035",
       "reasons for leap-second reform",
-      "Caveat: Page notes the official version of the Resolution is the French text. A draft follow-up was due at the 28th CGPM (2026); its outcome was not read."
+      "Caveat: Page notes the official version of the Resolution is the French text. Followed up by Resolution 5 of the 28th CGPM (2026), source bipm-cgpm-2026-res5."
     ]
+  },
+  {
+    "id": "bipm-cgpm-2026-res5",
+    "kind": "standard",
+    "verifiedOn": "2026-12-13",
+    "title": "Resolution 5 of the 28th CGPM (2026): On the technical actions needed to ensure the continuity of UTC",
+    "authors": "CGPM",
+    "year": "2026",
+    "institution": "Bureau International des Poids et Mesures",
+    "url": "https://www.bipm.org/en/cgpm-2026/resolution-5",
+    "authorBio": null,
+    "citation": "CGPM (2026). Resolution 5: On the technical actions needed to ensure the continuity of UTC. BIPM. https://www.bipm.org/en/cgpm-2026/resolution-5",
+    "usedFor": [
+      "2026 decision that continuous UTC becomes effective on 20 May 2027",
+      "one-hour maximum for |UT1−UTC|",
+      "2025 workshop estimate of negative-leap-second probability",
+      "Caveat: Page notes the official version of the Resolution is the French text. An adopted decision with a future effective date when read on 2026-12-20; implementation details should be re-read before relying on them."
+    ],
+    "doi": "10.59161/CGPM2026RES5E"
   },
   {
     "id": "bipm-si-second",
@@ -1395,6 +1414,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "presentism, growing-past, eternalism, block universe",
       "fundamental vs emergent time as open question",
       "Caveat: Long survey article reflecting one author's framing; some claims (e.g. what most physicists accept) are the author's characterisation."
+    ]
+  },
+  {
+    "id": "iers-bulletin-c-72",
+    "kind": "report",
+    "verifiedOn": "2026-12-13",
+    "title": "Bulletin C 72: Information on UTC − TAI",
+    "authors": "IERS Earth Orientation Center",
+    "year": "2026",
+    "institution": "International Earth Rotation and Reference Systems Service, Observatoire de Paris",
+    "url": "https://datacenter.iers.org/data/html/bulletinc-072.html",
+    "authorBio": null,
+    "citation": "IERS Earth Orientation Center (2026). Bulletin C 72: Information on UTC − TAI. Paris, 6 July 2026. https://datacenter.iers.org/data/html/bulletinc-072.html",
+    "usedFor": [
+      "UTC − TAI = −37 s from 1 January 2017 until further notice",
+      "no leap second at the end of December 2026",
+      "Caveat: A dated operational bulletin, not a peer-reviewed article; a later bulletin replaces it every six months."
     ]
   },
   {

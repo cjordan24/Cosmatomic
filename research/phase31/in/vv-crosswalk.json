@@ -1,0 +1,388 @@
+{
+ "about": "Crosswalk from the Desktop research package Voyager_Ventures_Research_Complete (2026-12-20, 71 claims) to Phase 31 records. Incoming claims enter only as quote-verified evidence in research/phase31/out/R*.json (item field \"ref\" holds the incoming id). Local ids and slugs always win. \"timeline\" = a record in R8.json.",
+ "statusMap": {
+  "Experimentally verified": "established",
+  "Observationally supported": "established",
+  "Established scientific model": "established",
+  "Supported but actively debated": "supported-unresolved",
+  "Theoretical interpretation": "theoretical (philosophical for philosophy-of-time items)",
+  "Open hypothesis": "speculative",
+  "Thought experiment": "keep the local concept status",
+  "Historically documented": "cultural-record",
+  "Culturally documented belief": "cultural-record"
+ },
+ "sources": {
+  "time-stetson-2007": "stetson-2007-free-fall-time-slowing",
+  "psy-ninds-sleep": "ninds-brain-basics-sleep",
+  "time2-usno-calendars": "usno-calendars",
+  "time2-gps-200n": "is-gps-200n",
+  "psy2-brown": "plos-brown-2018-mcgurk-individual-differences",
+  "psy2-cogitate": "cogitate-2025-adversarial-gnwt-iit",
+  "psy2-cochrane-placebo": "cochrane-hrobjartsson-gotzsche-placebo",
+  "vv2-src-nist-clock-history": "nist-wtt-revolution",
+  "clowe-2006": "clowe-2006",
+  "planck-2018-vi": "planck-2018-vi",
+  "sep-time-thermo": "sep-time-thermo",
+  "nidcd-how-we-hear": "nidcd-how-we-hear",
+  "time2-jpl-horizons-tdb": "jpl-horizons",
+  "time2-bipm-2026-utc": "bipm-cgpm-2026-res5",
+  "time2-iers-c72": "iers-bulletin-c-72"
+ },
+ "claims": {
+  "time-si-second": {
+   "target": "atomic-clocks-and-the-si-second",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "time-circadian": {
+   "target": "circadian-rhythms",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "time-subjective-fall": {
+   "target": "influences-on-felt-time",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "time2-calendar": {
+   "target": "calendars-and-chronology",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "time2-proper-time": {
+   "target": "spacetime-and-worldlines",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "time2-causality": {
+   "target": "light-cones-and-causality",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "time2-entropy": {
+   "target": "arrow-of-time",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "vv2-clock-mechanisms": {
+   "target": "history-of-mechanical-and-quartz-clocks",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "vv2-time-ontology": {
+   "target": "presentism-eternalism-block-universe",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "dim2-geometry": {
+   "target": "higher-dimensional-geometry",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "dim2-state-space": {
+   "target": "superposition-and-probability-amplitudes",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "dim2-decoherence": {
+   "target": "quantum-decoherence",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "dim2-cat": {
+   "target": "schrodingers-cat",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "dim2-interpretations": {
+   "target": "interpretations-of-quantum-mechanics",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "psy-sleep-stages": {
+   "target": "sleep-stages",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "psy2-mcgurk": {
+   "target": "multisensory-integration",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "psy2-predictive": {
+   "target": "predictive-processing",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "psy2-consciousness": {
+   "target": "theories-of-consciousness",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "vv2-sensory-transducers": {
+   "target": "sensory-transduction",
+   "action": "duplicate-keep-local",
+   "state": "no-import"
+  },
+  "time-gr-redshift": {
+   "target": "gravitational-time-dilation",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "time2-sr-experiment": {
+   "target": "gravitational-time-dilation",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "time2-utc-tai-ut1": {
+   "target": "coordinated-universal-time",
+   "action": "add-evidence",
+   "state": "imported"
+  },
+  "time2-utc-transition": {
+   "target": "coordinated-universal-time",
+   "action": "add-evidence",
+   "state": "imported"
+  },
+  "time2-gps-time": {
+   "target": "gps-relativistic-corrections",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "time2-tdb": {
+   "target": "atomic-clocks-and-the-si-second",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "vv2-clock-dsac": {
+   "target": "atomic-clocks-and-the-si-second",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "time2-cosmic-age": {
+   "target": "cosmic-time-and-age-of-universe",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "time2-quantum-clock": {
+   "target": "arrow-of-time",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "time2-wormhole": {
+   "target": "closed-timelike-curves",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "time2-duration-paradigm": {
+   "target": "subjective-time-perception",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy-duration-load": {
+   "target": "subjective-time-perception",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "vv2-maya-calendar": {
+   "target": "calendars-and-chronology",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "vv2-water-clock": {
+   "target": "history-of-mechanical-and-quartz-clocks",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim-electron-buildup": {
+   "target": "wave-particle-duality-double-slit",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim2-electron-history": {
+   "target": "wave-particle-duality-double-slit",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim-bell-chsh": {
+   "target": "quantum-entanglement-and-bell-tests",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim-collider-add": {
+   "target": "searches-for-extra-dimensions",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim2-add": {
+   "target": "searches-for-extra-dimensions",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim2-gravity": {
+   "target": "searches-for-extra-dimensions",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim-bullet-offset": {
+   "target": "dark-matter",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim2-dark-energy": {
+   "target": "dark-energy",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim2-inflation": {
+   "target": "cosmological-multiverse-and-eternal-inflation",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "dim2-bubbles": {
+   "target": "cosmological-multiverse-and-eternal-inflation",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "vv2-webb-instrument": {
+   "target": "dimensions-and-degrees-of-freedom",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy-suggestion-memory": {
+   "target": "reconstructive-memory-and-false-memory",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy2-source-memory": {
+   "target": "reconstructive-memory-and-false-memory",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy-dream-reports": {
+   "target": "dreaming-rem-and-lucid-dreams",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy2-lucidity": {
+   "target": "dreaming-rem-and-lucid-dreams",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy2-touch": {
+   "target": "sensory-transduction",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy2-contrast": {
+   "target": "sensory-transduction",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy2-attention": {
+   "target": "attention-and-inattentional-blindness",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy2-pareidolia": {
+   "target": "apophenia-and-the-clustering-illusion",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy2-placebo-nocebo": {
+   "target": "placebo-and-nocebo-effects",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy2-hypnosis": {
+   "target": "hallucinations-and-altered-states",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "psy2-culture-learning": {
+   "target": "social-learning-and-cultural-transmission",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "vv2-spiritual-reports": {
+   "target": "mysticism-and-mystical-experience",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys-blombos-ochre-marking": {
+   "target": "ritual-and-social-cohesion",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-sulawesi-minimum": {
+   "target": "ritual-and-social-cohesion",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys-gautsoshen-burial-object": {
+   "target": "timeline",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys-gautsoshen-afterlife-text": {
+   "target": "timeline",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-horus-healing-belief": {
+   "target": "timeline",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys-newton-crystal-reconstruction": {
+   "target": "alchemy-and-the-origins-of-chemistry",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-liver-omen": {
+   "target": "divination-and-astrology",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-zodiac-evidence": {
+   "target": "divination-and-astrology",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-speech-stress-movements": {
+   "target": "ritual-and-social-cohesion",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-festival-donations": {
+   "target": "ritual-and-social-cohesion",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-germantown-petition": {
+   "target": "religious-movements-resistance-and-mutual-aid",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-salem-good-warrant": {
+   "target": "witch-trials-and-persecution",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-prometheus-paratext": {
+   "target": "myth-in-modern-fiction",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-clockwork-friar": {
+   "target": "myth-in-modern-fiction",
+   "action": "add-evidence",
+   "state": "pending"
+  },
+  "mys2-stage-cue-attention": {
+   "target": "stage-magic-and-misdirection",
+   "action": "add-evidence",
+   "state": "pending"
+  }
+ }
+}
