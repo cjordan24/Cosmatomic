@@ -20,7 +20,7 @@ Checks run after the last commit: `npm run typecheck` clean, `npm test` 1,557 of
 
 ## Not finished
 
-1. **Browser suite: 150 passed, 18 failed, one cause.** Full run on the merged build (`dc7d345`), 12.7 min. All 18 failures are the same assertion: the top bar's action icons end 3 to 36 px past the 1440 px bar (`expect(acts.x + acts.width).toBeLessThanOrEqual(bar.x + bar.width + 1)`; received 1444 to 1477). Affected: phase 11, 12, 13, 14 (two), 20 (two), 21 (three), 22, 23 (three), 24 (two), 25, 26. Cause: the merge put public main's new "Data explorer" icon button (`src/ui/TopBar.tsx`, the `navigate('/explore')` button) in the same bar as Phase 31's environment chip, and together they are too wide in Biologic, Atomic particles/plasma and Meteorology. Phase 31 alone passed 163 of 163, and public main never ran the browser suite. Fix needed in `src/ui/TopBar.tsx` or `src/ui/theme.css` (for example move the Data explorer button into the existing "more" menu, or tighten the `many-chips` spacing), then `npm run build` and `npm run test:e2e` with nothing else running. Not yet fixed. This blocks release.
+1. **Browser suite: fixed in `c528cb9`, 168 of 168 pass (13.7 min).** The 18 failures were the top bar's action icons running past 1440 px after the merge added the Data explorer button beside Phase 31's environment chip. Relationships and Data explorer now share one 🔗 Explore menu (`ExploreMenu` in `src/ui/TopBar.tsx`), and the many-chips search box is 116 px instead of 140. `tests/e2e/phase8.spec.ts` opens the menu before clicking Relationships.
 2. **Screenshots.** The browser suite rewrites tracked files under `screenshots/`. After every run: `git checkout -- screenshots`.
 3. **Remaining claims.** `research/phase31/in/vv-crosswalk.json` lists every incoming claim with its state: 12 imported, 19 no-import (duplicates), 35 waiting for a readable source, 5 deferred with a reason.
 
@@ -49,6 +49,6 @@ Never edit the generated files by hand: `src/shared/knowledge/concepts/p31-*.ts`
 
 ## Release (only when the owner asks)
 
-1. Browser suite green on this branch.
+1. Browser suite green on this branch (done at `c528cb9`; run it again after more claims are imported).
 2. Push the branch; open the Vercel preview; check `#/time`, `#/dimensions`, `#/perception`, `#/traditions`, `#/index/concept/coordinated-universal-time`, `#/explore`, one older route such as `#/cosmic/relativity`, and a 390 px wide window.
 3. Production check after release: `npx playwright test --config tests/e2e/playwright.live.config.ts`.
