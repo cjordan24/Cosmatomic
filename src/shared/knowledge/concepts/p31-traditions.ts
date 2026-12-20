@@ -529,7 +529,8 @@ export const CONCEPTS: Concept[] = [
       "advanced": {
         "body": [
           "Lead cannot be turned into gold by chemical means; it would take a particle accelerator.",
-          "Neither the claimant nor others could replicate his transmutation results in Paris."
+          "Neither the claimant nor others could replicate his transmutation results in Paris.",
+          "A modern replication of crystallization experiments from Isaac Newton's notebooks, analysed with X-ray methods, turned up a previously unknown compound. Limits: Concerns the products of one group's modern replication. It does not show what Newton intended or recognised, and it is not a test of transmutation."
         ]
       }
     },
@@ -556,7 +557,8 @@ export const CONCEPTS: Concept[] = [
       "shi-tuttle-2012-jabir",
       "shi-drago-2020-paracelsus",
       "shi-boyle-biography",
-      "shi-meyer-2016-newton-starkey"
+      "shi-meyer-2016-newton-starkey",
+      "bish-2025-newton-chymistry-cu-acetate"
     ],
     "keywords": [
       "alchemy",
@@ -601,6 +603,14 @@ export const CONCEPTS: Concept[] = [
         "sources": [
           "shi-principe-2013-secrets-of-alchemy"
         ]
+      },
+      {
+        "status": "established",
+        "text": "A modern replication of crystallization experiments from Isaac Newton's notebooks, analysed with X-ray methods, turned up a previously unknown compound.",
+        "sources": [
+          "bish-2025-newton-chymistry-cu-acetate"
+        ],
+        "caveat": "Concerns the products of one group's modern replication. It does not show what Newton intended or recognised, and it is not a test of transmutation."
       }
     ]
   },
@@ -1204,7 +1214,8 @@ export const CONCEPTS: Concept[] = [
       },
       "advanced": {
         "body": [
-          "In regional tables the share of accused who were women varied widely: 82% in southwestern Germany, 51% in Finland, 32% in Russia. Limits: Regional samples compiled from published studies."
+          "In regional tables the share of accused who were women varied widely: 82% in southwestern Germany, 51% in Finland, 32% in Russia. Limits: Regional samples compiled from published studies.",
+          "A Salem warrant ordered Sarah Good to be brought before magistrates on suspicion of witchcraft, and the examination record has her answering 'I doe not hurt them. I scorn it.' Limits: These papers record an accusation and a legal process as a clerk wrote them down, not a supernatural act; one case does not stand for every court or community."
         ]
       }
     },
@@ -1225,7 +1236,8 @@ export const CONCEPTS: Concept[] = [
     "sources": [
       "pdx-malleus-maleficarum",
       "uoregon-luebke-witch-prosecution-trends",
-      "uva-salem-overview"
+      "uva-salem-overview",
+      "uva-salem-swp-063-sarah-good"
     ],
     "keywords": [
       "witch trials",
@@ -1249,6 +1261,14 @@ export const CONCEPTS: Concept[] = [
           "uoregon-luebke-witch-prosecution-trends"
         ],
         "caveat": "Regional samples compiled from published studies."
+      },
+      {
+        "status": "cultural-record",
+        "text": "A Salem warrant ordered Sarah Good to be brought before magistrates on suspicion of witchcraft, and the examination record has her answering 'I doe not hurt them. I scorn it.'",
+        "sources": [
+          "uva-salem-swp-063-sarah-good"
+        ],
+        "caveat": "These papers record an accusation and a legal process as a clerk wrote them down, not a supernatural act; one case does not stand for every court or community."
       }
     ]
   },
@@ -1283,7 +1303,8 @@ export const CONCEPTS: Concept[] = [
       "advanced": {
         "body": [
           "Death tolls for Wounded Knee differ between sources: more than 153 Lakota (NLM), more than 250 and possibly 300 (Encyclopedia of the Great Plains). Limits: Counts depend on records and on who is included.",
-          "Sources differ on the date of the Dexter Avenue meeting that launched the boycott organisation: 2 December (Stanford) vs 4 December 1955 (NPS). Limits: Possibly different meetings; reported as each source states."
+          "Sources differ on the date of the Dexter Avenue meeting that launched the boycott organisation: 2 December (Stanford) vs 4 December 1955 (NPS). Limits: Possibly different meetings; reported as each source states.",
+          "In a 1688 petition, Germantown Friends argued against slavery from the saying that people should do to all others as they would be done to themselves; the Yearly Meeting dismissed the protest without commenting for or against enslavement. Limits: One petition by four signers. It does not show agreement among Friends, and it does not speak for enslaved people."
         ]
       }
     },
@@ -1310,7 +1331,8 @@ export const CONCEPTS: Concept[] = [
       "nlm-native-voices-wounded-knee",
       "nps-montgomery-bus-boycott",
       "stanford-king-dexter-avenue",
-      "unl-egp-wounded-knee"
+      "unl-egp-wounded-knee",
+      "nps-germantown-protest-1688"
     ],
     "keywords": [
       "Ghost Dance",
@@ -1351,6 +1373,14 @@ export const CONCEPTS: Concept[] = [
           "stanford-king-dexter-avenue"
         ],
         "caveat": "Possibly different meetings; reported as each source states."
+      },
+      {
+        "status": "cultural-record",
+        "text": "In a 1688 petition, Germantown Friends argued against slavery from the saying that people should do to all others as they would be done to themselves; the Yearly Meeting dismissed the protest without commenting for or against enslavement.",
+        "sources": [
+          "nps-germantown-protest-1688"
+        ],
+        "caveat": "One petition by four signers. It does not show agreement among Friends, and it does not speak for enslaved people."
       }
     ]
   },
@@ -1384,7 +1414,8 @@ export const CONCEPTS: Concept[] = [
       "advanced": {
         "body": [
           "The three-part taxonomy is a proposed framework, and its authors expect it to change as research advances. Limits: Hypothesis-and-theory article, not an experiment.",
-          "Using magic methods to study the neural basis of consciousness itself is a proposal, not an achieved result. Limits: Stated as possibility in a 2008 perspective article."
+          "Using magic methods to study the neural basis of consciousness itself is a proposal, not an achieved result. Limits: Stated as possibility in a 2008 perspective article.",
+          "In an eye-tracking study of 120 people watching a cups-and-balls trick, every misdirection technique tested, including social cues alone, made viewers more likely to miss how the trick was done, and different techniques gave very different gaze patterns. Limits: One recorded routine and one sample; not shown for live performance. Where people looked and what they noticed were measured separately."
         ]
       }
     },
@@ -1404,7 +1435,8 @@ export const CONCEPTS: Concept[] = [
     ],
     "sources": [
       "frontiers-kuhn-2014-misdirection-taxonomy",
-      "nature-macknik-2008-stage-magic"
+      "nature-macknik-2008-stage-magic",
+      "hergovich-2016-magic-misdirection-social-cues"
     ],
     "keywords": [
       "misdirection",
@@ -1438,6 +1470,14 @@ export const CONCEPTS: Concept[] = [
           "nature-macknik-2008-stage-magic"
         ],
         "caveat": "Stated as possibility in a 2008 perspective article."
+      },
+      {
+        "status": "established",
+        "text": "In an eye-tracking study of 120 people watching a cups-and-balls trick, every misdirection technique tested, including social cues alone, made viewers more likely to miss how the trick was done, and different techniques gave very different gaze patterns.",
+        "sources": [
+          "hergovich-2016-magic-misdirection-social-cues"
+        ],
+        "caveat": "One recorded routine and one sample; not shown for live performance. Where people looked and what they noticed were measured separately."
       }
     ]
   }

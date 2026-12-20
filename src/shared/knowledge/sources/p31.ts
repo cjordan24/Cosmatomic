@@ -396,6 +396,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     ]
   },
   {
+    "id": "bish-2025-newton-chymistry-cu-acetate",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "The “chymistry” of Isaac Newton: a new Cu-acetate compound formed via crystallization",
+    "authors": "Bish, D. L., Newman, W. R., Pink, M.",
+    "year": "2025",
+    "institution": "Indiana University",
+    "url": "https://doi.org/10.1017/S0885715625100778",
+    "authorBio": null,
+    "citation": "Bish, D. L., Newman, W. R., Pink, M. (2025). The “chymistry” of Isaac Newton: a new Cu-acetate compound formed via crystallization. Powder Diffraction. https://doi.org/10.1017/S0885715625100778",
+    "usedFor": [
+      "modern replication of Newton's crystallization experiments and the new compound found",
+      "Caveat: No independent replication was assessed. Article figures are not licensed for reuse."
+    ],
+    "doi": "10.1017/S0885715625100778"
+  },
+  {
     "id": "block-grondin-2014-timing-review",
     "kind": "journal-article",
     "verifiedOn": "2026-12-13",
@@ -430,6 +447,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "Process S saturating exponential rise in wake, exponential decline in sleep; Process C sine; thresholds",
       "Caveat: Personal historical review by the model's originator."
     ]
+  },
+  {
+    "id": "bothwell-2022-millimetre-redshift",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Resolving the gravitational redshift across a millimetre-scale atomic sample",
+    "authors": "Bothwell, T., Kennedy, C. J., Aeppli, A. et al.",
+    "year": "2022",
+    "institution": "JILA, NIST and University of Colorado",
+    "url": "https://www.nature.com/articles/s41586-021-04349-7",
+    "authorBio": null,
+    "citation": "Bothwell, T., Kennedy, C. J., Aeppli, A. et al. (2022). Resolving the gravitational redshift across a millimetre-scale atomic sample. Nature 602, 420–424. https://www.nature.com/articles/s41586-021-04349-7",
+    "usedFor": [
+      "gravitational redshift resolved within a millimetre-scale strontium sample",
+      "Caveat: Only the abstract was read on the publisher page. Figures are not licensed for reuse."
+    ],
+    "doi": "10.1038/s41586-021-04349-7"
   },
   {
     "id": "bps-barrett-burdett-2011-csr",
@@ -1301,6 +1335,40 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     ]
   },
   {
+    "id": "hensen-2015-loophole-free-bell",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres",
+    "authors": "Hensen, B., Bernien, H., Dréau, A. E. et al.",
+    "year": "2015",
+    "institution": "Delft University of Technology",
+    "url": "https://www.nature.com/articles/nature15759",
+    "authorBio": null,
+    "citation": "Hensen, B., Bernien, H., Dréau, A. E. et al. (2015). Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. Nature 526, 682–686. https://www.nature.com/articles/nature15759",
+    "usedFor": [
+      "a 2015 loophole-free Bell test: separation, trials and CHSH value",
+      "Caveat: Only the abstract was read on the publisher page. Figures are not licensed for reuse."
+    ],
+    "doi": "10.1038/nature15759"
+  },
+  {
+    "id": "hergovich-2016-magic-misdirection-social-cues",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Magic and Misdirection: The Influence of Social Cues on the Allocation of Visual Attention While Watching a Cups-and-Balls Routine",
+    "authors": "Hergovich, A., Oberfichtner, B.",
+    "year": "2016",
+    "institution": "University of Vienna",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885884/",
+    "authorBio": null,
+    "citation": "Hergovich, A., Oberfichtner, B. (2016). Magic and Misdirection: The Influence of Social Cues on the Allocation of Visual Attention While Watching a Cups-and-Balls Routine. Frontiers in Psychology 7, 761. https://pmc.ncbi.nlm.nih.gov/articles/PMC4885884/",
+    "usedFor": [
+      "eye-tracking experiment on misdirection in a cups-and-balls routine",
+      "Caveat: Single video paradigm."
+    ],
+    "doi": "10.3389/fpsyg.2016.00761"
+  },
+  {
     "id": "hitachi-double-slit",
     "kind": "report",
     "verifiedOn": "2026-12-13",
@@ -1512,6 +1580,22 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "continuum view of hallucinations"
     ],
     "doi": "10.1093/schbul/sbu005"
+  },
+  {
+    "id": "jpl-deep-space-atomic-clock",
+    "kind": "report",
+    "verifiedOn": "2026-12-13",
+    "title": "Deep Space Atomic Clock (DSAC)",
+    "authors": "NASA Jet Propulsion Laboratory",
+    "year": "n.d.",
+    "institution": "NASA Jet Propulsion Laboratory",
+    "url": "https://www.jpl.nasa.gov/missions/deep-space-atomic-clock-dsac/",
+    "authorBio": null,
+    "citation": "NASA Jet Propulsion Laboratory (n.d.). Deep Space Atomic Clock (DSAC). https://www.jpl.nasa.gov/missions/deep-space-atomic-clock-dsac/",
+    "usedFor": [
+      "what the Deep Space Atomic Clock was, launch year and end date",
+      "Caveat: Mission page, not a peer-reviewed paper; its performance figures are not used."
+    ]
   },
   {
     "id": "kosak-hilbert-2021-passage-of-years",
@@ -1741,6 +1825,40 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "I = I₀ sinc²(aπ sinθ/λ) cos²(πd sinθ/λ)",
       "Caveat: Personal course notes on mit.edu; author/role not stated. Use as secondary to ComPADRE."
     ]
+  },
+  {
+    "id": "mitchell-johnson-2009-source-monitoring",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Source monitoring 15 years later: What have we learned from fMRI about the neural mechanisms of source memory?",
+    "authors": "Mitchell, K. J., Johnson, M. K.",
+    "year": "2009",
+    "institution": "Yale University",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2859897/",
+    "authorBio": null,
+    "citation": "Mitchell, K. J., Johnson, M. K. (2009). Source monitoring 15 years later: What have we learned from fMRI about the neural mechanisms of source memory? Psychological Bulletin 135(4), 638–677. https://pmc.ncbi.nlm.nih.gov/articles/PMC2859897/",
+    "usedFor": [
+      "the source-monitoring framework",
+      "Caveat: Author manuscript in PubMed Central."
+    ],
+    "doi": "10.1037/a0015849"
+  },
+  {
+    "id": "morris-thorne-1988-wormholes-time-machines",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Wormholes, time machines, and the weak energy condition",
+    "authors": "Morris, M. S., Thorne, K. S., Yurtsever, U.",
+    "year": "1988",
+    "institution": "California Institute of Technology",
+    "url": "https://authors.library.caltech.edu/records/m644f-tbz27",
+    "authorBio": null,
+    "citation": "Morris, M. S., Thorne, K. S., Yurtsever, U. (1988). Wormholes, time machines, and the weak energy condition. Physical Review Letters 61, 1446. CaltechAUTHORS record: https://authors.library.caltech.edu/records/m644f-tbz27",
+    "usedFor": [
+      "conditional argument that a traversable wormhole could be turned into a time machine",
+      "Caveat: Only the abstract on the institutional repository record was read."
+    ],
+    "doi": "10.1103/PhysRevLett.61.1446"
   },
   {
     "id": "mpifr-freire-polychora",
@@ -2465,6 +2583,22 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     "usedFor": [
       "Free African Society 1787 as mutual aid",
       "St. Thomas 1793 and Mother Bethel 1794"
+    ]
+  },
+  {
+    "id": "nps-germantown-protest-1688",
+    "kind": "report",
+    "verifiedOn": "2026-12-13",
+    "title": "Germantown Friends’ First Protest Against Slavery, 1688",
+    "authors": "U.S. National Park Service",
+    "year": "n.d.",
+    "institution": "U.S. National Park Service; document held by Haverford College Quaker & Special Collections",
+    "url": "https://www.nps.gov/articles/000/inde-germantown-friends-protest-slavery-1688.htm",
+    "authorBio": null,
+    "citation": "U.S. National Park Service (n.d.). Germantown Friends’ First Protest Against Slavery, 1688. https://www.nps.gov/articles/000/inde-germantown-friends-protest-slavery-1688.htm",
+    "usedFor": [
+      "the 1688 petition, its argument and how the meetings responded",
+      "Caveat: Transcript and context as given by the National Park Service; the custodial repository's own page was not read."
     ]
   },
   {
@@ -3719,6 +3853,22 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
     ]
   },
   {
+    "id": "uva-salem-swp-063-sarah-good",
+    "kind": "database",
+    "verifiedOn": "2026-12-13",
+    "title": "SWP No. 063: Sarah Good (warrant, officer’s return and examination)",
+    "authors": "Salem Witch Trials Documentary Archive",
+    "year": "1692",
+    "institution": "University of Virginia",
+    "url": "https://salem.lib.virginia.edu/n63.html",
+    "authorBio": null,
+    "citation": "Salem Witch Trials Documentary Archive (transcription of 1692 court records). SWP No. 063: Sarah Good. University of Virginia. https://salem.lib.virginia.edu/n63.html",
+    "usedFor": [
+      "warrant for Sarah Good and the record of her examination",
+      "Caveat: A transcription by archive editors of a clerk's record; not the words exactly as spoken."
+    ]
+  },
+  {
     "id": "uw-silkroad-ashoka-pillar",
     "kind": "database",
     "verifiedOn": "2026-12-13",
@@ -3804,6 +3954,23 @@ export const SOURCES: (Source & { verifiedOn: string })[] = [
       "falling in does not show the whole future",
       "Caveat: Older FAQ page; content is standard general relativity."
     ]
+  },
+  {
+    "id": "wardle-2020-face-pareidolia-dynamics",
+    "kind": "journal-article",
+    "verifiedOn": "2026-12-13",
+    "title": "Rapid and dynamic processing of face pareidolia in the human brain",
+    "authors": "Wardle, S. G., Taubert, J., Teichmann, L., Baker, C. I.",
+    "year": "2020",
+    "institution": "National Institute of Mental Health",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186/",
+    "authorBio": null,
+    "citation": "Wardle, S. G., Taubert, J., Teichmann, L., Baker, C. I. (2020). Rapid and dynamic processing of face pareidolia in the human brain. Nature Communications 11, 4518. https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186/",
+    "usedFor": [
+      "time course of the brain's response to illusory faces",
+      "Caveat: Single study; third-party stimulus images are excluded from its open licence."
+    ],
+    "doi": "10.1038/s41467-020-18325-8"
   },
   {
     "id": "warwick-stanway-clarke-third-law",

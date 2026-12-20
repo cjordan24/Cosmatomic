@@ -1,0 +1,63 @@
+{
+ "about": "Quotes verified ok on 2026-12-13 whose pages could not be re-fetched on 2026-12-20 (network or server failure, not a missing quote). Their earlier ok is kept so gen31.py does not drop existing content. Re-run verify31.py for these files later.",
+ "carried": {
+  "R1": [
+   {
+    "quote": "coloradocollege-dicenzo-intervals||You can easily verify this by applying the Lorentz transformations to the x's and t's for two events. You'll find that the interval between the primed values is the same as the interval between the unprimed values.",
+    "reason": "failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'faculty1.coloradocollege.edu'. (_ssl.c:1129)>"
+   },
+   {
+    "quote": "coloradocollege-dicenzo-intervals||Square the distance between the events, then subtract from that the square of the time between them, multiplied by the square of the speed of light.",
+    "reason": "failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'faculty1.coloradocollege.edu'. (_ssl.c:1129)>"
+   },
+   {
+    "quote": "coloradocollege-dicenzo-intervals||If two events are separated by a timelike interval, then there is a reference frame in which both events occur in the same place. Also, in every reference frame, the order in which the two events occur is the same.",
+    "reason": "failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'faculty1.coloradocollege.edu'. (_ssl.c:1129)>"
+   },
+   {
+    "quote": "coloradocollege-dicenzo-intervals||Causally-related events, therefore, are separated by a timelike (or lightlike) interval.",
+    "reason": "failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'faculty1.coloradocollege.edu'. (_ssl.c:1129)>"
+   },
+   {
+    "quote": "coloradocollege-dicenzo-intervals||If two events are separated by a spacelike interval, then there is a reference frame in which both events occur at the same time.",
+    "reason": "failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'faculty1.coloradocollege.edu'. (_ssl.c:1129)>"
+   },
+   {
+    "quote": "coloradocollege-dicenzo-intervals||Also, in every reference frame, the order in which the two events occur is the same.",
+    "reason": "failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'faculty1.coloradocollege.edu'. (_ssl.c:1129)>"
+   },
+   {
+    "quote": "coloradocollege-dicenzo-intervals||Also, there is no reference frame in which the events occur in the same place. Neither event could have caused the other event.",
+    "reason": "failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'faculty1.coloradocollege.edu'. (_ssl.c:1129)>"
+   }
+  ],
+  "R5": [
+   {
+    "quote": "causeweb-gilovich-1985-hot-hand||People's intuitive conceptions of randomness have been found to depart systematically from the laws of chance. This is illustrated in the game of basketball.",
+    "reason": "failed: <urlopen error timed out>"
+   },
+   {
+    "quote": "causeweb-gilovich-1985-hot-hand||Players and fans have been found to believe in \"streak shooting,\" a phenomenon involving the belief that players have a better chance to get a basket after a few successful attempts despite the statistical odds against such an occurrence.",
+    "reason": "failed: <urlopen error timed out>"
+   },
+   {
+    "quote": "causeweb-gilovich-1985-hot-hand||The hot hand in basketball: On the misperception of random sequences",
+    "reason": "failed: <urlopen error timed out>"
+   },
+   {
+    "quote": "causeweb-gilovich-1985-hot-hand||Gilovich, T., Vallone, R., & Tversky, A. Type: Journal Article Category: Theory Volume: 17(3) Pages: 295-314 Year: 1985",
+    "reason": "failed: <urlopen error timed out>"
+   },
+   {
+    "quote": "causeweb-gilovich-1985-hot-hand||People's intuitive conceptions of randomness have been found to depart systematically from the laws of chance.",
+    "reason": "failed: <urlopen error timed out>"
+   }
+  ],
+  "R8": [
+   {
+    "quote": "iranica-zoroaster-general-survey||If anything approaching a consensus exists, it is that he lived ca. 1000 BCE give or take a century or so, though reputable scholars have proposed dates as widely apart as ca.1750 BCE",
+    "reason": "failed: HTTP Error 403: Forbidden"
+   }
+  ]
+ }
+}

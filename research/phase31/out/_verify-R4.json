@@ -94,6 +94,8 @@
   "sep-bell-theorem-myrvold||In 2015, experiments were performed that demonstrated violation of Bell inequalities with these loopholes blocked.": "ok",
   "nobel-2022-physics-popular||Entangled quantum states have now been demonstrated between photons that have been sent through tens of kilometres of optical fibre, and between a satellite and a station on the ground.": "ok",
   "sep-qm-bohm-goldstein||This demonstrates that it is wrong to claim that the predictions of quantum theory are incompatible with the existence of hidden variables": "ok",
+  "hensen-2015-loophole-free-bell||spin read-out combined with a spatial separation of 1.3 kilometres ensure the required locality conditions": "ok",
+  "hensen-2015-loophole-free-bell||We performed 245 trials that tested the CHSH–Bell inequality20 S ≤ 2 and found S = 2.42 ± 0.20": "ok",
   "sep-qm-bohm-goldstein||Bell showed that the predictions of standard quantum theory itself imply nonlocality.": "ok",
   "nobel-2022-physics-popular||“for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science”": "ok",
   "nobel-2022-physics-popular||Using groundbreaking experiments, Alain Aspect, John Clauser and Anton Zeilinger have demonstrated the potential to investigate and control particles that are in entangled states.": "ok",
@@ -170,6 +172,7 @@
   "https://plato.stanford.edu/entries/bell-theorem/": "read",
   "https://plato.stanford.edu/entries/qt-entangle/": "read",
   "https://plato.stanford.edu/entries/qm-bohm/": "read",
+  "https://www.nature.com/articles/nature15759": "read",
   "https://plato.stanford.edu/entries/qm-everett/": "read",
   "https://plato.stanford.edu/entries/qm-manyworlds/": "read",
   "https://plato.stanford.edu/entries/quantum-bayesian/": "read"

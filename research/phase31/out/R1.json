@@ -1,1177 +1,2360 @@
 {
-  "agent": "R1",
-  "sources": [
+ "agent": "R1",
+ "sources": [
+  {
+   "id": "einstein-online-sr-tour-spacetime",
+   "kind": "report",
+   "title": "Special relativity / Elementary Tour part 5: Spacetime",
+   "authors": "Einstein Online (Max Planck Institute for Gravitational Physics)",
+   "year": "n.d.",
+   "institution": "Max Planck Institute for Gravitational Physics (Albert-Einstein-Institut)",
+   "url": "https://www.einstein-online.info/en/spacetime/",
+   "citation": "Einstein Online (n.d.). Special relativity / Elementary Tour part 5: Spacetime. Max Planck Institute for Gravitational Physics. https://www.einstein-online.info/en/spacetime/",
+   "usedFor": [
+    "spacetime as the totality of events is absolute",
+    "causal structure shared by all inertial observers",
+    "light cone: future, past, causally separated regions"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "einstein-online-sr-tour-relativity-space-time",
+   "kind": "report",
+   "title": "Special relativity / Elementary Tour part 3: The relativity of space and time",
+   "authors": "Einstein Online (Max Planck Institute for Gravitational Physics)",
+   "year": "n.d.",
+   "institution": "Max Planck Institute for Gravitational Physics (Albert-Einstein-Institut)",
+   "url": "https://www.einstein-online.info/en/relativity_space_time/",
+   "citation": "Einstein Online (n.d.). Special relativity / Elementary Tour part 3: The relativity of space and time. Max Planck Institute for Gravitational Physics. https://www.einstein-online.info/en/relativity_space_time/",
+   "usedFor": [
+    "relativity of simultaneity example (firecracker and alarm clock)",
+    "time dilation of moving clocks and particle lifetimes"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "einstein-online-gr-tour-geometric-gravity",
+   "kind": "report",
+   "title": "General relativity / Elementary Tour part 1: Einstein's geometric gravity",
+   "authors": "Einstein Online (Max Planck Institute for Gravitational Physics)",
+   "year": "n.d.",
+   "institution": "Max Planck Institute for Gravitational Physics (Albert-Einstein-Institut)",
+   "url": "https://www.einstein-online.info/en/GeomGravity/",
+   "citation": "Einstein Online (n.d.). General relativity / Elementary Tour part 1: Einstein's geometric gravity. Max Planck Institute for Gravitational Physics. https://www.einstein-online.info/en/GeomGravity/",
+   "usedFor": [
+    "gravity as a distortion of spacetime in general relativity"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-being-becoming-modern-physics-savitt",
+   "kind": "book",
+   "title": "Being and Becoming in Modern Physics",
+   "authors": "Steven Savitt",
+   "year": 2021,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/spacetime-bebecome/",
+   "citation": "Savitt, S. (2001; substantive revision 2021). Being and Becoming in Modern Physics. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/spacetime-bebecome/",
+   "usedFor": [
+    "Minkowski 1908 geometric formulation",
+    "relativity of simultaneity definition",
+    "Andromeda example",
+    "lightlike/timelike/spacelike separation",
+    "proper time is path-dependent but frame-independent",
+    "world line definition"
+   ],
+   "caveats": "Philosophy reference work; the becoming/presentism discussion is philosophical, the physics summaries are standard."
+  },
+  {
+   "id": "sep-conventionality-simultaneity-janis",
+   "kind": "book",
+   "title": "Conventionality of Simultaneity",
+   "authors": "Allen Janis",
+   "year": 2018,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/spacetime-convensimul/",
+   "citation": "Janis, A. (1998; substantive revision 2018). Conventionality of Simultaneity. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/spacetime-convensimul/",
+   "usedFor": [
+    "Einstein's 1905 light-signal synchrony convention",
+    "debate about whether simultaneity is conventional"
+   ],
+   "caveats": "Philosophical debate; not a dispute about experimental predictions."
+  },
+  {
+   "id": "sep-time-travel-modern-physics",
+   "kind": "book",
+   "title": "Time Travel and Modern Physics",
+   "authors": "Christopher Smeenk, Frank Arntzenius, Tim Maudlin",
+   "year": 2023,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/time-travel-phys/",
+   "citation": "Smeenk, C., Arntzenius, F., & Maudlin, T. (2000; substantive revision 2023). Time Travel and Modern Physics. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/time-travel-phys/",
+   "usedFor": [
+    "definition of closed timelike curves",
+    "Weyl and Gödel spacetimes, wormholes",
+    "grandfather paradox",
+    "chronology protection unresolved",
+    "CTCs possibly artifacts of idealized models"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-thermodynamic-asymmetry-time",
+   "kind": "book",
+   "title": "Thermodynamic Asymmetry in Time",
+   "authors": "Craig Callender",
+   "year": 2026,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/time-thermo/",
+   "citation": "Callender, C. (2001; substantive revision 2026). Thermodynamic Asymmetry in Time. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/time-thermo/",
+   "usedFor": [
+    "thermodynamic arrow examples",
+    "puzzle of time-asymmetric thermodynamics from time-symmetric laws",
+    "Boltzmann's counting argument",
+    "Past Hypothesis and its criticisms",
+    "weak-interaction T violation not responsible for thermodynamics"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-philosophy-of-cosmology",
+   "kind": "book",
+   "title": "Philosophy of Cosmology",
+   "authors": "Christopher Smeenk, George Ellis",
+   "year": 2017,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/cosmology/",
+   "citation": "Smeenk, C., & Ellis, G. (2017). Philosophy of Cosmology. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/cosmology/",
+   "usedFor": [
+    "cosmic time as proper time of fundamental observers in FLRW models",
+    "age of universe as maximum length of worldlines",
+    "no uniquely defined cosmic time in general"
+   ],
+   "caveats": "Written in 2017; quotes an age of 13.7 billion years, slightly older figure than Planck's 13.8."
+  },
+  {
+   "id": "nrao-essential-radio-astronomy-special-relativity",
+   "kind": "book",
+   "title": "Essential Radio Astronomy, Appendix C: Special Relativity",
+   "authors": "National Radio Astronomy Observatory (Essential Radio Astronomy course text)",
+   "year": "n.d.",
+   "institution": "National Radio Astronomy Observatory",
+   "url": "https://www.cv.nrao.edu/~sransom/web/A3.html",
+   "citation": "NRAO (n.d.). Essential Radio Astronomy, Appendix C: Special Relativity. National Radio Astronomy Observatory. https://www.cv.nrao.edu/~sransom/web/A3.html",
+   "usedFor": [
+    "Lorentz transformation equations",
+    "reduction to Galilean transform when v << c",
+    "derivation of time dilation"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "etsu-gardner-spacetime-interval",
+   "kind": "report",
+   "title": "Relativity and Black Holes: Spacetime and the Interval",
+   "authors": "Bob Gardner",
+   "year": "n.d.",
+   "institution": "East Tennessee State University",
+   "url": "https://faculty.etsu.edu/gardnerr/planetarium/relat/spactim.htm",
+   "citation": "Gardner, B. (n.d.). Relativity and Black Holes: Spacetime and the Interval. East Tennessee State University. https://faculty.etsu.edu/gardnerr/planetarium/relat/spactim.htm",
+   "usedFor": [
+    "spacetime as collection of events",
+    "Minkowski introduced spacetime; 1908 address",
+    "interval invariant across inertial frames",
+    "timelike/spacelike/lightlike interval names"
+   ],
+   "caveats": "Equations on the page are images; only prose is quoted."
+  },
+  {
+   "id": "coloradocollege-dicenzo-intervals",
+   "kind": "report",
+   "title": "Intervals (course notes, PC124)",
+   "authors": "S. DiCenzo",
+   "year": "n.d.",
+   "institution": "Colorado College",
+   "url": "https://faculty1.coloradocollege.edu/~sdicenzo/pc124-03/pc124-03tests/intervals.html",
+   "citation": "DiCenzo, S. (n.d.). Intervals. Colorado College course notes. https://faculty1.coloradocollege.edu/~sdicenzo/pc124-03/pc124-03tests/intervals.html",
+   "usedFor": [
+    "verbal definition of the interval and sign convention",
+    "time order of timelike-separated events is frame-independent",
+    "spacelike-separated events cannot cause one another"
+   ],
+   "caveats": "Uses the sign convention where spacelike intervals are positive; other texts use the opposite."
+  },
+  {
+   "id": "nist-2010-aluminum-clocks-relativity",
+   "kind": "report",
+   "title": "NIST Pair of Aluminum Atomic Clocks Reveal Einstein's Relativity at a Personal Scale",
+   "authors": "National Institute of Standards and Technology",
+   "year": 2010,
+   "institution": "NIST",
+   "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale",
+   "citation": "NIST (2010). NIST Pair of Aluminum Atomic Clocks Reveal Einstein's Relativity at a Personal Scale. https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale",
+   "usedFor": [
+    "higher clocks run faster, measured over 33 cm",
+    "moving ion clock ticks slower",
+    "geodesy application"
+   ],
+   "caveats": "Press release summarising Chou, Hume, Rosenband & Wineland, Science (2010)."
+  },
+  {
+   "id": "hyperphysics-gravitational-redshift-time-dilation",
+   "kind": "report",
+   "title": "HyperPhysics: Gravitational Red Shift / Harvard Tower Experiment / Gravitational Time Dilation",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "Georgia State University, Department of Physics and Astronomy",
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/gratim.html",
+   "citation": "Nave, R. (n.d.). Gravitational Red Shift; Harvard Tower Experiment; Gravitational Time Dilation. HyperPhysics, Georgia State University. https://hyperphysics.gsu.edu/hbase/Relativ/gratim.html",
+   "usedFor": [
+    "Pound-Rebka Harvard tower experiment (22.6 m, iron-57, within 1%)",
+    "1976 Scout rocket maser clock to 0.01%",
+    "clock in a gravitational field runs more slowly"
+   ],
+   "caveats": "Formulas on page are images and are not quoted; page spells Snider as 'Snyder'."
+  },
+  {
+   "id": "hyperphysics-hafele-keating",
+   "kind": "report",
+   "title": "HyperPhysics: Hafele and Keating Experiment",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "Georgia State University, Department of Physics and Astronomy",
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html",
+   "citation": "Nave, R. (n.d.). Hafele and Keating Experiment. HyperPhysics, Georgia State University. https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html",
+   "usedFor": [
+    "October 1971 flights with four cesium clocks",
+    "predicted vs measured nanosecond shifts",
+    "both gravitational and kinematic effects comparable"
+   ],
+   "caveats": "Quotes Hafele & Keating, Science 177, 166 (1972). The page's summary table lists westward observed uncertainty as +/-21 ns in one place and +/-7 ns in the quoted paper; accuracy about 10%."
+  },
+  {
+   "id": "hyperphysics-time-dilation",
+   "kind": "report",
+   "title": "HyperPhysics: Time Dilation",
+   "authors": "R. Nave",
+   "year": "n.d.",
+   "institution": "Georgia State University, Department of Physics and Astronomy",
+   "url": "https://hyperphysics.gsu.edu/hbase/Relativ/tdil.html",
+   "citation": "Nave, R. (n.d.). Time Dilation. HyperPhysics, Georgia State University. https://hyperphysics.gsu.edu/hbase/Relativ/tdil.html",
+   "usedFor": [
+    "definition of proper time as time in clock's rest frame"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "cern-1998-cplear-times-arrow",
+   "kind": "report",
+   "title": "Time's arrow: Particles cannot go back to the future",
+   "authors": "CERN",
+   "year": 1998,
+   "institution": "CERN",
+   "url": "https://home.cern/times-arrow-particles-cannot-go-back-to-the-future/",
+   "citation": "CERN (1998). Time's arrow: Particles cannot go back to the future. Press release, 6 November 1998. https://home.cern/times-arrow-particles-cannot-go-back-to-the-future/",
+   "usedFor": [
+    "CPLEAR direct measurement of T violation in kaons",
+    "CPT symmetry",
+    "1964 CP violation",
+    "KTeV confirmation",
+    "large-scale arrow from organized early universe"
+   ],
+   "caveats": "1998 press release; later work refined interpretation (e.g. dependence on assumptions about strangeness tagging), not covered here."
+  },
+  {
+   "id": "nobel-1980-physics-press-release",
+   "kind": "report",
+   "title": "The Nobel Prize in Physics 1980: Press release",
+   "authors": "The Royal Swedish Academy of Sciences",
+   "year": 1980,
+   "institution": "Nobel Foundation",
+   "url": "https://www.nobelprize.org/prizes/physics/1980/press-release/",
+   "citation": "The Royal Swedish Academy of Sciences (1980). The Nobel Prize in Physics 1980, press release. https://www.nobelprize.org/prizes/physics/1980/press-release/",
+   "usedFor": [
+    "Cronin and Fitch discovery of symmetry violation in neutral K-meson decays",
+    "time reversal symmetry valid for electromagnetic, gravitational and strong forces"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "esa-2013-planck-almost-perfect-universe",
+   "kind": "report",
+   "title": "Planck reveals an almost perfect Universe",
+   "authors": "European Space Agency",
+   "year": 2013,
+   "institution": "ESA",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe",
+   "citation": "ESA (2013). Planck reveals an almost perfect Universe. https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe",
+   "usedFor": [
+    "age of the Universe 13.82 billion years from Planck data"
+   ],
+   "caveats": "2013 first-release value; later Planck releases quote about 13.8 billion years."
+  },
+  {
+   "id": "nasa-science-universe-overview",
+   "kind": "report",
+   "title": "Universe: Overview",
+   "authors": "NASA Science",
+   "year": "n.d.",
+   "institution": "NASA",
+   "url": "https://science.nasa.gov/universe/overview/",
+   "citation": "NASA Science (n.d.). Universe: Overview. https://science.nasa.gov/universe/overview/",
+   "usedFor": [
+    "13.8 billion years ago inflation/big bang",
+    "CMB fluctuations 13.8 billion years old"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "vt-simonetti-black-hole-faq",
+   "kind": "report",
+   "title": "Frequently Asked Questions About Black Holes",
+   "authors": "John Simonetti",
+   "year": "n.d.",
+   "institution": "Virginia Tech Department of Physics",
+   "url": "https://www1.phys.vt.edu/~jhs/faq/blackholes.html",
+   "citation": "Simonetti, J. (n.d.). Frequently Asked Questions About Black Holes. Virginia Tech Department of Physics. https://www1.phys.vt.edu/~jhs/faq/blackholes.html",
+   "usedFor": [
+    "distant observer sees infalling clock slow and freeze",
+    "infalling observer crosses horizon",
+    "falling in does not show the whole future"
+   ],
+   "caveats": "Older FAQ page; content is standard general relativity."
+  },
+  {
+   "id": "jila-hamilton-orbiting-black-hole",
+   "kind": "report",
+   "title": "Orbiting the Black Hole",
+   "authors": "Andrew Hamilton",
+   "year": "n.d.",
+   "institution": "JILA, University of Colorado Boulder",
+   "url": "https://jila.colorado.edu/~ajsh/bh/orbit.html",
+   "citation": "Hamilton, A. (n.d.). Orbiting the Black Hole. JILA, University of Colorado. https://jila.colorado.edu/~ajsh/bh/orbit.html",
+   "usedFor": [
+    "probe appears to freeze and redshift at horizon",
+    "from probe's view it neither freezes nor redshifts"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "jila-hamilton-schwarzschild-black-hole",
+   "kind": "report",
+   "title": "Inside a Schwarzschild black hole",
+   "authors": "Andrew J. S. Hamilton",
+   "year": "n.d.",
+   "institution": "JILA, University of Colorado Boulder",
+   "url": "https://jila.colorado.edu/~ajsh/insidebh/schw.html",
+   "citation": "Hamilton, A. J. S. (n.d.). Inside a Schwarzschild black hole. JILA, University of Colorado. https://jila.colorado.edu/~ajsh/insidebh/schw.html",
+   "usedFor": [
+    "infalling observer's clock shows proper time",
+    "objects crossing horizon look dim and redshifted from outside"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "bothwell-2022-millimetre-redshift",
+   "kind": "journal-article",
+   "title": "Resolving the gravitational redshift across a millimetre-scale atomic sample",
+   "authors": "Bothwell, T., Kennedy, C. J., Aeppli, A. et al.",
+   "year": "2022",
+   "institution": "JILA, NIST and University of Colorado",
+   "url": "https://www.nature.com/articles/s41586-021-04349-7",
+   "citation": "Bothwell, T., Kennedy, C. J., Aeppli, A. et al. (2022). Resolving the gravitational redshift across a millimetre-scale atomic sample. Nature 602, 420–424. https://www.nature.com/articles/s41586-021-04349-7",
+   "usedFor": [
+    "gravitational redshift resolved within a millimetre-scale strontium sample"
+   ],
+   "caveats": "Only the abstract was read on the publisher page. Figures are not licensed for reuse.",
+   "ref": "time-bothwell-2022",
+   "doi": "10.1038/s41586-021-04349-7"
+  },
+  {
+   "id": "morris-thorne-1988-wormholes-time-machines",
+   "kind": "journal-article",
+   "title": "Wormholes, time machines, and the weak energy condition",
+   "authors": "Morris, M. S., Thorne, K. S., Yurtsever, U.",
+   "year": "1988",
+   "institution": "California Institute of Technology",
+   "url": "https://authors.library.caltech.edu/records/m644f-tbz27",
+   "citation": "Morris, M. S., Thorne, K. S., Yurtsever, U. (1988). Wormholes, time machines, and the weak energy condition. Physical Review Letters 61, 1446. CaltechAUTHORS record: https://authors.library.caltech.edu/records/m644f-tbz27",
+   "usedFor": [
+    "conditional argument that a traversable wormhole could be turned into a time machine"
+   ],
+   "caveats": "Only the abstract on the institutional repository record was read.",
+   "ref": "time2-morris-thorne",
+   "doi": "10.1103/PhysRevLett.61.1446"
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "spacetime-and-worldlines",
+   "title": "Spacetime, worldlines and proper time",
+   "aliases": [
+    "Minkowski spacetime",
+    "spacetime interval",
+    "worldline",
+    "world line",
+    "proper time"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "time-physics",
+    "spacetime-causality"
+   ],
+   "summary": {
+    "text": "Relativity treats space and time as one 4D spacetime of events; observers disagree on times and distances but agree on the interval and on proper time.",
+    "cite": [
+     {
+      "src": "etsu-gardner-spacetime-interval",
+      "quote": "it can be shown that the interval between two events is the same, regardless of the inertial frame of an observer"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
     {
-      "id": "einstein-online-sr-tour-spacetime",
-      "kind": "report",
-      "title": "Special relativity / Elementary Tour part 5: Spacetime",
-      "authors": "Einstein Online (Max Planck Institute for Gravitational Physics)",
-      "year": "n.d.",
-      "institution": "Max Planck Institute for Gravitational Physics (Albert-Einstein-Institut)",
-      "url": "https://www.einstein-online.info/en/spacetime/",
-      "citation": "Einstein Online (n.d.). Special relativity / Elementary Tour part 5: Spacetime. Max Planck Institute for Gravitational Physics. https://www.einstein-online.info/en/spacetime/",
-      "usedFor": ["spacetime as the totality of events is absolute", "causal structure shared by all inertial observers", "light cone: future, past, causally separated regions"],
-      "caveats": ""
+     "text": "An event is something that happens at one place at one moment, and the collection of every possible event is called spacetime.",
+     "cite": [
+      {
+       "src": "etsu-gardner-spacetime-interval",
+       "quote": "In physics, we are interested in events which have both time and position: (t,x,y,z). The collection of all possible events is called spacetime."
+      }
+     ]
     },
     {
-      "id": "einstein-online-sr-tour-relativity-space-time",
-      "kind": "report",
-      "title": "Special relativity / Elementary Tour part 3: The relativity of space and time",
-      "authors": "Einstein Online (Max Planck Institute for Gravitational Physics)",
-      "year": "n.d.",
-      "institution": "Max Planck Institute for Gravitational Physics (Albert-Einstein-Institut)",
-      "url": "https://www.einstein-online.info/en/relativity_space_time/",
-      "citation": "Einstein Online (n.d.). Special relativity / Elementary Tour part 3: The relativity of space and time. Max Planck Institute for Gravitational Physics. https://www.einstein-online.info/en/relativity_space_time/",
-      "usedFor": ["relativity of simultaneity example (firecracker and alarm clock)", "time dilation of moving clocks and particle lifetimes"],
-      "caveats": ""
+     "text": "In special relativity observers moving relative to each other disagree about when and where events happen, but they agree on which events exist, so spacetime as a whole is absolute while space and time separately are not.",
+     "cite": [
+      {
+       "src": "einstein-online-sr-tour-spacetime",
+       "quote": "They agree only about what events there are, not about where or when these events take place. Spacetime, the totality of all events, is absolute."
+      }
+     ]
     },
     {
-      "id": "einstein-online-gr-tour-geometric-gravity",
-      "kind": "report",
-      "title": "General relativity / Elementary Tour part 1: Einstein's geometric gravity",
-      "authors": "Einstein Online (Max Planck Institute for Gravitational Physics)",
-      "year": "n.d.",
-      "institution": "Max Planck Institute for Gravitational Physics (Albert-Einstein-Institut)",
-      "url": "https://www.einstein-online.info/en/GeomGravity/",
-      "citation": "Einstein Online (n.d.). General relativity / Elementary Tour part 1: Einstein's geometric gravity. Max Planck Institute for Gravitational Physics. https://www.einstein-online.info/en/GeomGravity/",
-      "usedFor": ["gravity as a distortion of spacetime in general relativity"],
-      "caveats": ""
+     "text": "The path an object traces through spacetime, the history of all the places and times it occupies, is called its worldline.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "indicated by the line in the spacetime representing the history of spacetime locations of a particular object or person. Such a line is often called a world line."
+      }
+     ]
     },
     {
-      "id": "sep-being-becoming-modern-physics-savitt",
-      "kind": "book",
-      "title": "Being and Becoming in Modern Physics",
-      "authors": "Steven Savitt",
-      "year": 2021,
-      "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
-      "url": "https://plato.stanford.edu/entries/spacetime-bebecome/",
-      "citation": "Savitt, S. (2001; substantive revision 2021). Being and Becoming in Modern Physics. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/spacetime-bebecome/",
-      "usedFor": ["Minkowski 1908 geometric formulation", "relativity of simultaneity definition", "Andromeda example", "lightlike/timelike/spacelike separation", "proper time is path-dependent but frame-independent", "world line definition"],
-      "caveats": "Philosophy reference work; the becoming/presentism discussion is philosophical, the physics summaries are standard."
+     "text": "Although observers measure different time gaps and different distances between two events, they all compute the same value for the spacetime interval, which plays the role that ordinary distance plays in geometry.",
+     "cite": [
+      {
+       "src": "etsu-gardner-spacetime-interval",
+       "quote": "The interval is to spacetime geometry what the distance is to Euclidean geometry."
+      }
+     ]
     },
     {
-      "id": "sep-conventionality-simultaneity-janis",
-      "kind": "book",
-      "title": "Conventionality of Simultaneity",
-      "authors": "Allen Janis",
-      "year": 2018,
-      "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
-      "url": "https://plato.stanford.edu/entries/spacetime-convensimul/",
-      "citation": "Janis, A. (1998; substantive revision 2018). Conventionality of Simultaneity. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/spacetime-convensimul/",
-      "usedFor": ["Einstein's 1905 light-signal synchrony convention", "debate about whether simultaneity is conventional"],
-      "caveats": "Philosophical debate; not a dispute about experimental predictions."
+     "text": "Proper time is the time actually ticked off by an ideal clock carried along a worldline.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "Timelike world lines can be parameterized by a quantity, proper time, which is measured by ideal clocks following such world lines."
+      }
+     ]
     },
     {
-      "id": "sep-time-travel-modern-physics",
-      "kind": "book",
-      "title": "Time Travel and Modern Physics",
-      "authors": "Christopher Smeenk, Frank Arntzenius, Tim Maudlin",
-      "year": 2023,
-      "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
-      "url": "https://plato.stanford.edu/entries/time-travel-phys/",
-      "citation": "Smeenk, C., Arntzenius, F., & Maudlin, T. (2000; substantive revision 2023). Time Travel and Modern Physics. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/time-travel-phys/",
-      "usedFor": ["definition of closed timelike curves", "Weyl and Gödel spacetimes, wormholes", "grandfather paradox", "chronology protection unresolved", "CTCs possibly artifacts of idealized models"],
-      "caveats": ""
-    },
-    {
-      "id": "sep-thermodynamic-asymmetry-time",
-      "kind": "book",
-      "title": "Thermodynamic Asymmetry in Time",
-      "authors": "Craig Callender",
-      "year": 2026,
-      "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
-      "url": "https://plato.stanford.edu/entries/time-thermo/",
-      "citation": "Callender, C. (2001; substantive revision 2026). Thermodynamic Asymmetry in Time. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/time-thermo/",
-      "usedFor": ["thermodynamic arrow examples", "puzzle of time-asymmetric thermodynamics from time-symmetric laws", "Boltzmann's counting argument", "Past Hypothesis and its criticisms", "weak-interaction T violation not responsible for thermodynamics"],
-      "caveats": ""
-    },
-    {
-      "id": "sep-philosophy-of-cosmology",
-      "kind": "book",
-      "title": "Philosophy of Cosmology",
-      "authors": "Christopher Smeenk, George Ellis",
-      "year": 2017,
-      "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
-      "url": "https://plato.stanford.edu/entries/cosmology/",
-      "citation": "Smeenk, C., & Ellis, G. (2017). Philosophy of Cosmology. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/cosmology/",
-      "usedFor": ["cosmic time as proper time of fundamental observers in FLRW models", "age of universe as maximum length of worldlines", "no uniquely defined cosmic time in general"],
-      "caveats": "Written in 2017; quotes an age of 13.7 billion years, slightly older figure than Planck's 13.8."
-    },
-    {
-      "id": "nrao-essential-radio-astronomy-special-relativity",
-      "kind": "book",
-      "title": "Essential Radio Astronomy, Appendix C: Special Relativity",
-      "authors": "National Radio Astronomy Observatory (Essential Radio Astronomy course text)",
-      "year": "n.d.",
-      "institution": "National Radio Astronomy Observatory",
-      "url": "https://www.cv.nrao.edu/~sransom/web/A3.html",
-      "citation": "NRAO (n.d.). Essential Radio Astronomy, Appendix C: Special Relativity. National Radio Astronomy Observatory. https://www.cv.nrao.edu/~sransom/web/A3.html",
-      "usedFor": ["Lorentz transformation equations", "reduction to Galilean transform when v << c", "derivation of time dilation"],
-      "caveats": ""
-    },
-    {
-      "id": "etsu-gardner-spacetime-interval",
-      "kind": "report",
-      "title": "Relativity and Black Holes: Spacetime and the Interval",
-      "authors": "Bob Gardner",
-      "year": "n.d.",
-      "institution": "East Tennessee State University",
-      "url": "https://faculty.etsu.edu/gardnerr/planetarium/relat/spactim.htm",
-      "citation": "Gardner, B. (n.d.). Relativity and Black Holes: Spacetime and the Interval. East Tennessee State University. https://faculty.etsu.edu/gardnerr/planetarium/relat/spactim.htm",
-      "usedFor": ["spacetime as collection of events", "Minkowski introduced spacetime; 1908 address", "interval invariant across inertial frames", "timelike/spacelike/lightlike interval names"],
-      "caveats": "Equations on the page are images; only prose is quoted."
-    },
-    {
-      "id": "coloradocollege-dicenzo-intervals",
-      "kind": "report",
-      "title": "Intervals (course notes, PC124)",
-      "authors": "S. DiCenzo",
-      "year": "n.d.",
-      "institution": "Colorado College",
-      "url": "https://faculty1.coloradocollege.edu/~sdicenzo/pc124-03/pc124-03tests/intervals.html",
-      "citation": "DiCenzo, S. (n.d.). Intervals. Colorado College course notes. https://faculty1.coloradocollege.edu/~sdicenzo/pc124-03/pc124-03tests/intervals.html",
-      "usedFor": ["verbal definition of the interval and sign convention", "time order of timelike-separated events is frame-independent", "spacelike-separated events cannot cause one another"],
-      "caveats": "Uses the sign convention where spacelike intervals are positive; other texts use the opposite."
-    },
-    {
-      "id": "nist-2010-aluminum-clocks-relativity",
-      "kind": "report",
-      "title": "NIST Pair of Aluminum Atomic Clocks Reveal Einstein's Relativity at a Personal Scale",
-      "authors": "National Institute of Standards and Technology",
-      "year": 2010,
-      "institution": "NIST",
-      "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale",
-      "citation": "NIST (2010). NIST Pair of Aluminum Atomic Clocks Reveal Einstein's Relativity at a Personal Scale. https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale",
-      "usedFor": ["higher clocks run faster, measured over 33 cm", "moving ion clock ticks slower", "geodesy application"],
-      "caveats": "Press release summarising Chou, Hume, Rosenband & Wineland, Science (2010)."
-    },
-    {
-      "id": "hyperphysics-gravitational-redshift-time-dilation",
-      "kind": "report",
-      "title": "HyperPhysics: Gravitational Red Shift / Harvard Tower Experiment / Gravitational Time Dilation",
-      "authors": "R. Nave",
-      "year": "n.d.",
-      "institution": "Georgia State University, Department of Physics and Astronomy",
-      "url": "https://hyperphysics.gsu.edu/hbase/Relativ/gratim.html",
-      "citation": "Nave, R. (n.d.). Gravitational Red Shift; Harvard Tower Experiment; Gravitational Time Dilation. HyperPhysics, Georgia State University. https://hyperphysics.gsu.edu/hbase/Relativ/gratim.html",
-      "usedFor": ["Pound-Rebka Harvard tower experiment (22.6 m, iron-57, within 1%)", "1976 Scout rocket maser clock to 0.01%", "clock in a gravitational field runs more slowly"],
-      "caveats": "Formulas on page are images and are not quoted; page spells Snider as 'Snyder'."
-    },
-    {
-      "id": "hyperphysics-hafele-keating",
-      "kind": "report",
-      "title": "HyperPhysics: Hafele and Keating Experiment",
-      "authors": "R. Nave",
-      "year": "n.d.",
-      "institution": "Georgia State University, Department of Physics and Astronomy",
-      "url": "https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html",
-      "citation": "Nave, R. (n.d.). Hafele and Keating Experiment. HyperPhysics, Georgia State University. https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html",
-      "usedFor": ["October 1971 flights with four cesium clocks", "predicted vs measured nanosecond shifts", "both gravitational and kinematic effects comparable"],
-      "caveats": "Quotes Hafele & Keating, Science 177, 166 (1972). The page's summary table lists westward observed uncertainty as +/-21 ns in one place and +/-7 ns in the quoted paper; accuracy about 10%."
-    },
-    {
-      "id": "hyperphysics-time-dilation",
-      "kind": "report",
-      "title": "HyperPhysics: Time Dilation",
-      "authors": "R. Nave",
-      "year": "n.d.",
-      "institution": "Georgia State University, Department of Physics and Astronomy",
-      "url": "https://hyperphysics.gsu.edu/hbase/Relativ/tdil.html",
-      "citation": "Nave, R. (n.d.). Time Dilation. HyperPhysics, Georgia State University. https://hyperphysics.gsu.edu/hbase/Relativ/tdil.html",
-      "usedFor": ["definition of proper time as time in clock's rest frame"],
-      "caveats": ""
-    },
-    {
-      "id": "cern-1998-cplear-times-arrow",
-      "kind": "report",
-      "title": "Time's arrow: Particles cannot go back to the future",
-      "authors": "CERN",
-      "year": 1998,
-      "institution": "CERN",
-      "url": "https://home.cern/times-arrow-particles-cannot-go-back-to-the-future/",
-      "citation": "CERN (1998). Time's arrow: Particles cannot go back to the future. Press release, 6 November 1998. https://home.cern/times-arrow-particles-cannot-go-back-to-the-future/",
-      "usedFor": ["CPLEAR direct measurement of T violation in kaons", "CPT symmetry", "1964 CP violation", "KTeV confirmation", "large-scale arrow from organized early universe"],
-      "caveats": "1998 press release; later work refined interpretation (e.g. dependence on assumptions about strangeness tagging), not covered here."
-    },
-    {
-      "id": "nobel-1980-physics-press-release",
-      "kind": "report",
-      "title": "The Nobel Prize in Physics 1980: Press release",
-      "authors": "The Royal Swedish Academy of Sciences",
-      "year": 1980,
-      "institution": "Nobel Foundation",
-      "url": "https://www.nobelprize.org/prizes/physics/1980/press-release/",
-      "citation": "The Royal Swedish Academy of Sciences (1980). The Nobel Prize in Physics 1980, press release. https://www.nobelprize.org/prizes/physics/1980/press-release/",
-      "usedFor": ["Cronin and Fitch discovery of symmetry violation in neutral K-meson decays", "time reversal symmetry valid for electromagnetic, gravitational and strong forces"],
-      "caveats": ""
-    },
-    {
-      "id": "esa-2013-planck-almost-perfect-universe",
-      "kind": "report",
-      "title": "Planck reveals an almost perfect Universe",
-      "authors": "European Space Agency",
-      "year": 2013,
-      "institution": "ESA",
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe",
-      "citation": "ESA (2013). Planck reveals an almost perfect Universe. https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe",
-      "usedFor": ["age of the Universe 13.82 billion years from Planck data"],
-      "caveats": "2013 first-release value; later Planck releases quote about 13.8 billion years."
-    },
-    {
-      "id": "nasa-science-universe-overview",
-      "kind": "report",
-      "title": "Universe: Overview",
-      "authors": "NASA Science",
-      "year": "n.d.",
-      "institution": "NASA",
-      "url": "https://science.nasa.gov/universe/overview/",
-      "citation": "NASA Science (n.d.). Universe: Overview. https://science.nasa.gov/universe/overview/",
-      "usedFor": ["13.8 billion years ago inflation/big bang", "CMB fluctuations 13.8 billion years old"],
-      "caveats": ""
-    },
-    {
-      "id": "vt-simonetti-black-hole-faq",
-      "kind": "report",
-      "title": "Frequently Asked Questions About Black Holes",
-      "authors": "John Simonetti",
-      "year": "n.d.",
-      "institution": "Virginia Tech Department of Physics",
-      "url": "https://www1.phys.vt.edu/~jhs/faq/blackholes.html",
-      "citation": "Simonetti, J. (n.d.). Frequently Asked Questions About Black Holes. Virginia Tech Department of Physics. https://www1.phys.vt.edu/~jhs/faq/blackholes.html",
-      "usedFor": ["distant observer sees infalling clock slow and freeze", "infalling observer crosses horizon", "falling in does not show the whole future"],
-      "caveats": "Older FAQ page; content is standard general relativity."
-    },
-    {
-      "id": "jila-hamilton-orbiting-black-hole",
-      "kind": "report",
-      "title": "Orbiting the Black Hole",
-      "authors": "Andrew Hamilton",
-      "year": "n.d.",
-      "institution": "JILA, University of Colorado Boulder",
-      "url": "https://jila.colorado.edu/~ajsh/bh/orbit.html",
-      "citation": "Hamilton, A. (n.d.). Orbiting the Black Hole. JILA, University of Colorado. https://jila.colorado.edu/~ajsh/bh/orbit.html",
-      "usedFor": ["probe appears to freeze and redshift at horizon", "from probe's view it neither freezes nor redshifts"],
-      "caveats": ""
-    },
-    {
-      "id": "jila-hamilton-schwarzschild-black-hole",
-      "kind": "report",
-      "title": "Inside a Schwarzschild black hole",
-      "authors": "Andrew J. S. Hamilton",
-      "year": "n.d.",
-      "institution": "JILA, University of Colorado Boulder",
-      "url": "https://jila.colorado.edu/~ajsh/insidebh/schw.html",
-      "citation": "Hamilton, A. J. S. (n.d.). Inside a Schwarzschild black hole. JILA, University of Colorado. https://jila.colorado.edu/~ajsh/insidebh/schw.html",
-      "usedFor": ["infalling observer's clock shows proper time", "objects crossing horizon look dim and redshifted from outside"],
-      "caveats": ""
+     "text": "Two different worldlines joining the same two events generally show different proper times, yet every observer agrees on the proper time along a given worldline.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "If two distinct timelike worldlines connect point a to point b, they will in general indicate different proper times between these points. On the other hand, proper time is not frame-dependent."
+      }
+     ]
     }
-  ],
-  "concepts": [
+   ],
+   "intermediate": [
     {
-      "slug": "spacetime-and-worldlines",
-      "title": "Spacetime, worldlines and proper time",
-      "aliases": ["Minkowski spacetime", "spacetime interval", "worldline", "world line", "proper time"],
-      "discipline": "physics",
-      "taxonomy": ["physics", "time-physics", "spacetime-causality"],
-      "summary": {
-        "text": "Relativity treats space and time as one 4D spacetime of events; observers disagree on times and distances but agree on the interval and on proper time.",
-        "cite": [
-          { "src": "etsu-gardner-spacetime-interval", "quote": "it can be shown that the interval between two events is the same, regardless of the inertial frame of an observer" }
-        ]
-      },
-      "status": "established",
-      "foundational": [
-        {
-          "text": "An event is something that happens at one place at one moment, and the collection of every possible event is called spacetime.",
-          "cite": [{ "src": "etsu-gardner-spacetime-interval", "quote": "In physics, we are interested in events which have both time and position: (t,x,y,z). The collection of all possible events is called spacetime." }]
-        },
-        {
-          "text": "In special relativity observers moving relative to each other disagree about when and where events happen, but they agree on which events exist, so spacetime as a whole is absolute while space and time separately are not.",
-          "cite": [{ "src": "einstein-online-sr-tour-spacetime", "quote": "They agree only about what events there are, not about where or when these events take place. Spacetime, the totality of all events, is absolute." }]
-        },
-        {
-          "text": "The path an object traces through spacetime, the history of all the places and times it occupies, is called its worldline.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "indicated by the line in the spacetime representing the history of spacetime locations of a particular object or person. Such a line is often called a world line." }]
-        },
-        {
-          "text": "Although observers measure different time gaps and different distances between two events, they all compute the same value for the spacetime interval, which plays the role that ordinary distance plays in geometry.",
-          "cite": [{ "src": "etsu-gardner-spacetime-interval", "quote": "The interval is to spacetime geometry what the distance is to Euclidean geometry." }]
-        },
-        {
-          "text": "Proper time is the time actually ticked off by an ideal clock carried along a worldline.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "Timelike world lines can be parameterized by a quantity, proper time, which is measured by ideal clocks following such world lines." }]
-        },
-        {
-          "text": "Two different worldlines joining the same two events generally show different proper times, yet every observer agrees on the proper time along a given worldline.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "If two distinct timelike worldlines connect point a to point b, they will in general indicate different proper times between these points. On the other hand, proper time is not frame-dependent." }]
-        }
-      ],
-      "intermediate": [
-        {
-          "text": "Coordinates of an event in two inertial frames are linked by the Lorentz transformation, which turns into the everyday Galilean rule when speeds are much smaller than light's.",
-          "cite": [{ "src": "nrao-essential-radio-astronomy-special-relativity", "quote": "Note that in the limit β→0 (v≪c), the Lorentz transform reduces to the Galilean transform" }]
-        },
-        {
-          "text": "The Lorentz transformation is the only coordinate change consistent with both the relativity principle and the existence of a speed that is the same for every observer.",
-          "cite": [{ "src": "nrao-essential-radio-astronomy-special-relativity", "quote": "The Lorentz transform is the only coordinate transform consistent with both relativity and the existence of some still-unspecified invariant speed" }]
-        },
-        {
-          "text": "Applying the Lorentz transformation to two events shows that the interval computed from the primed coordinates equals the one computed from the unprimed coordinates.",
-          "cite": [{ "src": "coloradocollege-dicenzo-intervals", "quote": "You can easily verify this by applying the Lorentz transformations to the x's and t's for two events. You'll find that the interval between the primed values is the same as the interval between the unprimed values." }]
-        },
-        {
-          "text": "The time a clock measures in its own rest frame is its proper time, and it is always the shortest duration for that clock compared with frames in which it moves.",
-          "cite": [{ "src": "hyperphysics-time-dilation", "quote": "The time will always be shortest as measured in its rest frame. The time measured in the frame in which the clock is at rest is called the \"proper time\"." }]
-        }
-      ],
-      "evidence": [
-        {
-          "status": "established",
-          "text": "Particle-accelerator experiments find that fast-moving unstable particles live longer than ones at rest, in excellent agreement with special relativity's clock predictions.",
-          "caveat": "",
-          "cite": [{ "src": "einstein-online-sr-tour-relativity-space-time", "quote": "Experiments of this kind are in excellent agreement with the predictions of special relativity" }]
-        }
-      ],
-      "equations": [
-        {
-          "expr": "x′ = γ(x − vt),  y′ = y,  z′ = z,  t′ = γ(t − βx/c)",
-          "name": "Lorentz transformation (boost along x)",
-          "variables": [
-            { "symbol": "x, y, z, t", "meaning": "event coordinates in frame S", "unit": "m, s" },
-            { "symbol": "x′, y′, z′, t′", "meaning": "event coordinates in frame S′ moving at speed v along x", "unit": "m, s" },
-            { "symbol": "v", "meaning": "relative velocity of the frames", "unit": "m/s" },
-            { "symbol": "β", "meaning": "v/c", "unit": "dimensionless" },
-            { "symbol": "γ", "meaning": "Lorentz factor (1 − β²)^(−1/2)", "unit": "dimensionless" },
-            { "symbol": "c", "meaning": "speed of light", "unit": "m/s" }
-          ],
-          "validity": "Inertial frames in special relativity, axes aligned, clocks synchronised at t = t′ = 0 when origins coincide.",
-          "cite": [
-            { "src": "nrao-essential-radio-astronomy-special-relativity", "quote": "In summary, the Lorentz coordinate transform of special relativity is x=γ(x′+vt′),y=y′,z=z′,t=γ(t′+βx′/c), (C.14) x′=γ(x-vt),y′=y,z′=z,t′=γ(t-βx/c)." }
-          ]
-        },
-        {
-          "expr": "s² = Δx² − c²Δt²",
-          "name": "Spacetime interval (one sign convention; Δx is spatial distance)",
-          "variables": [
-            { "symbol": "s²", "meaning": "squared interval between two events", "unit": "m²" },
-            { "symbol": "Δx", "meaning": "distance between the events", "unit": "m" },
-            { "symbol": "Δt", "meaning": "time between the events", "unit": "s" },
-            { "symbol": "c", "meaning": "speed of light", "unit": "m/s" }
-          ],
-          "validity": "Special relativity (flat spacetime). Positive = spacelike, negative = timelike, zero = lightlike in this convention; many texts use the opposite overall sign.",
-          "cite": [
-            { "src": "coloradocollege-dicenzo-intervals", "quote": "Square the distance between the events, then subtract from that the square of the time between them, multiplied by the square of the speed of light." }
-          ]
-        }
-      ],
-      "misconceptions": [
-        {
-          "claim": "Relativity says everything is relative.",
-          "correction": "Times and distances depend on the observer, but the spacetime interval is the same for everyone, so the theory is really built around an invariant.",
-          "cite": [{ "src": "etsu-gardner-spacetime-interval", "quote": "Though the familiar quantities of time and distance are relative, the interval is an absolute quantity (or better yet, an invariant quantity)." }]
-        }
-      ],
-      "history": [
-        {
-          "text": "Einstein's 1905 special theory of relativity was recast as a geometric theory of spacetime by Hermann Minkowski in 1908.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "The Special Theory of Relativity (Einstein, 1905) was presented as a geometric theory of spacetime in Minkowski" }]
-        },
-        {
-          "text": "Minkowski, who had taught Einstein mathematics in Zurich, presented his four-dimensional spacetime in an address at Cologne in September 1908.",
-          "cite": [
-            { "src": "etsu-gardner-spacetime-interval", "quote": "Minkowski, in fact, was one of Albert Einstein's mathematics professors at the Zurich Politechnikum in 1900." },
-            { "src": "etsu-gardner-spacetime-interval", "quote": "In an address to the 80th Assembly of German Natural Scientists and Physicians at Cologne in September 1908" }
-          ]
-        }
-      ],
-      "openQuestions": [],
-      "prerequisites": ["special-relativity-time-dilation"],
-      "related": ["relativity-of-simultaneity", "light-cones-and-causality", "gravitational-time-dilation", "cosmic-time-and-age-of-universe"],
-      "terms": ["spacetime-event", "worldline", "proper-time", "spacetime-interval", "minkowski-spacetime", "lorentz-transformation"],
-      "keywords": ["spacetime", "Minkowski", "worldline", "proper time", "interval", "Lorentz transformation", "event", "four-dimensional"]
+     "text": "Coordinates of an event in two inertial frames are linked by the Lorentz transformation, which turns into the everyday Galilean rule when speeds are much smaller than light's.",
+     "cite": [
+      {
+       "src": "nrao-essential-radio-astronomy-special-relativity",
+       "quote": "Note that in the limit β→0 (v≪c), the Lorentz transform reduces to the Galilean transform"
+      }
+     ]
     },
     {
-      "slug": "relativity-of-simultaneity",
-      "title": "Relativity of simultaneity",
-      "aliases": ["simultaneity is relative", "no universal now"],
-      "discipline": "physics",
-      "taxonomy": ["physics", "time-physics", "spacetime-causality"],
-      "summary": {
-        "text": "Two distant events that are simultaneous for one observer can happen at different times for another observer moving relative to the first.",
-        "cite": [
-          { "src": "einstein-online-sr-tour-relativity-space-time", "quote": "For an observer in space station B, which is moving relative to A, this statement will not necessarily be true: In general, such an observer will come to the conclusion that one of the events happened earlier than the other." }
-        ]
-      },
-      "status": "established",
-      "foundational": [
-        {
-          "text": "In Einstein's theory whether two separated events happen at the same time is not absolute but depends on the observer.",
-          "cite": [{ "src": "einstein-online-sr-tour-relativity-space-time", "quote": "For example, in Einstein’s theory, simultaneity is a relative concept." }]
-        },
-        {
-          "text": "For example, a firecracker exploding and an alarm clock ringing a few miles away may be simultaneous for one space station, while a second station moving past judges one to come first.",
-          "cite": [{ "src": "einstein-online-sr-tour-relativity-space-time", "quote": "say, the explosion of a firecracker at one point in space and an alarm clock going off a few miles away" }]
-        },
-        {
-          "text": "Each inertial observer picks out a different set of events as happening at the same moment, and this is what physicists mean by the relativity of simultaneity.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "picks out a distinct set of points as simultaneous with the origin. This feature of special relativity is called the relativity of simultaneity." }]
-        },
-        {
-          "text": "It follows from two assumptions: every inertial observer measures the same speed of light, and all inertial frames are equally good for stating the laws of physics.",
-          "cite": [
-            { "src": "sep-being-becoming-modern-physics-savitt", "quote": "The relativity of simultaneity is a consequence of two startling assumptions." },
-            { "src": "sep-being-becoming-modern-physics-savitt", "quote": "All inertial frames are completely equivalent for the formulation of the laws of" }
-          ]
-        },
-        {
-          "text": "Because of this, special relativity offers infinitely many equally valid slices of 'now' through any event, and no physical test can single one out.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "there is an infinity of planes of simultaneity passing through any given spacetime point and that no physical test can distinguish one from amongst the lot" }]
-        }
-      ],
-      "intermediate": [
-        {
-          "text": "Einstein in 1905 defined distant simultaneity with light signals sent out and reflected back, which amounts to assuming light takes equally long on the way out and the way back.",
-          "cite": [{ "src": "sep-conventionality-simultaneity-janis", "quote": "This definition is equivalent to the requirement that the one-way speeds of the ray be the same on the two segments of its round-trip journey between A and B." }]
-        },
-        {
-          "text": "The effect grows with distance: for two people walking past each other at about 4 km per hour, their 'now' slices cross the far-off Andromeda galaxy roughly 5¾ days apart.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "Each is walking at a comfortable pace, say 4 km/hour. One can calculate that their planes (or spaces) of simultaneity at the instant at which they pass each other on Earth" }, { "src": "sep-being-becoming-modern-physics-savitt", "quote": "intersect the history or world line of Andromeda about 5" }]
-        },
-        {
-          "text": "Measuring a moving ruler's length means marking both ends at the same time, and because those marks are not simultaneous in the ruler's own frame the ruler comes out shorter, so length contraction is tied to the relativity of simultaneity.",
-          "cite": [{ "src": "nrao-essential-radio-astronomy-special-relativity", "quote": "Suppose the ends of a ruler of unit length in the primed frame" }]
-        }
-      ],
-      "evidence": [
-        {
-          "status": "philosophical",
-          "text": "Philosophers still debate whether Einstein's choice of synchrony is the only possible one in special relativity or whether other, less convenient conventions are equally legitimate.",
-          "caveat": "This is a debate about definitions; it does not change any experimental prediction.",
-          "cite": [{ "src": "sep-conventionality-simultaneity-janis", "quote": "Some later writers have argued that Einstein’s choice of a convention is, in fact, the only possible choice within the framework of special relativistic physics, while others have maintained that alternative choices, although perhaps less convenient, are indeed possible." }]
-        }
-      ],
-      "equations": [],
-      "misconceptions": [
-        {
-          "claim": "The relativity of simultaneity means one observer could send a signal to change another's past.",
-          "correction": "Only events too far apart for light to connect them can switch order between observers; events one could influence keep the same order for everyone.",
-          "cite": [{ "src": "coloradocollege-dicenzo-intervals", "quote": "If two events are separated by a timelike interval, then there is a reference frame in which both events occur in the same place. Also, in every reference frame, the order in which the two events occur is the same." }]
-        }
-      ],
-      "history": [
-        {
-          "text": "Questions about whether simultaneity is absolute were raised even before relativity, for example by Poincaré in 1898.",
-          "cite": [{ "src": "sep-conventionality-simultaneity-janis", "quote": "Even prior to the advent of that theory, however, questions had been raised (see, e.g., Poincaré 1898) as to whether simultaneity was absolute" }]
-        }
-      ],
-      "openQuestions": [
-        {
-          "text": "Whether relativity leaves room for an objective, moving 'present' (as presentists claim) is an open philosophical question, because physics cannot pick out one plane of simultaneity.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "What was supposedly metaphysically distinguished is physically indistinguishable." }]
-        }
-      ],
-      "prerequisites": ["spacetime-and-worldlines"],
-      "related": ["special-relativity-time-dilation", "light-cones-and-causality", "closed-timelike-curves"],
-      "terms": ["plane-of-simultaneity", "standard-synchrony"],
-      "keywords": ["simultaneity", "now", "Andromeda paradox", "Einstein synchronization", "conventionality", "observers"]
+     "text": "The Lorentz transformation is the only coordinate change consistent with both the relativity principle and the existence of a speed that is the same for every observer.",
+     "cite": [
+      {
+       "src": "nrao-essential-radio-astronomy-special-relativity",
+       "quote": "The Lorentz transform is the only coordinate transform consistent with both relativity and the existence of some still-unspecified invariant speed"
+      }
+     ]
     },
     {
-      "slug": "light-cones-and-causality",
-      "title": "Light cones and causality",
-      "aliases": ["causal structure", "timelike, spacelike and lightlike separation", "light cone"],
-      "discipline": "physics",
-      "taxonomy": ["physics", "time-physics", "spacetime-causality"],
-      "summary": {
-        "text": "An event's light cone splits spacetime into its possible future, its possible past, and a region it can never affect, because nothing outruns light.",
-        "cite": [
-          { "src": "einstein-online-sr-tour-spacetime", "quote": "Outside the double cone, in region III, lie all the events which are causally separated from A. Those events can neither influence A nor be influenced by A." }
-        ]
-      },
-      "status": "established",
-      "foundational": [
-        {
-          "text": "Even though observers disagree on timing, spacetime has a causal structure that all inertial observers share, telling which events can influence which.",
-          "cite": [{ "src": "einstein-online-sr-tour-spacetime", "quote": "spacetime does retain what physicists call a causal structure, which is the same for all (inertial) observers" }]
-        },
-        {
-          "text": "Whether event A could cause event B is decided by whether a light signal leaving A could reach B's location before B happens, since light speed is the upper limit for sending energy, matter or information.",
-          "cite": [{ "src": "einstein-online-sr-tour-spacetime", "quote": "because of the role of light speed as the absolute upper limit for the transmission of energy, matter and information" }]
-        },
-        {
-          "text": "Light signals going out from or coming in to an event trace a double cone in spacetime called the light cone of that event.",
-          "cite": [{ "src": "einstein-online-sr-tour-spacetime", "quote": "They delineate a region of spacetime which is called the light cone of the event A" }]
-        },
-        {
-          "text": "The future light cone holds every event A could influence, and the past light cone holds every event that could have influenced A.",
-          "cite": [{ "src": "einstein-online-sr-tour-spacetime", "quote": "In the upper part of the light cone, denoted as region I in the figure and called the “future light cone”, you can find all events on which event A could have an influence" }]
-        },
-        {
-          "text": "Events on the cone are lightlike separated from A, events inside it are timelike separated and can be reached by slower-than-light matter, and events outside are spacelike separated.",
-          "cite": [
-            { "src": "sep-being-becoming-modern-physics-savitt", "quote": "We say that these points are lightlike separated from" },
-            { "src": "sep-being-becoming-modern-physics-savitt", "quote": "Second, there are the points inside (rather than on) the future or past light cone of" }
-          ]
-        },
-        {
-          "text": "No light signal or material body can travel between spacelike-separated events, because that would require going faster than light.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "then neither a light signal nor a material body can travel from" }]
-        }
-      ],
-      "intermediate": [
-        {
-          "text": "Light cones exist at every point and are the same for all observers, because everyone measures the same speed of light.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "Light cones exist at each point of the spacetime and are invariant structures. Since the speed of light is an invariant quantity" }]
-        },
-        {
-          "text": "For timelike-separated events every frame agrees on which came first, which is why causes can be placed before their effects for everyone.",
-          "cite": [{ "src": "coloradocollege-dicenzo-intervals", "quote": "Causally-related events, therefore, are separated by a timelike (or lightlike) interval." }]
-        },
-        {
-          "text": "For spacelike-separated events there is always a frame in which they happen at the same time, and neither can cause the other.",
-          "cite": [{ "src": "coloradocollege-dicenzo-intervals", "quote": "If two events are separated by a spacelike interval, then there is a reference frame in which both events occur at the same time." }]
-        },
-        {
-          "text": "No material particle can be pushed from below light speed up to or beyond it; light itself always moves at exactly c in a vacuum.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "No material particle can be accelerated from a speed less than \\(c\\) to a speed equal to or greater than \\(c\\)." }]
-        }
-      ],
-      "evidence": [],
-      "equations": [],
-      "misconceptions": [
-        {
-          "claim": "Any two events could in principle be causally connected, given enough cleverness.",
-          "correction": "Relativity denies this: events too far apart in space for the time between them cannot influence each other, an idea the philosopher Torretti called perhaps relativity's deepest innovation.",
-          "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "The denial of this seemingly modest statement is perhaps the deepest innovation in natural philosophy brought about by Relativity." }]
-        }
-      ],
-      "history": [],
-      "openQuestions": [],
-      "prerequisites": ["spacetime-and-worldlines"],
-      "related": ["relativity-of-simultaneity", "closed-timelike-curves", "time-near-black-holes"],
-      "terms": ["light-cone", "timelike-separation", "spacelike-separation", "lightlike-separation"],
-      "keywords": ["light cone", "causality", "timelike", "spacelike", "lightlike", "faster than light", "causal structure"]
+     "text": "Applying the Lorentz transformation to two events shows that the interval computed from the primed coordinates equals the one computed from the unprimed coordinates.",
+     "cite": [
+      {
+       "src": "coloradocollege-dicenzo-intervals",
+       "quote": "You can easily verify this by applying the Lorentz transformations to the x's and t's for two events. You'll find that the interval between the primed values is the same as the interval between the unprimed values."
+      }
+     ]
     },
     {
-      "slug": "gravitational-time-dilation",
-      "title": "Gravitational time dilation",
-      "aliases": ["gravitational redshift", "clocks run slow in gravity", "Pound-Rebka experiment", "Hafele-Keating experiment"],
-      "discipline": "physics",
-      "taxonomy": ["physics", "time-physics", "spacetime-causality"],
-      "summary": {
-        "text": "Clocks deeper in a gravitational field run slower than clocks higher up; precision clocks measure this even across a height of about 33 cm.",
-        "cite": [
-          { "src": "nist-2010-aluminum-clocks-relativity", "quote": "Clocks tick a little faster if you're a foot higher, NIST experiments have shown, confirming predictions from Einstein's general theory of relativity." }
-        ]
-      },
-      "status": "established",
-      "foundational": [
-        {
-          "text": "General relativity predicts that a clock in a gravitational field runs more slowly, an effect separate from the slowing caused by motion.",
-          "cite": [
-            { "src": "hyperphysics-gravitational-redshift-time-dilation", "quote": "A clock in a gravitational field runs more slowly according to the gravitational time dilation relationship from general relativity" },
-            { "src": "hyperphysics-gravitational-redshift-time-dilation", "quote": "This is distinct from the time dilation from relative motion" }
-          ]
-        },
-        {
-          "text": "In general relativity gravity is described as a distortion of spacetime rather than an ordinary force.",
-          "cite": [{ "src": "einstein-online-gr-tour-geometric-gravity", "quote": "In Einstein’s theory of general relativity, gravity is a distortion of spacetime." }]
-        },
-        {
-          "text": "Light climbing out of a gravitational field arrives with a lower frequency, a 'red shift' closely tied to the slower running of lower clocks.",
-          "cite": [{ "src": "hyperphysics-gravitational-redshift-time-dilation", "quote": "then the photon energy observed at a distance from the mass will be observed to be lower, or \"red shifted\"" }]
-        },
-        {
-          "text": "In 2010 NIST compared two aluminium-ion atomic clocks and found that raising one by about a third of a metre made it run slightly faster, exactly as predicted.",
-          "cite": [{ "src": "nist-2010-aluminum-clocks-relativity", "quote": "In one set of experiments, scientists raised one of the clocks by jacking up the laser table to a height one-third of a meter (about a foot) above the second clock. Sure enough, the higher clock ran at a slightly faster rate than the lower clock, exactly as predicted." }]
-        },
-        {
-          "text": "This means, in principle, that you age a tiny bit faster standing a couple of steps higher on a staircase.",
-          "cite": [{ "src": "nist-2010-aluminum-clocks-relativity", "quote": "demonstrating, for instance, that you age faster when you stand a couple of steps higher on a staircase" }]
-        }
-      ],
-      "intermediate": [
-        {
-          "text": "In the Harvard tower experiment of the early 1960s, Pound and Rebka used gamma rays from iron-57 over a height of 22.6 metres and measured the gravitational frequency shift to within 1% of the prediction.",
-          "cite": [
-            { "src": "hyperphysics-gravitational-redshift-time-dilation", "quote": "the Mossbauer effect with the 14.4 keV gamma ray from iron-57 has a high enough resolution to detect that difference" },
-            { "src": "hyperphysics-gravitational-redshift-time-dilation", "quote": "In the early 60's physicists Pound, Rebka,and Snyder at the Jefferson Physical Laboratory at Harvard measured the shift to within 1% of the predicted shift." },
-            { "src": "hyperphysics-gravitational-redshift-time-dilation", "quote": "In just 22.6 meters, the fractional gravitational red shift given by" }
-          ]
-        },
-        {
-          "text": "In 1976 a maser clock carried on a Scout rocket to 10,000 km confirmed the gravitational time dilation relation to within 0.01%.",
-          "cite": [
-            { "src": "hyperphysics-gravitational-redshift-time-dilation", "quote": "In 1976 the Smithsonian Astrophysical Observatory sent aloft a Scout rocket to a height of 10,000 km." },
-            { "src": "hyperphysics-gravitational-redshift-time-dilation", "quote": "This result confirmed the gravitational time dilation relationship to within 0.01%." }
-          ]
-        },
-        {
-          "text": "In October 1971 Hafele and Keating flew four cesium clocks around the world eastward and westward on airliners, where altitude and speed effects were of comparable size.",
-          "cite": [
-            { "src": "hyperphysics-hafele-keating", "quote": "During October, 1971, four cesium atomic beam clocks were flown on regularly scheduled commercial jet flights around the world twice, once eastward and once westward" },
-            { "src": "hyperphysics-hafele-keating", "quote": "In this experiment, both gravitational time dilation and kinematic time dilation are significant - and are in fact of comparable magnitude." }
-          ]
-        },
-        {
-          "text": "Compared with the U.S. Naval Observatory time scale, the flown clocks lost 59 ± 10 ns going east and gained 273 ± 7 ns going west, against predictions of −40 ± 23 ns and +275 ± 21 ns.",
-          "cite": [{ "src": "hyperphysics-hafele-keating", "quote": "the flying clocks lost 59+/-10 nanoseconds during the eastward trip and gained 273+/-7 nanosecond during the westward trip" }, { "src": "hyperphysics-hafele-keating", "quote": "should have lost 40+/-23 nanoseconds during the eastward trip and should have gained 275+/-21 nanoseconds during the westward trip" }]
-        },
-        {
-          "text": "Very precise clock comparisons may one day be used in geodesy to measure heights and the shape of Earth's gravity field.",
-          "cite": [{ "src": "nist-2010-aluminum-clocks-relativity", "quote": "Such comparisons of super-precise clocks eventually may be useful in geodesy, the science of measuring the Earth and its gravitational field" }]
-        }
-      ],
-      "evidence": [
-        {
-          "status": "established",
-          "text": "The Hafele-Keating result agreed with relativity to roughly 10% and gave a direct macroscopic test of the clock ('twin') paradox.",
-          "caveat": "Commercial flights, not a controlled lab; later clock and rocket experiments are far more precise.",
-          "cite": [{ "src": "hyperphysics-hafele-keating", "quote": "Hafele and Keating are credited with an experimental measurement which confirms time dilation and matches predictions with an accuracy of about 10%." }]
-        },
-        {
-          "status": "established",
-          "text": "The height effect had been measured for decades before 2010 by comparing ground clocks with a clock on a high-flying rocket.",
-          "caveat": "",
-          "cite": [{ "src": "nist-2010-aluminum-clocks-relativity", "quote": "previously has been measured by comparing clocks on the Earth's surface and a high-flying rocket" }]
-        }
-      ],
-      "equations": [],
-      "misconceptions": [
-        {
-          "claim": "Gravitational time dilation only matters near black holes.",
-          "correction": "It is measurable on Earth across a height of about a foot with modern optical clocks.",
-          "cite": [{ "src": "nist-2010-aluminum-clocks-relativity", "quote": "have measured this effect at a more down-to-earth scale of 33 centimeters, or about 1 foot" }]
-        }
-      ],
-      "history": [],
-      "openQuestions": [],
-      "prerequisites": ["special-relativity-time-dilation", "universal-gravitation"],
-      "related": ["spacetime-and-worldlines", "time-near-black-holes"],
-      "terms": ["gravitational-redshift"],
-      "keywords": ["gravitational time dilation", "gravitational redshift", "Pound-Rebka", "Hafele-Keating", "atomic clocks", "general relativity", "NIST", "Gravity Probe A"]
-    },
-    {
-      "slug": "arrow-of-time",
-      "title": "The arrow of time",
-      "aliases": ["thermodynamic arrow of time", "direction of time", "past hypothesis"],
-      "discipline": "physics",
-      "taxonomy": ["physics", "time-physics", "arrow-of-time"],
-      "summary": {
-        "text": "Everyday processes run one way (heat flows hot to cold, entropy rises) even though the basic laws of physics barely care about time's direction.",
-        "cite": [
-          { "src": "sep-thermodynamic-asymmetry-time", "quote": "Heat flows from hot to cold. The smell of coffee spreads throughout its available volume." }
-        ]
-      },
-      "status": "supported-unresolved",
-      "foundational": [
-        {
-          "text": "Many familiar processes, such as heat flowing from hot to cold or a smell spreading through a room, are never seen running in reverse.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "The temporally reversed order of these processes never happen." }]
-        },
-        {
-          "text": "Thermodynamics sums this up by saying that systems spontaneously move toward equilibrium but never spontaneously move away from it.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "systems spontaneously evolve to future equilibrium states but do not spontaneously evolve away from equilibrium states" }]
-        },
-        {
-          "text": "The puzzle is that the fundamental laws appear to be time-reversal invariant, meaning they do not care which way time runs, so it is unclear where the one-way behaviour comes from.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "The puzzle is usually said to arise due to fundamental physics being time symmetric, or more precisely, time reversal invariant." }]
-        },
-        {
-          "text": "Boltzmann's insight was that there are vastly more ways for a gas to be in equilibrium than out of it, so disorderly states are overwhelmingly likely.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "There are simply many more ways to be distributed with uniform temperature and pressure than ways to be distributed with nonuniform temperature and pressure." }]
-        },
-        {
-          "text": "A broken vase is a good picture: only one arrangement of pieces makes the vase, but very many arrangements are jumbled, so things drift toward disorder.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "there is one and only one arrangement of the pieces in which they all fit together and form the vase, but there are very many arrangements in which the pieces are all jumbled up" }]
-        },
-        {
-          "text": "On this view the large-scale arrow exists because the universe began in an unusually smooth, organised state after the big bang.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "The reason why the future and the past are so different in our daily lives is because the universe started off in the big bang in a smooth and organized state." }]
-        }
-      ],
-      "intermediate": [
-        {
-          "text": "Statistics alone cannot fix the direction, because the same counting argument run backwards predicts higher entropy in the past too; one fix is to assume the early universe had very low entropy.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "A cosmological hypothesis claiming that in the very distant past entropy was much lower will work." }]
-        },
-        {
-          "text": "Philosopher David Albert named this assumption the 'Past Hypothesis': the universe began in an extremely small region of its possible states.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "Albert (2000) calls this the “Past Hypothesis” and argues that it solves both this problem of the direction of time and also the one to be discussed below." }]
-        },
-        {
-          "text": "Boltzmann, Einstein, Feynman and Schrödinger all saw that some such low-entropy assumption is needed.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "Boltzmann, as well as many of the twentieth century’s greatest scientists, e.g., Einstein, Richard Feynman, and Erwin Schroedinger, saw that this hypothesis is necessary" }]
-        },
-        {
-          "text": "Some weak-interaction processes do break time symmetry, but they do not seem to be what drives thermodynamic irreversibility.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "weak interactions between quarks and leptons can violate time symmetry yet these violations don’t appear to be responsible for thermodynamic behavior" }]
-        }
-      ],
-      "evidence": [
-        {
-          "status": "established",
-          "text": "The tendency of isolated macroscopic systems to approach equilibrium is one of the best-confirmed generalisations in physics.",
-          "caveat": "",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "This generalization covers an amazing amount of macroscopic physics and is rightly celebrated as one of the great laws of physics." }]
-        },
-        {
-          "status": "supported-unresolved",
-          "text": "Whether the Past Hypothesis itself needs explaining, and how to state it in general relativity, is still debated.",
-          "caveat": "Penrose estimated such a starting state is astronomically improbable; some reply it should be treated as a law.",
-          "cite": [
-            { "src": "sep-thermodynamic-asymmetry-time", "quote": "In physics it is often claimed that explaining the Past Hypothesis is a central problem. But why?" },
-            { "src": "sep-thermodynamic-asymmetry-time", "quote": "The main problem Earman sees is that we cannot state the Past Hypothesis in the language of general relativity." }
-          ]
-        }
-      ],
-      "equations": [
-        {
-          "expr": "S_B = k log |Γ_M|",
-          "name": "Boltzmann entropy",
-          "variables": [
-            { "symbol": "S_B", "meaning": "Boltzmann entropy of a macrostate", "unit": "J/K" },
-            { "symbol": "k", "meaning": "Boltzmann's constant", "unit": "J/K" },
-            { "symbol": "|Γ_M|", "meaning": "volume of phase space (number of microstates) compatible with macrostate M", "unit": "dimensionless (counted)" }
-          ],
-          "validity": "Statistical mechanics, up to an additive constant.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "We now introduce Boltzmann’s famous formula (up to an additive constant) for what we might call the “Boltzmann entropy”" }]
-        }
-      ],
-      "misconceptions": [
-        {
-          "claim": "The laws of physics themselves forbid a broken vase from reassembling.",
-          "correction": "The underlying dynamics allow it; reversal is just overwhelmingly improbable given a low-entropy past, which is why Loschmidt's reversibility objection to Boltzmann was correct in principle.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "Loschmidt focused on the time reversal invariance of the classical dynamics" }]
-        }
-      ],
-      "history": [
-        {
-          "text": "The problem grew out of 19th-century debates between Ludwig Boltzmann and critics such as Loschmidt and Zermelo.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "Historically the problem arose in a wonderful series of debates and arguments between the great physicist Ludwig Boltzmann and some of his contemporaries, notably, Johann Loschmidt, Ernst Zermelo and Edward Culverwell." }]
-        }
-      ],
-      "openQuestions": [
-        {
-          "text": "Does the thermodynamic arrow also explain other arrows, such as why we remember the past but not the future?",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "Does it account, for instance, for the fact that we know more about the past than the future?" }]
-        }
-      ],
-      "prerequisites": ["second-law-of-thermodynamics"],
-      "related": ["time-reversal-symmetry", "cosmic-time-and-age-of-universe"],
-      "terms": ["entropy", "past-hypothesis", "time-reversal-invariance"],
-      "keywords": ["arrow of time", "entropy", "second law", "Boltzmann", "past hypothesis", "irreversibility", "direction of time"]
-    },
-    {
-      "slug": "time-reversal-symmetry",
-      "title": "Time-reversal symmetry and its violation",
-      "aliases": ["T symmetry", "T violation", "CP violation", "CPT symmetry", "CPLEAR"],
-      "discipline": "physics",
-      "taxonomy": ["physics", "time-physics", "arrow-of-time"],
-      "summary": {
-        "text": "Most fundamental laws look the same run backwards, but neutral kaons break this T symmetry slightly, as CERN's CPLEAR measured directly in 1998.",
-        "cite": [
-          { "src": "cern-1998-cplear-times-arrow", "quote": "physicists at the CPLEAR1 experiment at CERN2 have measured directly for the first time that, for the particles called kaons, time is different when it moves forwards or backwards" }
-        ]
-      },
-      "status": "established",
-      "foundational": [
-        {
-          "text": "A law is time-reversal symmetric if a film of the process run backwards would also obey it.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "a film of elementary particle behaviour run backwards is indistinguishable from the same film run forwards" }]
-        },
-        {
-          "text": "The classical laws of Galileo, Newton and Einstein do not distinguish future from past.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "the classical laws of physics discovered by Galileo, Newton and Einstein are time-symmetric, and do not distinguish between the future and the past" }]
-        },
-        {
-          "text": "Time-reversal symmetry holds for electromagnetic, gravitational and strong-force processes.",
-          "cite": [{ "src": "nobel-1980-physics-press-release", "quote": "Such symmetry by time reversal is in fact valid for all processes governed by electromagnetic forces." }, { "src": "nobel-1980-physics-press-release", "quote": "The symmetry is also valid for processes controlled by gravitational and strong forces." }]
-        },
-        {
-          "text": "T symmetry is part of a larger combined symmetry, CPT: swap matter for antimatter, mirror-reflect, and reverse time, and experiments should come out the same.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "Swap antimatter for matter, view the universe in a mirror, and reverse the direction of time, and all experiments should come out the same way they do in the real world." }]
-        },
-        {
-          "text": "In 1964 the combined CP symmetry was found to be broken, so if CPT holds then T must be broken too, by a compensating amount.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "According to the CPT symmetry package, this means that time symmetry (T) should also be violated, in a way that compensates for the CP asymmetry." }]
-        }
-      ],
-      "intermediate": [
-        {
-          "text": "James Cronin and Val Fitch received the 1980 Nobel Prize in Physics for discovering symmetry violations in the decays of neutral K-mesons.",
-          "cite": [{ "src": "nobel-1980-physics-press-release", "quote": "for the discovery of violations of fundamental symmetry principles in the decay of neutral K-mesons" }]
-        },
-        {
-          "text": "CPLEAR made kaons and antikaons by colliding antiprotons with hydrogen, then used the charge of the electron in each decay to tell which kind had decayed.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "the CPLEAR collaboration at CERN collided antiprotons and hydrogen atoms to make kaons and their antimatter counterparts, antikaons" }]
-        },
-        {
-          "text": "It found that antikaons turn into kaons at a higher rate than kaons turn into antikaons, the time-reversed process.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "the rate for antikaons transforming into kaons is higher than that for kaons becoming antikaons, the time-reversed process" }]
-        },
-        {
-          "text": "The KTeV experiment at Fermilab reported a confirmation using a different technique in October 1998.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "the violation of time-reversal has subsequently been confirmed by the KTeV experiment at the Fermi National Accelerator Laboratory in the United States" }]
-        }
-      ],
-      "evidence": [
-        {
-          "status": "established",
-          "text": "T violation in neutral kaons was observed directly by CPLEAR at the level expected to compensate the CP violation seen in 1964.",
-          "caveat": "Kaon T violation is tiny and does not appear to be the source of the everyday thermodynamic arrow of time.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "CPLEAR’s achievement is to measure a small time asymmetry at just the level that compensates for the CP asymmetry observed over three decades ago." }]
-        },
-        {
-          "status": "supported-unresolved",
-          "text": "CP and T violation may help explain why the universe contains more matter than antimatter, which remains an active research topic.",
-          "caveat": "Stated as a possibility, not an established explanation.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "The violation of the T and CP symmetries may be responsible for the dominance of matter over antimatter in the universe today." }]
-        }
-      ],
-      "equations": [],
-      "misconceptions": [
-        {
-          "claim": "Kaon T violation is why eggs break and coffee cools.",
-          "correction": "Weak-interaction T violation does not appear to be responsible for thermodynamic irreversibility; that is usually traced to a low-entropy early universe.",
-          "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "weak interactions between quarks and leptons can violate time symmetry yet these violations don’t appear to be responsible for thermodynamic behavior" }]
-        }
-      ],
-      "history": [
-        {
-          "text": "CERN announced the CPLEAR result on 6 November 1998, describing it as the first observation of a microscopic arrow of time.",
-          "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "This experiment has observed a microscopic arrow of time, for the first time in the history of physics." }]
-        }
-      ],
-      "openQuestions": [],
-      "prerequisites": [],
-      "related": ["arrow-of-time", "second-law-of-thermodynamics"],
-      "terms": ["time-reversal-invariance", "cpt-symmetry", "kaon"],
-      "keywords": ["T symmetry", "time reversal", "CP violation", "CPT", "kaon", "CPLEAR", "KTeV", "Cronin", "Fitch"]
-    },
-    {
-      "slug": "cosmic-time-and-age-of-universe",
-      "title": "Cosmic time and the age of the universe",
-      "aliases": ["cosmic time", "age of the universe", "13.8 billion years"],
-      "discipline": "astronomy",
-      "taxonomy": ["astronomy", "cosmology", "expanding-universe"],
-      "summary": {
-        "text": "In standard cosmology, cosmic time is the time kept by observers moving with the cosmic matter; Planck data give the universe an age of about 13.8 billion years.",
-        "cite": [
-          { "src": "esa-2013-planck-almost-perfect-universe", "quote": "The data imply that the age of the Universe is 13.82 billion years." }
-        ]
-      },
-      "status": "established",
-      "foundational": [
-        {
-          "text": "The standard models of an expanding universe slice spacetime into a stack of 3D spaces, each labelled by a value of cosmic time.",
-          "cite": [{ "src": "sep-philosophy-of-cosmology", "quote": "labeled by values of the cosmic time \\(t\\)" }]
-        },
-        {
-          "text": "Cosmic time is the proper time measured by 'fundamental observers' who are at rest with respect to the matter around them.",
-          "cite": [{ "src": "sep-philosophy-of-cosmology", "quote": "and the cosmic time corresponds to the proper time measured by the fundamental observers" }]
-        },
-        {
-          "text": "The age of the universe is then the total proper time elapsed along such an observer's worldline since the big bang.",
-          "cite": [{ "src": "sep-philosophy-of-cosmology", "quote": "the cosmic time \\(t\\) can be measured by the total proper time elapsed along the worldline of a fundamental observer" }]
-        },
-        {
-          "text": "Using its map of the cosmic microwave background, ESA's Planck mission found in 2013 that the universe is 13.82 billion years old.",
-          "cite": [{ "src": "esa-2013-planck-almost-perfect-universe", "quote": "The data imply that the age of the Universe is 13.82 billion years." }]
-        },
-        {
-          "text": "NASA describes the universe's earliest phase, a brief burst of cosmic inflation, as happening around 13.8 billion years ago.",
-          "cite": [{ "src": "nasa-science-universe-overview", "quote": "Around 13.8 billion years ago, the universe expanded faster than the speed of light for a fraction of a second, a period called cosmic inflation." }]
-        }
-      ],
-      "intermediate": [
-        {
-          "text": "The same Planck data gave a Hubble constant of 67.15 km/s per megaparsec, noticeably lower than the then-standard value.",
-          "cite": [{ "src": "esa-2013-planck-almost-perfect-universe", "quote": "At 67.15 kilometres per second per megaparsec, this is significantly less than the current standard value in astronomy." }]
-        },
-        {
-          "text": "The map of temperature ripples in the microwave background shows fluctuations about 13.8 billion years old that seeded today's galaxies.",
-          "cite": [{ "src": "nasa-science-universe-overview", "quote": "The image reveals 13.8-billion-year-old temperature fluctuations (shown as different colors) – seeds that grew into the galaxies we see today." }]
-        },
-        {
-          "text": "In a general universe without such perfect symmetry there is no uniquely defined cosmic time, but the maximum length of worldlines still reflects a finite age.",
-          "cite": [{ "src": "sep-philosophy-of-cosmology", "quote": "There is not a uniquely defined “cosmic time”, in general, but the maximum length of these curves reflects the finite age of the universe." }]
-        }
-      ],
-      "evidence": [
-        {
-          "status": "supported-unresolved",
-          "text": "Extrapolating backward, quantities like density diverge as cosmic time approaches zero, so 't = 0' marks where the theory breaks down rather than a well-defined first moment.",
-          "caveat": "What happened before or at the very start (including what powered inflation) is not known.",
-          "cite": [
-            { "src": "sep-philosophy-of-cosmology", "quote": "Although there is no “first moment” of time, because the very concept of time breaks down as" },
-            { "src": "nasa-science-universe-overview", "quote": "Scientists aren’t sure what came before inflation or what powered it." }
-          ]
-        }
-      ],
-      "equations": [],
-      "misconceptions": [
-        {
-          "claim": "Because simultaneity is relative, 'the age of the universe' has no meaning.",
-          "correction": "In the standard cosmological models there is a natural clock, the proper time of observers moving with the cosmic matter, and the age is measured along their worldlines.",
-          "cite": [{ "src": "sep-philosophy-of-cosmology", "quote": "the age of the universe is the maximum length of these worldlines" }]
-        }
-      ],
-      "history": [],
-      "openQuestions": [],
-      "prerequisites": ["spacetime-and-worldlines", "expanding-universe-hubble-law"],
-      "related": ["arrow-of-time", "relativity-of-simultaneity"],
-      "terms": ["cosmic-time", "fundamental-observer"],
-      "keywords": ["cosmic time", "age of the universe", "13.8 billion years", "Planck", "FLRW", "fundamental observers", "big bang"]
-    },
-    {
-      "slug": "time-near-black-holes",
-      "title": "Time near black holes",
-      "aliases": ["frozen star illusion", "time at the event horizon", "infinite redshift"],
-      "discipline": "astronomy",
-      "taxonomy": ["astronomy", "stars", "compact-objects"],
-      "summary": {
-        "text": "Seen from far away, a clock falling into a black hole slows, reddens and seems to freeze at the horizon; the falling clock itself just carries on through.",
-        "cite": [
-          { "src": "jila-hamilton-orbiting-black-hole", "quote": "From the probe’s own point of view it neither freezes nor redshifts, but careers on through the horizon toward the singularity of the black hole." }
-        ]
-      },
-      "status": "established",
-      "foundational": [
-        {
-          "text": "A clock held stationary just outside the event horizon runs slow compared with a distant clock, and the near observer sees the distant clock running fast.",
-          "cite": [{ "src": "vt-simonetti-black-hole-faq", "quote": "then B will see A's clock to be ticking slow, and A will see B's clock to be ticking fast" }]
-        },
-        {
-          "text": "As a probe falls in, a distant observer would see its clock slow down toward a halt and its light become ever more redshifted.",
-          "cite": [{ "src": "jila-hamilton-orbiting-black-hole", "quote": "If we could see a clock on the probe, the clock would appear to us to slow to a halt." }]
-        },
-        {
-          "text": "This happens because light from near the horizon takes longer and longer to climb out, and light from exactly at the horizon would formally take forever.",
-          "cite": [{ "src": "vt-simonetti-black-hole-faq", "quote": "any photon emitted by A's clock takes (formally) an infinite time to get out to B" }]
-        },
-        {
-          "text": "The freezing is an appearance for the outside observer: the falling object really does cross the horizon.",
-          "cite": [{ "src": "vt-simonetti-black-hole-faq", "quote": "However, A has crossed the event horizon! It is only an illusion (literally an \"optical\" illusion) that makes B think A never crosses the horizon." }]
-        },
-        {
-          "text": "A traveller's own wristwatch keeps showing their proper time, the time they actually experience.",
-          "cite": [{ "src": "jila-hamilton-schwarzschild-black-hole", "quote": "The clock records your “proper” time, the time that you actually experience in your brain, and that your wristwatch shows." }]
-        }
-      ],
-      "intermediate": [
-        {
-          "text": "Anything falling through the horizon would look dim and redshifted to an observer outside.",
-          "cite": [{ "src": "jila-hamilton-schwarzschild-black-hole", "quote": "anything falling through the horizon would appear to an observer outside the horizon to be dim and redshifted" }]
-        }
-      ],
-      "evidence": [],
-      "equations": [],
-      "misconceptions": [
-        {
-          "claim": "If you fall into a black hole you will watch the entire future of the universe flash by.",
-          "correction": "A falling observer catches only a finite amount of light from outside before crossing the horizon, so simply falling in does not show the whole future.",
-          "cite": [{ "src": "vt-simonetti-black-hole-faq", "quote": "Bottom line: simply falling into a black hole won't give you a view of the entire future of the universe." }]
-        }
-      ],
-      "history": [],
-      "openQuestions": [],
-      "prerequisites": ["gravitational-time-dilation"],
-      "related": ["light-cones-and-causality", "spacetime-and-worldlines"],
-      "terms": ["event-horizon"],
-      "keywords": ["black hole", "event horizon", "redshift", "frozen star", "time dilation", "proper time", "infalling observer"]
-    },
-    {
-      "slug": "closed-timelike-curves",
-      "title": "Closed timelike curves and time-travel paradoxes",
-      "aliases": ["CTC", "time travel in general relativity", "grandfather paradox", "chronology protection"],
-      "discipline": "philosophy",
-      "taxonomy": ["philosophy", "metaphysics-time", "time-travel-paradoxes"],
-      "summary": {
-        "text": "Some solutions of general relativity contain loops in time (closed timelike curves); whether they could exist in our universe is unknown.",
-        "cite": [
-          { "src": "sep-time-travel-modern-physics", "quote": "These geometries satisfy the relevant physical laws, the equations of general relativity, and in that sense time travel is physically possible." }
-        ]
-      },
-      "status": "theoretical",
-      "foundational": [
-        {
-          "text": "A closed timelike curve is a path through spacetime that loops back to its own starting point, so an observer could return to their earlier state without ever going faster than light.",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "closed timelike curves (CTCs), which describe the possible trajectory of an observer who returns exactly back to their earlier state—without any funny business, such as going faster than the speed of light" }]
-        },
-        {
-          "text": "In general relativity the geometry of spacetime depends on how matter is arranged, which leaves room for such unusual structures.",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "in general relativity the mathematical properties of time (or better, of spacetime)—its topology and geometry—depend upon how matter is arranged rather than being fixed once and for all" }]
-        },
-        {
-          "text": "Proposed examples include a universe with time rolled up into a circle, wormholes linking different regions, and the tilting of light cones by rotating matter in Gödel's 1949 universe.",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "CTCs can even arise when the spacetime is topologically \\(\\mathbb{R}^4\\), due to the “tilting” of light cones produced by rotating matter (as in Gödel 1949’s spacetime)." }]
-        },
-        {
-          "text": "The most famous worry is the grandfather paradox: travel back and kill your grandfather, and you would never exist.",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "The most famous paradox is the grandfather paradox: you travel back in time and kill your grandfather, thereby preventing your own existence." }]
-        },
-        {
-          "text": "Such exotic spacetimes are unlike anything astronomers have observed.",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "exotic structures unlike anything astrophysicists have observed" }]
-        }
-      ],
-      "intermediate": [
-        {
-          "text": "Hermann Weyl described the possibility in print as early as 1918, noting that a worldline could return near a point it had already passed.",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "This flexibility leads to a possibility first described in print by Hermann Weyl" }]
-        },
-        {
-          "text": "Analyses of simple models suggest that consistency need not fail; instead conditions on a time slice may be over- or under-constrained.",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "Nonetheless, neither directly rules out the possibility of time travel." }]
-        },
-        {
-          "text": "Even where CTCs exist, getting along one may be impractical; in Gödel's universe they are not free-fall paths, so following them needs acceleration.",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "Yet these CTCs are not geodesics, so traversing them requires acceleration." }]
-        }
-      ],
-      "evidence": [
-        {
-          "status": "speculative",
-          "text": "There is no strong positive reason to think CTCs exist in the actual universe; many known examples rely on idealised symmetry and may vanish when it is relaxed.",
-          "caveat": "Observations constrain global spacetime structure only weakly, so CTCs cannot be ruled out observationally either.",
-          "cite": [
-            { "src": "sep-time-travel-modern-physics", "quote": "Yet the case in favor of taking cosmological models with CTCs seriously is also not particularly strong." },
-            { "src": "sep-time-travel-modern-physics", "quote": "suggesting that the CTCs may be an artifact of an idealized model" }
-          ]
-        },
-        {
-          "status": "theoretical",
-          "text": "Whether physics forbids building a time machine ('chronology protection') is unsettled, with only partial results so far.",
-          "caveat": "",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "But as of yet there are several partial results that do not fully settle the question." }]
-        }
-      ],
-      "equations": [],
-      "misconceptions": [
-        {
-          "claim": "Science-fiction time-travel stories show what relativity allows.",
-          "correction": "Most popular time-travel stories are logically incoherent; the physics literature studies only self-consistent histories.",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "most of the stories employing time travel in popular culture are logically incoherent" }]
-        }
-      ],
-      "history": [],
-      "openQuestions": [
-        {
-          "text": "Could ordinary matter in a well-behaved early region ever be arranged to create CTCs later, that is, could a time machine be built?",
-          "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "whether it is possible to create CTCs by manipulating matter in the initial, well-behaved region—that is, whether it is possible to build a time machine" }]
-        }
-      ],
-      "prerequisites": ["light-cones-and-causality", "spacetime-and-worldlines"],
-      "related": ["relativity-of-simultaneity", "time-near-black-holes"],
-      "terms": ["closed-timelike-curve", "grandfather-paradox"],
-      "keywords": ["time travel", "closed timelike curve", "CTC", "Gödel", "wormhole", "grandfather paradox", "chronology protection"]
+     "text": "The time a clock measures in its own rest frame is its proper time, and it is always the shortest duration for that clock compared with frames in which it moves.",
+     "cite": [
+      {
+       "src": "hyperphysics-time-dilation",
+       "quote": "The time will always be shortest as measured in its rest frame. The time measured in the frame in which the clock is at rest is called the \"proper time\"."
+      }
+     ]
     }
-  ],
-  "terms": [
+   ],
+   "evidence": [
     {
-      "slug": "spacetime-event", "term": "Event (in relativity)", "discipline": "physics", "concept": "spacetime-and-worldlines",
-      "definition": "Something that happens at a single place at a single instant, such as a camera flash; it is labelled by three space coordinates and one time.",
-      "cite": [{ "src": "nrao-essential-radio-astronomy-special-relativity", "quote": "An event is an observable confined to one point in space and time, such as a camera flash firing." }]
-    },
-    {
-      "slug": "minkowski-spacetime", "term": "Minkowski spacetime", "discipline": "physics", "concept": "spacetime-and-worldlines",
-      "definition": "The flat four-dimensional spacetime of special relativity, named after Hermann Minkowski, who reformulated Einstein's theory geometrically.",
-      "cite": [{ "src": "etsu-gardner-spacetime-interval", "quote": "Minkowski is honored today by the fact that his spacetime is often called Minkowski spacetime or the Minkowski vector space." }]
-    },
-    {
-      "slug": "worldline", "term": "Worldline", "discipline": "physics", "concept": "spacetime-and-worldlines",
-      "definition": "The line through spacetime that records every place and time an object occupies: its whole history drawn as a curve.",
-      "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "indicated by the line in the spacetime representing the history of spacetime locations of a particular object or person. Such a line is often called a world line." }]
-    },
-    {
-      "slug": "proper-time", "term": "Proper time", "discipline": "physics", "concept": "spacetime-and-worldlines",
-      "definition": "The time shown by an ideal clock carried along a worldline. It depends on the path taken but is the same for all observers.",
-      "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "Timelike world lines can be parameterized by a quantity, proper time, which is measured by ideal clocks following such world lines." }]
-    },
-    {
-      "slug": "spacetime-interval", "term": "Spacetime interval", "discipline": "physics", "concept": "spacetime-and-worldlines",
-      "definition": "A combination of the distance and time between two events that every inertial observer agrees on; it plays the role distance plays in ordinary geometry.",
-      "cite": [{ "src": "etsu-gardner-spacetime-interval", "quote": "The interval is to spacetime geometry what the distance is to Euclidean geometry." }]
-    },
-    {
-      "slug": "lorentz-transformation", "term": "Lorentz transformation", "discipline": "physics", "concept": "spacetime-and-worldlines",
-      "definition": "The rule converting an event's space and time coordinates between two inertial frames in special relativity; it becomes the Galilean rule at low speeds.",
-      "cite": [{ "src": "nrao-essential-radio-astronomy-special-relativity", "quote": "The Lorentz transform is the only coordinate transform consistent with both relativity and the existence of some still-unspecified invariant speed" }]
-    },
-    {
-      "slug": "light-cone", "term": "Light cone", "discipline": "physics", "concept": "light-cones-and-causality",
-      "definition": "The double cone in spacetime traced by light signals leaving or arriving at an event; it bounds the events that event can affect or be affected by.",
-      "cite": [{ "src": "einstein-online-sr-tour-spacetime", "quote": "They delineate a region of spacetime which is called the light cone of the event A" }]
-    },
-    {
-      "slug": "timelike-separation", "term": "Timelike separation", "discipline": "physics", "concept": "light-cones-and-causality",
-      "definition": "Two events are timelike separated when one lies inside the other's light cone, so a slower-than-light object can travel between them and all observers agree on their order.",
-      "cite": [{ "src": "coloradocollege-dicenzo-intervals", "quote": "Also, in every reference frame, the order in which the two events occur is the same." }]
-    },
-    {
-      "slug": "spacelike-separation", "term": "Spacelike separation", "discipline": "physics", "concept": "light-cones-and-causality",
-      "definition": "Two events are spacelike separated when they lie outside each other's light cones; nothing can travel between them, so neither can cause the other.",
-      "cite": [{ "src": "coloradocollege-dicenzo-intervals", "quote": "Also, there is no reference frame in which the events occur in the same place. Neither event could have caused the other event." }]
-    },
-    {
-      "slug": "lightlike-separation", "term": "Lightlike (null) separation", "discipline": "physics", "concept": "light-cones-and-causality",
-      "definition": "Two events are lightlike separated when the interval between them is zero, so a single light pulse could be present at both.",
-      "cite": [{ "src": "etsu-gardner-spacetime-interval", "quote": "A single photon can be present at two events which are separated by a lightlike interval." }]
-    },
-    {
-      "slug": "plane-of-simultaneity", "term": "Plane of simultaneity", "discipline": "physics", "concept": "relativity-of-simultaneity",
-      "definition": "The set of events an observer counts as happening 'at the same time'; observers in relative motion use different planes.",
-      "cite": [{ "src": "sep-being-becoming-modern-physics-savitt", "quote": "there is an infinity of planes of simultaneity passing through any given spacetime point and that no physical test can distinguish one from amongst the lot" }]
-    },
-    {
-      "slug": "standard-synchrony", "term": "Standard (Einstein) synchrony", "discipline": "physics", "concept": "relativity-of-simultaneity",
-      "definition": "Einstein's rule for synchronising distant clocks with a light signal sent out and reflected back, taking the reflection time as halfway between departure and return.",
-      "cite": [{ "src": "sep-conventionality-simultaneity-janis", "quote": "Then standard synchrony is defined by saying that E is simultaneous with the event at A that occurred at time (t1 + t2)/2." }]
-    },
-    {
-      "slug": "gravitational-redshift", "term": "Gravitational redshift", "discipline": "physics", "concept": "gravitational-time-dilation",
-      "definition": "The lowering of light's frequency as it climbs out of a gravitational field, the light-signal side of gravitational time dilation.",
-      "cite": [{ "src": "hyperphysics-gravitational-redshift-time-dilation", "quote": "then the photon energy observed at a distance from the mass will be observed to be lower, or \"red shifted\"" }]
-    },
-    {
-      "slug": "past-hypothesis", "term": "Past Hypothesis", "discipline": "physics", "concept": "arrow-of-time",
-      "definition": "The assumption, named by David Albert, that the universe began in a state of very low entropy; it is used to explain why entropy increases toward the future.",
-      "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "Albert (2000) calls this the “Past Hypothesis” and argues that it solves both this problem of the direction of time and also the one to be discussed below." }]
-    },
-    {
-      "slug": "time-reversal-invariance", "term": "Time-reversal invariance (T symmetry)", "discipline": "physics", "concept": "time-reversal-symmetry",
-      "definition": "A theory has this property if its laws work equally well with the direction of time reversed, so that a reversed film of a process would also be allowed.",
-      "cite": [{ "src": "sep-thermodynamic-asymmetry-time", "quote": "A theory is time reversal invariant, loosely speaking, if its laws don’t care about the direction of time." }]
-    },
-    {
-      "slug": "cpt-symmetry", "term": "CPT symmetry", "discipline": "physics", "concept": "time-reversal-symmetry",
-      "definition": "The combined symmetry of swapping matter with antimatter (C), mirror reflection (P) and time reversal (T), central to modern particle physics.",
-      "cite": [{ "src": "cern-1998-cplear-times-arrow", "quote": "Physicists know that time symmetry (T) has to be part of a larger, more powerful package known as CPT symmetry (for charge, parity, and time reversal), which sits at the heart of modern physics." }]
-    },
-    {
-      "slug": "cosmic-time", "term": "Cosmic time", "discipline": "astronomy", "concept": "cosmic-time-and-age-of-universe",
-      "definition": "In standard expanding-universe models, the time coordinate equal to the proper time kept by observers at rest relative to the cosmic matter.",
-      "cite": [{ "src": "sep-philosophy-of-cosmology", "quote": "and the cosmic time corresponds to the proper time measured by the fundamental observers" }]
-    },
-    {
-      "slug": "closed-timelike-curve", "term": "Closed timelike curve (CTC)", "discipline": "philosophy", "concept": "closed-timelike-curves",
-      "definition": "A path in spacetime, never exceeding light speed, that loops back to its own past; allowed in some solutions of general relativity but not observed.",
-      "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "In general relativity a curve that is everywhere timelike locally can nonetheless loop back on itself, forming a CTC." }]
-    },
-    {
-      "slug": "grandfather-paradox", "term": "Grandfather paradox", "discipline": "philosophy", "concept": "closed-timelike-curves",
-      "definition": "The puzzle that a time traveller could kill their own grandfather and so prevent their own existence, suggesting backward time travel is inconsistent.",
-      "cite": [{ "src": "sep-time-travel-modern-physics", "quote": "The most famous paradox is the grandfather paradox: you travel back in time and kill your grandfather, thereby preventing your own existence." }]
+     "status": "established",
+     "text": "Particle-accelerator experiments find that fast-moving unstable particles live longer than ones at rest, in excellent agreement with special relativity's clock predictions.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "einstein-online-sr-tour-relativity-space-time",
+       "quote": "Experiments of this kind are in excellent agreement with the predictions of special relativity"
+      }
+     ]
     }
-  ],
-  "records": [],
-  "gaps": [
-    "spacetime-and-worldlines / gravitational-time-dilation equations: the gravitational time dilation formula, the γ formula and time-dilation formula on HyperPhysics and ETSU pages are images and so no gravitational time-dilation equation is given; the Lorentz transformation equation is cited verbatim from NRAO eq. C.14-C.15.",
-    "gravitational-time-dilation: primary Pound-Rebka sources (APS Physics 'The Weight of Light' returned 403; Harvard physics history is a PDF) unread; Pound-Rebka cited only via HyperPhysics. Hafele & Keating Science 1972 paper not open-access; cited via the quotation on HyperPhysics.",
-    "Einstein Online spotlights (twins, how-time-is-made, the definition of 'now', relativity and satellite navigation, test bed for GR) returned HTTP 500; explandict glossary URLs redirected to the home page, so not used.",
-    "time-reversal-symmetry: CERN Document Server record of the CPLEAR paper is behind a bot wall (Anubis) and the CPLEAR PLB paper is a PDF; the measured asymmetry value and its caveats (ΔS=ΔQ, CPT assumptions) are not cited.",
-    "time-near-black-holes: no source fetched with an explicit formula for gravitational redshift at the horizon; the 'infinite redshift' is expressed only as the infinite light-travel time in the Virginia Tech FAQ.",
-    "cosmic-time-and-age-of-universe: Planck 2018 final-release age (13.787 ± 0.020 Gyr) not fetched; the 2013 ESA value 13.82 Gyr and NASA's rounded 13.8 Gyr are used. SEP cosmology entry (2017) quotes 13.7 Gyr, not used for the number.",
-    "entropy glossary term already exists in the app (glossary 'entropy'); referenced in concept terms but not redefined."
-  ]
+   ],
+   "equations": [
+    {
+     "expr": "x′ = γ(x − vt),  y′ = y,  z′ = z,  t′ = γ(t − βx/c)",
+     "name": "Lorentz transformation (boost along x)",
+     "variables": [
+      {
+       "symbol": "x, y, z, t",
+       "meaning": "event coordinates in frame S",
+       "unit": "m, s"
+      },
+      {
+       "symbol": "x′, y′, z′, t′",
+       "meaning": "event coordinates in frame S′ moving at speed v along x",
+       "unit": "m, s"
+      },
+      {
+       "symbol": "v",
+       "meaning": "relative velocity of the frames",
+       "unit": "m/s"
+      },
+      {
+       "symbol": "β",
+       "meaning": "v/c",
+       "unit": "dimensionless"
+      },
+      {
+       "symbol": "γ",
+       "meaning": "Lorentz factor (1 − β²)^(−1/2)",
+       "unit": "dimensionless"
+      },
+      {
+       "symbol": "c",
+       "meaning": "speed of light",
+       "unit": "m/s"
+      }
+     ],
+     "validity": "Inertial frames in special relativity, axes aligned, clocks synchronised at t = t′ = 0 when origins coincide.",
+     "cite": [
+      {
+       "src": "nrao-essential-radio-astronomy-special-relativity",
+       "quote": "In summary, the Lorentz coordinate transform of special relativity is x=γ(x′+vt′),y=y′,z=z′,t=γ(t′+βx′/c), (C.14) x′=γ(x-vt),y′=y,z′=z,t′=γ(t-βx/c)."
+      }
+     ]
+    },
+    {
+     "expr": "s² = Δx² − c²Δt²",
+     "name": "Spacetime interval (one sign convention; Δx is spatial distance)",
+     "variables": [
+      {
+       "symbol": "s²",
+       "meaning": "squared interval between two events",
+       "unit": "m²"
+      },
+      {
+       "symbol": "Δx",
+       "meaning": "distance between the events",
+       "unit": "m"
+      },
+      {
+       "symbol": "Δt",
+       "meaning": "time between the events",
+       "unit": "s"
+      },
+      {
+       "symbol": "c",
+       "meaning": "speed of light",
+       "unit": "m/s"
+      }
+     ],
+     "validity": "Special relativity (flat spacetime). Positive = spacelike, negative = timelike, zero = lightlike in this convention; many texts use the opposite overall sign.",
+     "cite": [
+      {
+       "src": "coloradocollege-dicenzo-intervals",
+       "quote": "Square the distance between the events, then subtract from that the square of the time between them, multiplied by the square of the speed of light."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Relativity says everything is relative.",
+     "correction": "Times and distances depend on the observer, but the spacetime interval is the same for everyone, so the theory is really built around an invariant.",
+     "cite": [
+      {
+       "src": "etsu-gardner-spacetime-interval",
+       "quote": "Though the familiar quantities of time and distance are relative, the interval is an absolute quantity (or better yet, an invariant quantity)."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Einstein's 1905 special theory of relativity was recast as a geometric theory of spacetime by Hermann Minkowski in 1908.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "The Special Theory of Relativity (Einstein, 1905) was presented as a geometric theory of spacetime in Minkowski"
+      }
+     ]
+    },
+    {
+     "text": "Minkowski, who had taught Einstein mathematics in Zurich, presented his four-dimensional spacetime in an address at Cologne in September 1908.",
+     "cite": [
+      {
+       "src": "etsu-gardner-spacetime-interval",
+       "quote": "Minkowski, in fact, was one of Albert Einstein's mathematics professors at the Zurich Politechnikum in 1900."
+      },
+      {
+       "src": "etsu-gardner-spacetime-interval",
+       "quote": "In an address to the 80th Assembly of German Natural Scientists and Physicians at Cologne in September 1908"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [
+    "special-relativity-time-dilation"
+   ],
+   "related": [
+    "relativity-of-simultaneity",
+    "light-cones-and-causality",
+    "gravitational-time-dilation",
+    "cosmic-time-and-age-of-universe"
+   ],
+   "terms": [
+    "spacetime-event",
+    "worldline",
+    "proper-time",
+    "spacetime-interval",
+    "minkowski-spacetime",
+    "lorentz-transformation"
+   ],
+   "keywords": [
+    "spacetime",
+    "Minkowski",
+    "worldline",
+    "proper time",
+    "interval",
+    "Lorentz transformation",
+    "event",
+    "four-dimensional"
+   ]
+  },
+  {
+   "slug": "relativity-of-simultaneity",
+   "title": "Relativity of simultaneity",
+   "aliases": [
+    "simultaneity is relative",
+    "no universal now"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "time-physics",
+    "spacetime-causality"
+   ],
+   "summary": {
+    "text": "Two distant events that are simultaneous for one observer can happen at different times for another observer moving relative to the first.",
+    "cite": [
+     {
+      "src": "einstein-online-sr-tour-relativity-space-time",
+      "quote": "For an observer in space station B, which is moving relative to A, this statement will not necessarily be true: In general, such an observer will come to the conclusion that one of the events happened earlier than the other."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "In Einstein's theory whether two separated events happen at the same time is not absolute but depends on the observer.",
+     "cite": [
+      {
+       "src": "einstein-online-sr-tour-relativity-space-time",
+       "quote": "For example, in Einstein’s theory, simultaneity is a relative concept."
+      }
+     ]
+    },
+    {
+     "text": "For example, a firecracker exploding and an alarm clock ringing a few miles away may be simultaneous for one space station, while a second station moving past judges one to come first.",
+     "cite": [
+      {
+       "src": "einstein-online-sr-tour-relativity-space-time",
+       "quote": "say, the explosion of a firecracker at one point in space and an alarm clock going off a few miles away"
+      }
+     ]
+    },
+    {
+     "text": "Each inertial observer picks out a different set of events as happening at the same moment, and this is what physicists mean by the relativity of simultaneity.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "picks out a distinct set of points as simultaneous with the origin. This feature of special relativity is called the relativity of simultaneity."
+      }
+     ]
+    },
+    {
+     "text": "It follows from two assumptions: every inertial observer measures the same speed of light, and all inertial frames are equally good for stating the laws of physics.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "The relativity of simultaneity is a consequence of two startling assumptions."
+      },
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "All inertial frames are completely equivalent for the formulation of the laws of"
+      }
+     ]
+    },
+    {
+     "text": "Because of this, special relativity offers infinitely many equally valid slices of 'now' through any event, and no physical test can single one out.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "there is an infinity of planes of simultaneity passing through any given spacetime point and that no physical test can distinguish one from amongst the lot"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Einstein in 1905 defined distant simultaneity with light signals sent out and reflected back, which amounts to assuming light takes equally long on the way out and the way back.",
+     "cite": [
+      {
+       "src": "sep-conventionality-simultaneity-janis",
+       "quote": "This definition is equivalent to the requirement that the one-way speeds of the ray be the same on the two segments of its round-trip journey between A and B."
+      }
+     ]
+    },
+    {
+     "text": "The effect grows with distance: for two people walking past each other at about 4 km per hour, their 'now' slices cross the far-off Andromeda galaxy roughly 5¾ days apart.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "Each is walking at a comfortable pace, say 4 km/hour. One can calculate that their planes (or spaces) of simultaneity at the instant at which they pass each other on Earth"
+      },
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "intersect the history or world line of Andromeda about 5"
+      }
+     ]
+    },
+    {
+     "text": "Measuring a moving ruler's length means marking both ends at the same time, and because those marks are not simultaneous in the ruler's own frame the ruler comes out shorter, so length contraction is tied to the relativity of simultaneity.",
+     "cite": [
+      {
+       "src": "nrao-essential-radio-astronomy-special-relativity",
+       "quote": "Suppose the ends of a ruler of unit length in the primed frame"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "philosophical",
+     "text": "Philosophers still debate whether Einstein's choice of synchrony is the only possible one in special relativity or whether other, less convenient conventions are equally legitimate.",
+     "caveat": "This is a debate about definitions; it does not change any experimental prediction.",
+     "cite": [
+      {
+       "src": "sep-conventionality-simultaneity-janis",
+       "quote": "Some later writers have argued that Einstein’s choice of a convention is, in fact, the only possible choice within the framework of special relativistic physics, while others have maintained that alternative choices, although perhaps less convenient, are indeed possible."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "The relativity of simultaneity means one observer could send a signal to change another's past.",
+     "correction": "Only events too far apart for light to connect them can switch order between observers; events one could influence keep the same order for everyone.",
+     "cite": [
+      {
+       "src": "coloradocollege-dicenzo-intervals",
+       "quote": "If two events are separated by a timelike interval, then there is a reference frame in which both events occur in the same place. Also, in every reference frame, the order in which the two events occur is the same."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Questions about whether simultaneity is absolute were raised even before relativity, for example by Poincaré in 1898.",
+     "cite": [
+      {
+       "src": "sep-conventionality-simultaneity-janis",
+       "quote": "Even prior to the advent of that theory, however, questions had been raised (see, e.g., Poincaré 1898) as to whether simultaneity was absolute"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Whether relativity leaves room for an objective, moving 'present' (as presentists claim) is an open philosophical question, because physics cannot pick out one plane of simultaneity.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "What was supposedly metaphysically distinguished is physically indistinguishable."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "spacetime-and-worldlines"
+   ],
+   "related": [
+    "special-relativity-time-dilation",
+    "light-cones-and-causality",
+    "closed-timelike-curves"
+   ],
+   "terms": [
+    "plane-of-simultaneity",
+    "standard-synchrony"
+   ],
+   "keywords": [
+    "simultaneity",
+    "now",
+    "Andromeda paradox",
+    "Einstein synchronization",
+    "conventionality",
+    "observers"
+   ]
+  },
+  {
+   "slug": "light-cones-and-causality",
+   "title": "Light cones and causality",
+   "aliases": [
+    "causal structure",
+    "timelike, spacelike and lightlike separation",
+    "light cone"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "time-physics",
+    "spacetime-causality"
+   ],
+   "summary": {
+    "text": "An event's light cone splits spacetime into its possible future, its possible past, and a region it can never affect, because nothing outruns light.",
+    "cite": [
+     {
+      "src": "einstein-online-sr-tour-spacetime",
+      "quote": "Outside the double cone, in region III, lie all the events which are causally separated from A. Those events can neither influence A nor be influenced by A."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Even though observers disagree on timing, spacetime has a causal structure that all inertial observers share, telling which events can influence which.",
+     "cite": [
+      {
+       "src": "einstein-online-sr-tour-spacetime",
+       "quote": "spacetime does retain what physicists call a causal structure, which is the same for all (inertial) observers"
+      }
+     ]
+    },
+    {
+     "text": "Whether event A could cause event B is decided by whether a light signal leaving A could reach B's location before B happens, since light speed is the upper limit for sending energy, matter or information.",
+     "cite": [
+      {
+       "src": "einstein-online-sr-tour-spacetime",
+       "quote": "because of the role of light speed as the absolute upper limit for the transmission of energy, matter and information"
+      }
+     ]
+    },
+    {
+     "text": "Light signals going out from or coming in to an event trace a double cone in spacetime called the light cone of that event.",
+     "cite": [
+      {
+       "src": "einstein-online-sr-tour-spacetime",
+       "quote": "They delineate a region of spacetime which is called the light cone of the event A"
+      }
+     ]
+    },
+    {
+     "text": "The future light cone holds every event A could influence, and the past light cone holds every event that could have influenced A.",
+     "cite": [
+      {
+       "src": "einstein-online-sr-tour-spacetime",
+       "quote": "In the upper part of the light cone, denoted as region I in the figure and called the “future light cone”, you can find all events on which event A could have an influence"
+      }
+     ]
+    },
+    {
+     "text": "Events on the cone are lightlike separated from A, events inside it are timelike separated and can be reached by slower-than-light matter, and events outside are spacelike separated.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "We say that these points are lightlike separated from"
+      },
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "Second, there are the points inside (rather than on) the future or past light cone of"
+      }
+     ]
+    },
+    {
+     "text": "No light signal or material body can travel between spacelike-separated events, because that would require going faster than light.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "then neither a light signal nor a material body can travel from"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Light cones exist at every point and are the same for all observers, because everyone measures the same speed of light.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "Light cones exist at each point of the spacetime and are invariant structures. Since the speed of light is an invariant quantity"
+      }
+     ]
+    },
+    {
+     "text": "For timelike-separated events every frame agrees on which came first, which is why causes can be placed before their effects for everyone.",
+     "cite": [
+      {
+       "src": "coloradocollege-dicenzo-intervals",
+       "quote": "Causally-related events, therefore, are separated by a timelike (or lightlike) interval."
+      }
+     ]
+    },
+    {
+     "text": "For spacelike-separated events there is always a frame in which they happen at the same time, and neither can cause the other.",
+     "cite": [
+      {
+       "src": "coloradocollege-dicenzo-intervals",
+       "quote": "If two events are separated by a spacelike interval, then there is a reference frame in which both events occur at the same time."
+      }
+     ]
+    },
+    {
+     "text": "No material particle can be pushed from below light speed up to or beyond it; light itself always moves at exactly c in a vacuum.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "No material particle can be accelerated from a speed less than \\(c\\) to a speed equal to or greater than \\(c\\)."
+      }
+     ]
+    }
+   ],
+   "evidence": [],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Any two events could in principle be causally connected, given enough cleverness.",
+     "correction": "Relativity denies this: events too far apart in space for the time between them cannot influence each other, an idea the philosopher Torretti called perhaps relativity's deepest innovation.",
+     "cite": [
+      {
+       "src": "sep-being-becoming-modern-physics-savitt",
+       "quote": "The denial of this seemingly modest statement is perhaps the deepest innovation in natural philosophy brought about by Relativity."
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [
+    "spacetime-and-worldlines"
+   ],
+   "related": [
+    "relativity-of-simultaneity",
+    "closed-timelike-curves",
+    "time-near-black-holes"
+   ],
+   "terms": [
+    "light-cone",
+    "timelike-separation",
+    "spacelike-separation",
+    "lightlike-separation"
+   ],
+   "keywords": [
+    "light cone",
+    "causality",
+    "timelike",
+    "spacelike",
+    "lightlike",
+    "faster than light",
+    "causal structure"
+   ]
+  },
+  {
+   "slug": "gravitational-time-dilation",
+   "title": "Gravitational time dilation",
+   "aliases": [
+    "gravitational redshift",
+    "clocks run slow in gravity",
+    "Pound-Rebka experiment",
+    "Hafele-Keating experiment"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "time-physics",
+    "spacetime-causality"
+   ],
+   "summary": {
+    "text": "Clocks deeper in a gravitational field run slower than clocks higher up; precision clocks measure this even across a height of about 33 cm.",
+    "cite": [
+     {
+      "src": "nist-2010-aluminum-clocks-relativity",
+      "quote": "Clocks tick a little faster if you're a foot higher, NIST experiments have shown, confirming predictions from Einstein's general theory of relativity."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "General relativity predicts that a clock in a gravitational field runs more slowly, an effect separate from the slowing caused by motion.",
+     "cite": [
+      {
+       "src": "hyperphysics-gravitational-redshift-time-dilation",
+       "quote": "A clock in a gravitational field runs more slowly according to the gravitational time dilation relationship from general relativity"
+      },
+      {
+       "src": "hyperphysics-gravitational-redshift-time-dilation",
+       "quote": "This is distinct from the time dilation from relative motion"
+      }
+     ]
+    },
+    {
+     "text": "In general relativity gravity is described as a distortion of spacetime rather than an ordinary force.",
+     "cite": [
+      {
+       "src": "einstein-online-gr-tour-geometric-gravity",
+       "quote": "In Einstein’s theory of general relativity, gravity is a distortion of spacetime."
+      }
+     ]
+    },
+    {
+     "text": "Light climbing out of a gravitational field arrives with a lower frequency, a 'red shift' closely tied to the slower running of lower clocks.",
+     "cite": [
+      {
+       "src": "hyperphysics-gravitational-redshift-time-dilation",
+       "quote": "then the photon energy observed at a distance from the mass will be observed to be lower, or \"red shifted\""
+      }
+     ]
+    },
+    {
+     "text": "In 2010 NIST compared two aluminium-ion atomic clocks and found that raising one by about a third of a metre made it run slightly faster, exactly as predicted.",
+     "cite": [
+      {
+       "src": "nist-2010-aluminum-clocks-relativity",
+       "quote": "In one set of experiments, scientists raised one of the clocks by jacking up the laser table to a height one-third of a meter (about a foot) above the second clock. Sure enough, the higher clock ran at a slightly faster rate than the lower clock, exactly as predicted."
+      }
+     ]
+    },
+    {
+     "text": "This means, in principle, that you age a tiny bit faster standing a couple of steps higher on a staircase.",
+     "cite": [
+      {
+       "src": "nist-2010-aluminum-clocks-relativity",
+       "quote": "demonstrating, for instance, that you age faster when you stand a couple of steps higher on a staircase"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "In the Harvard tower experiment of the early 1960s, Pound and Rebka used gamma rays from iron-57 over a height of 22.6 metres and measured the gravitational frequency shift to within 1% of the prediction.",
+     "cite": [
+      {
+       "src": "hyperphysics-gravitational-redshift-time-dilation",
+       "quote": "the Mossbauer effect with the 14.4 keV gamma ray from iron-57 has a high enough resolution to detect that difference"
+      },
+      {
+       "src": "hyperphysics-gravitational-redshift-time-dilation",
+       "quote": "In the early 60's physicists Pound, Rebka,and Snyder at the Jefferson Physical Laboratory at Harvard measured the shift to within 1% of the predicted shift."
+      },
+      {
+       "src": "hyperphysics-gravitational-redshift-time-dilation",
+       "quote": "In just 22.6 meters, the fractional gravitational red shift given by"
+      }
+     ]
+    },
+    {
+     "text": "In 1976 a maser clock carried on a Scout rocket to 10,000 km confirmed the gravitational time dilation relation to within 0.01%.",
+     "cite": [
+      {
+       "src": "hyperphysics-gravitational-redshift-time-dilation",
+       "quote": "In 1976 the Smithsonian Astrophysical Observatory sent aloft a Scout rocket to a height of 10,000 km."
+      },
+      {
+       "src": "hyperphysics-gravitational-redshift-time-dilation",
+       "quote": "This result confirmed the gravitational time dilation relationship to within 0.01%."
+      }
+     ]
+    },
+    {
+     "text": "In October 1971 Hafele and Keating flew four cesium clocks around the world eastward and westward on airliners, where altitude and speed effects were of comparable size.",
+     "cite": [
+      {
+       "src": "hyperphysics-hafele-keating",
+       "quote": "During October, 1971, four cesium atomic beam clocks were flown on regularly scheduled commercial jet flights around the world twice, once eastward and once westward"
+      },
+      {
+       "src": "hyperphysics-hafele-keating",
+       "quote": "In this experiment, both gravitational time dilation and kinematic time dilation are significant - and are in fact of comparable magnitude."
+      }
+     ]
+    },
+    {
+     "text": "Compared with the U.S. Naval Observatory time scale, the flown clocks lost 59 ± 10 ns going east and gained 273 ± 7 ns going west, against predictions of −40 ± 23 ns and +275 ± 21 ns.",
+     "cite": [
+      {
+       "src": "hyperphysics-hafele-keating",
+       "quote": "the flying clocks lost 59+/-10 nanoseconds during the eastward trip and gained 273+/-7 nanosecond during the westward trip"
+      },
+      {
+       "src": "hyperphysics-hafele-keating",
+       "quote": "should have lost 40+/-23 nanoseconds during the eastward trip and should have gained 275+/-21 nanoseconds during the westward trip"
+      }
+     ]
+    },
+    {
+     "text": "Very precise clock comparisons may one day be used in geodesy to measure heights and the shape of Earth's gravity field.",
+     "cite": [
+      {
+       "src": "nist-2010-aluminum-clocks-relativity",
+       "quote": "Such comparisons of super-precise clocks eventually may be useful in geodesy, the science of measuring the Earth and its gravitational field"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "The Hafele-Keating result agreed with relativity to roughly 10% and gave a direct macroscopic test of the clock ('twin') paradox.",
+     "caveat": "Commercial flights, not a controlled lab; later clock and rocket experiments are far more precise.",
+     "cite": [
+      {
+       "src": "hyperphysics-hafele-keating",
+       "quote": "Hafele and Keating are credited with an experimental measurement which confirms time dilation and matches predictions with an accuracy of about 10%."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "The height effect had been measured for decades before 2010 by comparing ground clocks with a clock on a high-flying rocket.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "nist-2010-aluminum-clocks-relativity",
+       "quote": "previously has been measured by comparing clocks on the Earth's surface and a high-flying rocket"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "An optical-clock experiment measured a frequency gradient consistent with the gravitational redshift within a single millimetre-scale sample of ultracold strontium atoms.",
+     "caveat": "Weak gravity at Earth's surface in one laboratory; not a test near a black hole or of quantum gravity.",
+     "ref": "time-gr-redshift",
+     "cite": [
+      {
+       "src": "bothwell-2022-millimetre-redshift",
+       "quote": "we measure a linear frequency gradient consistent with the gravitational redshift within a single millimetre-scale sample of ultracold strontium"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Gravitational time dilation only matters near black holes.",
+     "correction": "It is measurable on Earth across a height of about a foot with modern optical clocks.",
+     "cite": [
+      {
+       "src": "nist-2010-aluminum-clocks-relativity",
+       "quote": "have measured this effect at a more down-to-earth scale of 33 centimeters, or about 1 foot"
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [
+    "special-relativity-time-dilation",
+    "universal-gravitation"
+   ],
+   "related": [
+    "spacetime-and-worldlines",
+    "time-near-black-holes"
+   ],
+   "terms": [
+    "gravitational-redshift"
+   ],
+   "keywords": [
+    "gravitational time dilation",
+    "gravitational redshift",
+    "Pound-Rebka",
+    "Hafele-Keating",
+    "atomic clocks",
+    "general relativity",
+    "NIST",
+    "Gravity Probe A"
+   ]
+  },
+  {
+   "slug": "arrow-of-time",
+   "title": "The arrow of time",
+   "aliases": [
+    "thermodynamic arrow of time",
+    "direction of time",
+    "past hypothesis"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "time-physics",
+    "arrow-of-time"
+   ],
+   "summary": {
+    "text": "Everyday processes run one way (heat flows hot to cold, entropy rises) even though the basic laws of physics barely care about time's direction.",
+    "cite": [
+     {
+      "src": "sep-thermodynamic-asymmetry-time",
+      "quote": "Heat flows from hot to cold. The smell of coffee spreads throughout its available volume."
+     }
+    ]
+   },
+   "status": "supported-unresolved",
+   "foundational": [
+    {
+     "text": "Many familiar processes, such as heat flowing from hot to cold or a smell spreading through a room, are never seen running in reverse.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "The temporally reversed order of these processes never happen."
+      }
+     ]
+    },
+    {
+     "text": "Thermodynamics sums this up by saying that systems spontaneously move toward equilibrium but never spontaneously move away from it.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "systems spontaneously evolve to future equilibrium states but do not spontaneously evolve away from equilibrium states"
+      }
+     ]
+    },
+    {
+     "text": "The puzzle is that the fundamental laws appear to be time-reversal invariant, meaning they do not care which way time runs, so it is unclear where the one-way behaviour comes from.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "The puzzle is usually said to arise due to fundamental physics being time symmetric, or more precisely, time reversal invariant."
+      }
+     ]
+    },
+    {
+     "text": "Boltzmann's insight was that there are vastly more ways for a gas to be in equilibrium than out of it, so disorderly states are overwhelmingly likely.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "There are simply many more ways to be distributed with uniform temperature and pressure than ways to be distributed with nonuniform temperature and pressure."
+      }
+     ]
+    },
+    {
+     "text": "A broken vase is a good picture: only one arrangement of pieces makes the vase, but very many arrangements are jumbled, so things drift toward disorder.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "there is one and only one arrangement of the pieces in which they all fit together and form the vase, but there are very many arrangements in which the pieces are all jumbled up"
+      }
+     ]
+    },
+    {
+     "text": "On this view the large-scale arrow exists because the universe began in an unusually smooth, organised state after the big bang.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "The reason why the future and the past are so different in our daily lives is because the universe started off in the big bang in a smooth and organized state."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Statistics alone cannot fix the direction, because the same counting argument run backwards predicts higher entropy in the past too; one fix is to assume the early universe had very low entropy.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "A cosmological hypothesis claiming that in the very distant past entropy was much lower will work."
+      }
+     ]
+    },
+    {
+     "text": "Philosopher David Albert named this assumption the 'Past Hypothesis': the universe began in an extremely small region of its possible states.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "Albert (2000) calls this the “Past Hypothesis” and argues that it solves both this problem of the direction of time and also the one to be discussed below."
+      }
+     ]
+    },
+    {
+     "text": "Boltzmann, Einstein, Feynman and Schrödinger all saw that some such low-entropy assumption is needed.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "Boltzmann, as well as many of the twentieth century’s greatest scientists, e.g., Einstein, Richard Feynman, and Erwin Schroedinger, saw that this hypothesis is necessary"
+      }
+     ]
+    },
+    {
+     "text": "Some weak-interaction processes do break time symmetry, but they do not seem to be what drives thermodynamic irreversibility.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "weak interactions between quarks and leptons can violate time symmetry yet these violations don’t appear to be responsible for thermodynamic behavior"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "The tendency of isolated macroscopic systems to approach equilibrium is one of the best-confirmed generalisations in physics.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "This generalization covers an amazing amount of macroscopic physics and is rightly celebrated as one of the great laws of physics."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Whether the Past Hypothesis itself needs explaining, and how to state it in general relativity, is still debated.",
+     "caveat": "Penrose estimated such a starting state is astronomically improbable; some reply it should be treated as a law.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "In physics it is often claimed that explaining the Past Hypothesis is a central problem. But why?"
+      },
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "The main problem Earman sees is that we cannot state the Past Hypothesis in the language of general relativity."
+      }
+     ]
+    }
+   ],
+   "equations": [
+    {
+     "expr": "S_B = k log |Γ_M|",
+     "name": "Boltzmann entropy",
+     "variables": [
+      {
+       "symbol": "S_B",
+       "meaning": "Boltzmann entropy of a macrostate",
+       "unit": "J/K"
+      },
+      {
+       "symbol": "k",
+       "meaning": "Boltzmann's constant",
+       "unit": "J/K"
+      },
+      {
+       "symbol": "|Γ_M|",
+       "meaning": "volume of phase space (number of microstates) compatible with macrostate M",
+       "unit": "dimensionless (counted)"
+      }
+     ],
+     "validity": "Statistical mechanics, up to an additive constant.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "We now introduce Boltzmann’s famous formula (up to an additive constant) for what we might call the “Boltzmann entropy”"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "The laws of physics themselves forbid a broken vase from reassembling.",
+     "correction": "The underlying dynamics allow it; reversal is just overwhelmingly improbable given a low-entropy past, which is why Loschmidt's reversibility objection to Boltzmann was correct in principle.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "Loschmidt focused on the time reversal invariance of the classical dynamics"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "The problem grew out of 19th-century debates between Ludwig Boltzmann and critics such as Loschmidt and Zermelo.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "Historically the problem arose in a wonderful series of debates and arguments between the great physicist Ludwig Boltzmann and some of his contemporaries, notably, Johann Loschmidt, Ernst Zermelo and Edward Culverwell."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Does the thermodynamic arrow also explain other arrows, such as why we remember the past but not the future?",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "Does it account, for instance, for the fact that we know more about the past than the future?"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "second-law-of-thermodynamics"
+   ],
+   "related": [
+    "time-reversal-symmetry",
+    "cosmic-time-and-age-of-universe"
+   ],
+   "terms": [
+    "entropy",
+    "past-hypothesis",
+    "time-reversal-invariance"
+   ],
+   "keywords": [
+    "arrow of time",
+    "entropy",
+    "second law",
+    "Boltzmann",
+    "past hypothesis",
+    "irreversibility",
+    "direction of time"
+   ]
+  },
+  {
+   "slug": "time-reversal-symmetry",
+   "title": "Time-reversal symmetry and its violation",
+   "aliases": [
+    "T symmetry",
+    "T violation",
+    "CP violation",
+    "CPT symmetry",
+    "CPLEAR"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "time-physics",
+    "arrow-of-time"
+   ],
+   "summary": {
+    "text": "Most fundamental laws look the same run backwards, but neutral kaons break this T symmetry slightly, as CERN's CPLEAR measured directly in 1998.",
+    "cite": [
+     {
+      "src": "cern-1998-cplear-times-arrow",
+      "quote": "physicists at the CPLEAR1 experiment at CERN2 have measured directly for the first time that, for the particles called kaons, time is different when it moves forwards or backwards"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "A law is time-reversal symmetric if a film of the process run backwards would also obey it.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "a film of elementary particle behaviour run backwards is indistinguishable from the same film run forwards"
+      }
+     ]
+    },
+    {
+     "text": "The classical laws of Galileo, Newton and Einstein do not distinguish future from past.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "the classical laws of physics discovered by Galileo, Newton and Einstein are time-symmetric, and do not distinguish between the future and the past"
+      }
+     ]
+    },
+    {
+     "text": "Time-reversal symmetry holds for electromagnetic, gravitational and strong-force processes.",
+     "cite": [
+      {
+       "src": "nobel-1980-physics-press-release",
+       "quote": "Such symmetry by time reversal is in fact valid for all processes governed by electromagnetic forces."
+      },
+      {
+       "src": "nobel-1980-physics-press-release",
+       "quote": "The symmetry is also valid for processes controlled by gravitational and strong forces."
+      }
+     ]
+    },
+    {
+     "text": "T symmetry is part of a larger combined symmetry, CPT: swap matter for antimatter, mirror-reflect, and reverse time, and experiments should come out the same.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "Swap antimatter for matter, view the universe in a mirror, and reverse the direction of time, and all experiments should come out the same way they do in the real world."
+      }
+     ]
+    },
+    {
+     "text": "In 1964 the combined CP symmetry was found to be broken, so if CPT holds then T must be broken too, by a compensating amount.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "According to the CPT symmetry package, this means that time symmetry (T) should also be violated, in a way that compensates for the CP asymmetry."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "James Cronin and Val Fitch received the 1980 Nobel Prize in Physics for discovering symmetry violations in the decays of neutral K-mesons.",
+     "cite": [
+      {
+       "src": "nobel-1980-physics-press-release",
+       "quote": "for the discovery of violations of fundamental symmetry principles in the decay of neutral K-mesons"
+      }
+     ]
+    },
+    {
+     "text": "CPLEAR made kaons and antikaons by colliding antiprotons with hydrogen, then used the charge of the electron in each decay to tell which kind had decayed.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "the CPLEAR collaboration at CERN collided antiprotons and hydrogen atoms to make kaons and their antimatter counterparts, antikaons"
+      }
+     ]
+    },
+    {
+     "text": "It found that antikaons turn into kaons at a higher rate than kaons turn into antikaons, the time-reversed process.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "the rate for antikaons transforming into kaons is higher than that for kaons becoming antikaons, the time-reversed process"
+      }
+     ]
+    },
+    {
+     "text": "The KTeV experiment at Fermilab reported a confirmation using a different technique in October 1998.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "the violation of time-reversal has subsequently been confirmed by the KTeV experiment at the Fermi National Accelerator Laboratory in the United States"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "T violation in neutral kaons was observed directly by CPLEAR at the level expected to compensate the CP violation seen in 1964.",
+     "caveat": "Kaon T violation is tiny and does not appear to be the source of the everyday thermodynamic arrow of time.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "CPLEAR’s achievement is to measure a small time asymmetry at just the level that compensates for the CP asymmetry observed over three decades ago."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "CP and T violation may help explain why the universe contains more matter than antimatter, which remains an active research topic.",
+     "caveat": "Stated as a possibility, not an established explanation.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "The violation of the T and CP symmetries may be responsible for the dominance of matter over antimatter in the universe today."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Kaon T violation is why eggs break and coffee cools.",
+     "correction": "Weak-interaction T violation does not appear to be responsible for thermodynamic irreversibility; that is usually traced to a low-entropy early universe.",
+     "cite": [
+      {
+       "src": "sep-thermodynamic-asymmetry-time",
+       "quote": "weak interactions between quarks and leptons can violate time symmetry yet these violations don’t appear to be responsible for thermodynamic behavior"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "CERN announced the CPLEAR result on 6 November 1998, describing it as the first observation of a microscopic arrow of time.",
+     "cite": [
+      {
+       "src": "cern-1998-cplear-times-arrow",
+       "quote": "This experiment has observed a microscopic arrow of time, for the first time in the history of physics."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [],
+   "related": [
+    "arrow-of-time",
+    "second-law-of-thermodynamics"
+   ],
+   "terms": [
+    "time-reversal-invariance",
+    "cpt-symmetry",
+    "kaon"
+   ],
+   "keywords": [
+    "T symmetry",
+    "time reversal",
+    "CP violation",
+    "CPT",
+    "kaon",
+    "CPLEAR",
+    "KTeV",
+    "Cronin",
+    "Fitch"
+   ]
+  },
+  {
+   "slug": "cosmic-time-and-age-of-universe",
+   "title": "Cosmic time and the age of the universe",
+   "aliases": [
+    "cosmic time",
+    "age of the universe",
+    "13.8 billion years"
+   ],
+   "discipline": "astronomy",
+   "taxonomy": [
+    "astronomy",
+    "cosmology",
+    "expanding-universe"
+   ],
+   "summary": {
+    "text": "In standard cosmology, cosmic time is the time kept by observers moving with the cosmic matter; Planck data give the universe an age of about 13.8 billion years.",
+    "cite": [
+     {
+      "src": "esa-2013-planck-almost-perfect-universe",
+      "quote": "The data imply that the age of the Universe is 13.82 billion years."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "The standard models of an expanding universe slice spacetime into a stack of 3D spaces, each labelled by a value of cosmic time.",
+     "cite": [
+      {
+       "src": "sep-philosophy-of-cosmology",
+       "quote": "labeled by values of the cosmic time \\(t\\)"
+      }
+     ]
+    },
+    {
+     "text": "Cosmic time is the proper time measured by 'fundamental observers' who are at rest with respect to the matter around them.",
+     "cite": [
+      {
+       "src": "sep-philosophy-of-cosmology",
+       "quote": "and the cosmic time corresponds to the proper time measured by the fundamental observers"
+      }
+     ]
+    },
+    {
+     "text": "The age of the universe is then the total proper time elapsed along such an observer's worldline since the big bang.",
+     "cite": [
+      {
+       "src": "sep-philosophy-of-cosmology",
+       "quote": "the cosmic time \\(t\\) can be measured by the total proper time elapsed along the worldline of a fundamental observer"
+      }
+     ]
+    },
+    {
+     "text": "Using its map of the cosmic microwave background, ESA's Planck mission found in 2013 that the universe is 13.82 billion years old.",
+     "cite": [
+      {
+       "src": "esa-2013-planck-almost-perfect-universe",
+       "quote": "The data imply that the age of the Universe is 13.82 billion years."
+      }
+     ]
+    },
+    {
+     "text": "NASA describes the universe's earliest phase, a brief burst of cosmic inflation, as happening around 13.8 billion years ago.",
+     "cite": [
+      {
+       "src": "nasa-science-universe-overview",
+       "quote": "Around 13.8 billion years ago, the universe expanded faster than the speed of light for a fraction of a second, a period called cosmic inflation."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "The same Planck data gave a Hubble constant of 67.15 km/s per megaparsec, noticeably lower than the then-standard value.",
+     "cite": [
+      {
+       "src": "esa-2013-planck-almost-perfect-universe",
+       "quote": "At 67.15 kilometres per second per megaparsec, this is significantly less than the current standard value in astronomy."
+      }
+     ]
+    },
+    {
+     "text": "The map of temperature ripples in the microwave background shows fluctuations about 13.8 billion years old that seeded today's galaxies.",
+     "cite": [
+      {
+       "src": "nasa-science-universe-overview",
+       "quote": "The image reveals 13.8-billion-year-old temperature fluctuations (shown as different colors) – seeds that grew into the galaxies we see today."
+      }
+     ]
+    },
+    {
+     "text": "In a general universe without such perfect symmetry there is no uniquely defined cosmic time, but the maximum length of worldlines still reflects a finite age.",
+     "cite": [
+      {
+       "src": "sep-philosophy-of-cosmology",
+       "quote": "There is not a uniquely defined “cosmic time”, in general, but the maximum length of these curves reflects the finite age of the universe."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "supported-unresolved",
+     "text": "Extrapolating backward, quantities like density diverge as cosmic time approaches zero, so 't = 0' marks where the theory breaks down rather than a well-defined first moment.",
+     "caveat": "What happened before or at the very start (including what powered inflation) is not known.",
+     "cite": [
+      {
+       "src": "sep-philosophy-of-cosmology",
+       "quote": "Although there is no “first moment” of time, because the very concept of time breaks down as"
+      },
+      {
+       "src": "nasa-science-universe-overview",
+       "quote": "Scientists aren’t sure what came before inflation or what powered it."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Because simultaneity is relative, 'the age of the universe' has no meaning.",
+     "correction": "In the standard cosmological models there is a natural clock, the proper time of observers moving with the cosmic matter, and the age is measured along their worldlines.",
+     "cite": [
+      {
+       "src": "sep-philosophy-of-cosmology",
+       "quote": "the age of the universe is the maximum length of these worldlines"
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [
+    "spacetime-and-worldlines",
+    "expanding-universe-hubble-law"
+   ],
+   "related": [
+    "arrow-of-time",
+    "relativity-of-simultaneity"
+   ],
+   "terms": [
+    "cosmic-time",
+    "fundamental-observer"
+   ],
+   "keywords": [
+    "cosmic time",
+    "age of the universe",
+    "13.8 billion years",
+    "Planck",
+    "FLRW",
+    "fundamental observers",
+    "big bang"
+   ]
+  },
+  {
+   "slug": "time-near-black-holes",
+   "title": "Time near black holes",
+   "aliases": [
+    "frozen star illusion",
+    "time at the event horizon",
+    "infinite redshift"
+   ],
+   "discipline": "astronomy",
+   "taxonomy": [
+    "astronomy",
+    "stars",
+    "compact-objects"
+   ],
+   "summary": {
+    "text": "Seen from far away, a clock falling into a black hole slows, reddens and seems to freeze at the horizon; the falling clock itself just carries on through.",
+    "cite": [
+     {
+      "src": "jila-hamilton-orbiting-black-hole",
+      "quote": "From the probe’s own point of view it neither freezes nor redshifts, but careers on through the horizon toward the singularity of the black hole."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "A clock held stationary just outside the event horizon runs slow compared with a distant clock, and the near observer sees the distant clock running fast.",
+     "cite": [
+      {
+       "src": "vt-simonetti-black-hole-faq",
+       "quote": "then B will see A's clock to be ticking slow, and A will see B's clock to be ticking fast"
+      }
+     ]
+    },
+    {
+     "text": "As a probe falls in, a distant observer would see its clock slow down toward a halt and its light become ever more redshifted.",
+     "cite": [
+      {
+       "src": "jila-hamilton-orbiting-black-hole",
+       "quote": "If we could see a clock on the probe, the clock would appear to us to slow to a halt."
+      }
+     ]
+    },
+    {
+     "text": "This happens because light from near the horizon takes longer and longer to climb out, and light from exactly at the horizon would formally take forever.",
+     "cite": [
+      {
+       "src": "vt-simonetti-black-hole-faq",
+       "quote": "any photon emitted by A's clock takes (formally) an infinite time to get out to B"
+      }
+     ]
+    },
+    {
+     "text": "The freezing is an appearance for the outside observer: the falling object really does cross the horizon.",
+     "cite": [
+      {
+       "src": "vt-simonetti-black-hole-faq",
+       "quote": "However, A has crossed the event horizon! It is only an illusion (literally an \"optical\" illusion) that makes B think A never crosses the horizon."
+      }
+     ]
+    },
+    {
+     "text": "A traveller's own wristwatch keeps showing their proper time, the time they actually experience.",
+     "cite": [
+      {
+       "src": "jila-hamilton-schwarzschild-black-hole",
+       "quote": "The clock records your “proper” time, the time that you actually experience in your brain, and that your wristwatch shows."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Anything falling through the horizon would look dim and redshifted to an observer outside.",
+     "cite": [
+      {
+       "src": "jila-hamilton-schwarzschild-black-hole",
+       "quote": "anything falling through the horizon would appear to an observer outside the horizon to be dim and redshifted"
+      }
+     ]
+    }
+   ],
+   "evidence": [],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "If you fall into a black hole you will watch the entire future of the universe flash by.",
+     "correction": "A falling observer catches only a finite amount of light from outside before crossing the horizon, so simply falling in does not show the whole future.",
+     "cite": [
+      {
+       "src": "vt-simonetti-black-hole-faq",
+       "quote": "Bottom line: simply falling into a black hole won't give you a view of the entire future of the universe."
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [
+    "gravitational-time-dilation"
+   ],
+   "related": [
+    "light-cones-and-causality",
+    "spacetime-and-worldlines"
+   ],
+   "terms": [
+    "event-horizon"
+   ],
+   "keywords": [
+    "black hole",
+    "event horizon",
+    "redshift",
+    "frozen star",
+    "time dilation",
+    "proper time",
+    "infalling observer"
+   ]
+  },
+  {
+   "slug": "closed-timelike-curves",
+   "title": "Closed timelike curves and time-travel paradoxes",
+   "aliases": [
+    "CTC",
+    "time travel in general relativity",
+    "grandfather paradox",
+    "chronology protection"
+   ],
+   "discipline": "philosophy",
+   "taxonomy": [
+    "philosophy",
+    "metaphysics-time",
+    "time-travel-paradoxes"
+   ],
+   "summary": {
+    "text": "Some solutions of general relativity contain loops in time (closed timelike curves); whether they could exist in our universe is unknown.",
+    "cite": [
+     {
+      "src": "sep-time-travel-modern-physics",
+      "quote": "These geometries satisfy the relevant physical laws, the equations of general relativity, and in that sense time travel is physically possible."
+     }
+    ]
+   },
+   "status": "theoretical",
+   "foundational": [
+    {
+     "text": "A closed timelike curve is a path through spacetime that loops back to its own starting point, so an observer could return to their earlier state without ever going faster than light.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "closed timelike curves (CTCs), which describe the possible trajectory of an observer who returns exactly back to their earlier state—without any funny business, such as going faster than the speed of light"
+      }
+     ]
+    },
+    {
+     "text": "In general relativity the geometry of spacetime depends on how matter is arranged, which leaves room for such unusual structures.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "in general relativity the mathematical properties of time (or better, of spacetime)—its topology and geometry—depend upon how matter is arranged rather than being fixed once and for all"
+      }
+     ]
+    },
+    {
+     "text": "Proposed examples include a universe with time rolled up into a circle, wormholes linking different regions, and the tilting of light cones by rotating matter in Gödel's 1949 universe.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "CTCs can even arise when the spacetime is topologically \\(\\mathbb{R}^4\\), due to the “tilting” of light cones produced by rotating matter (as in Gödel 1949’s spacetime)."
+      }
+     ]
+    },
+    {
+     "text": "The most famous worry is the grandfather paradox: travel back and kill your grandfather, and you would never exist.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "The most famous paradox is the grandfather paradox: you travel back in time and kill your grandfather, thereby preventing your own existence."
+      }
+     ]
+    },
+    {
+     "text": "Such exotic spacetimes are unlike anything astronomers have observed.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "exotic structures unlike anything astrophysicists have observed"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Hermann Weyl described the possibility in print as early as 1918, noting that a worldline could return near a point it had already passed.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "This flexibility leads to a possibility first described in print by Hermann Weyl"
+      }
+     ]
+    },
+    {
+     "text": "Analyses of simple models suggest that consistency need not fail; instead conditions on a time slice may be over- or under-constrained.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "Nonetheless, neither directly rules out the possibility of time travel."
+      }
+     ]
+    },
+    {
+     "text": "Even where CTCs exist, getting along one may be impractical; in Gödel's universe they are not free-fall paths, so following them needs acceleration.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "Yet these CTCs are not geodesics, so traversing them requires acceleration."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "speculative",
+     "text": "There is no strong positive reason to think CTCs exist in the actual universe; many known examples rely on idealised symmetry and may vanish when it is relaxed.",
+     "caveat": "Observations constrain global spacetime structure only weakly, so CTCs cannot be ruled out observationally either.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "Yet the case in favor of taking cosmological models with CTCs seriously is also not particularly strong."
+      },
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "suggesting that the CTCs may be an artifact of an idealized model"
+      }
+     ]
+    },
+    {
+     "status": "theoretical",
+     "text": "Whether physics forbids building a time machine ('chronology protection') is unsettled, with only partial results so far.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "But as of yet there are several partial results that do not fully settle the question."
+      }
+     ]
+    },
+    {
+     "status": "theoretical",
+     "text": "One theoretical argument holds that if the laws of physics let an advanced civilization create and maintain a wormhole, that wormhole could be converted into a time machine with which causality might be violated.",
+     "caveat": "Conditional on a wormhole that can be created and kept open; the authors say this involves deep, ill-understood questions. An argument, not evidence of time travel.",
+     "ref": "time2-wormhole",
+     "cite": [
+      {
+       "src": "morris-thorne-1988-wormholes-time-machines",
+       "quote": "if the laws of physics permit an advanced civilization to create and maintain a wormhole in space for interstellar travel, then that wormhole can be converted into a time machine with which causality might be violatable"
+      },
+      {
+       "src": "morris-thorne-1988-wormholes-time-machines",
+       "quote": "Whether wormholes can be created and maintained entails deep, ill-understood issues about cosmic censorship, quantum gravity, and quantum field theory"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Science-fiction time-travel stories show what relativity allows.",
+     "correction": "Most popular time-travel stories are logically incoherent; the physics literature studies only self-consistent histories.",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "most of the stories employing time travel in popular culture are logically incoherent"
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [
+    {
+     "text": "Could ordinary matter in a well-behaved early region ever be arranged to create CTCs later, that is, could a time machine be built?",
+     "cite": [
+      {
+       "src": "sep-time-travel-modern-physics",
+       "quote": "whether it is possible to create CTCs by manipulating matter in the initial, well-behaved region—that is, whether it is possible to build a time machine"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "light-cones-and-causality",
+    "spacetime-and-worldlines"
+   ],
+   "related": [
+    "relativity-of-simultaneity",
+    "time-near-black-holes"
+   ],
+   "terms": [
+    "closed-timelike-curve",
+    "grandfather-paradox"
+   ],
+   "keywords": [
+    "time travel",
+    "closed timelike curve",
+    "CTC",
+    "Gödel",
+    "wormhole",
+    "grandfather paradox",
+    "chronology protection"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "slug": "spacetime-event",
+   "term": "Event (in relativity)",
+   "discipline": "physics",
+   "concept": "spacetime-and-worldlines",
+   "definition": "Something that happens at a single place at a single instant, such as a camera flash; it is labelled by three space coordinates and one time.",
+   "cite": [
+    {
+     "src": "nrao-essential-radio-astronomy-special-relativity",
+     "quote": "An event is an observable confined to one point in space and time, such as a camera flash firing."
+    }
+   ]
+  },
+  {
+   "slug": "minkowski-spacetime",
+   "term": "Minkowski spacetime",
+   "discipline": "physics",
+   "concept": "spacetime-and-worldlines",
+   "definition": "The flat four-dimensional spacetime of special relativity, named after Hermann Minkowski, who reformulated Einstein's theory geometrically.",
+   "cite": [
+    {
+     "src": "etsu-gardner-spacetime-interval",
+     "quote": "Minkowski is honored today by the fact that his spacetime is often called Minkowski spacetime or the Minkowski vector space."
+    }
+   ]
+  },
+  {
+   "slug": "worldline",
+   "term": "Worldline",
+   "discipline": "physics",
+   "concept": "spacetime-and-worldlines",
+   "definition": "The line through spacetime that records every place and time an object occupies: its whole history drawn as a curve.",
+   "cite": [
+    {
+     "src": "sep-being-becoming-modern-physics-savitt",
+     "quote": "indicated by the line in the spacetime representing the history of spacetime locations of a particular object or person. Such a line is often called a world line."
+    }
+   ]
+  },
+  {
+   "slug": "proper-time",
+   "term": "Proper time",
+   "discipline": "physics",
+   "concept": "spacetime-and-worldlines",
+   "definition": "The time shown by an ideal clock carried along a worldline. It depends on the path taken but is the same for all observers.",
+   "cite": [
+    {
+     "src": "sep-being-becoming-modern-physics-savitt",
+     "quote": "Timelike world lines can be parameterized by a quantity, proper time, which is measured by ideal clocks following such world lines."
+    }
+   ]
+  },
+  {
+   "slug": "spacetime-interval",
+   "term": "Spacetime interval",
+   "discipline": "physics",
+   "concept": "spacetime-and-worldlines",
+   "definition": "A combination of the distance and time between two events that every inertial observer agrees on; it plays the role distance plays in ordinary geometry.",
+   "cite": [
+    {
+     "src": "etsu-gardner-spacetime-interval",
+     "quote": "The interval is to spacetime geometry what the distance is to Euclidean geometry."
+    }
+   ]
+  },
+  {
+   "slug": "lorentz-transformation",
+   "term": "Lorentz transformation",
+   "discipline": "physics",
+   "concept": "spacetime-and-worldlines",
+   "definition": "The rule converting an event's space and time coordinates between two inertial frames in special relativity; it becomes the Galilean rule at low speeds.",
+   "cite": [
+    {
+     "src": "nrao-essential-radio-astronomy-special-relativity",
+     "quote": "The Lorentz transform is the only coordinate transform consistent with both relativity and the existence of some still-unspecified invariant speed"
+    }
+   ]
+  },
+  {
+   "slug": "light-cone",
+   "term": "Light cone",
+   "discipline": "physics",
+   "concept": "light-cones-and-causality",
+   "definition": "The double cone in spacetime traced by light signals leaving or arriving at an event; it bounds the events that event can affect or be affected by.",
+   "cite": [
+    {
+     "src": "einstein-online-sr-tour-spacetime",
+     "quote": "They delineate a region of spacetime which is called the light cone of the event A"
+    }
+   ]
+  },
+  {
+   "slug": "timelike-separation",
+   "term": "Timelike separation",
+   "discipline": "physics",
+   "concept": "light-cones-and-causality",
+   "definition": "Two events are timelike separated when one lies inside the other's light cone, so a slower-than-light object can travel between them and all observers agree on their order.",
+   "cite": [
+    {
+     "src": "coloradocollege-dicenzo-intervals",
+     "quote": "Also, in every reference frame, the order in which the two events occur is the same."
+    }
+   ]
+  },
+  {
+   "slug": "spacelike-separation",
+   "term": "Spacelike separation",
+   "discipline": "physics",
+   "concept": "light-cones-and-causality",
+   "definition": "Two events are spacelike separated when they lie outside each other's light cones; nothing can travel between them, so neither can cause the other.",
+   "cite": [
+    {
+     "src": "coloradocollege-dicenzo-intervals",
+     "quote": "Also, there is no reference frame in which the events occur in the same place. Neither event could have caused the other event."
+    }
+   ]
+  },
+  {
+   "slug": "lightlike-separation",
+   "term": "Lightlike (null) separation",
+   "discipline": "physics",
+   "concept": "light-cones-and-causality",
+   "definition": "Two events are lightlike separated when the interval between them is zero, so a single light pulse could be present at both.",
+   "cite": [
+    {
+     "src": "etsu-gardner-spacetime-interval",
+     "quote": "A single photon can be present at two events which are separated by a lightlike interval."
+    }
+   ]
+  },
+  {
+   "slug": "plane-of-simultaneity",
+   "term": "Plane of simultaneity",
+   "discipline": "physics",
+   "concept": "relativity-of-simultaneity",
+   "definition": "The set of events an observer counts as happening 'at the same time'; observers in relative motion use different planes.",
+   "cite": [
+    {
+     "src": "sep-being-becoming-modern-physics-savitt",
+     "quote": "there is an infinity of planes of simultaneity passing through any given spacetime point and that no physical test can distinguish one from amongst the lot"
+    }
+   ]
+  },
+  {
+   "slug": "standard-synchrony",
+   "term": "Standard (Einstein) synchrony",
+   "discipline": "physics",
+   "concept": "relativity-of-simultaneity",
+   "definition": "Einstein's rule for synchronising distant clocks with a light signal sent out and reflected back, taking the reflection time as halfway between departure and return.",
+   "cite": [
+    {
+     "src": "sep-conventionality-simultaneity-janis",
+     "quote": "Then standard synchrony is defined by saying that E is simultaneous with the event at A that occurred at time (t1 + t2)/2."
+    }
+   ]
+  },
+  {
+   "slug": "gravitational-redshift",
+   "term": "Gravitational redshift",
+   "discipline": "physics",
+   "concept": "gravitational-time-dilation",
+   "definition": "The lowering of light's frequency as it climbs out of a gravitational field, the light-signal side of gravitational time dilation.",
+   "cite": [
+    {
+     "src": "hyperphysics-gravitational-redshift-time-dilation",
+     "quote": "then the photon energy observed at a distance from the mass will be observed to be lower, or \"red shifted\""
+    }
+   ]
+  },
+  {
+   "slug": "past-hypothesis",
+   "term": "Past Hypothesis",
+   "discipline": "physics",
+   "concept": "arrow-of-time",
+   "definition": "The assumption, named by David Albert, that the universe began in a state of very low entropy; it is used to explain why entropy increases toward the future.",
+   "cite": [
+    {
+     "src": "sep-thermodynamic-asymmetry-time",
+     "quote": "Albert (2000) calls this the “Past Hypothesis” and argues that it solves both this problem of the direction of time and also the one to be discussed below."
+    }
+   ]
+  },
+  {
+   "slug": "time-reversal-invariance",
+   "term": "Time-reversal invariance (T symmetry)",
+   "discipline": "physics",
+   "concept": "time-reversal-symmetry",
+   "definition": "A theory has this property if its laws work equally well with the direction of time reversed, so that a reversed film of a process would also be allowed.",
+   "cite": [
+    {
+     "src": "sep-thermodynamic-asymmetry-time",
+     "quote": "A theory is time reversal invariant, loosely speaking, if its laws don’t care about the direction of time."
+    }
+   ]
+  },
+  {
+   "slug": "cpt-symmetry",
+   "term": "CPT symmetry",
+   "discipline": "physics",
+   "concept": "time-reversal-symmetry",
+   "definition": "The combined symmetry of swapping matter with antimatter (C), mirror reflection (P) and time reversal (T), central to modern particle physics.",
+   "cite": [
+    {
+     "src": "cern-1998-cplear-times-arrow",
+     "quote": "Physicists know that time symmetry (T) has to be part of a larger, more powerful package known as CPT symmetry (for charge, parity, and time reversal), which sits at the heart of modern physics."
+    }
+   ]
+  },
+  {
+   "slug": "cosmic-time",
+   "term": "Cosmic time",
+   "discipline": "astronomy",
+   "concept": "cosmic-time-and-age-of-universe",
+   "definition": "In standard expanding-universe models, the time coordinate equal to the proper time kept by observers at rest relative to the cosmic matter.",
+   "cite": [
+    {
+     "src": "sep-philosophy-of-cosmology",
+     "quote": "and the cosmic time corresponds to the proper time measured by the fundamental observers"
+    }
+   ]
+  },
+  {
+   "slug": "closed-timelike-curve",
+   "term": "Closed timelike curve (CTC)",
+   "discipline": "philosophy",
+   "concept": "closed-timelike-curves",
+   "definition": "A path in spacetime, never exceeding light speed, that loops back to its own past; allowed in some solutions of general relativity but not observed.",
+   "cite": [
+    {
+     "src": "sep-time-travel-modern-physics",
+     "quote": "In general relativity a curve that is everywhere timelike locally can nonetheless loop back on itself, forming a CTC."
+    }
+   ]
+  },
+  {
+   "slug": "grandfather-paradox",
+   "term": "Grandfather paradox",
+   "discipline": "philosophy",
+   "concept": "closed-timelike-curves",
+   "definition": "The puzzle that a time traveller could kill their own grandfather and so prevent their own existence, suggesting backward time travel is inconsistent.",
+   "cite": [
+    {
+     "src": "sep-time-travel-modern-physics",
+     "quote": "The most famous paradox is the grandfather paradox: you travel back in time and kill your grandfather, thereby preventing your own existence."
+    }
+   ]
+  }
+ ],
+ "records": [],
+ "gaps": [
+  "spacetime-and-worldlines / gravitational-time-dilation equations: the gravitational time dilation formula, the γ formula and time-dilation formula on HyperPhysics and ETSU pages are images and so no gravitational time-dilation equation is given; the Lorentz transformation equation is cited verbatim from NRAO eq. C.14-C.15.",
+  "gravitational-time-dilation: primary Pound-Rebka sources (APS Physics 'The Weight of Light' returned 403; Harvard physics history is a PDF) unread; Pound-Rebka cited only via HyperPhysics. Hafele & Keating Science 1972 paper not open-access; cited via the quotation on HyperPhysics.",
+  "Einstein Online spotlights (twins, how-time-is-made, the definition of 'now', relativity and satellite navigation, test bed for GR) returned HTTP 500; explandict glossary URLs redirected to the home page, so not used.",
+  "time-reversal-symmetry: CERN Document Server record of the CPLEAR paper is behind a bot wall (Anubis) and the CPLEAR PLB paper is a PDF; the measured asymmetry value and its caveats (ΔS=ΔQ, CPT assumptions) are not cited.",
+  "time-near-black-holes: no source fetched with an explicit formula for gravitational redshift at the horizon; the 'infinite redshift' is expressed only as the infinite light-travel time in the Virginia Tech FAQ.",
+  "cosmic-time-and-age-of-universe: Planck 2018 final-release age (13.787 ± 0.020 Gyr) not fetched; the 2013 ESA value 13.82 Gyr and NASA's rounded 13.8 Gyr are used. SEP cosmology entry (2017) quotes 13.7 Gyr, not used for the number.",
+  "entropy glossary term already exists in the app (glossary 'entropy'); referenced in concept terms but not redefined."
+ ]
 }

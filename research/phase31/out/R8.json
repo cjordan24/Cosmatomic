@@ -439,6 +439,52 @@
     "dating of the Sippar Atrahasis tablet"
    ],
    "caveats": "Published on an educational Jewish-studies site; the fetched page shows the abstract, caption and footnotes, not the full argument."
+  },
+  {
+   "id": "nps-germantown-protest-1688",
+   "kind": "report",
+   "title": "Germantown Friends’ First Protest Against Slavery, 1688",
+   "authors": "U.S. National Park Service",
+   "year": "n.d.",
+   "institution": "U.S. National Park Service; document held by Haverford College Quaker & Special Collections",
+   "url": "https://www.nps.gov/articles/000/inde-germantown-friends-protest-slavery-1688.htm",
+   "citation": "U.S. National Park Service (n.d.). Germantown Friends’ First Protest Against Slavery, 1688. https://www.nps.gov/articles/000/inde-germantown-friends-protest-slavery-1688.htm",
+   "usedFor": [
+    "the 1688 petition, its argument and how the meetings responded"
+   ],
+   "caveats": "Transcript and context as given by the National Park Service; the custodial repository's own page was not read.",
+   "ref": "mys2-src-germ"
+  },
+  {
+   "id": "uva-salem-swp-063-sarah-good",
+   "kind": "database",
+   "title": "SWP No. 063: Sarah Good (warrant, officer’s return and examination)",
+   "authors": "Salem Witch Trials Documentary Archive",
+   "year": "1692",
+   "institution": "University of Virginia",
+   "url": "https://salem.lib.virginia.edu/n63.html",
+   "citation": "Salem Witch Trials Documentary Archive (transcription of 1692 court records). SWP No. 063: Sarah Good. University of Virginia. https://salem.lib.virginia.edu/n63.html",
+   "usedFor": [
+    "warrant for Sarah Good and the record of her examination"
+   ],
+   "caveats": "A transcription by archive editors of a clerk's record; not the words exactly as spoken.",
+   "ref": "mys2-src-salem"
+  },
+  {
+   "id": "hergovich-2016-magic-misdirection-social-cues",
+   "kind": "journal-article",
+   "title": "Magic and Misdirection: The Influence of Social Cues on the Allocation of Visual Attention While Watching a Cups-and-Balls Routine",
+   "authors": "Hergovich, A., Oberfichtner, B.",
+   "year": "2016",
+   "institution": "University of Vienna",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885884/",
+   "citation": "Hergovich, A., Oberfichtner, B. (2016). Magic and Misdirection: The Influence of Social Cues on the Allocation of Visual Attention While Watching a Cups-and-Balls Routine. Frontiers in Psychology 7, 761. https://pmc.ncbi.nlm.nih.gov/articles/PMC4885884/",
+   "usedFor": [
+    "eye-tracking experiment on misdirection in a cups-and-balls routine"
+   ],
+   "caveats": "Single video paradigm.",
+   "ref": "mys2-src-stage",
+   "doi": "10.3389/fpsyg.2016.00761"
   }
  ],
  "concepts": [
@@ -1211,6 +1257,26 @@
        "quote": "Finland 1520-1699 316 325 51% Russia 1622-1700 93 43 32%"
       }
      ]
+    },
+    {
+     "status": "cultural-record",
+     "text": "A Salem warrant ordered Sarah Good to be brought before magistrates on suspicion of witchcraft, and the examination record has her answering 'I doe not hurt them. I scorn it.'",
+     "caveat": "These papers record an accusation and a legal process as a clerk wrote them down, not a supernatural act; one case does not stand for every court or community.",
+     "ref": "mys2-salem-good-warrant",
+     "cite": [
+      {
+       "src": "uva-salem-swp-063-sarah-good",
+       "quote": "against Sarah Good the wife of William Good of Salem Village aboves'd for suspition of Witchcraft by her Committed"
+      },
+      {
+       "src": "uva-salem-swp-063-sarah-good",
+       "quote": "required to apprehe'd & bring before us the said Sarah Good"
+      },
+      {
+       "src": "uva-salem-swp-063-sarah-good",
+       "quote": "(H) why doe you hurt these children (g) I doe not hurt them. I scorn it."
+      }
+     ]
     }
    ],
    "misconceptions": [
@@ -1420,6 +1486,26 @@
        "quote": "E.D. Nixon, a local labor leader, organized a December 4 meeting at Dexter Avenue Baptist Church"
       }
      ]
+    },
+    {
+     "status": "cultural-record",
+     "text": "In a 1688 petition, Germantown Friends argued against slavery from the saying that people should do to all others as they would be done to themselves; the Yearly Meeting dismissed the protest without commenting for or against enslavement.",
+     "caveat": "One petition by four signers. It does not show agreement among Friends, and it does not speak for enslaved people.",
+     "ref": "mys2-germantown-petition",
+     "cite": [
+      {
+       "src": "nps-germantown-protest-1688",
+       "quote": "This 1688 petition was presented and deferred 3 times before the Germantown Meeting"
+      },
+      {
+       "src": "nps-germantown-protest-1688",
+       "quote": "There is a saying that we shall doe to all men licke as we will be done ourselves; macking no difference of what generation, descent or Colour they are."
+      },
+      {
+       "src": "nps-germantown-protest-1688",
+       "quote": "The protest was ultimately dismissed with the Yearly Meeting refraining from commenting for or against enslavement."
+      }
+     ]
     }
    ],
    "misconceptions": [
@@ -1589,6 +1675,26 @@
       {
        "src": "nature-macknik-2008-stage-magic",
        "quote": "Such methods could be exploited to directly study the behavioural and neural basis of consciousness itself"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "In an eye-tracking study of 120 people watching a cups-and-balls trick, every misdirection technique tested, including social cues alone, made viewers more likely to miss how the trick was done, and different techniques gave very different gaze patterns.",
+     "caveat": "One recorded routine and one sample; not shown for live performance. Where people looked and what they noticed were measured separately.",
+     "ref": "mys2-stage-cue-attention",
+     "cite": [
+      {
+       "src": "hergovich-2016-magic-misdirection-social-cues",
+       "quote": "The ability of 120 participants to detect the mechanism of a cups-and-balls trick was assessed, and their visual fixations were recorded using an eye-tracker"
+      },
+      {
+       "src": "hergovich-2016-magic-misdirection-social-cues",
+       "quote": "All the investigated techniques of misdirection, including sole usage of social cues, were shown to increase the probability of missing the trick mechanism."
+      },
+      {
+       "src": "hergovich-2016-magic-misdirection-social-cues",
+       "quote": "Depending on the technique of misdirection used, very different gaze patterns were observed."
       }
      ]
     }

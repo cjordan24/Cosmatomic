@@ -1470,7 +1470,8 @@ export const CONCEPTS: Concept[] = [
           "Earlier tests each left a loophole open (communication or detection), but in 2015 experiments violated Bell inequalities with both loopholes closed.",
           "Entanglement has since been shown over tens of kilometres of optical fibre and between a satellite and the ground.",
           "In 2015 experiments demonstrated violation of Bell inequalities with the communication and detection loopholes blocked. Limits: Bell tests rule out local hidden variables; non-local hidden-variable theories such as Bohmian mechanics are not excluded.",
-          "In the absence of nonlocal interaction terms, quantum correlations cannot be exploited to send signals faster than light."
+          "In the absence of nonlocal interaction terms, quantum correlations cannot be exploited to send signals faster than light.",
+          "One loophole-free experiment used electron spins 1.3 kilometres apart, ran 245 trials of the CHSH–Bell inequality S ≤ 2 and found S = 2.42 ± 0.20. Limits: 245 trials. The reported P ≤ 0.039 bounds how likely a local-realist model is to produce such data; it is not the probability that such a model is true. The result does not pick out one interpretation of quantum mechanics."
         ]
       }
     },
@@ -1499,7 +1500,8 @@ export const CONCEPTS: Concept[] = [
       "sep-qt-entangle-bub",
       "sep-qm-decoherence",
       "sep-bell-theorem-myrvold",
-      "sep-qm-bohm-goldstein"
+      "sep-qm-bohm-goldstein",
+      "hensen-2015-loophole-free-bell"
     ],
     "keywords": [
       "entanglement",
@@ -1550,6 +1552,14 @@ export const CONCEPTS: Concept[] = [
         "sources": [
           "sep-bell-theorem-myrvold"
         ]
+      },
+      {
+        "status": "established",
+        "text": "One loophole-free experiment used electron spins 1.3 kilometres apart, ran 245 trials of the CHSH–Bell inequality S ≤ 2 and found S = 2.42 ± 0.20.",
+        "sources": [
+          "hensen-2015-loophole-free-bell"
+        ],
+        "caveat": "245 trials. The reported P ≤ 0.039 bounds how likely a local-realist model is to produce such data; it is not the probability that such a model is true. The result does not pick out one interpretation of quantum mechanics."
       }
     ]
   },

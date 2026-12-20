@@ -374,7 +374,8 @@ export const CONCEPTS: Concept[] = [
           "The flown clocks lost 59 ± 10 ns going east and gained 273 ± 7 ns going west, against predictions of −40 ± 23 ns and +275 ± 21 ns.",
           "Very precise clock comparisons may one day be used in geodesy to measure heights and the shape of Earth's gravity field.",
           "Hafele and Keating are credited with a measurement that confirms time dilation, matching predictions to about 10%. Limits: Commercial flights, not a controlled lab; later clock and rocket experiments are far more precise.",
-          "Before this work, the height effect had been measured by comparing clocks on Earth's surface with a clock on a high-flying rocket."
+          "Before this work, the height effect had been measured by comparing clocks on Earth's surface with a clock on a high-flying rocket.",
+          "An optical-clock experiment measured a frequency gradient consistent with the gravitational redshift within a single millimetre-scale sample of ultracold strontium atoms. Limits: Weak gravity at Earth's surface in one laboratory; not a test near a black hole or of quantum gravity."
         ]
       }
     },
@@ -400,7 +401,8 @@ export const CONCEPTS: Concept[] = [
       "hyperphysics-gravitational-redshift-time-dilation",
       "einstein-online-gr-tour-geometric-gravity",
       "nist-2010-aluminum-clocks-relativity",
-      "hyperphysics-hafele-keating"
+      "hyperphysics-hafele-keating",
+      "bothwell-2022-millimetre-redshift"
     ],
     "keywords": [
       "gravitational time dilation",
@@ -433,6 +435,14 @@ export const CONCEPTS: Concept[] = [
         "sources": [
           "nist-2010-aluminum-clocks-relativity"
         ]
+      },
+      {
+        "status": "established",
+        "text": "An optical-clock experiment measured a frequency gradient consistent with the gravitational redshift within a single millimetre-scale sample of ultracold strontium atoms.",
+        "sources": [
+          "bothwell-2022-millimetre-redshift"
+        ],
+        "caveat": "Weak gravity at Earth's surface in one laboratory; not a test near a black hole or of quantum gravity."
       }
     ]
   },
@@ -821,7 +831,8 @@ export const CONCEPTS: Concept[] = [
       "advanced": {
         "body": [
           "The case for taking cosmological models with CTCs seriously is not particularly strong, and their CTCs may be an artifact of an idealized model. Limits: Observations constrain global spacetime structure only weakly, so CTCs cannot be ruled out observationally either.",
-          "Whether physics forbids building a time machine ('chronology protection') is unsettled, with only partial results so far."
+          "Whether physics forbids building a time machine ('chronology protection') is unsettled, with only partial results so far.",
+          "One theoretical argument holds that if the laws of physics let an advanced civilization create and maintain a wormhole, that wormhole could be converted into a time machine with which causality might be violated. Limits: Conditional on a wormhole that can be created and kept open; the authors say this involves deep, ill-understood questions. An argument, not evidence of time travel."
         ]
       }
     },
@@ -845,7 +856,8 @@ export const CONCEPTS: Concept[] = [
       "grandfather-paradox"
     ],
     "sources": [
-      "sep-time-travel-modern-physics"
+      "sep-time-travel-modern-physics",
+      "morris-thorne-1988-wormholes-time-machines"
     ],
     "keywords": [
       "time travel",
@@ -881,6 +893,14 @@ export const CONCEPTS: Concept[] = [
         "sources": [
           "sep-time-travel-modern-physics"
         ]
+      },
+      {
+        "status": "theoretical",
+        "text": "One theoretical argument holds that if the laws of physics let an advanced civilization create and maintain a wormhole, that wormhole could be converted into a time machine with which causality might be violated.",
+        "sources": [
+          "morris-thorne-1988-wormholes-time-machines"
+        ],
+        "caveat": "Conditional on a wormhole that can be created and kept open; the authors say this involves deep, ill-understood questions. An argument, not evidence of time travel."
       }
     ]
   },
@@ -1289,7 +1309,8 @@ export const CONCEPTS: Concept[] = [
       "nist-second-past",
       "nist-second-present",
       "nist-second-future",
-      "nist-sr-clock-2015"
+      "nist-sr-clock-2015",
+      "jpl-deep-space-atomic-clock"
     ],
     "keywords": [
       "atomic clock",
@@ -1344,6 +1365,10 @@ export const CONCEPTS: Concept[] = [
       {
         "text": "In 2022 the CGPM voted to work toward redefining the second using optical clocks.",
         "source": "nist-second-future"
+      },
+      {
+        "text": "NASA's Deep Space Atomic Clock was a technology demonstration of a small mercury-ion atomic clock in Earth orbit; it was launched in 2019 and the mission ended on 18 September 2021.",
+        "source": "jpl-deep-space-atomic-clock"
       }
     ],
     "openQuestions": [

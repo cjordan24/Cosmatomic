@@ -378,6 +378,21 @@
    ],
    "caveats": "A dated operational bulletin, not a peer-reviewed article; a later bulletin replaces it every six months.",
    "ref": "time2-iers-c72"
+  },
+  {
+   "id": "jpl-deep-space-atomic-clock",
+   "kind": "report",
+   "title": "Deep Space Atomic Clock (DSAC)",
+   "authors": "NASA Jet Propulsion Laboratory",
+   "year": "n.d.",
+   "institution": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/missions/deep-space-atomic-clock-dsac/",
+   "citation": "NASA Jet Propulsion Laboratory (n.d.). Deep Space Atomic Clock (DSAC). https://www.jpl.nasa.gov/missions/deep-space-atomic-clock-dsac/",
+   "usedFor": [
+    "what the Deep Space Atomic Clock was, launch year and end date"
+   ],
+   "caveats": "Mission page, not a peer-reviewed paper; its performance figures are not used.",
+   "ref": "vv2-src-jpl-dsac"
   }
  ],
  "concepts": [
@@ -645,6 +660,24 @@
       {
        "src": "nist-second-future",
        "quote": "In 2022, the CGPM voted to redefine the second in the International System of Units using optical clocks."
+      }
+     ]
+    },
+    {
+     "text": "NASA's Deep Space Atomic Clock was a technology demonstration of a small mercury-ion atomic clock in Earth orbit; it was launched in 2019 and the mission ended on 18 September 2021.",
+     "ref": "vv2-clock-dsac",
+     "cite": [
+      {
+       "src": "jpl-deep-space-atomic-clock",
+       "quote": "was a technology demonstration of a small, ultra-precise, mercury-ion atomic clock launched into Earth orbit to test its potential as a next-generation tool for spacecraft navigation"
+      },
+      {
+       "src": "jpl-deep-space-atomic-clock",
+       "quote": "The project was launched in 2019 aboard a hosted payload"
+      },
+      {
+       "src": "jpl-deep-space-atomic-clock",
+       "quote": "On Sept. 18, 2021, the mission came to a successful end."
       }
      ]
     }

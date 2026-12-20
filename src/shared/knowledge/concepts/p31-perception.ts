@@ -608,7 +608,8 @@ export const CONCEPTS: Concept[] = [
           "The misinformation effect has been found in hundreds of studies. Limits: Size of the effect varies with wording, timing and social context; most participants are young adults.",
           "The DRM false-memory effect is robust. Limits: A 2021 systematic review (40 articles) found that how long lure memories persist over delays is inconsistent across studies.",
           "Loftus and Palmer's 1974 car-crash wording study is famous, but a replication database records one conceptual replication, in a sport setting, as failed. Limits: That replication changed context (sport collisions), so it is not a direct test; large direct replications are still lacking in the sources read.",
-          "A study extending Bartlett's 'War of the Ghosts' method found transformations of the story similar to earlier research. Limits: Small qualitative study of 20 participants working in pairs."
+          "A study extending Bartlett's 'War of the Ghosts' method found transformations of the story similar to earlier research. Limits: Small qualitative study of 20 participants working in pairs.",
+          "In the source-monitoring framework, mental experiences are attributed to sources such as perception, memory, dreaming or imagination, and mistaken and accurate source memories arise from the same mechanisms. Limits: A framework reviewed alongside brain-imaging studies. Neither brain signals nor confidence can prove that a particular memory is true."
         ]
       }
     },
@@ -634,7 +635,8 @@ export const CONCEPTS: Concept[] = [
       "noba-laney-loftus-eyewitness",
       "frontiers-coburn-2021-drm-review",
       "forrt-flora-loftus-palmer-1974",
-      "lse-wagoner-gillespie-2013-bartlett"
+      "lse-wagoner-gillespie-2013-bartlett",
+      "mitchell-johnson-2009-source-monitoring"
     ],
     "keywords": [
       "false memory",
@@ -693,6 +695,14 @@ export const CONCEPTS: Concept[] = [
           "lse-wagoner-gillespie-2013-bartlett"
         ],
         "caveat": "Small qualitative study of 20 participants working in pairs."
+      },
+      {
+        "status": "theoretical",
+        "text": "In the source-monitoring framework, mental experiences are attributed to sources such as perception, memory, dreaming or imagination, and mistaken and accurate source memories arise from the same mechanisms.",
+        "sources": [
+          "mitchell-johnson-2009-source-monitoring"
+        ],
+        "caveat": "A framework reviewed alongside brain-imaging studies. Neither brain signals nor confidence can prove that a particular memory is true."
       }
     ]
   },
@@ -807,7 +817,8 @@ export const CONCEPTS: Concept[] = [
       "advanced": {
         "body": [
           "Studies have shown that face pareidolia is not restricted to human cognition. Limits: The review is narrative; evidence of individual differences comes from many small studies.",
-          "The original hot-hand study, long a textbook example of seeing patterns in randomness, is now contested because its streak measure was biased. Limits: Miller & Sanjurjo correct a statistical measure; this re-analysis does not show how big hot-hand effects are in every sport or setting. Only abstracts were read."
+          "The original hot-hand study, long a textbook example of seeing patterns in randomness, is now contested because its streak measure was biased. Limits: Miller & Sanjurjo correct a statistical measure; this re-analysis does not show how big hot-hand effects are in every sport or setting. Only abstracts were read.",
+          "In one brain-imaging study, illusory faces seen in objects were at first represented more like real faces than matched objects were, but within about 250 ms they were represented like ordinary objects. Limits: One stimulus set and design. It does not show that seeing faces in objects causes any particular belief."
         ]
       }
     },
@@ -832,6 +843,7 @@ export const CONCEPTS: Concept[] = [
       "cambridge-zhou-meng-2020-pareidolia",
       "causeweb-gilovich-1985-hot-hand",
       "econometrica-miller-sanjurjo-2018",
+      "wardle-2020-face-pareidolia-dynamics",
       "aea-miller-sanjurjo-2019-jep"
     ],
     "keywords": [
@@ -876,6 +888,14 @@ export const CONCEPTS: Concept[] = [
           "econometrica-miller-sanjurjo-2018"
         ],
         "caveat": "Miller & Sanjurjo correct a statistical measure; this re-analysis does not show how big hot-hand effects are in every sport or setting. Only abstracts were read."
+      },
+      {
+        "status": "supported-unresolved",
+        "text": "In one brain-imaging study, illusory faces seen in objects were at first represented more like real faces than matched objects were, but within about 250 ms they were represented like ordinary objects.",
+        "sources": [
+          "wardle-2020-face-pareidolia-dynamics"
+        ],
+        "caveat": "One stimulus set and design. It does not show that seeing faces in objects causes any particular belief."
       }
     ]
   },

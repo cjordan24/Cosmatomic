@@ -66,6 +66,7 @@
   "nist-2010-aluminum-clocks-relativity||Such comparisons of super-precise clocks eventually may be useful in geodesy, the science of measuring the Earth and its gravitational field": "ok",
   "hyperphysics-hafele-keating||Hafele and Keating are credited with an experimental measurement which confirms time dilation and matches predictions with an accuracy of about 10%.": "ok",
   "nist-2010-aluminum-clocks-relativity||previously has been measured by comparing clocks on the Earth's surface and a high-flying rocket": "ok",
+  "bothwell-2022-millimetre-redshift||we measure a linear frequency gradient consistent with the gravitational redshift within a single millimetre-scale sample of ultracold strontium": "ok",
   "nist-2010-aluminum-clocks-relativity||have measured this effect at a more down-to-earth scale of 33 centimeters, or about 1 foot": "ok",
   "sep-thermodynamic-asymmetry-time||Heat flows from hot to cold. The smell of coffee spreads throughout its available volume.": "ok",
   "sep-thermodynamic-asymmetry-time||The temporally reversed order of these processes never happen.": "ok",
@@ -130,6 +131,8 @@
   "sep-time-travel-modern-physics||Yet the case in favor of taking cosmological models with CTCs seriously is also not particularly strong.": "ok",
   "sep-time-travel-modern-physics||suggesting that the CTCs may be an artifact of an idealized model": "ok",
   "sep-time-travel-modern-physics||But as of yet there are several partial results that do not fully settle the question.": "ok",
+  "morris-thorne-1988-wormholes-time-machines||if the laws of physics permit an advanced civilization to create and maintain a wormhole in space for interstellar travel, then that wormhole can be converted into a time machine with which causality might be violatable": "ok",
+  "morris-thorne-1988-wormholes-time-machines||Whether wormholes can be created and maintained entails deep, ill-understood issues about cosmic censorship, quantum gravity, and quantum field theory": "ok",
   "sep-time-travel-modern-physics||most of the stories employing time travel in popular culture are logically incoherent": "ok",
   "sep-time-travel-modern-physics||whether it is possible to create CTCs by manipulating matter in the initial, well-behaved region—that is, whether it is possible to build a time machine": "ok",
   "nrao-essential-radio-astronomy-special-relativity||An event is an observable confined to one point in space and time, such as a camera flash firing.": "ok",
@@ -147,7 +150,7 @@
   "https://www.einstein-online.info/en/spacetime/": "read",
   "https://plato.stanford.edu/entries/spacetime-bebecome/": "read",
   "https://www.cv.nrao.edu/~sransom/web/A3.html": "read",
-  "https://faculty1.coloradocollege.edu/~sdicenzo/pc124-03/pc124-03tests/intervals.html": "read",
+  "https://faculty1.coloradocollege.edu/~sdicenzo/pc124-03/pc124-03tests/intervals.html": "read (carried from 2026-12-13; refetch on 2026-12-20 failed)",
   "https://hyperphysics.gsu.edu/hbase/Relativ/tdil.html": "read",
   "https://www.einstein-online.info/en/relativity_space_time/": "read",
   "https://plato.stanford.edu/entries/spacetime-convensimul/": "read",
@@ -155,6 +158,7 @@
   "https://hyperphysics.gsu.edu/hbase/Relativ/gratim.html": "read",
   "https://www.einstein-online.info/en/GeomGravity/": "read",
   "https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html": "read",
+  "https://www.nature.com/articles/s41586-021-04349-7": "read",
   "https://plato.stanford.edu/entries/time-thermo/": "read",
   "https://home.cern/times-arrow-particles-cannot-go-back-to-the-future/": "read",
   "https://www.nobelprize.org/prizes/physics/1980/press-release/": "read",
@@ -164,7 +168,8 @@
   "https://jila.colorado.edu/~ajsh/bh/orbit.html": "read",
   "https://www1.phys.vt.edu/~jhs/faq/blackholes.html": "read",
   "https://jila.colorado.edu/~ajsh/insidebh/schw.html": "read",
-  "https://plato.stanford.edu/entries/time-travel-phys/": "read"
+  "https://plato.stanford.edu/entries/time-travel-phys/": "read",
+  "https://authors.library.caltech.edu/records/m644f-tbz27": "read"
  },
  "sourceProblems": {}
 }
