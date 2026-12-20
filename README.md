@@ -12,6 +12,8 @@ An interactive, scientifically grounded sandbox for exploring the physical unive
 
 A **Source Index** (`#/sources`) lists every source with its link, institution and a verified note on its authors. Every value is traceable to a source and a reliability class (**Observed · Derived · Simulated · Illustrative · Hypothetical**). Missing data is shown as *unknown* — never invented.
 
+A **Data explorer** (`#/explore`, 📊 in the top bar) plots any three numeric fields of six bundled catalogues — elements, stars within 10 pc, exoplanets within 10 pc, gravitational-wave events, globular clusters and SPARC galaxies — as a rotatable 3D scatter, with log axes, colour by a category or a number, a search box, a correlation readout, a count of records left out for missing values, and a link from each point to its own view. The spacecraft fleet (`#/engineering/space`) shows an interactive 3D model for 15 of its 18 craft, from NASA 3D Resources.
+
 ---
 
 ## Quick start
@@ -37,7 +39,7 @@ npm run dev          # http://localhost:5173
 The built app is fully static — the curated datasets ship with it, so it works offline.
 
 ### Deep links
-`#/atomic/element/26?view=cloud&q=2` · `#/atomic/element/1?view=orbital&orb=3,2,0` · `#/atomic/molecules/pubchem-2519` · `#/cosmic/saturn` · `#/cosmic/voyager-1` · `#/cosmic/stars?sel=1&frame=icrs&bg=1` · `#/cosmic/stars/hr?d=hr` · `#/cosmic/stars/planets?sys=1`
+`#/atomic/element/26?view=cloud&q=2` · `#/atomic/element/1?view=orbital&orb=3,2,0` · `#/atomic/molecules/pubchem-2519` · `#/cosmic/saturn` · `#/cosmic/voyager-1` · `#/cosmic/stars?sel=1&frame=icrs&bg=1` · `#/cosmic/stars/hr?d=hr` · `#/cosmic/stars/planets?sys=1` · `#/explore?d=stars&x=bpRp&y=absG&z=dPc` · `#/explore?d=gw&x=m1&y=m2&z=dL`
 
 ### Keyboard
 `/` search · arrow keys move through the periodic table · `Space` play/pause time · `,` / `.` step a day · all panels collapsible.

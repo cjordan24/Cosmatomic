@@ -1136,3 +1136,11 @@ Branch `phase31/four-environments` (local). Not committed to main, pushed or dep
 - **Tests:** Playwright full suite 163/163 (13.6 min, log in scratchpad) on the build before the regression tests were added; `tests/e2e/phase31.spec.ts` 17/17 after adding five regression tests (fit, landing caption, perception status line, slider readouts, timeline axis). The five new tests were not run against the pre-fix build, so they have not been seen to fail there. Vitest 112 files / 1549 tests; `tsc -b` clean.
 - **Screenshot side effect** (fix 4): the e2e runs regenerated 346 tracked files under `screenshots/` (all phases, not only phase-01). Restored with `git checkout -- screenshots`. `screenshots/phase-31/` is untracked and kept.
 - **Not fixed:** `#/index` top bar is wider than 1440 px on the pre-Phase-31 build too (Sources chip clipped). Shared "Simulation ›" mobile button overlaps some sims' content at 390 px. `time-near-black-holes` has no evidence; research gaps listed in `MANIFEST.md`. All in KNOWN_LIMITATIONS.
+
+## Cosmatomic expansion: six more spacecraft, 3D models, Data explorer (`#/explore`), 2026-12-14
+Requested by the user: keep researching, add things that fit the subcategories, propose other ways to organise and visualise large data sets, and add more interactive 3D models.
+- **Fleet** (`scripts/ingestion/curated-space.ts` → `datasets/engineering/space.json`, 18 craft): Juno, Parker Solar Probe, Dawn, MESSENGER, OSIRIS-REx and TESS from NASA mission pages (6 sources added); gaps recorded as warnings.
+- **3D models:** 12 glTF files from NASA 3D Resources in `public/models/spacecraft/` (≈6.9 MB after gltf-transform prune → resize 1024 → Draco), size and SHA-256 recorded per craft; viewer `src/modes/engineering/space/SpacecraftModel.tsx` (orbit, wireframe, sun direction, reset); Draco decoder copied to `public/vendor/draco` at build by `scripts/build/copy-vendor.mjs`.
+- **Data explorer** (`src/modes/explore/`): six catalogues as one interface (`datasets.ts`), 3D scatter with log axes, category/number colouring, search, legend filtering, correlation and missing-value counts, deep-linkable state.
+- **Tests:** `tests/science/explore.test.ts` (8). Gate: tsc clean; vitest 1,517 passed; data:validate 0 failures; build ok. Playwright not run (browser download failed in this environment).
+

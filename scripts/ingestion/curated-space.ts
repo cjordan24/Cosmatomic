@@ -7,6 +7,13 @@
  * nasa.gov, www1.grc.nasa.gov, earth.gsfc.nasa.gov, earthdata.nasa.gov), USGS, GPS.gov; Moulton 1914 and Yuen 1982
  * read on page images; DOE-STD-1128-2008, the Juno fact sheet and NASA's small-spacecraft thermal chapter from
  * born-digital PDF text.
+ *
+ * 2026-12-14 (Cosmatomic expansion): six more craft (Juno, Parker Solar Probe, Dawn, MESSENGER, OSIRIS-REx, TESS) read
+ * on science.nasa.gov, NSSDCA and NASA press kits / fact sheets; quotes were captured through a page-reading tool and
+ * should be spot-checked against the live pages. Each craft with a 3D model gets `model` (file under public/, source,
+ * NASA 3D Resources folder name, bytes, sha256). Models: github.com/nasa/NASA-3D-Resources (“free and without
+ * copyright”), processed with gltf-transform 4 (prune → resize 1024 px → draco). Model units are as supplied and are
+ * NOT a common scale between craft.
  */
 import { writeDataset } from './lib/ingest.ts';
 const data = {
@@ -33,7 +40,13 @@ const data = {
     "Cosmic Ray Telescope (CRS)"
    ],
    "map": "voyager1",
-   "instrumentStatus": "Voyager Spacecraft page (2026-11-16): cosmic ray telescope “Off to save power (Feb. 25, 2025)”, low-energy charged particles “Off to save power (April 17, 2026)”, magnetometer and plasma waves “On”. The Voyager 1 page (2026-11-24) still lists four still-functioning instruments."
+   "instrumentStatus": "Voyager Spacecraft page (2026-11-16): cosmic ray telescope “Off to save power (Feb. 25, 2025)”, low-energy charged particles “Off to save power (April 17, 2026)”, magnetometer and plasma waves “On”. The Voyager 1 page (2026-11-24) still lists four still-functioning instruments.",
+   "model": {
+    "file": "models/voyager.glb",
+    "src": "nasa-voyager-spacecraft",
+    "builtHere": "Illustrative model built for this project in Blender from published dimensions (scripts/blender/build_voyager.py)",
+    "nasa3d": null
+   }
   },
   {
    "id": "voyager-2",
@@ -48,7 +61,13 @@ const data = {
    "kit": [
     "the same 11 investigations as Voyager 1"
    ],
-   "map": "voyager2"
+   "map": "voyager2",
+   "model": {
+    "file": "models/voyager.glb",
+    "src": "nasa-voyager-spacecraft",
+    "builtHere": "Illustrative model built for this project in Blender from published dimensions (scripts/blender/build_voyager.py)",
+    "nasa3d": null
+   }
   },
   {
    "id": "pioneer-10",
@@ -65,7 +84,14 @@ const data = {
     "Cosmic Ray Telescope (CRT)",
     "Geiger Tube Telescope (GTT)",
     "Imaging Photopolarimeter"
-   ]
+   ],
+   "model": {
+    "file": "models/spacecraft/pioneer-10.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "Pioneer 10",
+    "bytes": 149152,
+    "sha256": "228ab817a8bdce6514c3a28d03a7084f7a172f701d55328c01a65f3e3658ec30"
+   }
   },
   {
    "id": "pioneer-11",
@@ -79,7 +105,15 @@ const data = {
    "desc": "NASA's Pioneer 11, a sister spacecraft to Pioneer 10, was the first spacecraft to study Saturn up close. The mission ended in 1995 and Pioneer 11 is on a trajectory to take it out of the solar system.",
    "kit": [
     "Infrared Radiometer"
-   ]
+   ],
+   "model": {
+    "file": "models/spacecraft/pioneer-10.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "Pioneer 10",
+    "sameAs": "pioneer-10",
+    "bytes": 149152,
+    "sha256": "228ab817a8bdce6514c3a28d03a7084f7a172f701d55328c01a65f3e3658ec30"
+   }
   },
   {
    "id": "cassini",
@@ -95,7 +129,14 @@ const data = {
     "cameras, spectrometers, radar and radio (remote sensing)",
     "magnetic fields, mass, electrical charges and densities of atomic particles (fields and particles)"
    ],
-   "numbers": "635 GB science data collected · 294 orbits completed · 453,048 images taken"
+   "numbers": "635 GB science data collected · 294 orbits completed · 453,048 images taken",
+   "model": {
+    "file": "models/spacecraft/cassini.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "Cassini-Huygens (A)",
+    "bytes": 247468,
+    "sha256": "443c0658a786545152557944380332669f463778a9114fcf73ea8d6c91806265"
+   }
   },
   {
    "id": "new-horizons",
@@ -129,7 +170,14 @@ const data = {
    "kit": [
     "More than 50 computers control the systems on the space station.",
     "On-orbit software monitors approximately 350,000 sensors, ensuring station and crew health and safety."
-   ]
+   ],
+   "model": {
+    "file": "models/spacecraft/iss.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "International Space Station (ISS) (A)",
+    "bytes": 25308,
+    "sha256": "d4a3626e97c77f4029813673dcf1f7a0c5cb10a1fce64e29522fc30a0f3a0335"
+   }
   },
   {
    "id": "hubble",
@@ -148,7 +196,14 @@ const data = {
     "Advanced Camera for Surveys",
     "Fine Guidance Sensors"
    ],
-   "disagree": "NASA's Webb fact sheet (2026) says “Hubble orbits 560 kilometers above the Earth”; Hubble by the Numbers gives “> 5,200 watts” for the arrays (data as of 1 March 2024)."
+   "disagree": "NASA's Webb fact sheet (2026) says “Hubble orbits 560 kilometers above the Earth”; Hubble by the Numbers gives “> 5,200 watts” for the arrays (data as of 1 March 2024).",
+   "model": {
+    "file": "models/spacecraft/hubble.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "Hubble Space Telescope (A)",
+    "bytes": 133348,
+    "sha256": "c74d46dc6495dc4f556c9da270e26ee9ca474819d192d22d2d3e13007a768a06"
+   }
   },
   {
    "id": "webb",
@@ -166,7 +221,14 @@ const data = {
     "Near Infrared Spectrograph (NIRSpec)",
     "Mid Infrared Instrument (MIRI)",
     "FGS/NIRISS"
-   ]
+   ],
+   "model": {
+    "file": "models/spacecraft/webb.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "James Webb Space Telescope (A)",
+    "bytes": 2829832,
+    "sha256": "0669cac560e617987062b902e853eb83f599caf50dcbc41d043b6f316f66b994"
+   }
   },
   {
    "id": "perseverance",
@@ -183,7 +245,14 @@ const data = {
     "PIXL (X-ray spectrometer)",
     "RIMFAX (radar)",
     "Mastcam-Z"
-   ]
+   ],
+   "model": {
+    "file": "models/spacecraft/perseverance.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "Mars 2020 Perseverance Rover",
+    "bytes": 1854216,
+    "sha256": "15f44dee775077213fcdf082ce5c74e3fa3088cc26e11f6e2a45bc9193fcee67"
+   }
   },
   {
    "id": "gps",
@@ -216,6 +285,182 @@ const data = {
     "Thermal Infrared Sensor (TIRS)"
    ],
    "disagree": "USGS: “Landsat 9 collects as many as 750 scenes per day”; NASA: “Landsat 9 collects 740 scenes each day”."
+  },
+  {
+   "id": "juno",
+   "name": "Juno",
+   "src": "nasa-juno",
+   "launch": "Aug. 5, 2011",
+   "massKg": null,
+   "massNote": "Mass: 1500 kg",
+   "power": "The solar panels will produce a total of 18 kW at Earth and 400 W initially at Jupiter.",
+   "powerKind": "solar",
+   "where": "…originally slated to explore Jupiter from 2016-2017, was extended by NASA, and is now scheduled to end in September 2025.",
+   "desc": "Juno is the first solar-powered spacecraft designed by NASA to operate at such a great distance from the Sun.",
+   "kit": [
+    "Microwave Radiometer (MWR)",
+    "Jovian Infrared Auroral Mapper (JIRAM)",
+    "Magnetometer (MAG)",
+    "Gravity Science (GS)",
+    "Jovian Auroral Distributions Experiment (JADE)",
+    "Jovian Energetic Particle Detector Instrument (JEDI)",
+    "Radio and Plasma Wave Sensor (Waves)",
+    "Ultraviolet Spectrograph (UVS)",
+    "JunoCam",
+    "Stellar Reference Unit (SRU)"
+   ],
+   "size": "Three solar panel wings extend from alternate sides of the hexagon giving a total diameter of approximately 20 m.",
+   "disagree": "NSSDCA lists “Mass: 1500 kg” without saying fueled or dry, while the NASA mission page calls Juno a “four-ton probe”; no NASA page read gives a labelled launch mass in kg, so none is shown. The mission page (updated 2026-11-03) gives no status later than September 2025.",
+   "model": {
+    "file": "models/spacecraft/juno.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "Juno (A)",
+    "bytes": 679208,
+    "sha256": "8c8e7570563d94bf29248d7688cef73dd51e2ca78f614ebe79e9de98d7f7f6a2"
+   }
+  },
+  {
+   "id": "parker-solar-probe",
+   "name": "Parker Solar Probe",
+   "src": "nasa-parker-solar-probe",
+   "launch": "Aug. 12, 2018",
+   "massKg": 685,
+   "massNote": "1,510 pounds (685 kilograms) at launch",
+   "power": "This keeps the solar panels cool while near the Sun, allowing them to efficiently generate power for the spacecraft.",
+   "powerKind": "solar",
+   "where": "On Dec. 1, NASA's Parker Solar Probe completed its 30th close approach to the Sun.",
+   "desc": "Parker will fly more than seven times closer to the Sun than any spacecraft.",
+   "kit": [
+    "Fields Experiment (FIELDS)",
+    "Integrated Science Investigation of the Sun (IS☉IS)",
+    "Wide Field Imager for Solar Probe (WISPR)",
+    "Solar Wind Electrons Alphas and Protons (SWEAP)"
+   ],
+   "size": "They are just over three and a half feet (1.12 meters) long and nearly two and a half feet (0.69 meters) wide.",
+   "sizeNote": "each of the two solar arrays",
+   "disagree": "The mission page gives 685 kg at launch; NASA's “10 Things to Know” page says “about 1,400 pounds”.",
+   "model": {
+    "file": "models/spacecraft/parker-solar-probe.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "Parker Solar Probe",
+    "bytes": 195092,
+    "sha256": "beb120794f9844de9f287b5abb1add0b6307d514bc642a2bc386748565e6d7f5"
+   }
+  },
+  {
+   "id": "dawn",
+   "name": "Dawn",
+   "src": "nasa-dawn",
+   "launch": "Sept. 27, 2007",
+   "massKg": 1217.7,
+   "massNote": "Weight: 1,217.7 kilograms (2,684.6 pounds) at launch, consisting of 747.1-kg (1,647.1-pound) spacecraft,",
+   "power": "Power: Two 27-foot-by-8-foot (8.3-meter-by-2.3-meter) solar arrays, together providing more than 10 kilowatts…",
+   "powerKind": "solar",
+   "where": "After the end of the mission Dawn remained in orbit around Ceres, communications ended on 31 October 2018.",
+   "desc": "Dawn was a remarkable journey in both space and time, NASA’s first truly interplanetary spaceship.",
+   "kit": [
+    "Framing Camera (FC)",
+    "Visible & Infrared Spectrometer (VIR)",
+    "Gamma Ray and Neutron Detector (GRaND)",
+    "Gravity Science"
+   ],
+   "size": "Two solar panel wings extend 19.7 m tip-to-tip and are mounted on opposite sides of the spacecraft.",
+   "firsts": [
+    "First to orbit a main-belt asteroid",
+    "First to reach a dwarf planet"
+   ],
+   "disagree": "Three NASA masses: 1,217.7 kg fueled (2007 launch press kit), 747.1 kg without propellant (Quick Facts) and an unlabelled 725 kg (NSSDCA).",
+   "model": {
+    "file": "models/spacecraft/dawn.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "Dawn",
+    "bytes": 181068,
+    "sha256": "14923cef791cf4a38aa1b53575a19f40eb567d7f319e8f418c6dc6210915b86c"
+   }
+  },
+  {
+   "id": "messenger",
+   "name": "MESSENGER",
+   "src": "nasa-messenger",
+   "launch": "Aug. 3, 2004 (06:15:57 UT)",
+   "massKg": 1107.9,
+   "massNote": "Spacecraft Mass | 2,443 pounds (1,107.9 kilograms)",
+   "power": "Two body-mounted gallium arsenide solar panels and one nickel-hydrogen battery.",
+   "powerKind": "solar",
+   "where": "As expected, on April 30, 2015, at 19:26 UT, MESSENGER slammed into the planet’s surface at about 8,750 miles per hour (14,080 kilometers per hour), creating a new crater on Mercury.",
+   "desc": "MESSENGER (Mercury Surface, Space Environment, Geochemistry and Ranging) was the seventh Discovery-class mission, and the first spacecraft to orbit Mercury.",
+   "kit": [
+    "Mercury Dual Imaging System (MDIS)",
+    "Gamma-ray Spectrometer (GRS)",
+    "Neutron Spectrometer (NS)",
+    "X-ray Spectrometer (XRS)",
+    "Magnetometer (MAG)",
+    "Mercury Laser Altimeter (MLA)",
+    "Mercury Atmospheric and Surface Composition Spectrometer (MASCS)",
+    "Energetic Particle and Plasma Spectrometer (EPPS)",
+    "Radio Science Experiment (RS)"
+   ],
+   "size": "Main spacecraft body is 1.44 meters (57 inches) tall, 1.28 meters (50 inches) wide, and 1.85 meters (73 inches) deep",
+   "disagree": "The mission page's summary box gives “Aug. 2, 2004” (US local date); its fact table gives Aug. 3, 2004, 06:15:57 UT. Power and size come from NASA's 2011 orbit-insertion press kit; the mission page has neither.",
+   "model": {
+    "file": "models/spacecraft/messenger.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "MErcury Surface, Space ENvironment, GEochemistry, and Ranging (MESSENGER)",
+    "bytes": 220248,
+    "sha256": "e56259cd2b01a2a75b7e13beaef301dc429ee6f762ba8fc79df654aa53f36713"
+   }
+  },
+  {
+   "id": "osiris-rex",
+   "name": "OSIRIS-REx (now OSIRIS-APEX)",
+   "src": "nasa-osiris-rex",
+   "launch": "Sept. 8, 2016 (23:05 UT)",
+   "massKg": 2110,
+   "massNote": "Wet Mass (fueled): 4,650 pounds (2,110 kilograms)",
+   "power": "Two solar panels generate between 1,226 watts and 3,000 watts, depending on the spacecraft's distance from the sun.",
+   "powerKind": "solar",
+   "where": "When it delivered the sample of asteroid Bennu to Earth, the OSIRIS-REx spacecraft had completed its primary mission.",
+   "status": "2029: Spacecraft to enter orbit around asteroid Apophis",
+   "desc": "OSIRIS-REx was the first U.S. mission to collect a sample from an asteroid and deliver it to Earth.",
+   "kit": [
+    "Camera Suite (PolyCam, MapCam, SamCam) (OCAMS)",
+    "Laser Altimeter (OLA)",
+    "Visible and IR Spectrometer (OVIRS)",
+    "Thermal Emission Spectrometer (OTES)",
+    "Regolith X-ray Imaging Spectrometer (REXIS)",
+    "Touch-And-Go Sample Acquisition Mechanism (TAGSAM)"
+   ],
+   "size": "Length: 20.25 feet (6.2 meters) with solar arrays deployed",
+   "model": {
+    "file": "models/spacecraft/osiris-rex.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "OSIRIS-REx",
+    "bytes": 575004,
+    "sha256": "e846d70cc44ec33c11028714e4475c133c2320e4d8bfdce44476c3d889d27d3f"
+   }
+  },
+  {
+   "id": "tess",
+   "name": "TESS (Transiting Exoplanet Survey Satellite)",
+   "src": "nasa-tess",
+   "launch": "April 18, 2018",
+   "massKg": null,
+   "power": "At 7:53 p.m., the twin solar arrays that will power the spacecraft successfully deployed.",
+   "powerKind": "solar",
+   "where": "Nearly 6,000 colored dots scattered across the image show the locations of either confirmed or candidate exoplanets — worlds beyond our solar system — identified by the mission as of September 2025 at the end of TESS’s second extended mission.",
+   "status": "Extended mission",
+   "desc": "NASA’s TESS discovers exoplanets, worlds beyond our solar system.",
+   "kit": [
+    "Four identical wide-field cameras (“The TESS instrument comprises four identical cameras.”)"
+   ],
+   "disagree": "No NASA page read gives TESS's launch mass or dimensions. Array power is printed as 390 W (Science Writer's Guide), 400 W (2014 fact sheet), 415 W (HEASARC) and 433 W (GSFC archive).",
+   "model": {
+    "file": "models/spacecraft/tess.glb",
+    "src": "nasa-3d-resources",
+    "nasa3d": "Transiting Exoplanet Survey Satellite (TESS) (A)",
+    "bytes": 72480,
+    "sha256": "25d7a16eb5c47431e6ccc79c61cd75c7ab597862e43d1d78f12f0996009abf7d"
+   }
   }
  ],
  "rocket": {
@@ -461,5 +706,6 @@ const data = {
 };
 writeDataset('datasets/engineering/space.json', data, { dataset: 'space', version: '1.0.0', records: data.fleet.length + data.instruments.length + data.chain.length + 12,
   sources: [{ institution: 'NASA (Science, Glenn, Goddard, Earthdata, DSN), USGS, GPS.gov, DOE', url: 'https://science.nasa.gov/learn/basics-of-space-flight/', license: 'U.S. government works', notes: 'spacecraft facts, instruments, signal chain, rocket and orbit relations, RTGs, link budget' },
-    { institution: 'Moulton 1914; Yuen (ed.) 1982, JPL Publication 82-76', url: 'https://ntrs.nasa.gov/citations/19830013955', license: 'public domain / NTRS public use permitted', notes: 'read on page images' }],
-  adapter: 'scripts/ingestion/curated-space.ts', warnings: ['NASA Glenn prints MR = 10 for its own example; the inputs give 9.2.', 'Yuen prints P_R = 3.05e-16 W; its inputs give 3.2e-16 W.', 'Voyager HGA gain: 6.5e4 (48.1 dBi, Yuen) vs 47 dBi (Basics of Space Flight).', 'Hubble altitude 483 km vs 560 km; array power ~5,500 W vs >5,200 W.', 'Landsat 9: 750 vs 740 scenes per day.', 'Voyager power 474 We (1977) → 225 We (2023) is not a steady 4 W/yr, and is below Pu-238 decay alone.', 'Voyager 1 instruments on: four (mission page) vs two (spacecraft status table).'] });
+    { institution: 'Moulton 1914; Yuen (ed.) 1982, JPL Publication 82-76', url: 'https://ntrs.nasa.gov/citations/19830013955', license: 'public domain / NTRS public use permitted', notes: 'read on page images' },
+    { institution: 'NASA 3D Resources (NASA Ames Research Center and contributors)', url: 'https://github.com/nasa/NASA-3D-Resources', license: 'free and without copyright (repository README); NASA media usage guidelines', notes: 'GLB models of 12 fleet craft, copied to public/models/spacecraft' }],
+  adapter: 'scripts/ingestion/curated-space.ts', warnings: ['NASA Glenn prints MR = 10 for its own example; the inputs give 9.2.', 'Yuen prints P_R = 3.05e-16 W; its inputs give 3.2e-16 W.', 'Voyager HGA gain: 6.5e4 (48.1 dBi, Yuen) vs 47 dBi (Basics of Space Flight).', 'Hubble altitude 483 km vs 560 km; array power ~5,500 W vs >5,200 W.', 'Landsat 9: 750 vs 740 scenes per day.', 'Voyager power 474 We (1977) → 225 We (2023) is not a steady 4 W/yr, and is below Pu-238 decay alone.', 'Voyager 1 instruments on: four (mission page) vs two (spacecraft status table).', 'Juno launch mass: NSSDCA 1500 kg (unlabelled) vs “four-ton probe” (mission page); none shown.', 'TESS: no launch mass or size on any NASA page read.', 'Pioneer 11 shows the Pioneer 10 model (sister spacecraft).'] });
