@@ -1,6 +1,6 @@
 # Research merge handoff (2026-12-20)
 
-Branch `phase31/research-merge`, worktree `~/Desktop/voyager ventures/Cosmatomic-research`. The branch is on origin up to `5333874`; later commits are local. Nothing is deployed. Do not push or deploy without the owner saying so.
+Branch `phase31/research-merge`, worktree `~/Desktop/voyager ventures/Cosmatomic-research`. Batch 2 (`b1dcf6d`) passed the browser suite 168/168 and was pushed on 2026-12-20; the owner then asked for release (merge to main and `vercel deploy --prod`). Rollback target: the previous production deployment `voyager-ventures-lj9ivmsao-lodestar11.vercel.app`. Further pushes or deploys still need the owner's say-so.
 
 ## Owner decisions (2026-12-20)
 
