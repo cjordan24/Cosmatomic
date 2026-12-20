@@ -6,6 +6,7 @@
 import { useEffect } from 'react';
 import { useRoute } from '@/shared/router';
 import { useVoyager } from '@/shared/store';
+import { ENVIRONMENTS } from '@/shared/environments';
 import { CONCEPTS, GLOSSARY, SIMULATIONS } from './data';
 import { parseIndexPath, parseLevel, type IndexTab } from './helpers';
 import TocTree from './TocTree';
@@ -38,6 +39,10 @@ export default function IndexView({ path }: { path: string[] }) {
           {TABS.map((t) => (
             <a key={t.tab} href={t.href} className={`chip${tab === t.tab ? ' active' : ''}`} aria-current={tab === t.tab ? 'page' : undefined}>{t.label}</a>
           ))}
+        </nav>
+        {/* Phase 31: the four environments are entered from here on desktop (the top bar keeps its width) */}
+        <nav aria-label="Environments" className="chip-row">
+          {ENVIRONMENTS.map((e) => <a key={e.id} href={`#/${e.id}`} className="chip">{e.title}</a>)}
         </nav>
       </header>
       <div className="ix-main">

@@ -18,6 +18,11 @@ import { CONCEPTS as earthConcepts } from './concepts/earth';
 import { CONCEPTS as atmosphereConcepts } from './concepts/atmosphere';
 import { CONCEPTS as mathematicsConcepts } from './concepts/mathematics';
 import { CONCEPTS as engineeringConcepts } from './concepts/engineering';
+// Phase 31: concepts for the four environments (generated from verified research; see research/phase31)
+import { CONCEPTS as p31Time } from './concepts/p31-time';
+import { CONCEPTS as p31Dimensions } from './concepts/p31-dimensions';
+import { CONCEPTS as p31Perception } from './concepts/p31-perception';
+import { CONCEPTS as p31Traditions } from './concepts/p31-traditions';
 
 import { TERMS as physicsTerms } from './glossary/physics';
 import { TERMS as astronomyTerms } from './glossary/astronomy';
@@ -27,6 +32,7 @@ import { TERMS as earthTerms } from './glossary/earth';
 import { TERMS as atmosphereTerms } from './glossary/atmosphere';
 import { TERMS as mathematicsTerms } from './glossary/mathematics';
 import { TERMS as engineeringTerms } from './glossary/engineering';
+import { TERMS as p31Terms } from './glossary/p31';
 
 export { TAXONOMY } from './taxonomy';
 export { KNOWLEDGE_SOURCES } from './sources';
@@ -34,11 +40,13 @@ export { KNOWLEDGE_SOURCES } from './sources';
 export const CONCEPTS: Concept[] = [
   ...physicsConcepts, ...astronomyConcepts, ...chemistryConcepts, ...biologyConcepts,
   ...earthConcepts, ...atmosphereConcepts, ...mathematicsConcepts, ...engineeringConcepts,
+  ...p31Time, ...p31Dimensions, ...p31Perception, ...p31Traditions,
 ];
 
 export const GLOSSARY: GlossaryTerm[] = [
   ...physicsTerms, ...astronomyTerms, ...chemistryTerms, ...biologyTerms,
   ...earthTerms, ...atmosphereTerms, ...mathematicsTerms, ...engineeringTerms,
+  ...p31Terms,
 ];
 
 export const SIMULATIONS: SimulationSpec[] = SIMS;

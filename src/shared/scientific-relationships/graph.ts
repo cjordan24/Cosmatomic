@@ -7,8 +7,9 @@
  */
 import { allEntities, allRelationships, getEntity, type Entity, type Relationship, type RelationshipType } from './registry';
 import { getSource } from '@/shared/sources/sources';
+import { ENVIRONMENT_IDS, type EnvironmentId } from '@/shared/environments';
 
-export type EntityMode = 'atomic' | 'cosmic' | 'spectral' | 'biologic' | 'engineering' | 'meteorology' | 'index' | 'planned';
+export type EntityMode = 'atomic' | 'cosmic' | 'spectral' | 'biologic' | 'engineering' | 'meteorology' | EnvironmentId | 'index' | 'planned';
 
 /** The environment that opens an entity, read from its route; entities without a route are planned. */
 export function entityMode(e: Entity): EntityMode {
@@ -18,6 +19,8 @@ export function entityMode(e: Entity): EntityMode {
   if (e.route.startsWith('#/biologic')) return 'biologic';
   if (e.route.startsWith('#/engineering')) return 'engineering';
   if (e.route.startsWith('#/meteorology')) return 'meteorology';
+  // Phase 31 environments
+  for (const id of ENVIRONMENT_IDS) if (e.route === `#/${id}` || e.route.startsWith(`#/${id}/`) || e.route.startsWith(`#/${id}?`)) return id;
   // Expansion W5: knowledge concepts (#/index/concept/…) and simulations (#/sim/…) are not spectral views.
   if (e.route.startsWith('#/index') || e.route.startsWith('#/sim')) return 'index';
   return 'spectral';

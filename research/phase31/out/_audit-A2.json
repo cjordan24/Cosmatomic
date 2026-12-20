@@ -1,0 +1,1814 @@
+{
+ "auditor": "A2",
+ "items": [
+  {
+   "file": "R5",
+   "slug": "sensory-transduction",
+   "field": "summary",
+   "text": "Sense organs turn light, sound, touch and chemicals into electrical signals the brain can use; this conversion is called transduction.",
+   "verdict": "OVERREACH",
+   "why": "Quote only says transduction converts one form of energy into another; the list of light, sound, touch and chemicals and 'electrical signals the brain can use' are not in it.",
+   "rewrite": "During sensation, sense organs carry out transduction: converting one form of energy into another."
+  },
+  {
+   "file": "R5",
+   "slug": "sensory-transduction",
+   "field": "foundational",
+   "text": "Every sense starts with transduction: a physical energy such as light or a sound wave is changed into electrical signals.",
+   "verdict": "OVERREACH",
+   "why": "'Every sense starts with' is a generalisation not in the quote.",
+   "rewrite": "In transduction, physical energy such as light or a sound wave is converted into electrical signals the brain can understand."
+  },
+  {
+   "file": "R5",
+   "slug": "sensory-transduction",
+   "field": "foundational",
+   "text": "In the ear, hair cells in the cochlea move with a travelling wave; tiny channels on their tips open and chemicals rush in, creating an electrical signal.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not mention hair cells, the cochlea or a travelling wave; it says bending opens channels at the tips of the stereocilia.",
+   "rewrite": "In the ear, bending opens pore-like channels at the tips of the stereocilia; chemicals rush into the cells and create an electrical signal."
+  },
+  {
+   "file": "R5",
+   "slug": "sensory-transduction",
+   "field": "foundational",
+   "text": "Touch works the same way: mechanoreceptors in the skin convert texture and pressure into a form the brain can use.",
+   "verdict": "OVERREACH",
+   "why": "'Pressure' is not in the quote, which mentions only texture-related (tactile) stimuli.",
+   "rewrite": "Touch also relies on transduction: tactile stimuli such as texture are transduced by receptors in the skin called mechanoreceptors."
+  },
+  {
+   "file": "R5",
+   "slug": "sensory-transduction",
+   "field": "evidence",
+   "text": "That receptors convert physical stimuli into electrical signals carried by nerves is standard physiology described by NIH institutes.",
+   "verdict": "OVERREACH",
+   "why": "Quote is about hearing only; the generalisation to receptors in general and the 'standard physiology described by NIH institutes' framing are not in it.",
+   "rewrite": "An NIH page describes hearing as a series of steps that change sound waves in the air into electrical signals."
+  },
+  {
+   "file": "R5",
+   "slug": "sensory-adaptation",
+   "field": "summary",
+   "text": "When a stimulus stays the same, our response to it fades; this is why we stop feeling our clothes and why afterimages appear.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not mention clothes or afterimages.",
+   "rewrite": "When a stimulus is constant and unchanging, our receptors stop responding to it; this is called sensory adaptation."
+  },
+  {
+   "file": "R5",
+   "slug": "sensory-adaptation",
+   "field": "foundational",
+   "text": "Dark adaptation is one example: night vision takes around 10 minutes to switch on in a dark room.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not present dark adaptation as an example of sensory adaptation and does not mention a dark room.",
+   "rewrite": "Night vision takes around 10 minutes to turn on, a process called dark adaptation."
+  },
+  {
+   "file": "R5",
+   "slug": "sensory-adaptation",
+   "field": "foundational",
+   "text": "Staring at a coloured image and then looking at a white surface produces an afterimage, which opponent-process cells in the visual system help explain.",
+   "verdict": "OVERREACH",
+   "why": "The staring-then-white-surface procedure is not in the quote; it only says opponent cells explain why we see afterimages.",
+   "rewrite": "Specialised cells that compute the difference between pairs of colours help explain why we see afterimages."
+  },
+  {
+   "file": "R5",
+   "slug": "sensory-adaptation",
+   "field": "intermediate",
+   "text": "One proposal links adaptation to prediction: a weaker response to repeated stimuli may reflect a smaller prediction error, which helps unusual stimuli stand out.",
+   "verdict": "OVERREACH",
+   "why": "'Which helps unusual stimuli stand out' is not in the quote.",
+   "rewrite": "One proposal links adaptation to prediction: a weaker response to repeated stimuli may reflect a smaller prediction error."
+  },
+  {
+   "file": "R5",
+   "slug": "sensory-adaptation",
+   "field": "evidence",
+   "text": "That sensory responses decline under constant stimulation is well established across senses.",
+   "verdict": "OVERREACH",
+   "why": "Quote says functions and mechanisms remain debated despite much research; it does not state that the decline is 'well established across senses'.",
+   "rewrite": "Sensory adaptation has been studied extensively in psychophysics and physiology, though its functions and neuronal mechanisms remain debated."
+  },
+  {
+   "file": "R5",
+   "slug": "multisensory-integration",
+   "field": "summary",
+   "text": "The brain merges sight, sound and touch into one experience; mismatched cues create illusions like the McGurk and ventriloquism effects.",
+   "verdict": "OVERREACH",
+   "why": "Quote says perception is a unified bundle from several senses; touch, McGurk and ventriloquism illusions are not in it.",
+   "rewrite": "Most of the time we perceive the world as a unified bundle of sensations from several senses."
+  },
+  {
+   "file": "R5",
+   "slug": "multisensory-integration",
+   "field": "foundational",
+   "text": "In multisensory neurons, combined signals are boosted most when their sources are close together in space.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not mention neurons or say the boost is greatest ('most') with spatial closeness.",
+   "rewrite": "Multisensory enhancement is seen when the sources of stimulation are related to one another in space."
+  },
+  {
+   "file": "R5",
+   "slug": "multisensory-integration",
+   "field": "evidence",
+   "text": "A pre-registered study found that only a small part of this variability is linked to lipreading skill; the main causes remain unknown.",
+   "verdict": "OVERREACH",
+   "why": "'Pre-registered' and 'the main causes remain unknown' are not in this item's quote.",
+   "rewrite": "A study supported the claim that a small amount of the variability in McGurk susceptibility is attributable to lipreading skill."
+  },
+  {
+   "file": "R5",
+   "slug": "multisensory-integration",
+   "field": "evidence",
+   "text": "Because of this variability, group comparisons (for example clinical groups versus controls) have given inconsistent results, with larger studies finding smaller differences.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not say results were inconsistent, does not mention clinical groups, and does not state the causal link to variability.",
+   "rewrite": "In group comparisons of McGurk susceptibility, the studies with the largest samples have found the smallest group differences."
+  },
+  {
+   "file": "R5",
+   "slug": "multisensory-integration",
+   "field": "misconception",
+   "text": "The effect is strong on average, but some people almost always report the fused sound and others rarely or never do.",
+   "verdict": "OVERREACH",
+   "why": "'The effect is strong on average' is not in this item's quote.",
+   "rewrite": "Some people consistently perceive the fused sound on McGurk trials, while others rarely or never do and report hearing the audio syllable."
+  },
+  {
+   "file": "R5",
+   "slug": "attention-and-inattentional-blindness",
+   "field": "summary",
+   "text": "Attention lets us focus on some things, but we can then miss fully visible unexpected events, like a gorilla walking through a ball game.",
+   "verdict": "OVERREACH",
+   "why": "Quote is a definition; 'fully visible' and the gorilla example are not in it.",
+   "rewrite": "When attention is focused elsewhere, people can fail to notice unexpected objects or events; this is called inattentional blindness."
+  },
+  {
+   "file": "R5",
+   "slug": "attention-and-inattentional-blindness",
+   "field": "foundational",
+   "text": "Inattentional blindness is failing to notice something unexpected and fully visible because our attention is on something else.",
+   "verdict": "OVERREACH",
+   "why": "'Fully visible' is not in this item's quote.",
+   "rewrite": "Inattentional blindness is failing to notice unexpected objects or events because attention is focused elsewhere."
+  },
+  {
+   "file": "R5",
+   "slug": "attention-and-inattentional-blindness",
+   "field": "foundational",
+   "text": "In Simons and Chabris's 1999 study, viewers counted basketball passes; a person in a gorilla suit walked through, thumped her chest and left, and half the viewers missed her.",
+   "verdict": "OVERREACH",
+   "why": "'Basketball' is not in the quotes (they say passes by the team in white).",
+   "rewrite": "In Simons and Chabris's 1999 study, observers counted passes; a woman in a gorilla suit walked in, faced the camera, thumped her chest and walked off, and fully half the observers missed her."
+  },
+  {
+   "file": "R5",
+   "slug": "attention-and-inattentional-blindness",
+   "field": "intermediate",
+   "text": "Harder tasks make missing things more likely: keeping separate counts of two kinds of pass reduced noticing of the gorilla.",
+   "verdict": "OVERREACH",
+   "why": "The general claim 'harder tasks make missing things more likely' is not in the quote, which covers one manipulation.",
+   "rewrite": "Keeping separate counts of bounce passes and aerial passes made people less likely to notice the gorilla."
+  },
+  {
+   "file": "R5",
+   "slug": "attention-and-inattentional-blindness",
+   "field": "intermediate",
+   "text": "The 1999 study built on Neisser's earlier videos of overlapping, see-through teams, which had been largely ignored for about 20 years.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not describe Neisser's videos (overlapping, see-through teams) or say the 1999 study built on them.",
+   "rewrite": "For nearly 20 years, no studies built on Neisser's method."
+  },
+  {
+   "file": "R5",
+   "slug": "attention-and-inattentional-blindness",
+   "field": "evidence",
+   "text": "Failing to notice unexpected objects under focused attention has been found repeatedly in labs and in more natural settings.",
+   "verdict": "OVERREACH",
+   "why": "status: quote reports one result (30% missed a red cross in one display task); 'found repeatedly in labs and in more natural settings' is not in it, so 'established' is not supported by this quote.",
+   "rewrite": "In one display task, about 30 percent of people failed to detect a bright red cross moving across the display, even though it was the only coloured item and was visible for five seconds."
+  },
+  {
+   "file": "R5",
+   "slug": "attention-and-inattentional-blindness",
+   "field": "evidence",
+   "text": "Whether some people are consistently better at noticing unexpected events is unresolved; working-memory studies disagree.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not mention working-memory studies.",
+   "rewrite": "Whether some people consistently notice unexpected events, or everyone is subject to inattentional blindness because of limits on attention, remains controversial."
+  },
+  {
+   "file": "R5",
+   "slug": "attention-and-inattentional-blindness",
+   "field": "misconception",
+   "text": "Most people believe this, but experiments show that people often miss unexpected events when their attention is busy elsewhere.",
+   "verdict": "OVERREACH",
+   "why": "Quote only shows that nearly 90% believe they would spot the gorilla; 'experiments show people often miss unexpected events' is not in it (would need e.g. the 'fully half the observers missed' quote).",
+   "rewrite": "Most people share this confidence: nearly 90% believe they would spot the chest-thumping gorilla."
+  },
+  {
+   "file": "R5",
+   "slug": "visual-illusions",
+   "field": "summary",
+   "text": "Lines of equal length or circles of equal size can look different because of their surroundings; whether culture changes this is disputed.",
+   "verdict": "OVERREACH",
+   "why": "Quote covers only the Müller-Lyer lines; circles and the cultural dispute are not in it.",
+   "rewrite": "In the Müller-Lyer illusion, two lines of equal length look different in length because of inward- or outward-pointing arrowheads."
+  },
+  {
+   "file": "R5",
+   "slug": "visual-illusions",
+   "field": "foundational",
+   "text": "Such illusions show that what we see depends on context, not just on the image on the retina.",
+   "verdict": "OVERREACH",
+   "why": "'Not just on the image on the retina' is not in the quote.",
+   "rewrite": "Such illusions show that we are influenced by the context in which an object appears."
+  },
+  {
+   "file": "R5",
+   "slug": "visual-illusions",
+   "field": "foundational",
+   "text": "This led to the 'carpentered world' idea: people raised among right-angled buildings learn to see the illusion.",
+   "verdict": "OVERREACH",
+   "why": "Quote says people living among carpenter-built right angles are most susceptible; 'raised' and 'learn to see' add a developmental mechanism not stated.",
+   "rewrite": "This led to the 'carpentered world hypothesis': people living among many carpenter-built right angles are most susceptible to the illusion."
+  },
+  {
+   "file": "R5",
+   "slug": "visual-illusions",
+   "field": "foundational",
+   "text": "A 2025 review argues this cultural explanation is almost certainly false.",
+   "verdict": "OVERREACH",
+   "why": "Quotes do not call the paper a 'review'.",
+   "rewrite": "A 2025 paper by Amir and Firestone argues that this cultural-byproduct hypothesis is almost certainly false."
+  },
+  {
+   "file": "R5",
+   "slug": "visual-illusions",
+   "field": "evidence",
+   "text": "The Müller-Lyer and Ebbinghaus illusions themselves are robust demonstrations that context changes perceived size and length.",
+   "verdict": "OVERREACH",
+   "why": "status: quote describes only the Müller-Lyer figure; the Ebbinghaus illusion and 'robust' are not in it.",
+   "rewrite": "In the Müller-Lyer illusion, two lines that are the same length appear to be different lengths."
+  },
+  {
+   "file": "R5",
+   "slug": "visual-illusions",
+   "field": "evidence",
+   "text": "Evidence against a purely cultural origin includes the illusion appearing in non-human animals and in people born blind, through other senses.",
+   "verdict": "OVERREACH",
+   "why": "People born blind / other senses are not in the quote, which mentions only nonhuman animals.",
+   "rewrite": "Evidence against a purely cultural origin includes the illusion appearing in nonhuman animals from diverse ecologies."
+  },
+  {
+   "file": "R5",
+   "slug": "visual-illusions",
+   "field": "misconception",
+   "text": "That claim comes from 1960s studies whose evidence a 2025 review calls inconsistent and misreported; the question is disputed.",
+   "verdict": "OVERREACH",
+   "why": "'Inconsistent and misreported' is not in this item's quotes, and the paper is not called a review.",
+   "rewrite": "The claim draws on studies such as Segall et al. (1966); a 2025 paper by Amir and Firestone argues the evidence undermines this most popular example of cultural influence on perception."
+  },
+  {
+   "file": "R5",
+   "slug": "predictive-processing",
+   "field": "summary",
+   "text": "A family of theories says the brain constantly predicts its sensory input and updates on the errors; influential but still debated.",
+   "verdict": "OVERREACH",
+   "why": "'Family of theories' and 'influential but still debated' are not in the quote.",
+   "rewrite": "Predictive processing holds that the brain uses priors to predict its sensory input and compares those predictions with the actual input to compute prediction error."
+  },
+  {
+   "file": "R5",
+   "slug": "predictive-processing",
+   "field": "foundational",
+   "text": "Modern Bayesian models treat perception as combining prior expectations with the incoming senses to reach a best guess about the world.",
+   "verdict": "OVERREACH",
+   "why": "Quote says perception is modelled as unconscious Bayesian inference; the description of combining priors with input to reach a best guess is not in it.",
+   "rewrite": "Perceptual psychologists have recently developed Helmholtz's idea by modelling perception as unconscious Bayesian inference."
+  },
+  {
+   "file": "R5",
+   "slug": "predictive-processing",
+   "field": "foundational",
+   "text": "Predictive processing proposes that the brain predicts its sensory input, compares the prediction with what arrives, and adjusts to reduce the mismatch, called prediction error.",
+   "verdict": "OVERREACH",
+   "why": "'Adjusts to reduce the mismatch' is not in the quote, which stops at computing prediction error.",
+   "rewrite": "Predictive processing proposes that the brain predicts its sensory input and compares the prediction with the actual input to compute prediction error."
+  },
+  {
+   "file": "R5",
+   "slug": "predictive-processing",
+   "field": "evidence",
+   "text": "One philosopher of perception judges that evidence supports a general Bayesian view of perception much more than the specific predictive-processing version.",
+   "verdict": "OVERREACH",
+   "why": "'Philosopher of perception' is not in the quote.",
+   "rewrite": "One reviewer judges that current evidence supports a generic Bayesian approach to perception much more than the specific predictive-processing approach."
+  },
+  {
+   "file": "R5",
+   "slug": "predictive-processing",
+   "field": "history",
+   "text": "Rao and Ballard published their predictive-coding model of the visual cortex in Nature Neuroscience in 1999.",
+   "verdict": "OVERREACH",
+   "why": "Journal name 'Nature Neuroscience' is not in the quotes.",
+   "rewrite": "Rao and Ballard published their predictive-coding model of the visual cortex in 1999."
+  },
+  {
+   "file": "R5",
+   "slug": "predictive-processing",
+   "field": "openQuestions",
+   "text": "Whether predictive coding explains classic perceptual phenomena better than competing Bayesian models is still open.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not compare predictive coding with competing Bayesian models.",
+   "rewrite": "Predictive coding has so far produced comparatively few successful models of core perceptual phenomena such as illusions and constancies."
+  },
+  {
+   "file": "R5",
+   "slug": "reconstructive-memory-and-false-memory",
+   "field": "summary",
+   "text": "Memories are rebuilt each time we recall them, so later information and expectations can change them or even create false ones.",
+   "verdict": "OVERREACH",
+   "why": "Quote only says memory traces are not perfect recordings; rebuilding at each recall, later information and false memories are not in it.",
+   "rewrite": "Memory traces are not perfectly preserved recordings of past experiences."
+  },
+  {
+   "file": "R5",
+   "slug": "reconstructive-memory-and-false-memory",
+   "field": "foundational",
+   "text": "The DRM word-list method creates false memories in the lab: after hearing related words, people often 'remember' a linked word that was never said.",
+   "verdict": "OVERREACH",
+   "why": "'After hearing related words' and 'never said' are not in the quote.",
+   "rewrite": "In the DRM method, participants at test often report false memories for 'critical lure' words."
+  },
+  {
+   "file": "R5",
+   "slug": "reconstructive-memory-and-false-memory",
+   "field": "foundational",
+   "text": "For example, after a list such as door, glass, pane and sill, many people falsely recognised the word window.",
+   "verdict": "OVERREACH",
+   "why": "The list words (door, glass, pane, sill) are not in the quote; it gives 84%.",
+   "rewrite": "In one study, people falsely recognised the word 'window' as having been on a studied list 84% of the time."
+  },
+  {
+   "file": "R5",
+   "slug": "reconstructive-memory-and-false-memory",
+   "field": "intermediate",
+   "text": "Two main theories explain DRM false memories: spreading activation through word associations, and remembering the 'gist' of the list.",
+   "verdict": "OVERREACH",
+   "why": "Quote is truncated and names only Associative-Activation Theory; the gist theory and 'spreading activation' are not in it.",
+   "rewrite": "One of the two dominant explanations of DRM false memories is Associative-Activation Theory."
+  },
+  {
+   "file": "R5",
+   "slug": "reconstructive-memory-and-false-memory",
+   "field": "evidence",
+   "text": "The DRM false-memory effect is robust and widely replicated.",
+   "verdict": "OVERREACH",
+   "why": "'Widely replicated' is not in the quote.",
+   "rewrite": "The DRM false-memory effect is robust."
+  },
+  {
+   "file": "R5",
+   "slug": "reconstructive-memory-and-false-memory",
+   "field": "misconception",
+   "text": "Being able to recall precise details does not show a memory is true; laboratory studies confirm this.",
+   "verdict": "OVERREACH",
+   "why": "'Laboratory studies confirm this' is not in the quote.",
+   "rewrite": "Being able to recall precise details does not necessarily mean a memory is true."
+  },
+  {
+   "file": "R5",
+   "slug": "reaction-time-and-hicks-law",
+   "field": "summary",
+   "text": "Hick's law: the more equally likely choices you must pick between, the slower you respond, growing with the logarithm of the number of choices.",
+   "verdict": "OVERREACH",
+   "why": "'Equally likely' is not in the quote.",
+   "rewrite": "Hick's law: response times increase in proportion to the logarithm of the number of possible stimulus-response alternatives."
+  },
+  {
+   "file": "R5",
+   "slug": "reaction-time-and-hicks-law",
+   "field": "equation",
+   "text": "RT = a + b · log₂(n)",
+   "verdict": "OVERREACH",
+   "why": "Quote states only proportionality to the logarithm; the intercept a, the base-2 log and the 'equally likely alternatives' condition in the name are not in it (the validity note admits this).",
+   "rewrite": "RT increases in proportion to log(n)"
+  },
+  {
+   "file": "R5",
+   "slug": "apophenia-and-the-clustering-illusion",
+   "field": "summary",
+   "text": "People tend to find meaningful patterns in random data; the 'hot hand' shows how hard it is to tell real streaks from chance.",
+   "verdict": "OVERREACH",
+   "why": "The hot-hand clause is not in this quote.",
+   "rewrite": "People tend to perceive meaningful patterns in random data; face pareidolia is a common form of this."
+  },
+  {
+   "file": "R5",
+   "slug": "apophenia-and-the-clustering-illusion",
+   "field": "foundational",
+   "text": "Face pareidolia, seeing faces in clouds, mountains or everyday objects, is a common example.",
+   "verdict": "OVERREACH",
+   "why": "Clouds, mountains and everyday objects are not in the quote.",
+   "rewrite": "Face pareidolia, seeing faces in non-face objects or patterns, is a common example."
+  },
+  {
+   "file": "R5",
+   "slug": "apophenia-and-the-clustering-illusion",
+   "field": "evidence",
+   "text": "Face pareidolia is a robust, common experience, and monkeys also appear to see faces in objects.",
+   "verdict": "OVERREACH",
+   "why": "status: quote says only that pareidolia is not restricted to humans; 'robust, common' and 'monkeys' are not in it.",
+   "rewrite": "Studies have shown that face pareidolia is not restricted to human cognition."
+  },
+  {
+   "file": "R5",
+   "slug": "apophenia-and-the-clustering-illusion",
+   "field": "evidence",
+   "text": "The bias also affects replications of the original study, not just the first paper.",
+   "verdict": "UNSUPPORTED",
+   "why": "Quote is about how bias size varies with sequence and streak length; it does not mention replications (that is in evidence[1]'s quote).",
+   "rewrite": ""
+  },
+  {
+   "file": "R5",
+   "slug": "apophenia-and-the-clustering-illusion",
+   "field": "history",
+   "text": "The authors later compared the error researchers made to the Monty Hall puzzle, where people fail to use available information correctly.",
+   "verdict": "OVERREACH",
+   "why": "Quote says researchers 'may' neglect information; text states as fact that researchers made the error.",
+   "rewrite": "The authors compared how researchers may neglect available information in designing and analysing experiments with how people fail to update correctly in the Monty Hall problem."
+  },
+  {
+   "file": "R5",
+   "slug": "term:transduction",
+   "field": "term",
+   "text": "The conversion of one form of energy, such as light or sound, into electrical signals the nervous system can use.",
+   "verdict": "OVERREACH",
+   "why": "'Such as light or sound' and 'electrical signals the nervous system can use' are not in the quote.",
+   "rewrite": "The conversion of one form of energy into another, carried out by the sense organs during sensation."
+  },
+  {
+   "file": "R5",
+   "slug": "term:receptor",
+   "field": "term",
+   "text": "A specialised cell, such as a photoreceptor in the retina, that turns a physical stimulus into electrical signals.",
+   "verdict": "OVERREACH",
+   "why": "Quote covers photoreceptors and light only; the general definition of a receptor is not in it.",
+   "rewrite": "A specialised cell, such as a photoreceptor in the retina, that turns light into electrical signals."
+  },
+  {
+   "file": "R5",
+   "slug": "term:afterimage",
+   "field": "term",
+   "text": "An image that remains, often in opposite colours, after staring at a stimulus and then looking at a blank surface; explained by opponent-process cells.",
+   "verdict": "OVERREACH",
+   "why": "Opposite colours and the staring-then-blank-surface procedure are not in the quote.",
+   "rewrite": "A lingering visual image that opponent-process cells, which compute differences between colours, help explain."
+  },
+  {
+   "file": "R5",
+   "slug": "term:mcgurk-effect",
+   "field": "term",
+   "text": "An audiovisual speech illusion in which a mismatched voice and face produce a heard syllable that was in neither, such as /dɑ/ from audio /bɑ/ and video /gɑ/.",
+   "verdict": "OVERREACH",
+   "why": "The /dɑ/ from /bɑ/+/gɑ/ example and 'a syllable that was in neither' are not in this term's quote.",
+   "rewrite": "A classic audiovisual speech illusion in which mismatched heard and seen syllables can lead to a fused percept."
+  },
+  {
+   "file": "R5",
+   "slug": "term:predictive-coding",
+   "field": "term",
+   "text": "A theory in which the brain predicts its sensory input and passes forward only the errors between prediction and input.",
+   "verdict": "OVERREACH",
+   "why": "Quote describes feedback carrying predictions and feedforward carrying residual errors in visual cortex; 'passes forward only the errors' is stronger than stated.",
+   "rewrite": "A theory in which feedback connections carry predictions of lower-level activity and feedforward connections carry the leftover (residual) errors."
+  },
+  {
+   "file": "R5",
+   "slug": "term:false-memory",
+   "field": "term",
+   "text": "Remembering something that did not happen, for example a word that was never on a studied list.",
+   "verdict": "OVERREACH",
+   "why": "The word-list example is not in the quote.",
+   "rewrite": "Remembering events that did not actually happen."
+  },
+  {
+   "file": "R5",
+   "slug": "term:pareidolia",
+   "field": "term",
+   "text": "Seeing faces or other meaningful forms in non-face objects or random patterns, such as clouds.",
+   "verdict": "OVERREACH",
+   "why": "'Other meaningful forms' and clouds are not in the quote.",
+   "rewrite": "Seeing faces in non-face objects or patterns."
+  },
+  {
+   "file": "R5",
+   "slug": "term:clustering-illusion",
+   "field": "term",
+   "text": "Reading streaks in chance sequences as meaningful; its best-known example, the basketball hot-hand fallacy, has been re-analysed and contested.",
+   "verdict": "OVERREACH",
+   "why": "Quote says intuitive ideas of randomness depart from the laws of chance; streaks and the hot-hand re-analysis are not in it.",
+   "rewrite": "A case of people's intuitive ideas about randomness departing systematically from the laws of chance."
+  },
+  {
+   "file": "R6",
+   "slug": "theories-of-consciousness",
+   "field": "summary",
+   "text": "Rival theories propose which brain processes make a state conscious; a large preregistered test challenged both theories it compared.",
+   "verdict": "OVERREACH",
+   "why": "'Large preregistered' and 'rival theories propose which brain processes make a state conscious' are not in the quote.",
+   "rewrite": "A test of integrated information theory and global neuronal workspace theory found results that fit some predictions of each while substantially challenging key tenets of both."
+  },
+  {
+   "file": "R6",
+   "slug": "theories-of-consciousness",
+   "field": "foundational",
+   "text": "Philosopher David Chalmers called it the 'hard problem': we can study how the brain processes information, but it is unexplained why that processing feels like anything at all.",
+   "verdict": "OVERREACH",
+   "why": "'Philosopher' and 'we can study how the brain processes information' are not in the quotes.",
+   "rewrite": "David Chalmers framed the 'hard problem': it is widely agreed that experience arises from a physical basis, but there is no good explanation of why and how it does."
+  },
+  {
+   "file": "R6",
+   "slug": "theories-of-consciousness",
+   "field": "foundational",
+   "text": "Global workspace theory, first proposed by Bernard Baars and developed in neural form by Stanislas Dehaene and colleagues, says content becomes conscious when it is broadcast across a brain-wide network so many systems can use it.",
+   "verdict": "OVERREACH",
+   "why": "Quotes say workspace contents are globally broadcast and accessible to further systems; 'content becomes conscious when' broadcast and 'brain-wide' are not stated.",
+   "rewrite": "Global workspace theory was first proposed by Bernard Baars as a cognitive model and developed in neural form by Stanislas Dehaene and colleagues; in it, workspace contents are globally broadcast and accessible to further systems."
+  },
+  {
+   "file": "R6",
+   "slug": "theories-of-consciousness",
+   "field": "foundational",
+   "text": "Predictive processing views treat the brain as a prediction machine and conscious experience as shaped by its best models of the causes of sensory input.",
+   "verdict": "OVERREACH",
+   "why": "Quote says nothing about conscious experience being shaped by the brain's models.",
+   "rewrite": "Predictive processing views treat the brain as a hierarchical prediction machine that constantly generates and updates internal models to reduce the mismatch between sensory input and expectations."
+  },
+  {
+   "file": "R6",
+   "slug": "theories-of-consciousness",
+   "field": "intermediate",
+   "text": "In a theory's own terms, the global workspace is not a fixed structure but a changing network of long-range neurons that become active together.",
+   "verdict": "OVERREACH",
+   "why": "'Long-range neurons' and 'become active together' are not in the quote.",
+   "rewrite": "In global workspace theory, the workspace is not a rigid neural structure but a rapidly changing network, typically only a subset of all workspace neurons."
+  },
+  {
+   "file": "R6",
+   "slug": "theories-of-consciousness",
+   "field": "misconception",
+   "text": "Several theories compete and none is agreed; a major preregistered test found problems for both theories it compared.",
+   "verdict": "OVERREACH",
+   "why": "'Major preregistered' and 'several theories compete' are not in the quotes.",
+   "rewrite": "There is no agreed theory of consciousness, and a recent test of two leading theories substantially challenged key tenets of both."
+  },
+  {
+   "file": "R6",
+   "slug": "theories-of-consciousness",
+   "field": "history",
+   "text": "The Cogitate adversarial collaboration published its first head-to-head test of IIT and global neuronal workspace theory in Nature in April 2025.",
+   "verdict": "OVERREACH",
+   "why": "'Cogitate', 'first head-to-head' and the journal 'Nature' are not in the quote.",
+   "rewrite": "An adversarial test of global neuronal workspace theory and IIT was published on 30 April 2025."
+  },
+  {
+   "file": "R6",
+   "slug": "sleep-stages",
+   "field": "summary",
+   "text": "Sleep alternates between three non-REM stages and REM sleep in repeating cycles of roughly 80-100 minutes through the night.",
+   "verdict": "OVERREACH",
+   "why": "Quote mentions two phases (REM and non-REM), not three non-REM stages.",
+   "rewrite": "Sleep cycles between REM and non-REM sleep, and the cycle starts over every 80 to 100 minutes."
+  },
+  {
+   "file": "R6",
+   "slug": "sleep-stages",
+   "field": "evidence",
+   "text": "Sleep stages are classified in sleep studies from recordings of brain waves, eye movements and muscle activity.",
+   "verdict": "OVERREACH",
+   "why": "Muscle activity is not in the quote.",
+   "rewrite": "Sleep studies classify sleep phases and stages from sensor recordings of eye movements and brain activity."
+  },
+  {
+   "file": "R6",
+   "slug": "sleep-stages",
+   "field": "evidence",
+   "text": "Spindles are linked to memory consolidation, but much of the evidence is correlational and the mechanism in the cortex is still unclear.",
+   "verdict": "OVERREACH",
+   "why": "Quotes do not mention memory consolidation, do not say most evidence is correlational, and say 'in vivo', not 'in the cortex'.",
+   "rewrite": "Correlational studies cannot settle what spindles do, so direct manipulation is needed; how neuronal plasticity is induced and regulated during spindles in living brains remains to be determined."
+  },
+  {
+   "file": "R6",
+   "slug": "dreaming-rem-and-lucid-dreams",
+   "field": "summary",
+   "text": "Dreams happen in all sleep stages but are most vivid in REM; lucid dreams have been verified in the lab with pre-agreed eye signals.",
+   "verdict": "OVERREACH",
+   "why": "Lab verification of lucid dreams with eye signals is not in this item's quote.",
+   "rewrite": "Dreams can happen in all stages of sleep but are usually most vivid in REM sleep."
+  },
+  {
+   "file": "R6",
+   "slug": "dreaming-rem-and-lucid-dreams",
+   "field": "foundational",
+   "text": "People spend about two hours a night dreaming but forget most of it, and dreams are usually most vivid in REM sleep.",
+   "verdict": "OVERREACH",
+   "why": "Quote says people 'may not remember' most dreams; 'forget most of it' drops the hedge.",
+   "rewrite": "People spend about two hours each night dreaming but may not remember most of it, and dreams are usually most vivid in REM sleep."
+  },
+  {
+   "file": "R6",
+   "slug": "dreaming-rem-and-lucid-dreams",
+   "field": "foundational",
+   "text": "Dreaming was once tied only to REM sleep, but people woken from non-REM sleep report dreams or dream-like thoughts in up to 70% of awakenings.",
+   "verdict": "OVERREACH",
+   "why": "'Dreaming was once tied only to REM sleep' is not in the quote.",
+   "rewrite": "People woken from non-REM sleep report dreams or related sleep mentation in up to 70% of awakenings."
+  },
+  {
+   "file": "R6",
+   "slug": "dreaming-rem-and-lucid-dreams",
+   "field": "intermediate",
+   "text": "The standard signal is left-right-left-right eye movements, which make a distinctive large trace on the electrooculogram during verified REM sleep.",
+   "verdict": "OVERREACH",
+   "why": "'Standard' and 'during verified REM sleep' are not in the quote.",
+   "rewrite": "The left-right-left-right eye signal is easy to see on the horizontal electrooculogram as four consecutive full-scale movements, larger than typical REMs."
+  },
+  {
+   "file": "R6",
+   "slug": "dreaming-rem-and-lucid-dreams",
+   "field": "evidence",
+   "text": "Lucid dreams are mostly a REM-sleep phenomenon.",
+   "verdict": "OVERREACH",
+   "why": "status: quote hedges with 'research suggests'; text states it flatly as established.",
+   "rewrite": "Research suggests lucid dreams are predominantly a REM-sleep phenomenon."
+  },
+  {
+   "file": "R6",
+   "slug": "dreaming-rem-and-lucid-dreams",
+   "field": "evidence",
+   "text": "Claims by some meditation practitioners of keeping lucid awareness through the whole night, including dreamless sleep, have not been confirmed with physiological measures.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not say who made the claims (meditation practitioners) or what they were (lucidity all night, dreamless sleep).",
+   "rewrite": "Certain claims about sustained lucid awareness during sleep have not been corroborated with physiological measures."
+  },
+  {
+   "file": "R6",
+   "slug": "dreaming-rem-and-lucid-dreams",
+   "field": "evidence",
+   "text": "A systematic review of 36,533 people found that 7.6% of the general population, 28.3% of students and 31.9% of psychiatric patients had at least one episode of sleep paralysis.",
+   "verdict": "OVERREACH",
+   "why": "Quote says 'aggregating across studies'; 'systematic review' is not in it.",
+   "rewrite": "Pooling studies with a total of 36,533 people, 7.6% of the general population, 28.3% of students and 31.9% of psychiatric patients had had at least one episode of sleep paralysis."
+  },
+  {
+   "file": "R6",
+   "slug": "dreaming-rem-and-lucid-dreams",
+   "field": "misconception",
+   "text": "Dreams can occur in every sleep stage; REM dreams are just usually more vivid.",
+   "verdict": "OVERREACH",
+   "why": "Quote says most dreaming is in REM and some in non-REM; 'every sleep stage' and 'REM dreams are usually more vivid' are not in this item's quote.",
+   "rewrite": "Most dreaming happens in REM sleep, but some also occurs in non-REM sleep."
+  },
+  {
+   "file": "R6",
+   "slug": "hallucinations-and-altered-states",
+   "field": "summary",
+   "text": "Hallucinations occur in illness and in healthy people; near-death and out-of-body reports are studied as experiences, with brain explanations under study.",
+   "verdict": "OVERREACH",
+   "why": "Quote gives only voice-hearing prevalence in the general population; illness, near-death and out-of-body content are not in it.",
+   "rewrite": "Studies estimate that 5% to 28% of the general population hear voices."
+  },
+  {
+   "file": "R6",
+   "slug": "hallucinations-and-altered-states",
+   "field": "foundational",
+   "text": "Many healthy people hallucinate while falling asleep (hypnagogic) or waking up (hypnopompic); one review found rates of 25% and 18%.",
+   "verdict": "OVERREACH",
+   "why": "The 25%/18% figures come from Ohayon (2000), not 'one review'; quote says 'experience', not specifically hallucination.",
+   "rewrite": "Healthy people commonly hear voices while falling asleep or waking up; Ohayon (2000) found that 25% of the general population reported a hypnagogic experience and 18% a hypnopompic one."
+  },
+  {
+   "file": "R6",
+   "slug": "hallucinations-and-altered-states",
+   "field": "foundational",
+   "text": "In Charles Bonnet syndrome, people without mental illness see formed visual hallucinations while knowing they are not real.",
+   "verdict": "OVERREACH",
+   "why": "'People without mental illness' and 'Charles Bonnet syndrome' are not in the quote.",
+   "rewrite": "The condition typically involves formed visual hallucinations, with insight that the experience is not real."
+  },
+  {
+   "file": "R6",
+   "slug": "hallucinations-and-altered-states",
+   "field": "foundational",
+   "text": "In an out-of-body experience people feel located outside and above their physical body, looking back down at it.",
+   "verdict": "OVERREACH",
+   "why": "'Looking back down at it' is not in the quote, and 'typically' is dropped.",
+   "rewrite": "During an out-of-body experience, patients typically identify with an illusory body outside themselves and feel elevated above their physical body."
+  },
+  {
+   "file": "R6",
+   "slug": "hallucinations-and-altered-states",
+   "field": "intermediate",
+   "text": "In older adults, hallucinations are linked to declining senses or cognition, poor sleep, and stressors like loneliness and bereavement.",
+   "verdict": "OVERREACH",
+   "why": "Loneliness and bereavement are not in the quote, which says only 'psychosocial stressors'.",
+   "rewrite": "In older adults, hallucinations are associated with declining sensory or cognitive function, poor sleep and psychosocial stressors."
+  },
+  {
+   "file": "R6",
+   "slug": "hallucinations-and-altered-states",
+   "field": "evidence",
+   "text": "In prospective studies of cardiac-arrest survivors, between 6.3% and 39.3% reported a near-death experience.",
+   "verdict": "OVERREACH",
+   "why": "'Prospective' is not in the quote.",
+   "rewrite": "In the included studies of cardiac arrest, between 6.3% and 39.3% of people reported a near-death experience."
+  },
+  {
+   "file": "R6",
+   "slug": "hallucinations-and-altered-states",
+   "field": "evidence",
+   "text": "Bursts of gamma brain activity and connectivity have been recorded in the first minutes after cardiac arrest and are proposed as a possible physical correlate of near-death recollections.",
+   "verdict": "OVERREACH",
+   "why": "'Proposed as a possible physical correlate of near-death recollections' is not in the quote.",
+   "rewrite": "Increased gamma oscillations and functional connectivity have been seen in EEG recordings in the first five minutes after cardiac arrest."
+  },
+  {
+   "file": "R6",
+   "slug": "hallucinations-and-altered-states",
+   "field": "evidence",
+   "text": "Out-of-body experiences in some neurological patients followed damage to, dysfunction of, or electrical stimulation at the temporoparietal junction, a region that receives balance (vestibular) signals.",
+   "verdict": "OVERREACH",
+   "why": "'A region that receives balance (vestibular) signals' is not in the quote.",
+   "rewrite": "Out-of-body experiences in some neurological patients followed damage to, dysfunction of, or electrical stimulation at the temporoparietal junction (TPJ)."
+  },
+  {
+   "file": "R6",
+   "slug": "placebo-and-nocebo-effects",
+   "field": "summary",
+   "text": "Expecting help can bring modest benefits, mainly in self-reported outcomes like pain; expecting harm can bring side effects (nocebo).",
+   "verdict": "OVERREACH",
+   "why": "Expectation as the cause and the nocebo clause are not in the quote.",
+   "rewrite": "Placebo treatments produced no major health benefits in general, although on average they had a modest effect on patient-reported outcomes such as pain."
+  },
+  {
+   "file": "R6",
+   "slug": "placebo-and-nocebo-effects",
+   "field": "foundational",
+   "text": "Negative expectations behind nocebo effects can come from warnings, past experience, watching others and how clinicians communicate.",
+   "verdict": "OVERREACH",
+   "why": "'How clinicians communicate' is not in the quote (which is truncated after social observation).",
+   "rewrite": "Negative expectations behind nocebo effects can come from verbal suggestions, prior learning and social observation."
+  },
+  {
+   "file": "R6",
+   "slug": "placebo-and-nocebo-effects",
+   "field": "foundational",
+   "text": "Expectation and learning, including conditioning, are the two most studied mechanisms of placebo and nocebo effects.",
+   "verdict": "OVERREACH",
+   "why": "Quote says 'frequently studied', not 'the two most studied'; 'conditioning' is not in it.",
+   "rewrite": "Expectations and learning are two frequently studied mechanisms of placebo and nocebo effects."
+  },
+  {
+   "file": "R6",
+   "slug": "placebo-and-nocebo-effects",
+   "field": "evidence",
+   "text": "Bigger placebo effects were seen with physical placebos such as sham acupuncture, outcomes involving the patient, and small trials.",
+   "verdict": "OVERREACH",
+   "why": "'Small trials' is not in the quote, which is truncated after patient-involved outcomes.",
+   "rewrite": "Larger placebo effects were associated with physical placebos such as sham acupuncture and with patient-involved outcomes."
+  },
+  {
+   "file": "R6",
+   "slug": "placebo-and-nocebo-effects",
+   "field": "evidence",
+   "text": "In a large statin trial, extra muscle side effects appeared only when patients and doctors knew the drug was being given, consistent with a nocebo effect.",
+   "verdict": "OVERREACH",
+   "why": "'Large' trial is not in the quote.",
+   "rewrite": "In a statin trial, the authors proposed that excess muscle side effects occurred only when patients and doctors knew atorvastatin was being given, consistent with a nocebo effect."
+  },
+  {
+   "file": "R6",
+   "slug": "placebo-and-nocebo-effects",
+   "field": "evidence",
+   "text": "NIH-supported research has suggested placebos may help even when patients know they are taking one.",
+   "verdict": "OVERREACH",
+   "why": "'NIH-supported' is not in the quote.",
+   "rewrite": "One study suggested placebos may help even when patients know they are taking one."
+  },
+  {
+   "file": "R6",
+   "slug": "placebo-and-nocebo-effects",
+   "field": "evidence",
+   "text": "Most pharmacological studies of placebo and nocebo effects used healthy volunteers, so their clinical relevance is still open.",
+   "verdict": "OVERREACH",
+   "why": "Quote's referent ('most of them') is unspecified; 'pharmacological' and 'clinical relevance is still open' are not in it.",
+   "rewrite": "Most of the studies reviewed recruited healthy participants rather than patients."
+  },
+  {
+   "file": "R6",
+   "slug": "placebo-and-nocebo-effects",
+   "field": "misconception",
+   "text": "The Cochrane review did not find important clinical effects in general; effects are mostly modest and on self-reported symptoms.",
+   "verdict": "OVERREACH",
+   "why": "'Effects are mostly modest and on self-reported symptoms' is not in this item's quote.",
+   "rewrite": "The Cochrane review did not find that placebo interventions have important clinical effects in general."
+  },
+  {
+   "file": "R6",
+   "slug": "confirmation-bias-and-belief-formation",
+   "field": "summary",
+   "text": "People tend to seek and favour evidence for what they already believe, and beliefs can outlast the evidence that created them.",
+   "verdict": "OVERREACH",
+   "why": "'Beliefs can outlast the evidence that created them' is not in the quote.",
+   "rewrite": "People tend to search for, interpret, favour and recall information that supports what they already believe."
+  },
+  {
+   "file": "R6",
+   "slug": "confirmation-bias-and-belief-formation",
+   "field": "foundational",
+   "text": "A classic test gives people a hypothesis about someone's personality and sees whether they choose interview questions that can only confirm it.",
+   "verdict": "OVERREACH",
+   "why": "'Classic' and 'questions that can only confirm it' are not in the quote.",
+   "rewrite": "In one test, participants are given a hypothesis about an interviewee's personality (for example, extroverted) and choose which questions to ask to evaluate it."
+  },
+  {
+   "file": "R6",
+   "slug": "confirmation-bias-and-belief-formation",
+   "field": "evidence",
+   "text": "Confirmation bias is widely discussed, but a 2021 review found no study offering a reliable objective measure of individual differences in it.",
+   "verdict": "OVERREACH",
+   "why": "'Widely discussed', '2021' and 'individual differences' are not in the quote.",
+   "rewrite": "A review found that no study has reported a reliable, objective measure of confirmation bias."
+  },
+  {
+   "file": "R6",
+   "slug": "confirmation-bias-and-belief-formation",
+   "field": "evidence",
+   "text": "As of 2019, large replication projects had not yet targeted dissonance theory, and reviewers argued its classic experiments mix up key variables.",
+   "verdict": "OVERREACH",
+   "why": "'Large' replication projects and 'classic experiments mix up key variables' go beyond the quotes, which name only the commitment variable.",
+   "rewrite": "Replication projects had not yet focused on dissonance theory, and reviewers called the commitment variable the archetype of a confounded variable."
+  },
+  {
+   "file": "R6",
+   "slug": "confirmation-bias-and-belief-formation",
+   "field": "history",
+   "text": "Leon Festinger introduced cognitive dissonance theory in 1957, and it has been studied for more than six decades.",
+   "verdict": "OVERREACH",
+   "why": "Festinger and 1957 are not in this item's quote.",
+   "rewrite": "Cognitive dissonance theory has been studied for more than six decades."
+  },
+  {
+   "file": "R6",
+   "slug": "agency-detection-and-magical-thinking",
+   "field": "summary",
+   "text": "A proposed over-sensitive 'agent detector' may feed belief in unseen agents, but tests are mixed; magical thinking is normal in young children.",
+   "verdict": "OVERREACH",
+   "why": "'Tests are mixed' and the magical-thinking-in-children clause are not in the quote.",
+   "rewrite": "The evolutionary claim that an over-sensitive agent detector underlies supernatural belief so far lacks clear empirical support."
+  },
+  {
+   "file": "R6",
+   "slug": "agency-detection-and-magical-thinking",
+   "field": "foundational",
+   "text": "Some evolutionary accounts of religion propose a 'hyperactive agency detection device' (HADD) that errs toward seeing agents, because missing a real one was costlier.",
+   "verdict": "OVERREACH",
+   "why": "'Because missing a real one was costlier' is not in the quote.",
+   "rewrite": "Some evolutionary accounts of religion propose a 'hyperactive agency detection device' (HADD) that may have given an adaptive advantage by over-estimating the presence of other agents."
+  },
+  {
+   "file": "R6",
+   "slug": "agency-detection-and-magical-thinking",
+   "field": "foundational",
+   "text": "Magical thinking means judging causes in ways that do not follow rational laws or known science, such as 'mind over matter'.",
+   "verdict": "OVERREACH",
+   "why": "'Mind over matter' is not in the quote.",
+   "rewrite": "Magical thinking means judging causal relationships in ways that do not follow rational laws or known scientific principles."
+  },
+  {
+   "file": "R6",
+   "slug": "agency-detection-and-magical-thinking",
+   "field": "foundational",
+   "text": "In adults it shows up in everyday superstitions such as lucky charms and omens.",
+   "verdict": "OVERREACH",
+   "why": "Quote says 'outside of the clinical domain', not 'in adults'.",
+   "rewrite": "Outside clinical settings, it may show up in everyday superstitions about lucky charms or omens."
+  },
+  {
+   "file": "R6",
+   "slug": "agency-detection-and-magical-thinking",
+   "field": "foundational",
+   "text": "Researchers have also documented performance rituals, such as those used by American baseball players, intended to bring success.",
+   "verdict": "OVERREACH",
+   "why": "'Intended to bring success' is not in the quote.",
+   "rewrite": "Gmelch (1971) observed that American baseball players used specific rituals."
+  },
+  {
+   "file": "R6",
+   "slug": "agency-detection-and-magical-thinking",
+   "field": "evidence",
+   "text": "When believers had to classify ambiguous images as faces or houses, they showed no bias toward seeing agents; sceptics were the more biased group.",
+   "verdict": "OVERREACH",
+   "why": "'Sceptics were the more biased group' is not in the quote.",
+   "rewrite": "When paranormal believers had to classify stimuli as agents or non-agents, they showed no bias toward detecting agents."
+  },
+  {
+   "file": "R6",
+   "slug": "agency-detection-and-magical-thinking",
+   "field": "misconception",
+   "text": "The agency-detection origin of supernatural belief is a proposal with mixed, unclear evidence, and the research does not test whether any belief is true.",
+   "verdict": "OVERREACH",
+   "why": "'Mixed' evidence and 'does not test whether any belief is true' are not in the quote.",
+   "rewrite": "The evolutionary claim that agency detection is the origin of supernatural belief so far lacks clear empirical support."
+  },
+  {
+   "file": "R6",
+   "slug": "social-learning-and-cultural-transmission",
+   "field": "summary",
+   "text": "People copy others' behaviour and ideas; biases in who and what we copy, such as conformity, shape how culture spreads and persists.",
+   "verdict": "OVERREACH",
+   "why": "Biases such as conformity shaping how culture spreads and persists are not in the quote.",
+   "rewrite": "Cultural transmission happens when individuals imitate, learn or otherwise adopt the cultural variants of others."
+  },
+  {
+   "file": "R6",
+   "slug": "social-learning-and-cultural-transmission",
+   "field": "foundational",
+   "text": "Cultural transmission happens when individuals imitate, learn or adopt the cultural variants of others, whether from parents, other adults or peers.",
+   "verdict": "OVERREACH",
+   "why": "'Parents, other adults or peers' is not in the quote.",
+   "rewrite": "Cultural transmission happens when individuals imitate, learn or otherwise adopt the cultural variants of other individuals."
+  },
+  {
+   "file": "R6",
+   "slug": "social-learning-and-cultural-transmission",
+   "field": "foundational",
+   "text": "People are biased in which individuals or variants they copy; frequency-dependent bias depends on how common a variant is, not on its quality.",
+   "verdict": "OVERREACH",
+   "why": "The definition of frequency-dependent bias ('not on its quality') is not in the quote.",
+   "rewrite": "During transmission, people may be biased in which individuals, or which variants, they copy."
+  },
+  {
+   "file": "R6",
+   "slug": "social-learning-and-cultural-transmission",
+   "field": "foundational",
+   "text": "Models also include other biases, such as copying successful (payoff) or prestigious individuals.",
+   "verdict": "OVERREACH",
+   "why": "Quote only names payoff, direct and prestige bias; glossing payoff bias as copying 'successful' individuals is not in it.",
+   "rewrite": "Models also include other transmission biases, such as payoff bias, direct bias and prestige bias."
+  },
+  {
+   "file": "R6",
+   "slug": "social-learning-and-cultural-transmission",
+   "field": "foundational",
+   "text": "In Solomon Asch's 1950s experiments, a real participant judged line lengths after a group of planted confederates gave wrong answers.",
+   "verdict": "OVERREACH",
+   "why": "'1950s' is not in this item's quote.",
+   "rewrite": "In Asch's original experiment, 6 to 8 confederates were told to give false answers when matching a line to three reference lines."
+  },
+  {
+   "file": "R6",
+   "slug": "social-learning-and-cultural-transmission",
+   "field": "intermediate",
+   "text": "Conversation shapes shared memory: when one person recalls some details, listeners also become less able to recall related details that were left out.",
+   "verdict": "OVERREACH",
+   "why": "Quote says only that retrieval-induced forgetting patterns appear in listeners too; the explanation of what that means is not in it.",
+   "rewrite": "When people talk about the past, retrieval-induced forgetting appears not only in the speaker but also in the listener."
+  },
+  {
+   "file": "R6",
+   "slug": "social-learning-and-cultural-transmission",
+   "field": "evidence",
+   "text": "A 2023 replication with 210 participants found a 33% error rate, falling to 25% when correct answers earned money.",
+   "verdict": "OVERREACH",
+   "why": "status and number: '210 participants' is not in the quote, and 'established' rests on a single replication.",
+   "rewrite": "A replication found a 33% error rate in the standard line task, falling to 25% when correct answers were incentivised."
+  },
+  {
+   "file": "R6",
+   "slug": "social-learning-and-cultural-transmission",
+   "field": "misconception",
+   "text": "Dozens of replications, including a 2023 study, found substantial conformity, though rates vary by sample and incentives.",
+   "verdict": "OVERREACH",
+   "why": "'Dozens of replications', 'a 2023 study' and 'rates vary by sample and incentives' are not in this item's quote.",
+   "rewrite": "Asch's result has been replicated remarkably consistently."
+  },
+  {
+   "file": "R6",
+   "slug": "term:nrem-sleep",
+   "field": "term",
+   "text": "The part of sleep without rapid eye movements, divided into three stages from light to deep sleep.",
+   "verdict": "OVERREACH",
+   "why": "'Without rapid eye movements' and 'from light to deep' are not in the quote.",
+   "rewrite": "The type of sleep other than REM sleep, which scientists divide into three stages."
+  },
+  {
+   "file": "R6",
+   "slug": "term:rem-sleep",
+   "field": "term",
+   "text": "Sleep with rapid eye movements and near-waking brain activity, in which most vivid dreaming happens and limb muscles are temporarily paralysed.",
+   "verdict": "OVERREACH",
+   "why": "Vivid dreaming and limb paralysis are not in this term's quote.",
+   "rewrite": "Sleep in which the eyes move rapidly behind closed eyelids and brain-wave activity becomes closer to that of wakefulness."
+  },
+  {
+   "file": "R6",
+   "slug": "term:sleep-spindle",
+   "field": "term",
+   "text": "A brief burst of 9-15 Hz brain waves during non-REM sleep, most common in stage 2 and generated by the thalamus.",
+   "verdict": "OVERREACH",
+   "why": "'Brief burst', 'most common in stage 2' and 'generated by the thalamus' are not in this term's quote.",
+   "rewrite": "A rhythm visible in the EEG during non-REM sleep, divided in humans into fast (12–15 Hz) and slow (9–12 Hz) spindles."
+  },
+  {
+   "file": "R6",
+   "slug": "term:slow-wave-sleep",
+   "field": "term",
+   "text": "Deep stage 3 non-REM sleep, named for its slow, large brain waves.",
+   "verdict": "OVERREACH",
+   "why": "'Stage 3' and 'slow, large brain waves' are not in the quote, which says only that it is named after a particular pattern in brain activity.",
+   "rewrite": "Deep sleep, named after a particular pattern that appears in measurements of brain activity."
+  },
+  {
+   "file": "R6",
+   "slug": "term:sleep-paralysis",
+   "field": "term",
+   "text": "A spell of being unable to move voluntarily while falling asleep or waking, with eye movements and breathing intact and the mind clear.",
+   "verdict": "OVERREACH",
+   "why": "'While falling asleep or waking' is not in this term's quote.",
+   "rewrite": "A spell in which voluntary movement is inhibited while eye movements and breathing stay intact and the mind stays clear."
+  },
+  {
+   "file": "R6",
+   "slug": "term:near-death-experience",
+   "field": "term",
+   "text": "An unusual experience reported by some people in mortal danger, often involving feelings of peace or transcendence.",
+   "verdict": "OVERREACH",
+   "why": "'Peace' is not in this term's quote.",
+   "rewrite": "An unusual experience that may occur at times of mortal danger, sometimes with profound feelings of transcendence."
+  },
+  {
+   "file": "R6",
+   "slug": "term:nocebo",
+   "field": "term",
+   "text": "The negative counterpart of placebo: harmful effects or side effects that come from an inactive treatment or negative expectations.",
+   "verdict": "OVERREACH",
+   "why": "Quote says only that the term names the negative counterpart of the placebo reaction; harmful effects from inactive treatments or negative expectations are not in it.",
+   "rewrite": "A term introduced by Kennedy in 1961 for the negative counterpart of the positive placebo reaction."
+  },
+  {
+   "file": "R6",
+   "slug": "term:cognitive-dissonance",
+   "field": "term",
+   "text": "In Festinger's theory, the discomfort caused by inconsistent thoughts, which motivates people to reduce the inconsistency.",
+   "verdict": "OVERREACH",
+   "why": "'Caused by inconsistent thoughts' is not in this term's quote.",
+   "rewrite": "In Festinger's theory, a state of psychological discomfort that motivates people to regulate it."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "summary",
+   "text": "Scholars long defined magic by contrast with religion and science; today most see those borders as drawn by cultures, not found in nature.",
+   "verdict": "OVERREACH",
+   "why": "'Today most see those borders as drawn by cultures' is not in the quote.",
+   "rewrite": "Magic is often understood by contrast with what it supposedly is not, typically 'proper' religion and 'rational' science."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "foundational",
+   "text": "Victorian anthropologist E. B. Tylor defined religion as belief in spiritual beings, and was reluctant to rank magic alongside it.",
+   "verdict": "OVERREACH",
+   "why": "'Victorian anthropologist' is not in the quotes.",
+   "rewrite": "E. B. Tylor defined religion as 'belief in Spiritual Beings' and was reluctant to put religion on the same footing as magic."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "foundational",
+   "text": "James Frazer treated magic as a failed form of science: both assume the world runs on impersonal forces that can be manipulated, but magic gets those forces wrong.",
+   "verdict": "OVERREACH",
+   "why": "'Can be manipulated' and 'magic gets those forces wrong' are not in the quote.",
+   "rewrite": "James Frazer considered magic a failed attempt at science, because both were thought to assume the universe is regulated by impersonal forces."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "foundational",
+   "text": "Émile Durkheim separated magic from religion because magic is mostly a private undertaking that does not build a shared moral community, or 'Church'.",
+   "verdict": "OVERREACH",
+   "why": "Durkheim is not named in the quote, and 'shared moral community' is not in it.",
+   "rewrite": "One classic argument separated magic from religion because magic, being chiefly an individual endeavour, fails to generate proper 'Churches'."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "foundational",
+   "text": "Fieldworker Bronislaw Malinowski argued that people turn to magic when facing uncertainty and the unknown, as a buffer against anxiety.",
+   "verdict": "OVERREACH",
+   "why": "'Fieldworker' and 'a buffer against anxiety' are not in the quote.",
+   "rewrite": "Bronislaw Malinowski suggested that magic becomes psychologically important when people face the problem of the unknown."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "foundational",
+   "text": "In his 1930s study of the Azande, E. E. Evans-Pritchard described witchcraft as the power to harm others by mystical means, sometimes without meaning to.",
+   "verdict": "OVERREACH",
+   "why": "Evans-Pritchard, the Azande and the 1930s are not in the quote.",
+   "rewrite": "Witchcraft, in this anthropological sense, is the capacity to harm others through mystical means, either deliberately or unwittingly."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "foundational",
+   "text": "Later scholars increasingly doubt that clear lines between magic, religion and science can be objectively drawn, seeing them as cultural boundary-making.",
+   "verdict": "OVERREACH",
+   "why": "'Increasingly' is not in the quote.",
+   "rewrite": "Scholars argue that the lines drawn around magic have more to do with cultural boundary-making and social norms than with any objective reality."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "intermediate",
+   "text": "The Azande knew perfectly well that, for example, termites could weaken a building; witchcraft answered a different question — why the collapse harmed this person rather than another.",
+   "verdict": "OVERREACH",
+   "why": "The termites-and-building example is not in the quotes.",
+   "rewrite": "The Azande were well aware of non-magical causes; witchcraft explained why something happened to a particular person and not someone else."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "intermediate",
+   "text": "Evans-Pritchard called this the 'second spear': the elephant that kills a hunter is the first cause, and witchcraft explains why it struck him.",
+   "verdict": "OVERREACH",
+   "why": "The elephant-and-hunter example is not in the quote.",
+   "rewrite": "Evans-Pritchard famously described this as the theory of the 'second spear'."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "intermediate",
+   "text": "Western categories translate poorly: the Islamic idea of siḥr, often rendered 'magic' or 'sorcery', also covers slander and malicious gossip.",
+   "verdict": "OVERREACH",
+   "why": "The generalisation 'Western categories translate poorly' is not in the quotes.",
+   "rewrite": "The Islamic notion of siḥr, usually translated as magic or sorcery, also includes slander and malicious gossip."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "evidence",
+   "text": "Historians have argued that the Victorian ranking of magic below religion drew on Protestant hostility to occult practice and on classical Greek categories.",
+   "verdict": "OVERREACH",
+   "why": "'Classical Greek categories' and 'Victorian' are not in the quote.",
+   "rewrite": "Scholars have argued that evolutionist ideas of magic as distinct from and inferior to religion were likely fuelled by Protestantism's deep dislike of occult practices."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "misconception",
+   "text": "Historical and ethnographic research finds that many lucid, sophisticated people practised magic, and anthropologists reject 'primitive' as a misleading label.",
+   "verdict": "OVERREACH",
+   "why": "Quote says most specialists now reject the view; 'historical and ethnographic research finds' and 'anthropologists reject primitive as a misleading label' are not in it.",
+   "rewrite": "Most specialists today reject this; many reasonable, lucid and intellectually sophisticated people, including great philosophers and artists of the past, dabbled in magic."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "misconception",
+   "text": "Scholars place the witch-hunts in early modern Europe; medieval church authorities were often dismissive of magical threats.",
+   "verdict": "OVERREACH",
+   "why": "'Scholars place the witch-hunts in early modern Europe' is not in the quote.",
+   "rewrite": "During the actual Middle Ages, church authorities were dismissive of magical threats."
+  },
+  {
+   "file": "R7",
+   "slug": "defining-magic-religion-and-sorcery",
+   "field": "history",
+   "text": "Evans-Pritchard's work opened a long-running debate among anthropologists, psychologists and philosophers about the 'rationality' of magic.",
+   "verdict": "OVERREACH",
+   "why": "Evans-Pritchard and the named disciplines (anthropologists, psychologists, philosophers) are not in the quote.",
+   "rewrite": "This realisation led to sustained debates about the 'rationality' of magic."
+  },
+  {
+   "file": "R7",
+   "slug": "animism-and-shamanism",
+   "field": "summary",
+   "text": "Animism, Tylor's term, now names ways of treating other beings as sentient; 'shaman' is a comparative label for spirit specialists.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not attribute the term to Tylor (another quote says he borrowed it from Stahl) and does not mention 'shaman'.",
+   "rewrite": "Animism is a particular sensibility and way of relating to various beings in the world."
+  },
+  {
+   "file": "R7",
+   "slug": "animism-and-shamanism",
+   "field": "foundational",
+   "text": "Tylor proposed that the idea of souls came from reflecting on death and on figures seen in dreams and visions.",
+   "verdict": "OVERREACH",
+   "why": "Dreams and visions are not in the quote, which mentions reflection on the difference between a living body and a dead one.",
+   "rewrite": "Tylor hypothesised that people adopt an animistic sensibility when reflecting on the differences between a living body and a dead one."
+  },
+  {
+   "file": "R7",
+   "slug": "animism-and-shamanism",
+   "field": "foundational",
+   "text": "Tylor fitted animism into a social-evolutionist ladder from 'primitive' to 'modern' life, an idea that fieldwork later cast serious doubt on.",
+   "verdict": "OVERREACH",
+   "why": "'Ladder from primitive to modern' and 'fieldwork' are not in the quotes.",
+   "rewrite": "Tylor championed the social evolutionary approach in anthropology; later findings cast serious doubt on the idea that societies represent levels of linear human progress."
+  },
+  {
+   "file": "R7",
+   "slug": "animism-and-shamanism",
+   "field": "foundational",
+   "text": "There is no single agreed definition of animism, and recent work treats it as one 'ontology' — a way of being in the world — among several.",
+   "verdict": "OVERREACH",
+   "why": "'Among several' is not in the quotes.",
+   "rewrite": "There is no set definition of animism, and anthropologists have recently approached it as a particular 'ontology'."
+  },
+  {
+   "file": "R7",
+   "slug": "animism-and-shamanism",
+   "field": "foundational",
+   "text": "Graham Harvey's label 'new animism' covers anthropologists who know their concepts differ from those of early scholars.",
+   "verdict": "OVERREACH",
+   "why": "'Anthropologists who know their concepts differ from those of early scholars' is not in the quote.",
+   "rewrite": "Many current anthropological works on animism fall under what Graham Harvey, in a neo-pagan and eco-friendly vein, calls the 'new animism'."
+  },
+  {
+   "file": "R7",
+   "slug": "animism-and-shamanism",
+   "field": "foundational",
+   "text": "Shamans are usually described as go-betweens between worlds who often enter trance, unlike diviners, who need no special powers.",
+   "verdict": "OVERREACH",
+   "why": "'Unlike diviners, who need no special powers' is not in the quote.",
+   "rewrite": "Shamans, who can also practise divination, are considered intermediaries between worlds and in most cases can enter trance states."
+  },
+  {
+   "file": "R7",
+   "slug": "animism-and-shamanism",
+   "field": "intermediate",
+   "text": "An elderly Yukaghir hunter in Siberia told an anthropologist that animals, trees and rivers are 'people like us' because they move, grow and breathe.",
+   "verdict": "OVERREACH",
+   "why": "'Elderly', 'Yukaghir', 'hunter' and 'Siberia' are not in the quotes.",
+   "rewrite": "Vasili Shalugin told the anthropologist that animals, trees and rivers are 'people like us'; shared souls give them a sentience that lets them, like humans, move, grow and breathe."
+  },
+  {
+   "file": "R7",
+   "slug": "animism-and-shamanism",
+   "field": "intermediate",
+   "text": "Urban shamans in Stockholm, by contrast, treat everything as alive and filled with Spirit, so animist outlooks vary widely.",
+   "verdict": "OVERREACH",
+   "why": "Quote says urban shamans 'tend to'; 'so animist outlooks vary widely' is an inference not in the quotes.",
+   "rewrite": "Urban shamans in Stockholm tend to approach the world with an animistic sensibility in which everything is alive and permeated with 'Spirit'."
+  },
+  {
+   "file": "R7",
+   "slug": "animism-and-shamanism",
+   "field": "misconception",
+   "text": "That ladder was Tylor's social-evolutionist framing; animism can be studied without it, and modern technologies and science also appear in animistic worlds.",
+   "verdict": "OVERREACH",
+   "why": "Tylor is not named in this item's quotes.",
+   "rewrite": "Animism can be studied without a comparative evolutionary angle, and modern technologies and science are also incorporated into animistic worlds."
+  },
+  {
+   "file": "R7",
+   "slug": "ritual-and-social-cohesion",
+   "field": "summary",
+   "text": "Durkheim argued shared ritual unites groups through 'collective effervescence'; experiments link moving in sync to kinder behaviour, with caveats.",
+   "verdict": "OVERREACH",
+   "why": "Quote says only that the idea that synchrony fosters bonding dates back to Durkheim (1912); collective effervescence and experiments on kindness are not in it.",
+   "rewrite": "The idea that moving in synchrony fosters social bonding dates back to Durkheim (1912)."
+  },
+  {
+   "file": "R7",
+   "slug": "ritual-and-social-cohesion",
+   "field": "foundational",
+   "text": "Durkheim defined a religion as beliefs and practices about sacred things that bind followers into one moral community.",
+   "verdict": "OVERREACH",
+   "why": "'That bind followers into one moral community' is not in the quote.",
+   "rewrite": "Durkheim defined a religion as a unified system of beliefs and practices relative to sacred things."
+  },
+  {
+   "file": "R7",
+   "slug": "ritual-and-social-cohesion",
+   "field": "foundational",
+   "text": "His 1912 theory rested on earlier ethnographies of Aboriginal Australian peoples by Spencer and Gillen.",
+   "verdict": "OVERREACH",
+   "why": "'1912' is not in this item's quote.",
+   "rewrite": "His theory drew on ethnographies by Spencer and Gillen (1898) of native tribes of Australia."
+  },
+  {
+   "file": "R7",
+   "slug": "ritual-and-social-cohesion",
+   "field": "foundational",
+   "text": "Interpersonal synchrony — people's movements or sensations lining up in time — is common in rituals as well as everyday life.",
+   "verdict": "OVERREACH",
+   "why": "The definition 'movements or sensations lining up in time' is not in the quote.",
+   "rewrite": "Interpersonal synchrony is part of many rituals and also occurs in mundane events."
+  },
+  {
+   "file": "R7",
+   "slug": "ritual-and-social-cohesion",
+   "field": "intermediate",
+   "text": "Sociologist Randall Collins extended these ideas into an 'interaction ritual' theory of social life.",
+   "verdict": "OVERREACH",
+   "why": "'Sociologist', 'extended these ideas' and 'of social life' are not in the quote.",
+   "rewrite": "Randall Collins (2004) developed an interaction ritual theory."
+  },
+  {
+   "file": "R7",
+   "slug": "ritual-and-social-cohesion",
+   "field": "evidence",
+   "text": "A 2022 meta-analysis of 50 studies (182,738 participants) found collective effervescence strongly associated with self-transcendent emotions and group identity.",
+   "verdict": "OVERREACH",
+   "why": "Quote says 'Communal Sharing constructs', not 'group identity'.",
+   "rewrite": "A 2022 meta-analysis of 50 studies (182,738 participants) found collective effervescence strongly associated with self-transcendent emotions and communal-sharing measures."
+  },
+  {
+   "file": "R7",
+   "slug": "divination-and-astrology",
+   "field": "summary",
+   "text": "Divination — seeking answers or forecasts by reading signs — is documented worldwide, from Mesopotamian omen lists to Shang oracle bones.",
+   "verdict": "OVERREACH",
+   "why": "'Reading signs' and the Mesopotamian and Shang examples are not in this item's quote.",
+   "rewrite": "Divination is a widespread cultural practice that takes varied forms around the world."
+  },
+  {
+   "file": "R7",
+   "slug": "divination-and-astrology",
+   "field": "foundational",
+   "text": "Divination can diagnose a problem, forecast events, or aim to change a person's fate.",
+   "verdict": "OVERREACH",
+   "why": "'Change a person's fate' goes beyond 'interventionist'.",
+   "rewrite": "Divination can be diagnostic, forecasting or interventionist."
+  },
+  {
+   "file": "R7",
+   "slug": "divination-and-astrology",
+   "field": "intermediate",
+   "text": "Many anthropologists set aside whether oracles 'work' and study instead how diviners interpret results using social knowledge.",
+   "verdict": "OVERREACH",
+   "why": "Quote says 'some' anthropologists assume oracles don't really work (not that they set the question aside); 'many' and 'using social knowledge' are not in it.",
+   "rewrite": "Some anthropologists assume that oracular systems don't really work and that what matters about them is interpretation."
+  },
+  {
+   "file": "R7",
+   "slug": "divination-and-astrology",
+   "field": "intermediate",
+   "text": "Omar Khayyam Moore argued that Naskapi shoulder-blade divination helped hunters by making their choices effectively random.",
+   "verdict": "OVERREACH",
+   "why": "'Naskapi' and 'shoulder-blade' are not in the quote.",
+   "rewrite": "Omar Khayyam Moore argued that divination helped a tribe's hunting because it randomised human behaviour."
+  },
+  {
+   "file": "R7",
+   "slug": "divination-and-astrology",
+   "field": "evidence",
+   "text": "Astrology's claims have been put to controlled tests: a 1985 Nature paper reported two double-blind tests of whether natal charts describe personality.",
+   "verdict": "OVERREACH",
+   "why": "The journal 'Nature' and '1985' are not in the quote.",
+   "rewrite": "Two double-blind tests have been made of the claim that astrological natal charts can accurately describe people's personality traits."
+  },
+  {
+   "file": "R7",
+   "slug": "divination-and-astrology",
+   "field": "history",
+   "text": "A single 1936 pit at Xiaotun (YH127) yielded 17,096 inscribed oracle-bone pieces.",
+   "verdict": "OVERREACH",
+   "why": "'1936', 'Xiaotun' and 'YH127' are not in the quote.",
+   "rewrite": "A single excavated pit yielded 17,096 inscribed oracle-bone pieces."
+  },
+  {
+   "file": "R7",
+   "slug": "mysticism-and-mystical-experience",
+   "field": "summary",
+   "text": "Mysticism spans practices, texts and experiences aimed at transformation; scientists study reported mystical experiences without settling what they mean.",
+   "verdict": "OVERREACH",
+   "why": "'Scientists study reported mystical experiences without settling what they mean' is not in the quote.",
+   "rewrite": "Mysticism is a constellation of practices, discourses, texts, institutions, traditions and experiences aimed at human transformation."
+  },
+  {
+   "file": "R7",
+   "slug": "mysticism-and-mystical-experience",
+   "field": "foundational",
+   "text": "Such experiences are described as 'noetic' — felt to give real insight — and James also held ineffability, being beyond words, to be essential.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not say James held ineffability to be essential (the subject is not shown).",
+   "rewrite": "Such experiences are allegedly 'noetic', giving knowledge of what is apprehended, and absolute ineffability has been deemed an essential mark of mysticism."
+  },
+  {
+   "file": "R7",
+   "slug": "mysticism-and-mystical-experience",
+   "field": "foundational",
+   "text": "Walter Stace distinguished 'extrovertive' experiences, which include the senses, from 'introvertive' ones, which do not.",
+   "verdict": "OVERREACH",
+   "why": "The definitions (extrovertive includes the senses, introvertive does not) are not in the quote.",
+   "rewrite": "Walter Stace (1960) fixed the distinction between 'extrovertive' and 'introvertive' mystical experiences in the philosophy of mysticism."
+  },
+  {
+   "file": "R7",
+   "slug": "mysticism-and-mystical-experience",
+   "field": "evidence",
+   "text": "In a double-blind study of 36 volunteers, 61% met criteria for a 'complete mystical experience' after psilocybin, versus 11% after methylphenidate.",
+   "verdict": "OVERREACH",
+   "why": "'Double-blind' and 'met criteria for a complete mystical experience' are not in the quotes.",
+   "rewrite": "In a study that gave 36 participants psilocybin and methylphenidate in separate sessions, the outcome occurred in 61% of participants during psilocybin sessions but only 11% during methylphenidate sessions."
+  },
+  {
+   "file": "R7",
+   "slug": "mysticism-and-mystical-experience",
+   "field": "evidence",
+   "text": "Identifying the brain activity during a mystical experience does not by itself confirm or refute mystics' claims.",
+   "verdict": "OVERREACH",
+   "why": "Quote says identifying the activity does not 'discredit' the claims; 'confirm' is not in it.",
+   "rewrite": "Merely identifying the brain activity during a mystical experience does not discredit mystics' claims."
+  },
+  {
+   "file": "R7",
+   "slug": "mysticism-and-mystical-experience",
+   "field": "history",
+   "text": "The 1960s 'Good Friday experiment' was an early drug study of mystical experience, but it had major flaws, including a narrow sample of seminary students.",
+   "verdict": "OVERREACH",
+   "why": "'1960s' and 'early drug study' are not in the quote.",
+   "rewrite": "The Good Friday experiment had significant limitations, including limited generality because its participants were seminary students."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "summary",
+   "text": "Alchemy sought to transform matter, famously base metals into gold; historians now see its practical lab work as part of chemistry's heritage.",
+   "verdict": "OVERREACH",
+   "why": "Quote says only that alchemy is increasingly recognised as part of chemistry's heritage; gold-making and 'practical lab work' are not in it.",
+   "rewrite": "Alchemy is now increasingly recognised as a fundamental part of the heritage of chemistry."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "foundational",
+   "text": "Alchemy arose in Greco-Roman Egypt, probably in the third century AD, when craft and philosophical traditions merged.",
+   "verdict": "OVERREACH",
+   "why": "'Greco-Roman Egypt' and 'craft and philosophical traditions' are not in the quote.",
+   "rewrite": "A merger of earlier traditions, probably in the third century AD, gave rise to alchemy as an independent discipline."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "foundational",
+   "text": "Its central dream was the philosophers' stone, a substance said to turn base metals into gold.",
+   "verdict": "OVERREACH",
+   "why": "'Its central dream' is not in the quote.",
+   "rewrite": "One famous alchemical goal was the philosophers' stone, a material supposedly able to turn base metals into gold."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "foundational",
+   "text": "Zosimos of Panopolis, active around 300 AD, described stills and other apparatus, and credited an earlier alchemist, Maria, with gentle water-bath heating.",
+   "verdict": "OVERREACH",
+   "why": "Quotes do not say Zosimos described stills or apparatus or that he credited Maria.",
+   "rewrite": "Zosimos, born in Panopolis in Upper Egypt, was active around 300 AD; the techniques of Maria included gentle, even heating in a hot-water bath instead of an open flame."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "foundational",
+   "text": "Alchemists also made dyes, inks, imitation gems, explosives and acids, using methods like distillation and crystallisation.",
+   "verdict": "OVERREACH",
+   "why": "Distillation and crystallisation are not in the quote.",
+   "rewrite": "Alchemists also made dyes, inks, imitation gemstones, explosives and acids."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "foundational",
+   "text": "Paracelsus (c. 1493–1541) argued for drugs that target a disease, yet his embrace of magic was just as sincere.",
+   "verdict": "OVERREACH",
+   "why": "The dates (c. 1493–1541) are not in the quotes.",
+   "rewrite": "Paracelsus argued for targeted drugs that would attack a disease, yet his embrace of magic was just as sincere."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "foundational",
+   "text": "Robert Boyle, a founder of experimental chemistry, practised alchemy all his life and believed he had witnessed transmutation.",
+   "verdict": "OVERREACH",
+   "why": "'A founder of experimental chemistry' is not in the quote.",
+   "rewrite": "Robert Boyle practised alchemy until the end of his life and believed he had witnessed transmutation."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "intermediate",
+   "text": "Jābir's very identity is uncertain: thousands of works carry his name, but no surviving manuscript is in his own hand.",
+   "verdict": "OVERREACH",
+   "why": "'Jābir's very identity is uncertain' is not in the quote.",
+   "rewrite": "Thousands of works have been attributed to Jābir and hundreds of manuscripts survive, but none is in his own hand."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "intermediate",
+   "text": "Boyle explained matter as particles in motion (corpuscularism), replacing Aristotle's four elements and Paracelsus's salt, sulfur and mercury.",
+   "verdict": "OVERREACH",
+   "why": "Replacing Aristotle's four elements and Paracelsus's salt, sulfur and mercury is not in the quote.",
+   "rewrite": "Boyle's corpuscularism explained reality and change in terms of particles and their motion."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "intermediate",
+   "text": "Historian William Newman showed that 'Eirenaeus Philalethes', an alchemical author read by Boyle and Newton, was the American George Starkey.",
+   "verdict": "OVERREACH",
+   "why": "'Historian William Newman showed', 'American' and 'read by' are not in the quote (it says 'influenced').",
+   "rewrite": "'Eirenaeus Philalethes', an important 17th-century alchemical author who influenced Boyle and Newton, was George Starkey's alter ego."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "evidence",
+   "text": "Nineteenth-century transmutation claims by Cyprien Tiffereau failed when he and others tried to repeat them in Paris.",
+   "verdict": "OVERREACH",
+   "why": "'Nineteenth-century' and 'Cyprien Tiffereau' are not in the quote.",
+   "rewrite": "Neither the claimant nor others could replicate his transmutation results in Paris."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "misconception",
+   "text": "Historians find guiding theories and a coherent research programme in alchemical texts such as those of Zosimos.",
+   "verdict": "OVERREACH",
+   "why": "'Coherent research programme' is not in the quotes, and Zosimos is not named.",
+   "rewrite": "This is a common misconception today; guiding theories can clearly be seen in alchemical writings."
+  },
+  {
+   "file": "R7",
+   "slug": "alchemy-and-the-origins-of-chemistry",
+   "field": "misconception",
+   "text": "Figures like Paracelsus combined chemistry with theology and magic, and those parts cannot be stripped away.",
+   "verdict": "OVERREACH",
+   "why": "'Those parts cannot be stripped away' is not in this item's quote.",
+   "rewrite": "Figures like Paracelsus dealt with theology, medicine, chemistry and magic all at once."
+  },
+  {
+   "file": "R7",
+   "slug": "astrology-and-the-history-of-astronomy",
+   "field": "summary",
+   "text": "For most of history astrology and astronomy were intertwined: omen-reading drove Babylonian sky records, and Ptolemy and Kepler practised both.",
+   "verdict": "OVERREACH",
+   "why": "Quote says astrology is one of the most important contexts in which astronomy developed; Babylonian records, Ptolemy and Kepler are not in it.",
+   "rewrite": "Astrology is one of the most important historical contexts in which astronomy developed."
+  },
+  {
+   "file": "R7",
+   "slug": "astrology-and-the-history-of-astronomy",
+   "field": "foundational",
+   "text": "Babylonian base-60 numbering passed into Western astronomy and survives in how we measure degrees of arc and time.",
+   "verdict": "OVERREACH",
+   "why": "'Survives in how we measure degrees of arc and time' is not in the quote.",
+   "rewrite": "Babylonian base-60 place-value notation passed into the Western scientific tradition of astronomy."
+  },
+  {
+   "file": "R7",
+   "slug": "astrology-and-the-history-of-astronomy",
+   "field": "foundational",
+   "text": "Ptolemy presented his astrology book, the Tetrabiblos, as the second part of astronomy, after the Syntaxis (Almagest).",
+   "verdict": "OVERREACH",
+   "why": "The book's name (Tetrabiblos) and the Almagest identification are not in the quote.",
+   "rewrite": "Ptolemy presented his work on astrology as the second part of the study of astronomy, after the Syntaxis."
+  },
+  {
+   "file": "R7",
+   "slug": "astrology-and-the-history-of-astronomy",
+   "field": "foundational",
+   "text": "In the medieval Latin West the words 'astrology' and 'astronomy' were long used interchangeably.",
+   "verdict": "OVERREACH",
+   "why": "'Medieval' is not in the quote.",
+   "rewrite": "In the Latin West, the words 'astrology' and 'astronomy' were used interchangeably for a long time."
+  },
+  {
+   "file": "R7",
+   "slug": "astrology-and-the-history-of-astronomy",
+   "field": "intermediate",
+   "text": "Late Babylonian horoscopes took their planetary positions from astronomical Almanacs and Diaries.",
+   "verdict": "OVERREACH",
+   "why": "Quote says the Almanacs and Diaries were 'very likely' used; the hedge is dropped.",
+   "rewrite": "Late Babylonian horoscopes very likely took their planetary positions from astronomical Almanacs and Diaries."
+  },
+  {
+   "file": "R7",
+   "slug": "astrology-and-the-history-of-astronomy",
+   "field": "intermediate",
+   "text": "Kepler harshly criticised traditional astrology and kept only the 'aspects', the angles between planets, Moon and Sun.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not say what Kepler kept (the aspects or their definition).",
+   "rewrite": "Kepler harshly criticised the old astrology and wished to save only a small part of it."
+  },
+  {
+   "file": "R7",
+   "slug": "astrology-and-the-history-of-astronomy",
+   "field": "evidence",
+   "text": "Modern scientists have tested astrology directly, for example with double-blind tests of natal charts published in Nature in 1985.",
+   "verdict": "OVERREACH",
+   "why": "The journal 'Nature' and '1985' are not in the quote.",
+   "rewrite": "Astrology has been tested directly, for example in two double-blind tests of whether natal charts can accurately describe personality traits."
+  },
+  {
+   "file": "R7",
+   "slug": "astrology-and-the-history-of-astronomy",
+   "field": "misconception",
+   "text": "For centuries the two were taught and practised together, by figures including Ptolemy and Kepler.",
+   "verdict": "OVERREACH",
+   "why": "Quote says only that the terms were interchangeable in the Latin West; 'taught and practised together' and Ptolemy and Kepler are not in it.",
+   "rewrite": "In the Latin West, 'astrology' and 'astronomy' were interchangeable terms for a long time."
+  },
+  {
+   "file": "R7",
+   "slug": "cognitive-science-of-religion",
+   "field": "summary",
+   "text": "Cognitive science of religion asks why religious ideas are so widespread and how ordinary thinking makes them easy to learn and pass on.",
+   "verdict": "OVERREACH",
+   "why": "'Ordinary thinking makes them easy to learn' is not in the quote.",
+   "rewrite": "Cognitive science of religion tries to understand why religious ideas and behaviour are first acquired, recur and keep being passed on."
+  },
+  {
+   "file": "R7",
+   "slug": "cognitive-science-of-religion",
+   "field": "foundational",
+   "text": "Pascal Boyer argued that 'minimally counterintuitive' ideas — ordinary except for one or two odd twists — spread best.",
+   "verdict": "OVERREACH",
+   "why": "Pascal Boyer is not named in the quote.",
+   "rewrite": "One proposal is that ideas that are mostly intuitive but have one or two odd twists are the best candidates for transmission."
+  },
+  {
+   "file": "R7",
+   "slug": "cognitive-science-of-religion",
+   "field": "foundational",
+   "text": "Other researchers argue religion persisted because it makes communities more cooperative.",
+   "verdict": "OVERREACH",
+   "why": "Quote does not say religion 'persisted because' of cooperation.",
+   "rewrite": "Other researchers argue that religious ideas and practices somehow make communities more cooperative or prosocial than they would otherwise be."
+  },
+  {
+   "file": "R7",
+   "slug": "cognitive-science-of-religion",
+   "field": "evidence",
+   "text": "Early studies found slightly counterintuitive ideas easier to remember, but later studies gave mixed results.",
+   "verdict": "OVERREACH",
+   "why": "Quote states only that later studies were mixed; the early findings are not in it.",
+   "rewrite": "Later studies of how memorable slightly counterintuitive ideas are gave mixed results."
+  },
+  {
+   "file": "R7",
+   "slug": "cognitive-science-of-religion",
+   "field": "evidence",
+   "text": "Children aged 7 to 9 recalled story concepts with one or two violations of expectation better than ordinary ones, but not those with three.",
+   "verdict": "OVERREACH",
+   "why": "Quote says the children recalled concepts with one or two violations but not three; 'better than ordinary ones' is not explicit.",
+   "rewrite": "Seven-to-nine-year-old children who heard a story recalled counterintuitive concepts with one or two violations, but not those with three."
+  },
+  {
+   "file": "R7",
+   "slug": "cognitive-science-of-religion",
+   "field": "evidence",
+   "text": "In field studies of Israeli kibbutzim, the most religious communities showed the highest cooperation, as costly signalling predicts.",
+   "verdict": "OVERREACH",
+   "why": "'Israeli kibbutzim' and 'as costly signalling predicts' are not in the quote.",
+   "rewrite": "In field studies, the most religious, and so most committed, communities showed the highest levels of cooperation."
+  },
+  {
+   "file": "R7",
+   "slug": "term:animism",
+   "field": "term",
+   "text": "A way of relating to the world that treats animals, plants, places, spirits or even objects as having awareness; the term entered anthropology through E. B. Tylor.",
+   "verdict": "OVERREACH",
+   "why": "'The term entered anthropology through E. B. Tylor' is not in this term's quote.",
+   "rewrite": "A way of relating to the world that attributes sentience to other beings, which may include people, animals, plants, spirits, the environment or even technology."
+  },
+  {
+   "file": "R7",
+   "slug": "term:shamanism",
+   "field": "term",
+   "text": "A comparative label for traditions of specialists who act as go-betweens with other worlds, usually through trance.",
+   "verdict": "OVERREACH",
+   "why": "'Comparative label for traditions' is not in the quote, and 'in most cases can fall into trance' is stronger than 'usually through trance'.",
+   "rewrite": "The practice of shamans, who are considered intermediaries between worlds and in most cases can enter trance states."
+  },
+  {
+   "file": "R7",
+   "slug": "term:ritual",
+   "field": "term",
+   "text": "Repeated, shared actions; in Durkheim's account a group performing a ritual shares the same thoughts and actions, which unifies it.",
+   "verdict": "OVERREACH",
+   "why": "'Repeated, shared actions' as a general definition is not in the quote.",
+   "rewrite": "In Durkheim's account, a group performing a ritual shares the same thought and action, which unifies it."
+  },
+  {
+   "file": "R7",
+   "slug": "term:collective-effervescence",
+   "field": "term",
+   "text": "Durkheim's term for the intense shared emotion and sense of unity felt when a group gathers for ritual.",
+   "verdict": "OVERREACH",
+   "why": "'Durkheim's term' and 'when a group gathers for ritual' are not in the quote (it says collective behaviour).",
+   "rewrite": "A state of intense shared emotion and sense of unison that emerges during collective behaviour."
+  },
+  {
+   "file": "R7",
+   "slug": "term:divination",
+   "field": "term",
+   "text": "Practices for gaining answers, diagnoses or forecasts by reading signs or consulting other-than-human sources.",
+   "verdict": "OVERREACH",
+   "why": "Quote gives only the three functions; 'reading signs or consulting other-than-human sources' is not in it.",
+   "rewrite": "Practices that can be diagnostic, forecasting or interventionist."
+  },
+  {
+   "file": "R7",
+   "slug": "term:astrology",
+   "field": "term",
+   "text": "The belief that the positions of the planets and stars influence events and people on Earth, and the practice of interpreting them.",
+   "verdict": "OVERREACH",
+   "why": "Quote says belief in the physical influence of planetary rays on Earth; stars, people and the practice of interpretation are not in it.",
+   "rewrite": "Belief in the physical influence of planetary rays on Earth."
+  },
+  {
+   "file": "R7",
+   "slug": "term:horoscope",
+   "field": "term",
+   "text": "A chart of where the planets stood at a given moment, often a birth, used for astrological interpretation; the oldest known come from Babylonia.",
+   "verdict": "OVERREACH",
+   "why": "'The oldest known come from Babylonia' and 'a chart of where the planets stood at a given moment' are not in the quotes.",
+   "rewrite": "An astrological chart quoting the zodiacal positions of the planets, cast for example for new-born children, prospective spouses or political enemies."
+  },
+  {
+   "file": "R7",
+   "slug": "term:omen",
+   "field": "term",
+   "text": "A sign taken to indicate a future event; Mesopotamian scholars wrote them as 'if this sign, then this outcome' rules.",
+   "verdict": "OVERREACH",
+   "why": "'A sign taken to indicate a future event' is not in the quote.",
+   "rewrite": "In Mesopotamian scholarship, a sign linked by an if-clause to a then-clause outcome."
+  },
+  {
+   "file": "R7",
+   "slug": "term:sorcery",
+   "field": "term",
+   "text": "Usually, magic used deliberately to cause harm; the word is a rough translation of local concepts such as the Islamic siḥr, which covers more than Western 'magic'.",
+   "verdict": "OVERREACH",
+   "why": "Quotes do not define sorcery as deliberately harmful magic (maleficium is a separate term) or say siḥr covers more than Western magic.",
+   "rewrite": "A word often used to translate local concepts such as the Islamic siḥr, which is usually translated as magic or sorcery."
+  },
+  {
+   "file": "R7",
+   "slug": "term:witchcraft-anthropological",
+   "field": "term",
+   "text": "In anthropology, following Evans-Pritchard's Azande study, the believed capacity to harm others by mystical means, deliberately or without knowing it.",
+   "verdict": "OVERREACH",
+   "why": "Evans-Pritchard and the Azande study are not in the quote.",
+   "rewrite": "In anthropology, the believed ability to harm others through mystical means, either deliberately or unwittingly."
+  },
+  {
+   "file": "R7",
+   "slug": "term:mysticism",
+   "field": "term",
+   "text": "A cluster of practices, texts, traditions and experiences aimed at personal transformation, often including experiences felt to give direct insight.",
+   "verdict": "OVERREACH",
+   "why": "'Often including experiences felt to give direct insight' is not in this term's quote.",
+   "rewrite": "A constellation of practices, discourses, texts, institutions, traditions and experiences aimed at human transformation."
+  },
+  {
+   "file": "R7",
+   "slug": "term:alchemy",
+   "field": "term",
+   "text": "The art, begun in Greco-Roman Egypt, of transforming materials — above all making gold — that also produced practical knowledge of matter.",
+   "verdict": "OVERREACH",
+   "why": "'Begun in Greco-Roman Egypt' and 'above all making gold' are not in this term's quote.",
+   "rewrite": "A tradition in which practitioners developed practical knowledge about matter and theories about its hidden nature and transformations."
+  },
+  {
+   "file": "R7",
+   "slug": "term:philosophers-stone",
+   "field": "term",
+   "text": "The legendary alchemical substance said to turn base metals into gold or silver.",
+   "verdict": "OVERREACH",
+   "why": "'Legendary' and 'or silver' are not in the quote.",
+   "rewrite": "An alchemical material supposedly able to turn base metals into gold."
+  },
+  {
+   "file": "R7",
+   "slug": "term:minimally-counterintuitive-concept",
+   "field": "term",
+   "text": "An idea that fits ordinary expectations except for one or two violations, such as a flying carpet; proposed to be especially memorable.",
+   "verdict": "OVERREACH",
+   "why": "The flying-carpet example is not in this term's quote, and 'especially memorable' is not the same as 'best candidates for transmission'.",
+   "rewrite": "An idea that is mostly intuitive but has one or two small twists, proposed to be among the best candidates for transmission."
+  }
+ ]
+}

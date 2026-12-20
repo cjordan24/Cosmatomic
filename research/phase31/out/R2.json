@@ -1,0 +1,2565 @@
+{
+ "agent": "R2",
+ "sources": [
+  {
+   "id": "bipm-si-second",
+   "kind": "standard",
+   "title": "SI base unit: second (s)",
+   "authors": "BIPM",
+   "year": "n.d.",
+   "institution": "Bureau International des Poids et Mesures",
+   "url": "https://www.bipm.org/en/si-base-units/second",
+   "citation": "BIPM (n.d.). SI base unit: second (s). Bureau International des Poids et Mesures. https://www.bipm.org/en/si-base-units/second",
+   "usedFor": [
+    "official SI definition of the second"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "bipm-time-metrology",
+   "kind": "standard",
+   "title": "Time metrology",
+   "authors": "BIPM Time Department",
+   "year": "n.d.",
+   "institution": "Bureau International des Poids et Mesures",
+   "url": "https://www.bipm.org/en/time-metrology",
+   "citation": "BIPM Time Department (n.d.). Time metrology. Bureau International des Poids et Mesures. https://www.bipm.org/en/time-metrology",
+   "usedFor": [
+    "UTC/TAI relationship, UTC(k), CGPM 2018 definition"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "bipm-cgpm-2022-res4",
+   "kind": "standard",
+   "title": "Resolution 4 of the 27th CGPM (2022): On the use and future development of UTC",
+   "authors": "CGPM",
+   "year": "2022",
+   "institution": "Bureau International des Poids et Mesures",
+   "url": "https://www.bipm.org/en/cgpm-2022/resolution-4",
+   "citation": "CGPM (2022). Resolution 4: On the use and future development of UTC. BIPM. https://www.bipm.org/en/cgpm-2022/resolution-4",
+   "usedFor": [
+    "2022 decision to increase the UT1-UTC tolerance by 2035",
+    "reasons for leap-second reform"
+   ],
+   "caveats": "Page notes the official version of the Resolution is the French text. Followed up by Resolution 5 of the 28th CGPM (2026), source bipm-cgpm-2026-res5."
+  },
+  {
+   "id": "nist-si-second-intro",
+   "kind": "report",
+   "title": "Second: Introduction",
+   "authors": "NIST",
+   "year": "2019",
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/si-redefinition/second",
+   "citation": "NIST (2019). Second: Introduction. National Institute of Standards and Technology. https://www.nist.gov/si-redefinition/second",
+   "usedFor": [
+    "caesium definition in plain words",
+    "commercial caesium clock performance",
+    "history of hours/minutes/seconds"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nist-second-past",
+   "kind": "report",
+   "title": "Second: The Past",
+   "authors": "NIST",
+   "year": "2019",
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/si-redefinition/second-past",
+   "citation": "NIST (2019). Second: The Past. National Institute of Standards and Technology. https://www.nist.gov/si-redefinition/second-past",
+   "usedFor": [
+    "history of clocks from sundials to caesium beams",
+    "1967 SI definition",
+    "clock accuracy figures"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nist-second-present",
+   "kind": "report",
+   "title": "Second: The Present",
+   "authors": "NIST",
+   "year": "2019",
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/si-redefinition/second-present",
+   "citation": "NIST (2019). Second: The Present. National Institute of Standards and Technology. https://www.nist.gov/si-redefinition/second-present",
+   "usedFor": [
+    "laser cooling, fountain clocks, TAI computation"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nist-second-future",
+   "kind": "report",
+   "title": "Second: The Future",
+   "authors": "NIST",
+   "year": "2019",
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/si-redefinition/second-future",
+   "citation": "NIST (2019). Second: The Future. National Institute of Standards and Technology. https://www.nist.gov/si-redefinition/second-future",
+   "usedFor": [
+    "optical clocks",
+    "roadmap to redefinition of the second"
+   ],
+   "caveats": "Page is periodically updated (last update 2026 per site); the 2030 redefinition target is a plan, not a decision."
+  },
+  {
+   "id": "nist-leap-seconds",
+   "kind": "database",
+   "title": "Leap Seconds",
+   "authors": "NIST Time and Frequency Division",
+   "year": "n.d.",
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/pml/time-and-frequency-division/time-realization/leap-seconds",
+   "citation": "NIST Time and Frequency Division (n.d.). Leap Seconds. National Institute of Standards and Technology. https://www.nist.gov/pml/time-and-frequency-division/time-realization/leap-seconds",
+   "usedFor": [
+    "leap second purpose, ±0.9 s rule, TAI-UTC = 37 s, first leap second 1972"
+   ],
+   "caveats": "Updated monthly; TAI-UTC value is as of fetch date."
+  },
+  {
+   "id": "nist-wtt-early-clocks",
+   "kind": "report",
+   "title": "A Walk Through Time - Early Clocks",
+   "authors": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan",
+   "year": 2004,
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks",
+   "citation": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan (2004). A Walk Through Time - Early Clocks. National Institute of Standards and Technology. https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks",
+   "usedFor": [
+    "sundials, water clocks, definition of a clock"
+   ],
+   "caveats": "Archived page; NIST states it is accurate as of 2004 and no longer updated."
+  },
+  {
+   "id": "nist-wtt-revolution",
+   "kind": "report",
+   "title": "A Walk Through Time - Revolution in Timekeeping",
+   "authors": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan",
+   "year": 2004,
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution",
+   "citation": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan (2004). A Walk Through Time - Revolution in Timekeeping. National Institute of Standards and Technology. https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution",
+   "usedFor": [
+    "mechanical, pendulum, chronometer and quartz clock history and accuracies"
+   ],
+   "caveats": "Archived page accurate as of 2004. Gives 1656 for Huygens' first pendulum clock; the NIST 'Second: The Past' page says 1657."
+  },
+  {
+   "id": "nist-wtt-atomic-age",
+   "kind": "report",
+   "title": "A Walk Through Time - The \"Atomic Age\" of Time Standards",
+   "authors": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan",
+   "year": 2004,
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-atomic-age-time",
+   "citation": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan (2004). A Walk Through Time - The \"Atomic Age\" of Time Standards. National Institute of Standards and Technology. https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-atomic-age-time",
+   "usedFor": [
+    "ammonia clock 1949, NPL caesium 1955, 1967 definition"
+   ],
+   "caveats": "Archived page accurate as of 2004."
+  },
+  {
+   "id": "nist-wtt-world-time-scales",
+   "kind": "report",
+   "title": "A Walk Through Time - World Time Scales",
+   "authors": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan",
+   "year": 2004,
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-world-time-scales",
+   "citation": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan (2004). A Walk Through Time - World Time Scales. National Institute of Standards and Technology. https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-world-time-scales",
+   "usedFor": [
+    "UTC introduced 1 January 1972, leap second principle"
+   ],
+   "caveats": "Archived page accurate as of 2004."
+  },
+  {
+   "id": "nist-wtt-ancient-calendars",
+   "kind": "report",
+   "title": "A Walk Through Time - Ancient Calendars",
+   "authors": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan",
+   "year": 2004,
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-ancient-calendars",
+   "citation": "K. Higgins, D. Miner, C.N. Smith, D.B. Sullivan (2004). A Walk Through Time - Ancient Calendars. National Institute of Standards and Technology. https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-ancient-calendars",
+   "usedFor": [
+    "Egyptian, Babylonian, Mayan calendars"
+   ],
+   "caveats": "Archived page accurate as of 2004; ancient dates are approximate."
+  },
+  {
+   "id": "pogge-gps-relativity",
+   "kind": "report",
+   "title": "Real-World Relativity: The GPS Navigation System",
+   "authors": "Richard W. Pogge",
+   "year": "n.d.",
+   "institution": "The Ohio State University, Department of Astronomy",
+   "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html",
+   "citation": "Richard W. Pogge (n.d.). Real-World Relativity: The GPS Navigation System. The Ohio State University, Department of Astronomy. https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html",
+   "usedFor": [
+    "GPS orbit, SR -7 µs/day, GR +45 µs/day, net +38 µs/day"
+   ],
+   "caveats": "Lecture-note essay; author states the numbers come from Ashby (2002), Physics Today."
+  },
+  {
+   "id": "usno-calendars",
+   "kind": "report",
+   "title": "Introduction to Calendars",
+   "authors": "U.S. Naval Observatory, Astronomical Applications Department",
+   "year": "n.d.",
+   "institution": "U.S. Naval Observatory",
+   "url": "https://aa.usno.navy.mil/faq/calendars",
+   "citation": "U.S. Naval Observatory, Astronomical Applications Department (n.d.). Introduction to Calendars. U.S. Naval Observatory. https://aa.usno.navy.mil/faq/calendars",
+   "usedFor": [
+    "solar, lunar, lunisolar calendars; Metonic cycle; Julian and Gregorian rules"
+   ],
+   "caveats": "Gives 45 BC for the Julian calendar; the USNO leap-years page says 46 B.C."
+  },
+  {
+   "id": "usno-leap-years",
+   "kind": "report",
+   "title": "Leap Years",
+   "authors": "U.S. Naval Observatory, Astronomical Applications Department",
+   "year": "n.d.",
+   "institution": "U.S. Naval Observatory",
+   "url": "https://aa.usno.navy.mil/faq/leap_years",
+   "citation": "U.S. Naval Observatory, Astronomical Applications Department (n.d.). Leap Years. U.S. Naval Observatory. https://aa.usno.navy.mil/faq/leap_years",
+   "usedFor": [
+    "tropical year 365.2422 days, Julian vs Gregorian year lengths, 1582 reform"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nasa-eclipse-moon-orbit",
+   "kind": "report",
+   "title": "Eclipses and the Moon's Orbit",
+   "authors": "Fred Espenak (NASA GSFC)",
+   "year": "n.d.",
+   "institution": "NASA Goddard Space Flight Center",
+   "url": "https://eclipse.gsfc.nasa.gov/SEhelp/moonorbit.html",
+   "citation": "Fred Espenak (NASA GSFC) (n.d.). Eclipses and the Moon's Orbit. NASA Goddard Space Flight Center. https://eclipse.gsfc.nasa.gov/SEhelp/moonorbit.html",
+   "usedFor": [
+    "mean synodic month 29.53059 days"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nigms-circadian",
+   "kind": "report",
+   "title": "Circadian Rhythms (fact sheet)",
+   "authors": "National Institute of General Medical Sciences",
+   "year": "n.d.",
+   "institution": "National Institutes of Health",
+   "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx",
+   "citation": "National Institute of General Medical Sciences (n.d.). Circadian Rhythms (fact sheet). National Institutes of Health. https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx",
+   "usedFor": [
+    "definition, SCN, melatonin, light, PER/TIM, disruption"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nobel-2017-press",
+   "kind": "report",
+   "title": "The 2017 Nobel Prize in Physiology or Medicine - Press release",
+   "authors": "The Nobel Assembly at Karolinska Institutet",
+   "year": 2017,
+   "institution": "Nobel Prize Outreach",
+   "url": "https://www.nobelprize.org/prizes/medicine/2017/press-release/",
+   "citation": "The Nobel Assembly at Karolinska Institutet (2017). The 2017 Nobel Prize in Physiology or Medicine - Press release. Nobel Prize Outreach. https://www.nobelprize.org/prizes/medicine/2017/press-release/",
+   "usedFor": [
+    "laureates, period gene, PER feedback loop, de Mairan history"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nobel-2017-advanced",
+   "kind": "report",
+   "title": "Scientific background: Discoveries of molecular mechanisms controlling the circadian rhythm",
+   "authors": "The Nobel Committee for Physiology or Medicine",
+   "year": 2017,
+   "institution": "Nobel Prize Outreach",
+   "url": "https://www.nobelprize.org/prizes/medicine/2017/advanced-information/",
+   "citation": "The Nobel Committee for Physiology or Medicine (2017). Scientific background: Discoveries of molecular mechanisms controlling the circadian rhythm. Nobel Prize Outreach. https://www.nobelprize.org/prizes/medicine/2017/advanced-information/",
+   "usedFor": [
+    "zeitgebers, TTFL, SCN and retina, ~24 h period"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-presentism",
+   "kind": "book",
+   "title": "Presentism",
+   "authors": "David Ingram and Jonathan Tallant",
+   "year": 2026,
+   "institution": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/presentism/",
+   "citation": "David Ingram and Jonathan Tallant (2026). Presentism. Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/presentism/",
+   "usedFor": [
+    "definition of presentism vs eternalism and growing block",
+    "relativity objection"
+   ],
+   "caveats": "First published 2018; substantive revision 12 Feb 2026."
+  },
+  {
+   "id": "iep-time",
+   "kind": "book",
+   "title": "Time",
+   "authors": "Bradley Dowden",
+   "year": "n.d.",
+   "institution": "Internet Encyclopedia of Philosophy",
+   "url": "https://iep.utm.edu/time/",
+   "citation": "Bradley Dowden (n.d.). Time. Internet Encyclopedia of Philosophy. https://iep.utm.edu/time/",
+   "usedFor": [
+    "presentism, growing-past, eternalism, block universe",
+    "fundamental vs emergent time as open question"
+   ],
+   "caveats": "Long survey article reflecting one author's framing; some claims (e.g. what most physicists accept) are the author's characterisation."
+  },
+  {
+   "id": "nist-sr-clock-2015",
+   "kind": "report",
+   "title": "Getting Better All the Time: JILA Strontium Atomic Clock Sets New Records",
+   "authors": "NIST",
+   "year": 2015,
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/news-events/news/2015/04/getting-better-all-time-jila-strontium-atomic-clock-sets-new-records",
+   "citation": "NIST (2015). Getting Better All the Time: JILA Strontium Atomic Clock Sets New Records. National Institute of Standards and Technology. https://www.nist.gov/news-events/news/2015/04/getting-better-all-time-jila-strontium-atomic-clock-sets-new-records",
+   "usedFor": [
+    "Sr lattice clock 2 × 10^-18 total uncertainty; conversion to years per second"
+   ],
+   "caveats": "News release; records have since been surpassed."
+  },
+  {
+   "id": "nist-yb-clock-2018",
+   "kind": "report",
+   "title": "NIST Atomic Clocks Now Keep Time Well Enough to Improve Models of Earth",
+   "authors": "NIST",
+   "year": 2018,
+   "institution": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/news-events/news/2018/11/nist-atomic-clocks-now-keep-time-well-enough-improve-models-earth",
+   "citation": "NIST (2018). NIST Atomic Clocks Now Keep Time Well Enough to Improve Models of Earth. National Institute of Standards and Technology. https://www.nist.gov/news-events/news/2018/11/nist-atomic-clocks-now-keep-time-well-enough-improve-models-earth",
+   "usedFor": [
+    "Yb lattice clocks 1.4 parts in 10^18 systematic uncertainty"
+   ],
+   "caveats": "News release; extracted text renders 10^18 as '1018'."
+  },
+  {
+   "id": "bipm-cgpm-2026-res5",
+   "kind": "standard",
+   "title": "Resolution 5 of the 28th CGPM (2026): On the technical actions needed to ensure the continuity of UTC",
+   "authors": "CGPM",
+   "year": "2026",
+   "institution": "Bureau International des Poids et Mesures",
+   "url": "https://www.bipm.org/en/cgpm-2026/resolution-5",
+   "doi": "10.59161/CGPM2026RES5E",
+   "citation": "CGPM (2026). Resolution 5: On the technical actions needed to ensure the continuity of UTC. BIPM. https://www.bipm.org/en/cgpm-2026/resolution-5",
+   "usedFor": [
+    "2026 decision that continuous UTC becomes effective on 20 May 2027",
+    "one-hour maximum for |UT1−UTC|",
+    "2025 workshop estimate of negative-leap-second probability"
+   ],
+   "caveats": "Page notes the official version of the Resolution is the French text. An adopted decision with a future effective date when read on 2026-12-20; implementation details should be re-read before relying on them.",
+   "ref": "time2-bipm-2026-utc"
+  },
+  {
+   "id": "iers-bulletin-c-72",
+   "kind": "report",
+   "title": "Bulletin C 72: Information on UTC − TAI",
+   "authors": "IERS Earth Orientation Center",
+   "year": "2026",
+   "institution": "International Earth Rotation and Reference Systems Service, Observatoire de Paris",
+   "url": "https://datacenter.iers.org/data/html/bulletinc-072.html",
+   "citation": "IERS Earth Orientation Center (2026). Bulletin C 72: Information on UTC − TAI. Paris, 6 July 2026. https://datacenter.iers.org/data/html/bulletinc-072.html",
+   "usedFor": [
+    "UTC − TAI = −37 s from 1 January 2017 until further notice",
+    "no leap second at the end of December 2026"
+   ],
+   "caveats": "A dated operational bulletin, not a peer-reviewed article; a later bulletin replaces it every six months.",
+   "ref": "time2-iers-c72"
+  },
+  {
+   "id": "jpl-deep-space-atomic-clock",
+   "kind": "report",
+   "title": "Deep Space Atomic Clock (DSAC)",
+   "authors": "NASA Jet Propulsion Laboratory",
+   "year": "n.d.",
+   "institution": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/missions/deep-space-atomic-clock-dsac/",
+   "citation": "NASA Jet Propulsion Laboratory (n.d.). Deep Space Atomic Clock (DSAC). https://www.jpl.nasa.gov/missions/deep-space-atomic-clock-dsac/",
+   "usedFor": [
+    "what the Deep Space Atomic Clock was, launch year and end date"
+   ],
+   "caveats": "Mission page, not a peer-reviewed paper; its performance figures are not used.",
+   "ref": "vv2-src-jpl-dsac"
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "atomic-clocks-and-the-si-second",
+   "title": "Atomic clocks and the SI second",
+   "aliases": [
+    "caesium clock",
+    "cesium clock",
+    "optical clock",
+    "definition of the second"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "time-physics",
+    "clocks-standards"
+   ],
+   "summary": {
+    "text": "The SI second is fixed by counting 9 192 631 770 cycles of caesium-133 microwave radiation; optical clocks are now far more accurate.",
+    "cite": [
+     {
+      "src": "bipm-si-second",
+      "quote": "the second is equal to the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the unperturbed ground state of the 133Cs atom"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "A clock cannot measure time directly; it measures the interval between two events.",
+     "cite": [
+      {
+       "src": "nist-si-second-intro",
+       "quote": "Instead, we measure time intervals, the durations separating two events. This is what a clock actually measures."
+      }
+     ]
+    },
+    {
+     "text": "Every clock needs a steady repeating process to mark equal steps, plus a way to count and display those steps.",
+     "cite": [
+      {
+       "src": "nist-wtt-early-clocks",
+       "quote": "a regular, constant or repetitive process or action to mark off equal increments of time"
+      }
+     ]
+    },
+    {
+     "text": "Since the SI definition fixes the caesium-133 hyperfine frequency at exactly 9 192 631 770 Hz, one second is the time taken by that many cycles of the radiation.",
+     "cite": [
+      {
+       "src": "bipm-si-second",
+       "quote": "This definition implies the exact relation ΔνCs = 9 192 631 770 Hz."
+      },
+      {
+       "src": "bipm-si-second",
+       "quote": "the second is equal to the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the unperturbed ground state of the 133Cs atom"
+      }
+     ]
+    },
+    {
+     "text": "Atoms make good clock 'pendulums' because every atom of an element absorbs and emits radiation at the same characteristic frequencies.",
+     "cite": [
+      {
+       "src": "nist-wtt-atomic-age",
+       "quote": "Thus atoms constitute a potential \"pendulum\" with a reproducible rate that can form the basis for more accurate clocks."
+      }
+     ]
+    },
+    {
+     "text": "The caesium transition is a 'hyperfine' one: the outermost electron flips its spin relative to the nucleus, absorbing or releasing microwaves of that exact frequency.",
+     "cite": [
+      {
+       "src": "nist-second-past",
+       "quote": "The outermost electron flips its “spin,” which can be imagined as a tiny bar magnet inherent to the electron flipping upside down, and the atom attains a higher energy level."
+      }
+     ]
+    },
+    {
+     "text": "International Atomic Time is a weighted average of more than 400 atomic clocks in more than 80 laboratories worldwide.",
+     "cite": [
+      {
+       "src": "nist-second-present",
+       "quote": "At the international level, more than 400 atomic clocks in more than 80 labs in more than 60 countries send data to the BIPM."
+      }
+     ]
+    },
+    {
+     "text": "Optical clocks use atoms or ions such as strontium, ytterbium, mercury and aluminium, ticking at light frequencies far higher than caesium's microwaves.",
+     "cite": [
+      {
+       "src": "nist-second-future",
+       "quote": "building “optical clocks” based on atoms such as strontium and ytterbium and ions such as mercury and aluminum that can split the second into chunks up to a hundred thousand times smaller."
+      },
+      {
+       "src": "nist-second-future",
+       "quote": "Optical atomic clocks emit frequencies of light tens of thousands of times higher than the microwave frequencies emitted by cesium atoms."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Fountain clocks use laser-cooled caesium atoms tossed upward, so the atoms can be probed with microwaves for longer.",
+     "cite": [
+      {
+       "src": "nist-second-present",
+       "quote": "in which atoms are trapped, cooled to near absolute zero and tossed upward. The atoms’ slow trajectory up and back down provided a much longer time for scientists to probe them with microwaves."
+      }
+     ]
+    },
+    {
+     "text": "Laser cooling slows caesium atoms from several hundred metres per second to a few centimetres per second, reducing the blurring of the transition frequency.",
+     "cite": [
+      {
+       "src": "nist-second-present",
+       "quote": "These researchers figured out how to use lasers to slow cesium atoms from several hundred meters per second to just a few centimeters per second."
+      }
+     ]
+    },
+    {
+     "text": "Frequency combs made optical clocks practical by converting terahertz optical frequencies into frequencies electronics can count.",
+     "cite": [
+      {
+       "src": "nist-second-future",
+       "quote": "translate such clocks’ ultra-high (trillions of cycles per second, or terahertz) optical frequencies to lower frequencies that can be counted using conventional electronics"
+      }
+     ]
+    },
+    {
+     "text": "NIST turns a clock's fractional uncertainty into 'one second in N years' by dividing 1 by the uncertainty and then by about 31.5 million seconds per year.",
+     "cite": [
+      {
+       "src": "nist-sr-clock-2015",
+       "quote": "That is calculated by dividing 1 by the clock's systematic uncertainty, and then dividing that result by the number of seconds in a year (31.5 million)"
+      }
+     ]
+    },
+    {
+     "text": "Optical lattice clocks hold thousands of ultracold atoms in a grid of laser light, letting many atoms be measured at once.",
+     "cite": [
+      {
+       "src": "nist-second-future",
+       "quote": "Because lattice clocks allow scientists to probe thousands of atoms at once, they can perform precision measurements much faster than single-ion clocks."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Optical clocks already outperform the best caesium clocks by about a factor of 100.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "nist-second-future",
+       "quote": "(They are currently 100 times more accurate than today’s best cesium clocks.)"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "A redefinition of the second based on optical clocks is planned, but no atom or ensemble of atoms has yet been agreed.",
+     "caveat": "Target dates are plans, not decisions.",
+     "cite": [
+      {
+       "src": "nist-second-future",
+       "quote": "Currently, there is no consensus on which atom (or atoms) to base the new definition on."
+      },
+      {
+       "src": "nist-second-future",
+       "quote": "If all goes as planned, countries will vote on a formal redefinition by 2030."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Clocks at different heights tick at measurably different rates, as general relativity predicts, and lattice clocks can detect this over centimetres.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "nist-sr-clock-2015",
+       "quote": "Our performance means that we can measure the gravitational shift when you raise the clock just 2 centimeters on the Earth's surface"
+      }
+     ]
+    }
+   ],
+   "equations": [
+    {
+     "expr": "1 s = 9 192 631 770 / ΔνCs",
+     "name": "SI definition of the second",
+     "variables": [
+      {
+       "symbol": "ΔνCs",
+       "meaning": "unperturbed ground-state hyperfine transition frequency of caesium-133",
+       "unit": "Hz (exactly 9 192 631 770 Hz)"
+      }
+     ],
+     "validity": "Exact by definition (SI).",
+     "cite": [
+      {
+       "src": "bipm-si-second",
+       "quote": "This definition implies the exact relation ΔνCs = 9 192 631 770 Hz."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "An atomic clock, once switched on, keeps perfect time forever.",
+     "correction": "Atomic clocks run very accurately for limited periods and then need recalibration or adjustment; 'one second in N years' is a way of expressing accuracy, not a running time.",
+     "cite": [
+      {
+       "src": "nist-second-past",
+       "quote": "They run very accurately for limited periods of time, then need to be recalibrated or adjusted."
+      }
+     ]
+    },
+    {
+     "claim": "Atomic clocks use radioactive decay.",
+     "correction": "They count the frequency of radiation that atoms absorb and emit when switching between energy levels.",
+     "cite": [
+      {
+       "src": "nist-second-past",
+       "quote": "In an atomic clock, a particular frequency of radiation absorbed and released by cesium or another atom is converted into a time interval."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "In 1967 the CGPM defined the second as 9,192,631,770 cycles of the caesium hyperfine transition, replacing a definition based on Earth's motion.",
+     "cite": [
+      {
+       "src": "nist-wtt-atomic-age",
+       "quote": "The cesium atom's natural frequency was formally recognized as the new international unit of time in 1967"
+      }
+     ]
+    },
+    {
+     "text": "Before that, a second was 1/86,400 of a day, and from 1960 the 'ephemeris second' was a fraction of the 1900 tropical year.",
+     "cite": [
+      {
+       "src": "nist-second-past",
+       "quote": "Specifically, a second was 1/86,400th of an Earth day."
+      },
+      {
+       "src": "nist-second-past",
+       "quote": "The second would now be defined as 1/31,556,925.9747 of a tropical year"
+      }
+     ]
+    },
+    {
+     "text": "The caesium number came from counting caesium cycles during an ephemeris second measured by USNO astronomers; the result was published in 1958.",
+     "cite": [
+      {
+       "src": "nist-second-past",
+       "quote": "The measurement, published in 1958, had an error of a few parts per billion"
+      }
+     ]
+    },
+    {
+     "text": "In 2022 the CGPM voted to work toward redefining the second using optical clocks.",
+     "cite": [
+      {
+       "src": "nist-second-future",
+       "quote": "In 2022, the CGPM voted to redefine the second in the International System of Units using optical clocks."
+      }
+     ]
+    },
+    {
+     "text": "NASA's Deep Space Atomic Clock was a technology demonstration of a small mercury-ion atomic clock in Earth orbit; it was launched in 2019 and the mission ended on 18 September 2021.",
+     "ref": "vv2-clock-dsac",
+     "cite": [
+      {
+       "src": "jpl-deep-space-atomic-clock",
+       "quote": "was a technology demonstration of a small, ultra-precise, mercury-ion atomic clock launched into Earth orbit to test its potential as a next-generation tool for spacecraft navigation"
+      },
+      {
+       "src": "jpl-deep-space-atomic-clock",
+       "quote": "The project was launched in 2019 aboard a hosted payload"
+      },
+      {
+       "src": "jpl-deep-space-atomic-clock",
+       "quote": "On Sept. 18, 2021, the mission came to a successful end."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Which optical transition, or combination of atoms and ions, should define a future second is still undecided.",
+     "cite": [
+      {
+       "src": "nist-second-future",
+       "quote": "The redefinition could ultimately be based on an ensemble of multiple optical atomic frequencies"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "atomic-energy-levels",
+    "wave-speed-frequency-wavelength"
+   ],
+   "related": [
+    "coordinated-universal-time",
+    "gps-relativistic-corrections",
+    "history-of-mechanical-and-quartz-clocks",
+    "special-relativity-time-dilation"
+   ],
+   "terms": [
+    "si-second",
+    "optical-lattice-clock"
+   ],
+   "keywords": [
+    "atomic clock",
+    "caesium",
+    "cesium",
+    "hyperfine",
+    "SI second",
+    "fountain clock",
+    "optical clock",
+    "strontium",
+    "ytterbium",
+    "frequency comb",
+    "NIST-F1"
+   ]
+  },
+  {
+   "slug": "coordinated-universal-time",
+   "title": "Coordinated Universal Time (UTC), TAI and leap seconds",
+   "aliases": [
+    "UTC",
+    "TAI",
+    "International Atomic Time",
+    "leap second"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "time-physics",
+    "clocks-standards"
+   ],
+   "summary": {
+    "text": "UTC ticks at the rate of atomic time (TAI) but is shifted by whole leap seconds to stay within 0.9 s of Earth-rotation time.",
+    "cite": [
+     {
+      "src": "bipm-time-metrology",
+      "quote": "UTC is obtained from International Atomic Time (TAI) by the insertion of leap seconds according to the advice of the International Earth Rotation and Reference Systems Service (IERS)"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "UTC is the world's reference time scale and the basis of civil time in most countries.",
+     "cite": [
+      {
+       "src": "bipm-cgpm-2022-res4",
+       "quote": "stated that UTC is the only recommended time scale for international reference and the basis of civil time in most countries"
+      }
+     ]
+    },
+    {
+     "text": "UTC runs at the same rate as International Atomic Time (TAI) and differs from it only by a whole number of seconds.",
+     "cite": [
+      {
+       "src": "bipm-cgpm-2022-res4",
+       "quote": "with the same rate as International Atomic Time (TAI), but differing from TAI only by an integral number of seconds"
+      }
+     ]
+    },
+    {
+     "text": "Earth's rotation varies by a few thousandths of a second a day, so a time scale based on it drifts against atomic clocks.",
+     "cite": [
+      {
+       "src": "nist-wtt-world-time-scales",
+       "quote": "the inadequacy of timekeeping based on the motion of the Earth, which fluctuates in rate by a few thousandths of a second a day"
+      }
+     ]
+    },
+    {
+     "text": "A leap second is an extra second inserted into UTC to keep it within ±0.9 s of the astronomical time scale UT1.",
+     "cite": [
+      {
+       "src": "nist-leap-seconds",
+       "quote": "Occasionally, 1 s is added to the UTC time scale. This second is called a leap second. Its purpose is to keep the UTC time scale within ±0.9 s of the UT1 astronomical time scale"
+      }
+     ]
+    },
+    {
+     "text": "TAI is currently 37 seconds ahead of UTC.",
+     "cite": [
+      {
+       "src": "nist-leap-seconds",
+       "quote": "The current difference between UTC and TAI is 37 seconds. (TAI is ahead of UTC by this amount)"
+      }
+     ]
+    },
+    {
+     "text": "National laboratories keep their own real-time versions of UTC, called UTC(k), and report their clock data to the BIPM.",
+     "cite": [
+      {
+       "src": "bipm-time-metrology",
+       "quote": "Physical realizations of UTC – named UTC(k) – are maintained in national metrology institutes or observatories, which contribute to UTC by sending their clock data to the BIPM."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "The BIPM publishes the offsets [UTC − UTC(k)] at five-day intervals in its monthly Circular T.",
+     "cite": [
+      {
+       "src": "bipm-time-metrology",
+       "quote": "Values of [UTC – UTC(k)] at five-day intervals are published in the monthly BIPM Circular T"
+      }
+     ]
+    },
+    {
+     "text": "The formal definition of UTC and TAI was adopted by the CGPM in 2018.",
+     "cite": [
+      {
+       "src": "bipm-time-metrology",
+       "quote": "The formal definition of UTC and TAI was adopted by the CGPM in 2018."
+      }
+     ]
+    },
+    {
+     "text": "Every leap second so far has been positive, meaning an extra second was added.",
+     "cite": [
+      {
+       "src": "nist-leap-seconds",
+       "quote": "All leap seconds listed in the table are positive leap seconds, which means an extra second is inserted into the UTC time scale."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "In 2022 the CGPM decided that the maximum allowed difference UT1−UTC will be increased in, or before, 2035.",
+     "caveat": "The 28th CGPM (2026) has since fixed the date and the new maximum; see the next entry.",
+     "cite": [
+      {
+       "src": "bipm-cgpm-2022-res4",
+       "quote": "decides that the maximum value for the difference (UT1-UTC) will be increased in, or before, 2035,"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "The CGPM has since decided that continuous UTC will become effective on 20 May 2027, with a maximum difference |UT1−UTC| of 3 600 seconds (1 hour).",
+     "caveat": "An adopted decision with a future effective date when read in December 2026. One hour is a ceiling, not the expected difference on that date, and leap-second tables are still needed for historical timestamps.",
+     "ref": "time2-utc-transition",
+     "cite": [
+      {
+       "src": "bipm-cgpm-2026-res5",
+       "quote": "continuous UTC will become effective on 20 May 2027,"
+      },
+      {
+       "src": "bipm-cgpm-2026-res5",
+       "quote": "the maximum value for the difference |UT1-UTC| will be 3 600 seconds (1 hour), ensuring the long term continuity for UTC for several centuries,"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "IERS Bulletin C 72 gives UTC − TAI = −37 s from 1 January 2017 until further notice, and announces that no leap second will be introduced at the end of December 2026.",
+     "caveat": "A dated operational bulletin; the offset is not a constant for all of history.",
+     "ref": "time2-utc-tai-ut1",
+     "cite": [
+      {
+       "src": "iers-bulletin-c-72",
+       "quote": "from 2017 January 1, 0h UTC, until further notice : UTC-TAI = -37 s"
+      },
+      {
+       "src": "iers-bulletin-c-72",
+       "quote": "NO leap second will be introduced at the end of December 2026."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "The reason given was that leap seconds create discontinuities risking malfunctions in satellite navigation, telecoms and energy systems.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "bipm-cgpm-2022-res4",
+       "quote": "the consequent introduction of leap seconds creates discontinuities that risk causing serious malfunctions in critical digital infrastructure including the Global Navigation Satellite Systems (GNSSs), telecommunications, and energy transmission systems"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Recent Earth-rotation observations suggest a first negative leap second might be needed, something never tested.",
+     "caveat": "Stated as a possibility in 2022.",
+     "cite": [
+      {
+       "src": "bipm-cgpm-2022-res4",
+       "quote": "recent observations on the rotation rate of the Earth indicate the possible need for the first negative leap second whose insertion has never been foreseen or tested"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "A workshop of Earth-rotation experts in March 2025 estimated that the probability of a negative leap second will rise rapidly, reaching 30 % by 2035.",
+     "caveat": "An expert estimate reported in the 2026 resolution, not a measurement.",
+     "ref": "time2-utc-transition",
+     "cite": [
+      {
+       "src": "bipm-cgpm-2026-res5",
+       "quote": "a workshop organized by the Consultative Committee for Time and Frequency (CCTF) and IERS in March 2025, which included experts on Earth rotation, estimated that the probability of a negative leap second will increase rapidly in the near future, reaching a 30 % probability by 2035,"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Leap seconds and leap years fix the same problem.",
+     "correction": "Leap seconds keep atomic-based UTC close to Earth's irregular rotation (UT1); leap days keep the calendar year in step with the seasons.",
+     "cite": [
+      {
+       "src": "nist-leap-seconds",
+       "quote": "Its purpose is to keep the UTC time scale within ±0.9 s of the UT1 astronomical time scale, which changes slightly due to variations in the rotation of the Earth."
+      },
+      {
+       "src": "usno-leap-years",
+       "quote": "To synchronize the calendar and tropical years, leap days are periodically added to the calendar, forming leap years."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "UTC became effective internationally on 1 January 1972 as a compromise between atomic time and Earth-based time.",
+     "cite": [
+      {
+       "src": "nist-wtt-world-time-scales",
+       "quote": "A compromise time scale was eventually devised, and on January 1, 1972, the new Coordinated Universal Time (UTC) became effective internationally."
+      }
+     ]
+    },
+    {
+     "text": "The first leap second was inserted on 30 June 1972.",
+     "cite": [
+      {
+       "src": "nist-leap-seconds",
+       "quote": "The first leap second was inserted into the UTC time scale on June 30, 1972."
+      }
+     ]
+    },
+    {
+     "text": "Greenwich was adopted as the prime meridian for longitude and timekeeping at an 1884 conference in Washington.",
+     "cite": [
+      {
+       "src": "nist-wtt-world-time-scales",
+       "quote": "the subject was finally resolved in 1884 at a conference held in Washington, where the meridian passing through Greenwich was adopted as the initial or prime meridian for longitude and timekeeping"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [
+    "atomic-clocks-and-the-si-second"
+   ],
+   "related": [
+    "gps-relativistic-corrections",
+    "calendars-and-chronology"
+   ],
+   "terms": [
+    "tai",
+    "utc",
+    "leap-second",
+    "ut1"
+   ],
+   "keywords": [
+    "UTC",
+    "TAI",
+    "leap second",
+    "UT1",
+    "Circular T",
+    "BIPM",
+    "CGPM 2022",
+    "GMT",
+    "time scale"
+   ]
+  },
+  {
+   "slug": "gps-relativistic-corrections",
+   "title": "Relativity corrections in GPS satellite clocks",
+   "aliases": [
+    "GPS and relativity",
+    "satellite clock relativity"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "time-physics",
+    "clocks-standards"
+   ],
+   "summary": {
+    "text": "Seen from the ground, GPS clocks lose about 7 µs/day to motion and gain about 45 µs/day from weaker gravity: net ≈ +38 µs/day.",
+    "cite": [
+     {
+      "src": "pogge-gps-relativity",
+      "quote": "on the ground by about 38 microseconds per day (45-7=38)!"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "GPS satellites orbit about 20,000 km above the ground at about 14,000 km/h, with an orbital period of roughly 12 hours.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "orbits at an altitude of about 20,000 km from the ground, and has an orbital speed of about 14,000 km/hour (the orbital period is roughly 12 hours"
+      }
+     ]
+    },
+    {
+     "text": "A receiver finds its position by comparing time signals from several satellites, so the satellite clocks must be known to within 20–30 nanoseconds.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "To achieve this level of precision, the clock ticks from the GPS satellites must be known to an accuracy of 20-30 nanoseconds."
+      }
+     ]
+    },
+    {
+     "text": "Because the satellites move fast relative to the ground, special relativity makes their clocks fall behind by about 7 microseconds per day.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "on-board atomic clocks on the satellites should fall behind clocks on the ground by about 7 microseconds per day"
+      }
+     ]
+    },
+    {
+     "text": "Because they sit higher in Earth's gravity, general relativity makes them run ahead by about 45 microseconds per day.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "the clocks in each GPS satellite should get ahead of ground-based clocks by 45 microseconds per day"
+      }
+     ]
+    },
+    {
+     "text": "The two effects combine to a net gain of about 38 microseconds per day, which is 38,000 nanoseconds.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "on the ground by about 38 microseconds per day (45-7=38)! This sounds small, but the high-precision required of the GPS system requires nanosecond accuracy, and 38 microseconds is 38,000 nanoseconds."
+      }
+     ]
+    },
+    {
+     "text": "Left uncorrected, position errors would build up by about 10 kilometres each day.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "errors in global positions would continue to accumulate at a rate of about 10 kilometers each day!"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Engineers set the onboard clocks to tick at a slightly lower frequency before launch so that, once in orbit, they appear to run at the right rate.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "the onboard clocks were designed to \"tick\" at a slower frequency than ground reference clocks"
+      }
+     ]
+    },
+    {
+     "text": "Remaining special-relativistic corrections that depend on each satellite's orbit are computed by the receiver.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "applying these corrections is the responsibility of the user's equipment"
+      }
+     ]
+    },
+    {
+     "text": "Each GPS satellite carries multiple atomic clocks that are synchronized daily with ground clocks and with each other.",
+     "cite": [
+      {
+       "src": "nist-second-past",
+       "quote": "has multiple atomic clocks that are synchronized daily with atomic clocks on the ground and with each other"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "The 7, 45 and 38 microsecond-per-day figures are rounded values the author attributes to calculations by Neil Ashby (Physics Today, 2002).",
+     "caveat": "Rounded teaching figures from a secondary source.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "Ashby does the calculations I cite for the time differences due to special and general relativitic effects."
+      }
+     ]
+    }
+   ],
+   "equations": [
+    {
+     "expr": "Δt_net ≈ Δt_GR + Δt_SR ≈ (+45 µs) + (−7 µs) ≈ +38 µs per day",
+     "name": "Net daily GPS clock offset (as seen from the ground)",
+     "variables": [
+      {
+       "symbol": "Δt_GR",
+       "meaning": "gain from weaker gravity at orbital altitude",
+       "unit": "µs per day"
+      },
+      {
+       "symbol": "Δt_SR",
+       "meaning": "loss from orbital speed (time dilation)",
+       "unit": "µs per day"
+      }
+     ],
+     "validity": "Rounded values for GPS orbits as stated by the source.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "on the ground by about 38 microseconds per day (45-7=38)!"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "GPS satellites are geostationary.",
+     "correction": "Their orbital period is roughly 12 hours, so they are not geosynchronous or geostationary.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "contrary to popular belief, GPS satellites are not in geosynchronous or geostationary orbits"
+      }
+     ]
+    },
+    {
+     "claim": "Only the speed effect (special relativity) matters for GPS.",
+     "correction": "The gravitational effect is larger and of opposite sign, so the satellite clocks run fast overall.",
+     "cite": [
+      {
+       "src": "pogge-gps-relativity",
+       "quote": "clocks on-board each satellite should tick faster than identical clocks on the ground by about 38 microseconds per day"
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [
+    "special-relativity-time-dilation",
+    "orbital-and-escape-velocity",
+    "atomic-clocks-and-the-si-second"
+   ],
+   "related": [
+    "coordinated-universal-time",
+    "universal-gravitation"
+   ],
+   "terms": [],
+   "keywords": [
+    "GPS",
+    "relativity",
+    "time dilation",
+    "gravitational time dilation",
+    "38 microseconds",
+    "satellite clock",
+    "GNSS"
+   ]
+  },
+  {
+   "slug": "history-of-mechanical-and-quartz-clocks",
+   "title": "From sundials to quartz: a history of clocks",
+   "aliases": [
+    "history of timekeeping",
+    "pendulum clock",
+    "quartz clock",
+    "water clock"
+   ],
+   "discipline": "history",
+   "taxonomy": [
+    "history",
+    "chronology",
+    "timekeeping-history"
+   ],
+   "summary": {
+    "text": "Timekeeping moved from shadows and dripping water to pendulums, balance springs, quartz crystals and finally atoms, each a steadier regulator.",
+    "cite": [
+     {
+      "src": "nist-wtt-early-clocks",
+      "quote": "The history of timekeeping is the story of the search for ever more consistent actions or processes to regulate the rate of a clock."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Egyptian obelisks acting as shadow clocks were built as early as 3500 BCE.",
+     "cite": [
+      {
+       "src": "nist-wtt-early-clocks",
+       "quote": "Obelisks (slender, tapering, four-sided monuments) were built as early as 3500 BCE."
+      }
+     ]
+    },
+    {
+     "text": "One of the oldest water clocks was found in the tomb of Amenhotep I, buried around 1500 BCE; the Greeks later called them clepsydras.",
+     "cite": [
+      {
+       "src": "nist-wtt-early-clocks",
+       "quote": "One of the oldest was found in the tomb of the Egyptian pharaoh Amenhotep I, buried around 1500 BCE."
+      }
+     ]
+    },
+    {
+     "text": "Water flow is hard to control precisely, which limited how accurate water clocks could be.",
+     "cite": [
+      {
+       "src": "nist-wtt-early-clocks",
+       "quote": "Since the rate of flow of water is very difficult to control accurately, a clock based on that flow could never achieve excellent accuracy."
+      }
+     ]
+    },
+    {
+     "text": "Weight-driven mechanical clocks with a verge-and-foliot escapement appeared in Italian city towers in the first half of the 14th century.",
+     "cite": [
+      {
+       "src": "nist-wtt-revolution",
+       "quote": "in the first half of the 14th century, large mechanical clocks began to appear in the towers of several large Italian cities"
+      }
+     ]
+    },
+    {
+     "text": "Christiaan Huygens made the first pendulum clock, using the pendulum's natural period of swing to regulate it.",
+     "cite": [
+      {
+       "src": "nist-wtt-revolution",
+       "quote": "In 1656, Christiaan Huygens, a Dutch scientist, made the first pendulum clock, regulated by a mechanism with a \"natural\" period of oscillation."
+      }
+     ]
+    },
+    {
+     "text": "Quartz clocks work because quartz is piezoelectric: in a suitable circuit the crystal vibrates at a steady frequency.",
+     "cite": [
+      {
+       "src": "nist-wtt-revolution",
+       "quote": "Quartz clock operation is based on the piezoelectric property of quartz crystals."
+      }
+     ]
+    },
+    {
+     "text": "The first practical caesium atomic frequency standard was built at the National Physical Laboratory in England in 1955.",
+     "cite": [
+      {
+       "src": "nist-wtt-atomic-age",
+       "quote": "The first practical cesium atomic frequency standard was built at the National Physical Laboratory in England in 1955"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Su Sung's water-driven astronomical clock tower, built in 1088 CE, was over 30 feet tall.",
+     "cite": [
+      {
+       "src": "nist-wtt-early-clocks",
+       "quote": "One of the most elaborate clock towers was built by Su Sung and his associates in 1088 CE."
+      }
+     ]
+    },
+    {
+     "text": "John Harrison's marine chronometer kept time at sea to about one-fifth of a second a day, solving the longitude problem.",
+     "cite": [
+      {
+       "src": "nist-wtt-revolution",
+       "quote": "It kept time on board a rolling ship to about one-fifth of a second a day"
+      }
+     ]
+    },
+    {
+     "text": "Quartz oscillators were adopted as the primary US frequency standard in 1929, replacing pendulum clocks.",
+     "cite": [
+      {
+       "src": "nist-second-past",
+       "quote": "led to the adoption of quartz crystal oscillators as the primary frequency standard in 1929"
+      }
+     ]
+    },
+    {
+     "text": "Quartz frequency still depends on the crystal's size, shape and temperature, so no two crystals are exactly alike.",
+     "cite": [
+      {
+       "src": "nist-wtt-revolution",
+       "quote": "they still relied on a mechanical vibration whose frequency depended critically on the crystal's size, shape and temperature"
+      }
+     ]
+    },
+    {
+     "text": "NIST built the first atomic clock, based on ammonia, in 1949, but it was no better than existing standards.",
+     "cite": [
+      {
+       "src": "nist-wtt-atomic-age",
+       "quote": "In 1949, NIST built the first atomic clock, which was based on ammonia."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Sources differ by a year on Huygens' first pendulum clock: one NIST page says he made it in 1656, another says he had it built in 1657.",
+     "caveat": "Report both dates or say 'mid-1650s'.",
+     "cite": [
+      {
+       "src": "nist-wtt-revolution",
+       "quote": "In 1656, Christiaan Huygens, a Dutch scientist, made the first pendulum clock"
+      },
+      {
+       "src": "nist-second-past",
+       "quote": "Dutch scientist Christiaan Huygens had the first pendulum clock built in 1657."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Galileo built the first pendulum clock.",
+     "correction": "Galileo studied pendulums and sketched a pendulum-clock design but never built one; Huygens did.",
+     "cite": [
+      {
+       "src": "nist-wtt-revolution",
+       "quote": "He even sketched out a design for a pendulum clock, but he never actually constructed one before his death in 1642."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "In 1721 George Graham improved pendulum clocks to about 1 second per day by compensating for temperature changes in pendulum length.",
+     "cite": [
+      {
+       "src": "nist-wtt-revolution",
+       "quote": "In 1721, George Graham improved the pendulum clock's accuracy to 1 second per day"
+      }
+     ]
+    },
+    {
+     "text": "The Shortt free-pendulum clock, demonstrated in 1921, used a slave pendulum to keep a master pendulum free of mechanical tasks.",
+     "cite": [
+      {
+       "src": "nist-wtt-revolution",
+       "quote": "One of the most famous, the W.H. Shortt clock, was demonstrated in 1921."
+      }
+     ]
+    },
+    {
+     "text": "In 1955 Louis Essen at the NPL built the first caesium clock stable enough to serve as a time interval standard.",
+     "cite": [
+      {
+       "src": "nist-second-past",
+       "quote": "In 1955, Louis Essen at the National Physical Laboratory in the U.K. built upon an idea proposed by Nobel Prize-winning physicist Isidor Rabi"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [],
+   "related": [
+    "atomic-clocks-and-the-si-second",
+    "calendars-and-chronology"
+   ],
+   "terms": [],
+   "keywords": [
+    "sundial",
+    "water clock",
+    "clepsydra",
+    "escapement",
+    "pendulum",
+    "Huygens",
+    "Harrison",
+    "chronometer",
+    "quartz",
+    "Shortt clock",
+    "Riefler",
+    "NPL 1955"
+   ]
+  },
+  {
+   "slug": "calendars-and-chronology",
+   "title": "Calendars: solar, lunar and lunisolar",
+   "aliases": [
+    "calendar",
+    "Gregorian calendar",
+    "Julian calendar",
+    "lunisolar calendar"
+   ],
+   "discipline": "history",
+   "taxonomy": [
+    "history",
+    "chronology",
+    "calendars"
+   ],
+   "summary": {
+    "text": "Calendars track the Sun, Moon or both; they are hard because a year is not a whole number of days or lunar months.",
+    "cite": [
+     {
+      "src": "usno-calendars",
+      "quote": "The complexity of calendars arises because the year does not"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "The seasons repeat every tropical year of about 365.2422 days, so no whole-day calendar year can match it exactly.",
+     "cite": [
+      {
+       "src": "usno-leap-years",
+       "quote": "the cycle of the seasons, technically known as the tropical year, is approximately 365.2422 days."
+      }
+     ]
+    },
+    {
+     "text": "The Moon's cycle of phases, the synodic month, averages 29.53059 days.",
+     "cite": [
+      {
+       "src": "nasa-eclipse-moon-orbit",
+       "quote": "The mean length of the synodic month is 29.53059 days (29d 12h 44m 03s)."
+      }
+     ]
+    },
+    {
+     "text": "The Gregorian calendar used for civil life worldwide is a solar calendar.",
+     "cite": [
+      {
+       "src": "usno-calendars",
+       "quote": "The civil calendar in use around the world (Gregorian calendar) is a solar"
+      }
+     ]
+    },
+    {
+     "text": "A lunar calendar, such as the Islamic calendar, follows the Moon's phases and so drifts through the seasons.",
+     "cite": [
+      {
+       "src": "usno-calendars",
+       "quote": "The Islamic Calendar is a purely lunar calendar in which months correspond to the lunar phase cycle."
+      }
+     ]
+    },
+    {
+     "text": "Lunisolar calendars try to follow both the solar year and the Moon, often by inserting an extra month every few years.",
+     "cite": [
+      {
+       "src": "usno-calendars",
+       "quote": "One of the methods used most often was to insert (intercalate) an extra month every few years."
+      }
+     ]
+    },
+    {
+     "text": "A 365-day calendar would fall about a quarter-day per year behind the seasons, so leap days are added.",
+     "cite": [
+      {
+       "src": "usno-leap-years",
+       "quote": "If the calendar year always consisted of 365 days, it would be short of the tropical year by about 0.2422 days every year."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "A leap day every fourth year, the Julian rule, gives an average year of 365.25 days, about 0.0078 days too long.",
+     "cite": [
+      {
+       "src": "usno-leap-years",
+       "quote": "If a leap day is added every fourth year, the average length of the calendar year is 365.25 days."
+      }
+     ]
+    },
+    {
+     "text": "In 1582 Pope Gregory XIII introduced 97 leap days every 400 years, giving an average year of 365.2425 days.",
+     "cite": [
+      {
+       "src": "usno-leap-years",
+       "quote": "Instead of intercalating a leap day every fourth year, 97 leap days would be introduced every 400 years"
+      }
+     ]
+    },
+    {
+     "text": "The Gregorian rule: years divisible by 4 are leap years, except century years, which are leap years only if divisible by 400.",
+     "cite": [
+      {
+       "src": "usno-calendars",
+       "quote": "Every year that is exactly divisible by four is a leap year, except for years that are exactly divisible by 100"
+      }
+     ]
+    },
+    {
+     "text": "The Gregorian calendar will take about 3300 years to fall one day out of step with the seasons.",
+     "cite": [
+      {
+       "src": "usno-leap-years",
+       "quote": "It will take about 3300 years before the Gregorian calendar is as much as one day out of step with the seasons."
+      }
+     ]
+    },
+    {
+     "text": "The 19-year Metonic cycle works because 235 lunar months almost equal 19 years.",
+     "cite": [
+      {
+       "src": "usno-calendars",
+       "quote": "The answer is 235 lunar months - or 19 years. In other words the Full Moon appears on the same day in that year as it did 19 years earlier."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Under the Julian rule the start of spring drifted from 23 March to 11 March by the sixteenth century, which the Gregorian reform corrected.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "usno-leap-years",
+       "quote": "From the time of Julius Caesar to the sixteenth century A.D., the beginning of Spring shifted from March 23 to March 11."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "The Gregorian reform arose from a need to correct how the dates of Easter were calculated.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "usno-calendars",
+       "quote": "The Gregorian Calendar resulted from a perceived need to reform the calculation method for"
+      }
+     ]
+    }
+   ],
+   "equations": [
+    {
+     "expr": "mean Gregorian year = 365 + 97/400 = 365.2425 days",
+     "name": "Gregorian mean year",
+     "variables": [
+      {
+       "symbol": "97/400",
+       "meaning": "leap days per 400 years",
+       "unit": "days"
+      }
+     ],
+     "validity": "Exact for the calendar rule; compare tropical year ≈ 365.2422 days.",
+     "cite": [
+      {
+       "src": "usno-leap-years",
+       "quote": "Thus, the average Gregorian calendar year is 365.2425 days in length."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Every year divisible by 4 is a leap year.",
+     "correction": "Century years are leap years only if divisible by 400, so 1700, 1800, 1900 and 2100 are not leap years.",
+     "cite": [
+      {
+       "src": "usno-leap-years",
+       "quote": "Therefore, the years 1700, 1800, 1900 and 2100 are not leap years, but 1600, 2000, and 2400"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "The Egyptians devised a 365-day calendar, linked to the rising of Sirius, that seems to have begun around 3100 BCE.",
+     "cite": [
+      {
+       "src": "nist-wtt-ancient-calendars",
+       "quote": "they devised a 365 day calendar that seems to have begun around 3100 BCE"
+      }
+     ]
+    },
+    {
+     "text": "Before 2000 BCE the Babylonians used 12 alternating 29- and 30-day lunar months, giving a 354-day year.",
+     "cite": [
+      {
+       "src": "nist-wtt-ancient-calendars",
+       "quote": "Before 2000 BCE, the Babylonians (in today's Iraq) used a year of 12 alternating 29 day and 30 day lunar months, giving a 354 day year."
+      }
+     ]
+    },
+    {
+     "text": "The Maya used the Sun, Moon and Venus to set 260-day and 365-day calendars.",
+     "cite": [
+      {
+       "src": "nist-wtt-ancient-calendars",
+       "quote": "the Mayans of Central America relied not only on the Sun and Moon, but also the planet Venus, to establish 260 day and 365 day calendars"
+      }
+     ]
+    },
+    {
+     "text": "The Jewish calendar dates from the time of Hillel II and is lunisolar, based on calculation rather than observation.",
+     "cite": [
+      {
+       "src": "usno-calendars",
+       "quote": "The Jewish Calendar that dates from the time of Hillel II (359 CE, AM4119) is the official calendar of the State of Israel"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [
+    "seasons"
+   ],
+   "related": [
+    "coordinated-universal-time",
+    "history-of-mechanical-and-quartz-clocks",
+    "keplers-laws-of-planetary-motion"
+   ],
+   "terms": [
+    "tropical-year",
+    "synodic-month"
+   ],
+   "keywords": [
+    "calendar",
+    "Gregorian",
+    "Julian",
+    "leap year",
+    "lunar calendar",
+    "lunisolar",
+    "Metonic cycle",
+    "tropical year",
+    "synodic month",
+    "1582"
+   ]
+  },
+  {
+   "slug": "circadian-rhythms",
+   "title": "Circadian rhythms and the body clock",
+   "aliases": [
+    "body clock",
+    "biological clock",
+    "circadian clock"
+   ],
+   "discipline": "biology",
+   "taxonomy": [
+    "biology",
+    "organisms",
+    "biological-clocks"
+   ],
+   "summary": {
+    "text": "Circadian rhythms are roughly 24-hour cycles driven by an internal molecular clock that light and other cues keep in step with the day.",
+    "cite": [
+     {
+      "src": "nigms-circadian",
+      "quote": "Circadian rhythms include some of the physical, mental, and behavioral changes an organism experiences over a 24-hour cycle."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "'Circadian' comes from the Latin circa ('around') and dies ('day').",
+     "cite": [
+      {
+       "src": "nobel-2017-press",
+       "quote": "originating from the Latin words circa meaning “around” and dies meaning “day”"
+      }
+     ]
+    },
+    {
+     "text": "Most living things, including animals, plants and microorganisms, have circadian rhythms.",
+     "cite": [
+      {
+       "src": "nigms-circadian",
+       "quote": "Most living things have circadian rhythms, including animals, plants, and microorganisms."
+      }
+     ]
+    },
+    {
+     "text": "Light and dark have the strongest influence, but food, stress, activity, social setting and temperature also affect the rhythms.",
+     "cite": [
+      {
+       "src": "nigms-circadian",
+       "quote": "Light and dark have the biggest influence on circadian rhythms, but food intake, stress, physical activity, social environment, and temperature also affect them."
+      }
+     ]
+    },
+    {
+     "text": "A circadian system has a self-sustained oscillator, entrainment by outside cues called zeitgebers, and outputs that time body processes.",
+     "cite": [
+      {
+       "src": "nobel-2017-advanced",
+       "quote": "setting or entraining mechanisms that link the internal oscillator to external stimuli (referred to as zeitgebers, i.e. timekeepers), such as light"
+      }
+     ]
+    },
+    {
+     "text": "In humans the master clock is the suprachiasmatic nucleus (SCN), a group of nerve cells in the brain.",
+     "cite": [
+      {
+       "src": "nigms-circadian",
+       "quote": "The human master clock is a large group of nerve cells that form a structure called the suprachiasmatic nucleus (SCN)."
+      }
+     ]
+    },
+    {
+     "text": "The retina passes light information to the SCN, which synchronizes clocks in tissues around the body.",
+     "cite": [
+      {
+       "src": "nobel-2017-advanced",
+       "quote": "The retina receives photic input and relays this information to the SCN, which synchronizes its own neuronal cellular clocks."
+      }
+     ]
+    },
+    {
+     "text": "The SCN controls melatonin production according to light reaching the eyes; more melatonin in the evening causes sleepiness.",
+     "cite": [
+      {
+       "src": "nigms-circadian",
+       "quote": "the SCN controls production of the hormone melatonin based on the amount of light the eyes receive"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Inside cells, PER protein builds up at night and blocks its own gene, a feedback loop that makes protein levels rise and fall over about 24 hours.",
+     "cite": [
+      {
+       "src": "nobel-2017-press",
+       "quote": "Thus, PER protein levels oscillate over a 24-hour cycle, in synchrony with the circadian rhythm."
+      }
+     ]
+    },
+    {
+     "text": "This transcription-translation feedback loop involves the period and timeless genes, whose PER and TIM proteins repress them.",
+     "cite": [
+      {
+       "src": "nobel-2017-advanced",
+       "quote": "the transcription of period and its partner gene timeless are repressed by their own gene products"
+      }
+     ]
+    },
+    {
+     "text": "Delays built into the loop, such as the DBT kinase degrading PER, stretch the cycle to about 24 hours.",
+     "cite": [
+      {
+       "src": "nobel-2017-advanced",
+       "quote": "A key observation demonstrating the underlying mechanism for such a delay came from the discovery by Young of the doubletime gene"
+      }
+     ]
+    },
+    {
+     "text": "Most body organs can run circadian oscillations on their own, so the system resembles a clock shop rather than a single clock.",
+     "cite": [
+      {
+       "src": "nobel-2017-advanced",
+       "quote": "Thus, the circadian system of an animal resembles a clock shop rather than a single clock."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Hall, Rosbash and Young received the 2017 Nobel Prize in Physiology or Medicine for discovering the molecular mechanisms controlling circadian rhythm.",
+     "caveat": "Mechanism worked out mainly in fruit flies; similar principles apply in other multicellular organisms.",
+     "cite": [
+      {
+       "src": "nobel-2017-advanced",
+       "quote": "The 2017 Nobel Prize in Physiology or Medicine is awarded to Jeffrey C. Hall, Michael Rosbash and Michael W. Young for their discoveries of molecular mechanisms that control circadian rhythms."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Long-term misalignment between lifestyle and the internal clock is associated with increased disease risk, but this is described as indications, not proven cause.",
+     "caveat": "Association, not established causation.",
+     "cite": [
+      {
+       "src": "nobel-2017-press",
+       "quote": "There are also indications that chronic misalignment between our lifestyle and the rhythm dictated by our inner timekeeper is associated with increased risk for various diseases."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Jet lag, shift work and night-time light from devices can push circadian rhythms out of sync.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "nigms-circadian",
+       "quote": "Travel between time zones (jet lag) and shift work alters the normal"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Daily rhythms are just a passive response to sunlight.",
+     "correction": "De Mairan found mimosa leaves kept opening and closing on a daily cycle even in constant darkness, showing an internal clock.",
+     "cite": [
+      {
+       "src": "nobel-2017-press",
+       "quote": "He found that independent of daily sunlight the leaves continued to follow their normal daily oscillation"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "In the 18th century Jean Jacques d'Ortous de Mairan showed mimosa leaf movements continue in darkness.",
+     "cite": [
+      {
+       "src": "nobel-2017-press",
+       "quote": "During the 18th century, the astronomer Jean Jacques d’Ortous de Mairan studied mimosa plants"
+      }
+     ]
+    },
+    {
+     "text": "In 1971 Seymour Benzer and Ronald Konopka found fruit-fly mutants with altered daily rhythms, implicating a gene later named period.",
+     "cite": [
+      {
+       "src": "nobel-2017-advanced",
+       "quote": "In 1971, Seymour Benzer and Ronald Konopka identified mutants of the fruit fly Drosophila"
+      }
+     ]
+    },
+    {
+     "text": "In 1984 the period gene was isolated, and in 1994 Michael Young discovered a second clock gene, timeless.",
+     "cite": [
+      {
+       "src": "nobel-2017-press",
+       "quote": "In 1984, Jeffrey Hall and Michael Rosbash, working in close collaboration at Brandeis University in Boston, and Michael Young at the Rockefeller University in New York, succeeded in isolating the period gene."
+      },
+      {
+       "src": "nobel-2017-press",
+       "quote": "In 1994 Michael Young discovered a second clock gene, timeless, encoding the TIM protein"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "How so many cellular clocks across the body are kept effectively synchronized is still being studied.",
+     "cite": [
+      {
+       "src": "nobel-2017-advanced",
+       "quote": "This has raised the question of how so many clocks can be effectively synchronized"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "gene-expression-central-dogma",
+    "homeostasis"
+   ],
+   "related": [
+    "history-of-mechanical-and-quartz-clocks"
+   ],
+   "terms": [
+    "circadian-rhythm",
+    "zeitgeber",
+    "scn"
+   ],
+   "keywords": [
+    "circadian",
+    "body clock",
+    "SCN",
+    "melatonin",
+    "jet lag",
+    "period gene",
+    "timeless",
+    "PER",
+    "TIM",
+    "Nobel 2017",
+    "zeitgeber",
+    "entrainment"
+   ]
+  },
+  {
+   "slug": "presentism-eternalism-block-universe",
+   "title": "Presentism, eternalism and the block universe",
+   "aliases": [
+    "growing block",
+    "growing-past theory",
+    "block universe",
+    "A-theory and B-theory"
+   ],
+   "discipline": "philosophy",
+   "taxonomy": [
+    "philosophy",
+    "metaphysics-time",
+    "time-theories"
+   ],
+   "summary": {
+    "text": "Do only present things exist (presentism), past and present (growing block), or past, present and future alike (eternalism)? Still debated.",
+    "cite": [
+     {
+      "src": "sep-presentism",
+      "quote": "Eternalists say that there are past and future things too. Growing block theorists (“no-futurists”) say that there are past and present things, but no future things."
+     }
+    ]
+   },
+   "status": "philosophical",
+   "foundational": [
+    {
+     "text": "Presentism is the view that only present things exist.",
+     "cite": [
+      {
+       "src": "sep-presentism",
+       "quote": "Presentism is the view that only present things exist."
+      }
+     ]
+    },
+    {
+     "text": "Eternalists hold that past and future things exist too.",
+     "cite": [
+      {
+       "src": "sep-presentism",
+       "quote": "Eternalists say that there are past and future things too."
+      }
+     ]
+    },
+    {
+     "text": "Growing-block theorists accept past and present things but no future things; the block grows, with the present as its leading edge.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "They say the block is ever-growing, and the present is the leading edge between reality and the unreal future."
+      }
+     ]
+    },
+    {
+     "text": "The block universe pictures reality as one four-dimensional collection of all events, past, present and future.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "The block is reality represented as a single four-dimensional collection of all its events that have occurred, are occurring, or will occur."
+      }
+     ]
+    },
+    {
+     "text": "Hermann Minkowski is credited as the father of the block universe idea.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "Hermann Minkowski is the father of the block universe concept"
+      }
+     ]
+    },
+    {
+     "text": "A major challenge for presentists is explaining what makes statements about the past true.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "One of the major issues for presentism is how to ground true propositions about the past."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Critics say the block fails to capture time's passage and the special status of the present.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "It fails to account for the passage of time, the pre-eminence of the present, the directedness of time, and the difference between the future and the past."
+      }
+     ]
+    },
+    {
+     "text": "Defenders reply that the vividness of 'now' no more shows the unreality of 'then' than the vividness of 'here' shows the unreality of 'there'.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "the vividness of here does not imply the unreality of there, so why should the vividness of now imply the unreality of then?"
+      }
+     ]
+    },
+    {
+     "text": "Special relativity is often seen as the most serious problem for presentism, because which events are simultaneous depends on the reference frame.",
+     "cite": [
+      {
+       "src": "sep-presentism",
+       "quote": "perhaps the most serious objection to presentism comes from physics"
+      },
+      {
+       "src": "iep-time",
+       "quote": "Relativity theory implies that which events are simultaneous with which other events depends upon the reference frame that is chosen to make the determination."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "philosophical",
+     "text": "No physical experiment settles which of these views is correct; they are rival metaphysical positions about what exists.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-presentism",
+       "quote": "Presentists and the rest thus disagree about what exists."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Whether time is fundamental or emerges from something more basic is an open question.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "We cannot even be sure whether time is a fundamental feature of reality or only an emergent one."
+      }
+     ]
+    },
+    {
+     "status": "theoretical",
+     "text": "Many physicists expect a future theory of quantum gravity to make time emerge from something timeless, while others expect it to stay fundamental; the issue is open.",
+     "caveat": "Speculative expectations about a theory not yet found.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "They believe that, in this new theory, space-time and thus also time will emerge from something space-less and time-less.  But some other distinguished theoretical physicists believe space-time will remain fundamental in the new theory of quantum gravity. The issue remains open."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Believing in the block universe means denying that time passes.",
+     "correction": "Some philosophers, such as Tim Maudlin, accept that past and future are real while also holding that time passes.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "But I also believe that time passes, and see no contradiction or tension between these views"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Einstein is described as an eternalist and Bergson as a presentist.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "Einstein was an eternalist, and Bergson was a presentist."
+      }
+     ]
+    },
+    {
+     "text": "In 1908 Minkowski argued that time is a distinguished non-spatial dimension of spacetime with no existence independent of space.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "In 1908, Hermann Minkowski argued that the proper way to understand relativity theory is to say that (1) time is really a distinguished, non-spatial dimension of space-time"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Whether there is an objective, frame-independent 'now' remains disputed between A-theorists and B-theorists.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "The present or “now” is objectively real and the same for everyone."
+      }
+     ]
+    },
+    {
+     "text": "Why time is one-dimensional, or why spacetime exists at all, is not explained by current fundamental physics.",
+     "cite": [
+      {
+       "src": "iep-time",
+       "quote": "the two fundamental theories have nothing to say about why space-time exists at all, or why time is one-dimensional and not multi-dimensional"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "special-relativity-time-dilation"
+   ],
+   "related": [
+    "second-law-of-thermodynamics"
+   ],
+   "terms": [
+    "presentism",
+    "eternalism"
+   ],
+   "keywords": [
+    "presentism",
+    "eternalism",
+    "growing block",
+    "block universe",
+    "A-theory",
+    "B-theory",
+    "philosophy of time",
+    "now",
+    "emergent time",
+    "Minkowski"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "slug": "si-second",
+   "term": "SI second",
+   "discipline": "physics",
+   "concept": "atomic-clocks-and-the-si-second",
+   "definition": "The SI unit of time: the duration of 9 192 631 770 periods of radiation from the caesium-133 ground-state hyperfine transition.",
+   "cite": [
+    {
+     "src": "bipm-si-second",
+     "quote": "the second is equal to the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the unperturbed ground state of the 133Cs atom"
+    }
+   ]
+  },
+  {
+   "slug": "optical-lattice-clock",
+   "term": "Optical lattice clock",
+   "discipline": "physics",
+   "concept": "atomic-clocks-and-the-si-second",
+   "definition": "An optical atomic clock that holds many ultracold atoms, such as ytterbium or strontium, in a grid of laser light.",
+   "cite": [
+    {
+     "src": "nist-second-future",
+     "quote": "which embed ultracold ytterbium or strontium atoms in a matrix of laser light"
+    }
+   ]
+  },
+  {
+   "slug": "tai",
+   "term": "TAI (International Atomic Time)",
+   "discipline": "physics",
+   "concept": "coordinated-universal-time",
+   "definition": "The atomic time scale computed by the BIPM as a weighted average of hundreds of atomic clocks around the world.",
+   "cite": [
+    {
+     "src": "nist-second-present",
+     "quote": "The bureau assigns each clock a weight based on its stability, then computes a weighted average that serves as International Atomic Time."
+    }
+   ]
+  },
+  {
+   "slug": "utc",
+   "term": "UTC (Coordinated Universal Time)",
+   "discipline": "physics",
+   "concept": "coordinated-universal-time",
+   "definition": "The international reference time scale; it runs at TAI's rate but is adjusted by leap seconds to stay close to Earth-rotation time.",
+   "cite": [
+    {
+     "src": "bipm-time-metrology",
+     "quote": "Coordinated Universal Time (UTC), is the international reference time scale that forms the basis for the coordinated dissemination of standard frequencies and time signals"
+    }
+   ]
+  },
+  {
+   "slug": "leap-second",
+   "term": "Leap second",
+   "discipline": "physics",
+   "concept": "coordinated-universal-time",
+   "definition": "A one-second adjustment to UTC that keeps it within ±0.9 s of the UT1 astronomical time scale.",
+   "cite": [
+    {
+     "src": "nist-leap-seconds",
+     "quote": "Occasionally, 1 s is added to the UTC time scale. This second is called a leap second."
+    }
+   ]
+  },
+  {
+   "slug": "ut1",
+   "term": "UT1",
+   "discipline": "physics",
+   "concept": "coordinated-universal-time",
+   "definition": "The time scale that describes the angle of Earth's rotation; UTC is kept close to it.",
+   "cite": [
+    {
+     "src": "bipm-cgpm-2022-res4",
+     "quote": "the time scale describing the angular rotation of the Earth (UT1)"
+    }
+   ]
+  },
+  {
+   "slug": "tropical-year",
+   "term": "Tropical year",
+   "discipline": "astronomy",
+   "concept": "calendars-and-chronology",
+   "definition": "The length of the cycle of the seasons, approximately 365.2422 days.",
+   "cite": [
+    {
+     "src": "usno-leap-years",
+     "quote": "the cycle of the seasons, technically known as the tropical year, is approximately 365.2422 days."
+    }
+   ]
+  },
+  {
+   "slug": "synodic-month",
+   "term": "Synodic month",
+   "discipline": "astronomy",
+   "concept": "calendars-and-chronology",
+   "definition": "The cycle of the Moon's phases, e.g. New Moon to New Moon; its mean length is 29.53059 days.",
+   "cite": [
+    {
+     "src": "nasa-eclipse-moon-orbit",
+     "quote": "The mean length of the synodic month is 29.53059 days (29d 12h 44m 03s)."
+    }
+   ]
+  },
+  {
+   "slug": "circadian-rhythm",
+   "term": "Circadian rhythm",
+   "discipline": "biology",
+   "concept": "circadian-rhythms",
+   "definition": "Physical, mental and behavioural changes an organism goes through over a roughly 24-hour cycle.",
+   "cite": [
+    {
+     "src": "nigms-circadian",
+     "quote": "Circadian rhythms include some of the physical, mental, and behavioral changes an organism experiences over a 24-hour cycle."
+    }
+   ]
+  },
+  {
+   "slug": "zeitgeber",
+   "term": "Zeitgeber",
+   "discipline": "biology",
+   "concept": "circadian-rhythms",
+   "definition": "An external cue, such as light, that entrains (sets) the internal circadian clock; the word means 'timekeeper'.",
+   "cite": [
+    {
+     "src": "nobel-2017-advanced",
+     "quote": "setting or entraining mechanisms that link the internal oscillator to external stimuli (referred to as zeitgebers, i.e. timekeepers), such as light"
+    }
+   ]
+  },
+  {
+   "slug": "scn",
+   "term": "Suprachiasmatic nucleus (SCN)",
+   "discipline": "biology",
+   "concept": "circadian-rhythms",
+   "definition": "A group of nerve cells in the hypothalamus that acts as the master circadian clock in mammals.",
+   "cite": [
+    {
+     "src": "nobel-2017-advanced",
+     "quote": "In mammals, the central pacemaker is located in the suprachiasmatic nucleus (SCN) of the hypothalamus and functions as the master circadian clock."
+    }
+   ]
+  },
+  {
+   "slug": "presentism",
+   "term": "Presentism",
+   "discipline": "philosophy",
+   "concept": "presentism-eternalism-block-universe",
+   "definition": "The view that only present things exist.",
+   "cite": [
+    {
+     "src": "sep-presentism",
+     "quote": "Presentism is the view that only present things exist."
+    }
+   ]
+  },
+  {
+   "slug": "eternalism",
+   "term": "Eternalism",
+   "discipline": "philosophy",
+   "concept": "presentism-eternalism-block-universe",
+   "definition": "The view that past and future things exist as well as present ones, with no objective ontological difference between them.",
+   "cite": [
+    {
+     "src": "iep-time",
+     "quote": "The third theory, eternalism, is that there are no objective ontological differences among present, past, and future because the differences are merely subjective"
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "kind": "clock",
+   "mechanism": "verge-and-foliot",
+   "quantity": "error per day",
+   "value": "about 15 minutes per day",
+   "year": "14th century",
+   "cite": [
+    {
+     "src": "nist-second-past",
+     "quote": "Early mechanical clocks were accurate to only about 15 minutes per day — about the same as a sundial."
+    }
+   ],
+   "name": "early European mechanical clocks"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "pendulum",
+   "quantity": "error per day",
+   "value": "less than 1 minute a day (early); less than 10 seconds a day (later refinements)",
+   "year": "1656",
+   "cite": [
+    {
+     "src": "nist-wtt-revolution",
+     "quote": "Huygens' early pendulum clock had an error of less than 1 minute a day, the first time such accuracy had been achieved. His later refinements reduced his clock's error to less than 10 seconds a day."
+    }
+   ],
+   "name": "Huygens pendulum clock"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "balance-spring",
+   "quantity": "error per day",
+   "value": "10 minutes a day",
+   "year": "around 1675 (17th century)",
+   "cite": [
+    {
+     "src": "nist-wtt-revolution",
+     "quote": "This improvement allowed portable 17th century watches to keep time to 10 minutes a day."
+    }
+   ],
+   "name": "17th-century balance-wheel watches"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "pendulum",
+   "quantity": "error per day",
+   "value": "1 second per day",
+   "year": "1721",
+   "cite": [
+    {
+     "src": "nist-wtt-revolution",
+     "quote": "In 1721, George Graham improved the pendulum clock's accuracy to 1 second per day"
+    }
+   ],
+   "name": "Graham temperature-compensated pendulum"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "marine-chronometer (spring and balance wheel)",
+   "quantity": "error per day",
+   "value": "about one-fifth of a second a day",
+   "year": "1761",
+   "cite": [
+    {
+     "src": "nist-wtt-revolution",
+     "quote": "It kept time on board a rolling ship to about one-fifth of a second a day"
+    }
+   ],
+   "name": "Harrison chronometer"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "pendulum (vacuum-encased, nearly free)",
+   "quantity": "error per day",
+   "value": "one hundredth of a second per day (about 3.5 seconds per year)",
+   "year": "1904–1929 at NBS",
+   "cite": [
+    {
+     "src": "nist-second-past",
+     "quote": "Accurate to within one hundredth of a second per day (or about 3.5 seconds per year), the Riefler clock was NIST’s primary time standard from 1904 until 1929"
+    }
+   ],
+   "name": "Riefler clock"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "free-pendulum",
+   "quantity": "error per year",
+   "value": "about one second per year",
+   "year": "1929 at NBS",
+   "cite": [
+    {
+     "src": "nist-second-past",
+     "quote": "The Shortt clock was accurate to within about one second per year."
+    }
+   ],
+   "name": "Shortt clock"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "quartz",
+   "quantity": "error per year",
+   "value": "about three seconds per year",
+   "year": "adopted 1929",
+   "cite": [
+    {
+     "src": "nist-second-past",
+     "quote": "NIST’s quartz clocks were insulated from noise and outside vibration, making them accurate to about three seconds per year."
+    }
+   ],
+   "name": "NIST quartz standard"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "caesium-beam",
+   "quantity": "fractional accuracy",
+   "value": "10 parts per trillion or better (no second gained or lost in 3,000 years)",
+   "year": "1959–1960",
+   "cite": [
+    {
+     "src": "nist-second-past",
+     "quote": "Both NBS-1 and NBS-2 had accuracies of 10 parts per trillion or better, meaning neither clock would gain or lose a second if it ran continuously for 3,000 years."
+    }
+   ],
+   "name": "NBS-1 / NBS-2"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "caesium-beam",
+   "quantity": "years to gain or lose one second",
+   "value": "30,000 years",
+   "year": "1966",
+   "cite": [
+    {
+     "src": "nist-second-past",
+     "quote": "By 1966, their successor NBS-3 had achieved an accuracy 10 times better and wouldn’t have gained or lost a second in 30,000 years."
+    }
+   ],
+   "name": "NBS-3"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "caesium-beam",
+   "quantity": "years to gain or lose one second",
+   "value": "400,000 years",
+   "year": "1975",
+   "cite": [
+    {
+     "src": "nist-second-past",
+     "quote": "By 1975, NIST’s NBS-6 atomic clock was accurate and stable enough to neither gain nor lose a second in 400,000 years."
+    }
+   ],
+   "name": "NBS-6"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "caesium-beam",
+   "quantity": "years to gain or lose one second",
+   "value": "6 million years",
+   "year": "1993",
+   "cite": [
+    {
+     "src": "nist-second-past",
+     "quote": "in 1993, NIST’s NIST-7 atomic clock was significantly more accurate and wouldn’t gain or lose a second in 6 million years."
+    }
+   ],
+   "name": "NIST-7"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "caesium-beam (commercial)",
+   "quantity": "error per year",
+   "value": "within 1/3,000,000 of a second per year",
+   "year": "current (as stated 2019)",
+   "cite": [
+    {
+     "src": "nist-si-second-intro",
+     "quote": "Today, commercially available cesium clocks keep time to within 1/3,000,000 of a second per year."
+    }
+   ],
+   "name": "commercial caesium clocks"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "caesium-fountain",
+   "quantity": "years to gain or lose one second",
+   "value": "one second in 20 million years",
+   "year": "1999",
+   "cite": [
+    {
+     "src": "nist-second-present",
+     "quote": "NIST-F1, which started operating in 1999 with an accuracy of one second in 20 million years"
+    }
+   ],
+   "name": "NIST-F1"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "caesium-fountain",
+   "quantity": "error per year",
+   "value": "about 30 billionths of a second per year",
+   "year": "as of January 2002",
+   "cite": [
+    {
+     "src": "nist-wtt-atomic-age",
+     "quote": "As of January, 2002, NIST's latest primary cesium standard was capable of keeping time to about 30 billionths of a second per year."
+    }
+   ],
+   "name": "NIST-F1"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "caesium-fountain (cryogenic)",
+   "quantity": "years to gain or lose one second",
+   "value": "300 million years",
+   "year": "2014",
+   "cite": [
+    {
+     "src": "nist-second-present",
+     "quote": "meaning it would neither gain nor lose a second in 300 million years"
+    }
+   ],
+   "name": "NIST-F2"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "optical-single-ion (aluminium quantum logic)",
+   "quantity": "years to gain or lose one second",
+   "value": "3 billion years",
+   "year": "2010",
+   "cite": [
+    {
+     "src": "nist-second-future",
+     "quote": "reaching an uncertainty that would correspond to neither losing nor gaining a second in 3 billion years"
+    }
+   ],
+   "name": "NIST Al+ quantum logic clock"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "optical-lattice (strontium)",
+   "quantity": "fractional uncertainty",
+   "value": "2 × 10^-18 total uncertainty (about one second in 15 billion years)",
+   "year": "2015",
+   "cite": [
+    {
+     "src": "nist-sr-clock-2015",
+     "quote": "Systematic evaluation of an atomic clock at 2 × 10-18 total uncertainty."
+    },
+    {
+     "src": "nist-sr-clock-2015",
+     "quote": "the clock would neither gain nor lose one second in some 15 billion years"
+    }
+   ],
+   "name": "JILA strontium lattice clock"
+  },
+  {
+   "kind": "clock",
+   "mechanism": "optical-lattice (ytterbium)",
+   "quantity": "fractional uncertainty",
+   "value": "1.4 parts in 10^18 (systematic uncertainty)",
+   "year": "2018",
+   "cite": [
+    {
+     "src": "nist-yb-clock-2018",
+     "quote": "each clock ticked at a rate matching the natural frequency to within a possible error of just 1.4 parts in 1018"
+    }
+   ],
+   "name": "NIST Yb-1 / Yb-2"
+  }
+ ],
+ "gaps": [
+  "history-of-mechanical-and-quartz-clocks: the 1927 date for the first quartz clock (Marrison/Horton, Bell Labs) was not found on any fetched page; NIST pages say quartz oscillators were invented in the early 1920s and adopted as the primary US frequency standard in 1929.",
+  "calendars-and-chronology: date of the Julian calendar is inconsistent between USNO pages (45 BC on the calendars page, 46 B.C. on the leap-years page), so no year is stated in concept text.",
+  "coordinated-universal-time: the outcome of the 28th CGPM (2026) on the new UT1−UTC maximum was not fetched; only the 2022 decision is reported.",
+  "coordinated-universal-time: total count of leap seconds not stated in a quotable sentence on the NIST page (only in a table).",
+  "gps-relativistic-corrections: primary source (Ashby 2002 Physics Today; gps.gov space segment page returned 404) not read; numbers rest on Pogge's OSU page; orbit radius (as opposed to altitude) not sourced.",
+  "circadian-rhythms: free-running period differing from exactly 24 h in humans not sourced.",
+  "atomic-clocks-and-the-si-second: current record fractional uncertainty (post-2018, e.g. 8 × 10^-19 JILA) not read from an HTML page; available sources were PDFs."
+ ]
+}

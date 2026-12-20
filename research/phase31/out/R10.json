@@ -1,0 +1,1026 @@
+{
+  "agent": "R10",
+  "sources": [
+    {
+      "id": "block-grondin-2014-timing-review",
+      "kind": "journal-article",
+      "title": "Timing and time perception: A selective review and commentary on recent reviews",
+      "authors": "Richard A. Block; Simon Grondin",
+      "year": 2014,
+      "institution": "Frontiers in Psychology",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2014.00648/full",
+      "doi": "10.3389/fpsyg.2014.00648",
+      "license": "CC BY",
+      "citation": "Block RA, Grondin S (2014). Timing and time perception: A selective review and commentary on recent reviews. Front. Psychol. 5:648. https://www.frontiersin.org/articles/10.3389/fpsyg.2014.00648/full",
+      "usedFor": [
+        "pacemaker-counter (internal clock) perspective and scalar expectancy theory",
+        "existence of purely cognitive models without an internal clock",
+        "scalar property questioned; attentional-gate model"
+      ],
+      "caveats": "Short opinion/commentary piece, not a systematic review."
+    },
+    {
+      "id": "buhusi-meck-2005-interval-timing-review",
+      "kind": "journal-article",
+      "title": "What makes us tick? Functional and neural mechanisms of interval timing",
+      "authors": "Catalin V. Buhusi; Warren H. Meck",
+      "year": 2005,
+      "institution": "Nature Reviews Neuroscience",
+      "url": "https://www.nature.com/articles/nrn1764",
+      "doi": "10.1038/nrn1764",
+      "citation": "Buhusi CV, Meck WH (2005). What makes us tick? Functional and neural mechanisms of interval timing. Nature Reviews Neuroscience 6, 755-765. https://www.nature.com/articles/nrn1764",
+      "usedFor": [
+        "scalar timing defined; resemblance to Weber's law",
+        "pacemaker-accumulator model as the traditional account and its unclear brain relevance"
+      ],
+      "caveats": "Paywalled; only the abstract/key points were read. Review from 2005."
+    },
+    {
+      "id": "allman-meck-2012-time-perception-distortions",
+      "kind": "journal-article",
+      "title": "Pathophysiological distortions in time perception and timed performance",
+      "authors": "Melissa J. Allman; Warren H. Meck",
+      "year": 2012,
+      "institution": "Brain (author manuscript in PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3491636/",
+      "doi": "10.1093/brain/awr210",
+      "citation": "Allman MJ, Meck WH (2012). Pathophysiological distortions in time perception and timed performance. Brain 135(3), 656-677. https://pmc.ncbi.nlm.nih.gov/articles/PMC3491636/",
+      "usedFor": [
+        "pacemaker-switch-accumulator description",
+        "scalar variability / Weber's law",
+        "definitions of prospective and retrospective timing"
+      ],
+      "caveats": "Review centred on clinical populations and Scalar Expectancy Theory; written by proponents of that framework."
+    },
+    {
+      "id": "maass-vanrijn-2018-one-second-productions",
+      "kind": "journal-article",
+      "title": "1-s Productions: A Validation of an Efficient Measure of Clock Variability",
+      "authors": "Sarah C. Maaß; Hedderik van Rijn; et al.",
+      "year": 2018,
+      "institution": "Frontiers in Human Neuroscience (PubMed Central copy)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6309103/",
+      "doi": "10.3389/fnhum.2018.00519",
+      "citation": "Maaß SC, van Rijn H, et al. (2018). 1-s Productions: A Validation of an Efficient Measure of Clock Variability. Front. Hum. Neurosci. 12:519. https://pmc.ncbi.nlm.nih.gov/articles/PMC6309103/",
+      "usedFor": [
+        "central-tendency effect / Vierordt's law described",
+        "memory-mixture explanation",
+        "scalar property of variance"
+      ],
+      "caveats": "Primary methods paper; background statements summarise the field."
+    },
+    {
+      "id": "glasauer-shi-2021-origin-vierordt-law",
+      "kind": "journal-article",
+      "title": "The origin of Vierordt's law: The experimental protocol matters",
+      "authors": "Stefan Glasauer; Zhuanghua Shi",
+      "year": 2021,
+      "institution": "PsyCh Journal (record in LMU Munich Open Access repository)",
+      "url": "https://epub.ub.uni-muenchen.de/84323/",
+      "doi": "10.1002/pchj.464",
+      "citation": "Glasauer S, Shi Z (2021). The origin of Vierordt's law: The experimental protocol matters. PsyCh Journal 10(5), 732-741. https://epub.ub.uni-muenchen.de/84323/",
+      "usedFor": [
+        "Vierordt 1868; short over-, long underestimated",
+        "Bayesian account; random-walk order reduces central tendency; protocol explanation"
+      ],
+      "caveats": "Only the repository abstract was read. The protocol explanation is the authors' interpretation, not a settled consensus."
+    },
+    {
+      "id": "tobin-2010-prospective-retrospective-gamers",
+      "kind": "journal-article",
+      "title": "An Ecological Approach to Prospective and Retrospective Timing of Long Durations: A Study Involving Gamers",
+      "authors": "Simon Tobin; Nicolas Bisson; Simon Grondin",
+      "year": 2010,
+      "institution": "PLoS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0009271",
+      "doi": "10.1371/journal.pone.0009271",
+      "license": "CC BY",
+      "citation": "Tobin S, Bisson N, Grondin S (2010). An Ecological Approach to Prospective and Retrospective Timing of Long Durations: A Study Involving Gamers. PLoS ONE 5(2): e9271. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0009271",
+      "usedFor": [
+        "definition of prospective vs retrospective paradigms",
+        "summary of Block & Zakay meta-analysis (20 experiments)",
+        "116-gamer field study"
+      ],
+      "caveats": "Single study, 116 participants, gamers in gaming centres; did not find the variability difference reported in the meta-analysis."
+    },
+    {
+      "id": "zakay-2012-experiencing-time-daily-life",
+      "kind": "report",
+      "title": "Experiencing time in daily life",
+      "authors": "Dan Zakay",
+      "year": 2012,
+      "institution": "The Psychologist (British Psychological Society)",
+      "url": "https://www.bps.org.uk/psychologist/experiencing-time-daily-life",
+      "citation": "Zakay D (2012). Experiencing time in daily life. The Psychologist, British Psychological Society. https://www.bps.org.uk/psychologist/experiencing-time-daily-life",
+      "usedFor": [
+        "contextual-change model of retrospective timing",
+        "attentional-gate model of prospective timing",
+        "watched-pot explanation",
+        "opposite effects of mental load in prospective vs retrospective judgements"
+      ],
+      "caveats": "Non-technical magazine overview by a researcher who co-developed the attentional-gate model; explanations are his model's, not independent tests."
+    },
+    {
+      "id": "stetson-2007-free-fall-time-slowing",
+      "kind": "journal-article",
+      "title": "Does Time Really Slow Down during a Frightening Event?",
+      "authors": "Chess Stetson; Matthew P. Fiesta; David M. Eagleman",
+      "year": 2007,
+      "institution": "PLoS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0001295",
+      "doi": "10.1371/journal.pone.0001295",
+      "license": "CC BY",
+      "citation": "Stetson C, Fiesta MP, Eagleman DM (2007). Does Time Really Slow Down during a Frightening Event? PLoS ONE 2(12): e1295. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0001295",
+      "usedFor": [
+        "31 m free fall; 36% longer retrospective estimates; no increase in temporal resolution",
+        "memory (not perception) interpretation"
+      ],
+      "caveats": "Very small samples (duration judgements from 7 people); one-tailed test; memory explanation is speculative."
+    },
+    {
+      "id": "sarigiannidis-2020-anxiety-fear-time",
+      "kind": "journal-article",
+      "title": "Anxiety makes time pass quicker while fear has no effect",
+      "authors": "Ioannis Sarigiannidis; Christian Grillon; Monique Ernst; et al.",
+      "year": 2020,
+      "institution": "Cognition (PubMed Central copy)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033556/",
+      "doi": "10.1016/j.cognition.2019.104116",
+      "citation": "Sarigiannidis I, et al. (2020). Anxiety makes time pass quicker while fear has no effect. Cognition 197:104116. https://pmc.ncbi.nlm.nih.gov/articles/PMC7033556/",
+      "usedFor": [
+        "anxiety (threat of shock) leads to underestimation, d = 0.68",
+        "failure to replicate fear-driven overestimation"
+      ],
+      "caveats": "Laboratory short-interval tasks; fear manipulation may differ from earlier studies."
+    },
+    {
+      "id": "lake-2016-emotion-temporal-distortions",
+      "kind": "journal-article",
+      "title": "Recent advances in understanding emotion-driven temporal distortions",
+      "authors": "Jessica I. Lake; Kevin S. LaBar; Warren H. Meck",
+      "year": 2016,
+      "institution": "Current Opinion in Behavioral Sciences (author manuscript in PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4834897/",
+      "doi": "10.1016/j.cobeha.2016.02.009",
+      "citation": "Lake JI, LaBar KS, Meck WH (2016). Recent advances in understanding emotion-driven temporal distortions. Curr Opin Behav Sci 8, 214-219. https://pmc.ncbi.nlm.nih.gov/articles/PMC4834897/",
+      "usedFor": [
+        "arousal and attention mechanisms of emotional time distortion"
+      ],
+      "caveats": "Brief narrative review."
+    },
+    {
+      "id": "kosak-hilbert-2021-passage-of-years",
+      "kind": "journal-article",
+      "title": "The Passage of Years: Not a Matter of Covert Retrieval of Autobiographical Memories",
+      "authors": "Fabian Kosak; Sven Hilbert",
+      "year": 2021,
+      "institution": "Frontiers in Psychology",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.744551/full",
+      "doi": "10.3389/fpsyg.2021.744551",
+      "citation": "Kosak F, Hilbert S (2021). The Passage of Years: Not a Matter of Covert Retrieval of Autobiographical Memories. Front. Psychol. 12:744551. https://www.frontiersin.org/articles/10.3389/fpsyg.2021.744551/full",
+      "usedFor": [
+        "ratio theory and its lack of empirical support",
+        "age differences only for intervals of 5+ years",
+        "internal-clock slowing with age as an implausible explanation",
+        "no link between number of events/memories and passage-of-time judgements",
+        "holiday study (Avni-Babad & Ritov)"
+      ],
+      "caveats": "Samples mostly young German students (Study 1a), self-report; correlational."
+    },
+    {
+      "id": "ogden-2024-annual-events-passage-time",
+      "kind": "journal-article",
+      "title": "Distortions to the passage of time for annual events: Exploring why Christmas and Ramadan feel like they come around more quickly each year",
+      "authors": "Ruth Ogden; et al.",
+      "year": 2024,
+      "institution": "PLoS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304660",
+      "doi": "10.1371/journal.pone.0304660",
+      "citation": "Ogden R, et al. (2024). Distortions to the passage of time for annual events. PLoS ONE 19(7): e0304660. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304660",
+      "usedFor": [
+        "older age not associated with faster passage of time between annual events",
+        "predictors: prospective function, enjoyment, attention to time"
+      ],
+      "caveats": "Cross-sectional survey; correlational."
+    },
+    {
+      "id": "landau-ryu-2026-life-tempo-judgments",
+      "kind": "journal-article",
+      "title": "The time of your life: mapping the mechanisms behind life tempo judgments",
+      "authors": "Mark J. Landau; Young-Ju Ryu",
+      "year": 2026,
+      "institution": "Frontiers in Psychology (University of Kansas authors)",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1747171/full",
+      "doi": "10.3389/fpsyg.2025.1747171",
+      "citation": "Landau MJ, Ryu Y-J (2026). The time of your life: mapping the mechanisms behind life tempo judgments. Front. Psychol. 16:1747171. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1747171/full",
+      "usedFor": [
+        "older adults report recent decade passing faster",
+        "routine-compression account",
+        "life-tempo judgements are not literal perceptions of speed"
+      ],
+      "caveats": "Narrative review; many accounts it lists have only indirect support."
+    },
+    {
+      "id": "erlacher-2014-lucid-dream-action-time",
+      "kind": "journal-article",
+      "title": "Time for actions in lucid dreams: effects of task modality, length, and complexity",
+      "authors": "Daniel Erlacher; Melanie Schädlich; Tadas Stumbrys; Michael Schredl",
+      "year": 2014,
+      "institution": "Frontiers in Psychology",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2013.01013/full",
+      "doi": "10.3389/fpsyg.2013.01013",
+      "citation": "Erlacher D, Schädlich M, Stumbrys T, Schredl M (2014). Time for actions in lucid dreams: effects of task modality, length, and complexity. Front. Psychol. 4:1013. https://www.frontiersin.org/articles/10.3389/fpsyg.2013.01013/full",
+      "usedFor": [
+        "eye-signal method for timing lucid dreams",
+        "counting similar in dream and waking; motor tasks take longer in lucid dreams",
+        "Dement & Kleitman REM-awakening result",
+        "Inception idea of slowed dream time"
+      ],
+      "caveats": "Very small samples (5-8 lucid dreamers per condition); 16 of 37 lucid dreams excluded; mainly descriptive analysis."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "subjective-time-perception",
+      "title": "Subjective time: how we judge durations",
+      "aliases": [
+        "time perception",
+        "interval timing",
+        "psychological time",
+        "experienced duration"
+      ],
+      "discipline": "psychology",
+      "taxonomy": [
+        "psychology",
+        "cognition",
+        "time-perception"
+      ],
+      "summary": {
+        "text": "The brain has no dedicated time sense; durations are estimated by attention and memory, so felt time drifts from clock time in regular, measurable ways.",
+        "cite": [
+          {
+            "src": "zakay-2012-experiencing-time-daily-life",
+            "quote": "Researchers assume that time perception is derived indirectly via certain physiological and cognitive processes, and as a result our sense of time is inaccurate and easily biased."
+          }
+        ]
+      },
+      "status": "established",
+      "foundational": [
+        {
+          "text": "Clocks measure physical time; psychologists study something different: how long an interval seems to a person, which they infer indirectly and get wrong in predictable ways.",
+          "cite": [
+            {
+              "src": "zakay-2012-experiencing-time-daily-life",
+              "quote": "Researchers assume that time perception is derived indirectly via certain physiological and cognitive processes, and as a result our sense of time is inaccurate and easily biased."
+            }
+          ]
+        },
+        {
+          "text": "In a prospective judgement you know in advance that you will be asked how long something took; in a retrospective judgement you are only asked afterwards, by surprise.",
+          "cite": [
+            {
+              "src": "tobin-2010-prospective-retrospective-gamers",
+              "quote": "In the prospective paradigm, participants know in advance that they will have to make a time judgment after a certain task, while in the retrospective paradigm, participants are told only afterwards that a time judgment is required"
+            }
+          ]
+        },
+        {
+          "text": "On average, people judge the same interval as longer, and more consistently, when they were timing it on purpose than when they are asked only afterwards.",
+          "cite": [
+            {
+              "src": "tobin-2010-prospective-retrospective-gamers",
+              "quote": "Generally speaking, prospective judgments about time are less variable than retrospective ones; moreover, time is perceived as longer in the prospective than in the retrospective paradigm"
+            }
+          ]
+        },
+        {
+          "text": "Timing errors grow with the length of the interval: the error is roughly proportional to the duration, a regularity called scalar timing that resembles Weber's law for other senses.",
+          "cite": [
+            {
+              "src": "buhusi-meck-2005-interval-timing-review",
+              "quote": "The hallmark of interval timing is that the error in estimating a duration is proportional to the duration to be timed, a property known as scalar timing."
+            },
+            {
+              "src": "buhusi-meck-2005-interval-timing-review",
+              "quote": "Scalar timing resembles Weber's law, which applies to most sensory modalities."
+            }
+          ]
+        },
+        {
+          "text": "When people reproduce a set of durations, they tend to stretch the short ones and shrink the long ones, pulling all answers toward the middle; this is called the central-tendency effect or Vierordt's law.",
+          "cite": [
+            {
+              "src": "maass-vanrijn-2018-one-second-productions",
+              "quote": "durations shorter than this central tendency are overestimated, whereas those longer than it are underestimated"
+            },
+            {
+              "src": "maass-vanrijn-2018-one-second-productions",
+              "quote": "A typical phenomenon observed in these tasks is a central-tendency effect (Hollingworth, 1910, often referred to as Vierordt’s law"
+            }
+          ]
+        },
+        {
+          "text": "The best-known model imagines an inner clock: a pacemaker emits pulses, and an attention-controlled switch lets them pile up in an accumulator whose count stands for the duration.",
+          "cite": [
+            {
+              "src": "allman-meck-2012-time-perception-distortions",
+              "quote": "a switch (controlled by attention) closes and allows pacemaker pulses (or ‘clock ticks’) to be collected into an accumulator"
+            }
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "text": "The central-tendency pattern is usually explained by memory: what you perceive now is blended with a memory of all the durations you have met before.",
+          "cite": [
+            {
+              "src": "maass-vanrijn-2018-one-second-productions",
+              "quote": "the internal representation of a currently observed quantity is a mixture of the actually perceived quantity and a memory representation of all previous quantities"
+            }
+          ]
+        },
+        {
+          "text": "A Bayesian model predicted, and a reproduction experiment confirmed, that presenting durations in a slowly drifting order produces less central tendency than presenting them in random order.",
+          "cite": [
+            {
+              "src": "glasauer-shi-2021-origin-vierordt-law",
+              "quote": "the model also predicted that a slowly changing random-walk sequence produces less central tendency than a random sequence with the same durations"
+            }
+          ]
+        },
+        {
+          "text": "Different theories explain the two kinds of judgement: retrospective estimates are thought to depend on memory, prospective ones on how much attention goes to time.",
+          "cite": [
+            {
+              "src": "zakay-2012-experiencing-time-daily-life",
+              "quote": "Whereas retrospective timing is based on memory processes as explained earlier, prospective timing is based on attentional processes."
+            }
+          ]
+        },
+        {
+          "text": "For retrospective estimates, the contextual-change idea holds that an interval seems longer when more changes from it can be recalled; in one study, people who saw the room lighting change judged the same interval as longer.",
+          "cite": [
+            {
+              "src": "zakay-2012-experiencing-time-daily-life",
+              "quote": "the group exposed to change estimated the duration of the target interval as significantly longer than those not exposed"
+            }
+          ]
+        },
+        {
+          "text": "The attentional-gate model adds a gate to the inner clock: the more attention you give to time, the wider the gate opens and the more pulses get counted.",
+          "cite": [
+            {
+              "src": "zakay-2012-experiencing-time-daily-life",
+              "quote": "This component is called the 'attentional gate', which regulates the amount of signals emitted by a pacemaker and subsequently counted by an accumulator during a given interval."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "status": "established",
+          "text": "Prospective judgements come out longer than retrospective ones; a meta-analysis by Block and Zakay that compared the two directly could draw on only 20 experiments.",
+          "caveat": "Few direct comparisons exist; a 116-person field study of gamers confirmed the length difference but found no difference in variability.",
+          "cite": [
+            {
+              "src": "tobin-2010-prospective-retrospective-gamers",
+              "quote": "a meta-analysis of this topic by Block and Zakay [3] reported only 16 pertinent references discussing a total of 20 valid experiments comparing prospective and retrospective judgments directly"
+            },
+            {
+              "src": "tobin-2010-prospective-retrospective-gamers",
+              "quote": "The results indicate that time is perceived as longer in the prospective paradigm than in the retrospective one, although the variability of estimates is the same."
+            }
+          ]
+        },
+        {
+          "status": "established",
+          "text": "Timing becomes less precise for longer durations (scalar variability), a pattern found in behaviour and treated as a benchmark that any timing model should reproduce.",
+          "caveat": "Some researchers argue the scalar property is assumed too readily and that the link between physical and psychological time is still disputed.",
+          "cite": [
+            {
+              "src": "allman-meck-2012-time-perception-distortions",
+              "quote": "increases in the magnitude of a physical stimulus produce proportional increases in the variance of the perception (i.e. timing of a longer duration is less precise), which is referred to as scalar variability or Weber's law"
+            },
+            {
+              "src": "block-grondin-2014-timing-review",
+              "quote": "Moreover, assuming the linearity between psychological and physical time (psychophysical law) remains disputable (Eisler, 1976)."
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "Vierordt described over-estimation of short and under-estimation of long durations in 1868; one recent analysis argues the effect is mainly caused by the common lab habit of presenting durations in random order.",
+          "caveat": "The protocol explanation comes from one modelling paper plus one experiment; the central tendency itself is robust.",
+          "cite": [
+            {
+              "src": "glasauer-shi-2021-origin-vierordt-law",
+              "quote": "In 1868, Karl Vierordt discovered one type of errors in time perception—an overestimation of short duration and underestimation of long durations, known as Vierordt's law."
+            },
+            {
+              "src": "glasauer-shi-2021-origin-vierordt-law",
+              "quote": "We concluded that Vierordt's law is caused by an unnatural yet widely used experimental protocol."
+            }
+          ]
+        },
+        {
+          "status": "theoretical",
+          "text": "The pacemaker–accumulator model is the traditional explanation and fits much behavioural data, but how it maps onto real brain mechanisms is unclear.",
+          "caveat": "This is a model, not an observed brain structure.",
+          "cite": [
+            {
+              "src": "buhusi-meck-2005-interval-timing-review",
+              "quote": "The way that time is perceived, represented and estimated has traditionally been explained using a pacemaker–accumulator model"
+            },
+            {
+              "src": "buhusi-meck-2005-interval-timing-review",
+              "quote": "Despite explaining many findings, the relevance of the pacemaker–accumulator model to the brain mechanisms that are involved in interval timing is unclear."
+            }
+          ]
+        },
+        {
+          "status": "theoretical",
+          "text": "Rival accounts explain psychological time purely through attention and memory, with no internal clock at all.",
+          "caveat": "",
+          "cite": [
+            {
+              "src": "block-grondin-2014-timing-review",
+              "quote": "There is also some interesting research (e.g., Boltz, 1998; Brown, 2008) offering a purely cognitive explanation of psychological time and timing—without reference to an internal clock"
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [
+        {
+          "claim": "We have a sense organ for time, so our feeling of duration is a direct reading of clock time.",
+          "correction": "No dedicated time sense is known; duration is pieced together from other processes, which is why it is easily biased.",
+          "cite": [
+            {
+              "src": "zakay-2012-experiencing-time-daily-life",
+              "quote": "Researchers assume that time perception is derived indirectly via certain physiological and cognitive processes, and as a result our sense of time is inaccurate and easily biased."
+            }
+          ]
+        }
+      ],
+      "history": [
+        {
+          "text": "Karl Vierordt reported the over- and under-estimation pattern that now carries his name in 1868.",
+          "cite": [
+            {
+              "src": "glasauer-shi-2021-origin-vierordt-law",
+              "quote": "In 1868, Karl Vierordt discovered one type of errors in time perception—an overestimation of short duration and underestimation of long durations, known as Vierordt's law."
+            }
+          ]
+        },
+        {
+          "text": "Scalar expectancy theory and the wider internal-clock view describe the clock as a pacemaker feeding a counter.",
+          "cite": [
+            {
+              "src": "block-grondin-2014-timing-review",
+              "quote": "especially the one emphasizing the scalar expectancy theory and, more generally speaking, the internal clock perspective, a clock described as a pacemaker-counter device"
+            }
+          ]
+        }
+      ],
+      "openQuestions": [
+        {
+          "text": "Whether timing really obeys the scalar property in all ranges, and whether an internal clock is needed at all, are still debated.",
+          "cite": [
+            {
+              "src": "block-grondin-2014-timing-review",
+              "quote": "the scalar property is taken for granted, given actually Fraisse's fundamental distinction between time perception and time estimation"
+            },
+            {
+              "src": "buhusi-meck-2005-interval-timing-review",
+              "quote": "Despite explaining many findings, the relevance of the pacemaker–accumulator model to the brain mechanisms that are involved in interval timing is unclear."
+            }
+          ]
+        }
+      ],
+      "prerequisites": [],
+      "related": [
+        "influences-on-felt-time",
+        "circadian-rhythms",
+        "attention-and-inattentional-blindness"
+      ],
+      "terms": [
+        "interval-timing",
+        "prospective-timing",
+        "retrospective-timing",
+        "vierordts-law",
+        "scalar-property",
+        "pacemaker-accumulator-model",
+        "attentional-gate-model"
+      ],
+      "keywords": [
+        "time perception",
+        "duration judgement",
+        "interval timing",
+        "Vierordt",
+        "central tendency",
+        "scalar timing",
+        "Weber's law",
+        "internal clock",
+        "pacemaker",
+        "prospective",
+        "retrospective"
+      ]
+    },
+    {
+      "slug": "influences-on-felt-time",
+      "title": "What makes time feel fast or slow",
+      "aliases": [
+        "time distortions",
+        "a watched pot never boils",
+        "time flies",
+        "time slowing in fear"
+      ],
+      "discipline": "psychology",
+      "taxonomy": [
+        "psychology",
+        "cognition",
+        "time-perception"
+      ],
+      "summary": {
+        "text": "Attention, emotion, memory and routine shift how long time seems; some popular claims, such as fear really slowing perception, fail when tested.",
+        "cite": [
+          {
+            "src": "stetson-2007-free-fall-time-slowing",
+            "quote": "Our findings suggest that time-slowing is a function of recollection, not perception: a richer encoding of memory may cause a salient event to appear, retrospectively, as though it lasted longer."
+          }
+        ]
+      },
+      "status": "supported-unresolved",
+      "foundational": [
+        {
+          "text": "Watching a pot puts all your attention on time, and on the attentional-gate account that makes the wait feel long.",
+          "cite": [
+            {
+              "src": "zakay-2012-experiencing-time-daily-life",
+              "quote": "This means that timing will be prospective, the gate will be widely open and the count of signals in the accumulator will be high."
+            }
+          ]
+        },
+        {
+          "text": "If you know you will be asked about the time, a harder task while you wait tends to make the interval seem shorter, because it leaves less attention for time.",
+          "cite": [
+            {
+              "src": "zakay-2012-experiencing-time-daily-life",
+              "quote": "the more demanding the concurrent task is the shorter the duration estimation of the interval during which the task was performed will be"
+            }
+          ]
+        },
+        {
+          "text": "Looking back is different: in hindsight, intervals packed with mental activity are often remembered as longer, an effect called the filled-time illusion.",
+          "cite": [
+            {
+              "src": "zakay-2012-experiencing-time-daily-life",
+              "quote": "The 'Filled-Time Illusion' (Wearden et al., 2007), which refers to the common experience that in retrospect intervals filled with intensive mental activity are recalled as longer"
+            }
+          ]
+        },
+        {
+          "text": "In a free-fall experiment, people dropped 31 m into a net later said their own fall lasted 36% longer than other people's, yet they could not see fast flicker any better during the fall.",
+          "cite": [
+            {
+              "src": "stetson-2007-free-fall-time-slowing",
+              "quote": "participants experienced free fall for 31 m before landing safely in a net"
+            },
+            {
+              "src": "stetson-2007-free-fall-time-slowing",
+              "quote": "We found no evidence of increased temporal resolution, in apparent conflict with the fact that participants retrospectively estimated their own fall to last 36% longer than others' falls."
+            }
+          ]
+        },
+        {
+          "text": "Memory accounts say novel or demanding events are stored as rich, distinct episodes, so a period full of them looks longer in hindsight while routine periods shrink.",
+          "cite": [
+            {
+              "src": "landau-ryu-2026-life-tempo-judgments",
+              "quote": "events interpreted as non-routine—novel, demanding, or unexpected—are encoded in autobiographical memory as richly detailed episodes"
+            },
+            {
+              "src": "landau-ryu-2026-life-tempo-judgments",
+              "quote": "Recalling fewer distinct events makes a period appear shorter—and thus faster—in retrospect."
+            }
+          ]
+        },
+        {
+          "text": "Many people feel the years speed up with age; surveys show older adults saying their latest decade went faster than one from their youth.",
+          "cite": [
+            {
+              "src": "landau-ryu-2026-life-tempo-judgments",
+              "quote": "Across cultures, older adults report that their most recent decade passed more quickly than one from their youth"
+            }
+          ]
+        },
+        {
+          "text": "Lucid dreamers, who know they are dreaming, can signal with agreed left-right eye movements that show up on sleep recordings, letting researchers time actions inside a dream.",
+          "cite": [
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "In order to mark events or actions in a lucid dream, lucid dreamers can produce a specific pattern of eye movements (e.g., left-right-left-right) that can be objectively identified on an electrooculogram (EOG) recording"
+            }
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "text": "Emotion is thought to distort time mainly through arousal and attention, and a memory-related route has also been proposed.",
+          "cite": [
+            {
+              "src": "lake-2016-emotion-temporal-distortions",
+              "quote": "Recent work continues to support arousal and attentional mechanisms of emotion-driven temporal distortions."
+            },
+            {
+              "src": "lake-2016-emotion-temporal-distortions",
+              "quote": "A possible memory-related mechanism and various modulatory factors, such as age, gender, and psychopathology, have also been implicated in such distortions."
+            }
+          ]
+        },
+        {
+          "text": "The free-fall authors concluded that felt time is made of separate parts rather than one process that speeds up or slows down as a whole.",
+          "cite": [
+            {
+              "src": "stetson-2007-free-fall-time-slowing",
+              "quote": "subjective time is not a single entity that speeds or slows, but instead is composed of separable subcomponents"
+            }
+          ]
+        },
+        {
+          "text": "The ratio theory says each year is a smaller slice of an older person's life: 5 years is 50% of a 10-year-old's life but 12.5% of a 40-year-old's.",
+          "cite": [
+            {
+              "src": "kosak-hilbert-2021-passage-of-years",
+              "quote": "This depicts that an interval of 5 years covers 50% of the life-time from a 10 year old person but only 12.5% of the life-time from a 40 year old person."
+            }
+          ]
+        },
+        {
+          "text": "In one holiday study, people judged the last part of their holiday as shorter, and a regular job as passing faster than unusual work; the authors put this down to routine leaving less to remember.",
+          "cite": [
+            {
+              "src": "kosak-hilbert-2021-passage-of-years",
+              "quote": "Results showed that duration was judged as shorter for the last part of the holiday and passage of time was judged faster for the regular job."
+            }
+          ]
+        },
+        {
+          "text": "Judgements of how fast life has passed are not literal perceptions of speed but comparisons with personal expectations.",
+          "cite": [
+            {
+              "src": "landau-ryu-2026-life-tempo-judgments",
+              "quote": "LTJs are not literal perceptions of temporal speed nor comparisons to clock time, but flexible judgments made relative to subjective standards and expectations."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "status": "supported-unresolved",
+          "text": "Fear made the free fall seem longer in memory, but no increase in temporal resolution was found, so the study found no support for perception itself running in slow motion.",
+          "caveat": "Only 7 people gave duration estimates; a single experiment; the memory explanation is the authors' speculation.",
+          "cite": [
+            {
+              "src": "stetson-2007-free-fall-time-slowing",
+              "quote": "Additionally, 7 participants made duration judgments. After watching another participant take the freefall"
+            },
+            {
+              "src": "stetson-2007-free-fall-time-slowing",
+              "quote": "Therefore, at this stage there is no evidence to support the hypothesis that subjective time as a whole runs in slow motion during frightening events."
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "Across three experiments, anxiety from the threat of an unpredictable shock made people underestimate durations, with a medium-to-large pooled effect.",
+          "caveat": "Lab study of short intervals; d = 0.68 pooled across the authors' own three experiments.",
+          "cite": [
+            {
+              "src": "sarigiannidis-2020-anxiety-fear-time",
+              "quote": "participants significantly underestimated time under inducted anxiety, as indicated by a rightward shift of the psychophysical function (meta-analytic effect size: d = 0.68, 95% confidence interval: 0.42-0.94)"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "The same team could not reproduce an earlier finding that fear makes people overestimate time, so the direction of emotional effects is not settled.",
+          "caveat": "Failed replication used an adapted task; differences in method may matter.",
+          "cite": [
+            {
+              "src": "sarigiannidis-2020-anxiety-fear-time",
+              "quote": "In two further studies, we were unable to replicate previous findings that fear leads to time overestimation"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "Older and younger adults differ in how fast time feels only for spans of 5 years or more, not for spans from an hour to a year.",
+          "caveat": "Cross-sectional self-report; age differences are small and could reflect generation rather than ageing.",
+          "cite": [
+            {
+              "src": "kosak-hilbert-2021-passage-of-years",
+              "quote": "differ between older and younger adults only for intervals of 5 years and longer, but not for a variety of intervals ranging from 1 h up to 1 year"
+            },
+            {
+              "src": "landau-ryu-2026-life-tempo-judgments",
+              "quote": "Age positively predicts judged tempo of long periods (decade) but not short periods (e.g., week; Wittmann and Lehnhoff, 2005)."
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "A UK and Iraq survey found that being over 55 was not linked to feeling Christmas or Ramadan come round faster; attention to time and enjoyment predicted the feeling better.",
+          "caveat": "Correlational survey; cannot show causes.",
+          "cite": [
+            {
+              "src": "ogden-2024-annual-events-passage-time",
+              "quote": "The absence of an association between older age (above 55 years) and a faster passage of time suggests that caution should be taken when concluding that time passes more quickly with increasing age."
+            },
+            {
+              "src": "ogden-2024-annual-events-passage-time",
+              "quote": "consistently predicted by prospective function, event enjoyment and attention to time"
+            }
+          ]
+        },
+        {
+          "status": "unsupported",
+          "text": "The ratio theory of ageing and time is hard to test and lacks empirical support.",
+          "caveat": "",
+          "cite": [
+            {
+              "src": "kosak-hilbert-2021-passage-of-years",
+              "quote": "An approach, however, that is hardly accessible for empirical research and consequently lacks such support."
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "In three surveys, the number of life events or memories people reported from the last 5 years did not predict how fast those years felt.",
+          "caveat": "Samples of 293, 263 and 262 people, mostly young; correlational; questions the popular memory explanation without ruling it out.",
+          "cite": [
+            {
+              "src": "kosak-hilbert-2021-passage-of-years",
+              "quote": "neither in the separate datasets nor in the combined dataset, passage of time judgments were predicted by the number of reported events or memories"
+            },
+            {
+              "src": "kosak-hilbert-2021-passage-of-years",
+              "quote": "(Studies 1a and b; N = 293 and 263) or before recalling as many meaningful personal memories as were spontaneously accessible (Study 2; N = 262)"
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "In lucid dreams, all three tasks took longer than when awake, but the difference was only statistically clear for the movement tasks of walking and gymnastics.",
+          "caveat": "Tiny samples; 16 of 37 recorded lucid dreams were excluded; analysis mostly descriptive.",
+          "cite": [
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "Longer durations in the dream state were present for all three tasks, but significant differences were found only for the tasks with motor activity (walking and gymnastics)."
+            },
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "Out of n = 37 recorded lucid dreams n = 16 cases (counting: n = 2; walking: n = 4; gymnastic routine: n = 10) could not be used for the analysis."
+            }
+          ]
+        },
+        {
+          "status": "supported-unresolved",
+          "text": "Earlier lucid-dream work found counting took about as long in a dream as awake.",
+          "caveat": "Pilot-scale studies.",
+          "cite": [
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "Previous research showed an equivalence of time for counting in lucid dreams and in wakefulness (LaBerge, 1985; Erlacher and Schredl, 2004)"
+            }
+          ]
+        }
+      ],
+      "equations": [],
+      "misconceptions": [
+        {
+          "claim": "In a crisis the brain switches to slow motion and literally sees more.",
+          "correction": "In the free-fall test, people did not read rapid flicker any better while falling; the stretched time appeared only when they remembered the fall.",
+          "cite": [
+            {
+              "src": "stetson-2007-free-fall-time-slowing",
+              "quote": "Our findings suggest that time-slowing is a function of recollection, not perception: a richer encoding of memory may cause a salient event to appear, retrospectively, as though it lasted longer."
+            }
+          ]
+        },
+        {
+          "claim": "Dream time runs far slower than real time, as in the film Inception.",
+          "correction": "Lucid-dream timing finds dreamed actions taking about as long as, or somewhat longer than, waking ones, not many times longer.",
+          "cite": [
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "in the movie Inception (Nolan and Thomas, 2010), dream time runs much slower than real time, 5 min of real time equaling 1 h of dream time"
+            },
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "However, no difference was found for relative times (no disproportional time effects) and a more complex motor task did not result in more prolonged times."
+            },
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "performing squats required about 40% more time in lucid dreams than in the waking state"
+            }
+          ]
+        },
+        {
+          "claim": "Time obviously feels faster at every scale as you get older.",
+          "correction": "Age differences show up mainly for long spans like a decade; for days, weeks or months the age effect is small or absent.",
+          "cite": [
+            {
+              "src": "kosak-hilbert-2021-passage-of-years",
+              "quote": "differ between older and younger adults only for intervals of 5 years and longer, but not for a variety of intervals ranging from 1 h up to 1 year"
+            }
+          ]
+        }
+      ],
+      "history": [
+        {
+          "text": "In early REM-sleep research, sleepers woken 5 or 15 minutes into REM sleep usually guessed correctly which length of dream they had had.",
+          "cite": [
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "In their study, participants were awakened randomly, either 5 or 15 min after REM onset, and were then asked if they had dreamed 5 or 15 min."
+            },
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "In 92 out of 111 awakenings (83%) the participants judged correctly."
+            }
+          ]
+        }
+      ],
+      "openQuestions": [
+        {
+          "text": "Why motor actions take longer in lucid dreams is open; ideas include missing muscle feedback or slower processing during REM sleep.",
+          "cite": [
+            {
+              "src": "erlacher-2014-lucid-dream-action-time",
+              "quote": "Longer durations in lucid dreams might be related to the lack of muscular feedback or slower neural processing during REM sleep."
+            }
+          ]
+        },
+        {
+          "text": "A slowing inner clock in old age is sometimes offered as the reason years fly, but that explanation looks implausible given where age effects do and do not appear.",
+          "cite": [
+            {
+              "src": "kosak-hilbert-2021-passage-of-years",
+              "quote": "Robust findings show a slowing down of the internal clock with aging, indicated, for instance, by increasingly longer productions of given intervals"
+            },
+            {
+              "src": "kosak-hilbert-2021-passage-of-years",
+              "quote": "This is sometimes discussed as a possible explanation for time speeding up with age. However, this interpretation seems inplausible as evidence shows"
+            }
+          ]
+        }
+      ],
+      "prerequisites": [
+        "subjective-time-perception"
+      ],
+      "related": [
+        "subjective-time-perception",
+        "attention-and-inattentional-blindness",
+        "circadian-rhythms"
+      ],
+      "terms": [
+        "temporal-illusion",
+        "attentional-gate-model",
+        "prospective-timing",
+        "retrospective-timing"
+      ],
+      "keywords": [
+        "watched pot",
+        "time flies",
+        "fear slows time",
+        "free fall",
+        "Stetson",
+        "Eagleman",
+        "anxiety",
+        "holiday",
+        "ageing",
+        "years go faster",
+        "ratio theory",
+        "lucid dream",
+        "dream time"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "slug": "interval-timing",
+      "term": "Interval timing",
+      "discipline": "psychology",
+      "concept": "subjective-time-perception",
+      "definition": "Judging or producing durations from fractions of a second up to minutes; its signature is that errors grow in proportion to the duration timed.",
+      "cite": [
+        {
+          "src": "buhusi-meck-2005-interval-timing-review",
+          "quote": "The hallmark of interval timing is that the error in estimating a duration is proportional to the duration to be timed, a property known as scalar timing."
+        }
+      ]
+    },
+    {
+      "slug": "prospective-timing",
+      "term": "Prospective timing",
+      "discipline": "psychology",
+      "concept": "subjective-time-perception",
+      "definition": "Timing an interval while knowing beforehand that you will need to judge its length.",
+      "cite": [
+        {
+          "src": "allman-meck-2012-time-perception-distortions",
+          "quote": "It appears that when humans and other animals ‘know in advance’ that they are required to time something (prospective timing)"
+        }
+      ]
+    },
+    {
+      "slug": "retrospective-timing",
+      "term": "Retrospective timing",
+      "discipline": "psychology",
+      "concept": "subjective-time-perception",
+      "definition": "Estimating afterwards how long something lasted when you were not deliberately timing it during the event.",
+      "cite": [
+        {
+          "src": "allman-meck-2012-time-perception-distortions",
+          "quote": "they can estimate how ‘long’ an event lasted even though explicit timing was not required during the event itself; i.e. retrospective timing"
+        }
+      ]
+    },
+    {
+      "slug": "vierordts-law",
+      "term": "Vierordt's law (central-tendency effect)",
+      "discipline": "psychology",
+      "concept": "subjective-time-perception",
+      "definition": "The tendency to overestimate short durations and underestimate long ones within a set, so judgements drift toward the average.",
+      "cite": [
+        {
+          "src": "glasauer-shi-2021-origin-vierordt-law",
+          "quote": "In 1868, Karl Vierordt discovered one type of errors in time perception—an overestimation of short duration and underestimation of long durations, known as Vierordt's law."
+        }
+      ]
+    },
+    {
+      "slug": "scalar-property",
+      "term": "Scalar property",
+      "discipline": "psychology",
+      "concept": "subjective-time-perception",
+      "definition": "The finding that timing precision scales with the interval: longer durations are timed with proportionally larger spread.",
+      "cite": [
+        {
+          "src": "maass-vanrijn-2018-one-second-productions",
+          "quote": "temporal precision is relative to the duration of the interval being estimated, a phenomenon called the scalar property of variance"
+        }
+      ]
+    },
+    {
+      "slug": "pacemaker-accumulator-model",
+      "term": "Pacemaker–accumulator model",
+      "discipline": "psychology",
+      "concept": "subjective-time-perception",
+      "definition": "A theoretical internal clock in which pulses from a pacemaker pass an attention-controlled switch and are counted in an accumulator.",
+      "cite": [
+        {
+          "src": "allman-meck-2012-time-perception-distortions",
+          "quote": "a switch (controlled by attention) closes and allows pacemaker pulses (or ‘clock ticks’) to be collected into an accumulator"
+        }
+      ]
+    },
+    {
+      "slug": "attentional-gate-model",
+      "term": "Attentional-gate model",
+      "discipline": "psychology",
+      "concept": "subjective-time-perception",
+      "definition": "An extension of the internal-clock model in which attention to time opens a gate that controls how many pacemaker pulses are counted.",
+      "cite": [
+        {
+          "src": "zakay-2012-experiencing-time-daily-life",
+          "quote": "This component is called the 'attentional gate', which regulates the amount of signals emitted by a pacemaker and subsequently counted by an accumulator during a given interval."
+        }
+      ]
+    },
+    {
+      "slug": "temporal-illusion",
+      "term": "Temporal illusion",
+      "discipline": "psychology",
+      "concept": "influences-on-felt-time",
+      "definition": "A systematic distortion in judging duration, order or simultaneity, for example durations warped by eye movements or by an odd item in a sequence.",
+      "cite": [
+        {
+          "src": "stetson-2007-free-fall-time-slowing",
+          "quote": "Temporal judgments – such as duration, order, and simultaneity – are subject to distortions [1]. For example, perceived durations can be warped by saccades [2], [3] or by an oddball in a sequence [4]."
+        }
+      ]
+    }
+  ],
+  "records": [],
+  "gaps": [
+    "holiday paradox (by that name): the term comes from Claudia Hammond's popular book; no peer-reviewed page naming it was read, so the routine/novelty memory account and the Avni-Babad & Ritov holiday result are used instead",
+    "Block & Zakay (1997) meta-analysis itself: only on link.springer.com (off-limits); cited only via Tobin et al. 2010 and Zakay 2012 summaries",
+    "Wittmann & Lehnhoff (2005) age survey primary paper: not open access; reported only through Kosak & Hilbert 2021 and Landau & Ryu 2026",
+    "emotion meta-analysis (Psychon Bull Rev 2022): springer, off-limits; not used",
+    "Cahoon & Edmonds 'watched pot' experiments: not openly available; watched-pot point relies on Zakay's attentional-gate explanation (theoretical)",
+    "Vierordt's law original 1868 work and Lejeune & Wearden (2009) history: not read; date taken from Glasauer & Shi abstract",
+    "Glasauer & Shi full text is a PDF (unreadable by pagetext); only repository abstract used"
+  ]
+}

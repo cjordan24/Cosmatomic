@@ -48,9 +48,11 @@ function Redirect({ to }: { to: string }) {
   return <Message title="Opening the simulation…"><p className="note">This simulation lives in an existing view: <a href={to}>{to}</a>.</p></Message>;
 }
 
-export default function SimView() {
+/** `slug` (Phase 31): an environment route such as #/time/<slug> renders a registered simulation in place, so the
+ *  environment's top bar stays; without it the slug comes from #/sim/<slug>. */
+export default function SimView({ slug: given }: { slug?: string } = {}) {
   const { path } = useRoute();
-  const slug = path[1] ?? '';
+  const slug = given ?? path[1] ?? '';
   const spec = slug ? getSimulation(slug) : undefined;
 
   if (!spec) {

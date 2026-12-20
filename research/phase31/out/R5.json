@@ -1,0 +1,2247 @@
+{
+ "agent": "R5",
+ "sources": [
+  {
+   "id": "noba-privitera-sensation-perception",
+   "kind": "book",
+   "title": "Sensation and Perception (Noba textbook module)",
+   "authors": "Adam John Privitera (Chemeketa Community College)",
+   "year": "n.d.",
+   "institution": "Noba Project, Diener Education Fund",
+   "url": "https://nobaproject.com/modules/sensation-and-perception",
+   "license": "CC BY-NC-SA 4.0 (Noba modules)",
+   "citation": "Privitera, A. J. (n.d.). Sensation and Perception. In R. Biswas-Diener & E. Diener (Eds), Noba textbook series: Psychology. DEF publishers. https://nobaproject.com/modules/sensation-and-perception",
+   "usedFor": [
+    "transduction definition",
+    "photoreceptors and mechanoreceptors",
+    "sensory adaptation",
+    "colour afterimage and opponent process"
+   ],
+   "caveats": "Open educational textbook module (Noba, Diener Education Fund) written by a named university faculty member; secondary/introductory summary, not a primary study. Page's auto-generated citation shows the retrieval year (2026), so year given as n.d. Author is at a community college rather than a research university."
+  },
+  {
+   "id": "noba-lachs-multimodal-perception",
+   "kind": "book",
+   "title": "Multi-Modal Perception (Noba textbook module)",
+   "authors": "Lorin Lachs (California State University, Fresno)",
+   "year": "n.d.",
+   "institution": "Noba Project, Diener Education Fund",
+   "url": "https://nobaproject.com/modules/multi-modal-perception",
+   "license": "CC BY-NC-SA 4.0 (Noba modules)",
+   "citation": "Lachs, L. (n.d.). Multi-Modal Perception. Noba textbook series: Psychology. DEF publishers. https://nobaproject.com/modules/multi-modal-perception",
+   "usedFor": [
+    "McGurk effect classic description",
+    "ventriloquism effect",
+    "spatial principle of multisensory integration"
+   ],
+   "caveats": "Open educational textbook module (Noba, Diener Education Fund) written by a named university faculty member; secondary/introductory summary, not a primary study. Page's auto-generated citation shows the retrieval year (2026), so year given as n.d. The 98% figure from McGurk & MacDonald (1976) is reported second-hand; later work shows large individual variation."
+  },
+  {
+   "id": "noba-simons-inattentional-blindness",
+   "kind": "book",
+   "title": "Failures of Awareness: The Case of Inattentional Blindness (Noba textbook module)",
+   "authors": "Daniel Simons (University of Illinois at Urbana-Champaign)",
+   "year": "n.d.",
+   "institution": "Noba Project, Diener Education Fund",
+   "url": "https://nobaproject.com/modules/failures-of-awareness-the-case-of-inattentional-blindness",
+   "license": "CC BY-NC-SA 4.0",
+   "citation": "Simons, D. (n.d.). Failures of awareness: the case of inattentional blindness. Noba textbook series: Psychology. DEF publishers. https://nobaproject.com/modules/failures-of-awareness-the-case-of-inattentional-blindness",
+   "usedFor": [
+    "Simons & Chabris 1999 gorilla study",
+    "definition of inattentional blindness",
+    "individual differences unresolved",
+    "real-world simulation"
+   ],
+   "caveats": "Open educational textbook module (Noba, Diener Education Fund) written by a named university faculty member; secondary/introductory summary, not a primary study. Page's auto-generated citation shows the retrieval year (2026), so year given as n.d. Written by a co-author of the gorilla study, so not an independent assessment."
+  },
+  {
+   "id": "noba-friedrich-attention",
+   "kind": "book",
+   "title": "Attention (Noba textbook module)",
+   "authors": "Frances Friedrich (University of Utah)",
+   "year": "n.d.",
+   "institution": "Noba Project, Diener Education Fund",
+   "url": "https://nobaproject.com/modules/attention",
+   "license": "CC BY-NC-SA 4.0 (Noba modules)",
+   "citation": "Friedrich, F. (n.d.). Attention. Noba textbook series: Psychology. DEF publishers. https://nobaproject.com/modules/attention",
+   "usedFor": [
+    "definition of selective attention"
+   ],
+   "caveats": "Open educational textbook module (Noba, Diener Education Fund) written by a named university faculty member; secondary/introductory summary, not a primary study. Page's auto-generated citation shows the retrieval year (2026), so year given as n.d."
+  },
+  {
+   "id": "noba-mcdermott-roediger-memory",
+   "kind": "book",
+   "title": "Memory (Encoding, Storage, Retrieval) (Noba textbook module)",
+   "authors": "Kathleen B. McDermott and Henry L. Roediger III (Washington University in St. Louis)",
+   "year": "n.d.",
+   "institution": "Noba Project, Diener Education Fund",
+   "url": "https://nobaproject.com/modules/memory-encoding-storage-retrieval",
+   "license": "CC BY-NC-SA 4.0 (Noba modules)",
+   "citation": "McDermott, K. B., & Roediger, H. L. (n.d.). Memory (encoding, storage, retrieval). Noba textbook series: Psychology. DEF publishers. https://nobaproject.com/modules/memory-encoding-storage-retrieval",
+   "usedFor": [
+    "DRM word-list procedure",
+    "reconstructive retrieval (Bartlett 1932)",
+    "memory traces not recordings"
+   ],
+   "caveats": "Open educational textbook module (Noba, Diener Education Fund) written by a named university faculty member; secondary/introductory summary, not a primary study. Page's auto-generated citation shows the retrieval year (2026), so year given as n.d. Written by the originators of the DRM paradigm."
+  },
+  {
+   "id": "noba-laney-loftus-eyewitness",
+   "kind": "book",
+   "title": "Eyewitness Testimony and Memory Biases (Noba textbook module)",
+   "authors": "Cara Laney (Reed College) and Elizabeth F. Loftus (University of California, Irvine)",
+   "year": 2008,
+   "institution": "Noba Project, Diener Education Fund",
+   "url": "https://nobaproject.com/modules/eyewitness-testimony-and-memory-biases",
+   "license": "CC BY-NC-SA 4.0 (Noba modules)",
+   "citation": "Laney, C., & Loftus, E. F. (2008). Eyewitness testimony and memory biases. Noba textbook series: Psychology. DEF publishers. https://nobaproject.com/modules/eyewitness-testimony-and-memory-biases",
+   "usedFor": [
+    "misinformation effect definition",
+    "Loftus, Miller & Burns 1978 stop/yield sign study",
+    "hundreds of subsequent studies"
+   ],
+   "caveats": "Introductory textbook module co-written by the researcher who developed the paradigm."
+  },
+  {
+   "id": "cuny-grose-fifer-illusions-culture",
+   "kind": "book",
+   "title": "8.3 Industrialization and Susceptibility to Optical Illusions (Sensation and Perception, CUNY Pressbooks)",
+   "authors": "Jill Grose-Fifer, Ph.D.",
+   "year": "n.d.",
+   "institution": "City University of New York (CUNY Pressbooks)",
+   "url": "https://pressbooks.cuny.edu/sensationandperception/chapter/8-2-industrialization-and-susceptibility-to-optical-illusions",
+   "citation": "Grose-Fifer, J. (n.d.). 8.3 Industrialization and Susceptibility to Optical Illusions. In Sensation and Perception. CUNY Pressbooks. https://pressbooks.cuny.edu/sensationandperception/chapter/8-2-industrialization-and-susceptibility-to-optical-illusions",
+   "usedFor": [
+    "Müller-Lyer description",
+    "Segall et al. 1966 findings",
+    "carpentered-world hypothesis",
+    "Ebbinghaus illusion description"
+   ],
+   "caveats": "Open university textbook chapter; presents the carpentered-world hypothesis without the 2025 critique by Amir & Firestone."
+  },
+  {
+   "id": "cuny-sp-inattentional-change-blindness",
+   "kind": "book",
+   "title": "5.5 Inattentional Blindness (Sensation and Perception, CUNY Pressbooks)",
+   "authors": "CUNY Pressbooks open textbook (no individual author stated on the page)",
+   "year": "n.d.",
+   "institution": "City University of New York (CUNY Pressbooks)",
+   "url": "https://pressbooks.cuny.edu/sensationandperception/chapter/inattentional-blindness/",
+   "citation": "Sensation and Perception (n.d.). 5.5 Inattentional Blindness. CUNY Pressbooks. https://pressbooks.cuny.edu/sensationandperception/chapter/inattentional-blindness/",
+   "usedFor": [
+    "change blindness definition",
+    "door study ~50% missed",
+    "gorilla nearly 50% missed"
+   ],
+   "caveats": "Open textbook; the page misdates the Simons & Levin door study as 1988 (the study is 1998), so that year is not used."
+  },
+  {
+   "id": "nei-how-eyes-work-learn-page",
+   "kind": "report",
+   "title": "How the Eyes Work",
+   "authors": "National Eye Institute",
+   "year": 2022,
+   "institution": "National Eye Institute, NIH",
+   "url": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+   "citation": "National Eye Institute (2022, last updated 20 April). How the Eyes Work. National Institutes of Health. https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+   "usedFor": [
+    "photoreceptors turn light into electrical signals",
+    "optic nerve carries signals to the brain"
+   ],
+   "caveats": "Same NEI page as existing id nei-how-eyes-work but at a different URL path; plain-language public page."
+  },
+  {
+   "id": "frontiers-adibi-2021-sensory-adaptation-editorial",
+   "kind": "journal-article",
+   "title": "Editorial: Sensory Adaptation",
+   "authors": "Mehdi Adibi, Davide Zoccolan, Colin W. G. Clifford",
+   "year": 2021,
+   "institution": "Frontiers in Systems Neuroscience",
+   "url": "https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2021.809000/full",
+   "doi": "10.3389/fnsys.2021.809000",
+   "license": "CC BY",
+   "citation": "Adibi, M., Zoccolan, D., & Clifford, C. W. G. (2021). Editorial: Sensory Adaptation. Frontiers in Systems Neuroscience 15:809000. https://doi.org/10.3389/fnsys.2021.809000",
+   "usedFor": [
+    "adaptation universal across modalities",
+    "functions and mechanisms debated",
+    "adaptation and prediction error link"
+   ],
+   "caveats": "Editorial introducing a research topic, not a systematic review."
+  },
+  {
+   "id": "plos-brown-2018-mcgurk-individual-differences",
+   "kind": "journal-article",
+   "title": "What accounts for individual differences in susceptibility to the McGurk effect?",
+   "authors": "Violet A. Brown, Maryam Hedayati, Annie Zanger, Sasha Mayn, Lucia Ray, Naseem Dillman-Hasso, Julia F. Strand",
+   "year": 2018,
+   "institution": "PLOS ONE",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207160",
+   "doi": "10.1371/journal.pone.0207160",
+   "license": "CC BY",
+   "citation": "Brown, V. A., Hedayati, M., Zanger, A., Mayn, S., Ray, L., Dillman-Hasso, N., & Strand, J. F. (2018). What accounts for individual differences in susceptibility to the McGurk effect? PLOS ONE 13(11): e0207160. https://doi.org/10.1371/journal.pone.0207160",
+   "usedFor": [
+    "McGurk robust in pooled data but 0–100% individual variability",
+    "lipreading explains small part",
+    "group differences inconsistent"
+   ],
+   "caveats": "Correlational, pre-registered study of 156 online participants; cannot establish causes of susceptibility."
+  },
+  {
+   "id": "duke-amir-firestone-2025-muller-lyer",
+   "kind": "journal-article",
+   "title": "Is visual perception WEIRD? The Müller-Lyer illusion and the cultural byproduct hypothesis",
+   "authors": "Dorsa Amir, Chaz Firestone",
+   "year": 2025,
+   "institution": "Psychological Review (abstract on Scholars@Duke)",
+   "url": "https://scholars.duke.edu/publication/1675668",
+   "doi": "10.1037/rev0000549",
+   "citation": "Amir, D., & Firestone, C. (2025). Is visual perception WEIRD? The Müller-Lyer illusion and the cultural byproduct hypothesis. Psychological Review. https://doi.org/10.1037/rev0000549 (abstract read on Scholars@Duke)",
+   "usedFor": [
+    "critique of cultural byproduct / carpentered-world hypothesis",
+    "illusion in animals and congenitally blind",
+    "QRPs in historical data"
+   ],
+   "caveats": "Only the abstract was read (full text PDF blocked by robots). A theoretical review/argument, not new cross-cultural data; it is one side of an ongoing debate."
+  },
+  {
+   "id": "nature-rao-ballard-1999-predictive-coding",
+   "kind": "journal-article",
+   "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects",
+   "authors": "Rajesh P. N. Rao, Dana H. Ballard",
+   "year": 1999,
+   "institution": "Nature Neuroscience 2, 79–87",
+   "url": "https://www.nature.com/articles/nn0199_79",
+   "citation": "Rao, R. P. N., & Ballard, D. H. (1999). Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects. Nature Neuroscience 2, 79–87.",
+   "usedFor": [
+    "hierarchical predictive coding model: feedback carries predictions, feedforward carries errors"
+   ],
+   "caveats": "Computational model; abstract read on the publisher page. Model results do not by themselves show the brain works this way."
+  },
+  {
+   "id": "ndpr-rescorla-2017-surfing-uncertainty",
+   "kind": "report",
+   "title": "Review of Andy Clark, Surfing Uncertainty: Prediction, Action, and the Embodied Mind",
+   "authors": "Michael Rescorla (University of California, Los Angeles)",
+   "year": 2017,
+   "institution": "Notre Dame Philosophical Reviews (University of Notre Dame)",
+   "url": "https://ndpr.nd.edu/reviews/surfing-uncertainty-prediction-action-and-the-embodied-mind/",
+   "citation": "Rescorla, M. (2017). Review of Andy Clark, Surfing Uncertainty. Notre Dame Philosophical Reviews 2017.01.15. https://ndpr.nd.edu/reviews/surfing-uncertainty-prediction-action-and-the-embodied-mind/",
+   "usedFor": [
+    "perception as unconscious Bayesian inference (Helmholtz)",
+    "PP is one implementation scheme",
+    "evidence for PP weaker than for generic Bayesian models"
+   ],
+   "caveats": "A critical book review expressing one philosopher's assessment (2017); later evidence not covered."
+  },
+  {
+   "id": "loftus-hoffman-1989-misinformation",
+   "kind": "journal-article",
+   "title": "Misinformation and Memory: The Creation of New Memories",
+   "authors": "Elizabeth F. Loftus, Hunter G. Hoffman",
+   "year": 1989,
+   "institution": "Journal of Experimental Psychology: General 118(1):100–104 (author copy, University of Washington)",
+   "url": "https://staff.washington.edu/eloftus/Articles/hoff.htm",
+   "citation": "Loftus, E. F., & Hoffman, H. G. (1989). Misinformation and memory: The creation of new memories. Journal of Experimental Psychology: General 118(1), 100–104. https://staff.washington.edu/eloftus/Articles/hoff.htm",
+   "usedFor": [
+    "misleading post-event information leads to erroneous reports",
+    "competing process accounts"
+   ],
+   "caveats": "Theoretical article from 1989 hosted on the author's university page."
+  },
+  {
+   "id": "frontiers-coburn-2021-drm-review",
+   "kind": "journal-article",
+   "title": "The Trajectory of Targets and Critical Lures in the Deese/Roediger–McDermott Paradigm: A Systematic Review",
+   "authors": "Patricia I. Coburn, Karen K. Dogra, Ishita K. Rai, Daniel M. Bernstein",
+   "year": 2021,
+   "institution": "Frontiers in Psychology",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.718818/full",
+   "doi": "10.3389/fpsyg.2021.718818",
+   "license": "CC BY",
+   "citation": "Coburn, P. I., Dogra, K. K., Rai, I. K., & Bernstein, D. M. (2021). The Trajectory of Targets and Critical Lures in the Deese/Roediger–McDermott Paradigm: A Systematic Review. Frontiers in Psychology 12:718818. https://doi.org/10.3389/fpsyg.2021.718818",
+   "usedFor": [
+    "DRM origin (Deese 1959; Roediger & McDermott 1995)",
+    "DRM effect robust",
+    "two theories: associative activation and fuzzy trace",
+    "lure persistence inconsistent across studies"
+   ],
+   "caveats": "Systematic review of 40 articles; no meta-analysis."
+  },
+  {
+   "id": "forrt-flora-loftus-palmer-1974",
+   "kind": "database",
+   "title": "FLoRA Replication Atlas record: Loftus & Palmer (1974), Reconstruction of automobile destruction",
+   "authors": "FORRT (Framework for Open and Reproducible Research Training)",
+   "year": "n.d.",
+   "institution": "FORRT FLoRA Replication Atlas",
+   "url": "https://forrt.org/flora-replication-atlas/doi/10.1016/s0022-5371(74)80011-3/",
+   "citation": "FORRT (n.d.). FLoRA Replication Atlas: Loftus & Palmer (1974). https://forrt.org/flora-replication-atlas/doi/10.1016/s0022-5371(74)80011-3/",
+   "usedFor": [
+    "Loftus & Palmer 1974 bibliographic record",
+    "one recorded replication (Goldschmied et al. 2017, sport context) failed"
+   ],
+   "caveats": "Community-curated replication database; records only replications it has indexed, and the one listed is a conceptual replication in a different (sport) context, not a direct replication."
+  },
+  {
+   "id": "lse-wagoner-gillespie-2013-bartlett",
+   "kind": "journal-article",
+   "title": "Sociocultural mediators of remembering: an extension of Bartlett's method of repeated reproduction",
+   "authors": "Brady Wagoner, Alex Gillespie",
+   "year": 2013,
+   "institution": "British Journal of Social Psychology 53(4), 622–639 (LSE Research Online)",
+   "url": "https://eprints.lse.ac.uk/55298",
+   "doi": "10.1111/bjso.12059",
+   "citation": "Wagoner, B., & Gillespie, A. (2013). Sociocultural mediators of remembering: an extension of Bartlett's method of repeated reproduction. British Journal of Social Psychology 53(4), 622–639. https://doi.org/10.1111/bjso.12059",
+   "usedFor": [
+    "War of the Ghosts repeated reproduction extended to pairs",
+    "transformations comparable to earlier research"
+   ],
+   "caveats": "Small qualitative study (20 participants); abstract only."
+  },
+  {
+   "id": "causeweb-gilovich-1985-hot-hand",
+   "kind": "database",
+   "title": "The hot hand in basketball: On the misperception of random sequences (CAUSEweb literature index)",
+   "authors": "Gilovich, T., Vallone, R., & Tversky, A. (indexed by CAUSE)",
+   "year": 1985,
+   "institution": "CAUSE (Consortium for the Advancement of Undergraduate Statistics Education)",
+   "url": "https://www.causeweb.org/cause/node/5621",
+   "citation": "Gilovich, T., Vallone, R., & Tversky, A. (1985). The hot hand in basketball: On the misperception of random sequences. Cognitive Psychology 17(3), 295–314. Summary indexed at CAUSEweb: https://www.causeweb.org/cause/node/5621",
+   "usedFor": [
+    "GVT 1985 claim: belief in streak shooting departs from chance"
+   ],
+   "caveats": "Summary written by the CAUSE literature index, not the original abstract; the original analysis was later shown to contain a streak-selection bias (Miller & Sanjurjo 2018)."
+  },
+  {
+   "id": "econometrica-miller-sanjurjo-2018",
+   "kind": "journal-article",
+   "title": "Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers",
+   "authors": "Joshua B. Miller, Adam Sanjurjo",
+   "year": 2018,
+   "institution": "Econometrica 86(6), 2019–2047 (Econometric Society)",
+   "url": "https://www.econometricsociety.org/publications/econometrica/browse/2018/11/01/surprised-hot-hand-fallacy-truth-law-small-numbers",
+   "doi": "10.3982/ECTA14943",
+   "citation": "Miller, J. B., & Sanjurjo, A. (2018). Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers. Econometrica 86(6), 2019–2047. https://doi.org/10.3982/ECTA14943",
+   "usedFor": [
+    "streak selection bias",
+    "canonical hot hand study conclusions reversed after correction"
+   ],
+   "caveats": "Abstract only read. Shows a statistical bias in a measure; does not by itself show how large hot-hand effects are in general."
+  },
+  {
+   "id": "aea-miller-sanjurjo-2019-jep",
+   "kind": "journal-article",
+   "title": "A Bridge from Monty Hall to the Hot Hand: The Principle of Restricted Choice",
+   "authors": "Joshua B. Miller, Adam Sanjurjo",
+   "year": 2019,
+   "institution": "Journal of Economic Perspectives 33(3) (American Economic Association)",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/jep.33.3.144",
+   "doi": "10.1257/jep.33.3.144",
+   "citation": "Miller, J. B., & Sanjurjo, A. (2019). A Bridge from Monty Hall to the Hot Hand: The Principle of Restricted Choice. Journal of Economic Perspectives 33(3), 144–162. https://doi.org/10.1257/jep.33.3.144",
+   "usedFor": [
+    "researchers may neglect information in analysis, like Monty Hall subjects"
+   ],
+   "caveats": "Abstract only; explanatory essay by the same authors."
+  },
+  {
+   "id": "martinos-kveraga-2002-hicks-law",
+   "kind": "journal-article",
+   "title": "Saccades operate in violation of Hick's law",
+   "authors": "K. Kveraga, L. Boucher, H. C. Hughes",
+   "year": 2002,
+   "institution": "Experimental Brain Research 146(3), 307–314 (abstract on MGH/HST Martinos Center publications page)",
+   "url": "https://nmr.mgh.harvard.edu/publications/journal_articles/4835",
+   "doi": "10.1007/s00221-002-1168-8",
+   "citation": "Kveraga, K., Boucher, L., & Hughes, H. C. (2002). Saccades operate in violation of Hick's law. Experimental Brain Research 146(3), 307–314. https://doi.org/10.1007/s00221-002-1168-8",
+   "usedFor": [
+    "statement of Hick's law",
+    "keypresses and antisaccades follow it, prosaccades do not"
+   ],
+   "caveats": "Single experimental study; abstract only. Sample size not stated in the abstract."
+  },
+  {
+   "id": "cambridge-zhou-meng-2020-pareidolia",
+   "kind": "journal-article",
+   "title": "Do you see the “face”? Individual differences in face pareidolia",
+   "authors": "Liu-Fang Zhou, Ming Meng",
+   "year": 2020,
+   "institution": "Journal of Pacific Rim Psychology (Cambridge University Press)",
+   "url": "https://www.cambridge.org/core/product/A0E7CE5BC74E8CBB2FB922F69EC4F763/core-reader",
+   "doi": "10.1017/prp.2019.27",
+   "license": "CC BY",
+   "citation": "Zhou, L.-F., & Meng, M. (2020). Do you see the “face”? Individual differences in face pareidolia. Journal of Pacific Rim Psychology. https://doi.org/10.1017/prp.2019.27",
+   "usedFor": [
+    "pareidolia definition",
+    "pareidolia as a form of apophenia",
+    "huge individual differences",
+    "non-human primates"
+   ],
+   "caveats": "Narrative mini-review, not a meta-analysis."
+  },
+  {
+   "id": "wardle-2020-face-pareidolia-dynamics",
+   "kind": "journal-article",
+   "title": "Rapid and dynamic processing of face pareidolia in the human brain",
+   "authors": "Wardle, S. G., Taubert, J., Teichmann, L., Baker, C. I.",
+   "year": "2020",
+   "institution": "National Institute of Mental Health",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186/",
+   "citation": "Wardle, S. G., Taubert, J., Teichmann, L., Baker, C. I. (2020). Rapid and dynamic processing of face pareidolia in the human brain. Nature Communications 11, 4518. https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186/",
+   "usedFor": [
+    "time course of the brain's response to illusory faces"
+   ],
+   "caveats": "Single study; third-party stimulus images are excluded from its open licence.",
+   "ref": "psy2-wardle",
+   "doi": "10.1038/s41467-020-18325-8"
+  },
+  {
+   "id": "mitchell-johnson-2009-source-monitoring",
+   "kind": "journal-article",
+   "title": "Source monitoring 15 years later: What have we learned from fMRI about the neural mechanisms of source memory?",
+   "authors": "Mitchell, K. J., Johnson, M. K.",
+   "year": "2009",
+   "institution": "Yale University",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2859897/",
+   "citation": "Mitchell, K. J., Johnson, M. K. (2009). Source monitoring 15 years later: What have we learned from fMRI about the neural mechanisms of source memory? Psychological Bulletin 135(4), 638–677. https://pmc.ncbi.nlm.nih.gov/articles/PMC2859897/",
+   "usedFor": [
+    "the source-monitoring framework"
+   ],
+   "caveats": "Author manuscript in PubMed Central.",
+   "ref": "psy2-mitchell",
+   "doi": "10.1037/a0015849"
+  },
+  {
+   "id": "brewin-andrews-2017-false-childhood-memories",
+   "kind": "journal-article",
+   "title": "Creating Memories for False Autobiographical Events in Childhood: A Systematic Review",
+   "authors": "Brewin, C. R., Andrews, B.",
+   "year": "2017",
+   "institution": "University College London; Royal Holloway, University of London",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5248593/",
+   "citation": "Brewin, C. R., Andrews, B. (2017). Creating Memories for False Autobiographical Events in Childhood: A Systematic Review. Applied Cognitive Psychology 31(1), 2–23. https://pmc.ncbi.nlm.nih.gov/articles/PMC5248593/",
+   "usedFor": [
+    "how often suggested childhood events produce belief, recollective experience and full memories"
+   ],
+   "caveats": "A systematic review of laboratory paradigms; rates depend on the paradigm and on who codes the reports.",
+   "ref": "psy-brewin-andrews-2017",
+   "doi": "10.1002/acp.3220"
+  },
+  {
+   "id": "chesler-2016-piezo2-human-mechanosensation",
+   "kind": "journal-article",
+   "title": "The Role of PIEZO2 in Human Mechanosensation",
+   "authors": "Chesler, A. T., Szczot, M., Bharucha-Goebel, D., et al.",
+   "year": "2016",
+   "institution": "National Institutes of Health",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5911918/",
+   "citation": "Chesler, A. T., Szczot, M., Bharucha-Goebel, D., et al. (2016). The Role of PIEZO2 in Human Mechanosensation. New England Journal of Medicine 375(14), 1355–1364. https://pmc.ncbi.nlm.nih.gov/articles/PMC5911918/",
+   "usedFor": [
+    "touch and proprioception in two people with inactivating PIEZO2 variants"
+   ],
+   "caveats": "Author manuscript in PubMed Central. Two patients.",
+   "ref": "psy2-chesler",
+   "doi": "10.1056/NEJMoa1602812"
+  },
+  {
+   "id": "pelli-bex-2013-measuring-contrast-sensitivity",
+   "kind": "journal-article",
+   "title": "Measuring contrast sensitivity",
+   "authors": "Pelli, D. G., Bex, P.",
+   "year": "2013",
+   "institution": "New York University; Harvard Medical School",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3744596/",
+   "citation": "Pelli, D. G., Bex, P. (2013). Measuring contrast sensitivity. Vision Research 90, 10–14. https://pmc.ncbi.nlm.nih.gov/articles/PMC3744596/",
+   "usedFor": [
+    "contrast threshold and why forced-choice tasks reduce criterion effects"
+   ],
+   "caveats": "Author manuscript in PubMed Central; a methods review.",
+   "ref": "psy2-pelli",
+   "doi": "10.1016/j.visres.2013.04.015"
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "sensory-transduction",
+   "title": "Sensory transduction",
+   "aliases": [
+    "transduction"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "perception-senses",
+    "sensory-processing"
+   ],
+   "summary": {
+    "text": "Sense organs turn light, sound, touch and chemicals into electrical signals the brain can use; this conversion is called transduction.",
+    "cite": [
+     {
+      "src": "noba-privitera-sensation-perception",
+      "quote": "During sensation, our sense organs are engaging in transduction, the conversion of one form of energy into another."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Every sense starts with transduction: a physical energy such as light or a sound wave is changed into electrical signals.",
+     "cite": [
+      {
+       "src": "noba-privitera-sensation-perception",
+       "quote": "Physical energy such as light or a sound wave is converted into a form of energy the brain can understand: electrical stimulation."
+      }
+     ]
+    },
+    {
+     "text": "In the eye, light reaching the retina is turned into electrical signals by cells called photoreceptors.",
+     "cite": [
+      {
+       "src": "nei-how-eyes-work-learn-page",
+       "quote": "When light hits the retina (a light-sensitive layer of tissue at the back of the eye), special cells called photoreceptors turn the light into electrical signals."
+      }
+     ]
+    },
+    {
+     "text": "Those signals travel along the optic nerve, and the brain builds them into the images we see.",
+     "cite": [
+      {
+       "src": "nei-how-eyes-work-learn-page",
+       "quote": "These electrical signals travel from the retina through the optic nerve to the brain. Then the brain turns the signals into the images you see."
+      }
+     ]
+    },
+    {
+     "text": "In the ear, hair cells in the cochlea move with a travelling wave; tiny channels on their tips open and chemicals rush in, creating an electrical signal.",
+     "cite": [
+      {
+       "src": "nidcd-how-we-hear",
+       "quote": "Bending causes pore-like channels, which are at the tips of the stereocilia, to open up. When that happens, chemicals rush into the cells, creating an electrical signal."
+      }
+     ]
+    },
+    {
+     "text": "The auditory nerve then carries that signal to the brain, which turns it into a sound we recognise.",
+     "cite": [
+      {
+       "src": "nidcd-how-we-hear",
+       "quote": "The auditory nerve carries this electrical signal to the brain, which turns it into a sound that we recognize and understand."
+      }
+     ]
+    },
+    {
+     "text": "Touch works the same way: mechanoreceptors in the skin convert texture and pressure into a form the brain can use.",
+     "cite": [
+      {
+       "src": "noba-privitera-sensation-perception",
+       "quote": "Tactile stimuli—those that are associated with texture—are transduced by special receptors in the skin called mechanoreceptors."
+      }
+     ]
+    },
+    {
+     "text": "Smell and taste also rely on transduction, this time of chemical stimuli into electrical potentials.",
+     "cite": [
+      {
+       "src": "noba-privitera-sensation-perception",
+       "quote": "Both olfaction (smell) and gustation (taste) require the transduction of chemical stimuli into electrical potentials."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "That receptors convert physical stimuli into electrical signals carried by nerves is standard physiology described by NIH institutes.",
+     "caveat": "This is physiology, not a behavioural finding; the NIH pages are simplified public summaries.",
+     "cite": [
+      {
+       "src": "nidcd-how-we-hear",
+       "quote": "Hearing depends on a series of complex steps that change sound waves in the air into electrical signals."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Two people with inactivating variants in the PIEZO2 gene, which encodes a stretch-gated ion channel, had a selective loss of discriminative touch and profoundly decreased proprioception, yet still responded to some gentle touch on hairy skin.",
+     "caveat": "Two patients. The touch they kept shows PIEZO2 is not the only mechanism behind every bodily sensation.",
+     "ref": "psy2-touch",
+     "cite": [
+      {
+       "src": "chesler-2016-piezo2-human-mechanosensation",
+       "quote": "The stretch-gated ion channel PIEZO2 has been shown to be essential for aspects of mechanosensation in model organisms."
+      },
+      {
+       "src": "chesler-2016-piezo2-human-mechanosensation",
+       "quote": "Each patient carried compound-inactivating variants in PIEZO2, and each had a selective loss of discriminative touch perception but nevertheless responded to specific types of gentle mechanical stimulation on hairy skin. The patients had profoundly decreased proprioception"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "A contrast threshold is the contrast needed to see a target reliably. In yes–no detection, the threshold shifts with the observer's internal criterion; forced-choice tasks, which have a right answer, minimise that effect.",
+     "caveat": "A threshold belongs to a particular target, display and protocol; a website test cannot give a person's unaided threshold or a diagnosis.",
+     "ref": "psy2-contrast",
+     "cite": [
+      {
+       "src": "pelli-bex-2013-measuring-contrast-sensitivity",
+       "quote": "Threshold contrast is the contrast required to see the target reliably."
+      },
+      {
+       "src": "pelli-bex-2013-measuring-contrast-sensitivity",
+       "quote": "Many things, including instructions, can induce the observer to raise or lower his or her criterion, causing threshold to shift up or down."
+      },
+      {
+       "src": "pelli-bex-2013-measuring-contrast-sensitivity",
+       "quote": "Criterion effects are minimized by the use of an objective task: multiple-alternative forced-choice detection or identification."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "The eye sends a picture to the brain, like a camera sending a photo.",
+     "correction": "The retina sends electrical signals, and the brain turns those signals into the images we experience.",
+     "cite": [
+      {
+       "src": "nei-how-eyes-work-learn-page",
+       "quote": "These electrical signals travel from the retina through the optic nerve to the brain. Then the brain turns the signals into the images you see."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "action-potential",
+    "resting-membrane-potential"
+   ],
+   "related": [
+    "electromagnetic-spectrum",
+    "synaptic-transmission",
+    "sensory-adaptation",
+    "multisensory-integration"
+   ],
+   "terms": [
+    "transduction",
+    "receptor"
+   ],
+   "keywords": [
+    "transduction",
+    "photoreceptor",
+    "hair cell",
+    "mechanoreceptor",
+    "senses",
+    "receptor"
+   ]
+  },
+  {
+   "slug": "sensory-adaptation",
+   "title": "Sensory adaptation and afterimages",
+   "aliases": [
+    "neural adaptation",
+    "afterimage"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "perception-senses",
+    "sensory-processing"
+   ],
+   "summary": {
+    "text": "When a stimulus stays the same, our response to it fades; this is why we stop feeling our clothes and why afterimages appear.",
+    "cite": [
+     {
+      "src": "noba-privitera-sensation-perception",
+      "quote": "When a stimulus is constant and unchanging, we experience sensory adaptation. This occurs because if a stimulus does not change, our receptors quit responding to it."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "If a stimulus does not change, our receptors stop responding to it, so we stop noticing it.",
+     "cite": [
+      {
+       "src": "noba-privitera-sensation-perception",
+       "quote": "When a stimulus is constant and unchanging, we experience sensory adaptation. This occurs because if a stimulus does not change, our receptors quit responding to it."
+      }
+     ]
+    },
+    {
+     "text": "That is why we don't feel the weight of our clothes or hear the steady hum of a projector.",
+     "cite": [
+      {
+       "src": "noba-privitera-sensation-perception",
+       "quote": "This is why we don’t feel the weight of our clothing, hear the hum of a projector in a lecture hall, or see all the tiny scratches on the lenses of our glasses."
+      }
+     ]
+    },
+    {
+     "text": "Sensory neurons adjust how sensitive they are based on what they have recently been exposed to.",
+     "cite": [
+      {
+       "src": "frontiers-adibi-2021-sensory-adaptation-editorial",
+       "quote": "sensory neurons can adjust their sensitivity based on recent stimulus history, a process known as sensory adaptation neuronal adaptation"
+      }
+     ]
+    },
+    {
+     "text": "Adaptation happens in every sense and at several stages of processing in the brain.",
+     "cite": [
+      {
+       "src": "frontiers-adibi-2021-sensory-adaptation-editorial",
+       "quote": "Neuronal adaptation is a universal phenomenon across sensory modalities and occurs at multiple stages of processing"
+      }
+     ]
+    },
+    {
+     "text": "Dark adaptation is one example: night vision takes around 10 minutes to switch on in a dark room.",
+     "cite": [
+      {
+       "src": "noba-privitera-sensation-perception",
+       "quote": "You might notice that this night vision ability takes around 10 minutes to turn on, a process called dark adaptation."
+      }
+     ]
+    },
+    {
+     "text": "Staring at a coloured image and then looking at a white surface produces an afterimage, which opponent-process cells in the visual system help explain.",
+     "cite": [
+      {
+       "src": "noba-privitera-sensation-perception",
+       "quote": "These specialized cells take information from the cones and compute the difference between the two colors—a process that explains why we cannot see reddish-green or bluish-yellow, as well as why we see afterimages."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Adaptation usually pushes perception away from the adapting stimulus, producing negative or 'repulsive' aftereffects.",
+     "cite": [
+      {
+       "src": "frontiers-adibi-2021-sensory-adaptation-editorial",
+       "quote": "adaptation typically tends to bias perception away from the adaptor (in the form of negative or repulsive after-effects)"
+      }
+     ]
+    },
+    {
+     "text": "One proposal links adaptation to prediction: a weaker response to repeated stimuli may reflect a smaller prediction error, which helps unusual stimuli stand out.",
+     "cite": [
+      {
+       "src": "frontiers-adibi-2021-sensory-adaptation-editorial",
+       "quote": "reduced responsiveness of sensory neurons to repetitive stimuli over time may represent a reduction in prediction error (also a hallmark of predictive coding theory)"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "That sensory responses decline under constant stimulation is well established across senses.",
+     "caveat": "The 'why' is less settled than the 'that': researchers still debate the functions and mechanisms.",
+     "cite": [
+      {
+       "src": "frontiers-adibi-2021-sensory-adaptation-editorial",
+       "quote": "Despite the wealth of research on sensory adaptation in psychophysics and physiology, its possible functions and underlying neuronal mechanisms remain debated."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Whether adaptation is best understood as reduced prediction error is a proposal, not a settled finding.",
+     "caveat": "Suggested in one review summarised in an editorial; it relies on the predictive-coding framework, which is itself debated.",
+     "cite": [
+      {
+       "src": "frontiers-adibi-2021-sensory-adaptation-editorial",
+       "quote": "Adibi and Lampl suggest that reduced responsiveness of sensory neurons to repetitive stimuli over time may represent a reduction in prediction error"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "What sensory adaptation is for, and exactly how neurons produce it, is still debated.",
+     "cite": [
+      {
+       "src": "frontiers-adibi-2021-sensory-adaptation-editorial",
+       "quote": "its possible functions and underlying neuronal mechanisms remain debated"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "sensory-transduction"
+   ],
+   "related": [
+    "action-potential",
+    "predictive-processing",
+    "visual-illusions"
+   ],
+   "terms": [
+    "adaptation",
+    "afterimage"
+   ],
+   "keywords": [
+    "sensory adaptation",
+    "afterimage",
+    "aftereffect",
+    "dark adaptation",
+    "habituation of senses"
+   ]
+  },
+  {
+   "slug": "multisensory-integration",
+   "title": "Multisensory integration: the McGurk and ventriloquism effects",
+   "aliases": [
+    "multimodal perception",
+    "crossmodal perception"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "perception-senses",
+    "sensory-processing"
+   ],
+   "summary": {
+    "text": "The brain merges sight, sound and touch into one experience; mismatched cues create illusions like the McGurk and ventriloquism effects.",
+    "cite": [
+     {
+      "src": "noba-lachs-multimodal-perception",
+      "quote": "Most of the time, we perceive the world as a unified bundle of sensations from multiple sensory modalities."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "We usually experience the world as one unified scene, even though it reaches us through several separate senses.",
+     "cite": [
+      {
+       "src": "noba-lachs-multimodal-perception",
+       "quote": "Most of the time, we perceive the world as a unified bundle of sensations from multiple sensory modalities. In other words, our perception is multimodal."
+      }
+     ]
+    },
+    {
+     "text": "In the McGurk effect, a voice saying one syllable is dubbed onto a face saying another, and people often hear a third syllable that was in neither.",
+     "cite": [
+      {
+       "src": "plos-brown-2018-mcgurk-individual-differences",
+       "quote": "an auditory /bɑ/ paired with a visual /gɑ/ often leads to the perception of /dɑ/"
+      }
+     ]
+    },
+    {
+     "text": "In the ventriloquism effect, we hear the voice as coming from the puppet's moving mouth rather than from the ventriloquist.",
+     "cite": [
+      {
+       "src": "noba-lachs-multimodal-perception",
+       "quote": "When a ventriloquist appears to make a puppet speak, she fools the listener into thinking that the location of the origin of the speech sounds is at the puppet’s mouth."
+      }
+     ]
+    },
+    {
+     "text": "One explanation is that vision pinpoints location more precisely than hearing, so the visual location wins.",
+     "cite": [
+      {
+       "src": "noba-lachs-multimodal-perception",
+       "quote": "the very precise visual location of mouth movement apparently overrides the less well-specified location of the auditory information"
+      }
+     ]
+    },
+    {
+     "text": "In multisensory neurons, combined signals are boosted most when their sources are close together in space.",
+     "cite": [
+      {
+       "src": "noba-lachs-multimodal-perception",
+       "quote": "Multisensory enhancement is observed when the sources of stimulation are spatially related to one another."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "The McGurk effect is reliably found when results from many people are pooled.",
+     "caveat": "Pooled averages hide large person-to-person differences.",
+     "cite": [
+      {
+       "src": "plos-brown-2018-mcgurk-individual-differences",
+       "quote": "The McGurk effect is robust and easily replicated in pooled group data, but there is tremendous variability in the extent to which individual participants are susceptible to it."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Individuals differ enormously: in some studies, how often people report the fused syllable ranges from 0% to 100%.",
+     "caveat": "Rates are stable within a person over time, so this is not just noise; task format (closed vs open answer) also changes rates.",
+     "cite": [
+      {
+       "src": "plos-brown-2018-mcgurk-individual-differences",
+       "quote": "In some studies, the rate at which individuals report fusion responses ranges from 0% to 100%."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "A pre-registered study found that only a small part of this variability is linked to lipreading skill; the main causes remain unknown.",
+     "caveat": "Correlational and pre-registered, 156 online participants; correlation does not show cause.",
+     "cite": [
+      {
+       "src": "plos-brown-2018-mcgurk-individual-differences",
+       "quote": "These results provide support for the claim that a small amount of the variability in susceptibility to the McGurk effect is attributable to lipreading skill."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Because of this variability, group comparisons (for example clinical groups versus controls) have given inconsistent results, with larger studies finding smaller differences.",
+     "caveat": "Small samples are especially unreliable for between-group McGurk comparisons.",
+     "cite": [
+      {
+       "src": "plos-brown-2018-mcgurk-individual-differences",
+       "quote": "the authors note that the studies with the largest sample sizes have found the smallest group differences in these populations"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Everyone experiences the McGurk illusion.",
+     "correction": "The effect is strong on average, but some people almost always report the fused sound and others rarely or never do.",
+     "cite": [
+      {
+       "src": "plos-brown-2018-mcgurk-individual-differences",
+       "quote": "some participants consistently perceive fusions when presented with McGurk trials, whereas others rarely or never do, and instead report perceiving the auditory stimulus"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "The classic McGurk demonstration was reported by McGurk and MacDonald in 1976.",
+     "cite": [
+      {
+       "src": "noba-lachs-multimodal-perception",
+       "quote": "McGurk and MacDonald (1976) reported that 98 percent of their participants reported hearing the syllable “dada”"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Why people differ so much in McGurk susceptibility is still largely unknown.",
+     "cite": [
+      {
+       "src": "plos-brown-2018-mcgurk-individual-differences",
+       "quote": "the roots of the wide variability in McGurk susceptibility are largely unknown"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "sensory-transduction"
+   ],
+   "related": [
+    "predictive-processing",
+    "attention-and-inattentional-blindness"
+   ],
+   "terms": [
+    "mcgurk-effect"
+   ],
+   "keywords": [
+    "McGurk effect",
+    "ventriloquism effect",
+    "audiovisual speech",
+    "multisensory",
+    "crossmodal illusion"
+   ]
+  },
+  {
+   "slug": "attention-and-inattentional-blindness",
+   "title": "Selective attention, inattentional blindness and change blindness",
+   "aliases": [
+    "invisible gorilla",
+    "selective attention"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "perception-senses",
+    "attention"
+   ],
+   "summary": {
+    "text": "Attention lets us focus on some things, but we can then miss fully visible unexpected events, like a gorilla walking through a ball game.",
+    "cite": [
+     {
+      "src": "noba-simons-inattentional-blindness",
+      "quote": "The failure to notice unexpected objects or events when attention is focused elsewhere is now known as inattentional blindness."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Selective attention is our ability to pick some things in our surroundings to process while ignoring distractions.",
+     "cite": [
+      {
+       "src": "noba-friedrich-attention",
+       "quote": "Selective attention is the ability to select certain stimuli in the environment to process, while ignoring distracting information."
+      }
+     ]
+    },
+    {
+     "text": "Inattentional blindness is failing to notice something unexpected and fully visible because our attention is on something else.",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "The failure to notice unexpected objects or events when attention is focused elsewhere is now known as inattentional blindness."
+      }
+     ]
+    },
+    {
+     "text": "In Simons and Chabris's 1999 study, viewers counted basketball passes; a person in a gorilla suit walked through, thumped her chest and left, and half the viewers missed her.",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "Christopher Chabris and I revisited them in the late 1990s (Simons & Chabris, 1999)."
+      },
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "we had a woman in a gorilla suit walk into the scene, stop to face the camera, thump her chest, and then walk off the other side after nine seconds on screen"
+      },
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "Fully half the observers missed the gorilla when counting passes by the team in white."
+      }
+     ]
+    },
+    {
+     "text": "People are more likely to notice an unexpected object that resembles what they are attending to.",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "People are much more likely to notice unexpected objects that share features with the attended items in a display (Most et al., 2001)."
+      }
+     ]
+    },
+    {
+     "text": "Change blindness is a related failure: something in a scene or picture changes and we do not notice.",
+     "cite": [
+      {
+       "src": "cuny-sp-inattentional-change-blindness",
+       "quote": "Change blindness is when something changes in the environment (or a picture) and you fail to notice."
+      }
+     ]
+    },
+    {
+     "text": "In a real-world version, half of the people giving directions did not notice that the person they were talking to had been swapped for someone else.",
+     "cite": [
+      {
+       "src": "cuny-sp-inattentional-change-blindness",
+       "quote": "Fifty percent of participants failed to notice that the person to whom they were giving directions changed to a different person!"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Harder tasks make missing things more likely: keeping separate counts of two kinds of pass reduced noticing of the gorilla.",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "If you have to keep separate counts of bounce passes and aerial passes, you are less likely to notice the gorilla (Simons & Chabris, 1999)"
+      }
+     ]
+    },
+    {
+     "text": "The 1999 study built on Neisser's earlier videos of overlapping, see-through teams, which had been largely ignored for about 20 years.",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "Surprisingly, no studies were built on Neisser’s method for nearly 20 years."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Failing to notice unexpected objects under focused attention has been found repeatedly in labs and in more natural settings.",
+     "caveat": "Miss rates vary a lot with the task, the object and the setting (for example 30% for a red cross in one display task).",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "Approximately 30 percent of them failed to detect the bright red cross traversing the display, even though it was the only colored item and was visible for five seconds."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "In a simulated real-world test, many joggers ran past a staged fight without noticing it, especially at night.",
+     "caveat": "Single simulation study; percentages depend on conditions (65% at night, 44% in daylight).",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "At night, 65 percent missed the fight scene. Even during broad daylight, 44 percent of observers jogged right passed it without noticing"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Whether some people are consistently better at noticing unexpected events is unresolved; working-memory studies disagree.",
+     "caveat": "Studies point in opposite directions; written by a co-author of the gorilla study.",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "Do some people consistently notice the unexpected while others are obliviously unaware of their surroundings? Or, are we all subject to inattentional blindness due to structural limits on the nature of attention? The question remains controversial."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "If something important happens right in front of me, I will notice it.",
+     "correction": "Most people believe this, but experiments show that people often miss unexpected events when their attention is busy elsewhere.",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "Most people are confident they would notice the chest-thumping gorilla. In fact, nearly 90%believe they would spot the gorilla (Levin & Angelone, 2008)"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "It is still unclear whether individual differences such as working-memory capacity predict who notices unexpected events.",
+     "cite": [
+      {
+       "src": "noba-simons-inattentional-blindness",
+       "quote": "However, other studies find no such relationship: Those with greater working memory capacity are not any more likely to spot an unexpected object or event"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "multisensory-integration",
+    "reaction-time-and-hicks-law",
+    "visual-illusions"
+   ],
+   "terms": [
+    "inattentional-blindness",
+    "change-blindness"
+   ],
+   "keywords": [
+    "invisible gorilla",
+    "inattentional blindness",
+    "change blindness",
+    "selective attention",
+    "Simons Chabris"
+   ]
+  },
+  {
+   "slug": "visual-illusions",
+   "title": "Visual illusions: Müller-Lyer, Ebbinghaus and the culture debate",
+   "aliases": [
+    "optical illusions",
+    "geometric illusions"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "perception-senses",
+    "illusions"
+   ],
+   "summary": {
+    "text": "Lines of equal length or circles of equal size can look different because of their surroundings; whether culture changes this is disputed.",
+    "cite": [
+     {
+      "src": "duke-amir-firestone-2025-muller-lyer",
+      "quote": "the Müller-Lyer illusion, which depicts two lines of equal length but with arrowheads pointing either inward or outward, creating the illusion that one line is longer than the other"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "In the Müller-Lyer illusion, two lines of the same length look different because of the arrow-like fins at their ends.",
+     "cite": [
+      {
+       "src": "duke-amir-firestone-2025-muller-lyer",
+       "quote": "the Müller-Lyer illusion, which depicts two lines of equal length but with arrowheads pointing either inward or outward, creating the illusion that one line is longer than the other"
+      }
+     ]
+    },
+    {
+     "text": "In the Ebbinghaus illusion, a circle surrounded by small circles looks bigger than an identical circle surrounded by large ones.",
+     "cite": [
+      {
+       "src": "cuny-grose-fifer-illusions-culture",
+       "quote": "For many of us, the central circle surrounded by the little circles (on the left) appears larger than the central circle surrounded by the larger circles (on the right). In reality, they are both the same size."
+      }
+     ]
+    },
+    {
+     "text": "Such illusions show that what we see depends on context, not just on the image on the retina.",
+     "cite": [
+      {
+       "src": "cuny-grose-fifer-illusions-culture",
+       "quote": "In other words, we are influenced by the context in which the circle is situated."
+      }
+     ]
+    },
+    {
+     "text": "In the 1960s Segall and colleagues reported that people in Illinois saw a strong Müller-Lyer illusion while some groups in southern Africa showed none.",
+     "cite": [
+      {
+       "src": "cuny-grose-fifer-illusions-culture",
+       "quote": "Later, Segall et al. (1966) demonstrated that while US participants (including children, students, and adults in Illinois) showed strong susceptibility to the illusion, Kalahari Bushmen and South African miners showed no such effect."
+      }
+     ]
+    },
+    {
+     "text": "This led to the 'carpentered world' idea: people raised among right-angled buildings learn to see the illusion.",
+     "cite": [
+      {
+       "src": "cuny-grose-fifer-illusions-culture",
+       "quote": "These findings led to the “carpentered world hypothesis,” which suggested that people living in a world built by carpenters with multiple right angles are most susceptible to the illusion."
+      }
+     ]
+    },
+    {
+     "text": "A 2025 review argues this cultural explanation is almost certainly false.",
+     "cite": [
+      {
+       "src": "duke-amir-firestone-2025-muller-lyer",
+       "quote": "Amir, D., & Firestone, C. (2025). Is visual perception WEIRD?"
+      },
+      {
+       "src": "duke-amir-firestone-2025-muller-lyer",
+       "quote": "This cultural byproduct hypothesis bears on foundational issues in the science, philosophy, and sociology of psychology, and remains popular today. Yet, here we argue that it is almost certainly false."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "The Müller-Lyer and Ebbinghaus illusions themselves are robust demonstrations that context changes perceived size and length.",
+     "caveat": "Strength varies between people and with how the figure is drawn.",
+     "cite": [
+      {
+       "src": "cuny-grose-fifer-illusions-culture",
+       "quote": "In the illusion, the two black lines in Figure 8.5a appear to be different lengths, but they are actually the same."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "The claim that culture (a 'carpentered' environment) controls Müller-Lyer susceptibility is now strongly disputed.",
+     "caveat": "Amir & Firestone (2025) is a review re-examining old data, not a new large cross-cultural study; only its abstract was read.",
+     "cite": [
+      {
+       "src": "duke-amir-firestone-2025-muller-lyer",
+       "quote": "we show that the evidence for cultural variation and its correlation with key cultural variables is in fact highly inconsistent, beset by questionable research practices, and misreported by later discussions"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Evidence against a purely cultural origin includes the illusion appearing in non-human animals and in people born blind, through other senses.",
+     "caveat": "Summarised in a review abstract; the underlying studies vary in size and method.",
+     "cite": [
+      {
+       "src": "duke-amir-firestone-2025-muller-lyer",
+       "quote": "(a) the illusion is not limited to humans, appearing in nonhuman animals from diverse ecologies"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "A study comparing Japanese and UK students reported more context-dependent size judgements in Japanese students on the Ebbinghaus task.",
+     "caveat": "Single study of students; Amir & Firestone argue similar problems apply to Ebbinghaus cross-cultural claims.",
+     "cite": [
+      {
+       "src": "cuny-grose-fifer-illusions-culture",
+       "quote": "Doherty et al. (2008) found that size perception was more context-dependent in Japanese than UK students"
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "It is a proven fact that people from non-industrial cultures don't see the Müller-Lyer illusion.",
+     "correction": "That claim comes from 1960s studies whose evidence a 2025 review calls inconsistent and misreported; the question is disputed.",
+     "cite": [
+      {
+       "src": "duke-amir-firestone-2025-muller-lyer",
+       "quote": "Amir, D., & Firestone, C. (2025). Is visual perception WEIRD?"
+      },
+      {
+       "src": "cuny-grose-fifer-illusions-culture",
+       "quote": "Later, Segall et al. (1966) demonstrated that while US participants (including children, students, and adults in Illinois) showed strong susceptibility to the illusion, Kalahari Bushmen and South African miners showed no such effect."
+      },
+      {
+       "src": "duke-amir-firestone-2025-muller-lyer",
+       "quote": "Together, these considerations undermine the most popular and dramatic example of cultural influence on perception."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Cross-cultural illusion research goes back to Rivers, who reported before 1922 that Murray Islanders showed no evidence of the illusion.",
+     "cite": [
+      {
+       "src": "cuny-grose-fifer-illusions-culture",
+       "quote": "Early research by Rivers before 1922 found that Murray Islanders showed no evidence of the illusion."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Whether any reliable cultural differences exist for other illusions, such as the Ebbinghaus and Ponzo, is also under challenge.",
+     "cite": [
+      {
+       "src": "duke-amir-firestone-2025-muller-lyer",
+       "quote": "many of these considerations apply to other visual illusions as well, including similarly implicated visual phenomena such as the Ebbinghaus, Ponzo, Poggendorf, and horizontal-vertical illusions"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "sensory-transduction"
+   ],
+   "related": [
+    "predictive-processing",
+    "sensory-adaptation"
+   ],
+   "terms": [
+    "muller-lyer-illusion"
+   ],
+   "keywords": [
+    "Müller-Lyer",
+    "Ebbinghaus illusion",
+    "carpentered world",
+    "Segall",
+    "optical illusion",
+    "culture and perception"
+   ]
+  },
+  {
+   "slug": "predictive-processing",
+   "title": "Predictive processing: perception as inference",
+   "aliases": [
+    "predictive coding",
+    "Bayesian brain",
+    "perception as inference"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "perception-senses",
+    "sensory-processing"
+   ],
+   "summary": {
+    "text": "A family of theories says the brain constantly predicts its sensory input and updates on the errors; influential but still debated.",
+    "cite": [
+     {
+      "src": "ndpr-rescorla-2017-surfing-uncertainty",
+      "quote": "The basic idea is that the brain uses priors to make predictions about sensory input, comparing the predictions with actual sensory input to compute prediction error."
+     }
+    ]
+   },
+   "status": "theoretical",
+   "foundational": [
+    {
+     "text": "The idea that perception involves 'unconscious inference' goes back to Helmholtz in 1867.",
+     "cite": [
+      {
+       "src": "ndpr-rescorla-2017-surfing-uncertainty",
+       "quote": "Helmholtz (1867) proposed that the perceptual system estimates environmental conditions through an \"unconscious inference.\""
+      }
+     ]
+    },
+    {
+     "text": "Modern Bayesian models treat perception as combining prior expectations with the incoming senses to reach a best guess about the world.",
+     "cite": [
+      {
+       "src": "ndpr-rescorla-2017-surfing-uncertainty",
+       "quote": "Recently, perceptual psychologists have developed Helmholtz's suggestion by modeling perception as unconscious Bayesian inference."
+      }
+     ]
+    },
+    {
+     "text": "Predictive processing proposes that the brain predicts its sensory input, compares the prediction with what arrives, and adjusts to reduce the mismatch, called prediction error.",
+     "cite": [
+      {
+       "src": "ndpr-rescorla-2017-surfing-uncertainty",
+       "quote": "The basic idea is that the brain uses priors to make predictions about sensory input, comparing the predictions with actual sensory input to compute prediction error."
+      }
+     ]
+    },
+    {
+     "text": "In these models, higher levels send predictions down and lower levels send errors back up.",
+     "cite": [
+      {
+       "src": "ndpr-rescorla-2017-surfing-uncertainty",
+       "quote": "Higher levels pass predictions down to lower levels, and lower levels pass prediction errors back up to higher levels."
+      }
+     ]
+    },
+    {
+     "text": "A 1999 computer model by Rao and Ballard used this scheme for vision: feedback carried predictions and feedforward connections carried the leftover errors.",
+     "cite": [
+      {
+       "src": "nature-rao-ballard-1999-predictive-coding",
+       "quote": "feedback connections from a higher- to a lower-order visual cortical area carry predictions of lower-level neural activities, whereas the feedforward connections carry the residual errors"
+      },
+      {
+       "src": "nature-rao-ballard-1999-predictive-coding",
+       "quote": "Rao, R., Ballard, D. Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects."
+      },
+      {
+       "src": "nature-rao-ballard-1999-predictive-coding",
+       "quote": "volume 2, pages 79–87 (1999) Cite this article"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "theoretical",
+     "text": "Rao and Ballard's model network, trained on natural images, reproduced some response properties of real visual neurons.",
+     "caveat": "A computational model: matching some neural properties is consistent with, but does not prove, predictive coding in the brain.",
+     "cite": [
+      {
+       "src": "nature-rao-ballard-1999-predictive-coding",
+       "quote": "When exposed to natural images, a hierarchical network of model neurons implementing such a model developed simple-cell-like receptive fields."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "One philosopher of perception judges that evidence supports a general Bayesian view of perception much more than the specific predictive-processing version.",
+     "caveat": "A 2017 critical book review giving one expert view; later studies are not covered.",
+     "cite": [
+      {
+       "src": "ndpr-rescorla-2017-surfing-uncertainty",
+       "quote": "Thus, I believe that current evidence supports a generic Bayesian approach to perception. Evidence for the PP approach seems much weaker."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Any evidence that perception is Bayesian proves the predictive-processing theory.",
+     "correction": "Predictive processing is only one proposed way the brain might approximate Bayesian inference; other schemes exist.",
+     "cite": [
+      {
+       "src": "ndpr-rescorla-2017-surfing-uncertainty",
+       "quote": "The PP framework offers one way that the brain might approximately implement Bayesian inference. Other approximation schemes are possible and under active scientific investigation."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Rao and Ballard published their predictive-coding model of the visual cortex in Nature Neuroscience in 1999.",
+     "cite": [
+      {
+       "src": "nature-rao-ballard-1999-predictive-coding",
+       "quote": "Rao, R., Ballard, D. Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects."
+      },
+      {
+       "src": "nature-rao-ballard-1999-predictive-coding",
+       "quote": "volume 2, pages 79–87 (1999) Cite this article"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Whether predictive coding explains classic perceptual phenomena better than competing Bayesian models is still open.",
+     "cite": [
+      {
+       "src": "ndpr-rescorla-2017-surfing-uncertainty",
+       "quote": "To date, predictive coding has generated comparatively few successful models of the perceptual phenomena that constitute the core explananda for perceptual psychology, such as illusions and constancies."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "sensory-transduction"
+   ],
+   "related": [
+    "sensory-adaptation",
+    "visual-illusions",
+    "multisensory-integration",
+    "apophenia-and-the-clustering-illusion"
+   ],
+   "terms": [
+    "predictive-coding"
+   ],
+   "keywords": [
+    "predictive coding",
+    "predictive processing",
+    "Bayesian brain",
+    "prediction error",
+    "unconscious inference",
+    "Helmholtz"
+   ]
+  },
+  {
+   "slug": "reconstructive-memory-and-false-memory",
+   "title": "Reconstructive memory, the misinformation effect and false memory",
+   "aliases": [
+    "false memory",
+    "misinformation effect",
+    "DRM paradigm"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "cognition",
+    "memory"
+   ],
+   "summary": {
+    "text": "Memories are rebuilt each time we recall them, so later information and expectations can change them or even create false ones.",
+    "cite": [
+     {
+      "src": "noba-mcdermott-roediger-memory",
+      "quote": "Memory traces, or engrams, are NOT perfectly preserved recordings of past experiences."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Memory traces are not exact recordings; when we remember, we rebuild events using the traces plus what we now believe.",
+     "cite": [
+      {
+       "src": "noba-mcdermott-roediger-memory",
+       "quote": "Rather, when we remember past events, we reconstruct them with the aid of our memory traces—but also with our current belief of what happened."
+      }
+     ]
+    },
+    {
+     "text": "Bartlett argued in 1932 that we weave fragments of events together with assumptions to form a coherent story.",
+     "cite": [
+      {
+       "src": "noba-mcdermott-roediger-memory",
+       "quote": "We weave the concrete bits and pieces of events in with assumptions and preferences to form a coherent story (Bartlett, 1932)."
+      }
+     ]
+    },
+    {
+     "text": "In the misinformation effect, misleading information given after an event changes what people later report about it.",
+     "cite": [
+      {
+       "src": "loftus-hoffman-1989-misinformation",
+       "quote": "Misleading information presented after an event can lead people to erroneous reports of that misinformation."
+      }
+     ]
+    },
+    {
+     "text": "In one classic study, people who saw a stop sign but were asked about a 'yield sign' later tended to pick the yield-sign slide.",
+     "cite": [
+      {
+       "src": "noba-laney-loftus-eyewitness",
+       "quote": "Subjects who had been asked about the yield sign were likely to pick the slide showing the yield sign, even though they had originally seen the slide with the stop sign."
+      }
+     ]
+    },
+    {
+     "text": "The DRM word-list method creates false memories in the lab: after hearing related words, people often 'remember' a linked word that was never said.",
+     "cite": [
+      {
+       "src": "frontiers-coburn-2021-drm-review",
+       "quote": "At test, when asked to remember targets, participants often report false memories for critical lures."
+      }
+     ]
+    },
+    {
+     "text": "For example, after a list such as door, glass, pane and sill, many people falsely recognised the word window.",
+     "cite": [
+      {
+       "src": "noba-mcdermott-roediger-memory",
+       "quote": "However, when window was on the test, they falsely recognized it as having been on the list 84% of the time (Stadler, Roediger, & McDermott, 1999)."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Two main theories explain DRM false memories: spreading activation through word associations, and remembering the 'gist' of the list.",
+     "cite": [
+      {
+       "src": "frontiers-coburn-2021-drm-review",
+       "quote": "Two dominant theoretical explanations for false memory of critical lures in the DRM are the Associative-Activation Theory (Howe et al."
+      }
+     ]
+    },
+    {
+     "text": "Repeatedly retelling a memory strengthens it, including any errors it contains.",
+     "cite": [
+      {
+       "src": "noba-mcdermott-roediger-memory",
+       "quote": "Just as retrieval practice (repetition) enhances accurate memories, so will it strengthen errors or false memories (McDermott, 2006)."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "The misinformation effect has been found in hundreds of studies.",
+     "caveat": "Size of the effect varies with wording, timing and social context; most participants are young adults.",
+     "cite": [
+      {
+       "src": "noba-laney-loftus-eyewitness",
+       "quote": "Hundreds of subsequent studies have demonstrated that memory can be contaminated by erroneous information that people are exposed to after they witness an event"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "The DRM false-memory effect is robust and widely replicated.",
+     "caveat": "A 2021 systematic review (40 articles) found that how long lure memories persist over delays is inconsistent across studies.",
+     "cite": [
+      {
+       "src": "frontiers-coburn-2021-drm-review",
+       "quote": "The DRM effect is robust. It is likely because of this that many studies examining interactions do not report the effects on the foils relative to the critical lures."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "Loftus and Palmer's 1974 car-crash wording study is famous, but a replication database records one conceptual replication, in a sport setting, as failed.",
+     "caveat": "That replication changed context (sport collisions), so it is not a direct test; large direct replications are still lacking in the sources read.",
+     "cite": [
+      {
+       "src": "forrt-flora-loftus-palmer-1974",
+       "quote": "The first was a conceptual sport replication of Loftus and Palmer's (1974) seminal study in which participants observed a collision event and were then questioned about the physical contact using subtle word modifications. Our results did not support any framing effects."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "A study extending Bartlett's 'War of the Ghosts' method found transformations of the story similar to earlier research.",
+     "caveat": "Small qualitative study of 20 participants working in pairs.",
+     "cite": [
+      {
+       "src": "lse-wagoner-gillespie-2013-bartlett",
+       "quote": "Twenty participants worked in pairs to remember the War of the Ghosts story 15 min and 1 week after presentation. The observed transformations were comparable to previous research with individuals."
+      }
+     ]
+    },
+    {
+     "status": "theoretical",
+     "text": "In the source-monitoring framework, mental experiences are attributed to sources such as perception, memory, dreaming or imagination, and mistaken and accurate source memories arise from the same mechanisms.",
+     "caveat": "A framework reviewed alongside brain-imaging studies. Neither brain signals nor confidence can prove that a particular memory is true.",
+     "ref": "psy2-source-memory",
+     "cite": [
+      {
+       "src": "mitchell-johnson-2009-source-monitoring",
+       "quote": "According to the SMF, mental experiences are attributed to source categories such as perception, memory, dreaming, imagination, belief, etc."
+      },
+      {
+       "src": "mitchell-johnson-2009-source-monitoring",
+       "quote": "and accurate source memory arise via the same component cognitive mechanisms"
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "A systematic review of studies that suggested false childhood events to adults found that memory implantation produced some recollective experience in 47% of participants on average, but only 15% had experiences likely to be rated as full memories; imagination and false-feedback methods raised belief only a little.",
+     "caveat": "Rates depend on the paradigm and on coding thresholds, and other reviews count differently. Believing an event happened and recollecting it are separate outcomes; lab results cannot settle whether one person's memory is true.",
+     "ref": "psy-suggestion-memory",
+     "cite": [
+      {
+       "src": "brewin-andrews-2017-false-childhood-memories",
+       "quote": "In memory implantation studies, some recollective experience for the suggested events is induced on average in 47% of participants, but only in 15% are these experiences likely to be rated as full memories."
+      },
+      {
+       "src": "brewin-andrews-2017-false-childhood-memories",
+       "quote": "Imagination inflation and false feedback studies increase the belief that a suggested event occurred by a small amount such that events are still thought unlikely to have happened."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "A vivid, detailed memory must be accurate.",
+     "correction": "Being able to recall precise details does not show a memory is true; laboratory studies confirm this.",
+     "cite": [
+      {
+       "src": "noba-mcdermott-roediger-memory",
+       "quote": "The fact that one can remember precise details (the location, the scratches) does not necessarily indicate that the memory is true"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "The DRM paradigm is named after Deese (1959) and Roediger and McDermott (1995).",
+     "cite": [
+      {
+       "src": "frontiers-coburn-2021-drm-review",
+       "quote": "One technique that has been used extensively to examine factors associated with false memory is the Deese/Roediger–McDermott (DRM) paradigm (Deese, 1959; Roediger and McDermott, 1995)."
+      }
+     ]
+    },
+    {
+     "text": "Loftus and Palmer's study 'Reconstruction of automobile destruction' was published in 1974.",
+     "cite": [
+      {
+       "src": "forrt-flora-loftus-palmer-1974",
+       "quote": "Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "synaptic-transmission",
+    "attention-and-inattentional-blindness"
+   ],
+   "terms": [
+    "misinformation-effect",
+    "false-memory"
+   ],
+   "keywords": [
+    "false memory",
+    "misinformation effect",
+    "Loftus",
+    "DRM",
+    "Bartlett",
+    "eyewitness",
+    "reconstructive memory"
+   ]
+  },
+  {
+   "slug": "reaction-time-and-hicks-law",
+   "title": "Reaction time and Hick's law",
+   "aliases": [
+    "Hick-Hyman law",
+    "choice reaction time"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "perception-senses",
+    "attention"
+   ],
+   "summary": {
+    "text": "Hick's law: the more equally likely choices you must pick between, the slower you respond, growing with the logarithm of the number of choices.",
+    "cite": [
+     {
+      "src": "martinos-kveraga-2002-hicks-law",
+      "quote": "Hick's law states that response times (RTs) increase in proportion to the logarithm of the number of potential stimulus-response (S-R) alternatives."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Hick's law says response time rises with the logarithm of the number of possible stimulus-response choices, so each doubling of choices adds a similar delay.",
+     "cite": [
+      {
+       "src": "martinos-kveraga-2002-hicks-law",
+       "quote": "Hick's law states that response times (RTs) increase in proportion to the logarithm of the number of potential stimulus-response (S-R) alternatives."
+      }
+     ]
+    },
+    {
+     "text": "One explanation is that choosing which response to make takes time, and that time grows with the number of options.",
+     "cite": [
+      {
+       "src": "martinos-kveraga-2002-hicks-law",
+       "quote": "We hypothesized that time-consuming processes associated with response selection contribute significantly to this effect."
+      }
+     ]
+    },
+    {
+     "text": "Key-press responses and eye movements made away from a target both followed Hick's law in a 2002 study.",
+     "cite": [
+      {
+       "src": "martinos-kveraga-2002-hicks-law",
+       "quote": "Both antisaccades and key-press responses conformed to Hick's law but saccade latencies were completely unaffected by S-R uncertainty."
+      },
+      {
+       "src": "martinos-kveraga-2002-hicks-law",
+       "quote": "Exp Brain Res. 2002 Oct;146(3):307-14 doi: 10.1007/s00221-002-1168-8."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "supported-unresolved",
+     "text": "The law does not hold for every kind of response: quick eye movements toward a visual target were not slowed by more choices.",
+     "caveat": "Single study, abstract only; sample size not given in the abstract.",
+     "cite": [
+      {
+       "src": "martinos-kveraga-2002-hicks-law",
+       "quote": "saccade latencies were completely unaffected by S-R uncertainty"
+      }
+     ]
+    }
+   ],
+   "equations": [
+    {
+     "expr": "RT = a + b · log₂(n)",
+     "name": "Hick's law (equally likely alternatives)",
+     "variables": [
+      {
+       "symbol": "RT",
+       "meaning": "mean choice reaction time",
+       "unit": "ms"
+      },
+      {
+       "symbol": "n",
+       "meaning": "number of possible stimulus-response alternatives",
+       "unit": ""
+      },
+      {
+       "symbol": "a, b",
+       "meaning": "constants fitted to the data",
+       "unit": "ms"
+      }
+     ],
+     "validity": "Choice reaction tasks with equally likely alternatives; fails for some responses such as visually guided saccades. The source states only proportionality to the logarithm; the constants a and b are the standard fitting form.",
+     "cite": [
+      {
+       "src": "martinos-kveraga-2002-hicks-law",
+       "quote": "Hick's law states that response times (RTs) increase in proportion to the logarithm of the number of potential stimulus-response (S-R) alternatives."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "attention-and-inattentional-blindness",
+    "action-potential"
+   ],
+   "terms": [
+    "hicks-law"
+   ],
+   "keywords": [
+    "Hick's law",
+    "Hick-Hyman law",
+    "reaction time",
+    "choice reaction time",
+    "saccade"
+   ]
+  },
+  {
+   "slug": "apophenia-and-the-clustering-illusion",
+   "title": "Apophenia, pareidolia and the hot-hand debate",
+   "aliases": [
+    "clustering illusion",
+    "pareidolia",
+    "hot hand fallacy"
+   ],
+   "discipline": "psychology",
+   "taxonomy": [
+    "psychology",
+    "cognition",
+    "reasoning-biases"
+   ],
+   "summary": {
+    "text": "People tend to find meaningful patterns in random data; the 'hot hand' shows how hard it is to tell real streaks from chance.",
+    "cite": [
+     {
+      "src": "cambridge-zhou-meng-2020-pareidolia",
+      "quote": "As a common form of apohenia, the human tendency to perceive meaningful patterns from random data, face pareidolia reveals a particular preference for faces when observing ambiguous stimuli in the real world."
+     }
+    ]
+   },
+   "status": "supported-unresolved",
+   "foundational": [
+    {
+     "text": "Apophenia is the human tendency to see meaningful patterns in random data.",
+     "cite": [
+      {
+       "src": "cambridge-zhou-meng-2020-pareidolia",
+       "quote": "As a common form of apohenia, the human tendency to perceive meaningful patterns from random data, face pareidolia reveals a particular preference for faces when observing ambiguous stimuli in the real world."
+      }
+     ]
+    },
+    {
+     "text": "Face pareidolia, seeing faces in clouds, mountains or everyday objects, is a common example.",
+     "cite": [
+      {
+       "src": "cambridge-zhou-meng-2020-pareidolia",
+       "quote": "If you have, you experienced face pareidolia, a psychological phenomenon of seeing faces in non-face objects or patterns."
+      }
+     ]
+    },
+    {
+     "text": "People differ a lot in how often they see such faces.",
+     "cite": [
+      {
+       "src": "cambridge-zhou-meng-2020-pareidolia",
+       "quote": "Previous studies have revealed an interesting fact that there are huge individual differences in face pareidolia experience among the population."
+      }
+     ]
+    },
+    {
+     "text": "Our intuitions about randomness depart from the laws of chance, which a classic study illustrated with basketball 'streak shooting'.",
+     "cite": [
+      {
+       "src": "causeweb-gilovich-1985-hot-hand",
+       "quote": "People's intuitive conceptions of randomness have been found to depart systematically from the laws of chance. This is illustrated in the game of basketball."
+      }
+     ]
+    },
+    {
+     "text": "That study concluded that players and fans wrongly believe a player is more likely to score after a run of hits: the 'hot hand fallacy'.",
+     "cite": [
+      {
+       "src": "causeweb-gilovich-1985-hot-hand",
+       "quote": "Players and fans have been found to believe in \"streak shooting,\" a phenomenon involving the belief that players have a better chance to get a basket after a few successful attempts despite the statistical odds against such an occurrence."
+      }
+     ]
+    },
+    {
+     "text": "In 2018, Miller and Sanjurjo showed that a common way of measuring streaks is biased, substantially so for sequence lengths often used in research.",
+     "cite": [
+      {
+       "src": "econometrica-miller-sanjurjo-2018",
+       "quote": "Miller, Joshua B., and Adam Sanjurjo. “Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers.” Econometrica, vol. 86, .no 6, Econometric Society, 2018"
+      },
+      {
+       "src": "econometrica-miller-sanjurjo-2018",
+       "quote": "remains substantial for a range of sequence lengths often used in empirical work"
+      },
+      {
+       "src": "econometrica-miller-sanjurjo-2018",
+       "quote": "We prove that a subtle but substantial bias exists in a common measure of the conditional dependence of present outcomes on streaks of past outcomes in sequential data."
+      }
+     ]
+    },
+    {
+     "text": "After correcting for that bias, they found the original study's conclusion was reversed.",
+     "cite": [
+      {
+       "src": "econometrica-miller-sanjurjo-2018",
+       "quote": "Upon correcting for the bias, we find that the longstanding conclusions of the canonical study are reversed."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Face pareidolia is a robust, common experience, and monkeys also appear to see faces in objects.",
+     "caveat": "The review is narrative; evidence of individual differences comes from many small studies.",
+     "cite": [
+      {
+       "src": "cambridge-zhou-meng-2020-pareidolia",
+       "quote": "Recently, studies have shown that face pareidolia is not restricted to human cognition."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "The original hot-hand study, long a textbook example of seeing patterns in randomness, is now contested because its streak measure was biased.",
+     "caveat": "Miller & Sanjurjo correct a statistical measure; this re-analysis does not show how big hot-hand effects are in every sport or setting. Only abstracts were read.",
+     "cite": [
+      {
+       "src": "econometrica-miller-sanjurjo-2018",
+       "quote": "We observe that the canonical study in the influential hot hand fallacy literature, along with replications, are vulnerable to the bias."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "The bias also affects replications of the original study, not just the first paper.",
+     "caveat": "Abstract-level claim; the size of the bias depends on sequence and streak length.",
+     "cite": [
+      {
+       "src": "econometrica-miller-sanjurjo-2018",
+       "quote": "The magnitude of this streak selection bias generally decreases as the sequence gets longer, but increases in streak length, and remains substantial for a range of sequence lengths often used in empirical work."
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "In one brain-imaging study, illusory faces seen in objects were at first represented more like real faces than matched objects were, but within about 250 ms they were represented like ordinary objects.",
+     "caveat": "One stimulus set and design. It does not show that seeing faces in objects causes any particular belief.",
+     "ref": "psy2-pareidolia",
+     "cite": [
+      {
+       "src": "wardle-2020-face-pareidolia-dynamics",
+       "quote": "Illusory faces are initially represented more similarly to real faces than matched objects are, but within ~250 ms, the representation transforms, and they become equivalent to ordinary objects."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "Science has proved the hot hand is purely an illusion.",
+     "correction": "That was the original study's conclusion, but a later re-analysis found a statistical bias in the method and reversed that conclusion.",
+     "cite": [
+      {
+       "src": "econometrica-miller-sanjurjo-2018",
+       "quote": "Upon correcting for the bias, we find that the longstanding conclusions of the canonical study are reversed."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "The classic hot-hand study by Gilovich, Vallone and Tversky was published in 1985.",
+     "cite": [
+      {
+       "src": "causeweb-gilovich-1985-hot-hand",
+       "quote": "The hot hand in basketball: On the misperception of random sequences"
+      },
+      {
+       "src": "causeweb-gilovich-1985-hot-hand",
+       "quote": "Gilovich, T., Vallone, R., & Tversky, A. Type: Journal Article Category: Theory Volume: 17(3) Pages: 295-314 Year: 1985"
+      }
+     ]
+    },
+    {
+     "text": "The authors later compared the error researchers made to the Monty Hall puzzle, where people fail to use available information correctly.",
+     "cite": [
+      {
+       "src": "aea-miller-sanjurjo-2019-jep",
+       "quote": "We illustrate how, just as the experimental subject fails to use available information to update correctly when choosing a door in the Monty Hall problem, researchers may neglect analogous information when designing experiments, analyzing data, and interpreting results."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "predictive-processing",
+    "visual-illusions"
+   ],
+   "terms": [
+    "apophenia",
+    "pareidolia",
+    "clustering-illusion"
+   ],
+   "keywords": [
+    "apophenia",
+    "pareidolia",
+    "hot hand",
+    "clustering illusion",
+    "randomness",
+    "streaks",
+    "Miller Sanjurjo"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "slug": "transduction",
+   "term": "transduction",
+   "discipline": "psychology",
+   "concept": "sensory-transduction",
+   "definition": "The conversion of one form of energy, such as light or sound, into electrical signals the nervous system can use.",
+   "cite": [
+    {
+     "src": "noba-privitera-sensation-perception",
+     "quote": "During sensation, our sense organs are engaging in transduction, the conversion of one form of energy into another."
+    }
+   ]
+  },
+  {
+   "slug": "receptor",
+   "term": "sensory receptor",
+   "discipline": "psychology",
+   "concept": "sensory-transduction",
+   "definition": "A specialised cell, such as a photoreceptor in the retina, that turns a physical stimulus into electrical signals.",
+   "cite": [
+    {
+     "src": "nei-how-eyes-work-learn-page",
+     "quote": "special cells called photoreceptors turn the light into electrical signals"
+    }
+   ]
+  },
+  {
+   "slug": "adaptation",
+   "term": "sensory adaptation",
+   "discipline": "psychology",
+   "concept": "sensory-adaptation",
+   "definition": "The fading of a sensory response when a stimulus stays constant and unchanging.",
+   "cite": [
+    {
+     "src": "noba-privitera-sensation-perception",
+     "quote": "When a stimulus is constant and unchanging, we experience sensory adaptation. This occurs because if a stimulus does not change, our receptors quit responding to it."
+    }
+   ]
+  },
+  {
+   "slug": "afterimage",
+   "term": "afterimage",
+   "discipline": "psychology",
+   "concept": "sensory-adaptation",
+   "definition": "An image that remains, often in opposite colours, after staring at a stimulus and then looking at a blank surface; explained by opponent-process cells.",
+   "cite": [
+    {
+     "src": "noba-privitera-sensation-perception",
+     "quote": "These specialized cells take information from the cones and compute the difference between the two colors—a process that explains why we cannot see reddish-green or bluish-yellow, as well as why we see afterimages."
+    }
+   ]
+  },
+  {
+   "slug": "mcgurk-effect",
+   "term": "McGurk effect",
+   "discipline": "psychology",
+   "concept": "multisensory-integration",
+   "definition": "An audiovisual speech illusion in which a mismatched voice and face produce a heard syllable that was in neither, such as /dɑ/ from audio /bɑ/ and video /gɑ/.",
+   "cite": [
+    {
+     "src": "plos-brown-2018-mcgurk-individual-differences",
+     "quote": "The McGurk effect is a classic audiovisual speech illusion in which discrepant auditory and visual syllables can lead to a fused percept"
+    }
+   ]
+  },
+  {
+   "slug": "inattentional-blindness",
+   "term": "inattentional blindness",
+   "discipline": "psychology",
+   "concept": "attention-and-inattentional-blindness",
+   "definition": "Failing to notice a fully visible but unexpected object or event because attention is on something else.",
+   "cite": [
+    {
+     "src": "noba-simons-inattentional-blindness",
+     "quote": "The failure to notice a fully visible, but unexpected, object or event when attention is devoted to something else."
+    }
+   ]
+  },
+  {
+   "slug": "change-blindness",
+   "term": "change blindness",
+   "discipline": "psychology",
+   "concept": "attention-and-inattentional-blindness",
+   "definition": "Failing to notice that something in a scene or picture has changed.",
+   "cite": [
+    {
+     "src": "cuny-sp-inattentional-change-blindness",
+     "quote": "Change blindness is when something changes in the environment (or a picture) and you fail to notice."
+    }
+   ]
+  },
+  {
+   "slug": "muller-lyer-illusion",
+   "term": "Müller-Lyer illusion",
+   "discipline": "psychology",
+   "concept": "visual-illusions",
+   "definition": "Two equal lines look different in length because of inward- or outward-pointing arrowheads at their ends.",
+   "cite": [
+    {
+     "src": "duke-amir-firestone-2025-muller-lyer",
+     "quote": "the Müller-Lyer illusion, which depicts two lines of equal length but with arrowheads pointing either inward or outward, creating the illusion that one line is longer than the other"
+    }
+   ]
+  },
+  {
+   "slug": "predictive-coding",
+   "term": "predictive coding",
+   "discipline": "psychology",
+   "concept": "predictive-processing",
+   "definition": "A theory in which the brain predicts its sensory input and passes forward only the errors between prediction and input.",
+   "cite": [
+    {
+     "src": "nature-rao-ballard-1999-predictive-coding",
+     "quote": "feedback connections from a higher- to a lower-order visual cortical area carry predictions of lower-level neural activities, whereas the feedforward connections carry the residual errors"
+    }
+   ]
+  },
+  {
+   "slug": "misinformation-effect",
+   "term": "misinformation effect",
+   "discipline": "psychology",
+   "concept": "reconstructive-memory-and-false-memory",
+   "definition": "Memory distortion caused by misleading information encountered after an event.",
+   "cite": [
+    {
+     "src": "noba-laney-loftus-eyewitness",
+     "quote": "This phenomenon is called the misinformation effect, because the misinformation that subjects were exposed to after the event (here in the form of a misleading question) apparently contaminates subjects’ memories of what they witnessed."
+    }
+   ]
+  },
+  {
+   "slug": "false-memory",
+   "term": "false memory",
+   "discipline": "psychology",
+   "concept": "reconstructive-memory-and-false-memory",
+   "definition": "Remembering something that did not happen, for example a word that was never on a studied list.",
+   "cite": [
+    {
+     "src": "noba-mcdermott-roediger-memory",
+     "quote": "This is one reason people can sometimes remember events that did not actually happen—because during the process of recoding, details got added."
+    }
+   ]
+  },
+  {
+   "slug": "hicks-law",
+   "term": "Hick's law",
+   "discipline": "psychology",
+   "concept": "reaction-time-and-hicks-law",
+   "definition": "Choice reaction time increases in proportion to the logarithm of the number of possible stimulus-response alternatives.",
+   "cite": [
+    {
+     "src": "martinos-kveraga-2002-hicks-law",
+     "quote": "Hick's law states that response times (RTs) increase in proportion to the logarithm of the number of potential stimulus-response (S-R) alternatives."
+    }
+   ]
+  },
+  {
+   "slug": "apophenia",
+   "term": "apophenia",
+   "discipline": "psychology",
+   "concept": "apophenia-and-the-clustering-illusion",
+   "definition": "The human tendency to perceive meaningful patterns in random data.",
+   "cite": [
+    {
+     "src": "cambridge-zhou-meng-2020-pareidolia",
+     "quote": "As a common form of apohenia, the human tendency to perceive meaningful patterns from random data"
+    }
+   ]
+  },
+  {
+   "slug": "pareidolia",
+   "term": "pareidolia",
+   "discipline": "psychology",
+   "concept": "apophenia-and-the-clustering-illusion",
+   "definition": "Seeing faces or other meaningful forms in non-face objects or random patterns, such as clouds.",
+   "cite": [
+    {
+     "src": "cambridge-zhou-meng-2020-pareidolia",
+     "quote": "If you have, you experienced face pareidolia, a psychological phenomenon of seeing faces in non-face objects or patterns."
+    }
+   ]
+  },
+  {
+   "slug": "clustering-illusion",
+   "term": "clustering illusion (hot hand)",
+   "discipline": "psychology",
+   "concept": "apophenia-and-the-clustering-illusion",
+   "definition": "Reading streaks in chance sequences as meaningful; its best-known example, the basketball hot-hand fallacy, has been re-analysed and contested.",
+   "cite": [
+    {
+     "src": "causeweb-gilovich-1985-hot-hand",
+     "quote": "People's intuitive conceptions of randomness have been found to depart systematically from the laws of chance."
+    }
+   ]
+  }
+ ],
+ "records": [],
+ "gaps": [
+  "Hick 1952 / Hyman 1953 originals: Taylor & Francis, SAGE (QJEP) and APA PsycNet pages are blocked by robots or 403, and PubMed returned a challenge page; dates and Hyman's information-theory extension not sourced. Concept uses Kveraga et al. 2002 abstract only.",
+  "PubMed Central (pmc.ncbi.nlm.nih.gov) returned a reCAPTCHA page and www.ncbi.nlm.nih.gov/pmc is disallowed by robots; all PMC reviews (McGurk variability, twin study, ventriloquism causal inference, predictive-processing neurophysiology review PMC7187369) unread. Used publisher pages (PLOS, Frontiers, Cambridge) where available.",
+  "Simons & Chabris 1999 original (Perception) not read directly; figures come from Simons's own Noba module.",
+  "Loftus & Palmer 1974 results (speed estimates by verb, broken glass) not sourced: ScienceDirect disallowed by robots; only the bibliographic record and replication status (FORRT) were read. Planned multi-lab replication reported only on blogs (not allowed).",
+  "Bartlett 1932 'Remembering' and Bergman & Roediger replication: book not open; wustl profile blocked by robots; HAL (Mercier & Kalampalikis French replication) host unreachable.",
+  "Original GVT 1985 abstract (ScienceDirect) blocked; CAUSEweb literature-index summary used instead. Gilovich's response to Miller & Sanjurjo not sourced (only a Morningstar column, not allowed).",
+  "Amir & Firestone 2025 full text (perception.jhu.edu PDF disallowed by robots; philarchive 403); only the Duke abstract read. Segall et al. 1963/1966 originals not read.",
+  "Ventriloquism Bayesian causal-inference literature (Körding et al. 2007 etc.) only in PMC/Springer; not read.",
+  "Predictive processing: no open, readable systematic review of the empirical evidence found (IEP entry 404; MIT OECS 403; Wiley NYAS 403); competing theories covered only via Rescorla's 2017 review.",
+  "Clustering illusion as a named term (Gilovich) has no direct allowed source; term defined via the GVT summary on randomness misperception."
+ ]
+}

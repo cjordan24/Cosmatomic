@@ -1,0 +1,2546 @@
+{
+ "agent": "R3",
+ "sources": [
+  {
+   "id": "banchoff-beyond3d-meanings",
+   "kind": "book",
+   "title": "Beyond the Third Dimension, ch. 1 §1: The Many Meanings of Dimension",
+   "authors": "Thomas F. Banchoff",
+   "year": "n.d.",
+   "institution": "Brown University Department of Mathematics (online edition of a Scientific American Library book)",
+   "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter1/section01.html",
+   "citation": "Thomas F. Banchoff (n.d.). Beyond the Third Dimension, ch. 1 §1: The Many Meanings of Dimension. Brown University Department of Mathematics (online edition of a Scientific American Library book). https://www.math.brown.edu/tbanchof/Beyond3d/chapter1/section01.html",
+   "usedFor": [
+    "meanings of dimension; degrees of freedom"
+   ],
+   "caveats": "Online edition of a 1990-era popular book; the page itself gives no date."
+  },
+  {
+   "id": "banchoff-beyond3d-coordinates",
+   "kind": "book",
+   "title": "Beyond the Third Dimension, ch. 1 §2: Dimensions as Coordinates",
+   "authors": "Thomas F. Banchoff",
+   "year": "n.d.",
+   "institution": "Brown University Department of Mathematics",
+   "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter1/section02.html",
+   "citation": "Thomas F. Banchoff (n.d.). Beyond the Third Dimension, ch. 1 §2: Dimensions as Coordinates. Brown University Department of Mathematics. https://www.math.brown.edu/tbanchof/Beyond3d/chapter1/section02.html",
+   "usedFor": [
+    "dimensions as lists of coordinates; data as points in a space"
+   ],
+   "caveats": "Page undated."
+  },
+  {
+   "id": "banchoff-beyond3d-flatland",
+   "kind": "book",
+   "title": "Beyond the Third Dimension, ch. 1: Introducing Dimensions",
+   "authors": "Thomas F. Banchoff",
+   "year": "n.d.",
+   "institution": "Brown University Department of Mathematics",
+   "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter1/intro.html",
+   "citation": "Thomas F. Banchoff (n.d.). Beyond the Third Dimension, ch. 1: Introducing Dimensions. Brown University Department of Mathematics. https://www.math.brown.edu/tbanchof/Beyond3d/chapter1/intro.html",
+   "usedFor": [
+    "Flatland (1884) and the dimensional analogy"
+   ],
+   "caveats": "Page undated."
+  },
+  {
+   "id": "banchoff-beyond3d-hypercube-slices",
+   "kind": "book",
+   "title": "Beyond the Third Dimension, ch. 3 §3: Slicing the Hypercube",
+   "authors": "Thomas F. Banchoff",
+   "year": "n.d.",
+   "institution": "Brown University Department of Mathematics",
+   "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter3/section03.html",
+   "citation": "Thomas F. Banchoff (n.d.). Beyond the Third Dimension, ch. 3 §3: Slicing the Hypercube. Brown University Department of Mathematics. https://www.math.brown.edu/tbanchof/Beyond3d/chapter3/section03.html",
+   "usedFor": [
+    "cross-sections of a hypercube"
+   ],
+   "caveats": "Page undated."
+  },
+  {
+   "id": "banchoff-beyond3d-cube-edges",
+   "kind": "book",
+   "title": "Beyond the Third Dimension, ch. 4 §5: Counting the Edges of Higher-Dimensional Cubes",
+   "authors": "Thomas F. Banchoff",
+   "year": "n.d.",
+   "institution": "Brown University Department of Mathematics",
+   "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter4/section05.html",
+   "citation": "Thomas F. Banchoff (n.d.). Beyond the Third Dimension, ch. 4 §5: Counting the Edges of Higher-Dimensional Cubes. Brown University Department of Mathematics. https://www.math.brown.edu/tbanchof/Beyond3d/chapter4/section05.html",
+   "usedFor": [
+    "vertex and edge counts of cubes in any dimension"
+   ],
+   "caveats": "Page undated."
+  },
+  {
+   "id": "banchoff-beyond3d-cube-faces",
+   "kind": "book",
+   "title": "Beyond the Third Dimension, ch. 4 §7: Counting the Faces of Higher-Dimensional Cubes",
+   "authors": "Thomas F. Banchoff",
+   "year": "n.d.",
+   "institution": "Brown University Department of Mathematics",
+   "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter4/section07.html",
+   "citation": "Thomas F. Banchoff (n.d.). Beyond the Third Dimension, ch. 4 §7: Counting the Faces of Higher-Dimensional Cubes. Brown University Department of Mathematics. https://www.math.brown.edu/tbanchof/Beyond3d/chapter4/section07.html",
+   "usedFor": [
+    "hypercube has 32 edges and 24 squares"
+   ],
+   "caveats": "Page undated. Superscripts in the general formula are lost in the HTML text."
+  },
+  {
+   "id": "banchoff-beyond3d-configuration",
+   "kind": "book",
+   "title": "Beyond the Third Dimension, ch. 7 §1: The Dimensionality of Rehabilitation Therapy",
+   "authors": "Thomas F. Banchoff",
+   "year": "n.d.",
+   "institution": "Brown University Department of Mathematics",
+   "url": "https://www.math.brown.edu/tbanchof/Beyond3d/chapter7/section01.html",
+   "citation": "Thomas F. Banchoff (n.d.). Beyond the Third Dimension, ch. 7 §1: The Dimensionality of Rehabilitation Therapy. Brown University Department of Mathematics. https://www.math.brown.edu/tbanchof/Beyond3d/chapter7/section01.html",
+   "usedFor": [
+    "configuration spaces with more than three dimensions"
+   ],
+   "caveats": "Page undated."
+  },
+  {
+   "id": "cern-extra-dimensions",
+   "kind": "report",
+   "title": "Extra dimensions, gravitons, and tiny black holes",
+   "authors": "CERN",
+   "year": "n.d.",
+   "institution": "CERN",
+   "url": "https://home.cern/science/physics/extra-dimensions-gravitons-and-tiny-black-holes",
+   "citation": "CERN (n.d.). Extra dimensions, gravitons, and tiny black holes. CERN. https://home.cern/science/physics/extra-dimensions-gravitons-and-tiny-black-holes",
+   "usedFor": [
+    "hidden small dimensions; Kaluza-Klein states; graviton missing energy; micro black holes"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "cerncourier-fifth-dimension-century",
+   "kind": "report",
+   "title": "A century along the fifth dimension",
+   "authors": "Jeroen van Dongen and Robert van Leeuwen",
+   "year": 2026,
+   "institution": "CERN Courier (CERN)",
+   "url": "https://cerncourier.com/a/a-century-along-the-fifth-dimension/",
+   "citation": "Jeroen van Dongen and Robert van Leeuwen (2026). A century along the fifth dimension. CERN Courier (CERN). https://cerncourier.com/a/a-century-along-the-fifth-dimension/",
+   "usedFor": [
+    "history of Kaluza and Klein; compactification; Kaluza-Klein tower; 10 and 11 dimensions; null searches"
+   ],
+   "caveats": "Historical feature article in CERN's magazine, not a peer-reviewed paper."
+  },
+  {
+   "id": "cerncourier-lhc-extra-dimension",
+   "kind": "report",
+   "title": "The LHC's extra dimension",
+   "authors": "CERN Courier",
+   "year": 2017,
+   "institution": "CERN Courier (CERN)",
+   "url": "https://cerncourier.com/a/the-lhcs-extra-dimension/",
+   "citation": "CERN Courier (2017). The LHC's extra dimension. CERN Courier (CERN). https://cerncourier.com/a/the-lhcs-extra-dimension/",
+   "usedFor": [
+    "LHC search strategies and null results for extra dimensions; branes in the RS model"
+   ],
+   "caveats": "Dated January 2017; limits quoted have since been extended with later LHC data."
+  },
+  {
+   "id": "eotwash-inverse-square-law",
+   "kind": "report",
+   "title": "Laboratory Tests of Gravitational and sub-Gravitational Physics: inverse-square law",
+   "authors": "Eöt-Wash Group",
+   "year": "n.d.",
+   "institution": "University of Washington, CENPA",
+   "url": "https://www.npl.washington.edu/eotwash/inverse-square-law",
+   "citation": "Eöt-Wash Group (n.d.). Laboratory Tests of Gravitational and sub-Gravitational Physics: inverse-square law. University of Washington, CENPA. https://www.npl.washington.edu/eotwash/inverse-square-law",
+   "usedFor": [
+    "ADD idea; torsion-balance tests of the inverse-square law; no deviation found"
+   ],
+   "caveats": "Group's own summary page; page copyright 1987-2023; the 0.06 mm figure may predate the group's 2020 52 μm result."
+  },
+  {
+   "id": "sep-quantum-gravity",
+   "kind": "book",
+   "title": "Quantum Gravity (Stanford Encyclopedia of Philosophy)",
+   "authors": "Steven Weinstein and Dean Rickles",
+   "year": 2024,
+   "institution": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/quantum-gravity/",
+   "citation": "Steven Weinstein and Dean Rickles (2024). Quantum Gravity (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/quantum-gravity/",
+   "usedFor": [
+    "string theory, M-theory, landscape, branes, lack of testable predictions"
+   ],
+   "caveats": "Substantive revision dated 26 Feb 2024."
+  },
+  {
+   "id": "nasa-dark-matter",
+   "kind": "report",
+   "title": "Dark Matter - NASA Science",
+   "authors": "NASA",
+   "year": "n.d.",
+   "institution": "NASA Science",
+   "url": "https://science.nasa.gov/universe/dark-matter-dark-energy/",
+   "citation": "NASA (n.d.). Dark Matter - NASA Science. NASA Science. https://science.nasa.gov/universe/dark-matter-dark-energy/",
+   "usedFor": [
+    "history and evidence of dark matter; candidates; dark matter vs dark energy"
+   ],
+   "caveats": "Existing app source id."
+  },
+  {
+   "id": "cern-dark-matter",
+   "kind": "report",
+   "title": "Dark matter",
+   "authors": "CERN",
+   "year": "n.d.",
+   "institution": "CERN",
+   "url": "https://home.cern/science/physics/dark-matter",
+   "citation": "CERN (n.d.). Dark matter. CERN. https://home.cern/science/physics/dark-matter",
+   "usedFor": [
+    "dark matter inferred from gravity; LHC searches; dark energy ~68%"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nasa-wmap-universe-content",
+   "kind": "report",
+   "title": "WMAP Overview - NASA Science (What is the universe made of?)",
+   "authors": "NASA",
+   "year": "n.d.",
+   "institution": "NASA Goddard Space Flight Center",
+   "url": "https://map.gsfc.nasa.gov/universe/uni_matter.html",
+   "citation": "NASA (n.d.). WMAP Overview - NASA Science (What is the universe made of?). NASA Goddard Space Flight Center. https://map.gsfc.nasa.gov/universe/uni_matter.html",
+   "usedFor": [
+    "CMB census of matter and dark energy"
+   ],
+   "caveats": "WMAP-era values; Planck refined them."
+  },
+  {
+   "id": "esa-planck-2013-cmb",
+   "kind": "report",
+   "title": "Planck reveals an almost perfect Universe",
+   "authors": "ESA",
+   "year": 2013,
+   "institution": "European Space Agency",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe",
+   "citation": "ESA (2013). Planck reveals an almost perfect Universe. European Space Agency. https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe",
+   "usedFor": [
+    "Planck CMB composition: 4.9% normal matter, 26.8% dark matter"
+   ],
+   "caveats": "Press release, 21 March 2013; later Planck releases refined numbers."
+  },
+  {
+   "id": "nobel-physics-2011-popular",
+   "kind": "report",
+   "title": "The accelerating universe: Popular information, Nobel Prize in Physics 2011",
+   "authors": "The Royal Swedish Academy of Sciences",
+   "year": 2011,
+   "institution": "Nobel Prize Outreach / nobelprize.org",
+   "url": "https://www.nobelprize.org/prizes/physics/2011/popular-information/",
+   "citation": "The Royal Swedish Academy of Sciences (2011). The accelerating universe: Popular information, Nobel Prize in Physics 2011. Nobel Prize Outreach / nobelprize.org. https://www.nobelprize.org/prizes/physics/2011/popular-information/",
+   "usedFor": [
+    "1998 supernova results; dark energy; cosmological constant"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nobel-physics-2011-summary",
+   "kind": "report",
+   "title": "The Nobel Prize in Physics 2011: Summary",
+   "authors": "Nobel Prize Outreach",
+   "year": 2011,
+   "institution": "nobelprize.org",
+   "url": "https://www.nobelprize.org/prizes/physics/2011/summary/",
+   "citation": "Nobel Prize Outreach (2011). The Nobel Prize in Physics 2011: Summary. nobelprize.org. https://www.nobelprize.org/prizes/physics/2011/summary/",
+   "usedFor": [
+    "laureates and prize motivation"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nobel-physics-2015-popular",
+   "kind": "report",
+   "title": "Neutrino oscillations: Popular information, Nobel Prize in Physics 2015",
+   "authors": "The Royal Swedish Academy of Sciences",
+   "year": 2015,
+   "institution": "Nobel Prize Outreach / nobelprize.org",
+   "url": "https://www.nobelprize.org/prizes/physics/2015/popular-information/",
+   "citation": "The Royal Swedish Academy of Sciences (2015). Neutrino oscillations: Popular information, Nobel Prize in Physics 2015. Nobel Prize Outreach / nobelprize.org. https://www.nobelprize.org/prizes/physics/2015/popular-information/",
+   "usedFor": [
+    "neutrino history, detection, oscillation, mass"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-cosmology",
+   "kind": "book",
+   "title": "Philosophy of Cosmology (Stanford Encyclopedia of Philosophy)",
+   "authors": "Christopher Smeenk and George Ellis",
+   "year": 2017,
+   "institution": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/cosmology/",
+   "citation": "Christopher Smeenk and George Ellis (2017). Philosophy of Cosmology (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/cosmology/",
+   "usedFor": [
+    "eternal inflation, pocket universes, measure problem, testability critique"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-popper",
+   "kind": "book",
+   "title": "Karl Popper (Stanford Encyclopedia of Philosophy)",
+   "authors": "Stephen Thornton",
+   "year": 2026,
+   "institution": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/popper/",
+   "citation": "Stephen Thornton (2026). Karl Popper (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/popper/",
+   "usedFor": [
+    "falsifiability as demarcation; asymmetry; methodological complications; Lakatos critique"
+   ],
+   "caveats": "Substantive revision dated 31 Jul 2026."
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "dimensions-and-degrees-of-freedom",
+   "title": "Dimensions and degrees of freedom",
+   "aliases": [],
+   "discipline": "mathematics",
+   "taxonomy": [
+    "mathematics",
+    "geometry-trigonometry",
+    "higher-dimensions"
+   ],
+   "summary": {
+    "text": "A dimension is one independent number needed to pin something down; counting them is like counting degrees of freedom.",
+    "cite": [
+     {
+      "src": "banchoff-beyond3d-coordinates",
+      "quote": "Common to almost all of these ideas of dimensions are lists of numbers, coordinates that specify some quantity associated with an object or a phenomenon."
+     },
+     {
+      "src": "banchoff-beyond3d-meanings",
+      "quote": "One very common way of thinking of dimensions is to look at what engineers call \"degrees of freedom.\""
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "In mathematics, a dimension is one of a list of numbers (coordinates) that together specify something about an object or event.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-coordinates",
+       "quote": "Common to almost all of these ideas of dimensions are lists of numbers, coordinates that specify some quantity associated with an object or a phenomenon."
+      }
+     ]
+    },
+    {
+     "text": "The most familiar example is the length, width and height of a box: three numbers, so three dimensions.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-coordinates",
+       "quote": "By far the most familiar example of such coordinates are the length, width, and height of a rectangular box."
+      }
+     ]
+    },
+    {
+     "text": "Engineers often think of dimensions as degrees of freedom, the independent ways something is free to move or vary.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-meanings",
+       "quote": "One very common way of thinking of dimensions is to look at what engineers call \"degrees of freedom.\""
+      }
+     ]
+    },
+    {
+     "text": "A driver stuck in one tunnel lane has one degree of freedom; outside the tunnel she gains a second because she can change lanes.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-meanings",
+       "quote": "because she now has an additional \"degree of freedom,\" allowing her to change lanes to the right or to the left."
+      }
+     ]
+    },
+    {
+     "text": "Dimensions do not have to be spatial: time can serve as a dimension too.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-meanings",
+       "quote": "Her degrees of freedom are not limited to spatial dimensions. She may also wish that she had used another kind of dimension to alleviate her problem, the dimension of time."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Any set of measurements taken for one observation can be treated as a single point in a space with that many dimensions.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-coordinates",
+       "quote": "interpret the sequence of measurements for each observation as a point in a space of the appropriate dimension."
+      }
+     ]
+    },
+    {
+     "text": "With four measurements per person, such as height, armspan, weight and age, the data already live in a four-dimensional space.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-coordinates",
+       "quote": "But what if we were concerned with more than three measurements, say height, armspan, weight, and age?"
+      }
+     ]
+    },
+    {
+     "text": "When one quantity can be predicted from another, the number of dimensions needed to describe the system can be reduced.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-coordinates",
+       "quote": "Once we observe this trend, we can reduce the dimension of the system."
+      }
+     ]
+    },
+    {
+     "text": "Such spaces of possible states, called configuration spaces, often need more than three dimensions.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-configuration",
+       "quote": "so the appropriate configuration space might have more than three dimensions."
+      }
+     ]
+    },
+    {
+     "text": "Mathematicians routinely work in n-dimensional space, where n can be any whole number.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-meanings",
+       "quote": "Mathematicians often speak about structures in n-dimensional space."
+      }
+     ]
+    }
+   ],
+   "evidence": [],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "A fourth dimension must be a hidden place in space.",
+     "correction": "In mathematics a dimension is simply another independent number in a list of coordinates; it can be time, weight or any other measurement.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-coordinates",
+       "quote": "Common to almost all of these ideas of dimensions are lists of numbers, coordinates that specify some quantity associated with an object or a phenomenon."
+      },
+      {
+       "src": "banchoff-beyond3d-meanings",
+       "quote": "Her degrees of freedom are not limited to spatial dimensions. She may also wish that she had used another kind of dimension to alleviate her problem, the dimension of time."
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [],
+   "related": [
+    "higher-dimensional-geometry",
+    "kaluza-klein-and-extra-dimensions",
+    "vectors"
+   ],
+   "terms": [
+    "dimension",
+    "degrees-of-freedom"
+   ],
+   "keywords": [
+    "dimension",
+    "coordinates",
+    "degrees of freedom",
+    "configuration space",
+    "n-dimensional"
+   ]
+  },
+  {
+   "slug": "higher-dimensional-geometry",
+   "title": "Higher-dimensional geometry and the tesseract",
+   "aliases": [
+    "tesseract",
+    "hypercube",
+    "4-cube"
+   ],
+   "discipline": "mathematics",
+   "taxonomy": [
+    "mathematics",
+    "geometry-trigonometry",
+    "higher-dimensions"
+   ],
+   "summary": {
+    "text": "Shapes like the four-dimensional hypercube (tesseract) can be studied exactly through counting patterns, slices and shadows.",
+    "cite": [
+     {
+      "src": "banchoff-beyond3d-cube-edges",
+      "quote": "A point in motion generates a segment; a segment in motion generates a square; a square in motion generates a cube; and so on."
+     },
+     {
+      "src": "banchoff-beyond3d-hypercube-slices",
+      "quote": "We can exhibit the slices even though we cannot construct the objects themselves that are being sliced!"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Cubes can be built up dimension by dimension: a moving point traces a segment, a moving segment a square, a moving square a cube, and so on.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-cube-edges",
+       "quote": "A point in motion generates a segment; a segment in motion generates a square; a square in motion generates a cube; and so on."
+      }
+     ]
+    },
+    {
+     "text": "Moving an ordinary cube in a direction perpendicular to itself generates a four-dimensional hypercube, also called a tesseract.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-cube-faces",
+       "quote": "We know that we can generate a hypercube by taking an ordinary cube and moving it in a direction perpendicular to itself."
+      }
+     ]
+    },
+    {
+     "text": "Each step up in dimension doubles the number of corners, so a cube has 8 and a hypercube has 16.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-cube-edges",
+       "quote": "Each time we move a cube to generate a cube in the next higher dimension, the number of vertices doubles."
+      },
+      {
+       "src": "banchoff-beyond3d-cube-edges",
+       "quote": "We can build a model of a cube and count its 8 vertices, 12 edges, and 6 squares. We know that a four-dimensional hypercube has 16 vertices"
+      }
+     ]
+    },
+    {
+     "text": "A hypercube has 32 edges: 12 on the starting cube, 12 on the final cube and 8 traced out by the moving corners.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-cube-edges",
+       "quote": "Thus the number of edges in a four-cube is 2 times 12 plus 8 for a total of 32."
+      }
+     ]
+    },
+    {
+     "text": "It also has 24 square faces.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-cube-faces",
+       "quote": "There are 6 squares on the red cube and 6 on the blue one, and we also find 12 squares traced out by the edges of the moving cube for a total of 24."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "A second check on the edge count: 4 edges meet at each of the 16 corners, giving 64, which counts every edge twice.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-cube-edges",
+       "quote": "Four edges emanate from each of the 16 vertices, for a total of 64, which is twice the number of edges in the four-cube."
+      }
+     ]
+    },
+    {
+     "text": "Shadows (projections) of a hypercube drawn on paper reveal patterns that give edge and face counts for cubes of any dimension.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-cube-edges",
+       "quote": "Shadow projections will help answer these questions, by showing patterns that lead us to formulas for the number of edges and squares in a cube of any dimension whatsoever."
+      }
+     ]
+    },
+    {
+     "text": "If a hypercube passed cube-first through our three-dimensional space, we would see a cube appear, persist, and vanish.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-hypercube-slices",
+       "quote": "at the first instant, we would see an ordinary cube with 8 bright vertices, then a dull cube for a while, and finally another cube with 8 bright vertices."
+      }
+     ]
+    },
+    {
+     "text": "Passed corner-first, its middle slice is a regular octahedron whose corners are 6 of the hypercube's corners.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-hypercube-slices",
+       "quote": "they form a perfect regular octahedron, a Platonic solid that has as its vertices 6 of the vertices of the original hypercube."
+      }
+     ]
+    },
+    {
+     "text": "As with an ordinary cube passing through a plane, the slices of a hypercube depend on its orientation.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-hypercube-slices",
+       "quote": "just as the slices of an ordinary cube depend on the orientation of the cube with respect to the slicing plane, so too do the slices of the hypercube."
+      }
+     ]
+    }
+   ],
+   "evidence": [],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "We can build a real tesseract out of sticks.",
+     "correction": "We cannot build the four-dimensional object itself in our space, but we can display its three-dimensional slices and shadows, for example on a computer.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-hypercube-slices",
+       "quote": "We can exhibit the slices even though we cannot construct the objects themselves that are being sliced!"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Edwin Abbott Abbott's book Flatland, first published in 1884, used a world of two-dimensional beings to help readers imagine higher dimensions.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-flatland",
+       "quote": "The cover of the 1884 first edition of Flatland not only invited the readers into realms of new dimension"
+      },
+      {
+       "src": "banchoff-beyond3d-flatland",
+       "quote": "Flatland describes an entire race of beings who are two-dimensional, living on a flat plane, unaware of the existence of anything outside their universe."
+      }
+     ]
+    },
+    {
+     "text": "Its narrator, A Square, asks what a being from a fourth dimension could see looking down on our three-dimensional world.",
+     "cite": [
+      {
+       "src": "banchoff-beyond3d-flatland",
+       "quote": "He asks what it would be like for a being from a fourth dimension to \"look down from on high\" and see everything in three-space"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [
+    "dimensions-and-degrees-of-freedom"
+   ],
+   "related": [
+    "kaluza-klein-and-extra-dimensions"
+   ],
+   "terms": [
+    "tesseract"
+   ],
+   "keywords": [
+    "tesseract",
+    "hypercube",
+    "four-dimensional",
+    "Flatland",
+    "cross-section",
+    "projection"
+   ]
+  },
+  {
+   "slug": "kaluza-klein-and-extra-dimensions",
+   "title": "Kaluza–Klein theory and extra spatial dimensions",
+   "aliases": [],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "extra-dimensions"
+   ],
+   "summary": {
+    "text": "Kaluza and Klein proposed a fifth dimension curled into a tiny circle to unify gravity and electromagnetism; no extra dimension has been found.",
+    "cite": [
+     {
+      "src": "cerncourier-fifth-dimension-century",
+      "quote": "Kaluza had seen that introducing an extra dimension could fit electromagnetism and gravity into a single mathematical object, encoding the geometry of a five-dimensional space–time"
+     },
+     {
+      "src": "cerncourier-fifth-dimension-century",
+      "quote": "Their actual existence has remained hypothetical, however."
+     }
+    ]
+   },
+   "status": "theoretical",
+   "foundational": [
+    {
+     "text": "Everyday experience gives us three dimensions of space and one of time.",
+     "cite": [
+      {
+       "src": "cern-extra-dimensions",
+       "quote": "In our everyday lives, we experience three spatial dimensions, and a fourth dimension of time."
+      }
+     ]
+    },
+    {
+     "text": "Theodor Kaluza saw that adding a fifth dimension could combine gravity and electromagnetism in one five-dimensional geometry.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "Kaluza had seen that introducing an extra dimension could fit electromagnetism and gravity into a single mathematical object, encoding the geometry of a five-dimensional space–time"
+      }
+     ]
+    },
+    {
+     "text": "Oskar Klein suggested in 1926 that the fifth dimension is curled into a tiny circle, which would explain why we do not notice it.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "Klein’s 1926 publication studied Erwin Schrödinger’s successful novel wave equation"
+      },
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "In his work, Klein pointed out that if that fifth dimension was curled up in a tiny circle (see “Close up” figure), this would account for both its unobserved status and the discrete nature of the electric charge"
+      }
+     ]
+    },
+    {
+     "text": "A dimension shrunk smaller than an atom would be hidden from view, much as the round surface of a tightrope is invisible to the walker but not to an ant.",
+     "cite": [
+      {
+       "src": "cern-extra-dimensions",
+       "quote": "Now if one dimension were to contract to a size smaller than an atom, it would be hidden from our view."
+      },
+      {
+       "src": "cern-extra-dimensions",
+       "quote": "Ants living on a much smaller scale could move around the cable, in what would appear like an extra dimension to the tightrope-walker."
+      }
+     ]
+    },
+    {
+     "text": "Curling extra dimensions up so that they close on themselves is called compactification.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "by making the extra dimensions of space close in upon themselves, the mechanism dubbed compactification, one could generate new gauge symmetries, and thus particles, in the resulting four-dimensional theory."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Viewed from four dimensions, Kaluza's five-dimensional geometry splits into ordinary spacetime, an electromagnetic potential and an extra scalar field.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "Seen from four dimensions, the five-dimensional metric then separates into three parts: the familiar space–time metric, an electromagnetic potential and a scalar field."
+      }
+     ]
+    },
+    {
+     "text": "Klein's circle had a circumference of about 0.8 × 10⁻³⁰ cm.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "Oskar Klein closed the fifth dimension into a circle, with a circumference of 0.8 × 10–30 cm."
+      }
+     ]
+    },
+    {
+     "text": "Motion around the circle would give every particle a 'Kaluza–Klein tower' of heavier copies.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "every particle therefore acquires a “Kaluza–Klein tower” of ever heavier copies, one for each allowed integer momentum along the circle."
+      }
+     ]
+    },
+    {
+     "text": "For Klein's circle the lightest copy would need energies of order 10¹⁷ GeV, far beyond any experiment.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "For Klein’s tiny circumference, this is of order 1017 GeV, far beyond the reach of present experiments."
+      }
+     ]
+    },
+    {
+     "text": "Collider physicists look for such heavier copies, called Kaluza–Klein states, which would look like known particles but with greater mass.",
+     "cite": [
+      {
+       "src": "cern-extra-dimensions",
+       "quote": "These heavier versions of particles – called Kaluza-Klein states – would have exactly the same properties as standard particles (and so be visible to our detectors) but with a greater mass."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "theoretical",
+     "text": "Extra spatial dimensions remain hypothetical; searches so far have found nothing and only limit their possible size.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "Their actual existence has remained hypothetical, however."
+      },
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "have so far come up empty-handed, constraining their possible size."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Dark matter is matter hiding in an extra dimension.",
+     "correction": "Dark matter is inferred from gravity and its nature is unknown; some theories with extra dimensions supply dark-matter candidates, but none has been confirmed.",
+     "cite": [
+      {
+       "src": "cern-dark-matter",
+       "quote": "researchers have been able to infer the existence of dark matter only from the gravitational effect it seems to have on visible matter."
+      },
+      {
+       "src": "cern-dark-matter",
+       "quote": "Dark matter candidates arise frequently in theories that suggest physics beyond the Standard Model, such as supersymmetry and extra dimensions."
+      },
+      {
+       "src": "nasa-dark-matter",
+       "quote": "scientists have been searching for these candidates but have not yet found evidence which would confirm any candidate."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Kaluza asked Einstein in 1919 to present his idea to the Berlin Academy; Einstein hesitated but changed his mind by 1921.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "Kaluza had already asked him to present his idea to the Berlin Academy in 1919, and have it published in its proceedings."
+      },
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "This convinced Einstein not to forward the work to the Academy, but by 1921 he had changed his mind."
+      }
+     ]
+    },
+    {
+     "text": "Later proposals hid dimensions differently: in 1998 Arkani-Hamed, Dimopoulos and Dvali let gravity alone spread into larger extra dimensions, and a year later Randall and Sundrum used a warped extra dimension.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "In 1998, for instance, Nima Arkani-Hamed, Savas Dimopoulos and Gia Dvali (ADD) proposed confining the SM particles to four dimensions, leaving gravity alone to spread, and dilute, through the extra ones."
+      },
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "A year later, Lisa Randall and Raman Sundrum achieved a similar effect by warping space–time along a much smaller extra dimension."
+      }
+     ]
+    },
+    {
+     "text": "Interest in the original theory had faded partly because it did not give a realistic model with testable predictions.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "An important reason why interest in the original Kaluza–Klein theory had waned according to Witten had been its inability to produce a realistic model with testable predictions."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Whether a fifth dimension exists at all is still undecided a century after Klein.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "One century on, the verdict on the fifth dimension is still out."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "dimensions-and-degrees-of-freedom",
+    "special-relativity-time-dilation"
+   ],
+   "related": [
+    "string-theory-and-m-theory",
+    "searches-for-extra-dimensions",
+    "universal-gravitation"
+   ],
+   "terms": [
+    "compactification",
+    "kaluza-klein-tower"
+   ],
+   "keywords": [
+    "Kaluza",
+    "Klein",
+    "fifth dimension",
+    "compactification",
+    "extra dimensions",
+    "unification"
+   ]
+  },
+  {
+   "slug": "string-theory-and-m-theory",
+   "title": "String theory and M-theory",
+   "aliases": [
+    "superstring theory"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "extra-dimensions"
+   ],
+   "summary": {
+    "text": "String theory swaps point particles for tiny strings and needs extra dimensions; it is a candidate quantum gravity with no experimental confirmation.",
+    "cite": [
+     {
+      "src": "sep-quantum-gravity",
+      "quote": "The original and still prominent idea behind string theory was to replace the point particles of ordinary quantum field theory (particles like photons, electrons, etc) with one-dimensional extended objects called strings."
+     },
+     {
+      "src": "sep-quantum-gravity",
+      "quote": "String theory, in particular, is plagued by a lack of experimentally testable predictions because of the tremendous number of distinct ground or vacuum states in the theory"
+     }
+    ]
+   },
+   "status": "theoretical",
+   "foundational": [
+    {
+     "text": "String theory replaces point-like particles with tiny one-dimensional objects called strings.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "The original and still prominent idea behind string theory was to replace the point particles of ordinary quantum field theory (particles like photons, electrons, etc) with one-dimensional extended objects called strings."
+      }
+     ]
+    },
+    {
+     "text": "Different ways a string can vibrate correspond to different particles, including the graviton, the hypothetical carrier of gravity.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "The various modes of vibration correspond to various particles, one of which is the graviton"
+      }
+     ]
+    },
+    {
+     "text": "A consistent string theory with both matter particles and force particles needs nine space dimensions plus one of time, ten in all.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "String theories containing fermions as well as bosons must be formulated in nine space dimensions and one time dimension."
+      },
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "could only be rendered consistent in 26 space–time dimensions – a result he referred to as “obviously unworldly.” Adding fermions and supersymmetry later brought the number down to 10."
+      }
+     ]
+    },
+    {
+     "text": "The space dimensions beyond the three we observe are assumed to be compactified, typically thought to be extremely small.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "the huge number of vacua associated with different compactifications of the nine space dimensions to the three we observe."
+      },
+      {
+       "src": "cerncourier-lhc-extra-dimension",
+       "quote": "In the modern language of string theory, extra dimensions are required to ensure the mathematical consistency of the theory. They are typically thought to be very small, close to the Planck length (10–35 m)."
+      }
+     ]
+    },
+    {
+     "text": "Links between the different string theories led to the conjecture of one underlying theory called M-theory, connected to eleven-dimensional supergravity.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "The discovery of these connections led to the conjecture that all of the string theories are really aspects of a single underlying theory, which was given the name ‘M-theory’"
+      },
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "M-theory is also used more specifically to describe the unknown theory of which eleven-dimensional supergravity is the low energy limit"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Besides strings, the theory includes extended objects called branes, such as D-branes.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "Despite the consideration of ever more exotic objects — strings, \\(p\\)-branes, D-branes, etc. — these objects are still understood as propagating in a background spacetime."
+      }
+     ]
+    },
+    {
+     "text": "No one has successfully formulated M-theory itself; its existence is largely conjecture.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "there has been no successful formulation of this theory: its very existence, much less its nature, is still largely a matter of conjecture."
+      }
+     ]
+    },
+    {
+     "text": "The many ways to compactify the extra dimensions produce a huge 'landscape' of possible vacuum states.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "A further problem of string theory is that it appears to amount to many distinct theories"
+      },
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "the huge number of vacua associated with different compactifications of the nine space dimensions to the three we observe."
+      }
+     ]
+    },
+    {
+     "text": "Explaining why we live in one particular vacuum has led some physicists to anthropic reasoning.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "Attempts to explain why we live in the particular vacuum that we do have recently given rise to appeals to the infamous anthropic principle"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "theoretical",
+     "text": "String theory lacks experimentally testable predictions, partly because of its enormous number of possible vacuum states.",
+     "caveat": "This is a philosophical and methodological assessment from a reference work, not an experimental result.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "String theory, in particular, is plagued by a lack of experimentally testable predictions because of the tremendous number of distinct ground or vacuum states in the theory"
+      }
+     ]
+    },
+    {
+     "status": "theoretical",
+     "text": "There are no experiments in quantum gravity yet; the predicted effects lie at energies that would need an accelerator of galactic size.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "there are no experiments in quantum gravity, and little in the way of observations that might qualify as direct or indirect data or empirical evidence."
+      },
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "it would take a particle accelerator of galactic size to even approach the required energies."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [],
+   "history": [
+    {
+     "text": "String theory began around 1970 as a model of the strong nuclear force before being recast as a possible unified theory including gravity.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "a theory of one-dimensional “strings” developed around 1970 to account for the strong interaction, actually provided a framework for a unified theory which included gravity"
+      }
+     ]
+    },
+    {
+     "text": "The 11-dimensional version of supergravity was formulated in 1978.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "they formulated its 11-dimensional version in 1978."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Whether string theory or a rival approach such as loop quantum gravity is more testable is debated, and how to observe either theory's predictions remains unclear.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "Proponents of this approach argue that this makes the theory more susceptible to falsification, and thus more scientific (in the sense of Popper; see the entry on Karl Popper) than string theory"
+      },
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "However, it is still quite unclear, in practice and even in principle, how one might actually observe these quantities."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "kaluza-klein-and-extra-dimensions"
+   ],
+   "related": [
+    "searches-for-extra-dimensions",
+    "cosmological-multiverse-and-eternal-inflation",
+    "testability-and-falsifiability"
+   ],
+   "terms": [
+    "brane"
+   ],
+   "keywords": [
+    "string theory",
+    "M-theory",
+    "superstring",
+    "branes",
+    "landscape",
+    "quantum gravity",
+    "ten dimensions",
+    "eleven dimensions"
+   ]
+  },
+  {
+   "slug": "searches-for-extra-dimensions",
+   "title": "Searches for extra dimensions",
+   "aliases": [],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "extra-dimensions"
+   ],
+   "summary": {
+    "text": "Colliders and tabletop gravity tests have looked for extra dimensions; every search so far is null, which sets limits on their size.",
+    "cite": [
+     {
+      "src": "cerncourier-lhc-extra-dimension",
+      "quote": "Although no positive signal of the presence of extra dimensions has been observed so far, a big leap forward has been taken in excluding large portions of the TeV scale phase-space where extra dimensions could live."
+     },
+     {
+      "src": "eotwash-inverse-square-law",
+      "quote": "has tested the strength of gravity at distances down to 0.06 millimeters. Thus far no deviation from Newton's gravitational inverse-square law has been found in the short length-scale regime."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "One idea is that gravity seems weak because part of it spreads into extra dimensions while everything else stays in our three.",
+     "cite": [
+      {
+       "src": "cern-extra-dimensions",
+       "quote": "One possibility is that we don’t feel the full effect of gravity because part of it spreads to extra dimensions."
+      },
+      {
+       "src": "eotwash-inverse-square-law",
+       "quote": "the apparent weakness of gravity could be explained if gravity can \"leak off\" into the extra dimensions while everything else is confined to the usual 3 dimensions of length, width and height."
+      }
+     ]
+    },
+    {
+     "text": "If so, extra dimensions could be as large as a millimetre without any earlier experiment noticing.",
+     "cite": [
+      {
+       "src": "eotwash-inverse-square-law",
+       "quote": "In fact these extra dimensions could be as big as a millimeter and no experiment would have detected them!"
+      }
+     ]
+    },
+    {
+     "text": "At the LHC, a graviton escaping into extra dimensions would show up as missing energy and momentum in a collision.",
+     "cite": [
+      {
+       "src": "cern-extra-dimensions",
+       "quote": "A graviton might escape our detectors, leaving an empty zone that we notice as an imbalance in momentum and energy in the event."
+      },
+      {
+       "src": "cerncourier-lhc-extra-dimension",
+       "quote": "Such collisions only appear to be imbalanced, however, because the emerging jet or boson is balanced by a graviton that escapes detection."
+      }
+     ]
+    },
+    {
+     "text": "The Eöt-Wash group at the University of Washington uses a twisting torsion pendulum to measure gravity between nearby masses.",
+     "cite": [
+      {
+       "src": "eotwash-inverse-square-law",
+       "quote": "The pendulum ring, with 10 small holes bored into it, hangs by a thin tungsten fiber (typically 20 microns thick) and acts as the dector mass."
+      }
+     ]
+    },
+    {
+     "text": "No deviation from Newton's inverse-square law of gravity has been found at short distances.",
+     "cite": [
+      {
+       "src": "eotwash-inverse-square-law",
+       "quote": "has tested the strength of gravity at distances down to 0.06 millimeters. Thus far no deviation from Newton's gravitational inverse-square law has been found in the short length-scale regime."
+      },
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "The experiment found no departure from Newton’s inverse-square law, and so constrained models with large extra dimensions."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Ordinary processes, such as a Z boson decaying into neutrinos, can mimic the missing-energy signal, so backgrounds must be understood carefully.",
+     "cite": [
+      {
+       "src": "cerncourier-lhc-extra-dimension",
+       "quote": "Hence SM processes such as the production of a jet plus a Z boson that decays into neutrinos can mimic a graviton production signal."
+      }
+     ]
+    },
+    {
+     "text": "Other signatures sought include heavy Kaluza–Klein gravitons and short-lived microscopic black holes.",
+     "cite": [
+      {
+       "src": "cerncourier-lhc-extra-dimension",
+       "quote": "at present the limits on putative Kaluza–Klein gravitons are about 4 TeV, depending on RS-model parameters."
+      },
+      {
+       "src": "cern-extra-dimensions",
+       "quote": "If micro black holes do appear in the collisions created by the LHC, they would disintegrate rapidly, in around 10-27 seconds."
+      }
+     ]
+    },
+    {
+     "text": "In the simplest large-extra-dimension model with two dimensions, ATLAS and CMS have excluded radii above a few thousandths of a millimetre.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "In the simple ADD model with two equal-sized extra dimensions, ATLAS and CMS at CERN have so far excluded radii above a few thousandths of a millimetre."
+      }
+     ]
+    },
+    {
+     "text": "Even if extra dimensions exist, they may be as tiny as string theory suggests and out of reach of colliders.",
+     "cite": [
+      {
+       "src": "cerncourier-lhc-extra-dimension",
+       "quote": "It is possible that, even if they exist, the extra dimensions could be as small as predicted by string theory, in which case they would not be able to solve the hierarchy problem."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Collider searches have found no sign of extra dimensions, excluding large parts of the TeV energy range.",
+     "caveat": "Limits depend on the model and number of extra dimensions assumed; the article dates from 2017.",
+     "cite": [
+      {
+       "src": "cerncourier-lhc-extra-dimension",
+       "quote": "Although no positive signal of the presence of extra dimensions has been observed so far, a big leap forward has been taken in excluding large portions of the TeV scale phase-space where extra dimensions could live."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Earlier colliders (LEP, Tevatron, HERA) also found no evidence, setting lower limits around 1 TeV.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "cerncourier-lhc-extra-dimension",
+       "quote": "No evidence was found in their accumulated data, setting lower limits on the scale of extra dimensions of around 1 TeV."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "LHC searches saw no microscopic black holes up to about 9 TeV.",
+     "caveat": "Model-dependent limit as of 2017.",
+     "cite": [
+      {
+       "src": "cerncourier-lhc-extra-dimension",
+       "quote": "but no signal has been observed so far for black-hole masses up to about 9 TeV."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Torsion-balance tests found no departure from the inverse-square law at sub-millimetre distances.",
+     "caveat": "The group later published a test down to 52 μm (Lee et al. 2020).",
+     "cite": [
+      {
+       "src": "eotwash-inverse-square-law",
+       "quote": "has tested the strength of gravity at distances down to 0.06 millimeters. Thus far no deviation from Newton's gravitational inverse-square law has been found in the short length-scale regime."
+      },
+      {
+       "src": "eotwash-inverse-square-law",
+       "quote": "J.G. Lee, E.G. Adelberger, T.S. Cook, S.M. Fleischer, B.R. Heckel. Physical Review Letters, (124), 101101 (2020)"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "A null result means the idea was a waste of time.",
+     "correction": "Null searches constrain how big extra dimensions could be, which is useful information.",
+     "cite": [
+      {
+       "src": "cerncourier-fifth-dimension-century",
+       "quote": "have so far come up empty-handed, constraining their possible size."
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [],
+   "prerequisites": [
+    "kaluza-klein-and-extra-dimensions",
+    "universal-gravitation"
+   ],
+   "related": [
+    "string-theory-and-m-theory",
+    "dark-matter",
+    "testability-and-falsifiability"
+   ],
+   "terms": [
+    "kaluza-klein-tower"
+   ],
+   "keywords": [
+    "LHC",
+    "ATLAS",
+    "CMS",
+    "Eöt-Wash",
+    "inverse-square law",
+    "torsion balance",
+    "graviton",
+    "missing energy",
+    "large extra dimensions"
+   ]
+  },
+  {
+   "slug": "dark-matter",
+   "title": "Dark matter",
+   "aliases": [],
+   "discipline": "astronomy",
+   "taxonomy": [
+    "astronomy",
+    "cosmology",
+    "dark-matter-energy"
+   ],
+   "summary": {
+    "text": "Dark matter is unseen mass inferred from its gravity on galaxies, light and the early universe; what it is made of is still unknown.",
+    "cite": [
+     {
+      "src": "cern-dark-matter",
+      "quote": "researchers have been able to infer the existence of dark matter only from the gravitational effect it seems to have on visible matter."
+     },
+     {
+      "src": "nasa-dark-matter",
+      "quote": "scientists have been searching for these candidates but have not yet found evidence which would confirm any candidate."
+     }
+    ]
+   },
+   "status": "supported-unresolved",
+   "foundational": [
+    {
+     "text": "Dark matter does not absorb, reflect or emit light, so we know it only through its gravity.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "So dark matter doesn't absorb, reflect, or emit any light."
+      },
+      {
+       "src": "cern-dark-matter",
+       "quote": "researchers have been able to infer the existence of dark matter only from the gravitational effect it seems to have on visible matter."
+      }
+     ]
+    },
+    {
+     "text": "In 1933 Fritz Zwicky found that galaxies in the Coma Cluster moved too fast to be held together by their visible matter.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "In 1933, Swiss-born astronomer Fritz Zwicky published a paper in which he described an anomaly he observed studying a cluster of galaxies known as the Coma Cluster."
+      },
+      {
+       "src": "nasa-dark-matter",
+       "quote": "He noticed that the galaxies in the cluster moved too quickly for the gravity created by its observed ordinary matter."
+      }
+     ]
+    },
+    {
+     "text": "In the 1970s Vera Rubin found that stars at the edges of spiral galaxies move so fast that a lot of unseen matter must hold them in place.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "That changed in the 1970s when American astronomer Vera Rubin observed this \"missing matter\" problem in spiral galaxies."
+      },
+      {
+       "src": "nasa-dark-matter",
+       "quote": "To explain why these stars moved as fast as they did without flying into intergalactic space, there had to be a large amount of matter holding them in place."
+      }
+     ]
+    },
+    {
+     "text": "Dark matter's gravity bends light from distant galaxies, an effect called gravitational lensing.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "While dark matter doesn't interact with light, its gravity can bend light from distant galaxies, creating an effect called gravitational lensing."
+      }
+     ]
+    },
+    {
+     "text": "Measurements of the cosmic microwave background let astronomers work out the universe's make-up.",
+     "cite": [
+      {
+       "src": "esa-planck-2013-cmb",
+       "quote": "By analysing the nature and distribution of the seeds in Planck’s CMB image, we can determine the composition and evolution of the Universe from its birth to the present day."
+      }
+     ]
+    },
+    {
+     "text": "Current estimates put ordinary matter at about 5%, dark matter about 27% and dark energy about 68% of the universe.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "The universe is made up of three components: normal or visible matter (5%), dark matter (27%), and dark energy (68%)."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "In the Bullet Cluster, lensing shows most of the mass sitting apart from the hot gas, which is strong evidence for dark matter.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "In 2006, scientists observed the Bullet Cluster and discovered some of the best direct evidence for dark matter."
+      },
+      {
+       "src": "nasa-dark-matter",
+       "quote": "The blue areas represent most of the mass in these clusters and are distributed differently than the hot gas."
+      }
+     ]
+    },
+    {
+     "text": "Planck's CMB data gave dark matter 26.8% and normal matter 4.9%.",
+     "cite": [
+      {
+       "src": "esa-planck-2013-cmb",
+       "quote": "Dark matter, which has thus far only been detected indirectly by its gravitational influence, makes up 26.8%, nearly a fifth more than the previous estimate."
+      },
+      {
+       "src": "esa-planck-2013-cmb",
+       "quote": "Normal matter that makes up stars and galaxies contributes just 4.9% of the mass/energy density of the Universe."
+      }
+     ]
+    },
+    {
+     "text": "Simulations suggest dark matter is most likely 'cold', meaning slow-moving.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "Based on such simulations, scientists currently agree that it is most likely that whatever dark matter is, it is cold or slow-moving."
+      }
+     ]
+    },
+    {
+     "text": "Proposed candidates include WIMPs, axions and primordial black holes, all still hypothetical.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "WIMPs are hypothetical particles that are big, heavy, and slow-moving."
+      },
+      {
+       "src": "nasa-dark-matter",
+       "quote": "Axions are hypothetical subatomic particles scientists think are both low-mass and low-energy."
+      },
+      {
+       "src": "nasa-dark-matter",
+       "quote": "Primordial black holes are hypothetical black holes scientists think formed right after the birth of the universe."
+      }
+     ]
+    },
+    {
+     "text": "At the LHC, dark-matter particles would escape the detectors and show up as missing energy and momentum.",
+     "cite": [
+      {
+       "src": "cern-dark-matter",
+       "quote": "If they were created at the LHC, they would escape through the detectors unnoticed. However, they would carry away energy and momentum"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "supported-unresolved",
+     "text": "The existence of dark matter is widely accepted from its gravitational effects, but no candidate particle has been confirmed.",
+     "caveat": "Detection so far is indirect, through gravity only.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "Today, while not all astronomers agree on what dark matter might be, its existence is widely accepted."
+      },
+      {
+       "src": "nasa-dark-matter",
+       "quote": "scientists have been searching for these candidates but have not yet found evidence which would confirm any candidate."
+      },
+      {
+       "src": "esa-planck-2013-cmb",
+       "quote": "Dark matter, which has thus far only been detected indirectly by its gravitational influence, makes up 26.8%, nearly a fifth more than the previous estimate."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Dark matter is just dark-coloured gas or dust.",
+     "correction": "It is called dark because it does not absorb, reflect or emit light at all, not because of its colour.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "Dark matter is not a dark color. Rather, it's called “dark” because it's invisible to us since it doesn't absorb, reflect, or emit any light."
+      }
+     ]
+    },
+    {
+     "claim": "Dark matter and dark energy are the same thing.",
+     "correction": "They are different: dark matter pulls galaxies together, while dark energy is linked to accelerating expansion.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "While the two are both cosmic mysteries with \"dark\" in their name, they are not the same thing."
+      },
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "So we know both only by their effects – one is pushing, the other one is pulling. They only have the adjective “dark” in common."
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [
+    {
+     "text": "Some theories go further, such as a 'Hidden Valley' of dark-matter particles that barely interact with ours, but these remain untested ideas.",
+     "cite": [
+      {
+       "src": "cern-dark-matter",
+       "quote": "One theory suggests the existence of a “Hidden Valley”, a parallel world made of dark matter having very little in common with matter we know."
+      },
+      {
+       "src": "nasa-dark-matter",
+       "quote": "scientists have been searching for these candidates but have not yet found evidence which would confirm any candidate."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "dark-energy",
+    "neutrinos-and-hard-to-detect-particles",
+    "expanding-universe-hubble-law",
+    "universal-gravitation"
+   ],
+   "terms": [
+    "dark-matter",
+    "wimp"
+   ],
+   "keywords": [
+    "dark matter",
+    "rotation curves",
+    "gravitational lensing",
+    "Bullet Cluster",
+    "WIMP",
+    "axion",
+    "CMB"
+   ]
+  },
+  {
+   "slug": "dark-energy",
+   "title": "Dark energy and the accelerating universe",
+   "aliases": [],
+   "discipline": "astronomy",
+   "taxonomy": [
+    "astronomy",
+    "cosmology",
+    "dark-matter-energy"
+   ],
+   "summary": {
+    "text": "Distant supernovae showed in 1998 that cosmic expansion is speeding up; dark energy is the name for the unknown cause.",
+    "cite": [
+     {
+      "src": "nobel-physics-2011-popular",
+      "quote": "The surprising conclusion was that the expansion of the Universe is not slowing down – quite to the contrary, it is accelerating."
+     },
+     {
+      "src": "nobel-physics-2011-popular",
+      "quote": "It is called dark energy and is a challenge for physics, a riddle that no one has managed to solve yet."
+     }
+    ]
+   },
+   "status": "supported-unresolved",
+   "foundational": [
+    {
+     "text": "Two teams measuring distant exploding stars expected to find the universe's expansion slowing down.",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "They expected to find signs that the expansion of the Universe was slowing down"
+      }
+     ]
+    },
+    {
+     "text": "Instead, about 50 distant supernovae looked fainter than expected, meaning the expansion is accelerating.",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "they found some 50 distant supernovae whose light seemed weaker than expected."
+      },
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "The surprising conclusion was that the expansion of the Universe is not slowing down – quite to the contrary, it is accelerating."
+      }
+     ]
+    },
+    {
+     "text": "The teams presented these similar results in 1998.",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "No wonder, then, that cosmology was shaken at its foundations when two different research groups presented similar results in 1998."
+      }
+     ]
+    },
+    {
+     "text": "The 2011 Nobel Prize in Physics went to Saul Perlmutter, Brian Schmidt and Adam Riess for this discovery.",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-summary",
+       "quote": "The Nobel Prize in Physics 2011 was divided, one half awarded to Saul Perlmutter, the other half jointly to Brian P. Schmidt and Adam G. Riess"
+      },
+      {
+       "src": "nobel-physics-2011-summary",
+       "quote": "\"for the discovery of the accelerating expansion of the Universe through observations of distant supernovae\""
+      }
+     ]
+    },
+    {
+     "text": "Dark energy is the name for whatever causes the acceleration, and no one yet knows what it is.",
+     "cite": [
+      {
+       "src": "nasa-dark-matter",
+       "quote": "Dark energy is the name scientists have given to whatever is causing our universe to expand at an accelerating rate over time"
+      },
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "It is called dark energy and is a challenge for physics, a riddle that no one has managed to solve yet."
+      }
+     ]
+    },
+    {
+     "text": "Dark energy makes up roughly 68% of the universe and is spread evenly rather than clumped in galaxies.",
+     "cite": [
+      {
+       "src": "cern-dark-matter",
+       "quote": "Dark energy makes up approximately 68% of the universe and appears to be associated with the vacuum in space."
+      },
+      {
+       "src": "nasa-dark-matter",
+       "quote": "Dark energy isn't concentrated in galaxies or galaxy clusters, instead scientists think it’s spread throughout the universe."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "The supernovae used were type Ia, which can briefly shine as brightly as a whole galaxy.",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "During a few weeks, a single such supernova can emit as much light as an entire galaxy."
+      }
+     ]
+    },
+    {
+     "text": "The simplest explanation is Einstein's cosmological constant, an energy of empty space that does not dilute as the universe expands.",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "The simplest is to reintroduce Einstein’s cosmological constant, which he once rejected."
+      },
+      {
+       "src": "cern-dark-matter",
+       "quote": "its effect is not diluted as the universe expands."
+      }
+     ]
+    },
+    {
+     "text": "On this picture, dark energy took over only five to six billion years ago, when matter had thinned out enough.",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "only five to six billion years ago. At about that time, the gravitational force of matter had weakened enough in relation to the cosmological constant."
+      }
+     ]
+    },
+    {
+     "text": "CMB measurements from WMAP independently found dark energy to be about 70% of the universe.",
+     "cite": [
+      {
+       "src": "nasa-wmap-universe-content",
+       "quote": "Determined that dark energy, in the form of a cosmological constant, makes up about 70% of the universe, causing the expansion rate of the universe to speed up."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "The accelerating expansion is an established observation.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "The surprising conclusion was that the expansion of the Universe is not slowing down – quite to the contrary, it is accelerating."
+      },
+      {
+       "src": "nobel-physics-2011-summary",
+       "quote": "\"for the discovery of the accelerating expansion of the Universe through observations of distant supernovae\""
+      }
+     ]
+    },
+    {
+     "status": "supported-unresolved",
+     "text": "The physical nature of dark energy is unknown; simple vacuum-energy estimates disagree hugely with the measured amount.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "It is called dark energy and is a challenge for physics, a riddle that no one has managed to solve yet."
+      },
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "This constitutes a gigantic and still unexplained gap between theory and observation"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Dark energy is a kind of dark matter.",
+     "correction": "They share only the word 'dark': one pushes, the other pulls.",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "So we know both only by their effects – one is pushing, the other one is pulling. They only have the adjective “dark” in common."
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [
+    {
+     "text": "Dark energy might not be constant; fields grouped under the name quintessence are one alternative.",
+     "cite": [
+      {
+       "src": "nobel-physics-2011-popular",
+       "quote": "In physics there are many such force fields that collectively go by the name quintessence"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "expanding-universe-hubble-law"
+   ],
+   "related": [
+    "dark-matter",
+    "cosmological-multiverse-and-eternal-inflation"
+   ],
+   "terms": [
+    "dark-energy"
+   ],
+   "keywords": [
+    "dark energy",
+    "accelerating expansion",
+    "type Ia supernova",
+    "cosmological constant",
+    "Nobel 2011",
+    "Perlmutter",
+    "Riess",
+    "Schmidt"
+   ]
+  },
+  {
+   "slug": "neutrinos-and-hard-to-detect-particles",
+   "title": "Neutrinos and hard-to-detect particles",
+   "aliases": [],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "particle-physics"
+   ],
+   "summary": {
+    "text": "Neutrinos barely interact with matter yet are detected in huge underground tanks; their changing identities showed they have mass.",
+    "cite": [
+     {
+      "src": "nobel-physics-2015-popular",
+      "quote": "Neutrinos rush through space almost at the speed of light and hardly ever interact with matter."
+     },
+     {
+      "src": "nobel-physics-2015-popular",
+      "quote": "A far-reaching conclusion of the experiments is that the neutrino, for a long time considered to be massless, must have a mass."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Wolfgang Pauli proposed in 1930 a neutral, very light, weakly interacting particle to explain missing energy in beta decay.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "In December 1930, Pauli wrote a letter to his physicist colleagues whom he addressed as Dear Radioactive Ladies and Gentlemen."
+      },
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "In this letter he suggested that some of the energy is carried away by an electrically neutral, weakly interacting and very light particle."
+      }
+     ]
+    },
+    {
+     "text": "He feared it could never be detected, but Reines and Cowan detected neutrinos in 1956.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "“I have done a terrible thing, I have postulated a particle that cannot be detected”."
+      },
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "In June 1956, two American physicists, Frederick Reines (Nobel Prize laureate in 1995) and Clyde Cowan sent a telegram to Wolfgang Pauli – the neutrinos had left traces in their detector."
+      }
+     ]
+    },
+    {
+     "text": "Thousands of billions of neutrinos pass through your body every second almost without interacting.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "Thousands of billions of neutrinos are flowing through your body every second."
+      },
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "Neutrinos rush through space almost at the speed of light and hardly ever interact with matter."
+      }
+     ]
+    },
+    {
+     "text": "The Standard Model has three types of neutrino: electron, muon and tau.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "According to the Standard Model of particle physics there are three types of neutrinos – electron-neutrinos, muon-neutrinos and tau-neutrinos."
+      }
+     ]
+    },
+    {
+     "text": "Detectors are built deep underground to block noise from cosmic rays and radioactivity.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "neutrinos were hunted in colossal detectors built deep underground, in order to shield out noise from cosmic radiation from space and from spontaneous radioactive decays in the surroundings."
+      }
+     ]
+    },
+    {
+     "text": "Super-Kamiokande, a tank of 50,000 tonnes of water 1,000 metres underground, sees faint Cherenkov light flashes that reveal a neutrino's type and direction.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "Super-Kamiokande is a gigantic detector built 1,000 metres below the Earth’s surface. It consists of a tank, 40 metres high and as wide, filled with 50,000 tonnes of water."
+      },
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "The shape and intensity of the Cherenkov light reveals what type of neutrino it is caused by, and from where it comes."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Measurements of neutrinos from the Sun had come up short by as much as two thirds.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "but when carrying out measurements on Earth, up to two thirds of the calculated amount was missing."
+      }
+     ]
+    },
+    {
+     "text": "In 1998 Takaaki Kajita's team at Super-Kamiokande found that neutrinos switch type in flight, and in 2001 Arthur McDonald's team at SNO showed solar neutrinos do too.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "In 1998, Takaaki Kajita presented the discovery that neutrinos seem to undergo metamorphosis; they switch identities on their way to the Super-Kamiokande detector in Japan."
+      },
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "In 2001, the research group led by Arthur B. McDonald proved that these neutrinos, too, switch identities."
+      }
+     ]
+    },
+    {
+     "text": "SNO found fewer electron-neutrinos than expected, but the right total when all three types were counted.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "It was discovered that the electron-neutrinos were fewer than expected, while the total number of all three types of neutrinos combined still corresponded to expectations."
+      }
+     ]
+    },
+    {
+     "text": "This switching, called neutrino oscillation, happens because each neutrino type is a quantum mix of states with different masses.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "In quantum physics the electron-, muon- and tau-neutrinos are represented by superposed waves that correspond to neutrino states with different masses."
+      },
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "The probabilities vary from one location to another, they oscillate, and the neutrinos appear in their various identities."
+      }
+     ]
+    },
+    {
+     "text": "So neutrinos must have mass, a first apparent crack in the Standard Model.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "A far-reaching conclusion of the experiments is that the neutrino, for a long time considered to be massless, must have a mass."
+      },
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "The experiments have thus revealed the first apparent crack in the Standard Model."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Neutrino oscillation and hence neutrino mass are established by two independent experiments.",
+     "caveat": "The absolute neutrino mass has never been measured directly.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "A far-reaching conclusion of the experiments is that the neutrino, for a long time considered to be massless, must have a mass."
+      },
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "The mass of the neutrino is also estimated to be very small, although it has never been measured directly."
+      }
+     ]
+    },
+    {
+     "status": "theoretical",
+     "text": "Hidden-sector ideas, such as a 'Hidden Valley' of dark particles, remain untested theories.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "cern-dark-matter",
+       "quote": "One theory suggests the existence of a “Hidden Valley”, a parallel world made of dark matter having very little in common with matter we know."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [],
+   "history": [],
+   "openQuestions": [
+    {
+     "text": "Open questions include the neutrino masses, whether more than three types exist, and whether neutrinos are their own antiparticles.",
+     "cite": [
+      {
+       "src": "nobel-physics-2015-popular",
+       "quote": "What are the neutrinos’ masses? Why are they so lightweight? Are there more types than the three currently known? Are neutrinos their own antiparticles?"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [],
+   "related": [
+    "dark-matter",
+    "radioactive-decay-and-half-life",
+    "stellar-nuclear-fusion",
+    "searches-for-extra-dimensions"
+   ],
+   "terms": [
+    "neutrino-oscillation"
+   ],
+   "keywords": [
+    "neutrino",
+    "neutrino oscillation",
+    "Super-Kamiokande",
+    "SNO",
+    "Pauli",
+    "Nobel 2015",
+    "Cherenkov",
+    "hidden sector"
+   ]
+  },
+  {
+   "slug": "cosmological-multiverse-and-eternal-inflation",
+   "title": "Cosmological multiverse and eternal inflation",
+   "aliases": [],
+   "discipline": "astronomy",
+   "taxonomy": [
+    "astronomy",
+    "cosmology",
+    "multiverse-proposals"
+   ],
+   "summary": {
+    "text": "Eternal inflation proposes endless 'pocket' universes; critics question whether the idea makes any testable predictions.",
+    "cite": [
+     {
+      "src": "sep-cosmology",
+      "quote": "This leads to a global structure of “pocket” universes embedded within a larger multiverse."
+     },
+     {
+      "src": "sep-cosmology",
+      "quote": "And without such an account, the multiverse proposal does not have any testable consequences. If everything happens somewhere in the ensemble, then any potential observation is compatible with the theory."
+     }
+    ]
+   },
+   "status": "speculative",
+   "foundational": [
+    {
+     "text": "A multiverse proposal replaces our single universe with an ensemble of many universes.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "The multiverse response replaces a single, apparently finely-tuned universe within an ensemble of universes, combined with an appeal to anthropic selection."
+      }
+     ]
+    },
+    {
+     "text": "The most discussed version, eternal inflation, says the rapid early expansion of inflation never stops in some regions while it ends in others.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "Many cosmologists have argued in favor of a specific version of the multiverse called eternal inflation"
+      },
+      {
+       "src": "sep-cosmology",
+       "quote": "the rapid expansion hypothesized by inflationary cosmology continues until arbitrarily late times in some regions, and comes to an end (with a transition to slower expansion) in others."
+      }
+     ]
+    },
+    {
+     "text": "This would produce many 'pocket' or bubble universes inside a larger multiverse.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "This leads to a global structure of “pocket” universes embedded within a larger multiverse."
+      }
+     ]
+    },
+    {
+     "text": "String theory's landscape of possible vacuum states is sometimes paired with such ideas through anthropic reasoning.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "A further problem of string theory is that it appears to amount to many distinct theories"
+      },
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "Attempts to explain why we live in the particular vacuum that we do have recently given rise to appeals to the infamous anthropic principle"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Eternal inflation is not a guaranteed consequence of inflation, and accounts of how it arises rely on speculative physics.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "It is not clear, however, that EI is inevitable, as not all inflationary models, arguably including those favored by CMB observations, have the kind of potential that leads to EI."
+      },
+      {
+       "src": "sep-cosmology",
+       "quote": "Accounts of how inflation leads to EI rely on speculative physics."
+      }
+     ]
+    },
+    {
+     "text": "As Alan Guth put it, in eternal inflation anything that can happen will happen, infinitely often.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "“anything that can happen will happen; in fact, it will happen an infinite number of times”."
+      }
+     ]
+    },
+    {
+     "text": "One hoped-for test is finding scars of collisions between bubbles on the cosmic microwave background.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "the remnants of collisions between neighboring “bubbles”, left on the CMB sky (Aguirre & Johnson 2011)."
+      }
+     ]
+    },
+    {
+     "text": "But a multiverse need not leave such traces at all.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "there is no expectation that a multiverse theory would generically predict such traces"
+      }
+     ]
+    },
+    {
+     "text": "Assigning probabilities across infinitely many pockets runs into the 'measure problem'.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "The most widely discussed challenge in the physics literature is the “measure problem”: roughly, how to assign “size” to different regions of the multiverse"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "speculative",
+     "text": "No observation has confirmed a multiverse; the most cited supporting argument is Weinberg's prediction of the cosmological constant.",
+     "caveat": "The argument depends on unresolved assumptions about how constants vary between pockets.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "The most widely cited evidence in favor of a multiverse is Weinberg’s prediction for the value of"
+      },
+      {
+       "src": "sep-cosmology",
+       "quote": "The assumption that the formation of pocket universes leads to variation in constants is just an assumption, which is not yet justified by a plausible, well-tested dynamical theory."
+      }
+     ]
+    },
+    {
+     "status": "philosophical",
+     "text": "Critics argue that without a solution to the measure problem the multiverse proposal has no testable consequences.",
+     "caveat": "This is the view of the SEP entry's authors; others disagree.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "And without such an account, the multiverse proposal does not have any testable consequences. If everything happens somewhere in the ensemble, then any potential observation is compatible with the theory."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Scientists have observed other universes.",
+     "correction": "No other universe has been observed; the idea rests on speculative extrapolation.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "Claims that we occupy one of infinitely many possible pocket universes, filled with an infinity of other observers, rest on an enormous and speculative extrapolation."
+      },
+      {
+       "src": "sep-cosmology",
+       "quote": "Accounts of how inflation leads to EI rely on speculative physics."
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [
+    {
+     "text": "Whether eternal inflation undermines the testability of inflation itself is an open debate.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "The main points of debate regard whether EI is a disaster for inflation, undermining the possibility of testing inflation at all"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "expanding-universe-hubble-law"
+   ],
+   "related": [
+    "string-theory-and-m-theory",
+    "testability-and-falsifiability",
+    "dark-energy"
+   ],
+   "terms": [
+    "eternal-inflation"
+   ],
+   "keywords": [
+    "multiverse",
+    "eternal inflation",
+    "pocket universe",
+    "bubble universe",
+    "measure problem",
+    "anthropic",
+    "landscape"
+   ]
+  },
+  {
+   "slug": "testability-and-falsifiability",
+   "title": "Testability and falsifiability",
+   "aliases": [
+    "falsificationism"
+   ],
+   "discipline": "philosophy",
+   "taxonomy": [
+    "philosophy",
+    "philosophy-physics",
+    "testability"
+   ],
+   "summary": {
+    "text": "Popper proposed that a theory is scientific if some possible observation could prove it wrong; string theory and multiverse ideas test this.",
+    "cite": [
+     {
+      "src": "sep-popper",
+      "quote": "These factors combined to make Popper take falsifiability as his criterion for demarcating science from non-science"
+     },
+     {
+      "src": "sep-cosmology",
+      "quote": "And without such an account, the multiverse proposal does not have any testable consequences. If everything happens somewhere in the ensemble, then any potential observation is compatible with the theory."
+     }
+    ]
+   },
+   "status": "philosophical",
+   "foundational": [
+    {
+     "text": "Karl Popper proposed falsifiability as the dividing line between science and non-science.",
+     "cite": [
+      {
+       "src": "sep-popper",
+       "quote": "These factors combined to make Popper take falsifiability as his criterion for demarcating science from non-science"
+      }
+     ]
+    },
+    {
+     "text": "His key point is an asymmetry: no amount of observation proves a universal law, but one genuine counter-example can refute it.",
+     "cite": [
+      {
+       "src": "sep-popper",
+       "quote": "it is logically impossible to verify a universal proposition by reference to experience (as Hume saw clearly), but a single genuine counter-instance falsifies the corresponding universal law."
+      }
+     ]
+    },
+    {
+     "text": "Supporting evidence only counts if it comes from a risky prediction that could have turned out false.",
+     "cite": [
+      {
+       "src": "sep-popper",
+       "quote": "should count scientifically only if it is the positive result of a genuinely “risky” prediction, which might conceivably have been false."
+      }
+     ]
+    },
+    {
+     "text": "Popper admired Einstein's relativity for making risky predictions, such as light bending near massive bodies, confirmed in 1919.",
+     "cite": [
+      {
+       "src": "sep-popper",
+       "quote": "that light is deflected towards solid bodies—confirmed by Eddington’s experiments in 1919"
+      }
+     ]
+    },
+    {
+     "text": "Popper did not dismiss non-scientific ideas as worthless; he accepted they can be enlightening.",
+     "cite": [
+      {
+       "src": "sep-popper",
+       "quote": "Popper is not a positivist and acknowledges that unscientific theories may be enlightening"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "In practice, deciding whether an observation really falsifies a theory is complicated by measurement error and bias.",
+     "cite": [
+      {
+       "src": "sep-popper",
+       "quote": "Methodologically, however, the situation is complex: decisions about whether to accept an apparently falsifying observation as an actual falsification can be problematic"
+      }
+     ]
+    },
+    {
+     "text": "Scientists often keep theories despite conflicting evidence.",
+     "cite": [
+      {
+       "src": "sep-popper",
+       "quote": "scientific theories are often retained even though much of the available evidence conflicts with them, or is anomalous with respect to them."
+      }
+     ]
+    },
+    {
+     "text": "Imre Lakatos argued that big theories are protected by a belt of auxiliary hypotheses rather than toppled by single tests.",
+     "cite": [
+      {
+       "src": "sep-popper",
+       "quote": "they are “tenaciously protected from refutation by a vast ‘protective belt’ of auxiliary hypotheses” (Lakatos 1978: 4)"
+      }
+     ]
+    },
+    {
+     "text": "Some argue loop quantum gravity is more falsifiable than string theory, though how to observe its predictions is still unclear.",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "Proponents of this approach argue that this makes the theory more susceptible to falsification, and thus more scientific (in the sense of Popper; see the entry on Karl Popper) than string theory"
+      },
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "However, it is still quite unclear, in practice and even in principle, how one might actually observe these quantities."
+      }
+     ]
+    },
+    {
+     "text": "Critics of the multiverse say that if everything happens somewhere, any observation fits the theory.",
+     "cite": [
+      {
+       "src": "sep-cosmology",
+       "quote": "And without such an account, the multiverse proposal does not have any testable consequences. If everything happens somewhere in the ensemble, then any potential observation is compatible with the theory."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "philosophical",
+     "text": "Whether string theory and multiverse proposals count as testable science is an ongoing philosophical debate, not a settled result.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-quantum-gravity",
+       "quote": "String theory, in particular, is plagued by a lack of experimentally testable predictions because of the tremendous number of distinct ground or vacuum states in the theory"
+      },
+      {
+       "src": "sep-cosmology",
+       "quote": "And without such an account, the multiverse proposal does not have any testable consequences. If everything happens somewhere in the ensemble, then any potential observation is compatible with the theory."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [],
+   "history": [
+    {
+     "text": "Popper's key work, Logik der Forschung, appeared in Vienna in 1935.",
+     "cite": [
+      {
+       "src": "sep-popper",
+       "quote": "1935, Logik der Forschung, Vienna: Julius Springer"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [],
+   "related": [
+    "string-theory-and-m-theory",
+    "cosmological-multiverse-and-eternal-inflation",
+    "searches-for-extra-dimensions"
+   ],
+   "terms": [
+    "falsifiability"
+   ],
+   "keywords": [
+    "falsifiability",
+    "Popper",
+    "demarcation",
+    "testability",
+    "Lakatos",
+    "pseudoscience"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "slug": "dimension",
+   "term": "Dimension",
+   "discipline": "mathematics",
+   "concept": "dimensions-and-degrees-of-freedom",
+   "definition": "One of the independent numbers (coordinates) needed to specify an object, position or observation.",
+   "cite": [
+    {
+     "src": "banchoff-beyond3d-coordinates",
+     "quote": "Common to almost all of these ideas of dimensions are lists of numbers, coordinates that specify some quantity associated with an object or a phenomenon."
+    }
+   ]
+  },
+  {
+   "slug": "degrees-of-freedom",
+   "term": "Degrees of freedom",
+   "discipline": "mathematics",
+   "concept": "dimensions-and-degrees-of-freedom",
+   "definition": "The number of independent ways a system can move or vary; engineers' way of counting dimensions.",
+   "cite": [
+    {
+     "src": "banchoff-beyond3d-meanings",
+     "quote": "One very common way of thinking of dimensions is to look at what engineers call \"degrees of freedom.\""
+    }
+   ]
+  },
+  {
+   "slug": "tesseract",
+   "term": "Tesseract (hypercube)",
+   "discipline": "mathematics",
+   "concept": "higher-dimensional-geometry",
+   "definition": "The four-dimensional cube, made by moving a cube perpendicular to itself; it has 16 corners and 32 edges.",
+   "cite": [
+    {
+     "src": "banchoff-beyond3d-cube-faces",
+     "quote": "We know that we can generate a hypercube by taking an ordinary cube and moving it in a direction perpendicular to itself."
+    },
+    {
+     "src": "banchoff-beyond3d-cube-edges",
+     "quote": "Thus the number of edges in a four-cube is 2 times 12 plus 8 for a total of 32."
+    }
+   ]
+  },
+  {
+   "slug": "compactification",
+   "term": "Compactification",
+   "discipline": "physics",
+   "concept": "kaluza-klein-and-extra-dimensions",
+   "definition": "Making extra space dimensions close in on themselves, so small that they are hidden.",
+   "cite": [
+    {
+     "src": "cerncourier-fifth-dimension-century",
+     "quote": "by making the extra dimensions of space close in upon themselves, the mechanism dubbed compactification, one could generate new gauge symmetries, and thus particles, in the resulting four-dimensional theory."
+    }
+   ]
+  },
+  {
+   "slug": "kaluza-klein-tower",
+   "term": "Kaluza–Klein tower",
+   "discipline": "physics",
+   "concept": "kaluza-klein-and-extra-dimensions",
+   "definition": "The series of ever heavier copies of a particle that a compact extra dimension would produce.",
+   "cite": [
+    {
+     "src": "cerncourier-fifth-dimension-century",
+     "quote": "every particle therefore acquires a “Kaluza–Klein tower” of ever heavier copies, one for each allowed integer momentum along the circle."
+    }
+   ]
+  },
+  {
+   "slug": "brane",
+   "term": "Brane",
+   "discipline": "physics",
+   "concept": "string-theory-and-m-theory",
+   "definition": "An extended object in string theory (such as a D-brane); in some models our particles are confined to a three-dimensional brane.",
+   "cite": [
+    {
+     "src": "sep-quantum-gravity",
+     "quote": "Despite the consideration of ever more exotic objects — strings, \\(p\\)-branes, D-branes, etc. — these objects are still understood as propagating in a background spacetime."
+    },
+    {
+     "src": "cerncourier-lhc-extra-dimension",
+     "quote": "In its simplest form, the RS idea contains two fundamental 3D branes: one on which most if not all SM particles live, and one on which gravity lives."
+    }
+   ]
+  },
+  {
+   "slug": "dark-matter",
+   "term": "Dark matter",
+   "discipline": "astronomy",
+   "concept": "dark-matter",
+   "definition": "Matter that emits, absorbs and reflects no light and is known only from its gravitational effects.",
+   "cite": [
+    {
+     "src": "nasa-dark-matter",
+     "quote": "So dark matter doesn't absorb, reflect, or emit any light."
+    },
+    {
+     "src": "cern-dark-matter",
+     "quote": "researchers have been able to infer the existence of dark matter only from the gravitational effect it seems to have on visible matter."
+    }
+   ]
+  },
+  {
+   "slug": "dark-energy",
+   "term": "Dark energy",
+   "discipline": "astronomy",
+   "concept": "dark-energy",
+   "definition": "The name given to whatever is causing the universe's expansion to accelerate.",
+   "cite": [
+    {
+     "src": "nasa-dark-matter",
+     "quote": "Dark energy is the name scientists have given to whatever is causing our universe to expand at an accelerating rate over time"
+    }
+   ]
+  },
+  {
+   "slug": "wimp",
+   "term": "WIMP (weakly interacting massive particle)",
+   "discipline": "physics",
+   "concept": "dark-matter",
+   "definition": "A hypothetical heavy, slow particle that passes almost freely through matter; a favoured but unconfirmed dark-matter candidate.",
+   "cite": [
+    {
+     "src": "nasa-dark-matter",
+     "quote": "WIMPs are hypothetical particles that are big, heavy, and slow-moving."
+    },
+    {
+     "src": "nasa-dark-matter",
+     "quote": "Scientists think WIMPs interact with gravity and possibly other forces, but in a way that allows these particles to pass through normal matter almost seamlessly."
+    }
+   ]
+  },
+  {
+   "slug": "neutrino-oscillation",
+   "term": "Neutrino oscillation",
+   "discipline": "physics",
+   "concept": "neutrinos-and-hard-to-detect-particles",
+   "definition": "The switching of neutrinos between electron, muon and tau types as they travel, which requires them to have mass.",
+   "cite": [
+    {
+     "src": "nobel-physics-2015-popular",
+     "quote": "The probabilities vary from one location to another, they oscillate, and the neutrinos appear in their various identities."
+    },
+    {
+     "src": "nobel-physics-2015-popular",
+     "quote": "A far-reaching conclusion of the experiments is that the neutrino, for a long time considered to be massless, must have a mass."
+    }
+   ]
+  },
+  {
+   "slug": "falsifiability",
+   "term": "Falsifiability",
+   "discipline": "philosophy",
+   "concept": "testability-and-falsifiability",
+   "definition": "Popper's criterion that a scientific theory must be open to refutation by some possible observation.",
+   "cite": [
+    {
+     "src": "sep-popper",
+     "quote": "These factors combined to make Popper take falsifiability as his criterion for demarcating science from non-science"
+    },
+    {
+     "src": "sep-popper",
+     "quote": "it is logically impossible to verify a universal proposition by reference to experience (as Hume saw clearly), but a single genuine counter-instance falsifies the corresponding universal law."
+    }
+   ]
+  },
+  {
+   "slug": "eternal-inflation",
+   "term": "Eternal inflation",
+   "discipline": "astronomy",
+   "concept": "cosmological-multiverse-and-eternal-inflation",
+   "definition": "A speculative proposal that inflation continues forever in some regions, producing many 'pocket' universes.",
+   "cite": [
+    {
+     "src": "sep-cosmology",
+     "quote": "the rapid expansion hypothesized by inflationary cosmology continues until arbitrarily late times in some regions, and comes to an end (with a transition to slower expansion) in others."
+    },
+    {
+     "src": "sep-cosmology",
+     "quote": "This leads to a global structure of “pocket” universes embedded within a larger multiverse."
+    }
+   ]
+  }
+ ],
+ "records": [],
+ "gaps": [
+  "Einstein Online (einstein-online.info) extra-dimensions and strings pages: fetch errors (500/404); Kaluza-Klein dictionary entry redirected to home page; used CERN Courier instead.",
+  "Kaluza publication year 1921: the fetched CERN Courier history gives 1919 (submission to Einstein) and says Einstein changed his mind 'by 1921' but does not state a 1921 publication; text phrased accordingly.",
+  "Fermilab neutrino FAQ (fnal.gov): blocked by robots.txt; CERN neutrino page 404. Neutrino content sourced from Nobel 2015 popular information.",
+  "Hidden-sector particles beyond the CERN 'Hidden Valley' sentence: no dedicated source read; kept as one theoretical line.",
+  "Dark-matter direct-detection experiments (e.g. xenon detectors) and their null results: no source fetched.",
+  "Swarthmore Math Images tesseract page timed out; tesseract counts sourced from Banchoff (Brown).",
+  "Up-to-date (post-2017) LHC extra-dimension limits: only the 2017 CERN Courier feature and the 2026 history article's ADD statement were read.",
+  "IEP multiverse article and SEP dark-matter entry: 404.",
+  "Perimeter Institute pages: not attempted within budget."
+ ]
+}

@@ -885,3 +885,36 @@ A sixth mode (periwinkle #82b1ff) with a shared **depth switch** (`src/ui/Depth.
 * 30 reference checks recomputed with the views' own code against printed values: USSA 1976 (tropopause 216.65 K, 101,325 Pa); NSSDCA equatorial gravity (5 worlds, 3 %), sunlight by distance (4, 2 %), black-body temperatures (4, 1 %), scale heights (3, 6 %), Earth's atmosphere mass (6 %); Rose 303 K; insolation global mean S₀/4; GCB budget closure; EDGAR sum; waste heat 0.04 W/m²; cement 0.52; PMEL ~30 %; sea-ice trend vs NASA 12.2 %; NCA5 °F→°C; Sweet m→ft. One recorded finding (NSSDCA Pluto black body) must stay a disagreement.
 * Citation audit (`meteorology-audit.test.ts`): every quote in the 13 Meteorology datasets has an own, inherited or paired source, and every source id named in them resolves (> 200 quotes and ids checked).
 * **Tests:** `meteorology-validation.test.ts` (31), `meteorology-audit.test.ts` (15); browser tests 143–144.
+
+## 84 Phase 31: four environments (Time, Alternate Dimensions, Psychology & Perception)
+
+Pure models, one file each, with tests in `tests/science/phase31-models.test.ts` (25 tests). Each simulation states its fidelity in the page (quantitative, qualitative or conceptual). Sources for each are in the environment's concept pages and `sources/p31.ts`.
+
+### 84.1 Clocks in motion and in gravity (`relativistic-clocks`): `src/modes/sim/time/clocksModel.ts`
+Clock at Schwarzschild radius *r* around a non-rotating mass, moving tangentially at coordinate speed *v*. Rate ratio against a reference clock, first-order (weak-field) split into a gravity part and a speed part, and the exact formula. Presets: GPS satellite, airliner, ISS-like orbit, neutron-star surface. On the GPS preset the page shows +38.4 µs/day (gravity +45.7, speed −7.2 µs/day), which matches the hand calculation in HANDOFF_PHASE31_1.
+### 84.2 Spacetime diagram (`spacetime-diagram`): `src/modes/sim/time/spacetimeModel.ts`
+Lorentz transformation for a frame moving at β = v/c along *x*, with c = 1 (times in seconds, distances in light-seconds). Simultaneity lines, light cones and the event coordinates in both frames.
+### 84.3 Entropy and the arrow of time (`entropy-urn`): `src/modes/sim/time/entropyModel.ts`
+Ehrenfest urn: *N* labelled particles in two halves, one random particle moves each step. Seeded. The page shows the approach to equilibrium and the exact expected relaxation ⟨n_t⟩ − N/2 = (n₀ − N/2)(1 − 2/N)^t.
+### 84.4 Body clock and sleep pressure (`circadian-two-process`): `src/modes/sim/time/twoProcessModel.ts`
+Borbély's two-process model: S(t) rises exponentially during wake and falls during sleep; a circadian process C(t) = sin(2π(t − φ)/24 h) moves the sleep and wake thresholds. The time constants, threshold levels and amplitude are literature values (cited in the spec). Describes timing tendencies of a typical adult; not a prediction for any person. Qualitative.
+### 84.5 Reproducing durations (`time-reproduction`): `src/modes/sim/time/perceptionStats.ts` (statistics shared with the reaction-time and Müller-Lyer views)
+The page shows the regression towards the middle of the range that Vierordt's (1868) and later work describe. Only the statistics are computed; nothing is stored.
+### 84.6 Electron double slit (`electron-double-slit`): `src/modes/sim/dimensions/doubleSlitModel.ts`
+Electron wavelength from the accelerating voltage, λ = h/√(2 m_e e V) (non-relativistic), two-slit interference with a seeded sample of detection events. Quantitative.
+### 84.7 Four-dimensional cube (`hypercube-projection`): `src/modes/sim/dimensions/hypercubeModel.ts`
+Vertices at all ±1 coordinates, edges between vertices differing in one coordinate. Projections of the *n*-cube for *n* = 2 to 5 with perspective or orthographic projection. Exact geometry.
+### 84.8 Superposition and decoherence (`decoherence-qubit`): `src/modes/sim/dimensions/qubitModel.ts`
+Two-path system as a 2×2 density matrix ρ = [[p, c], [c*, 1 − p]]. Fringe visibility is 2|c| (Born rule). Decoherence is shown as |c| shrinking while p is unchanged (SEP's description of suppressed interference). The exponential decay of |c| is an illustrative choice, not from any source; real rates depend on the system and environment (qualitative fidelity).
+### 84.9 Schrödinger's cat (`schrodingers-cat`)
+A stage-driven walk through the thought experiment. The one computed quantity is the decay probability 1 − e^(−t ln 2 / T½) for an illustrative half-life (5–120 min, not a real isotope). Interpretation texts (Copenhagen, many-worlds, pilot wave, collapse, decoherence) come from the concept registry.
+### 84.10 Müller-Lyer (`muller-lyer`): `src/modes/sim/perception/MullerLyerView.tsx`
+Self-experiment: the participant adjusts the length of the lower figure until both figures look equal. The equal-length truth is shown only on request, and the page does not show the number. Results are held in the page only.
+### 84.11 Reaction time and choices (`reaction-time`): `src/modes/sim/perception/ReactionTimeView.tsx`
+Hick–Hyman choice reaction time: mean RT against log₂(*n*) for *n* = 1, 2, 4, 8 targets, with a straight-line fit RT = a + b·log₂(*n*) and ±1 sd bars. Responses under 100 ms are discarded as anticipations. Results are held in the page only.
+### 84.12 Clustering illusion (`clustering-illusion`): `src/modes/sim/perception/clusteringModel.ts`
+Complete spatial randomness: *n* points placed independently and uniformly in a unit square. The participant judges which pattern is random; the page shows a Clark–Evans nearest-neighbour ratio for both patterns.
+### 84.13 Sleep hypnogram (`sleep-hypnogram`): `src/modes/sim/perception/hypnogramModel.ts`
+CONCEPTUAL. An illustrative night built from NHLBI and NINDS's qualitative pattern: NREM–REM cycles of 80–100 minutes, 4–6 per night, the first REM about 90 minutes after sleep onset, N3 concentrated in the first half of the night. Not a measured or individual night.
+### 84.14 Cultural transmission (`cultural-transmission`): `src/modes/sim/perception/transmissionModel.ts`
+Frequency-dependent copying, p′ = p + D·p(1 − p)(2p − 1), with −2 < D < 1: D = 0 is unbiased copying, D > 0 conformist (the majority variant is over-adopted), D < 0 anti-conformist. Boyd and Richerson's conformity model as given by Denton et al. (2020, 2021, PNAS). A finite population adds binomial sampling, so chance alone moves frequencies (drift). Seeded.

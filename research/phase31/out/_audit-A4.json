@@ -1,0 +1,293 @@
+{
+ "auditor": "A4",
+ "items": [
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "summary",
+   "text": "The brain has no dedicated time sense; durations are estimated by attention and memory, so felt time drifts from clock time in regular, measurable ways.",
+   "verdict": "OVERREACH",
+   "why": "Quote says time perception is derived indirectly via physiological and cognitive processes and is inaccurate and easily biased. 'Attention and memory' as the mechanisms and 'regular, measurable ways' are not in the quote. 'No dedicated time sense' goes further than the quote's 'researchers assume'.",
+   "rewrite": "Researchers assume our sense of time is built indirectly from physiological and cognitive processes, so it is inaccurate and easily biased."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "foundational",
+   "text": "Clocks measure physical time; psychologists study something different: how long an interval seems to a person, which they infer indirectly and get wrong in predictable ways.",
+   "verdict": "OVERREACH",
+   "why": "Quote gives 'inaccurate and easily biased', not 'wrong in predictable ways'. The clock-versus-psychology framing is not quoted.",
+   "rewrite": "Researchers assume that people's sense of time is derived indirectly from physiological and cognitive processes, which makes it inaccurate and easily biased."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "foundational",
+   "text": "When people reproduce a set of durations, they tend to stretch the short ones and shrink the long ones, pulling all answers toward the middle; this is called the central-tendency effect or Vierordt's law.",
+   "verdict": "OVERREACH",
+   "why": "Quotes do not say the tasks were reproductions of a set of durations ('these tasks' is unspecified). 'Pulling all answers toward the middle' is a fair gloss of the quote.",
+   "rewrite": "In these timing tasks, durations shorter than the central tendency are overestimated and longer ones underestimated; this is called the central-tendency effect, often referred to as Vierordt's law."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "foundational",
+   "text": "The best-known model imagines an inner clock: a pacemaker emits pulses, and an attention-controlled switch lets them pile up in an accumulator whose count stands for the duration.",
+   "verdict": "OVERREACH",
+   "why": "'Best-known model' is not in the quote, and neither is 'whose count stands for the duration'. The quote only describes the switch letting pacemaker pulses collect in an accumulator.",
+   "rewrite": "In the internal-clock model, a switch controlled by attention closes and lets pulses from a pacemaker ('clock ticks') collect in an accumulator."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "intermediate",
+   "text": "The central-tendency pattern is usually explained by memory: what you perceive now is blended with a memory of all the durations you have met before.",
+   "verdict": "OVERREACH",
+   "why": "'Usually explained' is not in the quote, which states one account without saying how common it is.",
+   "rewrite": "One explanation is that the internal representation of a duration mixes what is actually perceived with a memory of all the previous durations."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "intermediate",
+   "text": "A Bayesian model predicted, and a reproduction experiment confirmed, that presenting durations in a slowly drifting order produces less central tendency than presenting them in random order.",
+   "verdict": "OVERREACH",
+   "why": "Quote says only that the model predicted the effect. No experiment confirming it is quoted.",
+   "rewrite": "A Bayesian model predicted that a slowly changing random-walk sequence of durations produces less central tendency than a random sequence of the same durations."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "intermediate",
+   "text": "For retrospective estimates, the contextual-change idea holds that an interval seems longer when more changes from it can be recalled; in one study, people who saw the room lighting change judged the same interval as longer.",
+   "verdict": "OVERREACH",
+   "why": "The contextual-change idea and its recall mechanism are not quoted. 'Room lighting' is not in the quote, which says only 'exposed to change'.",
+   "rewrite": "In one study, people exposed to change judged a target interval as significantly longer than people who were not exposed to it."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "intermediate",
+   "text": "The attentional-gate model adds a gate to the inner clock: the more attention you give to time, the wider the gate opens and the more pulses get counted.",
+   "verdict": "OVERREACH",
+   "why": "Quote says the gate regulates how many pacemaker signals are counted. It does not say that more attention to time opens the gate wider.",
+   "rewrite": "The attentional-gate model adds a gate that regulates how many pacemaker signals are counted by the accumulator during an interval."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "evidence",
+   "text": "Prospective judgements come out longer than retrospective ones; a meta-analysis by Block and Zakay that compared the two directly could draw on only 20 experiments.",
+   "verdict": "OVERREACH",
+   "why": "status: 'established' is too strong. The quotes give one field study's result, and the meta-analysis is quoted only for how few experiments it had, not for its findings; 'supported-unresolved' fits better. text: the general claim 'Prospective judgements come out longer' rests on that single study in these quotes.",
+   "rewrite": "A meta-analysis by Block and Zakay found only 20 valid experiments that compared prospective and retrospective judgements directly; one later study found time was perceived as longer in the prospective condition, with equal variability."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "evidence",
+   "text": "Timing becomes less precise for longer durations (scalar variability), a pattern found in behaviour and treated as a benchmark that any timing model should reproduce.",
+   "verdict": "OVERREACH",
+   "why": "status: 'established' is acceptable for scalar variability as the review states it. text: 'found in behaviour' and 'a benchmark that any timing model should reproduce' are not in the quotes.",
+   "rewrite": "Timing a longer duration is less precise, because variance grows in proportion to the duration (scalar variability, or Weber's law); whether psychological and physical time are linearly related is still disputed."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "evidence",
+   "text": "Vierordt described over-estimation of short and under-estimation of long durations in 1868; one recent analysis argues the effect is mainly caused by the common lab habit of presenting durations in random order.",
+   "verdict": "OVERREACH",
+   "why": "status: 'supported-unresolved' fits one modelling paper. text: this item's quotes do not mention 'random order', and 'mainly' is not quoted (the quote says the protocol causes it).",
+   "rewrite": "Vierordt described over-estimation of short and under-estimation of long durations in 1868; one recent analysis concluded that the effect is caused by an unnatural but widely used experimental protocol."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "evidence",
+   "text": "Rival accounts explain psychological time purely through attention and memory, with no internal clock at all.",
+   "verdict": "OVERREACH",
+   "why": "status: 'theoretical' fits. text: the quote says 'purely cognitive explanation', not 'attention and memory', and calls it 'some interesting research', not rival accounts in general.",
+   "rewrite": "Some research offers a purely cognitive explanation of psychological time and timing, with no internal clock."
+  },
+  {
+   "file": "R10",
+   "slug": "subjective-time-perception",
+   "field": "openQuestions",
+   "text": "Whether timing really obeys the scalar property in all ranges, and whether an internal clock is needed at all, are still debated.",
+   "verdict": "OVERREACH",
+   "why": "The quotes say the scalar property is 'taken for granted' and that the model's relevance to brain mechanisms is unclear. 'In all ranges' and 'whether an internal clock is needed at all' are not in them.",
+   "rewrite": "Some researchers argue the scalar property is taken for granted too readily, and how the pacemaker-accumulator model relates to brain mechanisms is unclear."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "summary",
+   "text": "Attention, emotion, memory and routine shift how long time seems; some popular claims, such as fear really slowing perception, fail when tested.",
+   "verdict": "OVERREACH",
+   "why": "Quote covers only memory: time-slowing is a matter of recollection, not perception. Attention, emotion and routine are not in it. 'Fail when tested' overstates 'our findings suggest'.",
+   "rewrite": "A study of a frightening event suggests that time seeming to slow down comes from how the event is remembered, not from perception itself."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "foundational",
+   "text": "Watching a pot puts all your attention on time, and on the attentional-gate account that makes the wait feel long.",
+   "verdict": "OVERREACH",
+   "why": "Watching a pot is not in the quote. Neither is the conclusion that the wait feels long: the quote only says the gate is wide open and the count is high.",
+   "rewrite": "On the attentional-gate account, when timing is prospective the gate opens wide and many pacemaker signals are counted."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "foundational",
+   "text": "If you know you will be asked about the time, a harder task while you wait tends to make the interval seem shorter, because it leaves less attention for time.",
+   "verdict": "OVERREACH",
+   "why": "The quote does not limit the effect to cases where you know you will be asked (prospective), and the reason 'because it leaves less attention for time' is not quoted.",
+   "rewrite": "The more demanding the task performed during an interval, the shorter people estimate that interval to be."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "foundational",
+   "text": "In a free-fall experiment, people dropped 31 m into a net later said their own fall lasted 36% longer than other people's, yet they could not see fast flicker any better during the fall.",
+   "verdict": "OVERREACH",
+   "why": "Quote says 'no evidence of increased temporal resolution'. 'Could not see fast flicker any better' is not quoted and claims more.",
+   "rewrite": "In a free-fall experiment, people who fell 31 m into a net later estimated their own fall as 36% longer than others' falls, but no evidence was found that their temporal resolution increased."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "foundational",
+   "text": "Lucid dreamers, who know they are dreaming, can signal with agreed left-right eye movements that show up on sleep recordings, letting researchers time actions inside a dream.",
+   "verdict": "OVERREACH",
+   "why": "'Who know they are dreaming' (the definition of lucid dreaming) is not in the quote, and neither is 'agreed' in advance.",
+   "rewrite": "Lucid dreamers can mark events in a dream with a specific pattern of eye movements (e.g. left-right-left-right) that can be identified objectively on an EOG recording."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "intermediate",
+   "text": "The ratio theory says each year is a smaller slice of an older person's life: 5 years is 50% of a 10-year-old's life but 12.5% of a 40-year-old's.",
+   "verdict": "OVERREACH",
+   "why": "The name 'ratio theory' is not in the quote. Only the arithmetic example is given.",
+   "rewrite": "One view notes that a fixed span is a smaller share of an older person's life: 5 years is 50% of a 10-year-old's life but only 12.5% of a 40-year-old's."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "intermediate",
+   "text": "In one holiday study, people judged the last part of their holiday as shorter, and a regular job as passing faster than unusual work; the authors put this down to routine leaving less to remember.",
+   "verdict": "OVERREACH",
+   "why": "'Unusual work' is not in the quote, and the authors' explanation (routine leaves less to remember) is not quoted.",
+   "rewrite": "In one study, the last part of a holiday was judged shorter, and time was judged to pass faster in a regular job."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "evidence",
+   "text": "Fear made the free fall seem longer in memory, but no increase in temporal resolution was found, so the study found no support for perception itself running in slow motion.",
+   "verdict": "OVERREACH",
+   "why": "status: 'supported-unresolved' fits. text: the quotes do not say fear made the fall seem longer in memory. They give only the 7 duration judges and the lack of evidence for slow motion.",
+   "rewrite": "The free-fall study (7 participants gave duration judgements) found no evidence that subjective time as a whole runs in slow motion during frightening events."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "evidence",
+   "text": "Across three experiments, anxiety from the threat of an unpredictable shock made people underestimate durations, with a medium-to-large pooled effect.",
+   "verdict": "OVERREACH",
+   "why": "status: 'supported-unresolved' fits. text: 'three experiments' and 'threat of an unpredictable shock' are not in the quote, which says only 'induced anxiety' and gives a meta-analytic d = 0.68.",
+   "rewrite": "Under induced anxiety, participants significantly underestimated time (pooled effect size d = 0.68, 95% CI 0.42-0.94)."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "evidence",
+   "text": "The same team could not reproduce an earlier finding that fear makes people overestimate time, so the direction of emotional effects is not settled.",
+   "verdict": "OVERREACH",
+   "why": "status: 'supported-unresolved' fits. text: the conclusion that 'the direction of emotional effects is not settled' is not in the quote, which reports only the failed replication.",
+   "rewrite": "In two further studies, the same team could not replicate earlier findings that fear leads to time overestimation."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "evidence",
+   "text": "A UK and Iraq survey found that being over 55 was not linked to feeling Christmas or Ramadan come round faster; attention to time and enjoyment predicted the feeling better.",
+   "verdict": "OVERREACH",
+   "why": "status: 'supported-unresolved' fits. text: UK and Iraq, Christmas and Ramadan are not in the quotes, and 'predicted the feeling better' is not quoted.",
+   "rewrite": "A survey about annual events found no association between being over 55 and feeling that time passes faster; the feeling was consistently predicted by prospective function, enjoyment of the event and attention to time."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "evidence",
+   "text": "The ratio theory of ageing and time is hard to test and lacks empirical support.",
+   "verdict": "OVERREACH",
+   "why": "status: 'unsupported' fits. text: the quote says 'an approach', and nothing in it identifies that approach as the ratio theory of ageing.",
+   "rewrite": "The ratio-of-lifetime approach is hard to study empirically and so lacks empirical support."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "evidence",
+   "text": "In three surveys, the number of life events or memories people reported from the last 5 years did not predict how fast those years felt.",
+   "verdict": "OVERREACH",
+   "why": "status: 'supported-unresolved' fits. text: 'from the last 5 years' is not in the quotes.",
+   "rewrite": "In three surveys (N = 293, 263 and 262), passage-of-time judgements were not predicted by the number of events or memories people reported."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "history",
+   "text": "In early REM-sleep research, sleepers woken 5 or 15 minutes into REM sleep usually guessed correctly which length of dream they had had.",
+   "verdict": "OVERREACH",
+   "why": "'Early REM-sleep research' is not in the quotes, which give no date.",
+   "rewrite": "In one study, sleepers woken 5 or 15 minutes after REM onset judged correctly which length of dream they had had in 92 of 111 awakenings (83%)."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "openQuestions",
+   "text": "A slowing inner clock in old age is sometimes offered as the reason years fly, but that explanation looks implausible given where age effects do and do not appear.",
+   "verdict": "OVERREACH",
+   "why": "The quote breaks off at 'as evidence shows', so the reason ('given where age effects do and do not appear') is not quoted.",
+   "rewrite": "A robustly observed slowing of the internal clock with age is sometimes offered as the reason time speeds up with age, but this interpretation has been called implausible."
+  },
+  {
+   "file": "R10",
+   "slug": "influences-on-felt-time",
+   "field": "misconception",
+   "text": "In the free-fall test, people did not read rapid flicker any better while falling; the stretched time appeared only when they remembered the fall.",
+   "verdict": "OVERREACH",
+   "why": "This quote does not mention rapid flicker. It says the findings 'suggest' time-slowing is recollection, and 'only when they remembered' is stronger than that.",
+   "rewrite": "The free-fall study suggests that time slowing in a crisis is a matter of memory, not perception: a richer memory makes the event seem, looking back, to have lasted longer."
+  },
+  {
+   "file": "R10",
+   "slug": "term:interval-timing",
+   "field": "term",
+   "text": "Judging or producing durations from fractions of a second up to minutes; its signature is that errors grow in proportion to the duration timed.",
+   "verdict": "OVERREACH",
+   "why": "The range 'from fractions of a second up to minutes' is not in the quote.",
+   "rewrite": "Timing of durations, whose hallmark is that the error in estimating a duration is proportional to the duration timed (scalar timing)."
+  },
+  {
+   "file": "R10",
+   "slug": "term:vierordts-law",
+   "field": "term",
+   "text": "The tendency to overestimate short durations and underestimate long ones within a set, so judgements drift toward the average.",
+   "verdict": "OVERREACH",
+   "why": "'Within a set, so judgements drift toward the average' is not in this term's quote, which gives only the over- and under-estimation of short and long durations.",
+   "rewrite": "The overestimation of short durations and underestimation of long ones, first described by Karl Vierordt in 1868."
+  },
+  {
+   "file": "R10",
+   "slug": "term:attentional-gate-model",
+   "field": "term",
+   "text": "An extension of the internal-clock model in which attention to time opens a gate that controls how many pacemaker pulses are counted.",
+   "verdict": "OVERREACH",
+   "why": "Quote says the gate regulates how many pacemaker signals are counted. That attention to time opens the gate, and that the model extends the internal-clock model, are not quoted.",
+   "rewrite": "A timing model with an 'attentional gate' that regulates how many pacemaker signals are counted by an accumulator during an interval."
+  }
+ ]
+}

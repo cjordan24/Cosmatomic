@@ -25,7 +25,46 @@ import type { ComponentType } from 'react';
 export type Slug = string;
 
 export type Discipline =
-  | 'physics' | 'astronomy' | 'chemistry' | 'biology' | 'earth' | 'atmosphere' | 'mathematics' | 'engineering';
+  | 'physics' | 'astronomy' | 'chemistry' | 'biology' | 'earth' | 'atmosphere' | 'mathematics' | 'engineering'
+  // Phase 31 (Gate 31A): disciplines for the Time, Dimensions, Perception and Traditions environments.
+  | 'psychology' | 'philosophy' | 'anthropology' | 'history';
+
+/**
+ * Phase 31 (Gate 31A): the status of a piece of KNOWLEDGE. This is not data provenance (Observed/Derived/Simulated/
+ * Illustrative/Hypothetical, src/core/provenance) and not simulation fidelity (`Fidelity`); it says how settled a
+ * statement is. Only concepts that carry an `evidence` ledger use it; the concept page renders each status with its
+ * own label so established findings and open questions never look alike.
+ */
+export type KnowledgeStatus =
+  | 'established'           // established empirical finding
+  | 'supported-unresolved'  // evidence-supported but unresolved
+  | 'theoretical'           // theoretical model or interpretation
+  | 'speculative'           // speculative hypothesis
+  | 'philosophical'         // philosophical position
+  | 'cultural-record'       // historical and cultural documentation
+  | 'reported-experience'   // subjective reported experience
+  | 'unsupported';          // unsupported or discredited explanation
+
+export const KNOWLEDGE_STATUS_LABEL: Record<KnowledgeStatus, string> = {
+  established: 'Established finding',
+  'supported-unresolved': 'Supported, unresolved',
+  theoretical: 'Theory or interpretation',
+  speculative: 'Speculative hypothesis',
+  philosophical: 'Philosophical position',
+  'cultural-record': 'Historical or cultural record',
+  'reported-experience': 'Reported experience',
+  unsupported: 'Unsupported or discredited',
+};
+
+export interface EvidenceItem {
+  status: KnowledgeStatus;
+  /** one sentence on the status of a specific claim */
+  text: string;
+  /** sample limits, replication status, effect-size uncertainty, correlation vs causation; '' when none */
+  caveat?: string;
+  /** Source-index ids */
+  sources: string[];
+}
 
 export type Level = 'foundational' | 'intermediate' | 'advanced';
 
@@ -89,6 +128,10 @@ export interface Concept {
   sources: string[];
   /** extra search words (not shown) */
   keywords?: string[];
+  /** Phase 31: overall status of the subject (e.g. a quantum interpretation is 'theoretical'); absent = textbook-established */
+  status?: KnowledgeStatus;
+  /** Phase 31: status-labelled statements ("Status of knowledge" section) */
+  evidence?: EvidenceItem[];
 }
 
 export interface GlossaryTerm {

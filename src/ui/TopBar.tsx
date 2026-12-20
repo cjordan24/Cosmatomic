@@ -13,6 +13,7 @@ import { useVoyager } from '@/shared/store';
 import { SCALE_LEVELS, type ScaleLevel } from '@/core/scale/scale';
 import { PHYSICS_MODULES } from '@/core/physics/modules';
 import { Logo, SearchGlyph } from './components';
+import { ENVIRONMENTS, isEnvironment } from '@/shared/environments';
 const EncyclopediaDrawer = lazy(() => import('./Encyclopedia'));
 
 /** Opens the encyclopedia corner menu (?enc=index); the drawer itself is lazy-loaded. Gate E.1. */
@@ -147,6 +148,32 @@ export function currentScaleId(path: string[], query: URLSearchParams): string |
   return null;
 }
 
+/** 🔗: the two cross-catalogue explorers (relationships, data explorer) share one button since the research merge,
+ *  so the top bar with Phase 31's environment chip still fits at 1440 px in the many-chip modes. */
+function ExploreMenu({ mode }: { mode: string }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    document.addEventListener('mousedown', close); document.addEventListener('keydown', esc);
+    return () => { document.removeEventListener('mousedown', close); document.removeEventListener('keydown', esc); };
+  }, [open]);
+  const here = mode === 'relations' || mode === 'explore';
+  return (
+    <div className="chip-menu" ref={ref}>
+      <button className={`icon-btn ${open || here ? 'active' : ''}`} aria-label="Explore" aria-haspopup="menu" aria-expanded={open} onClick={() => setOpen((o) => !o)} title="Relationship explorer and data explorer">🔗</button>
+      {open && (
+        <div className="chip-menu-list" role="menu" aria-label="Explore" style={{ right: 0, left: 'auto' }}>
+          <button role="menuitem" className={mode === 'relations' ? 'active' : ''} title="Relationship explorer: how every record links to the others, with sources" onClick={() => { setOpen(false); navigate('/relations'); }}>🔗 Relationships</button>
+          <button role="menuitem" className={mode === 'explore' ? 'active' : ''} title="Data explorer: any catalogue as a 3D scatter, with your choice of axes and colours" onClick={() => { setOpen(false); navigate('/explore'); }}>📊 Data explorer</button>
+        </div>
+      )}
+    </div>
+  );
+}
+
 /** 📓: open the notebook, or snapshot the current view into it (Gate 8.5). A menu, so the top bar does not grow. */
 function NotebookMenu({ onSnapshot }: { onSnapshot: () => void }) {
   const [open, setOpen] = useState(false);
@@ -236,7 +263,8 @@ export function TopBar() {
   const [moreOpen, setMoreOpen] = useState(false);
   return (
     <>
-      <header className={`topbar ${mode === 'cosmic' || mode === 'atomic' || mode === 'spectral' || mode === 'biologic' || mode === 'engineering' || mode === 'meteorology' ? 'many-chips' : ''}`}>
+      {/* environments (Phase 31) get the compact bar too: their env chip and the icon row otherwise overflow 1440 px */}
+      <header className={`topbar ${mode === 'cosmic' || mode === 'atomic' || mode === 'spectral' || mode === 'biologic' || mode === 'engineering' || mode === 'meteorology' || isEnvironment(mode) ? 'many-chips' : ''}`}>
         <button className="brand" onClick={() => navigate('/')} aria-label="Voyager Ventures home"><Logo /><span className="wordmark">VOYAGER VENTURES</span></button>
         <nav className="mode-switch" aria-label="Mode">
           <button className={mode === 'atomic' ? 'active' : ''} onClick={() => navigate('/atomic')}>ATOMIC</button>
@@ -245,12 +273,20 @@ export function TopBar() {
           <button className={`biologic ${mode === 'biologic' ? 'active' : ''}`} onClick={() => navigate('/biologic')}>BIOLOGIC</button>
           <button className={`engineering ${mode === 'engineering' ? 'active' : ''}`} onClick={() => navigate('/engineering')}>ENGINEERING</button>
           <button className={`meteorology ${mode === 'meteorology' ? 'active' : ''}`} onClick={() => navigate('/meteorology')}>METEOROLOGY</button>
+          {/* Phase 31: inside an environment, one menu switches between the four (so the bar keeps its width at 1440 px;
+              the other modes reach the environments from the landing page) */}
+          {isEnvironment(mode) && (
+            <div className={`env-menu ${mode}`}>
+              <ChipMenu label={ENVIRONMENTS.find((e) => e.id === mode)!.label} items={ENVIRONMENTS.map((e) => ({ label: e.title, to: `/${e.id}`, active: mode === e.id }))} />
+            </div>
+          )}
         </nav>
         {/* Phones: four mode names do not fit in 390 px, so the switch becomes one menu (Gate 11.x fix) */}
         <div className="mobile-only mode-menu">
-          <ChipMenu label={({ atomic: 'ATOMIC', cosmic: 'COSMIC', spectral: 'SPECTRAL', biologic: 'BIOLOGIC', engineering: 'ENGINEERING', meteorology: 'METEOROLOGY' } as Record<string, string>)[mode] ?? 'MODE'} items={[
+          <ChipMenu label={({ atomic: 'ATOMIC', cosmic: 'COSMIC', spectral: 'SPECTRAL', biologic: 'BIOLOGIC', engineering: 'ENGINEERING', meteorology: 'METEOROLOGY', ...Object.fromEntries(ENVIRONMENTS.map((e) => [e.id, e.label])) } as Record<string, string>)[mode] ?? 'MODE'} items={[
             { label: 'Atomic', to: '/atomic', active: mode === 'atomic' }, { label: 'Cosmic', to: '/cosmic', active: mode === 'cosmic' },
             { label: 'Spectral', to: '/spectral', active: mode === 'spectral' }, { label: 'Biologic', to: '/biologic', active: mode === 'biologic' }, { label: 'Engineering', to: '/engineering', active: mode === 'engineering' }, { label: 'Meteorology', to: '/meteorology', active: mode === 'meteorology' },
+            ...ENVIRONMENTS.map((e) => ({ label: e.title, to: `/${e.id}`, active: mode === e.id })),
           ]} />
         </div>
         {mode === 'atomic' && (
@@ -374,8 +410,7 @@ export function TopBar() {
           <button className="icon-btn" aria-label="Ask the Librarian" onClick={() => window.dispatchEvent(new Event('librarian:open'))} title="The Librarian: ask for a concept, simulation or view (Ctrl/⌘+K)">⌕ <span className="hide-mobile">Librarian</span></button>
           <button className={`icon-btn ${mode === 'index' ? 'active' : ''}`} aria-label="Index" onClick={() => navigate('/index')} title="Index: table of contents, A–Z, glossary and simulations">🗂 <span className="hide-mobile">Index</span></button>
           <EncyclopediaButton />
-          <button className={`icon-btn ${mode === 'relations' ? 'active' : ''}`} aria-label="Relationships" onClick={() => navigate('/relations')} title="Relationship explorer: how every record links to the others, with sources">🔗</button>
-          <button className={`icon-btn ${mode === 'explore' ? 'active' : ''}`} aria-label="Data explorer" onClick={() => navigate('/explore')} title="Data explorer: any catalogue as a 3D scatter, with your choice of axes and colours">📊</button>
+          <ExploreMenu mode={mode} />
           <button className="icon-btn" aria-label="Sources" onClick={() => navigate('/sources')} title="Source index: every citation, link and author note">📚 <span className="hide-mobile">Sources</span></button>
           <NotebookMenu onSnapshot={() => setSnapOpen(true)} />
           <button className={`icon-btn ${scaleOpen ? 'active' : ''}`} onClick={() => setScaleOpen((o) => !o)} aria-pressed={scaleOpen} aria-label="Scale" title="Universal scale navigator">⟷ <span className="hide-mobile">Scale</span></button>

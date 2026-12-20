@@ -4,6 +4,7 @@ import { useRoute } from '@/shared/router';
 import { useVoyager } from '@/shared/store';
 import { TopBar } from '@/ui/TopBar';
 import { Loading } from '@/ui/components';
+import { environmentMeta, isEnvironment } from '@/shared/environments';
 
 const Landing = lazy(() => import('@/modes/landing/Landing'));
 const PeriodicTable = lazy(() => import('@/modes/atomic/periodic-table/PeriodicTable'));
@@ -110,6 +111,8 @@ const EngSystemsView = lazy(() => import('@/modes/engineering/systems/SystemsVie
 const IndexView = lazy(() => import('@/modes/index/IndexView'));
 const SimView = lazy(() => import('@/modes/sim/SimView'));
 const Librarian = lazy(() => import('@/ui/Librarian'));
+// Phase 31: the four interdisciplinary environments share one hub/router component (src/modes/environments)
+const EnvironmentView = lazy(() => import('@/modes/environments/EnvironmentView'));
 
 export default function App() {
   const { path } = useRoute();
@@ -128,7 +131,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = mode === 'atomic' ? 'Atomic · Voyager Ventures' : mode === 'cosmic' ? 'Cosmic · Voyager Ventures' : mode === 'spectral' ? 'Spectral · Voyager Ventures' : mode === 'biologic' ? 'Biologic · Voyager Ventures' : mode === 'engineering' ? 'Engineering · Voyager Ventures' : mode === 'meteorology' ? 'Meteorology · Voyager Ventures' : mode === 'scale' ? 'Scale · Voyager Ventures' : mode === 'relations' ? 'Relationships · Voyager Ventures' : mode === 'index' ? 'Index · Voyager Ventures' : mode === 'sim' ? 'Simulation · Voyager Ventures' : mode === 'explore' ? 'Data explorer · Voyager Ventures' : 'Voyager Ventures';
+    document.title = mode === 'atomic' ? 'Atomic · Voyager Ventures' : mode === 'cosmic' ? 'Cosmic · Voyager Ventures' : mode === 'spectral' ? 'Spectral · Voyager Ventures' : mode === 'biologic' ? 'Biologic · Voyager Ventures' : mode === 'engineering' ? 'Engineering · Voyager Ventures' : mode === 'meteorology' ? 'Meteorology · Voyager Ventures' : mode === 'scale' ? 'Scale · Voyager Ventures' : mode === 'relations' ? 'Relationships · Voyager Ventures' : mode === 'index' ? 'Index · Voyager Ventures' : mode === 'sim' ? 'Simulation · Voyager Ventures' : mode === 'explore' ? 'Data explorer · Voyager Ventures' : isEnvironment(mode) ? `${environmentMeta(mode).title} · Voyager Ventures` : 'Voyager Ventures';
   }, [mode]);
 
   let view;
@@ -155,6 +158,11 @@ export default function App() {
   else if (mode === 'sources') view = <SourcesView id={path[1] ?? null} />;
   else if (mode === 'index') view = <IndexView path={path} />;
   else if (mode === 'sim') view = <SimView />;
+  // Phase 31 environments: #/<env>, #/<env>/<simulation or page slug>
+  else if (mode === 'time') view = <EnvironmentView env="time" sub={path[1]} />;
+  else if (mode === 'dimensions') view = <EnvironmentView env="dimensions" sub={path[1]} />;
+  else if (mode === 'perception') view = <EnvironmentView env="perception" sub={path[1]} />;
+  else if (mode === 'traditions') view = <EnvironmentView env="traditions" sub={path[1]} />;
   else if (mode === 'explore') view = <ExploreView />;
   else view = <Landing />;
 

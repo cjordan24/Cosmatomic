@@ -1,0 +1,2800 @@
+{
+ "agent": "R4",
+ "sources": [
+  {
+   "id": "sep-qm-copenhagen-faye",
+   "kind": "book",
+   "title": "Copenhagen Interpretation of Quantum Mechanics",
+   "authors": "Jan Faye",
+   "year": 2024,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/qm-copenhagen/",
+   "citation": "Jan Faye (2024). Copenhagen Interpretation of Quantum Mechanics. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/qm-copenhagen/",
+   "usedFor": [
+    "origin and meaning of the Copenhagen label",
+    "Bohr's complementarity",
+    "Bohr treated apparatus interaction as objective; cat not a riddle for Bohr"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-qm-manyworlds-vaidman",
+   "kind": "book",
+   "title": "Many-Worlds Interpretation of Quantum Mechanics",
+   "authors": "Lev Vaidman",
+   "year": 2026,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/qm-manyworlds/",
+   "citation": "Lev Vaidman (2026). Many-Worlds Interpretation of Quantum Mechanics. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/qm-manyworlds/",
+   "usedFor": [
+    "core idea of many worlds",
+    "tests of MWI remain gedanken experiments",
+    "probability problem in MWI"
+   ],
+   "caveats": "Written by a proponent of the many-worlds interpretation."
+  },
+  {
+   "id": "sep-qm-bohm-goldstein",
+   "kind": "book",
+   "title": "Bohmian Mechanics",
+   "authors": "Sheldon Goldstein",
+   "year": 2025,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/qm-bohm/",
+   "citation": "Sheldon Goldstein (2025). Bohmian Mechanics. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/qm-bohm/",
+   "usedFor": [
+    "pilot-wave theory definition and history",
+    "empirical equivalence with standard QM",
+    "hidden variables not ruled out in general",
+    "Schrödinger's 1935 'ridiculous cases'"
+   ],
+   "caveats": "Written by a proponent of Bohmian mechanics."
+  },
+  {
+   "id": "sep-qm-collapse-ghirardi-bassi",
+   "kind": "book",
+   "title": "Collapse Theories",
+   "authors": "Giancarlo Ghirardi and Angelo Bassi",
+   "year": 2025,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/qm-collapse/",
+   "citation": "Giancarlo Ghirardi and Angelo Bassi (2025). Collapse Theories. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/qm-collapse/",
+   "usedFor": [
+    "measurement problem and the reduction postulate",
+    "GRW spontaneous localization",
+    "experimental bounds on collapse models"
+   ],
+   "caveats": "Written by developers of collapse models."
+  },
+  {
+   "id": "sep-qm-decoherence-bacciagaluppi",
+   "kind": "book",
+   "title": "The Role of Decoherence in Quantum Mechanics",
+   "authors": "Guido Bacciagaluppi",
+   "year": 2025,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/qm-decoherence/",
+   "citation": "Guido Bacciagaluppi (2025). The Role of Decoherence in Quantum Mechanics. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/qm-decoherence/",
+   "usedFor": [
+    "what decoherence is (two-slit example)",
+    "decoherence does not solve the measurement problem",
+    "no-signalling theorem",
+    "Zeh and Zurek history",
+    "complementarity of experimental arrangements"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-bell-theorem-myrvold",
+   "kind": "book",
+   "title": "Bell's Theorem",
+   "authors": "Wayne Myrvold, Marco Genovese and Abner Shimony",
+   "year": 2024,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/bell-theorem/",
+   "citation": "Wayne Myrvold, Marco Genovese and Abner Shimony (2024). Bell's Theorem. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/bell-theorem/",
+   "usedFor": [
+    "definition of Bell inequalities",
+    "2015 loophole-free tests",
+    "no superluminal signalling with quantum correlations"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-qm-everett-barrett",
+   "kind": "book",
+   "title": "Everett's Relative-State Formulation of Quantum Mechanics",
+   "authors": "Jeffrey Barrett",
+   "year": 2023,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/qm-everett/",
+   "citation": "Jeffrey Barrett (2023). Everett's Relative-State Formulation of Quantum Mechanics. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/qm-everett/",
+   "usedFor": [
+    "Everett's proposal and 1957 thesis",
+    "description of the Schrödinger's cat thought experiment"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-quantum-bayesian-healey",
+   "kind": "book",
+   "title": "Quantum-Bayesian and Pragmatist Views of Quantum Theory",
+   "authors": "Richard Healey",
+   "year": 2026,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/quantum-bayesian/",
+   "citation": "Richard Healey (2026). Quantum-Bayesian and Pragmatist Views of Quantum Theory. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/quantum-bayesian/",
+   "usedFor": [
+    "QBist view of quantum states"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-qm-ismael",
+   "kind": "book",
+   "title": "Quantum Mechanics",
+   "authors": "Jenann Ismael",
+   "year": 2025,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/qm/",
+   "citation": "Jenann Ismael (2025). Quantum Mechanics. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/qm/",
+   "usedFor": [
+    "Born's rule",
+    "no satisfactory definition of measurement contexts"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "sep-qt-entangle-bub",
+   "kind": "book",
+   "title": "Quantum Entanglement and Information",
+   "authors": "Jeffrey Bub",
+   "year": 2023,
+   "institution": "Stanford Encyclopedia of Philosophy, Stanford University",
+   "url": "https://plato.stanford.edu/entries/qt-entangle/",
+   "citation": "Jeffrey Bub (2023). Quantum Entanglement and Information. Stanford Encyclopedia of Philosophy, Stanford University. https://plato.stanford.edu/entries/qt-entangle/",
+   "usedFor": [
+    "Schrödinger coined 'entanglement' (1935–1936)",
+    "entanglement as a resource"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nobel-2022-physics-popular",
+   "kind": "report",
+   "title": "The Nobel Prize in Physics 2022: Popular information",
+   "authors": "Nobel Prize Outreach / Royal Swedish Academy of Sciences",
+   "year": 2022,
+   "institution": "NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/physics/2022/popular-information/",
+   "citation": "Nobel Prize Outreach / Royal Swedish Academy of Sciences (2022). The Nobel Prize in Physics 2022: Popular information. NobelPrize.org. https://www.nobelprize.org/prizes/physics/2022/popular-information/",
+   "usedFor": [
+    "entanglement, EPR, Bell inequality explained",
+    "Clauser–Freedman 1972, Aspect, Zeilinger experiments",
+    "prize motivation"
+   ],
+   "caveats": "Popular text states 'there are no hidden variables'; strictly, Bell tests rule out local hidden variables (nonlocal hidden-variable theories such as Bohmian mechanics remain viable)."
+  },
+  {
+   "id": "nobel-1929-debroglie-facts",
+   "kind": "report",
+   "title": "Louis de Broglie – Facts",
+   "authors": "Nobel Prize Outreach",
+   "year": "n.d.",
+   "institution": "NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/physics/1929/broglie/facts/",
+   "citation": "Nobel Prize Outreach (n.d.). Louis de Broglie – Facts. NobelPrize.org. https://www.nobelprize.org/prizes/physics/1929/broglie/facts/",
+   "usedFor": [
+    "de Broglie 1924 matter-wave idea",
+    "confirmation by electron diffraction",
+    "1929 prize motivation"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "nobel-1954-born-facts",
+   "kind": "report",
+   "title": "Max Born – Facts",
+   "authors": "Nobel Prize Outreach",
+   "year": "n.d.",
+   "institution": "NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/physics/1954/born/facts/",
+   "citation": "Nobel Prize Outreach (n.d.). Max Born – Facts. NobelPrize.org. https://www.nobelprize.org/prizes/physics/1954/born/facts/",
+   "usedFor": [
+    "Born's statistical interpretation of the wavefunction (1954 prize motivation)"
+   ],
+   "caveats": ""
+  },
+  {
+   "id": "hitachi-electron-double-slit",
+   "kind": "report",
+   "title": "Double-slit experiment (Quantum Measurement)",
+   "authors": "Hitachi, Ltd. Research & Development",
+   "year": "n.d.",
+   "institution": "Hitachi, Ltd.",
+   "url": "https://www.hitachi.com/rd/research/materials/quantum/doubleslit/index.html",
+   "citation": "Hitachi, Ltd. Research & Development (n.d.). Double-slit experiment (Quantum Measurement). Hitachi, Ltd.. https://www.hitachi.com/rd/research/materials/quantum/doubleslit/index.html",
+   "usedFor": [
+    "single-electron build-up of interference fringes: setup, rate, timing"
+   ],
+   "caveats": "Corporate R&D page describing Hitachi's own experiment; it gives no publication date. The original paper (Tonomura et al.) could not be read. Others credit an earlier single-electron interference experiment (Merli, Missiroli and Pozzi, Bologna, 1974), not verified here."
+  },
+  {
+   "id": "hitachi-quantum-measurement-tonomura",
+   "kind": "report",
+   "title": "Quantum Measurement: Research Area",
+   "authors": "Hitachi, Ltd. Research & Development",
+   "year": "n.d.",
+   "institution": "Hitachi, Ltd.",
+   "url": "https://www.hitachi.com/rd/research/materials/quantum/index.html",
+   "citation": "Hitachi, Ltd. Research & Development (n.d.). Quantum Measurement: Research Area. Hitachi, Ltd.. https://www.hitachi.com/rd/research/materials/quantum/index.html",
+   "usedFor": [
+    "credits Akira Tonomura with the double-slit experiment"
+   ],
+   "caveats": "Corporate page."
+  },
+  {
+   "id": "utexas-fitzpatrick-electron-diffraction",
+   "kind": "book",
+   "title": "Electron Diffraction (Survey of quantum physics, PHY 355 course notes)",
+   "authors": "Richard Fitzpatrick",
+   "year": "n.d.",
+   "institution": "University of Texas at Austin",
+   "url": "https://farside.ph.utexas.edu/teaching/355/Surveyhtml/node165.html",
+   "citation": "Richard Fitzpatrick (n.d.). Electron Diffraction (Survey of quantum physics, PHY 355 course notes). University of Texas at Austin. https://farside.ph.utexas.edu/teaching/355/Surveyhtml/node165.html",
+   "usedFor": [
+    "Thomson, Davisson and Germer electron diffraction",
+    "wave behaviour shows up at scales of the de Broglie wavelength"
+   ],
+   "caveats": "Page dates de Broglie's hypothesis to 1926; the Nobel Foundation gives 1924, which we use."
+  },
+  {
+   "id": "york-quantum-wave-properties-of-particles",
+   "kind": "book",
+   "title": "Wave properties of particles (Introduction to Quantum Physics course notes, section 1.5)",
+   "authors": "University of York (course notes; author not named on page)",
+   "year": 2022,
+   "institution": "University of York",
+   "url": "https://www-users.york.ac.uk/~pjd113/notebooks/1_5_ElectronDiffraction.html",
+   "citation": "University of York (course notes; author not named on page) (2022). Wave properties of particles (Introduction to Quantum Physics course notes, section 1.5). University of York. https://www-users.york.ac.uk/~pjd113/notebooks/1_5_ElectronDiffraction.html",
+   "usedFor": [
+    "de Broglie relation λ = h/p"
+   ],
+   "caveats": "Course notes without a named author on the page."
+  },
+  {
+   "id": "banaszek-2013-which-way-natcomm",
+   "kind": "journal-article",
+   "title": "Quantum mechanical which-way experiment with an internal degree of freedom",
+   "authors": "Konrad Banaszek, Paweł Horodecki, Michał Karpiński, Czesław Radzewicz",
+   "year": 2013,
+   "institution": "Nature Communications 4: 2594",
+   "url": "https://www.nature.com/articles/ncomms3594",
+   "doi": "10.1038/ncomms3594",
+   "license": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0",
+   "citation": "Konrad Banaszek, Paweł Horodecki, Michał Karpiński, Czesław Radzewicz (2013). Quantum mechanical which-way experiment with an internal degree of freedom. Nature Communications 4: 2594. https://www.nature.com/articles/ncomms3594",
+   "usedFor": [
+    "which-way information vs interference visibility trade-off",
+    "definitions of distinguishability and visibility",
+    "quantum erasure"
+   ],
+   "caveats": "The duality inequality is shown only as an image on the page, so its explicit form is not quoted."
+  },
+  {
+   "id": "hensen-2015-loophole-free-bell",
+   "kind": "journal-article",
+   "title": "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres",
+   "authors": "Hensen, B., Bernien, H., Dréau, A. E. et al.",
+   "year": "2015",
+   "institution": "Delft University of Technology",
+   "url": "https://www.nature.com/articles/nature15759",
+   "citation": "Hensen, B., Bernien, H., Dréau, A. E. et al. (2015). Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. Nature 526, 682–686. https://www.nature.com/articles/nature15759",
+   "usedFor": [
+    "a 2015 loophole-free Bell test: separation, trials and CHSH value"
+   ],
+   "caveats": "Only the abstract was read on the publisher page. Figures are not licensed for reuse.",
+   "ref": "dim-hensen-2015",
+   "doi": "10.1038/nature15759"
+  }
+ ],
+ "concepts": [
+  {
+   "slug": "wave-particle-duality-double-slit",
+   "title": "Wave–particle duality and the electron double-slit experiment",
+   "aliases": [
+    "double-slit experiment",
+    "electron interference",
+    "matter waves",
+    "single-electron double slit"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "quantum-foundations"
+   ],
+   "summary": {
+    "text": "Electrons sent one at a time each land as a single dot, yet thousands of dots build up a wave-like interference pattern.",
+    "cite": [
+     {
+      "src": "hitachi-electron-double-slit",
+      "quote": "We have reached a mysterious conclusion. Although electrons were sent one by one, interference fringes could be observed."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "In 1924 Louis de Broglie suggested that particles such as electrons can behave as waves as well as particles.",
+     "cite": [
+      {
+       "src": "nobel-1929-debroglie-facts",
+       "quote": "In 1924 Louis de Broglie introduced the idea that particles, such as electrons, could be described not only as particles but also as waves."
+      }
+     ]
+    },
+    {
+     "text": "The idea was confirmed when beams of electrons bouncing off crystals or passing through thin metal foils made diffraction patterns, just as waves do.",
+     "cite": [
+      {
+       "src": "nobel-1929-debroglie-facts",
+       "quote": "This was substantiated by the way streams of electrons were reflected against crystals and spread through thin metal foils."
+      },
+      {
+       "src": "utexas-fitzpatrick-electron-diffraction",
+       "quote": "Both these experimental results imply that electrons have wave-like properties."
+      }
+     ]
+    },
+    {
+     "text": "In Hitachi's double-slit experiment, electrons were fired one by one, and each one arrived at the detector as a single bright dot at an unpredictable spot.",
+     "cite": [
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "Electrons are emitted one by one from the source in the electron microscope."
+      },
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "At the beginning of the experiment, we can see that bright spots begin to appear here and there at random positions"
+      }
+     ]
+    },
+    {
+     "text": "Only about 10 electrons were sent per second, so there was never more than one electron in the microscope at a time and they could not be interfering with each other.",
+     "cite": [
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "this cannot occur, because there is no more than one electron in the microscope at one time, since only 10 electrons are emitted per second"
+      }
+     ]
+    },
+    {
+     "text": "As the dots piled up, a clear striped interference pattern emerged after about 20 minutes, and every stripe is made of individual electron hits.",
+     "cite": [
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "Clear interference fringes can be seen in the last scene of the experiment after 20 minutes"
+      },
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "It should also be noted that the fringes are made up of bright spots, each of which records the detection of an electron."
+      }
+     ]
+    },
+    {
+     "text": "Each electron is always detected as a particle, but the pattern they build up can only form if each electron's wave passes both sides of the divider at once.",
+     "cite": [
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "Whenever electrons are observed, they are always detected as individual particles. When accumulated, however, interference fringes are formed."
+      },
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "These interference fringes are formed only when electron waves pass through on both sides of the electron biprism at the same time but nothing other than this."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Instead of two slits, the experiment used an 'electron biprism': two parallel plates with a filament thinner than 1 micron in the middle, so electrons could pass on either side.",
+     "cite": [
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "They pass through a device called the \"electron biprism\", which consists of two parallel plates and a fine filament at the center."
+      },
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "The filament is thinner than 1 micron (1/1000 mm) in diameter."
+      }
+     ]
+    },
+    {
+     "text": "The electrons were accelerated through 50,000 volts, reaching about 40% of the speed of light.",
+     "cite": [
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "These electrons were accelerated to 50,000 V, and therefore the speed is about 40 % of the speed of the light"
+      }
+     ]
+    },
+    {
+     "text": "Wave behaviour only shows up on length scales about as small as, or smaller than, the de Broglie wavelength, which is why we do not notice it for everyday objects.",
+     "cite": [
+      {
+       "src": "utexas-fitzpatrick-electron-diffraction",
+       "quote": "It turns out that wave-particle duality only manifests itself on lengthscales less than, or of order, the de Broglie wavelength."
+      }
+     ]
+    },
+    {
+     "text": "Hitachi credits the experiment to its researcher Akira Tonomura.",
+     "cite": [
+      {
+       "src": "hitachi-quantum-measurement-tonomura",
+       "quote": "including TONOMURA's Double Slit Experiment that demonstrated the wave property of electron beams"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Single-electron arrivals building up an interference pattern have been directly recorded on video in Hitachi's electron-microscope experiment.",
+     "caveat": "The page does not give the publication date; the original paper could not be read. An earlier single-electron interference experiment is credited by some to a Bologna group, not verified here.",
+     "cite": [
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "We have reached a mysterious conclusion. Although electrons were sent one by one, interference fringes could be observed."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Electron diffraction from crystals and thin foils confirmed de Broglie's matter waves and earned him the 1929 Nobel Prize in Physics.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "nobel-1929-debroglie-facts",
+       "quote": "Prize motivation: “for his discovery of the wave nature of electrons”"
+      },
+      {
+       "src": "utexas-fitzpatrick-electron-diffraction",
+       "quote": "In 1927, George P. Thomson discovered that if a beam of electrons is made to pass through a thin gold foil"
+      }
+     ]
+    }
+   ],
+   "equations": [
+    {
+     "expr": "λ = h / p",
+     "name": "de Broglie wavelength",
+     "variables": [
+      {
+       "symbol": "λ",
+       "meaning": "de Broglie wavelength",
+       "unit": "m"
+      },
+      {
+       "symbol": "h",
+       "meaning": "Planck's constant",
+       "unit": "J·s"
+      },
+      {
+       "symbol": "p",
+       "meaning": "momentum of the particle",
+       "unit": "kg·m/s"
+      }
+     ],
+     "validity": "Applies to electrons and other particles; wave effects matter only at length scales comparable to λ.",
+     "cite": [
+      {
+       "src": "york-quantum-wave-properties-of-particles",
+       "quote": "where \\(\\lambda\\) is called the de Broglie wavelength, \\(h\\) is Planck’s constant, and \\(p\\) is the momentum of the particle"
+      },
+      {
+       "src": "utexas-fitzpatrick-electron-diffraction",
+       "quote": "It turns out that wave-particle duality only manifests itself on lengthscales less than, or of order, the de Broglie wavelength."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "The stripes appear because many electrons pass through together and bump into or interfere with one another.",
+     "correction": "The stripes still form when electrons go through strictly one at a time, so each electron's own wave is responsible.",
+     "cite": [
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "this cannot occur, because there is no more than one electron in the microscope at one time, since only 10 electrons are emitted per second"
+      },
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "We have reached a mysterious conclusion. Although electrons were sent one by one, interference fringes could be observed."
+      }
+     ]
+    },
+    {
+     "claim": "An electron is either a wave or a particle, depending on its mood.",
+     "correction": "Every detection is a single particle-like dot, while the overall distribution of many dots follows a wave pattern; both descriptions are needed.",
+     "cite": [
+      {
+       "src": "hitachi-electron-double-slit",
+       "quote": "Whenever electrons are observed, they are always detected as individual particles. When accumulated, however, interference fringes are formed."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "In 1927 George P. Thomson, and independently Clinton Davisson and Lester Germer, observed electron diffraction.",
+     "cite": [
+      {
+       "src": "utexas-fitzpatrick-electron-diffraction",
+       "quote": "In 1927, George P. Thomson discovered that if a beam of electrons is made to pass through a thin gold foil"
+      },
+      {
+       "src": "utexas-fitzpatrick-electron-diffraction",
+       "quote": "Independently, Clinton Davisson and Lester Germer found that electrons scattered by the surface of a nickel metal crystal display a diffraction pattern."
+      }
+     ]
+    },
+    {
+     "text": "De Broglie received the 1929 Nobel Prize in Physics for discovering the wave nature of electrons.",
+     "cite": [
+      {
+       "src": "nobel-1929-debroglie-facts",
+       "quote": "Prize motivation: “for his discovery of the wave nature of electrons”"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [
+    "photoelectric-effect",
+    "wave-speed-frequency-wavelength"
+   ],
+   "related": [
+    "superposition-and-probability-amplitudes",
+    "which-path-information-and-complementarity",
+    "heisenberg-uncertainty-principle",
+    "particle-in-a-box",
+    "quantum-tunnelling"
+   ],
+   "terms": [
+    "superposition",
+    "wavefunction",
+    "interference-visibility"
+   ],
+   "keywords": [
+    "double slit",
+    "electron",
+    "interference",
+    "de Broglie",
+    "matter wave",
+    "Tonomura",
+    "Hitachi",
+    "biprism",
+    "wave-particle duality"
+   ]
+  },
+  {
+   "slug": "superposition-and-probability-amplitudes",
+   "title": "Superposition, probability amplitudes and the Born rule",
+   "aliases": [
+    "quantum superposition",
+    "Born rule",
+    "probability amplitude",
+    "Born's rule"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "quantum-foundations"
+   ],
+   "summary": {
+    "text": "A quantum state can combine alternatives; their amplitudes add, and the Born rule squares amplitudes to give the odds of each result.",
+    "cite": [
+     {
+      "src": "sep-qm-ismael",
+      "quote": "the probabilities are given by a rule known as Born’s Rule"
+     },
+     {
+      "src": "sep-qt-issues",
+      "quote": "with probabilities \\(\\abs{a}^{2}\\) and \\(\\abs{b}^{2}\\), respectively"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Quantum theory has probability built in: no quantum state fixes the value of every measurable quantity in advance.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "There are no quantum states that assign definite values to all physical quantities, and probabilities are built into the standard formulation of the theory."
+      }
+     ]
+    },
+    {
+     "text": "A quantum state works like a recipe that gives, for any experiment you could do, the probability of each possible outcome.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "A quantum state is a specification, for every experiment that can be performed on the system, of probabilities for the possible outcomes of that experiment."
+      }
+     ]
+    },
+    {
+     "text": "A superposition is a combination of alternatives joined by a mathematical plus sign, and it cannot simply be read as 'either one or the other'.",
+     "cite": [
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "Since we know that the + representing linear superpositions cannot be replaced by the logical alternative either … or, the measurement problem arises"
+      }
+     ]
+    },
+    {
+     "text": "The Born rule says that the probability of an outcome is the squared size of the amplitude attached to it.",
+     "cite": [
+      {
+       "src": "sep-qm-ismael",
+       "quote": "the probabilities are given by a rule known as Born’s Rule"
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "with probabilities \\(\\abs{a}^{2}\\) and \\(\\abs{b}^{2}\\), respectively"
+      }
+     ]
+    },
+    {
+     "text": "In a two-slit experiment you cannot just add the probabilities for each slit: when nothing records the slit, an extra interference term appears that depends on both parts of the wave.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "One might naively try to calculate them by summing over the probabilities of detection at the slits multiplied by the probabilities for detection at the screen conditional on detection at the slits."
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "If there are no such detections, in general there is an additional so-called interference term in the correct expression for the probability, and this term depends on both the wave components that pass through the slits."
+      }
+     ]
+    },
+    {
+     "text": "Adding the separate slit probabilities gives the right answer only for a different experiment, one where the slits are monitored.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "But these are the correct probabilities for a different experiment, with detections at the slits"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Because quantum evolution is linear, applying it to big objects routinely produces superpositions of very different large-scale states, which is the root of the measurement problem.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "It is easy to show that linear evolution of quantum states, when applied to macroscopic objects, will routinely lead to superpositions of macroscopically distinct states."
+      }
+     ]
+    },
+    {
+     "text": "Max Born showed that Schrödinger's wave equation gives statistical rather than exact predictions.",
+     "cite": [
+      {
+       "src": "nobel-1954-born-facts",
+       "quote": "He also proved that Schrödinger’s wave equation could be interpreted as giving statistical (rather than exact) predictions of variables."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "The Born rule is part of the standard formulation of quantum theory and underlies its probability predictions.",
+     "caveat": "Why the rule holds is debated within some interpretations (for example many-worlds).",
+     "cite": [
+      {
+       "src": "sep-qm-ismael",
+       "quote": "the probabilities are given by a rule known as Born’s Rule"
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "There are no quantum states that assign definite values to all physical quantities, and probabilities are built into the standard formulation of the theory."
+      }
+     ]
+    }
+   ],
+   "equations": [
+    {
+     "expr": "Pr(bᵢ) = |⟨bᵢ|ψ⟩|²",
+     "name": "Born rule",
+     "variables": [
+      {
+       "symbol": "Pr(bᵢ)",
+       "meaning": "probability of getting outcome bᵢ",
+       "unit": "dimensionless"
+      },
+      {
+       "symbol": "⟨bᵢ|ψ⟩",
+       "meaning": "probability amplitude for outcome bᵢ in state ψ",
+       "unit": "dimensionless (complex number)"
+      }
+     ],
+     "validity": "Standard quantum theory, for an ideal measurement of an observable with outcomes bᵢ.",
+     "cite": [
+      {
+       "src": "sep-qm-ismael",
+       "quote": "a rule known as Born’s Rule: \\[ \\Pr(b_i) = |\\braket{A}{B=b_i}|^2 \\]"
+      },
+      {
+       "src": "sep-qm-ismael",
+       "quote": "the probabilities are given by a rule known as Born’s Rule"
+      }
+     ]
+    },
+    {
+     "expr": "P = |ψ₁ + ψ₂|² = |ψ₁|² + |ψ₂|² + interference term",
+     "name": "Two-path probability",
+     "variables": [
+      {
+       "symbol": "ψ₁, ψ₂",
+       "meaning": "amplitudes for reaching a point via slit 1 and slit 2",
+       "unit": "—"
+      },
+      {
+       "symbol": "P",
+       "meaning": "probability density of detection at that point",
+       "unit": "per unit area"
+      }
+     ],
+     "validity": "Only when no system records which slit was used; with which-path records the interference term vanishes.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "If there are no such detections, in general there is an additional so-called interference term in the correct expression for the probability, and this term depends on both the wave components that pass through the slits."
+      }
+     ]
+    }
+   ],
+   "misconceptions": [
+    {
+     "claim": "A superposition just means the particle is secretly in one state and we don't know which.",
+     "correction": "If that were so, the slit probabilities would simply add; the measured pattern contains an extra interference term that depends on both parts of the wave.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "If there are no such detections, in general there is an additional so-called interference term in the correct expression for the probability, and this term depends on both the wave components that pass through the slits."
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "But these are the correct probabilities for a different experiment, with detections at the slits"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Max Born won the Nobel Prize in Physics for his statistical interpretation of the wavefunction.",
+     "cite": [
+      {
+       "src": "nobel-1954-born-facts",
+       "quote": "Prize motivation: “for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wavefunction”"
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [
+    "probability-basics",
+    "wave-particle-duality-double-slit"
+   ],
+   "related": [
+    "which-path-information-and-complementarity",
+    "quantum-measurement-problem",
+    "heisenberg-uncertainty-principle",
+    "particle-in-a-box"
+   ],
+   "terms": [
+    "superposition",
+    "wavefunction",
+    "born-rule",
+    "probability-amplitude"
+   ],
+   "keywords": [
+    "superposition",
+    "amplitude",
+    "Born rule",
+    "probability",
+    "interference term",
+    "wavefunction",
+    "Max Born"
+   ]
+  },
+  {
+   "slug": "which-path-information-and-complementarity",
+   "title": "Which-path information, complementarity and the quantum eraser",
+   "aliases": [
+    "which-way information",
+    "complementarity",
+    "quantum eraser",
+    "wave-particle duality relation",
+    "fringe visibility"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "quantum-foundations"
+   ],
+   "summary": {
+    "text": "The more any system records which path a particle took, the fainter its interference fringes become: a precise form of wave–particle duality.",
+    "cite": [
+     {
+      "src": "banaszek-2013-which-way-natcomm",
+      "quote": "an attempt to gain information about the path taken by the particle inevitably reduces the visibility of the interference pattern"
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "In a double slit or interferometer, any attempt to learn which path a particle took inevitably weakens the interference pattern.",
+     "cite": [
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "an attempt to gain information about the path taken by the particle inevitably reduces the visibility of the interference pattern"
+      }
+     ]
+    },
+    {
+     "text": "Fringe visibility measures how strongly the bright and dark stripes contrast when the two paths are recombined.",
+     "cite": [
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "the visibility V, which measures the modulation depth of interference fringes after the paths are combined at the interferometer exit"
+      }
+     ]
+    },
+    {
+     "text": "Which-path knowledge is measured by distinguishability: how much better than guessing you can tell which path was taken.",
+     "cite": [
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "A common approach to quantify the amount of which-way information is to use distinguishability D, defined as the maximum difference between the probabilities of correct and incorrect identification"
+      }
+     ]
+    },
+    {
+     "text": "The two quantities trade off against each other through an inequality, a precise form of wave–particle duality.",
+     "cite": [
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "These two quantities are related by the inequality"
+      },
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "the trade-off between the available which-way information and the interference visibility provides a lucid manifestation of the quantum mechanical wave–particle duality"
+      }
+     ]
+    },
+    {
+     "text": "No person has to look: if stray particles scatter off the electron and carry path information away, the screen pattern is the same as if a detector had been placed at the slits.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "So, for example, there could be sufficiently many stray particles that scatter off the electron."
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "Then, the resulting probabilities of detection at the screen are as if we had performed a detection at the slits."
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "In exactly the same way, the pattern of detections at the screen cannot distinguish mere entanglement with some other systems from the actual use of those systems for detection at the slits."
+      }
+     ]
+    },
+    {
+     "text": "Bohr called this kind of either-or 'complementarity': different experimental set-ups bring out different pictures that cannot be combined into one.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "different experimental arrangements will generally select complementary aspects of the description of a physical system, corresponding to different equally necessary classical pictures that however cannot be combined"
+      },
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "At Como in 1927 he presented for the first time his ideas according to which certain different descriptions are said to be complementary."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "In 'quantum eraser' experiments, sorting the results by later measurements on the system that held the path information can bring back interference fringes within each sorted group.",
+     "cite": [
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "where postselection carried out on the environment can restore conditional interference fringes"
+      }
+     ]
+    },
+    {
+     "text": "A 2013 single-photon experiment found that path information carried by the photon's polarization could even be erased by deliberately adding randomness to that polarization.",
+     "cite": [
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "Strikingly, in some instances which-way information becomes erased by introducing classical uncertainty in the internal degree of freedom."
+      },
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "We illustrate the general results with a proof-of-principle single-photon experiment"
+      }
+     ]
+    },
+    {
+     "text": "Bohr himself never gave a precise definition of complementarity, so its exact meaning is still discussed by historians and philosophers.",
+     "cite": [
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "Bohr never gave a precise definition of complementarity"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "The loss of interference when path information is available is a standard, experimentally demonstrated feature of quantum mechanics.",
+     "caveat": "The explicit duality inequality (often written D² + V² ≤ 1) could not be quoted from a readable source.",
+     "cite": [
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "an attempt to gain information about the path taken by the particle inevitably reduces the visibility of the interference pattern"
+      },
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "We illustrate the general results with a proof-of-principle single-photon experiment"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Interference disappears because a conscious person watches the slits.",
+     "correction": "What matters is whether path information exists anywhere, for example in stray particles; the screen cannot tell mere entanglement with the environment from an actual detector.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "In exactly the same way, the pattern of detections at the screen cannot distinguish mere entanglement with some other systems from the actual use of those systems for detection at the slits."
+      }
+     ]
+    },
+    {
+     "claim": "A quantum eraser changes the past.",
+     "correction": "Interference returns only in subsets of the data that are selected using measurements on the environment, so nothing about earlier events is altered.",
+     "cite": [
+      {
+       "src": "banaszek-2013-which-way-natcomm",
+       "quote": "where postselection carried out on the environment can restore conditional interference fringes"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Bohr first presented complementarity at Como in 1927.",
+     "cite": [
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "At Como in 1927 he presented for the first time his ideas according to which certain different descriptions are said to be complementary."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [
+    "wave-particle-duality-double-slit",
+    "superposition-and-probability-amplitudes"
+   ],
+   "related": [
+    "quantum-decoherence",
+    "quantum-entanglement-and-bell-tests",
+    "heisenberg-uncertainty-principle"
+   ],
+   "terms": [
+    "interference-visibility",
+    "which-path-information"
+   ],
+   "keywords": [
+    "which-way",
+    "which-path",
+    "visibility",
+    "distinguishability",
+    "complementarity",
+    "Bohr",
+    "quantum eraser",
+    "interferometer"
+   ]
+  },
+  {
+   "slug": "quantum-measurement-problem",
+   "title": "The quantum measurement problem",
+   "aliases": [
+    "measurement problem",
+    "problem of observation",
+    "wavefunction collapse problem"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "quantum-foundations"
+   ],
+   "summary": {
+    "text": "If quantum rules apply to everything, a measuring device should end up in a superposition of readings. How one definite result arises is unresolved.",
+    "cite": [
+     {
+      "src": "sep-qt-issues",
+      "quote": "If quantum theory is meant to be (in principle) a universal theory, it should be applicable, in principle, to all physical systems, including systems as large and complicated as our experimental apparatus."
+     },
+     {
+      "src": "sep-qt-issues",
+      "quote": "It is easy to show that linear evolution of quantum states, when applied to macroscopic objects, will routinely lead to superpositions of macroscopically distinct states."
+     }
+    ]
+   },
+   "status": "supported-unresolved",
+   "foundational": [
+    {
+     "text": "If quantum theory applies to everything, it must also apply to the lab equipment used to measure quantum systems.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "If quantum theory is meant to be (in principle) a universal theory, it should be applicable, in principle, to all physical systems, including systems as large and complicated as our experimental apparatus."
+      }
+     ]
+    },
+    {
+     "text": "But the smooth, linear way quantum states evolve would then routinely put large objects, like a pointer on a dial, into superpositions of clearly different states.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "It is easy to show that linear evolution of quantum states, when applied to macroscopic objects, will routinely lead to superpositions of macroscopically distinct states."
+      }
+     ]
+    },
+    {
+     "text": "Real measurements, though, have definite results that turn up with particular probabilities.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "that measurements have results, that these results obtain with some characteristic probabilities, and that depending on the result of a measurement the state of the system is generally transformed in a characteristic way"
+      }
+     ]
+    },
+    {
+     "text": "Textbooks patch this with a 'collapse' (reduction) rule that applies during measurement, so only one result remains.",
+     "cite": [
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "As already mentioned, the standard solution to this problem is given by the WPR postulate: in a measurement process reduction occurs"
+      },
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "As soon as the measurement is conducted, only one version remains, namely the one that was read by the measuring instrument."
+      }
+     ]
+    },
+    {
+     "text": "The trouble is that nobody has said, in the theory's own terms, exactly which physical processes count as a measurement.",
+     "cite": [
+      {
+       "src": "sep-qm-ismael",
+       "quote": "nobody has managed to say in a completely satisfactory way, in the terms provided by the theory, which contexts are measurement contexts"
+      }
+     ]
+    },
+    {
+     "text": "The formalism does not need a conscious observer: von Neumann let the dividing line fall between the system and the apparatus, and Bohr treated the system–apparatus interaction as fully objective.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "There is a persistent misconception that, for von Neumann, collapse is to be invoked only when a conscious observer becomes aware of the result. As noted, this is the opposite of his view"
+      },
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "Later he always talked about the interaction between the object and the measurement apparatus which was taken to be completely objective."
+      }
+     ]
+    },
+    {
+     "text": "Proposed solutions fall into three families: add something to the quantum state, change the dynamics so collapse really happens, or keep the state complete and never collapsing (many-worlds).",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "There are approaches that involve a denial that a quantum wave function (or any other way of representing a quantum state) yields a complete description of a physical system."
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "There are approaches that involve modification of the dynamics to produce a collapse of the quantum state in appropriate circumstances."
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "There are approaches that reject both horns of Bell’s dilemma, and hold that quantum states undergo unitary evolution at all times and that a quantum state-description is, in principle, complete."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "In the early decades of quantum theory this was called 'the problem of observation'.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "In the first decades of discussion of the foundations of quantum mechanics, it was commonly referred to as the problem of observation."
+      }
+     ]
+    },
+    {
+     "text": "Decoherence explains why interference vanishes in practice, but specialists agree it does not by itself remove the measurement problem.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "Physicists who work on decoherence generally know better, but it is important to see why even in the presence of decoherence phenomena, the measurement problem remains or in fact gets even worse."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "supported-unresolved",
+     "text": "The measurement problem is a recognised open problem in the foundations of quantum theory, with several rival approaches and no consensus.",
+     "caveat": "Some (for example operational or pragmatist views) deny that it is a real problem.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "Whether or not we can expect to be able to go beyond the noncontroversial operational core of quantum theory, and take it to be more than a means for calculating probabilities of outcomes of experiments, remains a topic of contemporary philosophical discussion."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Quantum mechanics says a conscious mind must look before a measurement result becomes real.",
+     "correction": "That was Eugene Wigner's speculative proposal, not the standard formalism; von Neumann himself did not require a conscious observer, and detectors or the environment do the recording.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "There is a persistent misconception that, for von Neumann, collapse is to be invoked only when a conscious observer becomes aware of the result. As noted, this is the opposite of his view"
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "In spite of this, von Neumann’s position is sometimes conflated with Wigner’s speculative proposal"
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "In exactly the same way, the pattern of detections at the screen cannot distinguish mere entanglement with some other systems from the actual use of those systems for detection at the slits."
+      }
+     ]
+    },
+    {
+     "claim": "Decoherence has completely solved the measurement problem.",
+     "correction": "Decoherence suppresses interference, but the problem of why one definite result occurs remains.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "Physicists who work on decoherence generally know better, but it is important to see why even in the presence of decoherence phenomena, the measurement problem remains or in fact gets even worse."
+      }
+     ]
+    }
+   ],
+   "history": [],
+   "openQuestions": [
+    {
+     "text": "Which, if any, of the rival approaches gives the right account of what happens during measurement is still debated.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "Whether or not we can expect to be able to go beyond the noncontroversial operational core of quantum theory, and take it to be more than a means for calculating probabilities of outcomes of experiments, remains a topic of contemporary philosophical discussion."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "superposition-and-probability-amplitudes"
+   ],
+   "related": [
+    "quantum-decoherence",
+    "schrodingers-cat",
+    "wigners-friend",
+    "interpretations-of-quantum-mechanics",
+    "everett-many-worlds"
+   ],
+   "terms": [
+    "wavefunction-collapse",
+    "superposition",
+    "decoherence"
+   ],
+   "keywords": [
+    "measurement problem",
+    "collapse",
+    "observer",
+    "von Neumann",
+    "reduction",
+    "pointer",
+    "definite outcome"
+   ]
+  },
+  {
+   "slug": "quantum-decoherence",
+   "title": "Quantum decoherence",
+   "aliases": [
+    "decoherence",
+    "environmental decoherence",
+    "environment-induced decoherence"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "quantum-foundations"
+   ],
+   "summary": {
+    "text": "When a quantum system becomes entangled with its surroundings, interference between its alternatives is suppressed. That is decoherence.",
+    "cite": [
+     {
+      "src": "sep-qm-decoherence-bacciagaluppi",
+      "quote": "Such a phenomenon of suppression of interference is what is called decoherence."
+     },
+     {
+      "src": "sep-qm-decoherence-bacciagaluppi",
+      "quote": "The characteristic feature of the first (often called ‘environmental’ or ‘dynamical’ decoherence) is the study of concrete models of (spontaneous) interactions between a system and its environment that lead to suppression of interference effects."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Imagine stray particles such as air molecules or light scattering off an electron on its way through a double slit.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "So, for example, there could be sufficiently many stray particles that scatter off the electron."
+      }
+     ]
+    },
+    {
+     "text": "The phase relationship that produces interference then belongs to the electron-plus-surroundings, not to the electron alone, so the electron by itself shows no fringes.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "The phase relation between the two components of the wave function, which is responsible for interference, is now well-defined only at the level of the larger system composed of electron and stray particles"
+      }
+     ]
+    },
+    {
+     "text": "This suppression of interference through entanglement with the environment is called decoherence.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "Such a phenomenon of suppression of interference is what is called decoherence."
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "The characteristic feature of the first (often called ‘environmental’ or ‘dynamical’ decoherence) is the study of concrete models of (spontaneous) interactions between a system and its environment that lead to suppression of interference effects."
+      }
+     ]
+    },
+    {
+     "text": "Because the environment stores copies of the information, a big object like a cat leaves traces everywhere, and we can learn its state just by catching some of the light it scattered.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "because information about them is stored in a redundant way in the environment (say, because a Schrödinger cat has interacted with so many stray particles: photons, air molecules, dust)"
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "This information can later be acquired by an observer without further disturbing the system"
+      }
+     ]
+    },
+    {
+     "text": "Decoherence does not by itself solve the measurement problem; it has to be combined with one of the interpretations of quantum mechanics.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "One often hears the claim that decoherence solves the measurement problem of quantum mechanics"
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "Physicists who work on decoherence generally know better, but it is important to see why even in the presence of decoherence phenomena, the measurement problem remains or in fact gets even worse."
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "It is thus important to consider not decoherence by itself, but the interplay between decoherence and the various approaches to the foundations of quantum mechanics"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Mathematically, decoherence very quickly makes the system's state look like a classical mixture of 'preferred' states.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "As a consequence of decoherence this very quickly becomes (at least approximately) diagonal in the basis of preferred states"
+      }
+     ]
+    },
+    {
+     "text": "Because decoherence is usually faster than proposed collapse processes, it makes real collapse very hard to detect experimentally.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "Simple comparison of the relevant rates in models of decoherence and in spontaneous collapse theories suggests that decoherence is generally faster"
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "decoherence will make it extremely difficult in practice to detect empirically when and where exactly spontaneous collapse takes place"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Environment-induced suppression of interference is studied in concrete physical models and is a standard part of quantum theory.",
+     "caveat": "Whether it explains the appearance of a single definite outcome is disputed; the SEP author argues it does not.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "The characteristic feature of the first (often called ‘environmental’ or ‘dynamical’ decoherence) is the study of concrete models of (spontaneous) interactions between a system and its environment that lead to suppression of interference effects."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Decoherence means the wavefunction has physically collapsed.",
+     "correction": "Decoherence only makes it look as if collapse had happened; the measurement problem remains, or even gets worse.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "Physicists who work on decoherence generally know better, but it is important to see why even in the presence of decoherence phenomena, the measurement problem remains or in fact gets even worse."
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "on the one hand, decoherence makes it look as if collapse has taken place already"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Suppression of interference was already analysed in 1929 by Mott for alpha-particle tracks.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "Suppression of interference has featured in many papers since the beginning of quantum mechanics, such as Mott’s (1929) analysis of \\(\\alpha\\)-particle tracks."
+      }
+     ]
+    },
+    {
+     "text": "Decoherence became a field of its own through H.-D. Zeh's work in the early 1970s and W. Zurek's papers in the early 1980s.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "The modern foundation of decoherence as a subject in its own right was laid by H.-D. Zeh in the early 1970s (Zeh 1970, 1973)."
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "Equally influential were the papers by W. Zurek from the early 1980s (Zurek 1981, 1982)."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "How decoherence fits with each interpretation (Everett, pilot-wave, collapse, Copenhagen) is an active research topic.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "It is thus important to consider not decoherence by itself, but the interplay between decoherence and the various approaches to the foundations of quantum mechanics"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "superposition-and-probability-amplitudes",
+    "which-path-information-and-complementarity"
+   ],
+   "related": [
+    "quantum-measurement-problem",
+    "quantum-entanglement-and-bell-tests",
+    "schrodingers-cat",
+    "interpretations-of-quantum-mechanics"
+   ],
+   "terms": [
+    "decoherence",
+    "entanglement"
+   ],
+   "keywords": [
+    "decoherence",
+    "environment",
+    "interference",
+    "Zeh",
+    "Zurek",
+    "classical world",
+    "stray particles"
+   ]
+  },
+  {
+   "slug": "quantum-entanglement-and-bell-tests",
+   "title": "Quantum entanglement and Bell tests",
+   "aliases": [
+    "entanglement",
+    "Bell's theorem",
+    "Bell inequality",
+    "EPR paradox",
+    "spooky action at a distance"
+   ],
+   "discipline": "physics",
+   "taxonomy": [
+    "physics",
+    "modern-physics",
+    "quantum-foundations"
+   ],
+   "summary": {
+    "text": "Entangled particles share one joint state. Bell tests show their correlations beat any local hidden-variable account, yet no signal can be sent.",
+    "cite": [
+     {
+      "src": "nobel-2022-physics-popular",
+      "quote": "Many applications rest upon how quantum mechanics allow two or more particles to exist in a shared state, regardless of how far apart they are."
+     },
+     {
+      "src": "nobel-2022-physics-popular",
+      "quote": "However, quantum mechanics can violate this inequality. It predicts higher values for the correlation between the results than is possible through hidden variables."
+     },
+     {
+      "src": "sep-bell-theorem-myrvold",
+      "quote": "It can be shown (Eberhard 1978, Ghirardi, Rimini & Weber 1980, Page 1982) that, in the absence of nonlocal interaction terms in the Hamiltonian, quantum correlations cannot be exploited to send signals superluminally."
+     }
+    ]
+   },
+   "status": "established",
+   "foundational": [
+    {
+     "text": "Quantum mechanics lets two or more particles share a single joint state, however far apart they are; this is entanglement.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "Many applications rest upon how quantum mechanics allow two or more particles to exist in a shared state, regardless of how far apart they are."
+      }
+     ]
+    },
+    {
+     "text": "Measuring a property of one entangled particle immediately tells you what the matching measurement on its partner will show.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "When two particles are in entangled quantum states, someone who measures a property of one particle can immediately determine the result of an equivalent measurement on the other particle, without needing to check."
+      }
+     ]
+    },
+    {
+     "text": "In 1935 Einstein, Podolsky and Rosen argued that this meant quantum mechanics was incomplete, and Schrödinger coined the word 'entanglement' in papers from 1935 and 1936.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "They presented their reasoning in 1935: quantum mechanics does not appear to provide a complete description of reality."
+      },
+      {
+       "src": "sep-qt-entangle-bub",
+       "quote": "Schrödinger coined the term ‘entanglement’ to describe this peculiar connection between quantum systems"
+      },
+      {
+       "src": "sep-qt-entangle-bub",
+       "quote": "In 1935 and 1936, Schrödinger published a two-part article in the Proceedings of the Cambridge Philosophical Society"
+      }
+     ]
+    },
+    {
+     "text": "One alternative was that particles carry hidden instructions telling them what result to show.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "This could, for example, work through particles always carrying hidden information about what they will show as the result of an experiment."
+      }
+     ]
+    },
+    {
+     "text": "John Bell, working at CERN, found that any such local hidden-variable theory caps how strongly the results can be correlated: a Bell inequality.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "The Northern Irish physicist John Stewart Bell (1928–1990), who worked at CERN, the European particle physics laboratory, took a closer look at the problem."
+      },
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "If his experiment is repeated many times, all theories with hidden variables show a correlation between the results that must be lower than, or at most equal to, a specific value."
+      }
+     ]
+    },
+    {
+     "text": "Quantum mechanics predicts correlations above that cap, and experiments agree with quantum mechanics.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "However, quantum mechanics can violate this inequality. It predicts higher values for the correlation between the results than is possible through hidden variables."
+      },
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "In 1972, along with doctoral student Stuart Freedman (1944–2012), he was able to show a result that was a clear violation of a Bell inequality and agreed with the predictions of quantum mechanics."
+      }
+     ]
+    },
+    {
+     "text": "Even so, entanglement cannot be used to send a message faster than light: what Bob sees on his own does not depend on what Alice chooses to measure.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "then the probabilities for the results of any measurements Bob might make do not depend on whether or not Alice also makes any measurements (this is the quantum mechanical no-signalling theorem)"
+      },
+      {
+       "src": "sep-bell-theorem-myrvold",
+       "quote": "It can be shown (Eberhard 1978, Ghirardi, Rimini & Weber 1980, Page 1982) that, in the absence of nonlocal interaction terms in the Hamiltonian, quantum correlations cannot be exploited to send signals superluminally."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Aspect's experiments switched measurement settings after the photons had left their source, so no information about the settings could have shaped how they were emitted.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "The finesse was a mechanism that switched the direction of the entangled photons after they had been created and emitted from their source."
+      }
+     ]
+    },
+    {
+     "text": "Zeilinger's group chose settings with random numbers, and in one test used light from distant galaxies to pick them.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "He created entangled pairs of photons by shining a laser on a special crystal, and used random numbers to shift between measurement settings."
+      },
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "One experiment used signals from distant galaxies to control the filters and ensure the signals could not affect each other."
+      }
+     ]
+    },
+    {
+     "text": "Earlier tests each left a loophole open (communication or detection), but in 2015 experiments violated Bell inequalities with both loopholes closed.",
+     "cite": [
+      {
+       "src": "sep-bell-theorem-myrvold",
+       "quote": "Prior to 2015, however, each of these experiments was vulnerable to at least one of two loopholes, referred to as the communication, or locality loophole, and the detection loophole"
+      },
+      {
+       "src": "sep-bell-theorem-myrvold",
+       "quote": "In 2015, experiments were performed that demonstrated violation of Bell inequalities with these loopholes blocked."
+      }
+     ]
+    },
+    {
+     "text": "Entanglement has since been shown over tens of kilometres of optical fibre and between a satellite and the ground.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "Entangled quantum states have now been demonstrated between photons that have been sent through tens of kilometres of optical fibre, and between a satellite and a station on the ground."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "established",
+     "text": "Bell-inequality violations agreeing with quantum mechanics have been measured repeatedly, including loophole-free tests in 2015.",
+     "caveat": "Bell tests rule out local hidden variables; non-local hidden-variable theories such as Bohmian mechanics are not excluded.",
+     "cite": [
+      {
+       "src": "sep-bell-theorem-myrvold",
+       "quote": "In 2015, experiments were performed that demonstrated violation of Bell inequalities with these loopholes blocked."
+      },
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "This demonstrates that it is wrong to claim that the predictions of quantum theory are incompatible with the existence of hidden variables"
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "Quantum correlations cannot be exploited to signal faster than light.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-bell-theorem-myrvold",
+       "quote": "It can be shown (Eberhard 1978, Ghirardi, Rimini & Weber 1980, Page 1982) that, in the absence of nonlocal interaction terms in the Hamiltonian, quantum correlations cannot be exploited to send signals superluminally."
+      }
+     ]
+    },
+    {
+     "status": "established",
+     "text": "One loophole-free experiment used electron spins 1.3 kilometres apart, ran 245 trials of the CHSH–Bell inequality S ≤ 2 and found S = 2.42 ± 0.20.",
+     "caveat": "245 trials. The reported P ≤ 0.039 bounds how likely a local-realist model is to produce such data; it is not the probability that such a model is true. The result does not pick out one interpretation of quantum mechanics.",
+     "ref": "dim-bell-chsh",
+     "cite": [
+      {
+       "src": "hensen-2015-loophole-free-bell",
+       "quote": "spin read-out combined with a spatial separation of 1.3 kilometres ensure the required locality conditions"
+      },
+      {
+       "src": "hensen-2015-loophole-free-bell",
+       "quote": "We performed 245 trials that tested the CHSH–Bell inequality20 S ≤ 2 and found S = 2.42 ± 0.20"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Entanglement lets you send messages instantly across the universe.",
+     "correction": "The no-signalling theorem shows that one side's measurement choice does not change the other side's own statistics, so no message gets through faster than light.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "then the probabilities for the results of any measurements Bob might make do not depend on whether or not Alice also makes any measurements (this is the quantum mechanical no-signalling theorem)"
+      },
+      {
+       "src": "sep-bell-theorem-myrvold",
+       "quote": "It can be shown (Eberhard 1978, Ghirardi, Rimini & Weber 1980, Page 1982) that, in the absence of nonlocal interaction terms in the Hamiltonian, quantum correlations cannot be exploited to send signals superluminally."
+      }
+     ]
+    },
+    {
+     "claim": "Bell tests proved that no hidden variables of any kind can exist.",
+     "correction": "They rule out local hidden variables; Bohmian mechanics has hidden variables (particle positions) and reproduces quantum predictions by being non-local.",
+     "cite": [
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "This demonstrates that it is wrong to claim that the predictions of quantum theory are incompatible with the existence of hidden variables"
+      },
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "Bell showed that the predictions of standard quantum theory itself imply nonlocality."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "In 1972 John Clauser and Stuart Freedman measured a clear violation of a Bell inequality.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "In 1972, along with doctoral student Stuart Freedman (1944–2012), he was able to show a result that was a clear violation of a Bell inequality and agreed with the predictions of quantum mechanics."
+      }
+     ]
+    },
+    {
+     "text": "The 2022 Nobel Prize in Physics went to Alain Aspect, John Clauser and Anton Zeilinger for experiments with entangled photons that established the violation of Bell inequalities.",
+     "cite": [
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "“for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science”"
+      },
+      {
+       "src": "nobel-2022-physics-popular",
+       "quote": "Using groundbreaking experiments, Alain Aspect, John Clauser and Anton Zeilinger have demonstrated the potential to investigate and control particles that are in entangled states."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [
+    "superposition-and-probability-amplitudes",
+    "probability-basics"
+   ],
+   "related": [
+    "quantum-decoherence",
+    "interpretations-of-quantum-mechanics",
+    "which-path-information-and-complementarity"
+   ],
+   "terms": [
+    "entanglement",
+    "bell-inequality"
+   ],
+   "keywords": [
+    "entanglement",
+    "Bell",
+    "EPR",
+    "Aspect",
+    "Clauser",
+    "Zeilinger",
+    "Nobel 2022",
+    "hidden variables",
+    "nonlocality",
+    "no-signalling",
+    "loophole"
+   ]
+  },
+  {
+   "slug": "schrodingers-cat",
+   "title": "Schrödinger's cat (thought experiment)",
+   "aliases": [
+    "Schrödinger's cat",
+    "Schrodinger's cat",
+    "cat paradox"
+   ],
+   "discipline": "philosophy",
+   "taxonomy": [
+    "philosophy",
+    "philosophy-physics",
+    "interpretations-qm"
+   ],
+   "summary": {
+    "text": "A 1935 thought experiment: a cat whose fate hangs on one atom's decay, showing how strange quantum superposition looks at everyday scale.",
+    "cite": [
+     {
+      "src": "sep-qm-everett-barrett",
+      "quote": "DeWitt described his theory in the context of the Schrödinger’s cat thought experiment."
+     },
+     {
+      "src": "sep-qm-bohm-goldstein",
+      "quote": "Schrödinger 1935, in his famous cat paper, came remarkably close to discovering a Bell-type argument for quantum nonlocality."
+     }
+    ]
+   },
+   "status": "philosophical",
+   "foundational": [
+    {
+     "text": "Schrödinger's cat is a thought experiment, an imagined scenario used to test ideas, not an experiment done on a real cat.",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "DeWitt described his theory in the context of the Schrödinger’s cat thought experiment."
+      }
+     ]
+    },
+    {
+     "text": "A cat is shut in a room with a Geiger counter and a hammer that will smash a flask of poison if the counter clicks.",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "The animal [is] trapped in a room together with a Geiger counter and a hammer, which, upon discharge of the counter, smashes a flask of prussic acid."
+      }
+     ]
+    },
+    {
+     "text": "The counter holds just enough radioactive material that there is a 50% chance an atom decays within an hour.",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "The counter contains a trace of radioactive material—just enough that in one hour there is a 50% chance one of the nuclei will decay and therefore an equal chance the cat will be poisoned."
+      }
+     ]
+    },
+    {
+     "text": "If the quantum equations are applied to the whole set-up, after an hour they describe a living cat and a dead cat mixed in equal parts.",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "At the end of the hour the total wave function for the system will have a form in which the living cat and the dead cat are mixed in equal portions."
+      }
+     ]
+    },
+    {
+     "text": "Schrödinger called such outcomes 'quite ridiculous' and used the example to argue that this description of reality was unacceptable.",
+     "cite": [
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "And he observed that one can easily arrange, for example by including a cat in the system, “quite ridiculous cases”"
+      },
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "Schrödinger felt that the wave mechanics that led to this paradox presented an unacceptable description of reality."
+      }
+     ]
+    },
+    {
+     "text": "The puzzle is a vivid form of the measurement problem and later inspired the Wigner's friend scenario.",
+     "cite": [
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "The measuring problem led to the famous paradox of Schrödinger’s cat and later to the one of Wigner’s friend."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "For Bohr there was no riddle: the cat is dead or alive long before anyone opens the box.",
+     "cite": [
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "Thus, Schrödinger’s Cat did not pose any riddle to Bohr. The cat would be dead or alive long before we open the box to find out."
+      }
+     ]
+    },
+    {
+     "text": "Decoherence theory notes that a real cat constantly interacts with photons, air molecules and dust, so its state is recorded all over its surroundings.",
+     "cite": [
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "because information about them is stored in a redundant way in the environment (say, because a Schrödinger cat has interacted with so many stray particles: photons, air molecules, dust)"
+      },
+      {
+       "src": "sep-qm-decoherence-bacciagaluppi",
+       "quote": "(we observe – however that may be interpreted – whether the cat is alive or dead by intercepting on our retina a small fraction of the light that has interacted with the cat)"
+      }
+     ]
+    },
+    {
+     "text": "In the many-worlds interpretation, the set-up splits into worlds even before the box is opened.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "Schrödinger’s experiment with the cat leads to a splitting of worlds even before the box is opened."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "philosophical",
+     "text": "The cat is an illustrative argument about how to interpret quantum theory; it makes no new testable prediction of its own.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "DeWitt described his theory in the context of the Schrödinger’s cat thought experiment."
+      },
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "Schrödinger felt that the wave mechanics that led to this paradox presented an unacceptable description of reality."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Quantum physics says the cat is literally half-dead until a person opens the box and looks.",
+     "correction": "Schrödinger meant the case to look absurd; on Bohr's view, and once the cat's interactions with its surroundings are counted, the cat is dead or alive long before the box is opened.",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "Schrödinger felt that the wave mechanics that led to this paradox presented an unacceptable description of reality."
+      },
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "Thus, Schrödinger’s Cat did not pose any riddle to Bohr. The cat would be dead or alive long before we open the box to find out."
+      }
+     ]
+    },
+    {
+     "claim": "Scientists have done this experiment with a cat.",
+     "correction": "It is a thought experiment, described that way in the literature.",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "DeWitt described his theory in the context of the Schrödinger’s cat thought experiment."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Schrödinger introduced the cat in his 1935 paper, which also came close to a Bell-type argument about non-locality.",
+     "cite": [
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "Schrödinger 1935, in his famous cat paper, came remarkably close to discovering a Bell-type argument for quantum nonlocality."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [],
+   "prerequisites": [
+    "superposition-and-probability-amplitudes",
+    "quantum-measurement-problem"
+   ],
+   "related": [
+    "wigners-friend",
+    "quantum-decoherence",
+    "interpretations-of-quantum-mechanics",
+    "everett-many-worlds"
+   ],
+   "terms": [
+    "superposition",
+    "wavefunction-collapse"
+   ],
+   "keywords": [
+    "Schrödinger",
+    "cat",
+    "thought experiment",
+    "box",
+    "Geiger counter",
+    "1935",
+    "superposition"
+   ]
+  },
+  {
+   "slug": "wigners-friend",
+   "title": "Wigner's friend (thought experiment)",
+   "aliases": [
+    "Wigner's friend",
+    "extended Wigner's friend",
+    "Frauchiger–Renner"
+   ],
+   "discipline": "philosophy",
+   "taxonomy": [
+    "philosophy",
+    "philosophy-physics",
+    "interpretations-qm"
+   ],
+   "summary": {
+    "text": "A friend measures a system inside a lab while Wigner, outside, treats friend and system together as one quantum system. Whose description is right?",
+    "cite": [
+     {
+      "src": "sep-qt-issues",
+      "quote": "Wigner considered a hypothetical scenario in which a friend conducts an observation, and he himself treats the joint system, consisting of the friend and the system experimented upon, as a quantum system."
+     }
+    ]
+   },
+   "status": "philosophical",
+   "foundational": [
+    {
+     "text": "Eugene Wigner introduced the scenario in 1961.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "The consideration of such scenarios was initiated by Wigner (1961)."
+      }
+     ]
+    },
+    {
+     "text": "A friend makes a measurement, while Wigner treats the friend plus the measured system as one big quantum system.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "Wigner considered a hypothetical scenario in which a friend conducts an observation, and he himself treats the joint system, consisting of the friend and the system experimented upon, as a quantum system."
+      }
+     ]
+    },
+    {
+     "text": "It asks whether each observer is allowed to describe the other as a quantum system.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "Is each observer permitted to treat the other as a quantum system?"
+      }
+     ]
+    },
+    {
+     "text": "Wigner himself speculated that collapse happens when a conscious observer becomes aware of a result, so consciousness would affect physics beyond quantum laws.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "he takes collapse to take place when a conscious observer becomes aware of an experimental result"
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "His conclusion is that consciousness has an influence on the physical world not captured by the laws of quantum mechanics."
+      }
+     ]
+    },
+    {
+     "text": "That consciousness proposal is described as speculative and is not the standard formalism, which does not require a conscious observer.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "In spite of this, von Neumann’s position is sometimes conflated with Wigner’s speculative proposal"
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "There is a persistent misconception that, for von Neumann, collapse is to be invoked only when a conscious observer becomes aware of the result. As noted, this is the opposite of his view"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "In 2018 Frauchiger and Renner started studying 'extended' versions with more than two observers.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "Frauchiger and Renner (2018) initiated the discussion of scenarios of this sort involving more than two observers, which have come to be called “extended Wigner’s friend” scenarios."
+      }
+     ]
+    },
+    {
+     "text": "These extended scenarios give no-go theorems: they show certain sets of assumptions cannot all hold together, rather than refuting existing interpretations.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "These results do not pose problems for existing approaches to the measurement problem; rather, they are no-go theorems for approaches that might seek to satisfy all of the set of assumptions shown to be inconsistent."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "philosophical",
+     "text": "Wigner's friend scenarios are thought experiments used to probe interpretations; their consequences are still debated.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "These results involving extended Wigner’s friend scenarios have engendered considerable philosophical discussion"
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Wigner's friend proves that consciousness collapses the wavefunction.",
+     "correction": "Wigner's consciousness idea was a speculative proposal; the scenario itself only shows tensions among sets of assumptions, and the major approaches can handle it.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "In spite of this, von Neumann’s position is sometimes conflated with Wigner’s speculative proposal"
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "These results do not pose problems for existing approaches to the measurement problem; rather, they are no-go theorems for approaches that might seek to satisfy all of the set of assumptions shown to be inconsistent."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "The 'Wigner's friend' name comes from Wigner's 1961 discussion, and Frauchiger and Renner's 2018 paper launched the extended versions.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "For this reason, scenarios of this sort have come to be known as “Wigner’s friend” scenarios."
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "Frauchiger and Renner (2018) initiated the discussion of scenarios of this sort involving more than two observers, which have come to be called “extended Wigner’s friend” scenarios."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "What extended Wigner's friend results imply for the nature of observation remains under active philosophical discussion.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "These results involving extended Wigner’s friend scenarios have engendered considerable philosophical discussion"
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "quantum-measurement-problem",
+    "schrodingers-cat"
+   ],
+   "related": [
+    "interpretations-of-quantum-mechanics",
+    "quantum-decoherence"
+   ],
+   "terms": [
+    "wavefunction-collapse"
+   ],
+   "keywords": [
+    "Wigner",
+    "friend",
+    "observer",
+    "consciousness",
+    "Frauchiger",
+    "Renner",
+    "no-go theorem"
+   ]
+  },
+  {
+   "slug": "interpretations-of-quantum-mechanics",
+   "title": "Interpretations of quantum mechanics",
+   "aliases": [
+    "quantum interpretations",
+    "Copenhagen interpretation",
+    "de Broglie–Bohm theory",
+    "pilot-wave theory",
+    "objective collapse",
+    "GRW",
+    "QBism"
+   ],
+   "discipline": "philosophy",
+   "taxonomy": [
+    "philosophy",
+    "philosophy-physics",
+    "interpretations-qm"
+   ],
+   "summary": {
+    "text": "Rival accounts of what quantum theory says is real. The main ones reproduce the standard tested predictions; which is right is still open.",
+    "cite": [
+     {
+      "src": "sep-qt-issues",
+      "quote": "Rather, there is a common operational core that consists of recipes for calculating probabilities of outcomes of experiments performed on systems subjected to certain state preparation procedures."
+     },
+     {
+      "src": "sep-qt-issues",
+      "quote": "Whether or not we can expect to be able to go beyond the noncontroversial operational core of quantum theory, and take it to be more than a means for calculating probabilities of outcomes of experiments, remains a topic of contemporary philosophical discussion."
+     }
+    ]
+   },
+   "status": "philosophical",
+   "foundational": [
+    {
+     "text": "Everyone agrees on quantum theory's working core: recipes for calculating the probabilities of experimental results.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "Rather, there is a common operational core that consists of recipes for calculating probabilities of outcomes of experiments performed on systems subjected to certain state preparation procedures."
+      }
+     ]
+    },
+    {
+     "text": "Interpretations try to say what kind of world could produce those results, since quantum theory seems to break classical common sense.",
+     "cite": [
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "The aim of any metaphysical interpretation of quantum mechanics is to account for these violations."
+      }
+     ]
+    },
+    {
+     "text": "The Copenhagen interpretation, linked mainly to Niels Bohr with Heisenberg and Born, was the first such attempt and stresses indeterminism, Born's probabilities and complementarity.",
+     "cite": [
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "The Copenhagen interpretation was the first general attempt to understand the world of atoms as this is represented by quantum mechanics."
+      },
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "The founding father was mainly the Danish physicist Niels Bohr, but also Werner Heisenberg, Max Born and other physicists made important contributions"
+      },
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "Today the Copenhagen interpretation is mostly regarded as synonymous with indeterminism, Bohr’s correspondence principle, Born’s statistical interpretation of the wave function, and Bohr’s complementarity interpretation of certain atomic phenomena."
+      }
+     ]
+    },
+    {
+     "text": "In de Broglie–Bohm 'pilot-wave' theory, particles always have real positions and move deterministically, steered by the wavefunction.",
+     "cite": [
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "This description is completed by the specification of the actual positions of the particles."
+      },
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "Thus, in Bohmian mechanics the configuration of a system of particles evolves via a deterministic motion choreographed by the wave function."
+      }
+     ]
+    },
+    {
+     "text": "Objective-collapse theories such as GRW change the equations so that particles randomly and spontaneously localize, making collapse a real physical process.",
+     "cite": [
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "The only satisfactory explicit models of this type (the model proposed by Ghirardi, Rimini, and Weber (1986), usually referred to as the GRW theory, as well as all subsequent developments) are phenomenological attempts to solve a foundational problem."
+      },
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "each elementary constituent of any physical system is subjected, at random times, to random and spontaneous localization processes (which we will call hittings) around appropriate positions"
+      }
+     ]
+    },
+    {
+     "text": "The Everett or many-worlds view keeps the quantum state complete and never collapsing.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "There are approaches that reject both horns of Bell’s dilemma, and hold that quantum states undergo unitary evolution at all times and that a quantum state-description is, in principle, complete."
+      },
+      {
+       "src": "sep-qt-issues",
+       "quote": "Approaches that reject both horns of Bell’s dilemma are typified by Everettian, or “many-worlds” interpretations."
+      }
+     ]
+    },
+    {
+     "text": "QBism treats a quantum state not as a physical thing but as an agent's personal degrees of belief about future experiences.",
+     "cite": [
+      {
+       "src": "sep-quantum-bayesian-healey",
+       "quote": "QBists maintain that rather than (either directly or indirectly) representing a physical system, a quantum state represents the epistemic state of the one who assigns it concerning that agent’s possible future experiences."
+      },
+      {
+       "src": "sep-quantum-bayesian-healey",
+       "quote": "By contrast, QBists hold a subjective Bayesian or personalist view of quantum probabilities"
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "Pilot-wave theory was discovered by de Broglie in 1927 and rediscovered by David Bohm in 1952.",
+     "cite": [
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "is a version of quantum theory discovered by Louis de Broglie in 1927 and rediscovered by David Bohm in 1952"
+      }
+     ]
+    },
+    {
+     "text": "Bohmian mechanics makes the same predictions as standard quantum mechanics wherever those are unambiguous.",
+     "cite": [
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "since it makes precisely the same predictions as standard quantum mechanics (insofar as the predictions of standard quantum mechanics are unambiguous)"
+      }
+     ]
+    },
+    {
+     "text": "Collapse models are built to agree with all tested predictions so far, but they slightly change quantum theory, so in principle they can be tested.",
+     "cite": [
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "without contradicting any of the experimentally tested predictions of standard quantum mechanics"
+      },
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "must accept that the ensuing theory disagrees with the predictions of quantum mechanics and acquires the status of a rival theory with respect to it"
+      }
+     ]
+    },
+    {
+     "text": "Experiments have already set limits on collapse-model parameters, and tests of their predicted deviations are becoming more feasible.",
+     "cite": [
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "specific bounds have already been obtained for the parameters characterizing the theories under investigation"
+      },
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "Summarizing, due to fast technological improvements, experiments in which one might test the deviations from Standard Quantum Theory implied by Collapse Models, seems to have become more and more feasible."
+      }
+     ]
+    },
+    {
+     "text": "The name 'Copenhagen interpretation' was coined by critics of Bohr's ideas rather than by Bohr.",
+     "cite": [
+      {
+       "src": "sep-qm-copenhagen-faye",
+       "quote": "The term is rather a label introduced by people opposing Bohr’s idea of complementarity"
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "philosophical",
+     "text": "Whether quantum theory says more than how to calculate probabilities, and which interpretation is right, is still debated.",
+     "caveat": "",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "Whether or not we can expect to be able to go beyond the noncontroversial operational core of quantum theory, and take it to be more than a means for calculating probabilities of outcomes of experiments, remains a topic of contemporary philosophical discussion."
+      }
+     ]
+    },
+    {
+     "status": "theoretical",
+     "text": "Collapse models predict small deviations from standard quantum theory; experiments so far only set bounds on them.",
+     "caveat": "No deviation reported in these sources.",
+     "cite": [
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "specific bounds have already been obtained for the parameters characterizing the theories under investigation"
+      },
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "Summarizing, due to fast technological improvements, experiments in which one might test the deviations from Standard Quantum Theory implied by Collapse Models, seems to have become more and more feasible."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Each interpretation predicts different results in ordinary quantum experiments.",
+     "correction": "Bohmian mechanics matches standard predictions, and collapse models are built to agree with every prediction tested so far; they differ in what they say is real.",
+     "cite": [
+      {
+       "src": "sep-qm-bohm-goldstein",
+       "quote": "since it makes precisely the same predictions as standard quantum mechanics (insofar as the predictions of standard quantum mechanics are unambiguous)"
+      },
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "without contradicting any of the experimentally tested predictions of standard quantum mechanics"
+      }
+     ]
+    },
+    {
+     "claim": "Interpretations say a conscious observer causes collapse.",
+     "correction": "None of the major approaches described here require a conscious observer; that idea traces to Wigner's speculative proposal.",
+     "cite": [
+      {
+       "src": "sep-qt-issues",
+       "quote": "In spite of this, von Neumann’s position is sometimes conflated with Wigner’s speculative proposal"
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "The GRW collapse model was proposed by Ghirardi, Rimini and Weber in 1986.",
+     "cite": [
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "The only satisfactory explicit models of this type (the model proposed by Ghirardi, Rimini, and Weber (1986), usually referred to as the GRW theory, as well as all subsequent developments) are phenomenological attempts to solve a foundational problem."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "Can experiments ever single out one interpretation? Only those that change the theory, like collapse models, make different predictions that could be tested.",
+     "cite": [
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "must accept that the ensuing theory disagrees with the predictions of quantum mechanics and acquires the status of a rival theory with respect to it"
+      },
+      {
+       "src": "sep-qm-collapse-ghirardi-bassi",
+       "quote": "Summarizing, due to fast technological improvements, experiments in which one might test the deviations from Standard Quantum Theory implied by Collapse Models, seems to have become more and more feasible."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "quantum-measurement-problem"
+   ],
+   "related": [
+    "everett-many-worlds",
+    "schrodingers-cat",
+    "wigners-friend",
+    "quantum-decoherence",
+    "quantum-entanglement-and-bell-tests"
+   ],
+   "terms": [
+    "pilot-wave",
+    "wavefunction-collapse",
+    "many-worlds"
+   ],
+   "keywords": [
+    "Copenhagen",
+    "Bohr",
+    "Bohmian mechanics",
+    "pilot wave",
+    "de Broglie-Bohm",
+    "GRW",
+    "collapse",
+    "QBism",
+    "Everett",
+    "interpretation"
+   ]
+  },
+  {
+   "slug": "everett-many-worlds",
+   "title": "Everett and the many-worlds interpretation",
+   "aliases": [
+    "many-worlds interpretation",
+    "MWI",
+    "Everett interpretation",
+    "relative-state formulation",
+    "branching worlds"
+   ],
+   "discipline": "philosophy",
+   "taxonomy": [
+    "philosophy",
+    "philosophy-physics",
+    "interpretations-qm"
+   ],
+   "summary": {
+    "text": "Everett's 1957 idea: the wavefunction never collapses, and every outcome happens in its own branch. It is an interpretation; branching is unobserved.",
+    "cite": [
+     {
+      "src": "sep-qm-everett-barrett",
+      "quote": "Hugh Everett III proposed solving the quantum measurement problem by adopting pure wave mechanics, the theory one gets by dropping the collapse dynamics from the standard von Neumann formulation of quantum mechanics."
+     },
+     {
+      "src": "sep-qm-manyworlds-vaidman",
+      "quote": "These proposals remain strictly gedanken experiments, far beyond the reach of current or foreseeable technology, because they require observing interference between different worlds."
+     }
+    ]
+   },
+   "status": "philosophical",
+   "foundational": [
+    {
+     "text": "Hugh Everett III proposed dropping the collapse rule altogether and keeping only the ordinary wave equation.",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "Hugh Everett III proposed solving the quantum measurement problem by adopting pure wave mechanics, the theory one gets by dropping the collapse dynamics from the standard von Neumann formulation of quantum mechanics."
+      }
+     ]
+    },
+    {
+     "text": "In the many-worlds reading, every outcome of a quantum experiment happens, each in a different world, though we are aware only of the one we see.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "every time a quantum experiment with different possible outcomes is performed, all outcomes are obtained, each in a different, newly created world, even if we are only aware of the world with the outcome we have seen"
+      }
+     ]
+    },
+    {
+     "text": "Everett aimed to show that the records of a typical observer would still follow the usual quantum statistics.",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "His aim was to recapture the predictions of the standard collapse theory by showing that the relative records of a typical situated observer will satisfy the standard quantum statistics."
+      }
+     ]
+    },
+    {
+     "text": "Branching is an interpretation of the mathematics, not something that has been observed: proposed tests would need interference between different worlds and are far beyond current technology.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "These proposals remain strictly gedanken experiments, far beyond the reach of current or foreseeable technology, because they require observing interference between different worlds."
+      },
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "A decisive experiment should involve the interference of states which differ in a macroscopic number of degrees of freedom: an impossible task for today’s technology."
+      }
+     ]
+    },
+    {
+     "text": "Its biggest puzzle is probability: if every outcome occurs, it is unclear what it means to say one outcome is more likely than another.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "The concept of ignorance probability, a standard meaning of probability in a deterministic theory, faces difficulties in the MWI because there is no relevant information of which an observer about to perform a quantum experiment is ignorant."
+      },
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "The issue, termed the “incoherence” probability problem by Wallace (2003), is arguably the most serious difficulty."
+      }
+     ]
+    }
+   ],
+   "intermediate": [
+    {
+     "text": "The quantum-state part of the theory is precise mathematics, but linking it to 'our experiences' has no rigorous definition.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "It is a rigorous mathematical theory and is not philosophically problematic."
+      },
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "Part (ii) involves “our experiences,” which do not have a rigorous definition."
+      }
+     ]
+    },
+    {
+     "text": "Whether ideas about 'which branch am I in?' can fix the probability problem is highly controversial.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "Whether self-location beliefs can resolve the probability problem in the MWI is a highly controversial question."
+      }
+     ]
+    },
+    {
+     "text": "Some philosophers argue many-worlds is at no disadvantage to other interpretations in deriving the Born rule.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "However, as Papineau (2010) argues, even if MWI holds no advantage over other interpretations regarding the derivation of the Born rule, it is at no disadvantage either."
+      }
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "status": "philosophical",
+     "text": "No experiment has distinguished many-worlds from other interpretations; decisive tests would require interference of macroscopically different states.",
+     "caveat": "The SEP article's author is a proponent of the many-worlds interpretation.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "These proposals remain strictly gedanken experiments, far beyond the reach of current or foreseeable technology, because they require observing interference between different worlds."
+      },
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "A decisive experiment should involve the interference of states which differ in a macroscopic number of degrees of freedom: an impossible task for today’s technology."
+      }
+     ]
+    }
+   ],
+   "equations": [],
+   "misconceptions": [
+    {
+     "claim": "Scientists have observed other worlds or branches splitting off.",
+     "correction": "Branching has never been observed; detecting it would require interference between worlds, which remains a thought experiment far beyond current technology.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "These proposals remain strictly gedanken experiments, far beyond the reach of current or foreseeable technology, because they require observing interference between different worlds."
+      }
+     ]
+    },
+    {
+     "claim": "Many-worlds means we could travel to or contact other branches.",
+     "correction": "The only proposed tests involve interference between whole worlds, which is far beyond any foreseeable technology; the theory gives no route to visit them.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "These proposals remain strictly gedanken experiments, far beyond the reach of current or foreseeable technology, because they require observing interference between different worlds."
+      }
+     ]
+    }
+   ],
+   "history": [
+    {
+     "text": "Everett's doctoral thesis was accepted in March 1957 and a paper with the same material appeared in July 1957.",
+     "cite": [
+      {
+       "src": "sep-qm-everett-barrett",
+       "quote": "The short version of his doctoral thesis (1957a) was accepted in March 1957 and a paper (1957b) covering essentially the same material was published in July of the same year."
+      }
+     ]
+    }
+   ],
+   "openQuestions": [
+    {
+     "text": "How to make sense of probability when every outcome happens remains, by its proponents' own account, the most serious difficulty.",
+     "cite": [
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "The issue, termed the “incoherence” probability problem by Wallace (2003), is arguably the most serious difficulty."
+      },
+      {
+       "src": "sep-qm-manyworlds-vaidman",
+       "quote": "Whether self-location beliefs can resolve the probability problem in the MWI is a highly controversial question."
+      }
+     ]
+    }
+   ],
+   "prerequisites": [
+    "quantum-measurement-problem",
+    "superposition-and-probability-amplitudes"
+   ],
+   "related": [
+    "interpretations-of-quantum-mechanics",
+    "schrodingers-cat",
+    "quantum-decoherence"
+   ],
+   "terms": [
+    "many-worlds"
+   ],
+   "keywords": [
+    "many worlds",
+    "Everett",
+    "branching",
+    "parallel worlds",
+    "multiverse",
+    "relative state",
+    "probability problem"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "slug": "superposition",
+   "term": "Superposition",
+   "discipline": "physics",
+   "concept": "superposition-and-probability-amplitudes",
+   "definition": "A quantum state that combines two or more alternatives at once; it cannot be read simply as 'one or the other'.",
+   "cite": [
+    {
+     "src": "sep-qm-collapse-ghirardi-bassi",
+     "quote": "Since we know that the + representing linear superpositions cannot be replaced by the logical alternative either … or, the measurement problem arises"
+    }
+   ]
+  },
+  {
+   "slug": "wavefunction",
+   "term": "Wavefunction",
+   "discipline": "physics",
+   "concept": "superposition-and-probability-amplitudes",
+   "definition": "The mathematical description of a quantum system, which evolves by Schrödinger's equation and gives statistical predictions.",
+   "cite": [
+    {
+     "src": "sep-qm-bohm-goldstein",
+     "quote": "In Bohmian mechanics a system of particles is described in part by its wave function, evolving, as usual, according to Schrödinger’s equation."
+    },
+    {
+     "src": "nobel-1954-born-facts",
+     "quote": "He also proved that Schrödinger’s wave equation could be interpreted as giving statistical (rather than exact) predictions of variables."
+    }
+   ]
+  },
+  {
+   "slug": "born-rule",
+   "term": "Born rule",
+   "discipline": "physics",
+   "concept": "superposition-and-probability-amplitudes",
+   "definition": "The rule that the probability of a measurement outcome equals the squared size of its amplitude.",
+   "cite": [
+    {
+     "src": "sep-qm-ismael",
+     "quote": "the probabilities are given by a rule known as Born’s Rule"
+    },
+    {
+     "src": "sep-qm-ismael",
+     "quote": "a rule known as Born’s Rule: \\[ \\Pr(b_i) = |\\braket{A}{B=b_i}|^2 \\]"
+    }
+   ]
+  },
+  {
+   "slug": "probability-amplitude",
+   "term": "Probability amplitude",
+   "discipline": "physics",
+   "concept": "superposition-and-probability-amplitudes",
+   "definition": "A (complex) number attached to each alternative in a quantum state; its squared size gives that alternative's probability.",
+   "cite": [
+    {
+     "src": "sep-qt-issues",
+     "quote": "with probabilities \\(\\abs{a}^{2}\\) and \\(\\abs{b}^{2}\\), respectively"
+    }
+   ]
+  },
+  {
+   "slug": "interference-visibility",
+   "term": "Interference (fringe) visibility",
+   "discipline": "physics",
+   "concept": "which-path-information-and-complementarity",
+   "definition": "How strongly the bright and dark fringes contrast when two paths are recombined.",
+   "cite": [
+    {
+     "src": "banaszek-2013-which-way-natcomm",
+     "quote": "the visibility V, which measures the modulation depth of interference fringes after the paths are combined at the interferometer exit"
+    }
+   ]
+  },
+  {
+   "slug": "which-path-information",
+   "term": "Which-path information",
+   "discipline": "physics",
+   "concept": "which-path-information-and-complementarity",
+   "definition": "Information, held by any system, about which route a particle took; the more of it there is, the weaker the interference.",
+   "cite": [
+    {
+     "src": "banaszek-2013-which-way-natcomm",
+     "quote": "A common approach to quantify the amount of which-way information is to use distinguishability D, defined as the maximum difference between the probabilities of correct and incorrect identification"
+    },
+    {
+     "src": "banaszek-2013-which-way-natcomm",
+     "quote": "an attempt to gain information about the path taken by the particle inevitably reduces the visibility of the interference pattern"
+    }
+   ]
+  },
+  {
+   "slug": "decoherence",
+   "term": "Decoherence",
+   "discipline": "physics",
+   "concept": "quantum-decoherence",
+   "definition": "Suppression of interference caused by a system becoming entangled with its environment.",
+   "cite": [
+    {
+     "src": "sep-qm-decoherence-bacciagaluppi",
+     "quote": "Such a phenomenon of suppression of interference is what is called decoherence."
+    },
+    {
+     "src": "sep-qm-decoherence-bacciagaluppi",
+     "quote": "The characteristic feature of the first (often called ‘environmental’ or ‘dynamical’ decoherence) is the study of concrete models of (spontaneous) interactions between a system and its environment that lead to suppression of interference effects."
+    }
+   ]
+  },
+  {
+   "slug": "entanglement",
+   "term": "Entanglement",
+   "discipline": "physics",
+   "concept": "quantum-entanglement-and-bell-tests",
+   "definition": "A shared quantum state of two or more particles, however far apart, giving correlations no classical system can produce.",
+   "cite": [
+    {
+     "src": "nobel-2022-physics-popular",
+     "quote": "Many applications rest upon how quantum mechanics allow two or more particles to exist in a shared state, regardless of how far apart they are."
+    },
+    {
+     "src": "sep-qt-entangle-bub",
+     "quote": "Quantum entanglement is a physical resource, like energy, associated with the peculiar nonclassical correlations that are possible between separated quantum systems."
+    }
+   ]
+  },
+  {
+   "slug": "bell-inequality",
+   "term": "Bell inequality",
+   "discipline": "physics",
+   "concept": "quantum-entanglement-and-bell-tests",
+   "definition": "A limit on correlations between distant measurements that any local hidden-variable theory must obey and quantum mechanics can break.",
+   "cite": [
+    {
+     "src": "sep-bell-theorem-myrvold",
+     "quote": "Inequalities of this type are known as Bell inequalities, or sometimes, Bell-type inequalities."
+    },
+    {
+     "src": "nobel-2022-physics-popular",
+     "quote": "If his experiment is repeated many times, all theories with hidden variables show a correlation between the results that must be lower than, or at most equal to, a specific value."
+    }
+   ]
+  },
+  {
+   "slug": "wavefunction-collapse",
+   "term": "Collapse (state reduction)",
+   "discipline": "physics",
+   "concept": "quantum-measurement-problem",
+   "definition": "The textbook rule that at measurement only one alternative of a superposition remains; whether it is a real process is disputed.",
+   "cite": [
+    {
+     "src": "sep-qm-collapse-ghirardi-bassi",
+     "quote": "As already mentioned, the standard solution to this problem is given by the WPR postulate: in a measurement process reduction occurs"
+    },
+    {
+     "src": "nobel-2022-physics-popular",
+     "quote": "As soon as the measurement is conducted, only one version remains, namely the one that was read by the measuring instrument."
+    }
+   ]
+  },
+  {
+   "slug": "many-worlds",
+   "term": "Many-worlds",
+   "discipline": "philosophy",
+   "concept": "everett-many-worlds",
+   "definition": "The interpretation in which every outcome of a quantum experiment occurs, each in its own world.",
+   "cite": [
+    {
+     "src": "sep-qm-manyworlds-vaidman",
+     "quote": "every time a quantum experiment with different possible outcomes is performed, all outcomes are obtained, each in a different, newly created world, even if we are only aware of the world with the outcome we have seen"
+    }
+   ]
+  },
+  {
+   "slug": "pilot-wave",
+   "term": "Pilot wave (de Broglie–Bohm theory)",
+   "discipline": "philosophy",
+   "concept": "interpretations-of-quantum-mechanics",
+   "definition": "A version of quantum theory in which particles have definite positions guided deterministically by the wavefunction.",
+   "cite": [
+    {
+     "src": "sep-qm-bohm-goldstein",
+     "quote": "Bohmian mechanics, which is also called the de Broglie-Bohm theory, the pilot-wave model, and the causal interpretation of quantum mechanics"
+    },
+    {
+     "src": "sep-qm-bohm-goldstein",
+     "quote": "Thus, in Bohmian mechanics the configuration of a system of particles evolves via a deterministic motion choreographed by the wave function."
+    }
+   ]
+  }
+ ],
+ "records": [],
+ "gaps": [
+  "Tonomura et al. 1989 paper and date: the American Journal of Physics page returned 403 and the copies found were PDFs; the Hitachi pages read do not give a year, so no 1989 date is stated.",
+  "Earlier single-electron interference (Merli, Missiroli & Pozzi, Bologna, 1974): seen only in search snippets, no readable acceptable page.",
+  "Englert's duality relation D² + V² ≤ 1 (PRL 77, 2154, 1996): journals.aps.org returned 403; the Nature Communications article shows the inequality only as an image; other copies are arXiv preprints. The concept says an inequality exists without giving its form.",
+  "Specific quantum-eraser experiments (Scully–Englert–Walther; delayed-choice erasers): no readable acceptable source; only a general mention in Banaszek et al. 2013.",
+  "Nobel 2022 scientific background: the advanced-information page only links a PDF; the popular-information page was used instead.",
+  "SEP 'Measurement in Quantum Theory' (qt-measurement) is retired; SEP 'qbism' URL returns 404 (used 'quantum-bayesian' entry); physics.aps.org returned 403; HyperPhysics failed on SSL.",
+  "Experimental decoherence demonstrations (for example molecule interferometry or cavity QED): no readable source found in this pass.",
+  "Taxonomy: the philosophy root and philosophy-physics/interpretations-qm nodes are listed in the Phase 31 brief but were not found in src/shared/knowledge/taxonomy.ts at the time of writing."
+ ]
+}
