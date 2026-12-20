@@ -1,6 +1,8 @@
 # Research merge handoff (2026-12-20)
 
-Branch `phase31/research-merge`, worktree `~/Desktop/voyager ventures/Cosmatomic-research`. Batch 2 (`b1dcf6d`) passed the browser suite 168/168 and was pushed on 2026-12-20; the owner then asked for release (merge to main and `vercel deploy --prod`). Rollback target: the previous production deployment `voyager-ventures-lj9ivmsao-lodestar11.vercel.app`. Further pushes or deploys still need the owner's say-so.
+Branch `phase31/research-merge`, worktree `~/Desktop/voyager ventures/Cosmatomic-research`. Batch 2 (`b1dcf6d`) passed the browser suite 168/168 and was pushed on 2026-12-20.
+
+**Released 2026-12-20** at the owner's request: PR #2 merged to `main` (`4a6a825`), then `vercel deploy --prod` from the `Cosmatomic` checkout gave production deployment `voyager-ventures-l5xdfeia4`. Live suite (`playwright.live.config.ts`) 168/168. Rollback target: the previous production deployment `voyager-ventures-lj9ivmsao-lodestar11.vercel.app`. Production deploys are manual from the `main` checkout; the Git-connected Vercel project `cosmatomic` only builds previews. Further pushes or deploys still need the owner's say-so. New work should branch from `main`.
 
 ## Owner decisions (2026-12-20)
 
@@ -16,9 +18,9 @@ Branch `phase31/research-merge`, worktree `~/Desktop/voyager ventures/Cosmatomic
 | `5b12093` | Pilot: `coordinated-universal-time` updated with the 2026 CGPM decision and IERS Bulletin C 72. |
 | `ac1ea44` | Ten more claims imported; crosswalk and `MANIFEST.md` updated. |
 | `c528cb9` | Top bar: Relationships and Data explorer folded into one Explore menu (browser suite 168/168). |
-| (this commit) | Batch 2: eight claims from open copies (PMC, Scientific Reports, Gutenberg): `psy-suggestion-memory` (Brewin half), `psy-dream-reports` (Wong half), `psy2-lucidity`, `psy2-touch`, `psy2-contrast`, `psy2-culture-learning` (Reindl half), `vv2-spiritual-reports`, `mys2-prometheus-paratext`. 12 older quotes whose pages failed to reload (Gilovich timeouts, Denton near-empty page, Iranica 403) carried. |
+| `b1dcf6d` | Batch 2: eight claims from open copies (PMC, Scientific Reports, Gutenberg): `psy-suggestion-memory` (Brewin half), `psy-dream-reports` (Wong half), `psy2-lucidity`, `psy2-touch`, `psy2-contrast`, `psy2-culture-learning` (Reindl half), `vv2-spiritual-reports`, `mys2-prometheus-paratext`. 12 older quotes whose pages failed to reload (Gilovich timeouts, Denton near-empty page, Iranica 403) carried. |
 
-Checks run after batch 2: `npm run typecheck` clean, `npm test` 1,557 of 1,557, `gen31.py` 70 concepts / 121 terms / 245 sources and idempotent, no p31 lines removed. Browser suite not re-run since `c528cb9`. Earlier checks: `npm run data:validate` no failures (run after the merge), `npm run build` passes (run after the merge, before the content commits).
+Checks run after batch 2: `npm run typecheck` clean, `npm test` 1,557 of 1,557, `gen31.py` 70 concepts / 121 terms / 245 sources and idempotent, no p31 lines removed. Browser suite 168/168 at `b1dcf6d`. Earlier checks: `npm run data:validate` no failures (run after the merge), `npm run build` passes (run after the merge, before the content commits).
 
 ## Not finished
 
@@ -52,6 +54,8 @@ Never edit the generated files by hand: `src/shared/knowledge/concepts/p31-*.ts`
 
 ## Release (only when the owner asks)
 
-1. Browser suite green on this branch (done at `c528cb9`; run it again after more claims are imported).
+Done once on 2026-12-20 (see top). For the next release:
+
+1. Browser suite green on the branch (run it again after more claims are imported).
 2. Push the branch; open the Vercel preview; check `#/time`, `#/dimensions`, `#/perception`, `#/traditions`, `#/index/concept/coordinated-universal-time`, `#/explore`, one older route such as `#/cosmic/relativity`, and a 390 px wide window.
 3. Production check after release: `npx playwright test --config tests/e2e/playwright.live.config.ts`.
