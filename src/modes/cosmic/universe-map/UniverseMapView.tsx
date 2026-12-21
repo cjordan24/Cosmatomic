@@ -18,6 +18,7 @@ import { Viewport } from '@/rendering/Viewport';
 import { LabelAnchor, LabelLayer, LabelOverlay, LabelProjector } from '@/rendering/labels';
 import { KV, Panel, ProvenanceBadge } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
+import { SandboxCompareLink } from '@/modes/cosmic/sandbox/SandboxLink';
 import { formatSig } from '@/core/units/units';
 import { useVoyager } from '@/shared/store';
 import { ENTRIES, useEncyclopedia } from '@/shared/encyclopedia/encyclopedia';
@@ -352,6 +353,7 @@ export default function UniverseMapView() {
           </dl>
           <p className="note" style={{ fontSize: 10.5 }}>{sel.note}. <SourceLinks ids={sel.sources} /></p>
           {sel.route && <button className="chip" onClick={() => navigate(sel.route!.replace(/^#/, ''))}>Open its page →</button>}
+          <SandboxCompareLink mapId={sel.id} />
           <button className="chip" onClick={() => setQuery({ sel: null })}>Clear selection</button>
         </> : <>
           <p className="note">From the planets to the edge of the observable universe, every object sits at its catalogue position, centred on the Sun. Scroll out: the Voyagers’ crossings of the heliosphere, the Kuiper Belt and Oort Cloud, the nearest stars, the Milky Way’s spiral arms, bar and globular clusters (the Sun is {formatSig(MILKY_WAY.R0 / PC / 1e3, 2)} kpc from its centre), the Local Group, galaxy clusters, the cosmic web of the 2MASS Redshift Survey, quasars, the most distant galaxies and finally the last-scattering surface of the cosmic microwave background, {fmtDistance(LAST_SCATTERING.radius)} away today (comoving).</p>

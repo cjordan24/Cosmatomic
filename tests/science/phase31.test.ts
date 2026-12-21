@@ -14,6 +14,7 @@ import { SPEC as DIMENSIONS } from '@/modes/environments/dimensions';
 import { SPEC as PERCEPTION } from '@/modes/environments/perception';
 import { SPEC as TRADITIONS } from '@/modes/environments/traditions';
 import { TIMELINE } from '@/modes/environments/traditions/timelineData';
+import { TIMELINE_LINKS } from '@/modes/environments/traditions/timelineLinks';
 import { CONCEPTS as P31_TIME } from '@/shared/knowledge/concepts/p31-time';
 import { CONCEPTS as P31_DIM } from '@/shared/knowledge/concepts/p31-dimensions';
 import { CONCEPTS as P31_PER } from '@/shared/knowledge/concepts/p31-perception';
@@ -138,6 +139,29 @@ describe('traditions timeline', () => {
       expect(r.sources.length, r.id).toBeGreaterThan(0);
       for (const s of r.sources) expect(SOURCE_IDS.has(s), `${r.id} → ${s}`).toBe(true);
       expect(r.dateNote.length, r.id).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe('traditions timeline links', () => {
+  it('links join two existing records in date order, with a valid kind and resolvable sources', () => {
+    const ids = TIMELINE_LINKS.map((l) => l.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    const byId = new Map(TIMELINE.map((r) => [r.id, r]));
+    for (const l of TIMELINE_LINKS) {
+      const from = byId.get(l.from);
+      const to = byId.get(l.to);
+      expect(from, `${l.id} from ${l.from}`).toBeDefined();
+      expect(to, `${l.id} to ${l.to}`).toBeDefined();
+      expect(l.from, l.id).not.toBe(l.to);
+      expect(from!.start, l.id).toBeLessThanOrEqual(to!.start);
+      if (from!.start === to!.start) expect(l.from < l.to, l.id).toBe(true);
+      expect(['transmission', 'reference', 'continuity', 'connection']).toContain(l.kind);
+      expect(l.label.length, l.id).toBeGreaterThan(0);
+      expect(l.label.length, l.id).toBeLessThan(60);
+      expect(l.summary.length, l.id).toBeGreaterThan(0);
+      expect(l.sources.length, l.id).toBeGreaterThan(0);
+      for (const s of l.sources) expect(SOURCE_IDS.has(s), `${l.id} → ${s}`).toBe(true);
     }
   });
 });

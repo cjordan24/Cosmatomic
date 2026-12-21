@@ -18,6 +18,7 @@ import { LinePlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { carnot, coilEmf, coilEmfPeak, divider, gearPair, leverAdvantage, otto, parallel, rcCharge, rpmToRadS, shaftPower } from '@/core/engineering/machines';
 import data from '@datasets/engineering/machines.json';
+import MachineBuilder from './MachineBuilder';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -95,9 +96,12 @@ function Mechanisms() {
           {[[t1, 170, '#f5c76b'], [t2, 170 + (t1 + t2) * 2.2, ON]].map(([n, cx, col], i) => { const r = (n as number) * 2.2; return <g key={i}><circle cx={cx as number} cy={110} r={r} fill="none" stroke={col as string} strokeWidth={2} />{Array.from({ length: n as number }, (_, k) => { const a = (2 * Math.PI * k) / (n as number); return <line key={k} x1={(cx as number) + r * Math.cos(a)} y1={110 + r * Math.sin(a)} x2={(cx as number) + (r + 6) * Math.cos(a)} y2={110 + (r + 6) * Math.sin(a)} stroke={col as string} strokeWidth={2} />; })}<text x={cx as number} y={114} textAnchor="middle" fontSize={12} fill="var(--text)">{n} teeth</text></g>; })}
         </svg>
         <p className="note">Same tooth size on both wheels (Rankine: “the pitch should be the same in each”), so the radii are in the ratio of the teeth. Ideal gears trade speed for torque and keep the power: {formatSig(g.ratio, 3)} times slower, {formatSig(g.ratio, 3)} times the torque.</p>
+        <MachineBuilder />
       </div>
       <Panel id="m-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => setQuery({ tab: 'engines' })}>Engines →</button>
+        <button className="chip" onClick={() => document.getElementById('mb-h')?.scrollIntoView({ block: 'start' })}>Build a working machine ↓</button>
+        <button className="chip" onClick={() => navigate('/engineering/systems')}>Build a system →</button>
         <RelatedLinks id="instrument:machines" limit={3} />
       </Panel>
     </>

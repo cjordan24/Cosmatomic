@@ -1,0 +1,9 @@
+/* Game of Life laboratory (Phase 32) */
+.life-wrap { padding: 8px; }
+.life-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.life-board { margin: 0; }
+.life-board figcaption { text-align: center; margin-top: 4px; }
+.sim-canvas-wrap .life-canvas { display: block; width: 100%; height: auto; min-height: 0; max-height: 520px; cursor: crosshair; }
+.life-canvas:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.life-stack { display: grid; gap: 10px; }
+.life-curve { margin: 10px 0 0; } .life-curve svg { display: block; width: 100%; max-width: 640px; height: auto; margin: 0 auto; }

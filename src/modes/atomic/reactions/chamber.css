@@ -1,0 +1,22 @@
+/* Reaction chamber (Phase 32, atomic) */
+.chamber { display: flex; flex-direction: column; gap: 12px; }
+.chamber .stage-head p { margin: 0; }
+.chamber-steps { margin: 0; padding-left: 20px; font-size: 12px; color: var(--text-dim); }
+.chamber-controls { display: flex; flex-direction: column; gap: 8px; }
+.chamber-field { display: flex; flex-direction: column; gap: 3px; }
+.chamber-field select, .chamber-field input { height: 30px; padding: 0 8px; border-radius: 8px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.05); color: var(--text); max-width: 340px; }
+.chamber-amounts { display: flex; flex-wrap: wrap; gap: 10px 16px; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin: 0; }
+.chamber-amounts legend { font-size: 12px; color: var(--text-dim); padding: 0 4px; }
+.chamber-amounts .chamber-field input { width: 90px; }
+.chamber-amounts > p { flex-basis: 100%; margin: 0; }
+.chamber-run { align-items: center; }
+.chamber-scene { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: rgba(0, 0, 0, 0.2); }
+.chamber-scene .model-tag { margin: 0; padding: 8px 10px; border-top: 1px solid var(--line); }
+.chamber-svg { display: block; width: 100%; height: auto; }
+.chamber-predict, .chamber-typed, .chamber-models { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.chamber-predict h3, .chamber-typed h3 { margin: 0 0 6px; font-size: 14px; font-weight: 500; }
+.chamber-predict fieldset { border: 0; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.chamber-radio { display: inline-flex; align-items: center; gap: 4px; }
+.chamber-typed form { flex-wrap: nowrap; }
+.chamber-typed .text-input { flex: 1; min-width: 0; }
+.chamber-models ul { margin: 0; padding-left: 18px; }

@@ -81,7 +81,7 @@ export default function TimeReproductionView() {
     background: phase === 'holding' ? 'rgba(111,211,255,0.25)' : 'rgba(255,255,255,0.03)' };
 
   return (
-    <SimShell spec={spec} readouts={readouts}
+    <SimShell spec={spec} personal readouts={readouts}
       annotations={[
         'Your results never leave this tab: they are kept only in memory and disappear when you leave or press “Clear results”.',
         `Each trial: a square appears for one of ${TARGETS.join(', ')} s. When it disappears, hold the space bar or press and hold the pad for the same time.`,

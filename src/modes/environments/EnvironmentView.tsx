@@ -18,14 +18,24 @@ import { StatusBadge, StatusLegend } from '@/ui/KnowledgeStatus';
 import SimView from '@/modes/sim/SimView';
 import { FidelityBadge } from '@/modes/index/parts';
 import { loadEnvironmentSpec } from './specs';
-import type { EnvironmentSpec, EnvSection } from './types';
+import { setQuery, useRoute } from '@/shared/router';
+import { LIFE_SLUG, lifeRoute } from '@/modes/sim/life/route';
+import type { EnvAction, EnvironmentSpec, EnvSection } from './types';
 import '@/modes/index/index.css'; // fidelity badge styles
 import './env.css';
 
 const PAGE_CACHE = new Map<string, LazyExoticComponent<ComponentType>>();
 
 /** sim slugs an environment lists (only these open in place) */
-export const envSimSlugs = (spec: EnvironmentSpec) => new Set(spec.sections.flatMap((s) => s.sims ?? []));
+export const envSimSlugs = (spec: EnvironmentSpec) => new Set([...spec.sections.flatMap((s) => s.sims ?? []), ...(spec.sections.some((s) => s.life) ? [LIFE_SLUG] : [])]);
+
+/**
+ * An action link (Phase 32). Before the browser follows it, the hub's own address is rewritten to remember the
+ * section (`?s=<id>`), so Back returns to that section instead of the top of the page.
+ */
+function ActionLink({ action, section, className = 'env-action' }: { action: EnvAction; section?: string; className?: string }) {
+  return <a className={className} href={action.to} data-action onClick={() => { if (section) setQuery({ s: section }); }}>{action.label} <span aria-hidden="true">→</span></a>;
+}
 
 /** where a simulation listed by an environment opens: in place when it is new, at its own view when it already existed */
 export const envSimRoute = (env: EnvironmentId, slug: string) => {
@@ -39,8 +49,14 @@ function Section({ env, spec, sec }: { env: EnvironmentId; spec: EnvironmentSpec
   const pages = (sec.pages ?? []).map((p) => spec.pages?.find((x) => x.slug === p)).filter((p): p is NonNullable<typeof p> => !!p);
   return (
     <section className="env-section" id={`env-${sec.id}`} aria-labelledby={`env-h-${sec.id}`}>
-      <h2 id={`env-h-${sec.id}`}>{sec.title}</h2>
+      <h2 id={`env-h-${sec.id}`} tabIndex={-1}>{sec.title}</h2>
       <p className="note">{sec.blurb}</p>
+      {(sec.action || sec.life) && (
+        <p className="env-actions">
+          {sec.action && <ActionLink action={sec.action} section={sec.id} />}
+          {sec.life && <ActionLink action={{ label: `Life experiment: ${sec.life.question}`, to: lifeRoute(env, sec.life.preset) }} section={sec.id} className="env-action env-life" />}
+        </p>
+      )}
       <div className="env-cols">
         {(sims.length > 0 || pages.length > 0) && (
           <div>
@@ -60,7 +76,8 @@ function Section({ env, spec, sec }: { env: EnvironmentId; spec: EnvironmentSpec
             <ul className="env-list">
               {concepts.map(({ slug, c }) => (
                 <li key={slug}><a href={conceptRoute(slug)}>{c!.title}</a> {c!.status && <StatusBadge status={c!.status} />}
-                  <span className="note"> — {c!.summary}</span></li>
+                  <span className="note"> — {c!.summary}</span>
+                  {sec.actions?.[slug] && <> <ActionLink action={sec.actions[slug]} section={sec.id} className="env-action env-action-inline" /></>}</li>
               ))}
             </ul>
           </div>
@@ -82,15 +99,25 @@ function Section({ env, spec, sec }: { env: EnvironmentId; spec: EnvironmentSpec
 function Hub({ env, spec }: { env: EnvironmentId; spec: EnvironmentSpec }) {
   const meta = environmentMeta(env);
   const [legend, setLegend] = useState(false);
+  const { query } = useRoute();
+  // arriving with ?s=<section> (a shared link, a reload, or Back from an action): go to that section and focus its heading
+  useEffect(() => {
+    const id = query.get('s');
+    if (!id || !spec.sections.some((s) => s.id === id)) return;
+    document.getElementById(`env-${id}`)?.scrollIntoView({ behavior: 'auto' });
+    document.getElementById(`env-h-${id}`)?.focus({ preventScroll: true });
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [spec]);
   return (
     <>
       <header className="env-head">
         <h1>{meta.title}</h1>
         <p className="env-tagline">{meta.tagline}</p>
+        {spec.lead && <p className="env-lead"><ActionLink action={spec.lead} className="chip env-lead-action" /></p>}
         {spec.intro.map((p, i) => <p key={i} className="env-intro">{p}</p>)}
         {spec.distinctions?.length ? (
           <div className="env-distinctions">
-            {spec.distinctions.map((d) => <div key={d.title}><strong>{d.title}</strong><p>{d.text}</p></div>)}
+            {spec.distinctions.map((d) => <div key={d.title}><strong>{d.title}</strong><p>{d.text}</p>{d.action && <p className="env-card-action"><ActionLink action={d.action} /></p>}</div>)}
           </div>
         ) : null}
         <nav className="chip-row" aria-label={`${meta.title} sections`}>

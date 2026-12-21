@@ -112,6 +112,16 @@
   "_doc": "field fixes for generated source entries",
   "esa-2013-planck-almost-perfect-universe": {
    "institution": "European Space Agency (ESA)"
+  },
+  "thetorah-day-flood-origin": {
+   "authors": "John Day"
+  },
+  "stanford-king-dexter-avenue": {
+   "_why": "the short citation form cuts an author string at its first comma, which made this institute read as a person; the name is unchanged apart from the comma",
+   "authors": "Martin Luther King Jr. Research and Education Institute"
   }
+ },
+ "links": {
+  "_doc": "Timeline links (R8 key links). {drop: reason} removes a link; label, summary and kind fixes are merged like record fixes. The 8 labels and summaries were read against their quotes in the Phase 32 Stage 5 review (2026-12-20); no support-audit file covers them yet."
  }
 }

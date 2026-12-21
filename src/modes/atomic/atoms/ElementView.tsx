@@ -14,6 +14,7 @@ import { groundStates, formatHalfLife, longestLivedA } from './isotopes';
 import { ORBITAL_NAMES, orbitalName, type OrbitalId } from '../orbitals/hydrogenic';
 import { transitionLine, wavelengthToColor } from './spectrum';
 import { MOLECULES } from '../molecules/molecules';
+import { ElementHandOff } from '../HandOff'; // Phase 32: back to the table, on to the 3D lab
 
 const VIEWS: { id: AtomView; label: string; kind: string }[] = [
   { id: 'shell', label: 'Shell model', kind: 'educational' },
@@ -109,6 +110,7 @@ export default function ElementView({ Z }: { Z: number }) {
             <div style={{ marginTop: 6 }}>{element.hasStableIsotope ? <ProvenanceBadge cls="observed" title="Measured data" /> : <span className="badge" style={{ color: 'var(--warn)' }}>☢ no stable isotope</span>}</div>
           </div>
         </div>
+        <ElementHandOff Z={element.Z} />
         <EntityBio entity={`element:${element.Z}`} what={element.name} />
 
         <div className="section-title">Composition</div>

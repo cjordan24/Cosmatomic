@@ -1,0 +1,12 @@
+/* Probe experiment (Phase 32, Stage 8, spectral) */
+.plab-scene { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 8px 0; }
+.plab-flat { display: block; width: 100%; height: auto; touch-action: none; cursor: crosshair; }
+.plab-val { font-family: var(--mono); font-size: 11px; min-width: 64px; text-align: right; }
+.plab-small { font-size: 10.5px; }
+.plab-field { display: flex; flex-direction: column; gap: 4px; margin: 6px 0; font-size: 12px; }
+.plab-list { margin: 4px 0; padding-left: 16px; }
+.plab-list li { margin: 3px 0; }
+.plab-steps { margin: 4px 0; padding-left: 18px; font-size: 11.5px; }
+.plab-steps li { margin: 4px 0; opacity: 0.7; }
+.plab-steps li.current { opacity: 1; font-weight: 600; }
+.plab-steps li .chip { margin-left: 4px; font-weight: 400; }

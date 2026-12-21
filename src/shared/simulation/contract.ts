@@ -48,6 +48,8 @@ export interface Preset { id: string; label: string; apply(): void; description?
 export interface Stage { id: string; label: string; description: string }
 
 export interface SimShellProps {
+  /** Phase 32: the readouts and the drawing hold the reader's own trial results; both are marked `data-private` so notebook snapshots skip them */
+  personal?: boolean;
   spec: SimulationSpec;
   /** omit for purely stage-driven (conceptual) demos */
   clock?: SimClock;

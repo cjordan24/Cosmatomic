@@ -1,0 +1,31 @@
+/* Phase 32 biologic: coverage table, journey and division pages */
+.center-stage.bio32-stage { left: 12px; right: 12px; bottom: 12px; padding: 12px 16px 40px; }
+@media (max-width: 900px) { .center-stage.bio32-stage { left: 8px; right: 8px; bottom: 8px; } }
+.bio32-stage h1 { margin: 0 0 4px; font-size: 1.4rem; }
+.bio32-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 1000px) { .bio32-grid { grid-template-columns: 1fr; } }
+.bio32-card { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; background: rgba(0, 0, 0, 0.2); margin-bottom: 12px; }
+.bio32-card h2, .bio32-card h3 { margin: 0 0 6px; font-size: 1rem; }
+.bio32-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+.bio32-row label { display: inline-flex; gap: 6px; align-items: center; }
+.bio32-table { border-collapse: collapse; width: 100%; font-size: 0.82rem; }
+.bio32-table th, .bio32-table td { border: 1px solid var(--line); padding: 4px 6px; text-align: left; vertical-align: top; }
+.bio32-table thead th { position: sticky; top: 0; background: var(--bg, #0b0f1a); }
+.bio32-table .n { text-align: center; white-space: nowrap; }
+.bio32-table .empty { color: var(--text-faint); }
+.bio32-scroll { overflow: auto; max-height: 60vh; }
+.bio32-st-present { color: #5cf2a6; }
+.bio32-st-schematic { color: #f5c76b; }
+.bio32-st-missing { color: var(--text-faint); }
+.bio32-scalebar { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; }
+.bio32-scalebar svg { flex: 1; max-width: 420px; height: 22px; }
+.bio32-steps { list-style: none; padding: 0; margin: 0; display: flex; gap: 6px; flex-wrap: wrap; }
+.bio32-steps li { display: flex; align-items: center; gap: 4px; }
+.bio32-guide { margin: 4px 0 0 18px; padding: 0; font-size: 0.85rem; }
+.bio32-guide li { margin: 2px 0; }
+.bio32-flat { display: block; width: 100%; height: min(62vh, 540px); min-height: 280px; background: #0d1220; }
+.bio32-strip { display: flex; gap: 4px; flex-wrap: wrap; }
+.bio32-strip span { display: inline-block; width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--line-strong); }
+.bio32-strip .ok { background: rgba(125, 249, 255, 0.15); }
+.bio32-strip .damaged { background: rgba(255, 90, 110, 0.45); border-color: #ff5a6e; }
+.bio32-strip .removed { border-style: dashed; opacity: 0.45; }

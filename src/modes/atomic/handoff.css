@@ -1,0 +1,4 @@
+/* Phase 32 (atomic): context hand-off strips on the table, element page and lab */
+.atomic-handoff { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: rgba(255, 255, 255, 0.03); font-size: 12px; }
+.atomic-handoff a { color: var(--accent); }
+.tile.selected { box-shadow: 0 0 0 2px var(--accent); z-index: 2; }

@@ -9,6 +9,9 @@
  * mitochondrion and ribosome sit in the cytoplasm beside the nucleus, and choosing one moves the view there (c=). The log-scaled view radius is the universe map's technique (Gate 10.8).
  */
 import Gallery from './Gallery';
+import { lazy, Suspense } from 'react';
+/** Phase 32: #/biologic/zoom?do=journey opens the heart → vessel → blood cell journey */
+const JourneyView = lazy(() => import('../p32/JourneyView'));
 import { useEffect, useRef, useState } from 'react';
 import { navigate, setQuery, useRoute } from '@/shared/router';
 import { Panel, ProvenanceBadge } from '@/ui/components';
@@ -42,6 +45,7 @@ export default function ZoomView() {
   const { query } = useRoute();
   const animal = query.get('animal');
   if (query.get('gallery')) return <Gallery />;
+  if (query.get('do') === 'journey') return <Suspense fallback={null}><JourneyView /></Suspense>;
   return isAnimal(animal) ? <AnimalZoom key={animal} animal={animal} /> : <ClassicZoom />;
 }
 

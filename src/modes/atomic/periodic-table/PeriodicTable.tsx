@@ -4,6 +4,8 @@ import { navigate, setQuery, useRoute } from '@/shared/router';
 import { SCHEMES, colorFor, schemeRange } from './schemes';
 import { ramp } from '@/rendering/colors';
 import { ProvenanceBadge } from '@/ui/components';
+import { TableHandOff } from '../HandOff'; // Phase 32: selection hand-off to the atom viewer and lab
+import { elementHref, tableHref, validZ } from '../context';
 
 const BLOCKS = ['s', 'p', 'd', 'f'] as const;
 
@@ -15,6 +17,8 @@ export default function PeriodicTable() {
   const [hover, setHover] = useState<{ e: ElementRecord; x: number; y: number } | null>(null);
   const gridRef = useRef<HTMLDivElement>(null);
   const range = useMemo(() => schemeRange(scheme, ELEMENTS), [scheme]);
+  const sel = validZ(query.get('sel'));
+  const colorQ = query.get('color');
 
   const matches = (e: ElementRecord) => {
     const f = filter.trim().toLowerCase();
@@ -65,6 +69,8 @@ export default function PeriodicTable() {
         <span className="note">118 elements · <ProvenanceBadge cls="observed" /> data: PubChem · IUPAC CIAAW · IAEA AMDC · retrieved {ELEMENTS_MANIFEST.retrievedAt.slice(0, 10)}</span>
       </div>
 
+      <TableHandOff />
+
       <div className="ptable" ref={gridRef} role="grid" aria-label="Periodic table of the elements">
         {ELEMENTS.map((e) => {
           const p = tablePosition(e.Z);
@@ -74,9 +80,9 @@ export default function PeriodicTable() {
             <button
               key={e.Z}
               data-z={e.Z}
-              className={`tile ${dim ? 'dim' : ''} ${c.color ? '' : 'nodata'}`}
+              className={`tile ${dim ? 'dim' : ''} ${c.color ? '' : 'nodata'}${sel === e.Z ? ' selected' : ''}`}
               style={{ gridRow: p.row === 9 || p.row === 10 ? p.row : p.row, gridColumn: p.col, ['--tile' as string]: c.color ?? '#3a4466' }}
-              onClick={() => navigate(`/atomic/element/${e.Z}`)}
+              onClick={() => navigate(colorQ ? elementHref(e.Z, tableHref(e.Z, colorQ)) : `/atomic/element/${e.Z}`)}
               onKeyDown={(ev) => onKey(ev, e)}
               onMouseEnter={(ev) => setHover({ e, x: ev.clientX, y: ev.clientY })}
               onMouseMove={(ev) => setHover({ e, x: ev.clientX, y: ev.clientY })}

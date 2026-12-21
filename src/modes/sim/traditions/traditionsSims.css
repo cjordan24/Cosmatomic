@@ -1,0 +1,14 @@
+/* Phase 32, Stage 6: agency-field and misdirection-stage */
+.tsim-wrap { position: relative; width: 100%; }
+.tsim-flat { display: block; width: 100%; max-width: 480px; margin: 0 auto; aspect-ratio: 1; }
+.tsim-flat-wide { max-width: 560px; aspect-ratio: 300 / 290; }
+.tsim-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; padding: 0; margin: 8px 0; font-size: 13px; }
+.tsim-dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; border: 1px solid rgba(255, 255, 255, 0.5); }
+.tsim-panel { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.tsim-panel h3:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tsim-readings { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; margin: 8px 0; }
+.tsim-reading { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; display: grid; gap: 4px; font-size: 13px; }
+.tsim-reading label { display: flex; gap: 6px; align-items: center; min-height: 26px; }
+.tsim-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 8px 0; }
+.tsim-table th, .tsim-table td { border-bottom: 1px solid var(--line); padding: 5px 6px; text-align: left; vertical-align: top; }
+.tsim-panel .chip.primary { color: var(--text); border-color: var(--accent); }

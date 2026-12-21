@@ -94,7 +94,7 @@ export default function ReactionTimeView() {
     : 'No trials yet.';
 
   return (
-    <SimShell spec={spec} readouts={readouts}
+    <SimShell spec={spec} personal readouts={readouts}
       annotations={[
         'Your results never leave this tab: they are held only in this page’s memory and vanish when you close it or press Clear results.',
         `Each block has ${PER_BLOCK} valid trials. After a random wait of 0.8–2 s one target lights: press its number key (1–${n}) or tap it.`,
