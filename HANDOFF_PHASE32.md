@@ -4,7 +4,7 @@ Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-as
 
 ## Working state
 
-- Worktree `~/Desktop/voyager ventures/Cosmatomic-phase32`, branch `phase32/interactive-3d`, from `main` at `423856b`. Stages 1–5 committed (`5e8aa32`, `16eafb8`, `3396915`, Stage 5 = `5273f28`, handoff `e92810a`). Stages 1–4 are pushed to origin; Stage 5 is local only (not pushed). **Stage 6 (2026-12-20) is in the working tree, NOT committed.** No PR, nothing deployed. Each commit, push and deploy needs the owner's approval.
+- Worktree `~/Desktop/voyager ventures/Cosmatomic-phase32`, branch `phase32/interactive-3d`, from `main` at `423856b`. Stages 1–5 committed (`5e8aa32`, `16eafb8`, `3396915`, Stage 5 = `5273f28`, handoff `e92810a`). Stage 6 = `23409b8`. Stages 1–6 are all pushed to origin (2026-12-20). No PR, nothing deployed. Each commit, push and deploy needs the owner's approval.
 - Other worktrees (`Cosmatomic`, `-phase31`, `-research`, `-expansion`) untouched.
 - After any browser run: `git checkout -- screenshots` (tracked Phase 28/31 captures get rewritten). New captures go to `screenshots/phase-32/` (untracked).
 
@@ -33,7 +33,7 @@ Test results (2026-12-20, after Stage 5): `npm run typecheck` clean · `npm test
 
 Bundle: new code is in lazy chunks: HypercubeView 16 kB, Hypercube3D 4 kB, LifeLab 14 kB, LifeStack3D 2 kB, Scene3D shared. Size against `main` was not compared (UNKNOWN: the `dist` in the main checkout may be stale).
 
-### Stage 6: Traditions mind, society and science (uncommitted)
+### Stage 6: Traditions mind, society and science (`23409b8`, pushed)
 
 | Piece | Files | Evidence |
 |---|---|---|
@@ -107,7 +107,7 @@ These come from `src/App.tsx`. Audit each before building. The lead experience f
 
 ## Next exact task
 
-Owner decisions first: commit Stage 6 (and push Stages 5 and 6) when approved. Then Stage 7: the open sections of Dimensions (quantum, interpretations, extra, hidden, multiverse), Time (arrow, cosmic, keeping, body, mind, philosophy) and Perception (senses, attention, sleep, belief), in testable batches (brief lines 85-328), then the six remaining modes. Items still open from Stages 5–6: the visuals `mys2-vis-transmission-evidence`, `mys-evidence-ladder`, `mys2-vis-archaeological-layer`, `mys2-vis-institutions-and-records` (the trace is related but not built to that spec), `mys2-vis-mechanism-vs-appearance` (the agency field is related) and `mys-chymistry-workflow` are NOT built; no link has kind `reference`; the evidence desk has no sample or method field; at 390 px the 3D archive carries no in-scene names.
+Stage 7: the open sections of Dimensions (quantum, interpretations, extra, hidden, multiverse), Time (arrow, cosmic, keeping, body, mind, philosophy) and Perception (senses, attention, sleep, belief), in testable batches (brief lines 85-328), then the six remaining modes. Items still open from Stages 5–6: the visuals `mys2-vis-transmission-evidence`, `mys-evidence-ladder`, `mys2-vis-archaeological-layer`, `mys2-vis-institutions-and-records` (the trace is related but not built to that spec), `mys2-vis-mechanism-vs-appearance` (the agency field is related) and `mys-chymistry-workflow` are NOT built; no link has kind `reference`; the evidence desk has no sample or method field; at 390 px the 3D archive carries no in-scene names.
 
 ## Resume
 
