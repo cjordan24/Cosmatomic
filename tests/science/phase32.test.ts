@@ -110,8 +110,17 @@ describe('Phase 32 coverage', () => {
     const s = coverageSummary(SPECS);
     expect(s.placements).toBe(93);
     expect(s.sections).toBe(23);
-    expect(s.sectionsDone).toEqual(['dimensions/geometry']);
-    expect(s.covered).toBe(3);
+    expect(s.sectionsDone).toEqual(['dimensions/geometry', 'time/relativity']);
+    expect(s.covered).toBe(9);
     for (const r of coverageRows(SPECS)) if (r.status === 'covered') expect(r.action).toMatch(/^#\//);
+  });
+});
+
+describe('Time · relativity (Phase 32)', () => {
+  it('relativity section is fully wired; the GPS entry exists', () => {
+    const r = TIME.sections.find((s) => s.id === 'relativity')!;
+    expect(Object.keys(r.actions ?? {}).sort()).toEqual([...r.concepts].sort());
+    expect(TIME.lead?.to).toContain('do=gps');
+    expect(r.life?.preset).toBe('time-relativity');
   });
 });

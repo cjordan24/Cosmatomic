@@ -3,11 +3,12 @@ import type { EnvironmentSpec } from './types';
 
 export const SPEC: EnvironmentSpec = {
   id: 'time',
+  lead: { label: 'Race a GPS clock against a ground clock', to: '#/time/relativistic-clocks?do=gps' },
   intro: [
     'Time is studied by physics, astronomy, biology, psychology, history and philosophy, and each asks a different question. This environment keeps those questions apart and links them where a source connects them.',
   ],
   distinctions: [
-    { title: 'Physical time', text: 'What clocks measure. In relativity it depends on the clock’s motion and on gravity, and the differences are measured.' },
+    { title: 'Physical time', text: 'What clocks measure. In relativity it depends on the clock’s motion and on gravity, and the differences are measured.', action: { label: 'Compare two clocks in orbit and on the ground', to: '#/time/relativistic-clocks?do=gps' } },
     { title: 'Biological time', text: 'Rhythms kept by living cells, such as the roughly daily circadian cycle.' },
     { title: 'Experienced time', text: 'How long something feels. It changes with attention, emotion and memory, and does not change what any clock reads.' },
     { title: 'Philosophy of time', text: 'Questions such as whether only the present exists. Arguments, not measurements, decide these positions.' },
@@ -18,6 +19,16 @@ export const SPEC: EnvironmentSpec = {
       blurb: 'Moving clocks and clocks deep in gravity tick at different rates, and observers in relative motion disagree about what is simultaneous.',
       concepts: ['spacetime-and-worldlines', 'special-relativity-time-dilation', 'relativity-of-simultaneity', 'light-cones-and-causality', 'gravitational-time-dilation', 'time-near-black-holes'],
       sims: ['relativistic-clocks', 'spacetime-diagram', 'relativity-foundations', 'tests-of-general-relativity'],
+      action: { label: 'Separate motion and gravity on an orbiting clock', to: '#/time/relativistic-clocks?do=gps' },
+      actions: {
+        'spacetime-and-worldlines': { label: 'Measure the proper time between two events', to: '#/time/spacetime-diagram?do=cause' },
+        'special-relativity-time-dilation': { label: 'Speed up a clock with gravity switched off', to: '#/time/relativistic-clocks?do=speed' },
+        'relativity-of-simultaneity': { label: 'Tilt the frame and watch “now” change', to: '#/time/spacetime-diagram?do=sim' },
+        'light-cones-and-causality': { label: 'Drag an event across a light cone', to: '#/time/spacetime-diagram?do=cone' },
+        'gravitational-time-dilation': { label: 'Raise a clock with speed switched off', to: '#/time/relativistic-clocks?do=gravity' },
+        'time-near-black-holes': { label: 'Put a clock on a neutron star', to: '#/time/relativistic-clocks?body=ns&alt=0&circ=0&v=0&ref=far' },
+      },
+      life: { preset: 'time-relativity', question: 'does sampling a run less often change the run, or only the display?' },
       views: [
         { label: 'Black holes and compact objects', route: '#/cosmic/compact' },
       ],

@@ -160,10 +160,68 @@ test('32-08 Life classic: draw by keyboard, step, reseed replays exactly', async
   await expectReadout(page, 'Live cells', a);
 });
 
+test('32-10 time hub: GPS clock race opens a 3D orbit; motion and gravity separate; scrub and reload keep state', async ({ page }) => {
+  await page.goto('/#/time');
+  await page.locator('.env-lead a').click();
+  await expect(page).toHaveURL(/#\/time\/relativistic-clocks\?.*do=gps/);
+  await expect(page.locator('.clocks-wrap[data-renderer="3d"] .scene3d')).toBeVisible();
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+  const net = parseFloat(await readoutValue(page, 'A gains per day of B'));
+  expect(net).toBeGreaterThan(38); expect(net).toBeLessThan(39);
+  await page.getByRole('checkbox', { name: 'Include the speed effect' }).uncheck();
+  await expectReadout(page, 'Effects included', 'gravity effect only');
+  const g = parseFloat(await readoutValue(page, 'A gains per day of B'));
+  expect(g).toBeGreaterThan(45); expect(g).toBeLessThan(46);
+  await page.getByRole('checkbox', { name: 'Include the speed effect' }).check();
+  await page.getByRole('checkbox', { name: 'Include the gravity effect' }).uncheck();
+  const v = parseFloat(await readoutValue(page, 'A gains per day of B'));
+  expect(v).toBeLessThan(-7); expect(v).toBeGreaterThan(-7.3);
+  await page.getByRole('checkbox', { name: 'Include the gravity effect' }).check();
+  await page.getByRole('slider', { name: /Elapsed time on clock B/ }).fill('2');
+  await expectReadout(page, 'Elapsed on B', '2.00 days');
+  const off = parseFloat(await readoutValue(page, 'Offset since the clocks started'));
+  expect(Math.abs(off - 2 * net)).toBeLessThan(0.2); // both readouts are rounded for display
+  await page.reload();
+  await expectReadout(page, 'Elapsed on B', '2.00 days');
+  expect(parseFloat(await readoutValue(page, 'A gains per day of B'))).toBe(net); // same orbit after reload
+  await expectReadout(page, 'A distance from centre r', '26560.0 km');
+  await shot(page, '32-10-clocks-3d');
+  await page.getByRole('button', { name: 'Reset', exact: true }).click();
+  await expectReadout(page, 'Elapsed on B', '0.00 days');
+});
+
+test('32-11 time concept actions: speed-only and gravity-only clocks; spacetime entries; fallback', async ({ page }) => {
+  await page.goto('/#/time');
+  await page.locator('#env-relativity').getByRole('link', { name: /Speed up a clock/ }).click();
+  await expectReadout(page, 'Effects included', 'speed effect only');
+  expect(parseFloat(await readoutValue(page, 'A gains per day of B'))).toBeLessThan(0);
+  await page.goBack();
+  await expect(page.locator('#env-h-relativity')).toBeFocused();
+  await page.locator('#env-relativity').getByRole('link', { name: /Raise a clock/ }).click();
+  await expectReadout(page, 'Effects included', 'gravity effect only');
+  expect(parseFloat(await readoutValue(page, 'A gains per day of B'))).toBeGreaterThan(0);
+  await page.goto('/#/time/spacetime-diagram?do=cone');
+  await page.reload();
+  await expectReadout(page, 'Separation of A and C', 'timelike');
+  // neutron-star entry gives a defined rate
+  await page.goto('/#/time/relativistic-clocks?body=ns&alt=0&circ=0&v=0&ref=far');
+  await page.reload();
+  expect(parseFloat(await readoutValue(page, 'A gains per day of B'))).toBeLessThan(-1e9);
+  // Life: board B shows every second generation of the same run
+  await page.goto('/#/time');
+  await page.locator('#env-relativity').getByRole('link', { name: /Life experiment/ }).click();
+  for (let i = 0; i < 3; i++) await page.getByRole('button', { name: 'Advance one step' }).click();
+  await expectReadout(page, 'Generation', '3');
+  await expectReadout(page, 'Generation shown on B', '2');
+  await page.goto('/#/time/relativistic-clocks?do=gps&gl=off');
+  await page.reload();
+  await expect(page.locator('.clocks-wrap[data-renderer="2d"] canvas.sim-canvas')).toBeVisible();
+});
+
 for (const vp of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
   test(`32-09 layout at ${vp.width}×${vp.height}: no sideways overflow; the Simulation bar does not cover the scene`, async ({ page }) => {
     await page.setViewportSize(vp);
-    for (const route of ['/#/dimensions', '/#/dimensions/hypercube-projection?do=slice&mode=slice', '/#/dimensions/game-of-life?p=dimensions-geometry', '/#/perception/reaction-time']) {
+    for (const route of ['/#/dimensions', '/#/dimensions/hypercube-projection?do=slice&mode=slice', '/#/dimensions/game-of-life?p=dimensions-geometry', '/#/perception/reaction-time', '/#/time/relativistic-clocks?do=gps']) {
       await page.goto(route);
       await page.waitForTimeout(400);
       const over = (await page.evaluate('document.documentElement.scrollWidth - window.innerWidth')) as number;

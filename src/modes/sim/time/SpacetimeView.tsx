@@ -2,7 +2,8 @@
  * spacetime-diagram view: SVG Minkowski diagram (c = 1, x in light-seconds, t in seconds, range ±5).
  * Events A, B, C are placed by clicking/dragging or with the arrow keys; all numbers come from spacetimeModel.
  */
-import { useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
+import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
+import { useSimQuery } from '@/shared/simulation/useSimQuery';
 import { SimShell } from '@/shared/simulation/SimShell';
 import type { ControlDef, Preset, Readout } from '@/shared/simulation/contract';
 import { SPECS } from './specs';
@@ -17,11 +18,24 @@ const COLORS: Record<Name, string> = { A: 'var(--accent)', B: 'var(--warn)', C: 
 const f2 = (v: number) => (Math.abs(v) < 5e-3 ? '0.00' : v.toFixed(2));
 const clampU = (v: number) => Math.max(-LIM, Math.min(LIM, Math.round(v * 10) / 10));
 
+/** Phase 32 entries (`?do=`): each opens the diagram in the state its concept action describes */
+type Start = { beta: number; ev: Evs; pair: 'AB' | 'BC' | 'AC' };
+const STARTS: Record<string, Start> = {
+  sim: { beta: 0.5, ev: { A: { t: 0, x: -2 }, B: { t: 0, x: 2 }, C: { t: 3, x: 0 } }, pair: 'AB' },
+  cause: { beta: 0.6, ev: { A: { t: -2, x: -1 }, B: { t: 2, x: 1 }, C: { t: 0, x: 3 } }, pair: 'AB' },
+  light: { beta: 0.3, ev: { A: { t: -2, x: -2 }, B: { t: 2, x: 2 }, C: { t: 0, x: -3 } }, pair: 'AB' },
+  // light-cone entry: C starts inside A's future cone; drag it across the cone edge to change the classification
+  cone: { beta: 0, ev: { A: { t: 0, x: 0 }, B: { t: 3, x: 4 }, C: { t: 3, x: 1 } }, pair: 'AC' },
+};
+
 export default function SpacetimeView() {
-  const [beta, setBeta] = useState(0.5);
-  const [ev, setEv] = useState<Evs>({ A: { t: 0, x: -2 }, B: { t: 0, x: 2 }, C: { t: 3, x: 0 } });
-  const [active, setActive] = useState<Name>('A');
-  const [pair, setPair] = useState<'AB' | 'BC' | 'AC'>('AB');
+  const sq = useSimQuery();
+  const start = STARTS[sq.str('do', 'sim', Object.keys(STARTS))];
+  const [beta, setBeta] = useState(() => sq.num('beta', start.beta, -0.9, 0.9));
+  const [ev, setEv] = useState<Evs>(start.ev);
+  const [active, setActive] = useState<Name>(start.pair === 'AC' ? 'C' : 'A');
+  const [pair, setPair] = useState<'AB' | 'BC' | 'AC'>(start.pair);
+  useEffect(() => { sq.write({ beta: Math.round(beta * 100) / 100 }, { beta: start.beta }); }, [beta]); // eslint-disable-line react-hooks/exhaustive-deps
   const svgRef = useRef<SVGSVGElement>(null);
   const dragging = useRef<Name | null>(null);
 

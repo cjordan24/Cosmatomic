@@ -121,3 +121,19 @@ describe('Game of Life engine', () => {
     expect(sameGrid(step(g, hl), step(g, CONWAY))).toBe(false);
   });
 });
+
+describe('GPS clock (Phase 32 checks against the interface specification)', async () => {
+  const { microsecondsPerDay, offsetParts, circularSpeed } = await import('@/modes/sim/time/clocksModel');
+  const { CONSTANTS } = await import('@/core/constants/constants');
+  const GM = CONSTANTS.GMearth.value, RE = CONSTANTS.ReEarth.value, A_REF = 26_559_710; // IS-GPS-200 A_REF (m)
+  const gps = { r: A_REF, v: circularSpeed(GM, A_REF), gm: GM }, ground = { r: RE, v: 0, gm: GM };
+  it('net gain is within 0.3 µs/day of the factory offset 4.4647e-10 × 86 400 s (38.58 µs/day)', () => {
+    // the model ignores Earth's rotation and the geoid, so it is close to but not exactly the specification value
+    expect(Math.abs(microsecondsPerDay(gps, ground)! - 4.4647e-10 * 86_400 * 1e6)).toBeLessThan(0.3);
+  });
+  it('switching one effect off leaves the other weak-field part', () => {
+    const p = offsetParts(gps, ground);
+    expect(p.gravity).toBeGreaterThan(0); expect(p.velocity).toBeLessThan(0);
+    expect(Math.abs(p.gravity + p.velocity - microsecondsPerDay(gps, ground)!)).toBeLessThan(0.01);
+  });
+});
