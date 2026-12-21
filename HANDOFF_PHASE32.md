@@ -160,7 +160,7 @@ Honesty notes and open decisions:
 
 Phase 32 is feature-complete against the brief's coverage registry. Remaining polish: browser/visual review of each new scene at 390 px and 1440 px; per-route coverage of the six modes' other tabs (only each mode's leading experience was built); the open visual specs listed above.
 
-Release: PR #3 (https://github.com/cjordan24/Cosmatomic/pull/3) is open with a passing Vercel preview. Merging it and `vercel deploy --prod` from the `Cosmatomic` main checkout need the owner's go-ahead (auto mode blocked `gh pr merge 3`).
+Release (2026-12-21, at the owner's request): PR #3 merged to `main` (`42e13dd`); `npx --yes vercel deploy --prod --yes` from the `Cosmatomic` main checkout → `voyager-ventures-iea8pl6ze` (https://voyager-ventures.vercel.app). Rollback: `voyager-ventures-l5xdfeia4`. Live browser suite (`playwright.live.config.ts`) **280 / 280 passed** (21.2 min).
 
 ## Resume
 
