@@ -1,4 +1,4 @@
-import { LIGHT_ITEMS, METEOROLOGY_CHIPS, METEOROLOGY_GROUPS, RADIO_ITEMS, WAVE_ITEMS } from '@/ui/navItems';
+import { LIGHT_ITEMS, METEOROLOGY_CHIPS, METEOROLOGY_GROUPS, RADIO_ITEMS, WAVE_ITEMS, metHere } from '@/ui/navItems';
 import { UnitConverter } from '@/ui/instruments';
 import { SnapshotDialog } from '@/ui/Snapshot';
 import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
@@ -351,8 +351,8 @@ export function TopBar() {
         )}
         {mode === 'meteorology' && (
           <nav className="chip-row hide-mobile" aria-label="Meteorology sections">
-            {METEOROLOGY_GROUPS.map((g) => <ChipMenu key={g.label} label={g.label} items={g.items.map(([label, to]) => ({ label, to, active: `/${path.join('/')}` === to }))} />)}
-            {METEOROLOGY_CHIPS.map(([label, to]) => <button key={to} className={`chip ${`/${path.join('/')}` === to ? 'active' : ''}`} onClick={() => navigate(to)}>{label}</button>)}
+            {METEOROLOGY_GROUPS.map((g) => <ChipMenu key={g.label} label={g.label} items={g.items.map(([label, to]) => ({ label, to, active: metHere(path) === to }))} />)}
+            {METEOROLOGY_CHIPS.map(([label, to]) => <button key={to} className={`chip ${metHere(path) === to ? 'active' : ''}`} onClick={() => navigate(to)}>{label}</button>)}
           </nav>
         )}
         {mode === 'engineering' && (
@@ -422,7 +422,7 @@ export function TopBar() {
           {moreOpen && (
             <div className="chip-menu-list" role="menu" aria-label="More" style={{ right: 0, left: 'auto' }}>
               {mode === 'meteorology' && ([...METEOROLOGY_GROUPS.flatMap((g) => g.items), ...METEOROLOGY_CHIPS] as [string, string][]).map(([label, to]) =>
-                <button key={to} role="menuitem" className={`/${path.join('/')}` === to ? 'active' : ''} onClick={() => { setMoreOpen(false); navigate(to); }}>☁ {label}</button>)}
+                <button key={to} role="menuitem" className={metHere(path) === to ? 'active' : ''} onClick={() => { setMoreOpen(false); navigate(to); }}>☁ {label}</button>)}
               {mode === 'spectral' && ([['Atlas', '/spectral'], ...WAVE_ITEMS, ...RADIO_ITEMS, ...LIGHT_ITEMS, ['Fields', '/spectral/fields']] as [string, string][]).map(([label, to]) =>
                 <button key={to} role="menuitem" className={`/${path.join('/')}` === to ? 'active' : ''} onClick={() => { setMoreOpen(false); navigate(to); }}>〰 {label}</button>)}
               {([['⌕ Librarian', () => window.dispatchEvent(new Event('librarian:open'))], ['🗂 Index', () => navigate('/index')], ['📖 Encyclopedia', () => setQuery({ enc: query.has('enc') ? null : 'index' })], ['🔗 Relationships', () => navigate('/relations')], ['📊 Data explorer', () => navigate('/explore')], ['📚 Sources', () => navigate('/sources')], ['📓 Notebook', () => navigate('/notebook')], ['📸 Snapshot this view', () => setSnapOpen(true)],

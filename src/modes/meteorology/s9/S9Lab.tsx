@@ -34,7 +34,7 @@ export default function S9Lab({ id }: { id: string }) {
                 {c.options.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
               </select></label>}
         <button className="chip" data-testid="met-s9-reset" onClick={() => setQuery({ [c.key]: null })}>Reset</button>
-        <button className="chip" data-testid="met-s9-close" onClick={() => setQuery({ do: null })}>Close 3D</button>
+        <button className="chip" data-testid="met-s9-close" onClick={() => setQuery({ do: null, s9: null })}>Close 3D</button>
       </div>
       <div className="met-s9-scene" data-testid={`meteorology-s9-${id}-scene`} data-renderer={three ? '3d' : '2d'}>
         {three ? <Suspense fallback={flat}><S9Scene3D scene={scene} fallback={flat} announce={announce} /></Suspense> : flat}

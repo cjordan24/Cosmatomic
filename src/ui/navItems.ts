@@ -17,4 +17,6 @@ export const METEOROLOGY_GROUPS: { label: string; items: NavItem[] }[] = [
   { label: 'Weather', items: [['Earth weather atlas', '/meteorology/atlas'], ['Storm laboratory', '/meteorology/storms'], ['Regional climates', '/meteorology/climates'], ['Temperature record', '/meteorology/records']] },
   { label: 'Climate', items: [['Climate through geological time', '/meteorology/deeptime'], ['Ice ages and the orbit', '/meteorology/iceages'], ['Oceans, ice and biomes', '/meteorology/oceans'], ['Human activities', '/meteorology/human'], ['Future climate', '/meteorology/future']] },
 ];
+/** the meteorology nav route for a path: `#/meteorology/structure` is the same page as `#/meteorology` */
+export const metHere = (path: string[]): string => (path[0] === 'meteorology' && path[1] === 'structure' && path.length === 2 ? '/meteorology' : `/${path.join('/')}`);
 export const METEOROLOGY_CHIPS: NavItem[] = [['Other worlds', '/meteorology/planets'], ['Sandbox', '/meteorology/sandbox']];

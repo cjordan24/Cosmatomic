@@ -131,7 +131,8 @@ function ForcesTab() {
   const preset = (query.get('state') as keyof typeof PRESETS) ?? 'liquid';
   const cfg = PRESETS[preset] ?? PRESETS.liquid;
   const [target, setTarget] = useState<number>(cfg.T);
-  const [running, setRunning] = useState(true);
+  // starts still, like every Phase 32 scene; ▶ Run sets it going
+  const [running, setRunning] = useState(false);
   const [speed, setSpeed] = useState(2);
   const sim = useRef<LJState>(createLJ(4, cfg.rho, cfg.T, 42));
   const [tick, setTick] = useState(0);

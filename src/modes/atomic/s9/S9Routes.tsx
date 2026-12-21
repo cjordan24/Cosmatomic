@@ -68,13 +68,14 @@ const PRESET_NUCS: [number, number][] = [[1, 2], [2, 4], [6, 12], [26, 56], [28,
 export function NuclideS9({ nucs, metric, Z, A, label }: { nucs: NucIn[]; metric: 'perA' | 'halflife'; Z: number; A: number; label: (n: { Z: number; A: number }) => string }) {
   const cols = useMemo(() => nuclideColumns(nucs, metric), [nucs, metric]);
   const key = `${Z}-${A}`;
-  const spec: S9Spec = { columns: cols, selected: key, extent: 5 };
+  // seen from well above, so the chart's top surface (not its front row) fills a phone screen
+  const spec: S9Spec = { columns: cols, selected: key, extent: 5, camera: [1.6, 9.5, 6.4] };
   const n = nucs.find((x) => x.Z === Z && x.A === A);
   const route = metric === 'perA' ? 'nuclei-binding' : 'nuclei-chart';
   return (
     <S9Panel route={route} title={metric === 'perA' ? 'Binding landscape' : 'Chart of nuclides in 3D'} view="top" spec={spec} onPick={(k) => { const [z, a] = k.split('-'); setQuery({ z, a }); }}
       note={metric === 'perA'
-        ? 'Every ground state with a NUBASE2020 mass, at its place on the chart (neutrons across, protons into the view); height = binding energy per nucleon B/A (0.3 units per MeV). White: stable. A view of the page’s own numbers.'
+        ? 'Every ground state with a NUBASE2020 mass, at its place on the chart (neutrons across, protons into the view); height = binding energy per nucleon B/A (0.3 units per MeV); colour runs from dark blue (7 MeV or less) to green (8.8 MeV). White: stable. A view of the page’s own numbers.'
         : 'Every ground state at its place on the chart (neutrons across, protons into the view); height = log of the NUBASE2020 half-life, from 10⁻⁹ s (low) to 10²⁰ s, stable nuclides tallest; colours as in the legend. A view of the data.'}
       description={`${nucs.length} nuclides as columns. Selected ${n ? label(n) : key}.`}
       controls={<label>Nuclide <select value={PRESET_NUCS.some(([z, a]) => z === Z && a === A) ? key : ''} onChange={(ev) => { const [z, a] = ev.target.value.split('-'); if (z) setQuery({ z, a }); }} data-testid={`atomic-s9-${route}-pick`} aria-label="Nuclide">

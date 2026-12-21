@@ -64,6 +64,25 @@ export interface S9Scene {
 }
 export type Builder = (q: URLSearchParams) => S9Scene;
 
+/**
+ * The box around everything a scene draws (labels as flat cards about 0.55 h wide per character), its centre and the
+ * radius of the sphere through its corners. The 3D view centres this and moves the camera back until it fits.
+ */
+export function sceneBounds(prims: Prim[]): { min: V3; max: V3; center: V3; radius: number } {
+  const lo: V3 = [Infinity, Infinity, Infinity], hi: V3 = [-Infinity, -Infinity, -Infinity];
+  const add = (p: V3, e: V3 = [0, 0, 0]) => { for (let i = 0; i < 3; i++) { lo[i] = Math.min(lo[i], p[i] - e[i]); hi[i] = Math.max(hi[i], p[i] + e[i]); } };
+  for (const p of prims) {
+    if (p.k === 'box') add(p.p, [p.s[0] / 2, p.s[1] / 2, p.s[2] / 2]);
+    else if (p.k === 'ball') add(p.p, [p.r, p.r, p.r]);
+    else if (p.k === 'line') p.pts.forEach((q) => add(q));
+    else { const h = p.h ?? 0.45; add(p.p, [(h * 0.55 * p.t.length) / 2, h / 2, 0]); }
+  }
+  if (!Number.isFinite(lo[0])) return { min: [0, 0, 0], max: [0, 0, 0], center: [0, 0, 0], radius: 1 };
+  const center: V3 = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (lo[2] + hi[2]) / 2];
+  const radius = Math.max(0.5, Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2);
+  return { min: lo, max: hi, center, radius };
+}
+
 // ----------------------------------------------------------------------------------------------- helpers
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
 export const num = (q: URLSearchParams, k: string, d: number, a: number, b: number) => { const raw = q.get(k); const v = Number(raw); return raw !== null && raw !== '' && Number.isFinite(v) ? clamp(v, a, b) : d; };

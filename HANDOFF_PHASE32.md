@@ -11,7 +11,24 @@ Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-as
 - After any local browser run: `git checkout -- screenshots` (tracked Phase 28/31 captures get rewritten). New captures go to `screenshots/phase-32/` (untracked, ignore).
 - Local checks: `npx tsc -b` · `npx vitest run` (2,253 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~26 min, 286 tests).
 
-## Done (Stages 1–5)
+## Phase 33 polish (2026-12-21, branch `phase33/polish-gaps`, not pushed)
+
+Owner picked "Polish + small gaps". Changes:
+- **Binding landscape** (`#/atomic/nuclei?do=3d`): starts from above (`S9Spec.camera`, new optional field), and unstable columns are coloured by B/A (`perAColour`: dark blue ≤ 7 MeV → teal → green 8.8 MeV; stable stays white). It no longer reads as a wall at 390 or 1440 px. The note text says what the colour means.
+- **Meteorology `do=3d` and tabs:** "Explore this in 3D" now writes `s9=<scene id>`. Another tab that sees a different `s9` closes the panel and clears both keys. A bare `do=3d` link (no `s9`) still opens whichever tab it names, so old links and the coverage entries still work.
+- **Meteorology scene framing:** every meteorology Stage 9 scene is centred on its own bounds (`sceneBounds` in `s9/model.ts`) and the camera backs off along the scene's direction until the bounding sphere fits the narrower field of view (`Framed` in `s9/S9Scene3D.tsx`). This happens once, on open; "Reset view" goes back to it. Before this, about 20 of the 37 scenes cut off shapes or labels at both widths.
+- **Nav:** `#/meteorology/structure` highlights "Atmosphere → Structure of the atmosphere" (`metHere` in `src/ui/navItems.ts`).
+- **Lennard-Jones fluid** (`#/atomic/phases/lj`) starts still; ▶ Run sets it going. `phase4.spec.ts` test 47 now clicks Run first.
+
+Tests: `tests/science/phase33-polish.test.ts` (unit), `tests/e2e/phase33-polish.spec.ts` (browser).
+
+By-eye review: all 206 covered Stage 9 entries were captured at 1440 and 390 px (`screenshots/phase-33/s9/`, untracked; meteorology after the framing fix in `s9b/`). Still open after the review:
+- Spectral: the floating "Views" dial (bottom right) covers the scene's camera bar ("Reset view") at 390 px, and sits on it at 1440 px when the scene is scrolled to the bottom of the window.
+- Engineering capacity scene (`#/engineering/network?tab=capacity&do=3d`): dark-blue columns on a dark ground, low contrast. The orbit scene (`#/engineering/space?tab=orbits&do=3d`) is very small at its start.
+- A few meteorology scenes are now small at the start (wide label cards push the bounds out), e.g. `#/meteorology/motion?tab=rain&do=3d` and `#/meteorology/oceans?tab=circulation&do=3d`. Nothing is cut off.
+- The atomic lab entry (`#/atomic/lab?el=6…`) showed an empty build area in the capture (it waits for a user action; not a fault on its own).
+
+
 
 Stages 1–2 = `5e8aa32`, Stage 3 = `16eafb8`, Stage 4 = `3396915` (last two rows below). All pushed to origin `phase32/interactive-3d`.
 
@@ -163,8 +180,8 @@ Honesty notes and open decisions:
 Nothing is in progress. Open items, roughly by value:
 1. **Partial rows (34):** the reasons are in each `src/modes/<mode>/p32coverage.ts`. Cosmic has 23 (text, tables or 2D-only data tabs: CMB spectrum and power, distance-ladder steps, GW catalogue and GW170817, dark-matter overview tabs, the free sandbox `?preset=` with no flat view). Meteorology has 6 (aerosols, human ozone, future kinds, sandbox guide and saved, validation). Biologic has 4 (endocrine, blood, other-animal zoom, anatomy coverage table). Spectral has 1 (plain `#/spectral/lab`). Many are honest "nothing to model", so do not fake scenes.
 2. **Flat fallbacks for older 3D viewers:** molecule panel, PDB protein viewer, GLB body, NASA spacecraft viewer, free gravity sandbox, plain spectral lab, molecule dynamics (`md=1`).
-3. **By-eye review** of the Stage 9 scenes at 390 px and 1440 px. Only 8 were looked at. Known: the atomic binding-energy landscape (`#/atomic/nuclei?do=3d`) looks like a wall from its starting camera on a phone. The cosmic panel was fixed (opaque, portalled to `<body>`).
-4. **Smaller gaps:** the atomic flat lab view cannot drag or rotate bonds; the Lennard-Jones fluid starts running; meteorology `do=3d` stays open when switching tabs; the structure entry `#/meteorology/structure` is not highlighted in the nav.
+3. **By-eye review:** done in Phase 33 (all 206 entries at both widths). Remaining findings are listed under "Phase 33 polish" above (spectral Views dial over the camera bar; low-contrast engineering capacity scene; a few small starting views).
+4. **Smaller gaps:** the atomic flat lab view cannot drag or rotate bonds. (LJ start, meteorology tab switch and the structure nav highlight were fixed in Phase 33.)
 5. **Owner decisions (sourcing):** the `sense-path` 380–760 nm range (from ISO 21348 band data, not a concept page); `day-cycle` two-process sources and `hidden-evidence` SPARC/NFW sources (cited by reused sims, not concept pages: a strict reading sets `sources: []`). Kept as is for now.
 6. **Blocked:** multi-species 3D anatomy (no verified, licensed models); a real-device check (emulation only so far); the remaining visual specs listed above that wait on sources.
 
