@@ -10,7 +10,8 @@
  * source) is always shown apart from a resemblance (labels two entries share in this collection). All wording about
  * a pair comes from archiveModel; this file only describes the page and how to use it.
  *
- * Address state (shareable, nothing personal): theme, type, region, sel, cmp, by, hide, links, like, flat, do.
+ * Address state (shareable, nothing personal): theme, type, region, sel, cmp, by, hide, links, like, flat, do,
+ * trace (follow documented links from record A), from and to (a period, in calendar years; negative = BCE).
  * The address is read once per mount; an address change from outside mounts the page again (useAddressEpoch).
  * Nothing is stored or sent.
  */
@@ -22,7 +23,7 @@ import { TIMELINE, type TimelineRecord } from './timelineData';
 import { TIMELINE_LINKS, type TimelineLink } from './timelineLinks';
 import {
   NO_FILTER, TIME_TICKS, TIME_TICKS_SHORT, TYPE_LABEL, TYPE_ORDER, archiveLayout, compareRecords, comparisonText, crossTab, filterRecords, fmtYear, linkOtherEnd,
-  linksFor, orderText, resemblancePairs, timeU, type ArchiveFilter, type RecordType,
+  linksFor, orderText, resemblancePairs, timeU, traceLinks, inPeriod, periodGaps, periodText, LINK_KIND_LABEL, type ArchiveFilter, type Period, type RecordType,
 } from './archiveModel';
 import ArchiveFlat, { LineSwatch, TypeSwatch } from './ArchiveFlat';
 import { useAddressEpoch } from './useAddressEpoch';
@@ -31,9 +32,12 @@ import './archive.css';
 const Archive3D = lazy(() => import('./Archive3D'));
 
 type LanesBy = 'theme' | 'region';
-type Entry = 'archive' | 'compare' | 'links' | 'regroup' | 'layers';
+type Entry = 'archive' | 'compare' | 'links' | 'regroup' | 'layers' | 'trace' | 'period';
 type Picked = { a: string; b: string };
-const ENTRIES: Entry[] = ['archive', 'compare', 'links', 'regroup', 'layers'];
+const ENTRIES: Entry[] = ['archive', 'compare', 'links', 'regroup', 'layers', 'trace', 'period'];
+/** the period an address with do=period but no years opens on */
+const DEFAULT_PERIOD: Period = { from: 1450, to: 1800 };
+const YEAR_MIN = -12000, YEAR_MAX = 2026;
 const BY_ID = new Map(TIMELINE.map((r) => [r.id, r]));
 const LABELS = new Map(TIMELINE.map((r) => [r.id, r.label]));
 const THEMES = [...new Set(TIMELINE.map((r) => r.theme))].sort();
@@ -53,7 +57,7 @@ const decodeHide = (s: string): RecordType[] => TYPE_ORDER.filter((t) => s.inclu
 const RECORD_LAYERS = TYPE_ORDER.filter((t) => t !== 'scholarly-interpretation');
 
 /** what each entry state switches on when the address gives nothing else */
-const entryDefaults = (e: Entry) => ({ by: (e === 'regroup' ? 'region' : 'theme') as LanesBy, links: e === 'links', like: e === 'links' });
+const entryDefaults = (e: Entry) => ({ by: (e === 'regroup' ? 'region' : 'theme') as LanesBy, links: e === 'links' || e === 'trace', like: e === 'links', trace: e === 'trace' });
 
 const dateRange = (r: TimelineRecord) => (r.end !== r.start ? `${fmtYear(r.start)} to ${fmtYear(r.end)}` : fmtYear(r.start));
 const where = (r: TimelineRecord) => `${r.dateNote} · ${r.region}${r.place ? ` · ${r.place}` : ''} · ${r.theme}`;
@@ -64,8 +68,8 @@ const isNarrow = () => typeof window !== 'undefined' && window.innerWidth < 700;
  * A choice survives only if the filters let it through. Returns what is left (record B moves up when record A is
  * lost) and the sentence that tells the reader what was dropped. Used for a filter change and for the address.
  */
-function keepPicked(p: Picked, f: ArchiveFilter, fromAddress = false): { picked: Picked; notice: string } {
-  const ok = new Set(filterRecords(TIMELINE, f).map((r) => r.id));
+function keepPicked(p: Picked, f: ArchiveFilter, fromAddress = false, period: Period | null = null): { picked: Picked; notice: string } {
+  const ok = new Set(filterRecords(TIMELINE, f).filter((r) => !period || inPeriod(r, period)).map((r) => r.id));
   const a = ok.has(p.a) ? p.a : '', b = ok.has(p.b) ? p.b : '';
   const lost = [p.a && !a ? 'A' : '', p.b && !b ? 'B' : ''].filter(Boolean);
   const lead = fromAddress ? 'The filters in this address do not include' : 'The filters no longer include';
@@ -82,13 +86,18 @@ function readAddress(q: SimQuery, narrow: boolean) {
   // ids count only if they exist; the filters then decide whether they stay
   const s = q.str('sel', ''), c = q.str('cmp', '');
   const a = BY_ID.has(s) ? s : '', b = BY_ID.has(c) && c !== a ? c : '';
-  const kept = keepPicked({ a, b }, filter, true);
   const d = entryDefaults(entry);
+  const periodAsked = entry === 'period' || q.str('from', '') !== '' || q.str('to', '') !== '';
+  const kept = keepPicked({ a, b }, filter, true, periodAsked ? { from: q.num('from', DEFAULT_PERIOD.from, YEAR_MIN, YEAR_MAX), to: q.num('to', DEFAULT_PERIOD.to, YEAR_MIN, YEAR_MAX) } : null);
   return {
     named, entry, filter, picked: kept.picked, notice: kept.notice,
     by: q.str('by', d.by, ['theme', 'region']) as LanesBy,
     hide: decodeHide(q.str('hide', '')),
     links: q.flag('links', d.links), like: q.flag('like', d.like),
+    trace: q.flag('trace', d.trace),
+    period: entry === 'period' || q.str('from', '') !== '' || q.str('to', '') !== ''
+      ? { from: Math.round(q.num('from', DEFAULT_PERIOD.from, YEAR_MIN, YEAR_MAX)), to: Math.round(q.num('to', DEFAULT_PERIOD.to, YEAR_MIN, YEAR_MAX)) } as Period
+      : null,
     // a narrow screen starts in the flat view, which is the one that can be read there; 3D is one switch away
     flat: q.flag('flat', narrow),
   };
@@ -148,8 +157,10 @@ function TimelineBody() {
   const [init] = useState(() => readAddress(q, compact));
   const [entry, setEntry] = useState<Entry>(init.entry);
   const [filter, setFilter] = useState<ArchiveFilter>(init.filter);
-  const rows = useMemo(() => filterRecords(TIMELINE, filter), [filter]);
+  const [period, setPeriodState] = useState<Period | null>(init.period);
+  const rows = useMemo(() => filterRecords(TIMELINE, filter).filter((r) => !period || inPeriod(r, period)), [filter, period]);
   const [picked, setPicked] = useState<Picked>(init.picked);
+  const [trace, setTrace] = useState(init.trace);
   const [by, setBy] = useState<LanesBy>(init.by);
   const [hide, setHide] = useState<RecordType[]>(init.hide);
   const [showLinks, setShowLinks] = useState(init.links);
@@ -165,17 +176,18 @@ function TimelineBody() {
   useEffect(() => {
     const d = entryDefaults(entry);
     q.write(
-      { do: entry, theme: filter.theme, type: filter.type, region: filter.region, sel: picked.a || null, cmp: picked.b || null, by, hide: encodeHide(hide) || null, links: showLinks, like: showLike, flat: has3D ? flat : null },
-      { do: 'archive', theme: 'all', type: 'all', region: 'all', by: d.by, links: d.links, like: d.like, flat: compact },
+      { do: entry, theme: filter.theme, type: filter.type, region: filter.region, sel: picked.a || null, cmp: picked.b || null, by, hide: encodeHide(hide) || null, links: showLinks, like: showLike, flat: has3D ? flat : null,
+        trace, from: period ? period.from : null, to: period ? period.to : null },
+      { do: 'archive', theme: 'all', type: 'all', region: 'all', by: d.by, links: d.links, like: d.like, flat: compact, trace: d.trace },
     );
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [entry, filter, picked, by, hide, showLinks, showLike, flat, has3D]);
+  }, [entry, filter, picked, by, hide, showLinks, showLike, flat, has3D, trace, period]);
 
   // an entry state named in the address puts the keyboard focus on the part it is about. The picture sits above the
   // layer and line switches, so for those two the section is brought to the top and the switches only take the focus.
   // An address that names a record but no entry state lands on that record's panel.
   useEffect(() => {
-    const target = init.named ? { archive: 'arch-h', compare: 'arch-compare-h', links: 'arch-lines', regroup: 'arch-crosstab-h', layers: 'arch-layers' }[init.named] : init.picked.a ? 'arch-record-h' : '';
+    const target = init.named ? { archive: 'arch-h', compare: 'arch-compare-h', links: 'arch-lines', regroup: 'arch-crosstab-h', layers: 'arch-layers', trace: 'arch-trace-h', period: 'arch-period-h' }[init.named] : init.picked.a ? 'arch-record-h' : '';
     if (!target) return;
     const el = document.getElementById(target) ?? document.getElementById('arch-h');
     el?.focus({ preventScroll: true });
@@ -187,8 +199,13 @@ function TimelineBody() {
   const byHand = (keepNotice = '') => { setTour(-1); setNotice(keepNotice); };
   /** set the filters; a chosen entry that the new filters exclude is cleared, and the reader is told */
   const applyFilter = (f: ArchiveFilter) => {
-    const kept = keepPicked(picked, f);
+    const kept = keepPicked(picked, f, false, period);
     setFilter(f); setPicked(kept.picked); byHand(kept.notice);
+  };
+  /** set or clear the period; like a filter, it clears a chosen entry that falls outside it */
+  const setPeriod = (p: Period | null) => {
+    const kept = keepPicked(picked, filter, false, p);
+    setPeriodState(p); setPicked(kept.picked); byHand(kept.notice);
   };
   /** "none chosen" for record A while record B is chosen moves B up, as a filter does, and says so */
   const setA = (id: string) => {
@@ -204,6 +221,7 @@ function TimelineBody() {
   const reset = () => {
     setEntry('archive'); setFilter(NO_FILTER); setPicked({ a: '', b: '' }); setBy('theme'); setHide([]);
     setShowLinks(false); setShowLike(false); setFlat(compact); setTable(false); setTour(-1); setNotice(''); setViews((n) => n + 1);
+    setTrace(false); setPeriodState(null);
   };
 
   /** the guided path: every step is a full state, so Back works the same way as Next. It leaves the choice of 3D or flat alone. */
@@ -212,7 +230,7 @@ function TimelineBody() {
     const first = BY_ID.get('shang-oracle-bones') ?? TIMELINE[0];
     const sameTheme = filterRecords(TIMELINE, { theme: first.theme, type: 'all', region: 'all' }).find((r) => r.id !== first.id);
     const link = TIMELINE_LINKS[0];
-    setTour(s); setNotice(''); setEntry('archive'); setBy('theme'); setHide([]); setTable(false);
+    setTour(s); setNotice(''); setEntry('archive'); setBy('theme'); setHide([]); setTable(false); setTrace(false); setPeriodState(null);
     const one: ArchiveFilter = { theme: first.theme, type: 'all', region: 'all' };
     if (s === 0) { setFilter(NO_FILTER); setPicked({ a: '', b: '' }); setShowLinks(false); setShowLike(false); }
     if (s === 1) { setFilter(one); setPicked({ a: '', b: '' }); setShowLinks(false); setShowLike(false); }
@@ -227,7 +245,14 @@ function TimelineBody() {
   const layout = useMemo(() => archiveLayout(rows, by), [rows, by]);
   const frame = useMemo(() => archiveLayout(TIMELINE, by), [by]);
   const drawn = useMemo(() => new Set(rows.filter((r) => !hidden.has(r.recordType)).map((r) => r.id)), [rows, hidden]);
-  const linkPairs = useMemo(() => (showLinks ? TIMELINE_LINKS.filter((l) => drawn.has(l.from) && drawn.has(l.to)).map((l) => [l.from, l.to] as const) : []), [showLinks, drawn]);
+  // the trace walks the whole collection (a filter does not cut a cited link); only what is drawn can be shown in the picture
+  const traced = useMemo(() => (trace && picked.a ? traceLinks(picked.a, TIMELINE, TIMELINE_LINKS) : null), [trace, picked.a]);
+  const marked = useMemo(() => new Set(traced ? traced.ids : []), [traced]);
+  const linkPairs = useMemo(() => {
+    const pool = traced ? traced.links : showLinks ? TIMELINE_LINKS : [];
+    return pool.filter((l) => drawn.has(l.from) && drawn.has(l.to)).map((l) => [l.from, l.to] as const);
+  }, [showLinks, drawn, traced]);
+  const gaps = useMemo(() => (period ? periodGaps(rows, period) : []), [rows, period]);
   // a pair that already has its documented link drawn gets no dashed line as well, so the two kinds never lie on top of each other
   const likePairs = useMemo(() => {
     if (!showLike) return [];
@@ -252,21 +277,24 @@ function TimelineBody() {
     recA ? `Record A: ${recA.label} (${recA.dateNote}).` : 'No record is chosen.',
     recB ? `Record B: ${recB.label} (${recB.dateNote}).` : '',
     comparison ? `${orderText(comparison)} ${comparisonText(comparison)}` : '',
-    showLinks ? `${plural(linkPairs.length, 'documented link', 'documented links')} drawn as solid lines.` : '',
+    traced ? `Trace from record A: ${plural(traced.ids.length, 'entry', 'entries')} joined by ${plural(traced.links.length, 'documented link', 'documented links')}, highlighted; links drawn as solid lines.`
+      : showLinks ? `${plural(linkPairs.length, 'documented link', 'documented links')} drawn as solid lines.` : '',
     showLike ? `${plural(likePairs.length, 'same-theme resemblance', 'same-theme resemblances')} drawn as faint dashed lines: resemblance only, not contact.` : '',
+    period ? `Period ${periodText(period)}: ${plural(rows.length, 'entry', 'entries')}; ${plural(gaps.length, 'stretch', 'stretches')} with no entry in this collection.` : '',
   ].filter(Boolean).join(' ');
   // the short line a screen reader hears after a change; the full description above stays available but is not re-read
   const status = [
     `${plural(drawn.size, 'entry', 'entries')} of ${TIMELINE.length} drawn.`,
     recA ? `Record A: ${recA.label}.` : '',
     recB ? `Record B: ${recB.label}.` : '',
-    showLinks ? `${plural(linkPairs.length, 'documented link', 'documented links')} drawn.` : '',
+    traced ? `Trace: ${plural(traced.ids.length, 'entry', 'entries')}, ${plural(traced.links.length, 'documented link', 'documented links')}.` : showLinks ? `${plural(linkPairs.length, 'documented link', 'documented links')} drawn.` : '',
     showLike ? `${plural(likePairs.length, 'resemblance line', 'resemblance lines')} drawn: resemblance only.` : '',
+    period ? `Period ${periodText(period)}: ${plural(rows.length, 'entry', 'entries')}.` : '',
   ].filter(Boolean).join(' ');
 
   const W = compact ? 360 : 900, x = (y: number) => 20 + timeU(y) * (W - 40);
   const stripLabels = compact ? TIME_TICKS_SHORT : TIME_TICKS;
-  const flatView = <ArchiveFlat description={description} layout={layout} hidden={hidden} selA={picked.a || null} selB={picked.b || null} links={linkPairs} likes={likePairs} labels={LABELS} onPick={pick} />;
+  const flatView = <ArchiveFlat description={description} layout={layout} hidden={hidden} selA={picked.a || null} selB={picked.b || null} links={linkPairs} likes={likePairs} labels={LABELS} onPick={pick} marked={marked} />;
   const option = (r: TimelineRecord) => <option key={r.id} value={r.id}>{r.label} ({dateRange(r)})</option>;
   const rowKey = by === 'theme' ? 'theme' : 'region';
   const otherKey = by === 'theme' ? 'region' : 'theme';
@@ -315,7 +343,7 @@ function TimelineBody() {
           <div className="arch-scene" data-renderer={three ? '3d' : '2d'}>
             {three ? (
               <Suspense fallback={<div className="arch-loading note" role="status">Loading the 3D archive</div>}>
-                <Archive3D key={views} description={description} announce="" fallback={flatView} layout={layout} frame={frame} hidden={hidden} selA={picked.a || null} selB={picked.b || null} links={linkPairs} likes={likePairs} labels={LABELS} onPick={pick} lanesBy={by} compact={compact} />
+                <Archive3D key={views} description={description} announce="" fallback={flatView} layout={layout} frame={frame} hidden={hidden} selA={picked.a || null} selB={picked.b || null} links={linkPairs} likes={likePairs} labels={LABELS} onPick={pick} lanesBy={by} compact={compact} marked={marked} />
               </Suspense>
             ) : <div className="scene3d scene3d-fallback" data-renderer="2d">{flatView}</div>}
           </div>
@@ -348,6 +376,7 @@ function TimelineBody() {
             <SoftButton off={!recA} onClick={() => { setPicked({ a: '', b: '' }); byHand(); }}>Clear the choice</SoftButton>
             <button className="chip" data-testid="archive-reset" onClick={reset}>Reset</button>
             <label className="arch-check"><input type="checkbox" data-testid="archive-flat" checked={flat || !has3D} disabled={!has3D} onChange={(e) => { setFlat(e.target.checked); byHand(); }} />Flat view</label>
+            <label className="arch-check"><input type="checkbox" data-testid="archive-trace" checked={trace} onChange={(e) => { setTrace(e.target.checked); byHand(); }} />Trace documented links from record A</label>
           </div>
           {!has3D && <p className="note arch-legend">3D is not available here, so the flat chart is the only view.</p>}
         </div>
@@ -377,6 +406,30 @@ function TimelineBody() {
           </p>
         </fieldset>
 
+        <fieldset className="arch-set" id="arch-period" data-testid="archive-period">
+          <legend id="arch-period-h" tabIndex={-1}>Period</legend>
+          <label className="arch-check"><input type="checkbox" data-testid="archive-period-on" checked={!!period} onChange={(e) => setPeriod(e.target.checked ? DEFAULT_PERIOD : null)} />Only entries that fall in a period</label>
+          {period && (
+            <>
+              <label className="arch-pick arch-pick-short">From (year; negative = BCE)
+                <input type="number" data-testid="archive-from" step={10} min={YEAR_MIN} max={YEAR_MAX} value={period.from}
+                  onChange={(e) => { const v = Math.round(Number(e.target.value)); if (Number.isFinite(v)) setPeriod({ from: Math.max(YEAR_MIN, Math.min(YEAR_MAX, v)), to: period.to }); }} />
+              </label>
+              <label className="arch-pick arch-pick-short">To
+                <input type="number" data-testid="archive-to" step={10} min={YEAR_MIN} max={YEAR_MAX} value={period.to}
+                  onChange={(e) => { const v = Math.round(Number(e.target.value)); if (Number.isFinite(v)) setPeriod({ from: period.from, to: Math.max(YEAR_MIN, Math.min(YEAR_MAX, v)) }); }} />
+              </label>
+              <div role="status" data-testid="archive-gaps">
+                <p>{plural(rows.length, 'entry', 'entries')} under the filters fall in {periodText({ from: Math.min(period.from, period.to), to: Math.max(period.from, period.to) })}.</p>
+                {gaps.length
+                  ? <><p>Years in this period that no entry here covers:</p><ul className="arch-gaps">{gaps.map((g) => <li key={g.from}>{periodText(g)}</li>)}</ul></>
+                  : <p>Every year of the period is covered by at least one entry.</p>}
+                <p className="note">A gap means only that this collection holds no entry for those years under the filters. It is not a count of events that did not happen, and no missing total is estimated. Numbers of trials or deaths appear only where an entry’s own source states them.</p>
+              </div>
+            </>
+          )}
+        </fieldset>
+
         <div className="arch-tour" role="group" aria-label="Guided path">
           <div className="arch-tour-text" aria-live="polite" data-testid="archive-tour-text">
             {tour < 0
@@ -402,6 +455,35 @@ function TimelineBody() {
                 : <p className="note">{TIMELINE_LINKS.length === 0 ? 'No documented links are recorded in this collection yet.' : 'No documented link in this collection touches this entry.'}</p>}
             </>
           ) : <p className="note">No record is chosen. Use the Record A list, or click an entry in the picture.</p>}
+        </div>
+
+        <div className="arch-panel" data-testid="archive-trace-panel">
+          <h3 id="arch-trace-h" tabIndex={-1}>Trace of documented links</h3>
+          {traced && recA ? (
+            <div role="status">
+              <p data-testid="archive-trace-summary">
+                {traced.links.length
+                  ? `From ${recA.label}, ${plural(traced.links.length, 'documented link leads', 'documented links lead')} to ${plural(traced.ids.length - 1, 'other entry', 'other entries')}. Each step below rests on its own cited source.`
+                  : `No documented link in this collection touches ${recA.label}, so the trace stops at this entry.`}
+                {traced.ids.some((id) => !drawn.has(id)) ? ' Some entries of the trace are outside the filters or layers, so they are listed here but not drawn.' : ''}
+              </p>
+              <ol className="arch-trace">
+                {traced.ids.map((id) => {
+                  const r = BY_ID.get(id)!;
+                  const via = traced.links.filter((l) => l.from === id || l.to === id);
+                  return (
+                    <li key={id} data-record={id}>
+                      <strong>{r.label}</strong> <span className="ix-kind">{TYPE_LABEL[r.recordType]}</span> <span className="note">{r.dateNote} · {r.region}{id === recA.id ? ' · start of the trace' : ` · ${plural(traced.hops.get(id)!, 'step', 'steps')} from the start`}</span>
+                      {via.length > 0 && <ul className="arch-links">{via.filter((l) => l.from === id).map((l) => (
+                        <li key={l.id}><span className="ix-kind">{LINK_KIND_LABEL[l.kind]}</span> to {BY_ID.get(l.to)?.label}: {l.summary} <SourceLinks ids={l.sources} /></li>
+                      ))}</ul>}
+                    </li>
+                  );
+                })}
+              </ol>
+              <p className="note">The trace follows only links that a cited source states. It shows which entries the collection connects, step by step; it does not say that one entry caused another, and entries that merely share a theme are not followed.</p>
+            </div>
+          ) : <p className="note">{trace ? 'Choose record A to trace the documented links that start or end at it.' : 'Tick “Trace documented links from record A” to follow the cited links outward from record A, step by step.'}</p>}
         </div>
 
         <div className="arch-panel" data-testid="archive-compare">

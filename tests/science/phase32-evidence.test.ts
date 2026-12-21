@@ -229,7 +229,7 @@ describe('evidence desk: entry states', () => {
   });
 
   it('every entry state is defined for every hub concept, and its compare slots name real cards', () => {
-    expect(SHOW_STATES).toEqual(['terms', 'limits', 'layers']);
+    expect(SHOW_STATES).toEqual(['terms', 'limits', 'layers', 'compare']);
     for (const { slug, cards } of all()) {
       const ids = new Set(cards.map((c) => c.id));
       for (const show of ['', ...SHOW_STATES] as const) {

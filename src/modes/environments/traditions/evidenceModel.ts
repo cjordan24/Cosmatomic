@@ -167,7 +167,7 @@ export function compareCards(a: EvidenceCard, b: EvidenceCard): CardComparison {
   };
 }
 
-export const SHOW_STATES = ['terms', 'limits', 'layers'] as const;
+export const SHOW_STATES = ['terms', 'limits', 'layers', 'compare'] as const;
 export type ShowState = (typeof SHOW_STATES)[number];
 
 export interface EntryState { kinds: CardKind[]; limitsOnly: boolean; a: string | null; b: string | null }
@@ -177,6 +177,7 @@ export interface EntryState { kinds: CardKind[]; limitsOnly: boolean; a: string 
  *  - 'terms': the term layer only, with the first two terms in the compare slots.
  *  - 'limits': findings only, restricted to those with stated limits.
  *  - 'layers' (and no `show` at all): every layer on, nothing in the compare slots.
+ *  - 'compare': every layer on; the compare slots come from the address (`a`, `b`), and the page opens at the comparison.
  */
 export function entryState(show: ShowState | '', cards: EvidenceCard[]): EntryState {
   if (show === 'terms') {

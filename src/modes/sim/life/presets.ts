@@ -8,11 +8,16 @@
  *   stack    generations stacked as depth in 3D, with a cut plane that recovers any earlier generation
  *   compare  two boards run side by side from related starts (or sampled differently); the difference is counted
  *   mask     part of the board is hidden; the reader paints a guess, then reveals the real cells
+ *   predict  the rule is hidden; the reader paints the NEXT generation inside a square, then reveals it and the rule
+ *
+ * Compare options: `windows` gives each of the two boards its own window onto ONE run (two observers); `blocked`
+ * adds a wall of always-dead cells to each board (a bridge open or closed).
  */
 import { seedFromString } from '@/core/simulation/random';
-import { CONWAY, PATTERNS, makeGrid, place, seededGrid, type Boundary, type Cell, type LifeGrid, type LifeRule } from '@/core/simulation/life';
+import { CONWAY, HIGHLIFE, PATTERNS, makeGrid, place, seededGrid, wallColumn, type Boundary, type Cell, type LifeGrid, type LifeRule } from '@/core/simulation/life';
 
-export type Presentation = 'board' | 'stack' | 'compare' | 'mask';
+export type Presentation = 'board' | 'stack' | 'compare' | 'mask' | 'predict';
+export interface Rect { x0: number; y0: number; x1: number; y1: number }
 
 export interface CompareSpec {
   /** names of the two boards */
@@ -23,6 +28,10 @@ export interface CompareSpec {
   sampleEvery?: number;
   /** edge rule for board B (default: the preset's) */
   boundaryB?: Boundary;
+  /** two observers: both boards show the SAME run (board A's), each only through its own window */
+  windows?: [Rect, Rect];
+  /** walls of always-dead cells for board A and board B (null: no wall) */
+  blocked?: [((w: number, h: number) => Uint8Array) | null, ((w: number, h: number) => Uint8Array) | null];
 }
 
 export interface LifePreset {
@@ -43,8 +52,8 @@ export interface LifePreset {
   seed: string;
   start: (w: number, h: number, seed: number) => LifeGrid;
   compare?: CompareSpec;
-  /** mask rectangle in cells (mask presentation) */
-  mask?: { x0: number; y0: number; x1: number; y1: number };
+  /** mask rectangle in cells (mask presentation; in predict, the square to predict) */
+  mask?: Rect;
 }
 
 const GENERIC_BREAK = 'Life cells follow one invented local rule; nothing in this board measures or predicts anything in the world.';
@@ -102,6 +111,33 @@ export const PRESETS: LifePreset[] = [
     presentation: 'compare', w: 30, h: 30, boundary: 'dead', rule: CONWAY, seed: 'spacing',
     start: (w, h) => gliders(w, h, [[2, 2], [6, 3], [3, 7], [7, 7]]),
     compare: { labels: ['Close spacing', 'Wide spacing'], second: (w, h) => gliders(w, h, [[1, 1], [14, 1], [1, 14], [14, 14]]) },
+  },
+  {
+    id: 'traditions-mind', key: 'traditions/mind', title: 'Two observers, one run',
+    question: 'Two observers each watch a different part of the same run. Do their reports agree, and does either one see the rule?',
+    expect: 'Both boards show one and the same run; each observer sees only the part inside its window. The live counts in the two windows differ from generation to generation, and a shape that leaves one window can turn up in the other. Neither window shows the rule, which is the same everywhere.',
+    breaks: 'Windows onto a grid are not people having experiences. This shows only that partial views of one fixed process can disagree; it says nothing about the cause, truth or meaning of any religious or mystical experience.',
+    presentation: 'compare', w: 32, h: 20, boundary: 'torus', rule: CONWAY, seed: 'observers',
+    start: (w, h, s) => place(place(seededGrid(w, h, s, 0.3, { x0: 4, y0: 4, x1: 12, y1: 15 }), PATTERNS.glider, 18, 3), PATTERNS.glider, 24, 12),
+    compare: { labels: ['Observer 1 (left window)', 'Observer 2 (right window)'], windows: [{ x0: 0, y0: 0, x1: 13, y1: 19 }, { x0: 18, y0: 0, x1: 31, y1: 19 }] },
+  },
+  {
+    id: 'traditions-society', key: 'traditions/society', title: 'A bridge open or closed',
+    question: 'With the same start on the left, does activity reach the right side when the bridge through the wall is open, and when it is closed?',
+    expect: 'Both boards start from the same cells on the left of a wall of always-dead cells. On board A the wall has an eight-cell gap (the bridge); on board B it has none. With this seed, a single cell crosses the open bridge at generation 12 and dies; from about generation 24 activity takes hold on the right. The right side of board B stays empty whatever happens, because no pattern can cross a wall of dead cells. With another seed the activity may die out before it reaches the gap.',
+    breaks: 'A gap in a wall of dead cells is not a trade route, a pilgrimage or a migration. Whether two traditions or institutions were in contact is shown only by dated, cited records: the documented links of the archive.',
+    presentation: 'compare', w: 32, h: 20, boundary: 'dead', rule: CONWAY, seed: 'bridge',
+    start: (w, h, s) => seededGrid(w, h, s, 0.35, { x0: 2, y0: 3, x1: 13, y1: 16 }),
+    compare: { labels: ['Board A: bridge open', 'Board B: bridge closed'], blocked: [(w, h) => wallColumn(w, h, 16, [6, 13]), (w, h) => wallColumn(w, h, 16)] },
+  },
+  {
+    id: 'traditions-science', key: 'traditions/science', title: 'Predict the hidden rule',
+    question: 'The local rule is hidden. Can you predict the next generation inside the square, and where does your prediction fail?',
+    expect: 'Paint the cells you expect to be live in the next generation inside the amber square (outside it, the next generation is already shown), then reveal. The board shows hits, misses and extra cells, and the rule is named. It is a labelled variant (B36/S23, also born on six neighbours), so a prediction made with the classic rule can miss a few cells; the readout counts where the two rules differ.',
+    breaks: 'Guessing a grid rule from one board is a puzzle about prediction and testing. It is not a model of alchemy, astrology, chemistry or astronomy, and getting it right says nothing about any historical method.',
+    presentation: 'predict', w: 12, h: 12, boundary: 'dead', rule: HIGHLIFE, seed: 'hidden-rule-3',
+    start: (w, h, s) => seededGrid(w, h, s, 0.42, { x0: 2, y0: 2, x1: 9, y1: 9 }),
+    mask: { x0: 3, y0: 3, x1: 8, y1: 8 },
   },
 ];
 

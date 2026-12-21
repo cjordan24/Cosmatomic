@@ -83,12 +83,14 @@ export interface ArchiveSceneProps {
   /** entry id to its label, for tooltips */
   labels: ReadonlyMap<string, string>;
   onPick?: (id: string) => void;
+  /** entries to highlight (a trace of documented links); optional */
+  marked?: ReadonlySet<string>;
 }
 
 const W = 900, PAD = 20, BAR = 9, STEP = 13, HEAD = 21, TOP = 34;
 const X = (u: number) => PAD + u * (W - 2 * PAD);
 
-export default function ArchiveFlat({ description, layout, hidden, selA, selB, links, likes, labels, onPick }: ArchiveSceneProps) {
+export default function ArchiveFlat({ description, layout, hidden, selA, selB, links, likes, labels, onPick, marked }: ArchiveSceneProps) {
   const shown = layout.bars.filter((b) => !hidden.has(layout.layers[b.layer]));
   const { bars, slots } = placeBars(shown, (b) => String(b.lane));
   // lane bands, top to bottom
@@ -132,6 +134,7 @@ export default function ArchiveFlat({ description, layout, hidden, selA, selB, l
               <rect x={r.x - 3} y={r.y - 2} width={r.w + 6} height={BAR + 4} fill="transparent" />
               <TypeMark type={r.type} x={r.x} y={r.y} w={r.w} h={BAR} />
               {picked && <rect x={r.x - 2.5} y={r.y - 2.5} width={r.w + 5} height={BAR + 5} fill="none" stroke={PICK_COLOUR} strokeWidth={2} />}
+              {!picked && marked?.has(b.id) && <rect className="arch-marked" x={r.x - 2.5} y={r.y - 2.5} width={r.w + 5} height={BAR + 5} fill="none" stroke={LINK_COLOUR} strokeWidth={1.5} strokeDasharray="3 2" />}
             </g>
           );
         })}

@@ -238,3 +238,74 @@ export function resemblancePairs(records: readonly TimelineRecord[]): [string, s
   }
   return out.sort((p, q) => (p[0] < q[0] ? -1 : p[0] > q[0] ? 1 : p[1] < q[1] ? -1 : p[1] > q[1] ? 1 : 0));
 }
+
+// ---------------------------------------------------------------------------------------------------------------
+// Phase 32, Stage 6 (traditions/society): tracing documented links, and periods with gaps.
+
+export interface Trace {
+  /** the record the trace starts from */
+  start: string;
+  /** every record reachable from `start` through documented links (start included), sorted by start year then id */
+  ids: string[];
+  /** the documented links walked, in the order they were reached (breadth first from `start`) */
+  links: TimelineLink[];
+  /** steps from `start` to each record along documented links */
+  hops: Map<string, number>;
+}
+
+/**
+ * Follow documented links outward from one record, in both directions, as far as they go. Only links in
+ * timelineLinks.ts (each with a cited source) are walked: shared themes, regions or dates are never followed. A record
+ * with no documented link gives a trace of that record alone. The result says which entries the collection connects by
+ * cited statements; it does not say that one caused or produced another.
+ */
+export function traceLinks(start: string, records: readonly TimelineRecord[], links: readonly TimelineLink[]): Trace {
+  const byId = new Map(records.map((r) => [r.id, r]));
+  const hops = new Map<string, number>();
+  const walked: TimelineLink[] = [];
+  if (!byId.has(start)) return { start, ids: [], links: [], hops };
+  hops.set(start, 0);
+  const queue = [start];
+  while (queue.length) {
+    const id = queue.shift()!;
+    for (const l of links) {
+      const other = linkOtherEnd(l, id);
+      if (!other || !byId.has(other) || walked.includes(l)) continue;
+      walked.push(l);
+      if (!hops.has(other)) { hops.set(other, hops.get(id)! + 1); queue.push(other); }
+    }
+  }
+  const ids = [...hops.keys()].map((id) => byId.get(id)!).sort(byStartThenId).map((r) => r.id);
+  return { start, ids, links: walked, hops };
+}
+
+export interface Period { from: number; to: number }
+
+/** True when the record's own range shares at least one year with the period (both ends inclusive). */
+export const inPeriod = (r: Pick<TimelineRecord, 'start' | 'end'>, p: Period): boolean =>
+  Math.max(r.start, r.end) >= Math.min(p.from, p.to) && Math.min(r.start, r.end) <= Math.max(p.from, p.to);
+
+/**
+ * Stretches of the period that no record in `records` covers, as calendar years (both ends inclusive). A gap says
+ * only that THIS COLLECTION holds no entry for those years under the filters. It is not a count of anything that did
+ * not happen, and nothing is estimated for it. Arithmetic runs on yearOrdinal, so the missing year 0 is no gap.
+ */
+export function periodGaps(records: readonly TimelineRecord[], p: Period): Period[] {
+  const lo = yearOrdinal(Math.min(p.from, p.to)), hi = yearOrdinal(Math.max(p.from, p.to));
+  const spans = records
+    .map((r) => [Math.max(lo, yearOrdinal(Math.min(r.start, r.end))), Math.min(hi, yearOrdinal(Math.max(r.start, r.end)))] as const)
+    .filter(([a, b]) => a <= b)
+    .sort((x, y) => x[0] - y[0]);
+  const gaps: [number, number][] = [];
+  let cur = lo;
+  for (const [a, b] of spans) {
+    if (a > cur) gaps.push([cur, a - 1]);
+    cur = Math.max(cur, b + 1);
+  }
+  if (cur <= hi) gaps.push([cur, hi]);
+  const cal = (o: number) => (o <= 0 ? o - 1 : o);
+  return gaps.map(([a, b]) => ({ from: cal(a), to: cal(b) }));
+}
+
+/** "1488 CE to 1519 CE" or "1450 CE" for a one-year gap */
+export const periodText = (p: Period): string => (p.from === p.to ? fmtYear(p.from) : `${fmtYear(p.from)} to ${fmtYear(p.to)}`);

@@ -549,7 +549,8 @@ test('32-15 traditions origins and myth: every hub action opens its own working 
   // the hub offers exactly these: one action per concept in the two sections, plus the section and Life links
   await expect(page.locator('#env-origins a[data-action]')).toHaveCount(7);
   await expect(page.locator('#env-myth a[data-action]')).toHaveCount(5);
-  for (const id of ['mind', 'society', 'science']) await expect(page.locator(`#env-${id} a[data-action]`)).toHaveCount(0);
+  // Stage 6: lead + one per concept + Life in each of the later sections
+  for (const [id, n] of [['mind', 8], ['society', 5], ['science', 6]] as const) await expect(page.locator(`#env-${id} a[data-action]`)).toHaveCount(n);
   for (const [where, name, check] of journeys) {
     const scope = where === 'card' ? page.locator('.env-distinctions') : page.locator(`#env-${where}`);
     await scope.getByRole('link', { name }).click();
@@ -619,6 +620,239 @@ test('32-15 traditions origins and myth: every hub action opens its own working 
     if (route.includes('show=layers')) { await shot(page, 'stage5-evidence-390'); await shotAt(page, '#ev-h-entries', 'stage5-evidence-layers-390'); }
     if (route.endsWith('show=terms')) await shotAt(page, '#ev-h-compare', 'stage5-evidence-terms-390');
   }
+});
+
+test('32-16 traditions society: trace a movement through its documented links; trial records by period with gaps; reload, Back, fallback', async ({ page }) => {
+  await page.goto('/#/traditions');
+  await page.locator('#env-society').getByRole('link', { name: /^Trace a movement through its documented links/ }).click();
+  await expect(page).toHaveURL(/#\/traditions\/timeline\?.*do=trace.*sel=first-ghost-dance-tavibo/);
+  await expect(page.locator('#arch-trace-h')).toBeFocused();
+  await expect(page.locator('.scene3d[data-renderer="3d"]')).toBeVisible();
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+  await expect(page.getByTestId('archive-trace-summary')).toContainText('3 documented links lead to 3 other entries');
+  await expect(page.getByTestId('archive-trace-panel').locator('ol.arch-trace > li')).toHaveCount(4);
+  await expect(page.getByTestId('archive-trace-panel').locator('ol.arch-trace > li').first()).toHaveAttribute('data-record', 'first-ghost-dance-tavibo');
+  await shot(page, 'stage6-trace-3d');
+  // change one thing: another start gives another chain
+  await page.getByTestId('archive-a').selectOption('free-african-society');
+  await expect(page.getByTestId('archive-trace-summary')).toContainText('1 documented link leads to 1 other entry');
+  await page.getByTestId('archive-a').selectOption('shang-oracle-bones');
+  await expect(page.getByTestId('archive-trace-summary')).toContainText('No documented link in this collection touches');
+  await page.getByTestId('archive-trace').uncheck();
+  await expect(page.getByTestId('archive-trace-panel')).toContainText('Tick “Trace documented links from record A”');
+  await expect(page).toHaveURL(/trace=0/); // the entry state starts with the trace on, so switching it off is written
+  await page.getByTestId('archive-reset').click();
+  await expect(page.getByTestId('archive-a')).toHaveValue('');
+  await page.goBack();
+
+  // witch trials: period filter with gaps, nothing estimated
+  await page.goto('/#/traditions');
+  await page.locator('#env-society').getByRole('link', { name: /^Filter trial records to 1450–1800/ }).click();
+  await expect(page).toHaveURL(/do=period.*theme=persecution.*from=1450.*to=1800|do=period.*from=1450.*to=1800.*theme=persecution/);
+  await expect(page.locator('#arch-period-h')).toBeFocused();
+  const gaps = page.getByTestId('archive-gaps');
+  await expect(gaps).toContainText('4 entries under the filters fall in 1450 CE to 1800 CE');
+  await expect(gaps.locator('li')).toHaveText(['1450 CE to 1485 CE', '1488 CE to 1519 CE', '1778 CE to 1800 CE']);
+  await expect(gaps).toContainText('no missing total is estimated');
+  await page.getByTestId('archive-from').fill('1520');
+  await expect(gaps).toContainText('3 entries under the filters fall in 1520 CE to 1800 CE');
+  await expect(gaps.locator('li')).toHaveText(['1778 CE to 1800 CE']);
+  await expect(page).toHaveURL(/from=1520/);
+  await page.reload();
+  await expect(page.getByTestId('archive-from')).toHaveValue('1520');
+  await expect(gaps.locator('li')).toHaveText(['1778 CE to 1800 CE']);
+  await shot(page, 'stage6-period');
+  await page.getByTestId('archive-period-on').uncheck();
+  await expect(page).not.toHaveURL(/from=/);
+
+  // political authority and mutual aid open their own traces; Back returns to the section
+  await page.goto('/#/traditions');
+  await page.locator('#env-society').getByRole('link', { name: /^Trace the Zhou mandate claim/ }).click();
+  await expect(page.getByTestId('archive-trace-summary')).toContainText('1 documented link leads to 1 other entry');
+  await expect(page.getByTestId('archive-trace-panel')).toContainText('Eastern Zhou');
+  await page.goBack();
+  await expect(page).toHaveURL(/#\/traditions\?s=society/);
+  await expect(page.locator('#env-h-society')).toBeFocused();
+  await page.locator('#env-society').getByRole('link', { name: /^Trace the Free African Society/ }).click();
+  await expect(page.getByTestId('archive-trace-panel')).toContainText('Mother Bethel');
+
+  // without WebGL the same trace is drawn flat, with the traced entries marked
+  await page.goto('/#/traditions/timeline?do=trace&sel=first-ghost-dance-tavibo&gl=off');
+  await page.reload();
+  await expect(page.locator('.arch-scene[data-renderer="2d"]')).toBeVisible();
+  await expect(page.locator('svg.arch-flat rect.arch-marked')).toHaveCount(3);
+  await expect(page.locator('svg.arch-flat line.arch-link-line')).toHaveCount(3);
+
+  // Life: the bridge
+  await page.goto('/#/traditions');
+  await page.locator('#env-society').getByRole('link', { name: /Life experiment/ }).click();
+  await expect(page).toHaveURL(/p=traditions-society/);
+  for (let i = 0; i < 30; i++) await page.getByRole('button', { name: 'Advance one step' }).click();
+  await expectReadout(page, 'Generation', '30');
+  expect(Number(await readoutValue(page, 'Right of the wall · Board A: bridge open'))).toBeGreaterThan(0);
+  await expectReadout(page, 'Right of the wall · Board B: bridge closed', '0');
+  await shot(page, 'stage6-life-society');
+});
+
+test('32-17 traditions mind: read moving shapes, reveal the rules; readings stay private; evidence entries; Life observers', async ({ page }) => {
+  await page.goto('/#/traditions');
+  await page.locator('#env-mind').getByRole('link', { name: /^Watch shapes move in 3D/ }).click();
+  await expect(page).toHaveURL(/#\/traditions\/agency-field$/);
+  await expect(page.locator('[data-testid="agency-scene"][data-renderer="3d"] .scene3d[data-renderer="3d"]')).toBeVisible();
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+  await expectReadout(page, 'Movers', '4');
+  await expect(page.getByRole('button', { name: '▶ Play' })).toBeVisible(); // starts paused
+  await page.getByRole('slider', { name: /^Time/ }).fill('150');
+  await expectReadout(page, 'Time', '10.0 s');
+  await shot(page, 'stage6-agency-3d');
+
+  const url = page.url(), before = await storageState(page);
+  const requests: string[] = [];
+  page.on('request', (r) => { if (!/^(data|blob):/.test(r.url())) requests.push(r.url()); });
+  // read every mover as "no aim": exactly the two movers that neither chase nor avoid match
+  for (let i = 0; i < 4; i++) await page.getByTestId(`agency-read-${i}-none`).check();
+  await page.getByTestId('agency-reveal').click();
+  await expect(page.getByTestId('agency-result')).toContainText('2 of 4 readings match');
+  await expect(page.getByTestId('agency-result').locator('tbody tr')).toHaveCount(4);
+  await expect(page.getByTestId('agency-result')).toContainText('from the mover it chases');
+  expect(page.url()).toBe(url);
+  expect(await storageState(page)).toBe(before);
+  expect(requests, requests.join(' ')).toEqual([]);
+  const leaked = await page.evaluate(`[...document.querySelectorAll('main.stage table, main.stage [role=status]')].filter((d) => !d.closest('[data-private]')).some((d) => /readings match/.test(d.textContent))`);
+  expect(leaked).toBe(false);
+  await shot(page, 'stage6-agency-revealed');
+  // change one thing: noise changes the motion, not the rules, and keeps the readings
+  await page.getByRole('slider', { name: /Random turning/ }).fill('70');
+  await expect(page).toHaveURL(/noise=70/);
+  await expect(page.getByTestId('agency-result')).toContainText('2 of 4 readings match');
+  // a new deal clears them
+  await page.getByRole('button', { name: 'New movers (next seed)' }).click();
+  await expect(page.getByTestId('agency-result')).toContainText('The rules are hidden');
+  await page.reload();
+  await expectReadout(page, 'Random turning', '70%');
+  await expect(page.getByTestId('agency-result')).toContainText('The rules are hidden');
+  // the concept action opens at the readings
+  await page.goto('/#/traditions');
+  await page.locator('#env-mind').getByRole('link', { name: /^Read the motion, then reveal/ }).click();
+  await expect(page.locator('#agency-read-h')).toBeFocused();
+  await page.goBack();
+  await expect(page.locator('#env-h-mind')).toBeFocused();
+  // fallback
+  await page.goto('/#/traditions/agency-field?gl=off');
+  await page.reload();
+  await expect(page.locator('[data-testid="agency-scene"][data-renderer="2d"] svg.tsim-flat')).toBeVisible();
+
+  // every evidence-desk action of the mind section opens its subject with entries shown
+  for (const [name, slug, focus] of [
+    [/^Read each study finding/, 'cognitive-science-of-religion', '#ev-h-entries'],
+    [/^Hold one study fixed/, 'mysticism-and-mystical-experience', '#ev-h-compare'],
+    [/^See what each placebo finding/, 'placebo-and-nocebo-effects', '#ev-h-entries'],
+    [/^Keep only statements of reported experience/, 'hallucinations-and-altered-states', ''],
+    [/^Set a cultural reading beside the sleep term/, 'dreaming-rem-and-lucid-dreams', '#ev-h-compare'],
+  ] as const) {
+    await page.goto('/#/traditions');
+    await page.locator('#env-mind').getByRole('link', { name }).click();
+    await expect(page.getByTestId('evidence-concept')).toHaveValue(slug);
+    await expect(page.getByTestId('evidence-shown')).not.toContainText('Showing 0 of');
+    if (focus) await expect(page.locator(focus)).toBeFocused();
+    if (focus === '#ev-h-compare') { await expect(page.locator('.ev-slot[data-slot="A"]')).not.toHaveAttribute('data-card-id', ''); await expect(page.locator('.ev-slot[data-slot="B"]')).not.toHaveAttribute('data-card-id', ''); }
+  }
+
+  // Life: two observers of one run
+  await page.goto('/#/traditions');
+  await page.locator('#env-mind').getByRole('link', { name: /Life experiment/ }).click();
+  await expect(page).toHaveURL(/p=traditions-mind/);
+  await expect(page.locator('canvas.life-canvas')).toHaveCount(2);
+  for (let i = 0; i < 5; i++) await page.getByRole('button', { name: 'Advance one step' }).click();
+  const w1 = Number(await readoutValue(page, 'Seen · Observer 1 (left window)')), w2 = Number(await readoutValue(page, 'Seen · Observer 2 (right window)'));
+  expect(w1 + w2).toBeLessThanOrEqual(Number(await readoutValue(page, 'Live cells in the whole run')));
+  expect(await readNow(page, 'Cells that differ')).toBe('');
+  await shot(page, 'stage6-life-mind');
+});
+
+test('32-18 traditions science: watch a tabletop move, guess, replay from a second camera; evidence entries; hidden-rule Life', async ({ page }) => {
+  await page.goto('/#/traditions');
+  await page.locator('#env-science').getByRole('link', { name: /^Watch a tabletop move/ }).click();
+  await expect(page).toHaveURL(/#\/traditions\/misdirection-stage$/);
+  await expect(page.locator('[data-testid="misdirection-scene"] .scene3d[data-renderer="3d"]')).toBeVisible();
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+  await expectReadout(page, 'Share of the move hidden from the audience seat', '100%');
+  const url = page.url();
+  await page.getByRole('button', { name: '▶ Play' }).click();
+  await expect(page.getByTestId('mis-guess-left')).toBeVisible({ timeout: 15_000 });
+  await expectReadout(page, 'Time', '5.2 s');
+  await page.getByTestId('mis-guess-left').click();
+  await expect(page.getByTestId('mis-result')).toContainText('It is under the right cup');
+  expect(page.url()).toBe(url); // the guess is not in the address
+  await shot(page, 'stage6-misdirection-audience');
+  // change one thing: lower the wall
+  await page.getByRole('slider', { name: /Front wall height/ }).fill('0');
+  await expectReadout(page, 'Share of the move hidden from the audience seat', '49%');
+  await expect(page).toHaveURL(/wall=0/);
+  // replay from above
+  await page.getByRole('button', { name: 'Replay from above' }).click();
+  await expect(page).toHaveURL(/cam=above/);
+  await expectReadout(page, 'Time', '0.0 s');
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+  await shot(page, 'stage6-misdirection-above');
+  // concept action: the second camera with the line of sight drawn
+  await page.goto('/#/traditions');
+  await page.locator('#env-science').getByRole('link', { name: /^Replay the move from above/ }).click();
+  await expect(page).toHaveURL(/do=second/);
+  await expect(page.getByRole('combobox', { name: 'Camera' })).toHaveValue('above');
+  await page.goBack();
+  await expect(page.locator('#env-h-science')).toBeFocused();
+  await page.goto('/#/traditions/misdirection-stage?gl=off');
+  await page.reload();
+  await expect(page.locator('[data-testid="misdirection-scene"][data-renderer="2d"] svg.tsim-flat')).toBeVisible();
+
+  for (const [name, slug] of [
+    [/^Set transmutation beside/, 'alchemy-and-the-origins-of-chemistry'],
+    [/^Set the horoscope beside/, 'astrology-and-the-history-of-astronomy'],
+    [/^Set Twain’s novel beside/, 'myth-in-modern-fiction'],
+  ] as const) {
+    await page.goto('/#/traditions');
+    await page.locator('#env-science').getByRole('link', { name }).click();
+    await expect(page.getByTestId('evidence-concept')).toHaveValue(slug);
+    await expect(page.locator('#ev-h-compare')).toBeFocused();
+    await expect(page.locator('.ev-slot[data-slot="A"]')).not.toHaveAttribute('data-card-id', '');
+    await expect(page.locator('.ev-slot[data-slot="B"]')).not.toHaveAttribute('data-card-id', '');
+  }
+  // the two cards that were open in Stage 5
+  await page.goto('/#/traditions');
+  await page.getByRole('link', { name: /^Show only the scholarly-interpretation layer/ }).click();
+  await expect(page.getByTestId('archive-layer-s')).toBeChecked();
+  await expect(page.getByTestId('archive-layer-t')).not.toBeChecked();
+  await page.goto('/#/traditions');
+  await page.getByRole('link', { name: /^Read the placebo findings labelled established/ }).click();
+  await expect(page.getByTestId('evidence-status')).toHaveValue('established');
+
+  // Life: predict the next board under a hidden rule
+  await page.goto('/#/traditions');
+  await page.locator('#env-science').getByRole('link', { name: /Life experiment/ }).click();
+  await expect(page).toHaveURL(/p=traditions-science/);
+  await expectReadout(page, 'Rule', 'hidden until you reveal');
+  await expectReadout(page, 'Cells to predict', '36');
+  await page.getByRole('button', { name: 'Reveal the next generation and the rule' }).click();
+  await expectReadout(page, 'Rule', 'B36/S23 (variant)');
+  await expectReadout(page, 'Cells in the square where the classic rule differs', '2');
+  expect(Number(await readoutValue(page, 'Missed'))).toBeGreaterThan(0); // nothing was painted
+  await shot(page, 'stage6-life-science');
+  await page.getByRole('button', { name: 'Advance one step' }).click();
+  await expectReadout(page, 'Rule', 'hidden until you reveal');
+
+  // 390 × 844: nothing runs off the side
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const route of ['/#/traditions/agency-field', '/#/traditions/misdirection-stage', '/#/traditions/timeline?do=trace&sel=first-ghost-dance-tavibo', '/#/traditions/timeline?do=period&theme=persecution&from=1450&to=1800', '/#/traditions/game-of-life?p=traditions-science']) {
+    await page.goto(route);
+    await page.reload();
+    await page.waitForTimeout(500);
+    const over = (await page.evaluate('document.documentElement.scrollWidth - window.innerWidth')) as number;
+    expect(over, route).toBeLessThanOrEqual(1);
+    const inner = (await page.evaluate(`(() => { const el = document.querySelector('.env-page'); return el ? el.scrollWidth - el.clientWidth : 0; })()`)) as number;
+    expect(inner, `${route} (.env-page)`).toBeLessThanOrEqual(1);
+  }
+  await shot(page, 'stage6-390');
 });
 
 for (const vp of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {

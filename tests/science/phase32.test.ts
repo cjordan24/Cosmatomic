@@ -12,8 +12,8 @@ import { LIFE_SLUG } from '@/modes/sim/life/route';
 import { readQuery, encodeMap, decodeMap } from '@/shared/simulation/useSimQuery';
 import { TIMELINE } from '@/modes/environments/traditions/timelineData';
 import { TIMELINE_LINKS } from '@/modes/environments/traditions/timelineLinks';
-import { compareRecords, comparisonText, linksBetween } from '@/modes/environments/traditions/archiveModel';
-import { SHOW_STATES, buildCards, entryState, filterCards, hubConcepts } from '@/modes/environments/traditions/evidenceModel';
+import { compareRecords, comparisonText, filterRecords, inPeriod, linksBetween, traceLinks } from '@/modes/environments/traditions/archiveModel';
+import { SHOW_STATES, buildCards, decodeKinds, entryState, filterCards, hubConcepts } from '@/modes/environments/traditions/evidenceModel';
 
 const SPECS: EnvironmentSpec[] = [DIM, TIME, PER, TRA];
 
@@ -114,11 +114,11 @@ describe('Phase 32 coverage', () => {
     const s = coverageSummary(SPECS);
     expect(s.placements).toBe(93);
     expect(s.sections).toBe(23);
-    expect(s.sectionsDone).toEqual(['dimensions/geometry', 'time/relativity', 'perception/memory', 'traditions/origins', 'traditions/myth']);
-    // 3 + 6 + 3 from the first three hubs, then 5 + 3 for Traditions origins and myth
+    expect(s.sectionsDone).toEqual(['dimensions/geometry', 'time/relativity', 'perception/memory', 'traditions/origins', 'traditions/myth', 'traditions/mind', 'traditions/society', 'traditions/science']);
+    // 3 + 6 + 3 from the first three hubs, then every Traditions section: 5 + 3 + 6 + 3 + 4
     const size = (spec: EnvironmentSpec, id: string) => spec.sections.find((x) => x.id === id)!.concepts.length;
-    const expected = size(DIM, 'geometry') + size(TIME, 'relativity') + size(PER, 'memory') + size(TRA, 'origins') + size(TRA, 'myth');
-    expect(expected).toBe(20);
+    const expected = size(DIM, 'geometry') + size(TIME, 'relativity') + size(PER, 'memory') + TRA.sections.reduce((n, x) => n + x.concepts.length, 0);
+    expect(expected).toBe(33);
     expect(s.covered).toBe(expected);
     for (const r of coverageRows(SPECS)) if (r.status === 'covered') expect(r.action).toMatch(/^#\//);
   });
@@ -159,23 +159,26 @@ describe('Traditions · origins and myth (Phase 32)', () => {
   const ids = new Set(TIMELINE.map((r) => r.id));
 
   it('both sections are fully wired; the hub lead opens the archive; later sections are still open', () => {
-    for (const [id, preset] of [['origins', 'traditions-origins'], ['myth', 'traditions-myth']] as const) {
-      const s = sec(id);
+    const PRES = { origins: 'compare', myth: 'compare', mind: 'compare', society: 'compare', science: 'predict' } as const;
+    for (const id of ['origins', 'myth', 'mind', 'society', 'science'] as const) {
+      const s = sec(id), preset = `traditions-${id}`;
       expect(Object.keys(s.actions ?? {}).sort(), id).toEqual([...s.concepts].sort());
       expect(s.action, id).toBeDefined();
       expect(s.life?.preset, id).toBe(preset);
       expect(s.life!.question.endsWith('?'), id).toBe(true);
-      expect(getPreset(preset).presentation, id).toBe('compare');
+      expect(getPreset(preset).id, id).toBe(preset);
+      expect(getPreset(preset).presentation, id).toBe(PRES[id]);
     }
+    // every Traditions card has its action now
+    for (const d of TRA.distinctions ?? []) expect(d.action, d.title).toBeDefined();
     expect(TRA.lead?.to).toBe('#/traditions/timeline?do=archive');
     expect(sec('origins').action?.to).toContain('#/traditions/timeline');
     expect(TRA.distinctions?.find((d) => d.title === 'Transmission or resemblance')?.action?.to).toBe('#/traditions/timeline?do=links');
-    for (const id of ['mind', 'society', 'science']) { expect(sec(id).action, id).toBeUndefined(); expect(sec(id).actions, id).toBeUndefined(); expect(sec(id).life, id).toBeUndefined(); }
     // the evidence desk is a registered page that sections list
     expect(TRA.pages?.map((p) => p.slug)).toEqual(['timeline', 'evidence']);
     expect(sec('origins').pages).toContain('evidence');
     // concept actions sit on one line (the hub does not wrap them), so they must stay short enough for a 390 px screen
-    for (const id of ['origins', 'myth']) for (const [slug, act] of Object.entries(sec(id).actions ?? {})) expect(act.label.length, slug).toBeLessThanOrEqual(50);
+    for (const id of ['origins', 'myth', 'mind', 'society', 'science']) for (const [slug, act] of Object.entries(sec(id).actions ?? {})) expect(act.label.length, slug).toBeLessThanOrEqual(50);
     // no action label uses an em dash
     for (const { where, a } of traditionsActions) expect(a.label, where).not.toMatch(/\u2014/);
   });
@@ -185,8 +188,16 @@ describe('Traditions · origins and myth (Phase 32)', () => {
     const tl = traditionsActions.filter((x) => x.slug === 'timeline');
     expect(tl.length).toBeGreaterThanOrEqual(7);
     for (const { where, q } of tl) {
-      for (const k of q.keys()) expect(['do', 'theme', 'type', 'region', 'sel', 'cmp', 'by', 'hide', 'links', 'like', 'flat'], `${where}: ${k}`).toContain(k);
-      if (q.has('do')) expect(['archive', 'compare', 'links', 'regroup', 'layers'], where).toContain(q.get('do'));
+      for (const k of q.keys()) expect(['do', 'theme', 'type', 'region', 'sel', 'cmp', 'by', 'hide', 'links', 'like', 'flat', 'trace', 'from', 'to'], `${where}: ${k}`).toContain(k);
+      if (q.has('do')) expect(['archive', 'compare', 'links', 'regroup', 'layers', 'trace', 'period'], where).toContain(q.get('do'));
+      for (const k of ['from', 'to']) if (q.has(k)) expect(Number.isInteger(Number(q.get(k))), where).toBe(true);
+      // a trace starts from a record that has at least one documented link, so it shows a chain
+      if (q.get('do') === 'trace') expect(traceLinks(q.get('sel')!, TIMELINE, TIMELINE_LINKS).links.length, where).toBeGreaterThan(0);
+      // a period entry shows at least one record under its filters
+      if (q.get('do') === 'period') {
+        const p = { from: Number(q.get('from')), to: Number(q.get('to')) };
+        expect(filterRecords(TIMELINE, { theme: q.get('theme') ?? 'all', type: q.get('type') ?? 'all', region: q.get('region') ?? 'all' }).filter((r) => inPeriod(r, p)).length, where).toBeGreaterThan(0);
+      }
       if (q.has('theme')) expect(themes.has(q.get('theme')!), where).toBe(true);
       if (q.has('region')) expect(regions.has(q.get('region')!), where).toBe(true);
       if (q.has('type')) expect(types.has(q.get('type')!), where).toBe(true);
@@ -207,18 +218,23 @@ describe('Traditions · origins and myth (Phase 32)', () => {
     const ev = traditionsActions.filter((x) => x.slug === 'evidence');
     expect(ev.length).toBeGreaterThanOrEqual(4);
     for (const { where, q } of ev) {
-      expect([...q.keys()].sort(), where).toEqual(['c', 'show']);
+      for (const k of q.keys()) expect(['c', 'show', 'a', 'b', 'layers', 'status'], `${where}: ${k}`).toContain(k);
       const c = hub.get(q.get('c')!);
       expect(c, `${where}: ${q.get('c')}`).toBeDefined();
-      expect(SHOW_STATES as readonly string[], where).toContain(q.get('show'));
+      if (q.has('show')) expect(SHOW_STATES as readonly string[], where).toContain(q.get('show'));
       const cards = buildCards(c!);
-      const st = entryState(q.get('show') as (typeof SHOW_STATES)[number], cards);
-      expect(filterCards(cards, { kinds: st.kinds, status: 'all', limitsOnly: st.limitsOnly, source: 'all' }).length, where).toBeGreaterThan(0);
+      const st = entryState((q.get('show') ?? '') as (typeof SHOW_STATES)[number] | '', cards);
+      const kinds = decodeKinds(q.get('layers')) ?? st.kinds;
+      expect(filterCards(cards, { kinds, status: (q.get('status') ?? 'all') as never, limitsOnly: st.limitsOnly, source: 'all' }).length, where).toBeGreaterThan(0);
+      // compare slots named in the address are real cards of that subject, and differ
+      const idsOf = new Set(cards.map((x) => x.id));
+      for (const k of ['a', 'b']) if (q.has(k)) expect(idsOf.has(q.get(k)!), `${where}: ${k}=${q.get(k)}`).toBe(true);
+      if (q.get('show') === 'compare') { expect(q.has('a') && q.has('b'), where).toBe(true); expect(q.get('a'), where).not.toBe(q.get('b')); }
       // "two terms side by side" needs two terms
       if (q.get('show') === 'terms') { expect(st.a, where).toBeTruthy(); expect(st.b, where).toBeTruthy(); }
     }
     // a concept action that opens the evidence desk opens it on its own concept
-    for (const s of [sec('origins'), sec('myth')]) for (const [slug, a] of Object.entries(s.actions ?? {})) if (a.to.includes('/evidence')) expect(a.to, slug).toContain(`c=${slug}&`);
+    for (const s of TRA.sections) for (const [slug, a] of Object.entries(s.actions ?? {})) if (a.to.includes('/evidence')) expect(a.to, slug).toContain(`c=${slug}&`);
   });
 
   it('a label promises a documented link only where the collection holds one, and the model never claims contact without one', () => {

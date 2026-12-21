@@ -174,7 +174,7 @@ const UNIT_EDGES: [number, number, number][] = (() => {
   return out;
 })();
 
-export default function Archive3D({ description, announce, fallback, layout, frame, hidden, selA, selB, links, likes, onPick, lanesBy, compact }: Archive3DProps) {
+export default function Archive3D({ description, announce, fallback, layout, frame, hidden, selA, selB, links, likes, onPick, lanesBy, compact, marked }: Archive3DProps) {
   // ---- the fixed frame: lanes, lane width and layer heights of the whole collection
   const geo = useMemo(() => {
     const lanes = frame.lanes.length ? frame.lanes : layout.lanes;
@@ -265,6 +265,7 @@ export default function Archive3D({ description, announce, fallback, layout, fra
 
   const a = selA ? placed.get(selA) : undefined, b = selB ? placed.get(selB) : undefined;
   const anyPicked = !!(a || b); // only a chosen box that is actually drawn dims the others
+  const isMarked = (id: string) => !!marked?.has(id);
   const visibleLayers = frame.layers.map((t, l) => ({ t, l })).filter(({ t }) => !hidden.has(t));
   const boxD = dz * 0.62;
   // when the two chosen boxes sit close together their badges go to opposite sides, so both letters can be read
@@ -298,15 +299,17 @@ export default function Archive3D({ description, announce, fallback, layout, fra
         {/* the entries */}
         {[...placed].map(([id, p]) => {
           const picked = id === selA || id === selB;
+          const lit = picked || isMarked(id); // a traced entry stays bright, like a chosen one
           const click = onPick ? (e: { stopPropagation(): void }) => { e.stopPropagation(); onPick(id); } : undefined;
           return (
             <group key={id} position={[p.x, p.y, p.z]} scale={[p.w, BOX_H, boxD]}>
               <mesh geometry={unitBox} onClick={click}>
-                <meshStandardMaterial color={TYPE_COLOUR[p.type]} emissive={TYPE_COLOUR[p.type]} emissiveIntensity={picked ? 0.8 : 0.22} roughness={0.6} transparent={anyPicked && !picked} opacity={anyPicked && !picked ? 0.4 : 1} depthWrite={!anyPicked || picked} />
+                <meshStandardMaterial color={TYPE_COLOUR[p.type]} emissive={TYPE_COLOUR[p.type]} emissiveIntensity={picked ? 0.8 : lit ? 0.55 : 0.22} roughness={0.6} transparent={anyPicked && !lit} opacity={anyPicked && !lit ? 0.4 : 1} depthWrite={!anyPicked || lit} />
               </mesh>
               {/* a larger unseen target, so a short box can be clicked */}
               {click && <mesh geometry={unitBox} material={hitMaterial} scale={[Math.max(1.15, 0.55 / p.w), 1.9, 1.25]} onClick={click} />}
               {picked && <Line points={UNIT_EDGES} segments color={PICK_COLOUR} lineWidth={2.5} scale={[1 + 0.08 / p.w, 1.35, 1.12]} depthTest={false} renderOrder={8} />}
+              {!picked && isMarked(id) && <Line points={UNIT_EDGES} segments color={LINK_COLOUR} lineWidth={1.8} scale={[1 + 0.08 / p.w, 1.3, 1.1]} depthTest={false} renderOrder={8} />}
             </group>
           );
         })}

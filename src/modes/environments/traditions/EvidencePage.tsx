@@ -99,7 +99,7 @@ function EvidenceBody() {
   // an entry state named in the address puts the keyboard focus on the part it is about
   useEffect(() => {
     if (!show) return;
-    const el = document.getElementById(show === 'terms' ? 'ev-h-compare' : 'ev-h-entries');
+    const el = document.getElementById(show === 'terms' || show === 'compare' ? 'ev-h-compare' : 'ev-h-entries');
     el?.focus({ preventScroll: true });
     el?.scrollIntoView({ block: 'start' });
   // eslint-disable-next-line react-hooks/exhaustive-deps

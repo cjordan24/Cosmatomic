@@ -53,10 +53,15 @@ export function neighbourCount(g: LifeGrid, x: number, y: number, boundary: Boun
   return n;
 }
 
-/** one simultaneous generation: every cell is computed from `g`, none from the grid being written */
-export function step(g: LifeGrid, rule: LifeRule = CONWAY, boundary: Boundary = 'dead'): LifeGrid {
+/**
+ * one simultaneous generation: every cell is computed from `g`, none from the grid being written.
+ * `blocked` (optional, one byte per cell) marks cells that are always dead: a wall. A blocked cell is never born and
+ * counts as dead for its neighbours, so a wall one cell thick already stops every pattern from crossing it.
+ */
+export function step(g: LifeGrid, rule: LifeRule = CONWAY, boundary: Boundary = 'dead', blocked?: Uint8Array): LifeGrid {
   const out = makeGrid(g.w, g.h);
   for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w; x++) {
+    if (blocked && blocked[y * g.w + x]) continue;
     const n = neighbourCount(g, x, y, boundary);
     const alive = g.cells[y * g.w + x] === 1;
     out.cells[y * g.w + x] = (alive ? rule.survive.includes(n) : rule.birth.includes(n)) ? 1 : 0;
@@ -65,11 +70,35 @@ export function step(g: LifeGrid, rule: LifeRule = CONWAY, boundary: Boundary = 
 }
 
 /** generations 0…n (n + 1 grids); generation 0 is the grid given */
-export function runHistory(g: LifeGrid, n: number, rule: LifeRule = CONWAY, boundary: Boundary = 'dead'): LifeGrid[] {
-  const out = [g];
-  for (let i = 0; i < n; i++) out.push(step(out[out.length - 1], rule, boundary));
+export function runHistory(g: LifeGrid, n: number, rule: LifeRule = CONWAY, boundary: Boundary = 'dead', blocked?: Uint8Array): LifeGrid[] {
+  const out = [blocked ? clearBlocked(g, blocked) : g];
+  for (let i = 0; i < n; i++) out.push(step(out[out.length - 1], rule, boundary, blocked));
   return out;
 }
+
+/** a copy of `g` with every blocked cell dead */
+export function clearBlocked(g: LifeGrid, blocked: Uint8Array): LifeGrid {
+  const n = cloneGrid(g);
+  for (let i = 0; i < n.cells.length; i++) if (blocked[i]) n.cells[i] = 0;
+  return n;
+}
+
+/** a wall mask: one column `x` blocked over the full height, except rows gap0…gap1 (inclusive) when a gap is given */
+export function wallColumn(w: number, h: number, x: number, gap?: [number, number]): Uint8Array {
+  const m = new Uint8Array(w * h);
+  for (let y = 0; y < h; y++) if (!gap || y < gap[0] || y > gap[1]) m[y * w + x] = 1;
+  return m;
+}
+
+/** live cells inside a rectangle (inclusive corners) */
+export function liveIn(g: LifeGrid, r: { x0: number; y0: number; x1: number; y1: number }): number {
+  let n = 0;
+  for (let y = Math.max(0, r.y0); y <= Math.min(g.h - 1, r.y1); y++) for (let x = Math.max(0, r.x0); x <= Math.min(g.w - 1, r.x1); x++) n += g.cells[y * g.w + x];
+  return n;
+}
+
+/** the variant used by the hidden-rule experiment: births on 3 or 6 neighbours, survival on 2 or 3 ("HighLife") */
+export const HIGHLIFE: LifeRule = { id: 'B36/S23', label: 'HighLife variant (B36/S23)', birth: [3, 6], survive: [2, 3] };
 
 /** place a pattern (list of live cells) with its origin at (ox, oy); cells outside the grid are dropped */
 export function place(g: LifeGrid, pattern: Cell[], ox = 0, oy = 0): LifeGrid {

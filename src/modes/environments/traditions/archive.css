@@ -75,3 +75,10 @@
   .arch-pick, .arch-pick-short { flex: 1 1 100%; max-width: 100%; }
   .arch-table th, .arch-table td { padding: 4px 6px; }
 }
+
+/* Phase 32, Stage 6: trace and period */
+.arch-trace { margin: 6px 0; padding-left: 20px; display: grid; gap: 10px; line-height: 1.5; }
+.arch-trace .arch-links { margin-top: 4px; padding-left: 12px; border-left: 2px solid #ffd34d55; }
+.arch-gaps { margin: 4px 0; padding-left: 18px; }
+#arch-period input[type='number'] { width: 7.5em; }
+#arch-period legend:focus-visible, #arch-trace-h:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
