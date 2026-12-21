@@ -108,6 +108,15 @@ describe('Phase 32 privacy', () => {
   });
 });
 
+describe('Phase 32 privacy: older self-experiments', () => {
+  it('reaction time, Müller-Lyer and time reproduction mark their readouts and drawing private', () => {
+    for (const f of ['src/modes/sim/perception/ReactionTimeView.tsx', 'src/modes/sim/perception/MullerLyerView.tsx', 'src/modes/sim/time/TimeReproductionView.tsx'])
+      expect(readFileSync(f, 'utf8'), f).toMatch(/<SimShell spec=\{spec\} personal /);
+    const shell = readFileSync('src/shared/simulation/SimShell.tsx', 'utf8');
+    expect(shell.match(/data-private=\{personal/g)?.length).toBe(2);
+  });
+});
+
 describe('Phase 32 coverage', () => {
   it('counts match the brief (93 placements, 23 sections) and the covered rows are exactly those finished', async () => {
     const { coverageSummary, coverageRows } = await import('@/modes/environments/coverage');

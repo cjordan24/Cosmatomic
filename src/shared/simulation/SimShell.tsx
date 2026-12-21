@@ -79,7 +79,7 @@ function Control({ c }: { c: ControlDef }) {
   );
 }
 
-export function SimShell({ spec, clock, timeUnit = 's', onReset, controls = [], readouts = [], presets = [], stages, labels, annotations = [], children }: SimShellProps) {
+export function SimShell({ spec, clock, timeUnit = 's', onReset, controls = [], readouts = [], presets = [], stages, labels, annotations = [], personal = false, children }: SimShellProps) {
   const reset = () => { clock?.reset(); onReset?.(); };
   const stage = stages ? stages.list[stages.current] : undefined;
   const nStages = stages?.list.length ?? 0;
@@ -92,7 +92,7 @@ export function SimShell({ spec, clock, timeUnit = 's', onReset, controls = [], 
           <p className="note">{spec.summary}</p>
         </div>
 
-        <div className="sim-canvas-wrap">{children}</div>
+        <div className="sim-canvas-wrap" data-private={personal ? '' : undefined}>{children}</div>
 
         {stages && nStages > 0 && (
           <section className="sim-stages" aria-label="Stages">
@@ -197,7 +197,7 @@ export function SimShell({ spec, clock, timeUnit = 's', onReset, controls = [], 
         {readouts.length > 0 && (
           <>
             <div className="section-title">Readouts</div>
-            <dl className="kv">
+            <dl className="kv" data-private={personal ? '' : undefined}>
               {readouts.map((r) => <KV key={r.label} k={r.label} v={r.value} unit={r.unit} title={r.hint} />)}
             </dl>
           </>

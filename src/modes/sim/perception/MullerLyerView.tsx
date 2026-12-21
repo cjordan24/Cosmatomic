@@ -72,7 +72,7 @@ export default function MullerLyerView() {
     : `Müller-Lyer figures: the upper line has fins ${stdFins} and a fixed length; the lower line has fins ${config} and is adjustable. Fin angle ${angle}°.`;
 
   return (
-    <SimShell spec={spec} controls={controls} readouts={readouts}
+    <SimShell spec={spec} personal controls={controls} readouts={readouts}
       annotations={[
         'Your results never leave this tab: they are held only in this page’s memory and vanish when you close it or press Clear results.',
         'Drag the slider, or focus the figure and use the arrow keys (Shift for steps of 5); Enter records “Looks equal”.',

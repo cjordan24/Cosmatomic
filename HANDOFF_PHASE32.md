@@ -101,7 +101,7 @@ These come from `src/App.tsx`. Audit each before building. The lead experience f
 - GPS (Stage 3): the official clock offset is −4.4647e-10 (IS-GPS-200), which gives +38.6 µs/day. The split into +45.7 / −7.2 and the 3.87 km/s speed are the model's own arithmetic. Label them that way.
 - Personal trial results stay in React state only: not in the address, not in `useSimQuery`, never stored or sent. Put them inside an element with `data-private` so notebook snapshots skip them.
 - The `memory-room` sim has no source (`sources: []`) and adds no factual claim; its annotations describe the page only. A cited claim about reconstruction or felt time would go through the research pipeline.
-- The existing `reaction-time`, `muller-lyer` and `time-reproduction` self-experiments are NOT yet marked `data-private`, so a snapshot can still read their readouts. Fix when those sections are built.
+- The `reaction-time`, `muller-lyer` and `time-reproduction` self-experiments mark their readouts and drawing `data-private` (SimShell `personal`).
 - The `game-of-life` sim has no source yet (`sources: []`). A citation needs to go through the research pipeline.
 - `agency-field` and `misdirection-stage` have no source and add no factual claim. Readings and guesses are React state inside `data-private`.
 
@@ -153,11 +153,14 @@ Honesty notes and open decisions:
 - `day-cycle` cites the two two-process sources the existing `circadian-two-process` sim cites; `hidden-evidence` cites `lelli-2016-sparc` and `nfw-1997` (used by the reused SPARC explorer). No concept page cites these; strict reading would set `sources: []`.
 - Illustrative values are labelled: GPS−TAI 19 s, 32 768 Hz quartz, H₀ = 70 in the dark-energy entry, work function φ, detector event, band layers' example sources.
 - No multi-species 3D anatomy: no verified species models exist; the coverage table shows the gap.
-- Not checked on a real device; 390 px not checked for the new pages beyond the existing layout tests. Snapshot dialog not exercised.
+- Layout: `32-S7 layout` test opens every new entry at 390 × 844 and 1440 × 900: no sideways overflow (VERIFIED in emulation; captures `screenshots/phase-32/s7-*`, sample looked at). Not checked on a real device. Snapshot dialog not exercised.
+- The older `reaction-time`, `muller-lyer` and `time-reproduction` self-experiments now pass `personal` to `SimShell`, which marks their readouts and drawing `data-private` (unit test in `phase32.test.ts`).
 
 ## Next exact task
 
-Phase 32 is feature-complete against the brief's coverage registry. Remaining polish: browser/visual review of each new scene at 390 px and 1440 px; per-route coverage of the six modes' other tabs (only each mode's leading experience was built); the open visual specs listed above; mark the old `reaction-time`, `muller-lyer` and `time-reproduction` readouts `data-private`.
+Phase 32 is feature-complete against the brief's coverage registry. Remaining polish: browser/visual review of each new scene at 390 px and 1440 px; per-route coverage of the six modes' other tabs (only each mode's leading experience was built); the open visual specs listed above.
+
+Release: PR #3 (https://github.com/cjordan24/Cosmatomic/pull/3) is open with a passing Vercel preview. Merging it and `vercel deploy --prod` from the `Cosmatomic` main checkout need the owner's go-ahead (auto mode blocked `gh pr merge 3`).
 
 ## Resume
 

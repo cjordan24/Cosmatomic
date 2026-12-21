@@ -66,3 +66,20 @@ for (const p of STAGE7_PAGES) {
     await expect(page.getByTestId(p.testid)).toBeVisible({ timeout: 20_000 });
   });
 }
+
+test('32-S7 layout at 390 × 844: no sideways overflow on any new entry; screenshots at 390 and 1440', async ({ page }) => {
+  test.setTimeout(300_000);
+  const routes = [...new Set(STAGE7_ENTRIES.map((e) => e.to.split('?do=')[0] + (e.to.includes('?do=') ? `?do=${e.to.split('?do=')[1].split('&')[0]}` : '')))];
+  const over: string[] = [];
+  for (const vp of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
+    await page.setViewportSize(vp);
+    for (const r of routes) {
+      await page.goto(`/${r}`);
+      await page.waitForTimeout(700);
+      const d = (await page.evaluate('document.documentElement.scrollWidth - window.innerWidth')) as number;
+      if (d > 1) over.push(`${vp.width}: ${r} (+${d}px)`);
+      await page.screenshot({ path: `screenshots/phase-32/s7-${vp.width}-${r.replace(/[^a-z0-9]+/gi, '_').slice(0, 70)}.png` });
+    }
+  }
+  expect(over, over.join('\n')).toEqual([]);
+});
