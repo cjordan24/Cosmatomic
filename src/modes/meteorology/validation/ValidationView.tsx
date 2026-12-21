@@ -9,6 +9,7 @@ import { SourceLinks } from '@/ui/SourcesView';
 import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { formatSig } from '@/core/units/units';
 import { CHECKS, run } from './checks';
+import MetS9 from '../s9/MetS9';
 
 export default function ValidationView() {
   const rows = useMemo(() => CHECKS.map((c) => ({ c, r: run(c) })), []);
@@ -29,6 +30,7 @@ export default function ValidationView() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Model checks <ProvenanceBadge cls="derived" title="Recomputed in your browser and compared with printed reference values" /><DepthSwitch /></h1>
           <p className="note">Simple models are only useful if they reproduce what is measured where they should. These are the reference examples the Meteorology section is held to — and {findings.length === 1 ? 'one place' : `${findings.length} places`} where a source disagrees with itself.</p></div>
+        <MetS9 id="validation" route="validation" />
         {areas.map((a) => (
           <div key={a}>
             <div className="section-title">{a}</div>

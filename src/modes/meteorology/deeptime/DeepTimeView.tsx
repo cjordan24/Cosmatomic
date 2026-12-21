@@ -11,6 +11,7 @@ import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import data from '@datasets/meteorology/deeptime.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -35,6 +36,7 @@ export default function DeepTimeView() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Earth's climate through time <ProvenanceBadge cls="observed" title="Consensus dates, proxy reconstructions and models — each event labelled" /><DepthSwitch /></h1>
           <p className="note">The time axis is logarithmic: each step left is ten times further back. Click an event.</p></div>
+        <MetS9 id="deeptime" route="deeptime" />
         <svg viewBox={`0 0 ${W} 170`} role="img" aria-label="Geological timeline" style={{ width: '100%', maxWidth: W }}>
           {SC.eons.map(([n, a, b]: [string, number, number]) => <g key={n}><rect x={xOf(a)} y={20} width={Math.max(1, xOf(b || 0.0001) - xOf(a))} height={22} fill={BAND[n]} /><text x={(xOf(a) + xOf(b || 0.0001)) / 2} y={35} textAnchor="middle" fontSize={10} fill="var(--text)">{n}</text></g>)}
           {SC.eras.map(([n, a, b]: [string, number, number]) => <g key={n}><rect x={xOf(a)} y={44} width={Math.max(1, xOf(b || 0.0001) - xOf(a))} height={18} fill={BAND[n]} /><text x={(xOf(a) + xOf(b || 0.0001)) / 2} y={57} textAnchor="middle" fontSize={9.5} fill="var(--text)">{n}</text></g>)}

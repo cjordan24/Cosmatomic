@@ -17,6 +17,7 @@ import { formatSig } from '@/core/units/units';
 import { interp, onGrid, pearson } from '@/core/meteorology/paleo';
 import data from '@datasets/meteorology/iceages.json';
 import atm from '@datasets/meteorology/atmosphere.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -55,6 +56,7 @@ export default function IceAgesView() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Ice ages and Earth's orbit <ProvenanceBadge cls="observed" title="Ice-core measurements and reconstructions on modelled age scales; orbital values from an astronomical solution" /><DepthSwitch /></h1>
           <p className="note">“{N.q[0]}” <SourceLinks ids={[N.source]} /> Left is 800,000 years ago, right is 1950.</p></div>
+        <MetS9 id="iceages" route="iceages" />
         <div role="radiogroup" aria-label="Orbital record" className="chip-row" style={{ gap: 4 }}>
           {ORBS.map(([key, l]) => <button key={key} role="radio" aria-checked={orb[0] === key} className={`chip ${orb[0] === key ? 'active' : ''}`} onClick={() => setQuery({ orb: key === 'ins' ? null : key })}>{l}</button>)}
         </div>

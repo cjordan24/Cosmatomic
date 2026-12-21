@@ -17,6 +17,8 @@ import { getConvention } from '@/modes/spectral/atlas/bands';
 import {
   GPS, GROUP_COLOR, GROUP_LABEL, RF_ENTRIES, RF_LINKS, RF_RETRIEVED, centre, channelFrequency, checkLink, getRfEntry, ituBand, lambdaOf, slantRange, type RfEntry, type RfGroup,
 } from './rf';
+import { S9Panel } from '../s9/S9Panel';
+import { rfAtlas, rfGps } from '../s9/builders';
 
 type Tab = 'atlas' | 'links';
 const TABS: [Tab, string][] = [['atlas', 'Allocations'], ['links', 'Link budgets']];
@@ -131,6 +133,7 @@ function AtlasTab() {
         {q !== null && <p className="note" role="status" aria-label="Frequency lookup">{fmtHz(q, 5)} (λ = {fmtLen(lambdaOf(q))}) lies in ITU-R band {qBand ? `${qBand.symbol} (${qBand.number})` : 'unknown'}; {hits.length ? `inside ${hits.map((h) => h.name).join(', ')}` : 'not inside any bundled allocation'}.</p>}
         <label className="slider-row"><span style={{ minWidth: 150 }}>path-loss distance</span><input type="range" min={0} max={13} step={0.01} value={Math.log10(R)} aria-label="Distance for path loss" onChange={(e) => setQuery({ R: Number((10 ** Number(e.target.value)).toPrecision(4)) })} /><span>{fmtLen(R)}</span></label>
         <p className="note" style={{ fontSize: 10.5 }}>Free-space path loss (4πR/λ)² from Ellingson eq. 10.167; it ignores the ground, buildings and the atmosphere. Atmospheric absorption (e.g. by water vapour and oxygen at tens of GHz) is not bundled. <SourceLinks ids={['ellingson-2020-vol2']} /></p>
+        <S9Panel route="rf" tab="atlas" title="All allocations on one frequency axis" control={{ key: 'sel', label: 'Allocation', def: 'fm-broadcast', value: sel.id, options: RF_ENTRIES.map((e) => [e.id, e.name] as [string, string]) }} build={() => rfAtlas(RF_ENTRIES.map((e) => ({ id: e.id, lo: e.fLo ?? e.f!, hi: e.fHi ?? e.f!, group: e.group, color: GROUP_COLOR[e.group] })), GROUPS, sel.id, R)} />
       </div>
       <Panel id="rf-detail" className="right-panel" title="Allocation">
         <EntryDetail e={sel} R={R} />
@@ -185,6 +188,7 @@ function LinksTab() {
             </section>
           );
         })}
+        <S9Panel route="rf" tab="links" title="Earth, the GPS orbit and the line of sight" control={{ key: 'el', label: 'Satellite elevation', unit: '°', def: 5, value: el, min: 0, max: 90, step: 1 }} build={() => rfGps(el, RE, GPS.altitudeKm, gpsL1.f!)} />
       </div>
       <Panel id="rf-links-gps" className="right-panel" title="GPS from orbit">
         <p className="note" style={{ fontSize: 10.5 }}>GPS satellites orbit at about {GPS.altitudeKm.toLocaleString('en-US')} km. IS-GPS-200N guarantees at least {GPS.minReceivedDbw.L1CA} dBW of L1 C/A signal at a {GPS.receiveAntennaDbi} dBi antenna near the ground above 5° elevation. With the Friis path loss over the line-of-sight distance, that sets the smallest transmitted EIRP the specification implies. <SourceLinks ids={[...GPS.sources, GPS.source]} /></p>

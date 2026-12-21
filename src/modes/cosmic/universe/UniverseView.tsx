@@ -17,6 +17,7 @@ import { LinePlot, type Series } from '@/ui/plots';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { SourceLinks } from '@/ui/SourcesView';
 import { EPOCHS, PLANCK, PRESETS, fmtE, logGrid, planckParam, type ModelPreset } from './universe';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 type Tab = 'distances' | 'history' | 'lensing';
 const TABS: [Tab, string][] = [['distances', 'Distances'], ['history', 'Expansion history'], ['lensing', 'Cosmological lensing']];
@@ -261,7 +262,7 @@ export default function UniverseView() {
     <>
       <nav className="view-switch" aria-label="Expansion sections">
         {TABS.map(([t, label]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'distances' ? null : t })}>{label}</button>)}
-      </nav>
+      <CosmicS9 route="universe" /></nav>
       {tab === 'history' ? <HistoryTab preset={preset} c={c} /> : tab === 'lensing' ? <LensingTab preset={preset} c={c} /> : <DistancesTab preset={preset} c={c} />}
     </>
   );

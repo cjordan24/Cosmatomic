@@ -23,6 +23,8 @@ import {
   type Face, type Ray, type Room, type Surface,
 } from '@/core/physics/em/room';
 import type { RoomMapRequest } from '@/workers/room.worker';
+import { S9Panel } from '../s9/S9Panel';
+import { roomRadio } from '../s9/builders';
 
 const MATERIAL_CHOICES = ['Concrete', 'Brick', 'Plasterboard', 'Wood', 'Glass', 'Ceiling board', 'Chipboard', 'Plywood', 'Marble', 'Floorboard', 'Vinyl tile', 'Carpet tile', 'Metal', 'Vacuum (≈ air)'];
 const DEFAULT_SURFACES: Record<Face, Surface> = {
@@ -216,6 +218,7 @@ export default function RoomView() {
           series={[{ points: cut.coh, color: '#7df9ff', label: `all paths (≤ ${N} reflections)` }, { points: cut.dir, color: '#f5c76b', dashed: true, label: 'direct path only (free space)' }]}
           vLines={[{ x: rx[0], label: 'RX', color: '#5cf2a6' }, { x: tx[0], label: 'TX x', color: '#ff5a5a' }]} />
         <p className="note" style={{ fontSize: 10.5 }}>Along this line the coherent sum swings above and below the direct-path value (for scale, λ/2 = {formatSig(lam * 50, 3)} cm).</p>
+        <S9Panel route="room" title="Paths and the received-power relief" control={{ key: 'N', label: 'Reflection order', def: 2, value: N, min: 0, max: 3, step: 1 }} dep={cov && cov.rowsDone >= cov.ny ? cov : null} build={() => roomRadio(L, W, H, cov && cov.rowsDone >= cov.ny ? cov : null, range, rays.map((r) => ({ points: r.points as [number, number, number][], order: r.order })), tx, rx, dbm(pw.coherent))} />
       </div>
       <Panel id="room-readout" className="right-panel" title="Receiver">
         <Probe title="Received power" ariaLabel="Received power at the receiver" provenance="simulated"

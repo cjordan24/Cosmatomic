@@ -15,6 +15,8 @@ import { formatSig } from '@/core/units/units';
 import { SIGMA_SB, WIEN_B, WIEN_B_1914, blackFlux, equilibriumTemperature, greyFlux, meanInsolation, netExchange, peakWavelength, planckLambda } from '@/core/physics/thermal/radiation';
 import rad from '@datasets/astronomical/planet-radiation.json';
 import phys from '@datasets/astronomical/planet-physical.json';
+import { S9Panel } from '../s9/S9Panel';
+import { thermalBlackbody, thermalGrey, thermalPlanets } from '../s9/builders';
 
 type Tab = 'blackbody' | 'grey' | 'planets';
 const TABS: [Tab, string][] = [['blackbody', 'Black bodies'], ['grey', 'Grey bodies'], ['planets', 'Planetary balance']];
@@ -50,6 +52,7 @@ function BlackbodyTab() {
         <LinePlot ariaLabel="Planck curves" width={620} height={280} xLog yLog xLabel="wavelength (µm)" yLabel="spectral radiance B_λ (W m⁻² sr⁻¹ m⁻¹)" legend="tr"
           series={Ts.map((T, i) => ({ points: xs.map((x) => [x * 1e6, planckLambda(x, T)] as [number, number]).filter((p) => p[1] > planckLambda(peakWavelength(T), T) * 1e-6), color: COLORS[i], label: `${T} K` }))}
           vLines={Ts.map((T, i) => ({ x: peakWavelength(T) * 1e6, label: '', color: COLORS[i] }))} />
+        <S9Panel route="thermal" tab="blackbody" title="Planck curves side by side" control={{ key: 'T1', label: 'Temperature 1', unit: 'K', def: 5772, value: Ts[0], min: 50, max: 50000, log: true }} build={() => thermalBlackbody(Ts)} />
       </div>
       <Panel id="th-bb-readout" className="right-panel" title="Laws">
         <table className="table-mini" aria-label="Black-body values"><thead><tr><th>T (K)</th><th>λ_m (µm)</th><th>σT⁴ (W/m²)</th></tr></thead>
@@ -84,6 +87,7 @@ function GreyTab() {
           <p className="note">Kirchhoff's law: “the ratio of the emissive power to the absorbing power of any body is independent of the nature of the body”, and for a black body, which absorbs all incident radiation, the absorbing power is 1 (Planck §§44–45). So a surface that absorbs a fraction ε of the radiation falling on it emits ε times the black-body radiation at its temperature, εσT⁴ (a grey body, ε the same at all wavelengths). Facing black surroundings at T₀ it also absorbs εσT₀⁴, so its net loss is εσ(T⁴ − T₀⁴), and it vanishes when the temperatures are equal. <SourceLinks ids={PLANCK} /></p>
         </div>
         <LinePlot ariaLabel="Net radiative loss" width={600} height={240} xLabel="surface temperature T (K)" yLabel="net loss εσ(T⁴ − T₀⁴) (W/m²)" series={[{ points: Tsweep.map((t) => [t, netExchange(e, t, T0)] as [number, number]), color: '#f5c76b' }]} vLines={[{ x: T0, label: 'T = T₀', color: '#7df9ff' }, { x: T, label: 'T', color: '#888' }]} hLines={[{ y: 0, label: '', color: '#555' }]} />
+        <S9Panel route="thermal" tab="grey" title="Net loss over temperature and emissivity" control={{ key: 'e', label: 'Emissivity ε', def: 0.9, value: e, min: 0, max: 1, step: 0.01 }} build={() => thermalGrey(e, T, T0)} />
       </div>
       <Panel id="th-grey-readout" className="right-panel" title="Fluxes">
         <dl className="kv" aria-label="Grey-body result">
@@ -124,6 +128,7 @@ function PlanetsTab() {
           <tbody>{rows.map((r) => <tr key={r.id} className={r.id === b.id ? 'sel' : ''} style={{ cursor: 'pointer' }} onClick={() => setQuery({ body: r.id, A: null })}><td style={{ fontFamily: 'var(--font)' }}>{name(r.id)}</td><td>{formatSig(r.solarIrradianceWm2, 5)}</td><td>{r.bondAlbedo}</td><td>{r.T.toFixed(1)}</td><td>{r.blackBodyTemperatureK}</td><td>{r.surf !== null ? (r.surf + 273.15).toFixed(0) : <span className="unknown">unknown</span>}</td></tr>)}</tbody>
         </table>
         <p className="note" style={{ fontSize: 10.5 }}>The balance temperature reproduces the fact-sheet value within 0.1 K except for Earth (255.1 against 254.0 K: the printed value matches an albedo of 0.306) and Pluto (32.2 against 37.5 K: the printed value matches an albedo of 0.486). Mean temperatures: the NSSDCA planetary fact-sheet table, as bundled in the solar-system data.</p>
+        <S9Panel route="thermal" tab="planets" title="Balance temperature of each body" control={{ key: 'A', label: 'Bond albedo', def: b.bondAlbedo, value: A, min: 0, max: 0.99, step: 0.001 }} build={() => thermalPlanets(BODIES.map((x) => ({ id: x.id, S: x.solarIrradianceWm2, A: x.bondAlbedo })), b.id, A, e)} />
       </div>
       <Panel id="th-pl-readout" className="right-panel" title="Balance">
         <dl className="kv" aria-label="Balance result">

@@ -15,6 +15,7 @@ import { LinePlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { classifyBloodPressure, cycleSeconds, poiseuilleRatio, strokeVolumeMl } from '@/core/biology/physiology';
 import data from '@datasets/biology/physiology.json';
+import { S9Link, S9View } from '../s9/entry';
 
 interface Q { quote: string; source?: string; url?: string }
 const D = data as unknown as {
@@ -164,8 +165,10 @@ function LungsTab() {
 export default function CirculationView() {
   const { query } = useRoute();
   const tab = (['flow', 'blood', 'lungs'] as const).find((t) => t === query.get('tab')) ?? 'heart';
+  if (query.get('do') === '3d') return <S9View route="circulation" tab={tab} />;
   return (
     <>
+      <S9Link route="circulation" />
       <nav className="view-switch" aria-label="Circulation sections">
         {([['heart', 'Heart'], ['flow', 'Flow in tubes'], ['blood', 'Blood'], ['lungs', 'Lungs']] as const).map(([t, l]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'heart' ? null : t })}>{l}</button>)}
       </nav>

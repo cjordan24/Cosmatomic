@@ -16,6 +16,7 @@ import { LinePlot } from '@/ui/plots';
 import { SourceLinks } from '@/ui/SourcesView';
 import planetElements from '@datasets/astronomical/planet-elements.json';
 import { MASS_PRESETS, type MassPreset } from './presets';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 type Tab = 'radii' | 'orbits' | 'light' | 'tests';
 const TABS: [Tab, string][] = [['radii', 'Radii & clocks'], ['orbits', 'Orbits'], ['light', 'Light paths'], ['tests', 'Weak-field tests']];
@@ -211,7 +212,7 @@ export default function RelativityView() {
     <>
       <nav className="view-switch" aria-label="Relativity sections">
         {TABS.map(([t, label]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'radii' ? null : t })}>{label}</button>)}
-      </nav>
+      <CosmicS9 route="relativity" /></nav>
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>{TABS.find(([t]) => t === tab)![1]} <ProvenanceBadge cls={tab === 'light' ? 'simulated' : 'derived'} /></h1>
           {tab === 'radii' && <p className="note">Around any non-rotating, uncharged mass, spacetime outside the body is described by the Schwarzschild solution. Its scale is r_s = 2GM/c². Clocks closer to the mass run slower, light climbing out is redshifted, and inside 3 r_s no stable circular orbit exists.</p>}

@@ -18,6 +18,7 @@ import { planckLambda, peakWavelength } from '@/core/physics/thermal/radiation';
 import { CATEGORY_COLOR, formatReport, lifeSize, reportSpan } from '@/modes/biologic/atlas/lifeSizes';
 import plants from '@datasets/biology/plants.json';
 import cells from '@datasets/biology/cells.json';
+import { S9Link, S9View } from '../s9/entry';
 
 interface Peak { nm: number; epsilon: number; stated: boolean; quote: string }
 interface Chl { id: string; name: string; solvent: string; url: string; peaks: Peak[]; quantumYield: { value: number; quote: string } }
@@ -136,8 +137,10 @@ function MicrobesTab() {
 export default function PlantsView() {
   const { query } = useRoute();
   const tab = query.get('tab') === 'microbes' ? 'microbes' : 'photosynthesis';
+  if (query.get('do') === '3d') return <S9View route="plants" tab={tab} />;
   return (
     <>
+      <S9Link route="plants" />
       <nav className="view-switch" aria-label="Plants and microbes sections">
         <button className={tab === 'photosynthesis' ? 'active' : ''} onClick={() => setQuery({ tab: null, sel: null })}>Photosynthesis</button>
         <button className={tab === 'microbes' ? 'active' : ''} onClick={() => setQuery({ tab: 'microbes' })}>Microorganisms</button>

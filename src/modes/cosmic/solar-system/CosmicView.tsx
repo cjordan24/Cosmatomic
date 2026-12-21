@@ -21,6 +21,8 @@ import { LabelLayer, LabelOverlay } from '@/rendering/labels';
 import { Timeline } from './Timeline';
 import { moleculeByFormula } from '@/modes/atomic/molecules/molecules';
 import { elementBySymbol } from '@/modes/atomic/atoms/elements';
+import { hasWebGL, webglDisabledByQuery } from '@/rendering/webgl';
+import { SolarFallback } from '@/modes/cosmic/s9/SolarFallback';
 
 function SpeciesLink({ species }: { species: string }) {
   const mol = moleculeByFormula(species === 'NH3' ? 'H3N' : species);
@@ -145,7 +147,9 @@ export default function CosmicView({ focusId: focusParam }: { focusId: string })
   const [measureId, setMeasureId] = useState('earth');
   const [listOpen, setListOpen] = useState(false);
   const body = getBody(focus)!;
-  const distParam = Number(useRoute().query.get('dist')) || null;
+  const route = useRoute();
+  const distParam = Number(route.query.get('dist')) || null;
+  const gl3d = !webglDisabledByQuery(route.query) && hasWebGL(); // Phase 32 S9: flat fallback without WebGL / gl=off
   const [, setEncReady] = useState(false);
   useEffect(() => { loadEncounters().then(() => setEncReady(true)); }, []);
   const tree = useMemo(() => BODIES.filter((b) => b.kind !== 'moon'), []);
@@ -160,10 +164,10 @@ export default function CosmicView({ focusId: focusParam }: { focusId: string })
 
   return (
     <>
-      <Viewport logDepth camera={{ fov: 45, near: 0.0005, far: 5e9, position: [0, 0, 10] }}>
+      {gl3d ? <Viewport logDepth camera={{ fov: 45, near: 0.0005, far: 5e9, position: [0, 0, 10] }}>
         <color attach="background" args={['#020309']} />
         <SolarScene focusId={focus} frame={frame} overview={overview} showHill={showHill} labels={labelLayer} distanceKm={distParam} />
-      </Viewport>
+      </Viewport> : <SolarFallback jd={jd} focus={focus} onPick={(id) => navigate(`/cosmic/${id}`)} />}
       <LabelOverlay layer={labelLayer} labels={labelItems} />
 
       <div className="cosmic-tools" role="toolbar" aria-label="Scene options">
@@ -205,6 +209,7 @@ export default function CosmicView({ focusId: focusParam }: { focusId: string })
           </div>
         ))}
         <p className="note" style={{ padding: '8px 6px 2px', margin: 0 }}>Asteroid & Kuiper belts, comets, further spacecraft and the Oort Cloud population model are planned (not shown — none are fabricated).</p>
+        <p className="note" style={{ padding: '4px 6px 2px', margin: 0 }}><a href="#/sim/game-of-life?p=cosmic-solar" data-testid="cosmic-s9-solar-life">Game of Life experiment</a> (a pattern experiment, not orbital mechanics)</p>
       </Panel>
 
       <Panel id="cosmic-info" className="right-panel" title="Object" style={{ maxHeight: 'calc(100% - 150px)' }}>

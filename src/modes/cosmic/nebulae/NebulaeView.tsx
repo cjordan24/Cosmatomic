@@ -8,6 +8,7 @@ import { KV, Panel, ProvenanceBadge } from '@/ui/components';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { SourceLinks } from '@/ui/SourcesView';
 import { GALLERY, GALLERY_NOTE, NEBULAE, PUBLISHER_SOURCE, distanceText, imageById, type GalleryImage, type Nebula } from './nebulae';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 /** An image with its mandatory, visible credit line and licence. */
 export function CreditedImage({ img, size = 'card', onClick }: { img: GalleryImage; size?: 'card' | 'large'; onClick?: () => void }) {
@@ -58,7 +59,7 @@ export default function NebulaeView() {
   return (
     <>
       <div className="center-stage" style={{ left: 12 }}>
-        <div className="stage-head"><h1>Nebulae &amp; image gallery <ProvenanceBadge cls="observed" title="processed observations; colours assigned by the publisher" /></h1>
+        <div className="stage-head"><h1>Nebulae &amp; image gallery <ProvenanceBadge cls="observed" title="processed observations; colours assigned by the publisher" /></h1><CosmicS9 route="nebulae" />
           <p className="note">Clouds of gas and dust in our Galaxy, photographed by Hubble and Webb, and the first images of two black holes by the Event Horizon Telescope. Every image is shown with its publisher’s credit line and licence. Colours are assigned to filters by the image makers; they are not what the eye would see.</p></div>
         <div className="section-title">Nebulae</div>
         <div className="gallery-grid" role="list" aria-label="Nebula images" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(190px, 1fr))', gap: 12 }}>

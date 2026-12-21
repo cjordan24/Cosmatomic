@@ -10,6 +10,7 @@ import { KV, Panel, ProvenanceBadge } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import data from '@datasets/biology/systems.json';
+import { S9Link, S9View } from '../s9/entry';
 
 interface Q { quote: string; source: string; url: string }
 const D = data as unknown as {
@@ -150,8 +151,10 @@ function Reproductive() {
 export default function SystemsView() {
   const { query } = useRoute();
   const tab = TABS.find(([t]) => t === query.get('tab'))?.[0] ?? 'urinary';
+  if (query.get('do') === '3d' && tab !== 'endocrine' && tab !== 'blood') return <S9View route="systems" tab={tab} />;
   return (
     <>
+      {tab !== 'endocrine' && tab !== 'blood' ? <S9Link route="systems" /> : <a className="bio9-open chip" href={`#/sim/game-of-life?p=biologic-systems-${tab}`} data-testid={`biologic-s9-systems-${tab}-life`}>Game of Life experiment</a>}
       <nav className="view-switch" aria-label="Organ system sections">
         {TABS.map(([t, l]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'urinary' ? null : t })}>{l}</button>)}
       </nav>

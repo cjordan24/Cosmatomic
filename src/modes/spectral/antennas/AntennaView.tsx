@@ -24,6 +24,8 @@ import {
   ETA0, HWD, TEXTBOOK, arrayMainLobes, arrayPattern, cabs, dB, dbmToW, dipolePattern, effectiveAperture, freeSpacePathLoss, fromDb, hertzianPhasors,
   nearFarCrossover, patternStats, wavelength, type ArraySpec, type Dipole, type Pattern,
 } from '@/core/physics/em/antennas';
+import { S9Panel } from '../s9/S9Panel';
+import { antennaArray, antennaField, antennaLink, antennaPattern } from '../s9/builders';
 
 type Tab = 'field' | 'pattern' | 'array' | 'link';
 const TABS: [Tab, string][] = [['field', 'Near & far field'], ['pattern', 'Dipole patterns'], ['array', 'Arrays'], ['link', 'Radio link']];
@@ -129,6 +131,7 @@ function FieldTab() {
         </div>
         <FieldCanvas ctx={ctx} half={half} probe={probe} playing={playing} onPick={(x, y) => setQuery({ px: (x / lam).toFixed(3), py: (y / lam).toFixed(3) })} />
         <DipoleLegend />
+        <S9Panel route="antennas" tab="field" title="Snapshot of the dipole's field" control={{ key: 'w', label: 'View half-width', unit: 'λ', def: 1.5, value: w, min: 0.1, max: 6, step: 0.1 }} build={() => antennaField(f, m, w)} />
       </div>
       <Panel id="antenna-field-controls" className="left-panel" title="Dipole">
         <FreqSlider f={f} />
@@ -232,6 +235,7 @@ function PatternTab() {
             <p className="note" style={{ fontSize: 10.5, maxWidth: 280 }}>A straight dipole radiates equally in every direction around its axis: the H-plane pattern is a circle.</p></div>
         </div>
         <Pattern3D U={U} label="3D radiation pattern" />
+        <S9Panel route="antennas" tab="pattern" title="Radiation pattern as a surface" control={{ key: 'ant', label: 'Antenna', def: 'hwd', value: kind, options: [['hwd', 'Half-wave dipole'], ['esd', 'Electrically short dipole']] }} build={() => antennaPattern(dip, s.DmaxDbi)} />
       </div>
       <Panel id="antenna-pattern-controls" className="left-panel" title="Antenna">
         <div className="chip-row" role="radiogroup" aria-label="Antenna" style={{ marginBottom: 8 }}>
@@ -281,6 +285,7 @@ function ArrayTab() {
               marks={lobes.map((p) => ({ angle: Math.PI / 2 - p, label: `array-factor maximum at φ = ${formatSig(p / DEG, 3)}°` }))} /></div>
           <div style={{ flex: 1, minWidth: 280 }}><Pattern3D U={U} label="3D array pattern" /></div>
         </div>
+        <S9Panel route="antennas" tab="array" title="Array pattern as a surface" control={{ key: 'N', label: 'Number of elements', def: 4, value: N, min: 1, max: 16, step: 1 }} build={() => antennaArray(spec, s.DmaxDbi)} />
       </div>
       <Panel id="antenna-array-controls" className="left-panel" title="Array">
         <div className="chip-row" role="radiogroup" aria-label="Array element" style={{ marginBottom: 6 }}>
@@ -327,6 +332,7 @@ function LinkTab() {
           <p className="note">P_R = P_T G_T (λ/4πR)² G_R for co-polarised, conjugate-matched antennas in free space. The free-space path loss (4πR/λ)² grows with frequency only because a receiving antenna of given gain has an effective aperture proportional to λ²; spreading between two ranges does not depend on frequency (Ellingson §10.14). <SourceLinks ids={SRC} /></p>
         </div>
         <LinePlot ariaLabel="Received power against range" width={640} height={240} xLog xLabel="range R (m)" yLabel="received power (dBm)" legend="tr" series={[{ points: curve, color: '#7df9ff', label: 'free space' }]} markers={[{ x: R, y: PRdbm, label: `${formatSig(PRdbm, 4)} dBm` }]} />
+        <S9Panel route="antennas" tab="link" title="Received power against range" control={{ key: 'R', label: 'Range', unit: 'm', def: 100, value: R, min: 0.1, max: 1e12, log: true }} build={() => antennaLink(f, R, PT, GT, GR)} />
       </div>
       <Panel id="antenna-link-controls" className="left-panel" title="Link">
         <FreqSlider f={f} />

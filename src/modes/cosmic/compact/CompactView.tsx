@@ -16,6 +16,7 @@ import { loadTenParsec, type NearbyObject } from '@/modes/cosmic/star-systems/st
 import { CreditedImage } from '@/modes/cosmic/nebulae/NebulaeView';
 import { imageForObject } from '@/modes/cosmic/nebulae/nebulae';
 import { COMPACT_OBJECTS, KIND_LABEL, derive, radiusKm, shadowDiameterUas, type CompactKind, type CompactObject, type Val } from './compact';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 const KIND_COLOR: Record<CompactKind, string> = { 'white-dwarf': '#9ec5ff', 'neutron-star': '#5cf2a6', 'black-hole': '#ff7a90' };
 const fmtVal = (v: Val, sig = 4) => {
@@ -100,7 +101,7 @@ export default function CompactView() {
   return (
     <>
       <div className="center-stage">
-        <div className="stage-head"><h1>Compact objects &amp; black holes</h1>
+        <div className="stage-head"><h1>Compact objects &amp; black holes</h1><CosmicS9 route="compact" />
           <p className="note">White dwarfs, neutron stars and black holes pack a stellar mass into a small radius. Their gravity can be strong enough that Newtonian physics fails. On the diagram, measured radii (filled) sit above the line R = r_s; for black holes the radius shown is the horizon r_s itself (hollow). Click a point or a name.</p></div>
         <MassRadius sel={sel?.id ?? null} />
         <table className="table-mini" aria-label="Compact objects" style={{ width: '100%', marginTop: 8 }}>

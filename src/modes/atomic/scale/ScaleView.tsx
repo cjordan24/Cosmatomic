@@ -11,6 +11,7 @@ import { Panel, ProvenanceBadge } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
 import { LEVEL_COLOR, SCALE_FACTS, SCALE_ITEMS, fitZ, fmtM, formatScaleFact, scaleItem, type Rung, type ScaleFact, type ScaleItem } from './scaleChain';
 import { RungGlyph, glyphNote, rungDims } from './scaleGlyphs';
+import { ScaleS9 } from '../s9/S9Routes'; // Phase 32 Stage 9: nested sizes in 3D (do=3d) + Life link
 
 const VB = 640, H = 360, LO = -15.5, HI = 1;
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
@@ -119,6 +120,7 @@ export default function ScaleView() {
           </svg>
         ) : null}
         {drawable && <RungRow item={item} sel={sel} />}
+        {drawable && <ScaleS9 name={item.name} rungs={rungs.map((r) => { const [w, h] = rungDims(item, r); return { level: r.level, w, h, color: LEVEL_COLOR[r.level] }; })} z={z} zMin={zMin} zMax={zMax} fmt={fmtM} />}
         {drawable ? null : (
           <p className="note" role="status">Nothing is drawn for {item.name}: {item.standIn.length ? 'only discovery counts are sourced (listed at right); the app never turns a count into a length.' : 'no allowed source gave a size.'}</p>
         )}

@@ -15,6 +15,9 @@ import { SourceLinks } from '@/ui/SourcesView';
 import { formatSig } from '@/core/units/units';
 import { getMaterial, soundSpeed } from '../materials/materials';
 import { PHASE_DATA, vaporPressure, classify, co2SublimationPressure, co2VaporPressure, criticalPoint, iceIhMeltingPressure, saturationState, triplePoint, waterMeltingBranches, waterSublimationPressure, waterVaporPressure, type Substance } from './phase';
+import { PhasesS9 } from '../s9/S9Routes'; // Phase 32 Stage 9
+import { S9Wrap, S9LifeLink } from '../s9/S9Panel';
+import { LJFlat } from '../s9/S9Fallbacks';
 import { ARGON, advance, createLJ, densityGcc, ljPotential, msd, pressure, rdf, tauPs, temperature, type LJState } from './lj';
 
 const RANGE: Record<Substance, { T: [number, number]; lp: [number, number] }> = { water: { T: [200, 720], lp: [-1, 10.6] }, co2: { T: [150, 340], lp: [2, 8.3] } };
@@ -141,7 +144,9 @@ function ForcesTab() {
     <>
       <div className="center-stage">
       <div style={{ position: 'relative', height: 360, borderRadius: 12, overflow: 'hidden', border: '1px solid var(--line)' }}>
-        <Viewport camera={{ position: [s.L * 1.3, s.L * 0.9, s.L * 1.5], fov: 40 }} key={`${preset}-${s.N}`}><LJParticles sim={sim} running={running} speed={speed} target={target} /></Viewport>
+        <S9Wrap route="phases-lj" fallback={<LJFlat sim={sim} running={running} speed={speed} target={target} />}>
+          <Viewport camera={{ position: [s.L * 1.3, s.L * 0.9, s.L * 1.5], fov: 40 }} key={`${preset}-${s.N}`}><LJParticles sim={sim} running={running} speed={speed} target={target} /></Viewport>
+        </S9Wrap>
       </div>
       <div className="stage-grid">
         <div>
@@ -219,12 +224,14 @@ export default function PhasesView({ tab }: { tab: string | null }) {
           </>
         )}
         {tab === 'lj' && <p className="note">Atoms attract at long range (dispersion) and repel strongly at short range. Temperature sets how much kinetic energy competes with that attraction, so the same potential gives a crystal, a liquid or a gas.</p>}
+        {tab === 'lj' && <p className="note"><S9LifeLink route="phases-lj" /></p>}
       </Panel>
       {tab === 'lj' ? <ForcesTab /> : (
       <div className="center-stage">
           <>
             <div className="stage-head"><h1>Phase diagram — {D.name}</h1><p className="note">Click anywhere on the diagram to probe a temperature and pressure.</p></div>
             <PhaseDiagram s={s} probe={probe} onProbe={(t, pp) => setQuery({ T: t, p: pp })} />
+            <PhasesS9 s={s} T={probe ? probe.T : null} />
           </>
       </div>
       )}

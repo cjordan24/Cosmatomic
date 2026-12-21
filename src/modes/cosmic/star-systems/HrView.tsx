@@ -11,6 +11,7 @@ import { SourceLinks } from '@/ui/SourcesView';
 import { DWARF_SEQUENCE, DWARF_SEQUENCE_VERSION, crossMatch, loadCns5, loadTenParsec, parseSpectralType, type CnsStar, type NearbyObject, type ObjectType } from './stars';
 import { CLASS_LINES } from '@/shared/scientific-relationships/registry';
 import { MK_CLASSES, TEFF_SUN_NOMINAL, cmdPoint, convertedGCheck, hrPoint, logLForRadius, type HrStar } from './hr';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 const TYPE_COLOR: Record<ObjectType, string> = { star: '#ffd27a', 'low-mass star': '#ff8a5c', 'white dwarf': '#9ec5ff', 'brown dwarf': '#d0608a', exoplanet: '#5cf2a6', unknown: '#888' };
 const OTHER = '#6f6890';
@@ -137,7 +138,7 @@ export default function HrView() {
         <button className={d === 'cmd' ? 'active' : ''} onClick={() => setQuery({ d: null })}>Colour–magnitude (observed)</button>
         <button className={d === 'hr' ? 'active' : ''} onClick={() => setQuery({ d: 'hr' })}>Luminosity–temperature</button>
         <button className={d === 'classes' ? 'active' : ''} onClick={() => setQuery({ d: 'classes' })}>Spectral classes</button>
-      </nav>
+      <CosmicS9 route="hr" /></nav>
       <div className="center-stage hr-stage">
         {d === 'cmd' && <>
           <div className="stage-head"><h1>Colour–magnitude diagram <ProvenanceBadge cls="observed" title="Gaia/Hipparcos photometry from CNS5; absolute magnitude derived from the parallax" /></h1>

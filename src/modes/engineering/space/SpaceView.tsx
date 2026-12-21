@@ -20,6 +20,8 @@ import { formatSig } from '@/core/units/units';
 import { CONSTANTS } from '@/core/constants/constants';
 import { circularSpeed, decay, deltaV, dishGain, escapeSpeed, friis, G0, hohmann, lightTime, period, sunlightAt, toDb } from '@/core/engineering/spaceflight';
 import data from '@datasets/engineering/space.json';
+import { EngS9 } from '../s9/EngS9';
+import { attitudeScene, chainScene, fleetScene, linkScene, orbitScene, powerScene, rocketScene } from '../s9/scenes';
 
 const SpacecraftModel = lazy(() => import('./SpacecraftModel'));
 
@@ -74,6 +76,7 @@ function Fleet() {
         {c.size ? <p className="note"><b>Size:</b> “{c.size}”{c.sizeNote ? ` (${c.sizeNote})` : null}</p> : null}
         {c.firsts ? <p className="note"><b>Firsts:</b> {c.firsts.map((f) => `“${f}”`).join(' · ')}</p> : null}
         {c.distAu ? <p className="note">At {c.distAu} AU ({c.distDate}), light takes {formatSig(lightTime(c.distAu * AU) / 3600, 3)} hours to arrive (derived).</p> : null}
+        <EngS9 id="space-fleet" camera={[0, 4, 11]} title="Launch masses side by side" scene={fleetScene(F, c.id)} control={{ kind: 'range', key: 'craft', label: 'craft in the list', min: 0, max: F.length - 1, step: 1, value: F.indexOf(c), show: c.name, map: (i: number) => F[i].id }} />
       </div>
       <Related>
         {c.map ? <button className="chip" onClick={() => navigate(`/cosmic/map?sel=${c.id}`)}>{c.name} on the universe map →</button> : null}
@@ -108,6 +111,7 @@ function Rocket() {
         <LinePlot ariaLabel="Delta-v against mass ratio" width={560} height={240} xLabel="mass ratio full/empty" yLabel="Δu (km/s)" series={[{ points: pts, color: ON, label: `Isp ${isp} s` }]} markers={[{ x: mr, y: du / 1000, color: '#f5c76b' }]} />
         <p className="note">NASA's worked example: Isp {ex.isp} s, Δu {ex.duFtS.toLocaleString('en-US')} ft/s, g0 {ex.g0FtS2} ft/s². “{ex.quote}” Finding: those inputs give MR = e^(25,000/(350 × 32.2)) = {formatSig(exMR, 3)}, which the page rounds to {ex.printedMR}; propellant {formatSig((1 - 1 / exMR) * 100, 3)} % rather than 90 %.</p>
         <p className="note">“{R.gravity}”</p>
+        <EngS9 id="space-rocket" title="Mass ratio and Δv" scene={rocketScene(isp, mr)} control={{ kind: 'range', key: 'mr', label: 'mass ratio m₀/m_f', min: 1.1, max: 30, step: 0.1, value: mr }} />
       </div>
       <Related><button className="chip" onClick={() => setQuery({ tab: 'orbits' })}>How fast is orbit? →</button><button className="chip" onClick={() => navigate('/engineering/machines?tab=engines')}>Heat engines →</button></Related>
     </>
@@ -155,6 +159,7 @@ function Orbits() {
             <circle cx={-r2 * s} cy={0} r={5} fill={ON} /><text x={-r2 * s + 8} y={-8} fontSize={11} fill="var(--text)">{to}</text></>; })()}
         </svg>
         <p className="note">Basics of Space Flight: “{O.hohmann.quote}” “{O.hohmann.window}” <SourceLinks ids={[O.hohmann.source]} /> The burns are derived from Moulton's vis-viva equation (speed on the transfer ellipse minus circular speed at each end) — our calculation, not a quoted formula.</p>
+        <EngS9 id="space-orbits" camera={[0, 8, 13]} title="Earth and the orbit, to scale" scene={orbitScene(h, MU_E, RE)} control={{ kind: 'range', key: 'h', label: 'altitude (km)', min: 150, max: 36000, step: 50, value: h }} />
       </div>
       <Related><button className="chip" onClick={() => navigate('/cosmic')}>The solar system →</button><button className="chip" onClick={() => navigate('/cosmic/sandbox')}>Gravity sandbox →</button></Related>
     </>
@@ -185,6 +190,7 @@ function Power() {
         </dl>
         <p className="note">“{V.quote2023}” “{V.loads}” <SourceLinks ids={[V.source]} /> “{V.rate}” <SourceLinks ids={[V.rateSource]} /></p>
         <p className="note">Finding: decay alone would leave about {formatSig(decay(V.launchW, 46, hl), 3)} W in 2023, more than NASA's 225 W, and 474 → 225 W over 46 years averages {formatSig((V.launchW - V.w2023) / 46, 2)} W a year rather than 4. NASA's pages do not explain the gap.</p>
+        <EngS9 id="space-power" title="Sunlight along the way out" scene={powerScene(d, P.solar.tsi)} control={{ kind: 'range', key: 'd', label: 'distance from the Sun (AU)', min: 0.3, max: 40, step: 0.1, value: d }} />
       </div>
       <Related><button className="chip" onClick={() => navigate('/atomic/nuclei')}>Nuclei and decay →</button><button className="chip" onClick={() => navigate('/engineering/semiconductors')}>Junctions →</button></Related>
     </>
@@ -223,6 +229,7 @@ function Link() {
         <p className="note">Finding: Yuen's flux 2.383 × 10⁻¹⁹ W/m² checks, but flux × 0.42 × 3.2 × 10³ m² is {formatSig(prEx, 3)} W, not the printed 3.05 × 10⁻¹⁶ W — about 5 % lower.</p>
         <p className="note">Voyager: “{L.voyager.quote}” <SourceLinks ids={[L.voyager.source]} /> DSN: “{L.dsn.quote}” <SourceLinks ids={[L.dsn.source]} /></p>
         <p className="note">How weak? Two NASA pages: “{L.weak[0].quote}” <SourceLinks ids={[L.weak[0].source]} /> and “{L.weak[1].quote}” (10⁻²² W) <SourceLinks ids={[L.weak[1].source]} /> — a millionfold apart; neither gives the distance it refers to.</p>
+        <EngS9 id="space-link" title="The downlink and the dish" scene={linkScene(dAu, dish, pr, lightTime(dAu * AU) / 60)} control={{ kind: 'range', key: 'dish', label: 'ground dish (m)', min: 10, max: 70, step: 1, value: dish }} />
       </div>
       <Related><button className="chip" onClick={() => navigate('/spectral/antennas')}>Antennas →</button><button className="chip" onClick={() => navigate('/engineering/information')}>Information and bits →</button><button className="chip" onClick={() => navigate('/engineering/network')}>Shannon capacity →</button></Related>
     </>
@@ -250,6 +257,7 @@ function Attitude() {
         <p className="note">NASA: “{H.quote}” {H.balance}. “{H.radiator}” <SourceLinks ids={[H.source]} /></p>
         <p className="note">Stefan–Boltzmann: “{H.sb.quote}” <SourceLinks ids={[H.sb.source]} /></p>
         <p className="note">Louvers — Basics of Space Flight: “{H.louvers}” <SourceLinks ids={['nasa-bsf']} /> A white radiator (low α, high ε) runs cold; a gold or bare metal surface (low ε) runs hot — try it on the left.</p>
+        <EngS9 id="space-attitude" title="A sunlit plate's temperature" scene={attitudeScene(a, e, dAu, Tplate)} control={{ kind: 'range', key: 'a', label: 'absorptivity α', min: 0.05, max: 1, step: 0.01, value: a }} />
       </div>
       <Related><button className="chip" onClick={() => navigate('/spectral/thermal')}>Thermal radiation →</button><button className="chip" onClick={() => navigate('/engineering/machines?tab=control')}>Feedback control →</button></Related>
     </>
@@ -275,6 +283,7 @@ function Chain() {
         </ol>
         <p className="note" aria-label="Chain step" style={{ fontSize: 15, maxWidth: 620 }}>“{D.chain[step].q}” <SourceLinks ids={[D.chain[step].s]} /></p>
         <p className="note">The bottleneck is the radio link. New Horizons: “{B.q}” <SourceLinks ids={[B.s]} /> At 1.5 kbit/s, 6.25 GB is {formatSig(hours / 24, 3)} days of continuous transmission (derived).</p>
+        <EngS9 id="space-chain" title="From photon to archive" scene={chainScene((D.chain as { step: string }[]).map((x) => x.step), step)} control={{ kind: 'range', key: 'step', label: 'station on the path', min: 0, max: D.chain.length - 1, step: 1, value: step, show: String(step + 1) }} />
       </div>
       <Related><button className="chip" onClick={() => setQuery({ tab: 'link' })}>The radio link →</button><button className="chip" onClick={() => navigate('/engineering/information')}>Bits and encoding →</button></Related>
     </>

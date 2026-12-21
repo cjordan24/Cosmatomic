@@ -17,6 +17,8 @@ import { getMedium } from '@/core/physics/waves/media';
 import { amplitudeSpectrum } from '@/core/physics/signals/dsp';
 import { SABINE_COEFFICIENTS, SABINE_K, absorbingPower, addPulse, createFdtd, modeShape, roomModes, sabineTime, sampleAt, stepFdtd, type Mode, type RoomDims } from '@/core/physics/waves/roomAcoustics';
 import { audioSampleRate, playSamples } from '@/ui/audio';
+import { S9Panel } from '../s9/S9Panel';
+import { roomFdtd, roomMode, roomReverb } from '../s9/builders';
 
 type Tab = 'modes' | 'reverb' | 'fdtd';
 const TABS: [Tab, string][] = [['modes', 'Room modes'], ['reverb', 'Reverberation'], ['fdtd', 'Wave simulation']];
@@ -90,6 +92,7 @@ function ModesTab() {
             <p className="note" style={{ fontSize: 10.5 }}>Modes crowd together as the frequency rises.</p>
           </div>
         </div>
+        {sel && <S9Panel route="roomacoustics" tab="modes" title="Mode pattern on a slice" control={{ key: 'sel', label: 'Mode', def: '1,0,0', value: `${sel.p},${sel.q},${sel.r}`, options: modes.slice(0, 24).map((x) => [`${x.p},${x.q},${x.r}`, `(${x.p},${x.q},${x.r}) ${formatSig(x.f, 4)} Hz`] as [string, string]) }} build={() => roomMode(d, sel, z)} />}
       </div>
       <Panel id="ra-modes-list" className="right-panel" title="Modes">
         <table className="table-mini" aria-label="Room modes"><thead><tr><th>(p,q,r)</th><th>type</th><th>f (Hz)</th></tr></thead>
@@ -134,6 +137,7 @@ function ReverbTab() {
         <LinePlot ariaLabel="Sound level decay" width={720} height={240} xLabel="time after the source stops (s)" yLabel="level relative to start (dB)" yDomain={[-80, 2]} hLines={[{ y: -60, label: '−60 dB (10⁶ in intensity)' }]} series={[{ points: curve, color: '#7df9ff', label: 'steady decay, 60 dB in t' }]} vLines={[{ x: t, label: `t = ${formatSig(t, 3)} s` }]} />
         <table className="table-mini" aria-label="Absorbing power" style={{ maxWidth: 640 }}><thead><tr><th>surface</th><th>area or count</th><th>coefficient</th><th>absorbing power</th></tr></thead>
           <tbody>{surfaces.map((s) => <tr key={s.label}><td style={{ fontFamily: 'var(--font)' }}>{s.label}</td><td>{formatSig(s.area, 4)}</td><td>{s.coefficient}</td><td>{formatSig(s.area * s.coefficient, 3)}</td></tr>)}</tbody></table>
+        <S9Panel route="roomacoustics" tab="reverb" title="Absorbers and the decay" control={{ key: 'people', label: 'Audience', def: 0, value: people, min: 0, max: 500, step: 1 }} build={() => roomReverb(surfaces, V)} />
       </div>
       <Panel id="ra-reverb-readout" className="right-panel" title="Result">
         <dl className="kv" aria-label="Reverberation">
@@ -152,7 +156,7 @@ function ReverbTab() {
 
 // ------------------------------------------------------------------ FDTD
 function FdtdTab() {
-  const { d, T, c } = useRoom();
+  const { d, T, c, query } = useRoom();
   const ref = useRef<HTMLCanvasElement>(null);
   const [run, setRun] = useState(0);
   const [spec, setSpec] = useState<{ f: number[]; amp: number[] } | null>(null);
@@ -196,6 +200,7 @@ function FdtdTab() {
         <canvas ref={ref} width={SZ} height={Hc} aria-label="Pressure field (top view)" style={{ borderRadius: 8, border: '1px solid var(--line)' }} />
         {spec ? <LinePlot ariaLabel="Probe spectrum and analytic modes" width={720} height={220} xLabel="frequency (Hz)" yLabel="probe spectrum (dB)" series={[{ points: spec.f.map((f, i) => [f, spec.amp[i]] as [number, number]), color: '#7df9ff', width: 1.2 }]} vLines={modes2d.map((m) => ({ x: m.f, label: `${m.p},${m.q}`, color: KIND_COLOR[m.kind] }))} />
           : <p className="note" role="status">Simulating…</p>}
+        <S9Panel route="roomacoustics" tab="fdtd" title="The clap after a chosen number of steps" control={{ key: 's9n', label: 'Time steps', def: 300, value: num(query, 's9n', 300, 0, 1500), min: 0, max: 1500, step: 10 }} build={() => roomFdtd(d, c, num(query, 's9n', 300, 0, 1500))} />
       </div>
       <Panel id="ra-fdtd-readout" className="right-panel" title="Floor-plan modes">
         <table className="table-mini" aria-label="Floor-plan modes"><thead><tr><th>(p,q)</th><th>f (Hz)</th></tr></thead><tbody>{modes2d.map((m) => <tr key={`${m.p},${m.q}`}><td>({m.p},{m.q})</td><td>{formatSig(m.f, 4)}</td></tr>)}</tbody></table>

@@ -19,6 +19,7 @@ import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { formatSig } from '@/core/units/units';
 import { budgetImbalance, cementProcessCO2, dF2dC, heatFlux, mixIntensity, molarMass, shares } from '@/core/meteorology/human';
 import data from '@datasets/meteorology/human.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -85,6 +86,7 @@ function Carbon() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>The carbon budget <ProvenanceBadge cls="observed" title="Synthesis: fossil emissions from energy statistics, land use from bookkeeping models, growth from stations, sinks from models and ocean data (GCB 2025)" /><DepthSwitch /></h1>
           <p className="note">“{B.conc}” <SourceLinks ids={[B.s]} /></p></div>
+        <MetS9 id="human-carbon" route="human" />
         <div className="section-title">Sources, GtC per year</div>
         <Bars ariaLabel="Carbon sources" unit="GtC/yr" rows={src} />
         <div className="section-title">Sinks, GtC per year</div>
@@ -125,6 +127,7 @@ function Sectors() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>What emits, and how <ProvenanceBadge cls="observed" title="Emission inventory: activity data × emission factors (EDGAR), GWP-100 AR5" /><DepthSwitch /></h1>
           <p className="note">“{S.total}” “{S.gases}” <SourceLinks ids={[S.s]} /></p></div>
+        <MetS9 id="human-sectors" route="human" />
         <Bars ariaLabel="Emissions by sector" unit="Mt" rows={S.rows.map((r: any) => ({ label: r.name.replace(/ \(.*\)/, ''), v: r.mt, color: r.id === sel.id ? GOLD : ON }))} />
         <div className="section-title">Methane: the annual rise (NOAA, ppb per year)</div>
         <LinePlot ariaLabel="Methane annual increase" width={600} height={200} xLabel="year" yLabel="ppb / yr" xDomain={[1982, 2027]} yDomain={[-6, 20]} series={[]} markers={M.increase.map((r: any) => ({ x: r[0], y: r[1], color: WARM }))} errorBars={M.increase.filter((r: any) => r[2] !== null).map((r: any) => ({ x: r[0], y: r[1], lo: r[2], hi: r[2], color: WARM, title: `${r[0]}: ${r[1]} ± ${r[2]} ppb` }))} hLines={[{ y: 0, label: '0', color: '#888' }]} />
@@ -170,6 +173,7 @@ function Electricity() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Electricity and materials, cradle to grave <ProvenanceBadge cls="derived" title="Medians of harmonised published life-cycle assessments (NREL 2021); not measurements" /><DepthSwitch /></h1>
           <p className="note">“{L.cradle}” “{L.coal20}” <SourceLinks ids={[L.s]} /></p></div>
+        <MetS9 id="human-electricity" route="human" />
         <Bars ariaLabel="Life-cycle emissions by technology" unit="g/kWh" rows={L.rows.filter((r: any) => r.gen).map((r: any) => ({ label: r.name, v: r.total, color: r.total > 300 ? WARM : COOL }))} />
         <p className="note">{L.units} — medians. {L.ranges} <SourceLinks ids={[L.s]} /></p>
         <table className="table-mini" aria-label="Life-cycle phases" style={{ fontSize: 12 }}>
@@ -220,6 +224,7 @@ function Heat() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Heat, water and land <ProvenanceBadge cls="observed" title="EPA review of studies; USGS water-use compilation (2015); editorial energy balance" /><DepthSwitch /></h1>
           <p className="note">“{H.q}” <SourceLinks ids={[H.s]} /></p></div>
+        <MetS9 id="human-heat" route="human" />
         <Bars ariaLabel="Heat compared" unit="W/m²" rows={[{ label: 'Waste heat, global mean', v: Number(formatSig(gl, 2)), color: GOLD }, { label: 'Waste heat, over land', v: Number(formatSig(land, 2)), color: GOLD }, { label: 'Greenhouse forcing (as quoted)', v: H.ghgForcing, color: WARM }]} />
         <div className="section-title">Cities: the heat island (EPA)</div>
         <dl className="kv" aria-label="Heat island"><KV k="By day" v={`${U.day[0]}–${U.day[1]} °F (${formatSig(dF2dC(U.day[0]), 2)}–${formatSig(dF2dC(U.day[1]), 2)} °C, our conversion)`} /><KV k="At night" v={`${U.night[0]}–${U.night[1]} °F (${formatSig(dF2dC(U.night[0]), 2)}–${formatSig(dF2dC(U.night[1]), 2)} °C)`} /></dl>
@@ -258,6 +263,7 @@ function Ozone() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Repairs and interventions <ProvenanceBadge cls="simulated" title="Ozone return dates and SAI effects are model projections (WMO 2026); carbon removal from registries (GCB 2025)" /><DepthSwitch /></h1>
           <p className="note">“{O.recovering}” “{O.dates}” <SourceLinks ids={[O.s]} /></p></div>
+        <MetS9 id="human-ozone" route="human" />
         <div className="section-title">Carbon removal today</div>
         <dl className="kv" aria-label="Removal values">
           <KV k="All CO₂ removal to rock, 2024" v={`${R.cdrMtC} MtC/yr`} />

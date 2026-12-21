@@ -18,6 +18,9 @@ import { formatSig } from '@/core/units/units';
 import { useVoyager } from '@/shared/store';
 import { accuracy, attention, initNet, loss, makeData, parameterCount, predict, trainStep, type Net } from '@/core/computing/neural';
 import data from '@datasets/engineering/ai.json';
+import { EngS9 } from '../s9/EngS9';
+import { AiHistoryS9, AiModelsS9 } from '../s9/mounts';
+import { agentsScene, attentionScene, energyScene, learningScene } from '../s9/scenes';
 
 interface Ev { year: number; kind: 'documented' | 'prediction' | 'conjecture'; title: string; source: string; quote: string; en?: string; note?: string }
 interface Fam { family: string; source: string; weights: string; disclosed: string[]; undisclosed: string[]; note?: string }
@@ -56,6 +59,7 @@ function History() {
             </li>
           ))}
         </ol>
+        <AiHistoryS9 events={D.timeline} />
       </div>
       <Panel id="hist-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => setQuery({ tab: 'learning' })}>Train a network →</button>
@@ -111,6 +115,7 @@ function Learning() {
           <div style={{ width: 320, flex: '0 0 320px' }}><LinePlot ariaLabel="Loss against training steps" width={320} height={220} xLabel="training step" yLabel="loss" series={[{ points: state.hist.length ? state.hist : [[0, loss(state.net, ds)]], color: ON, label: 'loss' }]} /></div>
         </div>
         <p className="note">Background: the network's output over the plane (orange near 1, cyan near 0). Widrow & Hoff (1960) adjusted their Adaline the same way: {L.widrow.eq} ({L.widrow.where}); “{L.widrow.stable}” — past that limit the descent is unstable, so too large a learning rate makes the loss oscillate or grow. <SourceLinks ids={[L.widrow.source]} /></p>
+        <EngS9 id="ai-learning" camera={[0, 4, 9]} title="The network and what it has learned" scene={learningScene(state.net.W, sizes, (x, y) => predict(state.net, [x, y]), state.epoch, loss(state.net, ds), accuracy(state.net, ds))} control={[{ kind: 'button', label: 'Train 100 epochs (3D view)', disabled: running, onClick: () => setState((s) => { let n = s.net; for (let k = 0; k < 100; k++) n = trainStep(n, ds, eta); const e = s.epoch + 100; return { net: n, epoch: e, hist: [...s.hist, [e, loss(n, ds)] as [number, number]].slice(-300) }; }) }, { kind: 'options', key: 'd', label: 'data set', value: kind, nullFor: 'xor', options: [['xor', 'xor'], ['circle', 'circle'], ['spiral', 'spiral']] }]} />
       </div>
       <Panel id="learn-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => setQuery({ tab: 'attention' })}>Attention →</button>
@@ -147,6 +152,7 @@ function Attention() {
         <h3 style={{ margin: '14px 0 4px' }}>Scaling</h3>
         <LinePlot ariaLabel="Loss against parameters" width={520} height={220} xLog xLabel="non-embedding parameters N" yLabel="test loss (nats)" series={[{ points: Ns.map((N) => [N, (sc.Nc / N) ** sc.alpha] as [number, number]), color: ON, label: sc.eq }]} />
         <p className="note">Kaplan et al. (2020), {sc.where}: {sc.eq} with α_N ∼ {sc.alpha} and N_c ∼ {formatSig(sc.Nc, 2)} — {sc.unit}. Ten times the parameters lowers the loss by a factor 10^0.076 ≈ {formatSig(10 ** sc.alpha, 3)}. {sc.caution} <SourceLinks ids={[sc.source]} /></p>
+        <EngS9 id="ai-attention" title="Every word attending to every word" scene={attentionScene(X, WORDS, qi, sharp)} control={[{ kind: 'options', key: 'q', label: 'query word', value: String(qi), options: WORDS.map((w, i) => [String(i), `${i + 1}. ${w}`]) }, { kind: 'range', key: 's', label: 'query scale', min: 0, max: 8, step: 0.1, value: sharp }]} />
       </div>
       <Panel id="att-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/engineering/information')}>Text as bytes →</button>
@@ -177,6 +183,7 @@ function Models() {
             </section>
           ))}
         </div>
+        <AiModelsS9 models={D.models} />
       </div>
       <Panel id="mod-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => setQuery({ tab: 'energy' })}>Energy per prompt →</button>
@@ -216,6 +223,7 @@ function Agents() {
         <p className="note">“{C.tools}” “{C.safety}” <SourceLinks ids={[C.source]} /></p>
         <h3 style={{ margin: '12px 0 4px' }}>Connecting tools: the Model Context Protocol</h3>
         <p className="note">“{M.what}” Its roles — “{M.roles}”. Servers offer “{M.tools}”. “{M.consent}”; “{M.human}” <SourceLinks ids={[M.source]} /></p>
+        <EngS9 id="ai-agents" title="The agent loop" scene={agentsScene(AGENT_STEPS, s)} control={{ kind: 'range', key: 's', label: 'step in the loop', min: 0, max: AGENT_STEPS.length - 1, step: 1, value: s, show: String(s + 1) }} />
       </div>
       <Panel id="ag-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/engineering/network')}>Networks →</button>
@@ -254,6 +262,7 @@ function Energy() {
         <p className="note">“{E.google.quote}” — “{E.google.tv}” <SourceLinks ids={[E.google.source]} /> “{E.jegham.quote}” <SourceLinks ids={[E.jegham.source]} /></p>
         <LinePlot ariaLabel="Energy per 1,000 inferences by task" width={600} height={240} yLog xLabel="task (in Table 2 order)" yLabel="kWh per 1,000 inferences" series={[{ points: E.luccioni.rows.map((r, i) => [i + 1, r.kwh] as [number, number]), color: ON, label: 'mean' }]} markers={E.luccioni.rows.map((r, i) => ({ x: i + 1, y: r.kwh, color: ON }))} />
         <p className="note">Luccioni et al. (2024), {E.luccioni.kind}, {E.luccioni.scope}: {E.luccioni.rows.map((r, i) => `${i + 1} ${r.task} ${r.kwh}`).join(' · ')}. {E.luccioni.note} <SourceLinks ids={[E.luccioni.source]} /></p>
+        <EngS9 id="ai-energy" title="Energy as the count grows" scene={energyScene(per, lq, ci)} control={{ kind: 'range', key: 'n', label: 'prompts (log₁₀)', min: 0, max: 10, step: 0.1, value: lq }} />
       </div>
       <Panel id="en-detail" className="right-panel" title="Training">
         <p className="note">Training a large model is a different scale: Meta describes “{E.llama.quote}” while training Llama 3. <SourceLinks ids={[E.llama.source]} /> Total training energy was not found in the public documents of the current Claude, Gemini or GPT models.</p>

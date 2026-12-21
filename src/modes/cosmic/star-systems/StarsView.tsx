@@ -21,6 +21,8 @@ import {
   icrsToGalactic, isBibcode, loadCns5, loadTenParsec, parseSpectralType, spaceVelocity, tangentialVelocity, totalPm,
   type CnsStar, type NearbyObject, type ObjectType, type Vec3,
 } from './stars';
+import { hasWebGL, webglDisabledByQuery } from '@/rendering/webgl';
+import { StarsFallback } from '@/modes/cosmic/s9/Fallbacks';
 
 const TYPES: ObjectType[] = ['star', 'low-mass star', 'white dwarf', 'brown dwarf'];
 const TYPE_LABEL: Record<ObjectType, string> = { star: 'Stars (K and earlier)', 'low-mass star': 'Low-mass stars (M, early L)', 'white dwarf': 'White dwarfs', 'brown dwarf': 'Brown dwarfs', exoplanet: 'Exoplanets', unknown: 'Unclassified' };
@@ -184,6 +186,7 @@ function WhiteDwarfMass({ seq }: { seq: number }) {
 
 export default function StarsView() {
   const { query } = useRoute();
+  const gl3d = !webglDisabledByQuery(query) && hasWebGL(); // Phase 32 S9: flat fallback without WebGL / gl=off
   const frame: StarFrame = query.get('frame') === 'icrs' ? 'icrs' : 'galactic';
   const showBg = query.get('bg') === '1';
   const selSeq = Number(query.get('sel')) || null;
@@ -239,11 +242,11 @@ export default function StarsView() {
 
   return (
     <>
-      <Viewport camera={{ fov: 45, near: 0.01, far: 1000, position: [0, -22, 14] }} raycaster={{ params: { Points: { threshold: 0.25 } } as never }}>
+      {gl3d ? <Viewport camera={{ fov: 45, near: 0.01, far: 1000, position: [0, -22, 14] }} raycaster={{ params: { Points: { threshold: 0.25 } } as never }}>
         <color attach="background" args={['#020309']} />
         <StarScene points={points} background={background} selected={selPos} showDrop={drop} ringRadii={showBg ? [5, 10, 15, 20] : [2.5, 5, 7.5, 10]}
           labels={labelLayer} labelAnchors={anchors} onPick={(k) => setQuery({ sel: Number(k) })} />
-      </Viewport>
+      </Viewport> : <StarsFallback points={points} rings={showBg ? [5, 10, 15, 20] : [2.5, 5, 7.5, 10]} selected={selPos} onPick={(k) => setQuery({ sel: Number(k) })} />}
       <LabelOverlay layer={labelLayer} labels={labelItems} />
 
       <div className="cosmic-tools stars-tools" role="toolbar" aria-label="Star map options">
@@ -266,7 +269,7 @@ export default function StarsView() {
         <div className="chip-row" style={{ flexWrap: 'wrap', marginBottom: 6 }}>
           {TYPES.map((t) => <button key={t} className={`chip ${types.has(t) ? 'active' : ''}`} aria-pressed={types.has(t)} onClick={() => setTypes((s) => { const n = new Set(s); if (n.has(t)) n.delete(t); else n.add(t); return n; })}>{TYPE_LABEL[t]} · {ten.filter((o) => o.type === t).length}</button>)}
         </div>
-        <p className="note" style={{ fontSize: 10.5, margin: '0 0 6px' }}>{ten.filter((o) => o.type === 'exoplanet').length} exoplanets are listed with their host systems.</p>
+        <p className="note" style={{ fontSize: 10.5, margin: '0 0 6px' }}>{ten.filter((o) => o.type === 'exoplanet').length} exoplanets are listed with their host systems. <a href="#/sim/game-of-life?p=cosmic-stars" data-testid="cosmic-s9-stars-life">Game of Life experiment</a></p>
         <div className="mol-list" role="listbox" aria-label="Nearby systems">
           {shown.map((s) => (
             <button key={s.sys} role="option" aria-selected={sel?.sys === s.sys} className={sel?.sys === s.sys ? 'active' : ''} onClick={() => setQuery({ sel: s.primary.seq })}>

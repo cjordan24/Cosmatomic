@@ -24,6 +24,7 @@ import { pressureAt } from '@/core/meteorology/planets';
 import { PRESETS, presetById } from './presets';
 import { RegionLab } from './RegionLab';
 import { ASSUMPTIONS, SAVED_KEY, loadSaved, type Saved } from './shared';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const EARTH_MASS = presetById('earth').planet.massKg;
@@ -104,6 +105,7 @@ function PlanetTab() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>{changed.length ? `A modified ${p.name}` : p.name} <ProvenanceBadge cls={changed.length ? 'hypothetical' : 'derived'} title={changed.length ? 'User-modified world: derived from your inputs' : 'Derived from NSSDCA/JPL values'} /><DepthSwitch /></h1>
           <p className="note">{changed.length ? `Changed: ${changed.join(', ')}. Every number below is recomputed from your inputs.` : 'Unmodified preset — derived values are checked against the fact sheets in the tests.'}</p></div>
+        <MetS9 id="sandbox-planet" route="sandbox" />
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, maxWidth: 680 }}>
           <dl className="kv" aria-label="Gravity">
             <KV k="Surface gravity" v={`${formatSig(d.g, 3)} m/s²${d.overridden ? ' (override)' : ''}${delta(d.g, d0.g)}`} title="GM/R² unless overridden" />
@@ -187,6 +189,7 @@ function SavedTab() {
       </Panel>
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Compare experiments <ProvenanceBadge cls="hypothetical" title="Your saved worlds, recomputed" /><DepthSwitch /></h1></div>
+        <MetS9 id="sandbox-saved" route="sandbox" />
         {rows.length >= 2 ? (
           <>
             <div className="chip-row" style={{ gap: 6 }}>
@@ -221,6 +224,7 @@ function GuideTab() {
       <Panel id="sb-g" className="left-panel" title="Guided experiments"><p className="note">Each opens the sandbox with one change from Earth. Save it, change something else, and compare.</p></Panel>
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Experiments to try <ProvenanceBadge cls="illustrative" title="Suggested set-ups of the sandbox models" /><DepthSwitch /></h1></div>
+        <MetS9 id="sandbox-guide" route="sandbox" />
         <ol aria-label="Guided experiments" style={{ paddingLeft: 18, maxWidth: 640 }}>
           {GUIDE.map((g) => <li key={g.title} style={{ marginBottom: 8 }}><button className="chip" onClick={() => navigate(`/meteorology/sandbox?${g.q}`)}>{g.title} →</button><p className="note">{g.look}</p></li>)}
         </ol>

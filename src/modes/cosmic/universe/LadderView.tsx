@@ -17,6 +17,7 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { SourceLinks } from '@/ui/SourcesView';
 import { ALL_H0, LADDER, PLANCK_H0, adoptedTrgb, anchor, anchorPc, h0Sigma, type H0Measurement } from './ladder';
 import { logGrid, planckParam } from './universe';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 type Tab = 'overview' | 'parallax' | 'cepheids' | 'trgb' | 'sne' | 'h0';
 const TABS: [Tab, string][] = [['overview', 'Overview'], ['parallax', 'Parallax'], ['cepheids', 'Cepheids'], ['trgb', 'TRGB'], ['sne', 'Supernovae'], ['h0', 'H₀']];
@@ -409,7 +410,7 @@ export default function LadderView() {
     <>
       <nav className="view-switch" aria-label="Distance ladder sections">
         {TABS.map(([t, label]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'overview' ? null : t })}>{label}</button>)}
-      </nav>
+      <CosmicS9 route="ladder" /></nav>
       {tab === 'parallax' ? <ParallaxTab /> : tab === 'cepheids' ? <CepheidsTab /> : tab === 'trgb' ? <TrgbTab /> : tab === 'sne' ? <SupernovaeTab /> : tab === 'h0' ? <H0Tab /> : <Overview />}
     </>
   );

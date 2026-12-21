@@ -14,6 +14,7 @@ import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { efScale, heatIndexF, isBlizzard, ktToMph, saffirSimpson, windChillF } from '@/core/meteorology/storms';
 import data from '@datasets/meteorology/storms.json';
 import { lazy, Suspense } from 'react';
+import MetS9 from '../s9/MetS9';
 
 /** Phase 32, Stage 8: the 3D thunderstorm cross-section (lazy; shown with ?do=cross or ?do=region). */
 const StormCrossLab = lazy(() => import('./StormCrossLab'));
@@ -164,6 +165,7 @@ export default function StormsView() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>{st.name} <ProvenanceBadge cls="observed" title="Definitions and observed cases from NOAA, NASA and Penn State; drawings are schematic" /><DepthSwitch /></h1>
           <p className="note"><Q x={st.intro} /></p></div>
+        <MetS9 id="storms" route="storms" />
         <Structure id={st.id} stage={stage} />
         {st.stages.length ? (
           <>

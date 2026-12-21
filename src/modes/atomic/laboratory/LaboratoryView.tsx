@@ -14,6 +14,8 @@ import { useLab, type Tool, type OptInfo } from './store';
 import { VGFF_VERSION } from './forcefield';
 import type { Structure as S } from './builder';
 import { LabHandOff } from '../HandOff'; // Phase 32: element context from the atom viewer
+import { S9LifeLink, S9Wrap } from '../s9/S9Panel'; // Phase 32 Stage 9: 2D fallback + Life link
+import { LabFlat } from '../s9/S9Fallbacks';
 
 let optWorker: Worker | null = null;
 let optRun = 0;
@@ -110,12 +112,15 @@ export default function LaboratoryView() {
 
   return (
     <>
-      <Viewport camera={{ position: [0, 2, 12], fov: 45 }}>
-        <LabScene />
-      </Viewport>
+      <S9Wrap route="lab" fallback={<LabFlat />}>
+        <Viewport camera={{ position: [0, 2, 12], fov: 45 }}>
+          <LabScene />
+        </Viewport>
+      </S9Wrap>
 
       <Panel id="lab-tools" className="left-panel" title="Laboratory · builder">
         <LabHandOff />
+        <p className="note" style={{ margin: '0 0 6px' }}><S9LifeLink route="lab" /></p>
         <div className="section-title" style={{ marginTop: 0 }}>Tool</div>
         <div className="chip-row" role="toolbar" aria-label="Builder tools">
           {TOOLS.map((t) => <button key={t.id} className={`chip ${tool === t.id ? 'active' : ''}`} title={t.hint} onClick={() => lab.set({ tool: t.id, pendingAtom: null, selectedBond: null, notice: null })}>{t.label}</button>)}
@@ -197,7 +202,7 @@ export default function LaboratoryView() {
             : <span className="badge" style={{ color: '#5cf2a6' }}>passes both validators</span>)}
           {lab.opt ? <span className="badge" style={{ color: '#b18cff' }} title="Simulated: output of an identified physical model"><span className="dot" />simulated · {lab.opt.version} optimised</span> : <span className="badge" style={{ color: '#f5c76b' }}>unoptimised geometry</span>}
         </div>
-        <dl className="kv">
+        <dl className="kv" data-testid="atomic-s9-lab-readout">
           <KV k="Atoms / bonds" v={`${s.atoms.length} / ${s.bonds.length}`} />
           <KV k="Molecular mass" v={s.atoms.length ? molecularMass(s.atoms) : null} unit="u" sig={6} />
           <KV k="Net charge" v={s.atoms.reduce((t, a) => t + a.charge, 0)} />

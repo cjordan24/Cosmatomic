@@ -18,6 +18,7 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { SourceLinks } from '@/ui/SourcesView';
 import { compactById } from '@/modes/cosmic/compact/compact';
 import { loadTenParsec } from '@/modes/cosmic/star-systems/stars';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 type Tab = 'plane' | 'curve' | 'astrometry';
 const TABS: [Tab, string][] = [['plane', 'Lens plane'], ['curve', 'Microlensing light curve'], ['astrometry', 'Stein 2051 B deflection']];
@@ -158,7 +159,7 @@ export default function LensingView() {
     <>
       <nav className="view-switch" aria-label="Lensing sections">
         {TABS.map(([t, label]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'plane' ? null : t })}>{label}</button>)}
-      </nav>
+      <CosmicS9 route="lensing" /></nav>
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>{TABS.find(([t]) => t === tab)![1]} <ProvenanceBadge cls={tab === 'astrometry' ? 'observed' : 'simulated'} /></h1>
           {tab === 'plane' && <p className="note">A mass bends light passing near it by 4GM/(c²b). Seen from behind a point mass, a background source appears as two images, one outside and one inside the Einstein ring, stretched into arcs. When source, lens and observer line up exactly, the image is a ring of radius θ_E. Drag the source.</p>}

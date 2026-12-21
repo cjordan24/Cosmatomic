@@ -21,6 +21,8 @@ import {
   filmMinimaDispersive, filmReflectance, fringeSpacing, gratingIntensity, linesToResolve, orderAngle, pathDifference, resolves, resolvingPower,
   slitFirstZero, slitIntensity, twoSourceIntensity,
 } from '@/core/physics/optics/wave';
+import { S9Panel } from '../s9/S9Panel';
+import { waveFilm, waveGrating, waveSlit, waveTwo } from '../s9/builders';
 
 type Tab = 'two' | 'slit' | 'grating' | 'film';
 const TABS: [Tab, string][] = [['two', 'Two sources'], ['slit', 'Single slit'], ['grating', 'Grating'], ['film', 'Thin film']];
@@ -69,6 +71,7 @@ function TwoTab() {
         </div>
         <Strip values={I} color={col} label="Fringes on the screen" />
         <LinePlot ariaLabel="Intensity on the screen" width={600} height={200} xLabel="position on the screen (mm)" yLabel="J / A²" series={[{ points: xs.map((x, i) => [x * 1e3, I[i]] as [number, number]), color: col }]} yDomain={[0, 4.2]} />
+        <S9Panel route="waveoptics" tab="two" title="Fringes on a patch of the screen" control={{ key: 'd', label: 'Source separation', unit: 'mm', def: 0.5, value: d, min: 0.05, max: 5, step: 0.01 }} build={() => waveTwo(wl, d, a)} />
       </div>
       <Panel id="wo-two-readout" className="right-panel" title="Fringes">
         <dl className="kv" aria-label="Fringe result">
@@ -103,6 +106,7 @@ function SlitTab() {
         </div>
         <Strip values={I.map((v) => Math.sqrt(v))} color={col} label="Diffraction pattern (brightness ∝ √J, to show the weak bands)" />
         <LinePlot ariaLabel="Slit intensity" width={600} height={200} xLabel="sin φ" yLabel="J / J′" series={[{ points: ss.map((s, i) => [s, I[i]] as [number, number]), color: col }]} yDomain={[0, 1.05]} />
+        <S9Panel route="waveoptics" tab="slit" title="Slit pattern for every colour" control={{ key: 'w', label: 'Slit width', unit: 'µm', def: 5, value: w, min: 0.5, max: 200, log: true }} build={() => waveSlit(wl, w)} />
         <p className="note" style={{ fontSize: 10.5 }}>The strip shows √J so that the side bands (under 5 % of the centre) are visible.</p>
       </div>
       <Panel id="wo-slit-readout" className="right-panel" title="Pattern">
@@ -168,6 +172,7 @@ function GratingTab() {
         <LinePlot ariaLabel="Grating overview" width={600} height={150} xLabel="sin φ" yLabel="J (m ≤ 40 shown)" series={[{ points: overview, color: wavelengthToColor(mean) }]} />
         {sc !== null ? <LinePlot ariaLabel="Order profile" width={600} height={200} xLabel={`sin φ near order ${h}`} yLabel="J (sum of lines)" series={[...lines.map((lw) => ({ points: curve(lw), color: wavelengthToColor(lw), dashed: true })), { points: sum, color: '#ffffff', label: 'sum' }]} />
           : <p className="note unknown">Order {h} does not exist for this spacing (hλ/d &gt; 1).</p>}
+        <S9Panel route="waveoptics" tab="grating" title="Orders fanned out by colour" control={{ key: 'p', label: 'Line spacing', unit: 'µm', def: 2, value: p, min: 0.8, max: 50, log: true }} build={() => waveGrating(N, p, w, h, mean)} />
       </div>
       <Panel id="wo-grating-readout" className="right-panel" title="Resolution">
         <dl className="kv" aria-label="Grating result">
@@ -212,6 +217,7 @@ function FilmTab() {
         <LinePlot ariaLabel="Film reflection spectrum" width={600} height={200} xLabel="wavelength (nm)" yLabel="reflected / maximum" series={[{ points: pts, color: '#f5c76b' }]} yDomain={[0, 1.05]} vLines={minima.map((x) => ({ x: x.lambda * 1e9, label: `k = ${x.k}`, color: '#7df9ff' }))} />
         <div className="section-title">Reflected light against thickness, 0–1500 nm</div>
         {strips.map((s) => <Strip key={s.nm} values={s.v} color={wavelengthToColor(s.nm)} label={`Reflection at ${s.nm} nm against thickness`} />)}
+        <S9Panel route="waveoptics" tab="film" title="Reflection over colour and thickness" control={{ key: 't', label: 'Film thickness', unit: 'nm', def: 500, value: t, min: 10, max: 3000, step: 5 }} build={() => waveFilm(t, phi, nAt)} />
         <p className="note" style={{ fontSize: 10.5 }}>Two beams of equal amplitude: the bright and dark wavelengths are placed correctly, not the absolute reflectance (Fresnel amplitudes come in Gate 10.3). Strip colours are a display aid.</p>
       </div>
       <Panel id="wo-film-readout" className="right-panel" title="Minima">

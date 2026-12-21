@@ -20,6 +20,9 @@ import space from '@datasets/engineering/space.json';
 import dc from '@datasets/engineering/datacentres.json';
 import ai from '@datasets/engineering/ai.json';
 import machines from '@datasets/engineering/machines.json';
+import { EngS9 } from '../s9/EngS9';
+import { SystemsMapS9 } from '../s9/mounts';
+import { flowScene } from '../s9/scenes';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const S = space as any, DC = dc as any, AI = ai as any, M = machines as any;
@@ -109,6 +112,7 @@ function Spacecraft() {
         </dl>
         <p className="note">How it is chained: supply from {src === 'solar' ? <>an array giving Hubble's output per square metre ({formatSig(ARRAY_W_PER_M2_1AU, 3)} W/m², from “about 5,500 watts” on 2 × 2.44 × 7.54 m) scaled by 1/d² <SourceLinks ids={['nasa-hubble-about', 'nasa-gsfc-tsi']} /></> : <>RTGs of 158 We each at launch, fading along one exponential through Voyager's 474 W (1977) and 225 W (2023) — faster than plutonium decay alone ({formatSig(rtgW(nR, years), 3)} W) <SourceLinks ids={['nasa-voyager-1', 'nasa-voyager-spacecraft']} /></>}; received power by Yuen's equations with his loss L = {YUEN.L} and noise temperature {YUEN.T} K; {dest[0] === 'saturn' ? <>Saturn's distance is its semi-major axis <SourceLinks ids={['jpl-approx-planets']} />; </> : null}bits per second from his statement that Voyager's coding “requires a received signal-power-to-noise-spectral-density ratio of 2.05 × 10⁵ Hz for a data rate of 115.2 kilobits per second” <SourceLinks ids={['yuen-1982']} />.</p>
         <p className="note">Check against reality: Voyager 1 at 164.7 AU with three RTGs after 47 years, 20 W and a 70 m dish → {formatSig(link({ ptW: 20, dTx: 3.7, dRx: 70, distM: 164.7 * AU }).bps, 3)} bit/s by this chain; NASA: “{S.link.voyager.quote.split('. ')[0]}.” — 160 bit/s. <SourceLinks ids={['nasa-voyager-spacecraft']} /> (The transmitter power used is Basics of Space Flight's “no more than 20 W”.)</p>
+        <EngS9 id="systems-spacecraft" title="Watts from supply to the ground" scene={flowScene([{ label: 'supply', value: power }, { label: 'radio', value: pt }, { label: 'received', value: L.pr }], 'W', 'Power through the spacecraft link')} control={{ kind: 'options', key: 'to', label: 'destination', value: dest[0], nullFor: DEST[0][0], options: DEST.map(([k, l]) => [k, l]) }} />
       </div>
       <Panel id="s-detail" className="right-panel" title="The parts">
         <button className="chip" onClick={() => navigate('/engineering/space?tab=power')}>Power sources →</button>
@@ -151,6 +155,7 @@ function DataCentre() {
         <Flow aria="Energy from plant to computers" unit="kWh per day" stages={[{ label: 'power plants', value: c.generation }, { label: 'facility', value: c.facility, loss: 'grid losses' }, { label: 'computers', value: c.it, loss: 'cooling etc.' }]} />
         <p className="note">Per prompt — Google: “{E.google.quote}” ({E.google.scope}) <SourceLinks ids={[E.google.source]} />; Jegham et al.: “{E.jegham.quote}” <SourceLinks ids={[E.jegham.source]} /> Each source defines its own scope; both are treated here as whole-facility energy. Jegham's 0.42 vs 0.37 Wh implies an overhead of {formatSig(0.42 / 0.37, 3)}, close to LBNL's AI-facility PUE of {DC.pue.ai.y2024} (derived).</p>
         <p className="note">LBNL: {DC.pue.definition} “{DC.pue.ai.quote}” <SourceLinks ids={['lbnl-2025-datacentre']} /> EIA: “{M.grid.losses.quote}” <SourceLinks ids={[M.grid.losses.source]} /></p>
+        <EngS9 id="systems-datacentre" title="Energy from plant to computers" scene={flowScene([{ label: 'power plants', value: c.generation }, { label: 'facility', value: c.facility }, { label: 'computers', value: c.it }], 'kWh/day', 'Data centre chain')} control={{ kind: 'range', key: 'pue', label: 'facility PUE', min: 1, max: 2.5, step: 0.005, value: pue }} />
       </div>
       <Panel id="d-detail" className="right-panel" title="The parts">
         <button className="chip" onClick={() => navigate('/engineering/ai?tab=energy')}>AI energy →</button>
@@ -188,6 +193,7 @@ function Ev() {
         <Flow aria="Energy from battery to wheels" unit="kWh" stages={[{ label: 'battery', value: e.battery }, { label: 'wheels', value: e.wheels, loss: 'motor, electronics…' }]} />
         <p className="note">DOE: “{B.quote}” <SourceLinks ids={[B.source]} /> “{V.doe.wheels}” “{V.doe.quote}” <SourceLinks ids={[V.doe.source]} /> AFDC: “{V.regen.quote}” <SourceLinks ids={[V.regen.source]} /></p>
         <p className="note">With 2008 cells the same {litres} L would hold {formatSig((litres * B.y2008) / 1000, 3)} kWh instead of {formatSig((litres * B.y2020) / 1000, 3)} kWh — {formatSig(B.y2020 / B.y2008, 3)} times less.</p>
+        <EngS9 id="systems-ev" title="Energy from cells to wheels" scene={flowScene([{ label: 'battery', value: e.battery }, { label: 'wheels', value: e.wheels }, { label: 'losses', value: e.losses }], 'kWh', 'Electric car chain')} control={{ kind: 'range', key: 'L', label: 'cell volume (L)', min: 20, max: 400, step: 5, value: litres }} />
       </div>
       <Panel id="e-detail" className="right-panel" title="The parts">
         <button className="chip" onClick={() => navigate('/engineering/machines?tab=storage')}>Batteries & EVs →</button>
@@ -219,6 +225,7 @@ function SystemsMap() {
         <thead><tr><th>System</th><th>Parts</th>{FLOWS.map((f) => <th key={f}>{f}</th>)}</tr></thead>
         <tbody>{MAP.map((m) => <tr key={m.name}><td>{m.name}</td><td>{m.parts.map(([l, to]) => <button key={to} className="chip" style={{ marginRight: 4 }} onClick={() => navigate(to)}>{l}</button>)}</td>{FLOWS.map((f) => <td key={f} style={{ textAlign: 'center', color: ON }}>{m.flows.includes(f) ? '●' : ''}</td>)}</tr>)}</tbody>
       </table>
+      <SystemsMapS9 systems={MAP} flows={FLOWS} />
     </div>
   );
 }

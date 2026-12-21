@@ -18,6 +18,7 @@ import { formatSig } from '@/core/units/units';
 import { acidityIncrease, ensoEpisodes, flatten, ols } from '@/core/meteorology/ocean';
 import { koppen } from '@/core/meteorology/koppen';
 import data from '@datasets/meteorology/oceans.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -41,6 +42,7 @@ function Circulation() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Ocean circulation <ProvenanceBadge cls="illustrative" title="Schematic route after NOAA's conveyor-belt description" /><DepthSwitch /></h1>
           <p className="note">“{C.thc.q[0]}” <SourceLinks ids={[C.thc.s]} /></p></div>
+        <MetS9 id="oceans-circulation" route="oceans" />
         <svg viewBox="0 0 600 280" role="img" aria-label="Conveyor belt schematic" style={{ width: '100%', maxWidth: 600 }}>
           <rect x={0} y={0} width={600} height={280} fill="#0b1a33" rx={6} />
           <path d="M 470 60 C 520 120 470 160 430 170 C 380 220 330 240 300 235 C 230 230 180 220 150 200 C 120 160 200 110 260 110 C 300 110 330 108 360 110 C 420 112 450 80 470 60" fill="none" stroke={ON} strokeWidth={3} strokeDasharray="8 6" opacity={0.7} />
@@ -80,6 +82,7 @@ function Enso() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>El Niño and La Niña <ProvenanceBadge cls="observed" title="NOAA CPC indices from reconstructed sea-surface temperatures (ERSSTv6), as retrieved 2026-11-28; recent values provisional" /><DepthSwitch /></h1>
           <p className="note">“{E.elnino}” “{E.lanina}” <SourceLinks ids={[E.cgS]} /></p></div>
+        <MetS9 id="oceans-enso" route="oceans" />
         <LinePlot ariaLabel="ENSO index" width={640} height={260} xLabel="year" yLabel="°C" series={[{ points: pts, color: ON, label: which.toUpperCase() }]} hLines={[{ y: 0.5, label: '+0.5', color: '#ff7a90' }, { y: -0.5, label: '−0.5', color: '#82b1ff' }]} />
         <p className="note">“{which === 'oni' ? E.oniDef : E.pns}” <SourceLinks ids={defIds} /> {which === 'oni' ? <>“{E.rule}”</> : null}</p>
         <AtDepth level="understand"><p className="note">Why the change — NWS (2026): the relative index “{E.pnsWhy}” <SourceLinks ids={[E.pnsS]} /> “{E.timing}” <SourceLinks ids={[E.faqS]} /></p></AtDepth>
@@ -106,6 +109,7 @@ function Change() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>A warming, souring ocean <ProvenanceBadge cls="observed" title="Shipboard measurements at Station ALOHA; trend line our fit" /><DepthSwitch /></h1>
           <p className="note">NASA: “{H.q}” Latest: {H.zj} ({H.zjDate}). <SourceLinks ids={[H.s]} /> PMEL: “{A.q}” <SourceLinks ids={[A.s]} /></p></div>
+        <MetS9 id="oceans-change" route="oceans" />
         <LinePlot ariaLabel="Surface ocean pH at Station ALOHA" width={620} height={240} xLabel="year" yLabel="pH (total scale)" series={[{ points: rows, color: ON, label: 'each cruise' }, { points: [[1988.8, fit.intercept + fit.slope * 1988.8], [2025, fit.intercept + fit.slope * 2025]], color: '#f5c76b', label: `fit: ${formatSig(fit.slope * 10, 2)} per decade` }]} />
         <p className="note">Hawaii Ocean Time-series: {A.hot.col} 346 cruises, October 1988 – December 2024. <SourceLinks ids={[A.hot.s]} /></p>
         <AtDepth level="understand"><p className="note">“{H.q2}” “{H.q3}” <SourceLinks ids={[H.s]} /> PMEL: a 0.11 drop is “{A.exact}” <SourceLinks ids={[A.s]} /></p></AtDepth>
@@ -130,6 +134,7 @@ function Ice() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Ice <ProvenanceBadge cls="observed" title="Satellite observations (NSIDC/NASA)" /><DepthSwitch /></h1>
           <p className="note">NSIDC: “{I.nsidc.q}” “{I.nsidc.q2}” <SourceLinks ids={[I.nsidc.s]} /></p></div>
+        <MetS9 id="oceans-ice" route="oceans" />
         <LinePlot ariaLabel="Arctic sea ice minimum" width={620} height={240} xLabel="year" yLabel="million km²" series={[{ points: rows.map((r) => [r[0], r[3]] as [number, number]), color: ON, label: 'Arctic minimum extent' }]} />
         <p className="note">Data: NASA Earth indicator, credit NSIDC/NASA. <SourceLinks ids={[I.s]} /></p>
         <AtDepth level="understand"><p className="note">Permafrost: “{I.permafrost.q}” “{I.permafrost.q2}” <SourceLinks ids={[I.permafrost.s]} /> Ice sheets: “{I.sheets.q}” <SourceLinks ids={[I.sheets.s]} /> “{I.loss.q}” <SourceLinks ids={[I.loss.s]} /></p></AtDepth>
@@ -159,6 +164,7 @@ function Biomes() {
       </Panel>
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>{b.name} <ProvenanceBadge cls="observed" title="NASA Mission: Biomes descriptions; example climate from WorldClim 1970–2000 as printed" /><DepthSwitch /></h1></div>
+        <MetS9 id="oceans-biomes" route="oceans" />
         <dl className="kv" aria-label="Biome values" style={{ maxWidth: 620 }}><KV k="Temperature" v={b.temp} /><KV k="Precipitation" v={b.precip} /><KV k="Vegetation" v={b.veg} /><KV k="Example" v={`${b.example} — ${Math.round(b.p.reduce((a: number, c: number) => a + c, 0))} mm a year`} /></dl>
         <LinePlot ariaLabel="Biome example climate" width={560} height={200} xLabel="month" yLabel="°C / mm÷10" series={[{ points: b.t.map((t: number, i: number) => [i + 1, t] as [number, number]), color: '#ff7a90', label: 'temperature (°C)' }, { points: b.p.map((p: number, i: number) => [i + 1, p / 10] as [number, number]), color: ON, label: 'precipitation (mm ÷ 10)' }]} />
         <p className="note">{B.note} <SourceLinks ids={[B.s]} /></p>

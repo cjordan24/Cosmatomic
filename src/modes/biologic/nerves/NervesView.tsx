@@ -17,6 +17,7 @@ import { LinePlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { HH_TABLE3, conductionVelocity, phi, simulateMembrane } from '@/core/biology/hodgkinHuxley';
 import data from '@datasets/biology/nerves.json';
+import { S9Link, S9View } from '../s9/entry';
 
 const N = data as unknown as {
   hh: { convention: { quote: string }; units: { quote: string }; table3: { rows: { constant: string; chosen: string; mean: string; range: string }[]; footnote: string }; propagation: { K: number; tempC: number; aCm: number; R2: number; CM: number; calculated: number; measured: number; quote: string } };
@@ -140,8 +141,10 @@ function ConductionTab() {
 export default function NervesView() {
   const { query } = useRoute();
   const tab = query.get('tab') === 'conduction' ? 'conduction' : 'spike';
+  if (query.get('do') === '3d') return <S9View route="nerves" tab={tab} />;
   return (
     <>
+      <S9Link route="nerves" />
       <nav className="view-switch" aria-label="Nerve sections">
         <button className={tab === 'spike' ? 'active' : ''} onClick={() => setQuery({ tab: null })}>Action potential</button>
         <button className={tab === 'conduction' ? 'active' : ''} onClick={() => setQuery({ tab: 'conduction' })}>Conduction</button>

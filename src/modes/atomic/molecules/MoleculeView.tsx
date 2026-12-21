@@ -11,6 +11,8 @@ import { fetchPubChemMolecule, searchPubChem, PubChemError, type SearchHit } fro
 import { useMoleculeLibrary, findMolecule } from './library';
 import manifest from '@datasets/manifests/molecules.manifest.json';
 import { reactionsForMolecule } from '../reactions/library';
+import { S9LifeLink, S9Wrap, useS9Three } from '../s9/S9Panel'; // Phase 32 Stage 9: 2D fallback + Life link
+import { FlatStage, ProjectionSvg, molAtoms } from '../s9/S9Fallbacks';
 const MoleculeDynamics = lazy(() => import('./MoleculeDynamics'));
 
 const DISPLAYS: { id: MolDisplay; label: string }[] = [
@@ -76,6 +78,7 @@ function PubChemSearch({ onOpen }: { onOpen: (m: MoleculeRecord) => void }) {
 
 function CompareView({ a, b, all }: { a: MoleculeRecord; b: MoleculeRecord; all: MoleculeRecord[] }) {
   const display = 'ball-stick' as MolDisplay;
+  const flat = !useS9Three(); // Phase 32 Stage 9: flat drawings without WebGL
   const rows: [string, (m: MoleculeRecord) => string | number | null][] = [
     ['Formula', (m) => m.formula], ['Molecular weight (g/mol)', (m) => m.molecularWeight.toFixed(3)], ['Atoms / bonds', (m) => `${m.atoms.length} / ${m.bonds.length}`],
     ['Heavy atoms', (m) => m.atoms.filter((x) => x.Z > 1).length], ['Radius of gyration (Å)', (m) => radiusOfGyration(m).toFixed(3)],
@@ -94,9 +97,10 @@ function CompareView({ a, b, all }: { a: MoleculeRecord; b: MoleculeRecord; all:
       <div style={{ position: 'absolute', inset: '0 0 42% 0', display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
         {[a, b].map((m, i) => (
           <div key={`${i}-${m.id}`} style={{ position: 'relative', borderRight: i === 0 ? '1px solid var(--line)' : undefined }}>
+            {flat ? <div style={{ position: 'absolute', inset: '48px 8px 8px' }}><ProjectionSvg atoms={molAtoms(m.atoms)} bonds={m.bonds.map((x) => [x.a, x.b] as [number, number])} label={m.name} /></div> : (
             <Viewport camera={{ position: [0, 0, cameraDistanceFor(m)], fov: 40 }}>
               <MoleculeSceneContents mol={m} display={display} selected={[]} onPick={() => {}} showLabels={false} />
-            </Viewport>
+            </Viewport>)}
             <div className="panel" style={{ top: 10, left: 10, padding: '6px 10px', display: 'flex', gap: 8, alignItems: 'center' }}>
               <strong style={{ color: 'var(--accent)' }}>{i === 0 ? 'A' : 'B'}</strong>{pick(i === 0 ? 'a' : 'b')}<span className="mono">{prettyFormula(m.formula)}</span>
             </div>
@@ -175,9 +179,11 @@ export default function MoleculeView({ id }: { id: string | null }) {
   return (
     <>
       {dynamics ? <Suspense fallback={null}><MoleculeDynamics mol={mol} /></Suspense> : (
-        <Viewport key={mol.id} camera={{ position: [0, 0, cameraDistanceFor(mol)], fov: 40 }} onPointerMissed={() => setSel([])}>
-          <MoleculeSceneContents mol={mol} display={display} selected={sel} onPick={pick} showLabels={labels} />
-        </Viewport>
+        <S9Wrap route="molecules" fallback={<FlatStage><ProjectionSvg atoms={molAtoms(mol.atoms)} bonds={mol.bonds.map((b) => [b.a, b.b] as [number, number])} label={mol.name} selected={sel} onPick={pick} testid="atomic-s9-molecules-flat" /></FlatStage>}>
+          <Viewport key={mol.id} camera={{ position: [0, 0, cameraDistanceFor(mol)], fov: 40 }} onPointerMissed={() => setSel([])}>
+            <MoleculeSceneContents mol={mol} display={display} selected={sel} onPick={pick} showLabels={labels} />
+          </Viewport>
+        </S9Wrap>
       )}
 
       <nav className="view-switch" aria-label="Molecular display mode">
@@ -222,8 +228,9 @@ export default function MoleculeView({ id }: { id: string | null }) {
         <EntityBio entity={`molecule:${mol.id}`} what={mol.name} />
 
         <div className="section-title">Measure</div>
-        <p className="note">{measurement ?? 'Click 2 atoms for a distance or 3 atoms for an angle (vertex = second atom). Click empty space to clear.'}</p>
+        <p className="note" data-testid="atomic-s9-molecules-readout">{measurement ?? 'Click 2 atoms for a distance or 3 atoms for an angle (vertex = second atom). Click empty space to clear.'}</p>
 
+        <p className="note"><S9LifeLink route="molecules" /></p>
         <div className="section-title">Identity</div>
         <dl className="kv">
           <KV k="Molecular weight" v={mol.molecularWeight} unit="g/mol" sig={6} />

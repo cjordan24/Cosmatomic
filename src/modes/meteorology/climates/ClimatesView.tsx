@@ -15,6 +15,7 @@ import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { formatSig } from '@/core/units/units';
 import { fToC, inToMm, koppen } from '@/core/meteorology/koppen';
 import data from '@datasets/meteorology/climates.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -87,6 +88,7 @@ export default function ClimatesView() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Why places have different climates <ProvenanceBadge cls="observed" title="NOAA 1991–2020 station normals (observations); Köppen classes computed from them" /><DepthSwitch /></h1>
           <p className="note">Bars: monthly precipitation; line: monthly mean temperature. NOAA: “{N.quote}” <SourceLinks ids={[N.source]} /></p></div>
+        <MetS9 id="climates" route="climates" />
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
           <div style={{ flex: '1 1 280px' }}><Climograph s={A} metric={metric} T={a.T} P={a.P} label="Climograph A" /><dl className="kv" aria-label="Station A values">{stat(A, ka)}</dl></div>
           {B && b && kb ? <div style={{ flex: '1 1 280px' }}><Climograph s={B} metric={metric} T={b.T} P={b.P} label="Climograph B" /><dl className="kv" aria-label="Station B values">{stat(B, kb)}</dl></div> : null}

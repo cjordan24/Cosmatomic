@@ -1,0 +1,826 @@
+[
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/?do=3d&color=electronegativity&sel=9"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/element/26?view=nucleus"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/molecules/pubchem-962"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/lab?el=6&back=/atomic/element/6"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/reactions?do=chamber&rx=methane-combustion&n=5.8"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/materials/nacl?n=3"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/phases?s=water&do=3d"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/phases/lj?state=liquid"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/particles?do=3d&sel=t"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/quantum?do=3d&lvl=2"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/quantum?tab=tunnel&do=3d&a=0.5&E=0.5"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/nuclei?do=3d&z=28&a=62"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/nuclei?tab=chart&do=3d&z=92&a=238"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/nuclei?tab=decay&do=3d&st=3"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/nuclei?tab=stars&do=3d&st=2"
+ },
+ {
+  "mode": "atomic",
+  "entry": "#/atomic/scale?item=Z29&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/?do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/molecules?tab=amino&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/molecules?tab=nucleic&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/molecules?tab=carbs&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/molecules?tab=lipids&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/molecules?tab=code&do=3d&aa=L"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/proteins?do=3d&id=4HHB"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/cells?tab=compare&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/cells?tab=scaling&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/membranes?tab=potential&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/membranes?tab=bilayer&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/transport?tab=diffusion&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/transport?tab=osmosis&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/transport?tab=enzymes&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/plants?tab=photosynthesis&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/plants?tab=microbes&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/body?do=3d&sel=heart"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/movement?tab=bones&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/movement?tab=muscle&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/circulation?tab=heart&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/circulation?tab=flow&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/circulation?tab=blood&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/circulation?tab=lungs&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/nerves?tab=spike&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/nerves?tab=conduction&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/systems?tab=urinary&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/systems?tab=digestive&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/systems?tab=skin&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/systems?tab=reproductive&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/zoom?do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/senses?tab=eye&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/senses?tab=colour&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/senses?tab=hearing&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/senses?tab=ecg&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/imaging?tab=tissue&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/imaging?tab=microscope&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/imaging?tab=xray&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/imaging?tab=ultrasound&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/imaging?tab=mri&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/imaging?tab=compare&do=3d"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/zoom?do=journey"
+ },
+ {
+  "mode": "biologic",
+  "entry": "#/biologic/cells?do=division"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/logic?v=42&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/logic?tab=gates&g=XOR&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/logic?tab=adder&x=9&y=12&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/information?t=abracadabra&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/network?ttl=4&hops=6&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/network?tab=handshake&l=3&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/network?tab=capacity&snr=25&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/ai?s9y=1960&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/ai?tab=learning&d=circle&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/ai?tab=attention&q=2&s=3&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/ai?tab=models&s9m=2&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/ai?tab=agents&s=5&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/ai?tab=energy&n=6&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/semiconductors?v=0.6&T=300&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/chips?s=2&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/architecture?prog=countdown&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/datacentres?it=10&pue=1.45&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/production?e=-2&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/production?tab=wireless&d=100&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/production?tab=internet&fmt=1&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/production?tab=storage&bpc=3&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/production?tab=compute&n=8&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/machines?r1=100&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/machines?tab=mechanisms&do=winch"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/machines?tab=engines&r=10&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/machines?tab=grid&s9a=30&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/machines?tab=storage&s9kwh=60&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/machines?tab=control&c=0.6&k=4&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/space?craft=hubble&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/space?tab=rocket&mr=9.2&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/space?tab=orbits&h=400&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/space?tab=power&d=5.2&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/space?tab=link&dish=70&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/space?tab=attitude&a=0.3&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/space?tab=chain&step=5&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/systems?to=v1&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/systems?tab=datacentre&pue=1.2&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/systems?tab=ev&L=150&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/systems?tab=map&s9f=2&do=3d"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/structure?do=3d&z=11000"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/air?tab=humidity&do=3d&rh=80"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/air?tab=stability&do=3d&env=8"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/radiation?tab=budget&do=3d&albedo=0.3"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/radiation?tab=bands&do=3d&gas=co2"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/radiation?tab=forcing&do=3d&co2=560"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/radiation?tab=ozone&do=3d&du=200"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/motion?tab=coriolis&do=3d&spin=-0.6"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/motion?tab=convection&do=3d&dT=30"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/motion?tab=clouds&do=3d&cloud=Cumulonimbus"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/motion?tab=rain&do=3d&h=3000"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/motion?tab=water&do=3d&res=1"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/motion?tab=circulation&do=3d&hemi=south"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/storms?do=cross"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/atlas?view=globe&layer=sst&m=6"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/climates?do=3d&dT=3"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/records?do=3d&year=1998"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/planets?tab=library&do=3d&world=mars"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/planets?tab=compare&do=3d&cmp=earth,jupiter,saturn"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/planets?tab=energy&do=3d&pw=earth"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/iceages?do=3d&t=21000"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/deeptime?do=3d&event=kpg"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/oceans?tab=circulation&do=3d&step=2"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/oceans?tab=enso&do=3d&index=oni"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/oceans?tab=change&do=3d&dph=0.3"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/oceans?tab=ice&do=3d&ice=20"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/oceans?tab=biomes&do=3d&dT=4"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/human?tab=carbon&do=3d&year=2024"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/human?tab=sectors&do=3d&sector=transport"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/human?tab=electricity&do=3d&w_coal=60"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/human?tab=heat&do=3d&ej=1200"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/future?tab=levels&do=3d&gwl=3"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/future?tab=sea&do=3d&region=conus"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/future?tab=earth&do=3d&ph=high"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/future?tab=known&do=3d&ecsr=2"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/sandbox?tab=planet&do=3d&n=2"
+ },
+ {
+  "mode": "meteorology",
+  "entry": "#/meteorology/sandbox?tab=region&do=3d&hill=5"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/sun"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/map?sel=earth"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/sandbox?do=compare&scenario=earth"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/stars?sel=1"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/stars/hr?do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/stars/planets?do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/plasma?do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/relativity?do=3d&r=4"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/relativity?tab=light&do=3d&b=3"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/grtests?do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/grtests?tab=light&do=3d&b=1"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/compact?do=3d&sel=sgr-a-star"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/lensing?do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/lensing?tab=curve&do=3d&umin=0.3"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/galaxies?do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/nebulae?do=3d&sel=orion"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/universe?do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/universe?tab=history&do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/ladder?tab=parallax&do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/cmb?tab=history&do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/darkmatter?tab=lensing&do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/models?do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/gw?tab=chirp&do=3d"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/?do=3d&lambda=5e-7"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/?tab=wave&do=3d&pol=circular-right"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/?tab=blackbody&do=3d&T=3000"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/?tab=lines&do=3d&spec=He+I"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/lab?do=probe"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/fields?layers=coulomb,wave,heat&do=3d&l3=wave"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/compare?do=3d&z=1"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/antennas?tab=field&do=3d&w=3"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/antennas?tab=pattern&do=3d&ant=esd"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/antennas?tab=array&do=3d&N=8"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/antennas?tab=link&do=3d&R=1000"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/rf?do=3d&sel=gps-l1"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/rf?tab=links&do=3d&el=30"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/room?do=3d&N=1"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/modulation?do=3d&m=1"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/modulation?tab=digital&do=3d&eb=8"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/modulation?tab=capacity&do=3d&snr=10"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/acoustics?do=3d&lx=5"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/acoustics?tab=boundary&do=3d&m2=steel"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/acoustics?tab=moving&do=3d&M=1.5"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/audio?do=3d&n=30"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/audio?tab=sampling&do=3d&f=7000"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/audio?tab=spectrogram&do=3d&sig=square"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/roomacoustics?do=3d&sel=1,1,0"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/roomacoustics?tab=reverb&do=3d&people=200"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/roomacoustics?tab=fdtd&do=3d&s9n=600"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/optics?do=3d&a=60"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/optics?tab=lens&do=3d&D=60"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/optics?tab=mirror&do=3d&R=400"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/optics?tab=prism&do=3d&a=40"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/waveoptics?do=3d&d=1"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/waveoptics?tab=slit&do=3d&w=20"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/waveoptics?tab=grating&do=3d&p=5"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/waveoptics?tab=film&do=3d&t=800"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/polarisation?do=3d&a=56"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/polarisation?tab=reflection&do=3d&al=60"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/polarisation?tab=crystal&do=3d&g=30"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/spectroscopy?do=3d&ni=3"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/spectroscopy?tab=widths&do=3d&T=1000"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/spectroscopy?tab=molecules&do=3d&v=2"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/thermal?do=3d&T1=3000"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/thermal?tab=grey&do=3d&e=0.5"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/thermal?tab=planets&do=3d&A=0.5"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/telescopes?do=3d&wl=800"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/telescopes?tab=resolve&do=3d&sep=0.5"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/telescopes?tab=instruments&do=3d&wl=2"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/atmosphere?do=3d&wl=650"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/atmosphere?tab=extinction&do=3d&z=60"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/atmosphere?tab=landsat&do=3d&Ts=310"
+ }
+]

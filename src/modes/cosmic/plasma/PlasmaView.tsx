@@ -14,6 +14,7 @@ import { ScatterPlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { EV_K, alfvenSpeed, debyeLengthM, debyeNumber, gyroFrequencyHz, plasmaBeta, plasmaFrequencyHz, thermalSpeed, ELECTRON_MASS } from '@/core/physics/plasma';
 import data from '@datasets/astronomical/advanced.json';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 const P = (data as unknown as { plasma: {
   nrl: { units: string; formulas: { q: string; f: string }[] };
@@ -50,7 +51,7 @@ export default function PlasmaView() {
         <p className="note">1 eV = {formatSig(EV_K, 5)} K; 1 G = 10⁻⁴ T = 10⁵ nT.</p>
       </Panel>
       <div className="center-stage hr-stage">
-        <div className="stage-head"><h1>Plasma: the fourth state <ProvenanceBadge cls="derived" title="NRL Plasma Formulary formulas, computed from CODATA constants" /></h1>
+        <div className="stage-head"><h1>Plasma: the fourth state <ProvenanceBadge cls="derived" title="NRL Plasma Formulary formulas, computed from CODATA constants" /></h1><CosmicS9 route="plasma" />
           <p className="note">NOAA: “{P.swpc.quotes[0]}” <SourceLinks ids={['noaa-swpc-solar-wind']} /></p></div>
         <dl className="kv" aria-label="Plasma values" style={{ maxWidth: 520 }}>
           <KV k="Electron plasma frequency f_pe" v={fmtHz(vals.fpe)} title="8.98 × 10³ n^½ Hz" />

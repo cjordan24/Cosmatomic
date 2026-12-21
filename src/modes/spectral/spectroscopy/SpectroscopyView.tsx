@@ -24,6 +24,8 @@ import {
 } from '@/core/physics/optics/spectroscopy';
 import dia from '@datasets/molecular/diatomic.json';
 import nuc from '@datasets/atomic/nuclides.json';
+import { S9Panel } from '../s9/S9Panel';
+import { specHydrogen, specMolecule, specWidths } from '../s9/builders';
 
 type Tab = 'hydrogen' | 'widths' | 'molecules';
 const TABS: [Tab, string][] = [['hydrogen', 'Hydrogen-like atoms'], ['widths', 'Line widths'], ['molecules', 'Diatomic molecules']];
@@ -73,6 +75,7 @@ function HydrogenTab() {
           <thead><tr><th>n_k → n_i</th><th>computed λ (nm)</th><th>NIST λ (nm)</th><th>difference (pm)</th></tr></thead>
           <tbody>{rows.map((r) => <tr key={r.nk}><td>{r.nk} → {ni}</td><td>{r.wl.toFixed(4)}</td><td>{r.obs !== null ? r.obs.toFixed(4) : <span className="unknown">{nist ? 'not in the bundled range' : 'loading…'}</span>}</td><td>{r.obs !== null ? ((r.obs - r.wl) * 1000).toFixed(1) : ''}</td></tr>)}</tbody>
         </table>
+        <S9Panel route="spectroscopy" tab="hydrogen" title="Energy levels and series lines" control={{ key: 'ni', label: 'Lower level n_i', def: 2, value: ni, min: 1, max: 5, step: 1 }} build={() => specHydrogen(ni, lines, wavelengthToColor)} />
       </div>
       <Panel id="sp-h-readout" className="right-panel" title="Constants">
         <dl className="kv" aria-label="Hydrogen result">
@@ -118,6 +121,7 @@ function WidthsTab() {
         </div>
         {fw !== null && <LinePlot ariaLabel="Line profile" width={600} height={240} xLabel="vacuum wavelength (nm)" yLabel="relative intensity" yDomain={[0, 1.05]} legend="tr"
           series={[{ points: xs.map((x) => [x, gaussian(x, lam, fw)] as [number, number]), color: wavelengthToColor(lam), label: 'Doppler (Gaussian)' }, { points: xs.map((x) => [x, lorentzian(x, lam, fw / 2)] as [number, number]), color: '#bbbbbb', dashed: true, label: 'Lorentzian, same FWHM' }]} />}
+        {M !== null && <S9Panel route="spectroscopy" tab="widths" title="Line profile against temperature" control={{ key: 'T', label: 'Temperature', unit: 'K', def: 10000, value: T, min: 10, max: 100000, log: true }} build={() => specWidths(lam, T, M)} />}
       </div>
       <Panel id="sp-w-readout" className="right-panel" title="Width">
         <dl className="kv" aria-label="Width result">
@@ -167,6 +171,7 @@ function MoleculesTab() {
         <LinePlot ariaLabel="Rotation lines" width={600} height={160} xLabel={`frequency (GHz), lines J′ ← J′ − 1 in v = ${v}`} yLabel="" yDomain={[0, 1.2]} xDomain={[0, rot[rot.length - 1].f / 1e9 * 1.05]}
           series={rot.map((r) => ({ points: [[r.f / 1e9, 0], [r.f / 1e9, 1]] as [number, number][], color: '#f5c76b' }))} />
         <p className="note" style={{ fontSize: 10.5 }}>Line positions only; their strengths depend on the populations of the levels and are not modelled.</p>
+        <S9Panel route="spectroscopy" tab="molecules" title="Vibration–rotation ladders" control={{ key: 'v', label: 'Vibrational level v', def: 0, value: v, min: 0, max: 5, step: 1 }} build={() => specMolecule(c, v)} />
       </div>
       <Panel id="sp-m-readout" className="right-panel" title="Constants">
         <dl className="kv" aria-label="Molecule result">

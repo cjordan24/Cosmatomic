@@ -1,0 +1,13 @@
+/* Phase 32, Stage 9 (spectral): the 3D model panel at the foot of each route and tab */
+.s9-panel { border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; margin: 12px 0; background: rgba(0, 0, 0, 0.18); }
+.s9-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12.5px; }
+.s9-head a { font-size: 12px; }
+.s9-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0; }
+.s9-field { display: flex; align-items: center; gap: 6px; font-size: 12px; flex-wrap: wrap; }
+.s9-field input[type='range'] { min-width: 160px; }
+.s9-val { font-family: var(--mono); font-size: 11px; min-width: 70px; }
+.s9-readout { display: block; font-size: 12.5px; margin: 4px 0 8px; }
+.s9-scene { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.s9-scene .scene3d-view { height: min(48vh, 420px); }
+.s9-flat { display: block; width: 100%; height: auto; }
+.s9-small { font-size: 10.5px; }

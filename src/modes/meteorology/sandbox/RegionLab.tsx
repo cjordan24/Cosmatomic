@@ -19,6 +19,7 @@ import storms from '@datasets/meteorology/storms.json';
 import sandboxData from '@datasets/meteorology/sandbox.json';
 import { mixAlbedo } from '@/core/meteorology/sandbox';
 import { ASSUMPTIONS } from './shared';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const COND = (storms as any).storms[0].conditions as { s: string; q: string }[];
@@ -68,6 +69,7 @@ export function RegionLab() {
       </Panel>
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>A region: air, a mountain and the sea <ProvenanceBadge cls="illustrative" title="Simple parcel and formula models from NWS, FAA, Penn State and NASA" /><DepthSwitch /></h1></div>
+        <MetS9 id="sandbox-region" route="sandbox" />
         <div className="section-title">Across the mountain</div>
         <LinePlot ariaLabel="Rain shadow" width={600} height={220} xLabel="distance across (arbitrary)" yLabel="height (km) / °C ÷ 10" series={[
           { points: r.path.map((s) => [s.x, s.z] as [number, number]), color: '#9aa4b2', label: 'ground' },

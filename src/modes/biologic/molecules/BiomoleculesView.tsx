@@ -17,6 +17,7 @@ import { MoleculeSceneContents, cameraDistanceFor } from '@/modes/atomic/molecul
 import { prettyFormula } from '@/modes/atomic/molecules/molecules';
 import { cleanSequence, codonTable, degeneracy, differences, reverseComplement, toRna, translate, type NcbiCode } from '@/core/biology/geneticCode';
 import { AMINO_ACIDS, BASE_LETTER, GENETIC_CODES, GROUPS, STANDARD_CODE, VERT_MITO_CODE, aminoAcidByLetter, aminoAcidFor, glossary, molecule, type BioGroup } from './biomolecules';
+import { S9Link, S9View } from '../s9/entry';
 
 type Tab = BioGroup | 'code';
 const TABS: [Tab, string][] = [['amino', 'Amino acids'], ['nucleic', 'Nucleic-acid parts'], ['carbs', 'Sugars'], ['lipids', 'Lipids'], ['code', 'Genetic code']];
@@ -202,8 +203,10 @@ function CodeTab() {
 export default function BiomoleculesView() {
   const { query } = useRoute();
   const tab: Tab = TABS.find(([t]) => t === query.get('tab'))?.[0] ?? 'amino';
+  if (query.get('do') === '3d') return <S9View route="molecules" tab={tab} />;
   return (
     <>
+      <S9Link route="molecules" />
       <nav className="view-switch" aria-label="Biomolecule sections">
         {TABS.map(([t, label]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'amino' ? null : t, sel: null })}>{label}</button>)}
       </nav>

@@ -1,0 +1,3 @@
+/* Phase 32, Stage 9 (biologic): the "Open in 3D" link on the 2D pages */
+.bio9-open { position: absolute; z-index: 11; bottom: 14px; left: 50%; transform: translateX(-50%); text-decoration: none; }
+@media (max-width: 900px) { .bio9-open { bottom: auto; top: 52px; left: auto; right: 8px; transform: none; } }

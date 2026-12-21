@@ -1,0 +1,14 @@
+/* Phase 32, Stage 9 (atomic): route 3D views and their flat fallbacks */
+.atomic-s9-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 8px 0; font-size: 12px; }
+.atomic-s9-bar a, .atomic-s9 a { color: var(--accent); }
+.atomic-s9 { margin: 10px 0; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255, 255, 255, 0.03); max-width: 680px; }
+.atomic-s9-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.atomic-s9-head h3 { margin: 0; font-weight: 500; }
+.atomic-s9-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0; }
+.atomic-s9-controls label { display: inline-flex; gap: 6px; align-items: center; font-size: 12px; }
+.atomic-s9 .scene3d-view { height: min(48vh, 380px); }
+.atomic-s9-readout { margin-top: 6px; font-size: 12.5px; }
+.atomic-s9-svg { width: 100%; max-width: 560px; display: block; }
+.atomic-s9-wrap { display: contents; }
+.atomic-s9-flat-stage { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.atomic-s9-flat-stage svg { pointer-events: auto; max-width: min(560px, 60vw); max-height: 70vh; }

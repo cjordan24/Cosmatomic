@@ -14,6 +14,7 @@
  * adds a wall of always-dead cells to each board (a bridge open or closed).
  */
 import { seedFromString } from '@/core/simulation/random';
+import { MODE_ROUTE_PRESETS } from './modes';
 import { CONWAY, HIGHLIFE, PATTERNS, makeGrid, place, seededGrid, step, wallColumn, type Boundary, type Cell, type LifeGrid, type LifeRule } from '@/core/simulation/life';
 
 export type Presentation = 'board' | 'stack' | 'compare' | 'mask' | 'predict';
@@ -391,6 +392,9 @@ export const PRESETS: LifePreset[] = [
     compare: { labels: ['Board A: head on', 'Board B: neighbouring lanes'], second: (w, h) => place(place(makeGrid(w, h), PATTERNS.glider, 2, 2), GLIDER_BACK, 22, 14) },
   },
 ];
+
+// Stage 9: one experiment per route of the six modes, each mode in its own file
+PRESETS.push(...MODE_ROUTE_PRESETS);
 
 export const getPreset = (id: string | null | undefined): LifePreset => PRESETS.find((p) => p.id === id) ?? PRESETS[0];
 export const seedOf = (p: LifePreset) => seedFromString(p.seed);

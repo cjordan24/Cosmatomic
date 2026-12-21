@@ -15,6 +15,8 @@ import { formatSig } from '@/core/units/units';
 import { dbToRatio, forward, ipv4Header, shannonCapacity, verifies, type Ipv4 } from '@/core/computing/network';
 import { hex2 } from '@/core/computing/information';
 import data from '@datasets/engineering/network.json';
+import { EngS9 } from '../s9/EngS9';
+import { capacityScene, handshakeScene, packetScene } from '../s9/scenes';
 
 const D = data as unknown as {
   rfc791: { source: string; fields: { name: string; bits: number }[]; ihl: string; length: string; ttl: string; checksum: string; recompute: string };
@@ -56,6 +58,7 @@ function PacketTab() {
         <h3 style={{ margin: '14px 0 6px' }}>Through the routers</h3>
         <ol className="life-list" aria-label="Hops">{trip.map((t) => <li key={t.hop}><span style={{ color: t.destroyed ? '#ff7a90' : ON }}>router {t.hop}</span> <span className="note">TTL {t.ttl} · checksum 0x{hex2(t.header[10])}{hex2(t.header[11])} · {t.destroyed ? 'destroyed' : 'forwarded'}</span></li>)}</ol>
         <p className="note">RFC 791: “{D.rfc791.ttl}” <SourceLinks ids={[D.rfc791.source]} /></p>
+        <EngS9 id="network-packet" title="A datagram crossing routers" scene={packetScene(ttl, hops)} control={[{ kind: 'range', key: 'ttl', label: 'starting TTL', min: 1, max: 64, step: 1, value: ttl }, { kind: 'range', key: 'hops', label: 'routers on the way', min: 1, max: 20, step: 1, value: hops }]} />
       </div>
       <Panel id="packet-detail" className="right-panel" title="Fields">
         <table className="table-mini" aria-label="IPv4 header fields"><thead><tr><th>Field</th><th>Bits</th></tr></thead>
@@ -87,6 +90,7 @@ function HandshakeTab() {
           <div style={{ color: 'var(--text-dim)', marginTop: 8 }}>  {R.caption}</div>
         </pre>
         <blockquote className="quote" aria-label="What happens on this line">“{explain.trim()}” <SourceLinks ids={[R.source]} /></blockquote>
+        <EngS9 id="network-handshake" title="The handshake in time" scene={handshakeScene(line, R.lines)} control={{ kind: 'range', key: 'l', label: 'handshake line', min: 1, max: 5, step: 1, value: line }} />
       </div>
       <Panel id="hs-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => setQuery({ tab: null })}>The packet that carries it →</button>
@@ -114,6 +118,7 @@ function CapacityTab() {
           <p className="note">Shannon (1948), {D.shannon.where}: “{D.shannon.theorem}” “{D.shannon.meaning}” <SourceLinks ids={[D.shannon.source]} /></p></div>
         <LinePlot ariaLabel="Capacity per hertz against signal to noise" width={600} height={280} xLabel="signal-to-noise ratio (dB)" yLabel="capacity per hertz (bit/s/Hz)" series={[{ points: pts, color: ON, label: 'C / W = log₂ (1 + P/N)' }]} markers={[{ x: db, y: C / W, color: '#f5c76b' }]} />
         <p className="note">Wider bands carry proportionally more; more power helps only logarithmically — roughly one extra bit per second per hertz for every doubling of the signal at high signal-to-noise.</p>
+        <EngS9 id="network-capacity" camera={[0, 6, 10]} title="Capacity over bandwidth and noise" scene={capacityScene(lW, db)} control={{ kind: 'range', key: 'snr', label: 'signal to noise (dB)', min: -10, max: 60, step: 0.5, value: db }} />
       </div>
       <Panel id="cap-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/spectral/modulation')}>Modulation in Spectral →</button>

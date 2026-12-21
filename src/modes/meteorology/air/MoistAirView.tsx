@@ -15,6 +15,7 @@ import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { formatSig } from '@/core/units/units';
 import { cloudBase, cloudBaseFt, dewPoint, satVapour } from '@/core/meteorology/atmosphere';
 import data from '@datasets/meteorology/atmosphere.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -53,6 +54,7 @@ function Humidity() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Water in the air <ProvenanceBadge cls="derived" title="NWS formulas evaluated" /><DepthSwitch /></h1>
           <p className="note">Warm air can hold far more water vapour before it saturates. Cool a parcel to its dew point and the vapour starts to condense — that is where clouds begin.</p></div>
+        <MetS9 id="air-humidity" route="air" />
         <LinePlot ariaLabel="Saturation vapour pressure against temperature" width={560} height={260} xLabel="temperature (°C)" yLabel="saturation vapour pressure (hPa)" series={[{ points: curve, color: ON, label: 'e_s (NWS)' }]} markers={[{ x: T, y: es, color: '#f5c76b' }, { x: td, y: e, color: '#5cf2a6' }]} />
         <p className="note">Yellow: the air's saturation point; green: its actual vapour, which saturates at the dew point.</p>
         <AtDepth level="understand">
@@ -98,6 +100,7 @@ function Stability() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Stability: will rising air keep rising? <ProvenanceBadge cls="illustrative" title="Straight-line lapse rates; a teaching model, not a sounding" /><DepthSwitch /></h1>
           <p className="note">A lifted parcel cools as it expands — fast while dry, slower once it is cloudy. If it stays warmer than the air around it, it keeps rising and towers grow; if it ends up colder, it sinks back.</p></div>
+        <MetS9 id="air-stability" route="air" />
         <LinePlot ariaLabel="Parcel and environment temperature against height" width={560} height={300} xLabel="temperature (°C)" yLabel="height (km)" series={[{ points: pts.map((z) => [T0 - env * z, z] as [number, number]), color: '#9aa6c8', label: 'environment' }, { points: pts.map((z) => [parcel(z), z] as [number, number]), color: ON, label: 'lifted parcel' }]} markers={[{ x: parcel(lcl), y: lcl, color: '#f5c76b' }]} />
         <p className="note">“{G[cls]}” <SourceLinks ids={[G.source]} /> FAA: “{F.stability}” <SourceLinks ids={[F.source]} /></p>
         <AtDepth level="understand">

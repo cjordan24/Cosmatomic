@@ -15,6 +15,8 @@ import { formatSig } from '@/core/units/units';
 import { cutoffWavelengthNm, diodeCurrent, diodeVoltage, thermalVoltage } from '@/core/computing/semiconductor';
 import elements from '@datasets/atomic/elements.json';
 import data from '@datasets/engineering/semiconductors.json';
+import { EngS9 } from '../s9/EngS9';
+import { junctionScene } from '../s9/scenes';
 
 interface W { where: string; quote: string }
 const D = data as unknown as { shockley: { source: string; intro: W; abstract: W; transistor: W; eq413: { where: string; eq: string; note: string; sign: string } }; silicon: { source: string; gapEV: number; gapNm: number; quote: string; indirect: string } };
@@ -48,6 +50,7 @@ export default function SemiconductorsView() {
           <p className="note">Shockley (1949): “{S.intro.quote}” “{S.abstract.quote}.” <SourceLinks ids={[S.source]} /></p></div>
         <LinePlot ariaLabel="Current against voltage" width={600} height={300} xLabel="bias V (volts)" yLabel="current (mA)" yDomain={[-5, 60]} series={[{ points: curve, color: '#ff8a65', label: `I_s = ${fmtA(Is)}, T = ${T} K` }]} markers={[{ x: V, y: clamp(I * 1000, -5, 60), color: '#f5c76b' }]} vLines={[{ x: 0, label: '0 V', color: '#9aa6c8' }]} />
         <p className="note">His equation, {S.eq413.where}: {S.eq413.eq}, “{S.eq413.note}”. Written compactly, I = I_s(e^{'{qV/kT}'} − 1). “{S.eq413.sign}” <SourceLinks ids={[S.source]} /> Reverse bias lets through at most I_s; forward bias multiplies the current by e for every {formatSig(vt * 1000, 3)} mV — the junction is a one-way valve.</p>
+        <EngS9 id="semiconductors" title="The junction's curve at six temperatures" scene={junctionScene(V, lIs, T)} control={[{ kind: 'range', key: 'v', label: 'bias (V)', min: -1, max: 0.9, step: 0.005, value: V }, { kind: 'range', key: 'T', label: 'junction temperature (K)', min: 200, max: 450, step: 1, value: T }]} />
       </div>
       <Panel id="semi-detail" className="right-panel" title="Silicon">
         <dl className="kv" aria-label="Silicon values">

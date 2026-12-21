@@ -12,6 +12,8 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { formatSig } from '@/core/units/units';
 import { annualTWh, averageGW, facilityPowerMW, infrastructureShare } from '@/core/computing/datacentre';
 import data from '@datasets/engineering/datacentres.json';
+import { EngS9 } from '../s9/EngS9';
+import { dcScene } from '../s9/scenes';
 
 interface Y { twh: number; where: string; quote: string; share?: number; low?: number; high?: number; lowShare?: number; highShare?: number }
 const D = data as unknown as { source: string; scope: string; y2024: Y; y2028: Y; y2030: Y; pue: { where: string; definition: string; national: string; from: number; to: number; ai: { y2024: number; y2030: number; quote: string } } };
@@ -57,6 +59,7 @@ export default function DataCentresView() {
           {pts.map((p) => <g key={p.yr}><circle cx={x(p.yr)} cy={y(p.v)} r={p.yr === 2024 ? 6 : 5} fill={p.yr === 2024 ? ON : 'none'} stroke={ON} strokeWidth={2} /><text x={x(p.yr) + 8} y={y(p.v) + 4} fontSize={12} fill="var(--text)">{p.v} TWh</text></g>)}
         </svg>
         <p className="note">Filled: the 2024 estimate. Open: LBNL's Reference Case forecasts; the bar is its 2030 Compounded Uncertainty range ({D.y2030.lowShare}–{D.y2030.highShare} % of U.S. use). The dashed line only joins the points. “{D.scope}” 192 TWh over a year is an average draw of {formatSig(averageGW(D.y2024.twh), 3)} GW (derived).</p>
+        <EngS9 id="datacentres" title="One facility: IT and the rest" scene={dcScene(it, pue)} control={{ kind: 'range', key: 'pue', label: 'PUE', min: 1, max: 3, step: 0.005, value: pue }} />
       </div>
       <Panel id="dc-detail" className="right-panel" title="Power usage effectiveness">
         <p className="note">LBNL: {D.pue.definition} ({D.pue.where}) “{D.pue.national}” “{D.pue.ai.quote}” <SourceLinks ids={SRC} /></p>

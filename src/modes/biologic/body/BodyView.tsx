@@ -16,6 +16,7 @@ import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { Viewport } from '@/rendering/Viewport';
 import data from '@datasets/biology/body.json';
+import { S9Link, S9View } from '../s9/entry';
 
 /** Phase 32: #/biologic/body?do=coverage opens the anatomy coverage table */
 const CoverageView = lazy(() => import('../p32/CoverageView'));
@@ -88,6 +89,7 @@ function BodyModel({ sel, hidden, iso }: { sel: string | null; hidden: Set<strin
 export default function BodyView() {
   const { query } = useRoute();
   if (query.get('do') === 'coverage') return <Suspense fallback={null}><CoverageView /></Suspense>;
+  if (query.get('do') === '3d') return <S9View route="body" tab={null} />;
   return <HumanBody />;
 }
 
@@ -100,6 +102,7 @@ function HumanBody() {
   const toggle = (id: string) => { const h = new Set(hidden); h.has(id) ? h.delete(id) : h.add(id); setQuery({ hide: h.size ? [...h].join(',') : null }); };
   return (
     <>
+      <S9Link route="body" />
       <Panel id="body-list" className="left-panel" title="Organs">
         <ol className="life-list" aria-label="Organ list">
           {ORGANS.map((x) => (

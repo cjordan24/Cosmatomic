@@ -15,6 +15,7 @@ import { LinePlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { HB2M, barrierTransmission, boxEnergyEV, grid, oscillatorEnergyEV, oscillatorPotentialEV, solve1D } from '@/core/physics/quantum';
 import data from '@datasets/atomic/quantum.json';
+import { QuantumStatesS9, TunnelS9 } from '../s9/S9Routes'; // Phase 32 Stage 9
 
 const Q = data as unknown as { schrodinger: { source: string; quote: string; where: string }; box: { source: string; quote: string; example: { quote: string } }; oscillator: { source: string; quote: string }; tunnel: { source: string; quote: string }; condonMorse: { source: string; transmitted: string; resonance: string; erratum: string }; alpha: { source: string; quote: string } };
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
@@ -64,6 +65,7 @@ function StatesTab() {
         <LinePlot ariaLabel="Wavefunctions in the potential" width={620} height={340} xLabel="position x (nm)" yLabel="energy (eV); ψ drawn at its level" yDomain={[Math.min(0, ...V) - 0.05 * Emax, Emax]} series={series} legend="tr" />
         <p className="note">Each wavefunction is drawn on the line of its energy; its height is not to scale. {pot === 'oscillator' ? Q.oscillator.quote : Q.box.quote} <SourceLinks ids={levelSrc} /></p>
         {pot === 'box' && <p className="note">Finding: Mott adds “{Q.box.example.quote}” His own formula gives {formatSig((2 * Math.sqrt(20 / boxEnergyEV(1, 1e7)) + 1) * boxEnergyEV(1, 1e7), 2)} V for that box — both are shown.</p>}
+        <QuantumStatesS9 x={g.x} V={V} E={E} psi={psi} />
       </div>
       <Panel id="q-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/atomic/element/1')}>The hydrogen atom's orbitals →</button>
@@ -94,6 +96,7 @@ function TunnelTab() {
           <p className="note">Condon & Morse (1929) solve the rectangular barrier exactly: “{Q.condonMorse.transmitted}” <SourceLinks ids={[Q.condonMorse.source]} /></p></div>
         <LinePlot ariaLabel="Transmission against energy" width={620} height={300} xLabel="electron energy E (eV)" yLabel="transmission T" yDomain={[0, 1.02]} series={[{ points: pts, color: '#5cf2a6', label: 'T(E)' }]} markers={[{ x: E, y: T, color: '#f5c76b' }]} vLines={[{ x: V0, label: 'top of barrier', color: '#9aa6c8' }]} />
         <p className="note">Above the top, “{Q.condonMorse.resonance}” Finding: {Q.condonMorse.erratum} Gurney & Condon on alpha decay: {Q.alpha.quote} <SourceLinks ids={[Q.alpha.source]} /></p>
+        <TunnelS9 V0={V0} a={a} E={E} />
       </div>
       <Panel id="t-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/atomic/nuclei?tab=decay')}>Alpha decay is tunnelling →</button>

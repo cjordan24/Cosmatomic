@@ -18,6 +18,7 @@ import { formatSig } from '@/core/units/units';
 import { planckLambda } from '@/core/physics/em/em';
 import { co2ForcingAR6, co2ForcingSimple, duToMm, duToMolecules, effectiveTemp } from '@/core/meteorology/atmosphere';
 import data from '@datasets/meteorology/atmosphere.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -60,6 +61,7 @@ function Budget() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Earth's energy budget <ProvenanceBadge cls="observed" title="Ten-year averages from CERES satellites with reanalysis (NASA after Loeb 2009, Trenberth 2009)" /><DepthSwitch /></h1>
           <p className="note">Arrow widths are proportional to the flows, in watts per square metre averaged over the whole planet. Yellow: sunlight; red: infrared heat; blue: heat carried up by rising air and evaporation.</p></div>
+        <MetS9 id="radiation-budget" route="radiation" />
         <svg viewBox="0 0 720 300" role="img" aria-label="Energy budget diagram" style={{ width: '100%', maxWidth: 720 }}>
           <line x1={0} x2={720} y1={top} y2={top} stroke="var(--line)" strokeDasharray="4 4" /><text x={4} y={top - 6} fontSize={10} fill="var(--text-dim)">top of atmosphere</text>
           <rect x={0} y={atm - 40} width={720} height={80} fill={ON} opacity={0.06} /><text x={4} y={atm - 28} fontSize={10} fill="var(--text-dim)">atmosphere</text>
@@ -104,6 +106,7 @@ function Bands() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Which gases trap heat <ProvenanceBadge cls="derived" title="Band intervals from NASA TN D-1850 (1963 model study); Planck curve computed" /><DepthSwitch /></h1>
           <p className="note">The ground glows in infrared (curve: a 288 K blackbody). Shaded bands are absorbed by water vapour, ozone and carbon dioxide; the gap near 10 µm is the window through which heat escapes to space.</p></div>
+        <MetS9 id="radiation-bands" route="radiation" />
         <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Infrared absorption bands" style={{ width: '100%', maxWidth: W }}>
           {B.rows.map((r: [number, number, string, string]) => <rect key={r[0]} x={x(r[0])} y={20} width={Math.max(2, x(Math.min(60, r[1])) - x(r[0]))} height={H - 50} fill={GAS_COL[r[2]]} opacity={r[2] === 'H₂O continuum' ? 0.15 : 0.28} />)}
           {B.rows.map((r: [number, number, string, string]) => <text key={`t${r[0]}`} x={x(r[0]) + 3} y={34} fontSize={10.5} fill={GAS_COL[r[2]]}>{r[2] === 'H₂O continuum' ? 'window' : r[2]}</text>)}
@@ -143,6 +146,7 @@ function Forcing() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Greenhouse forcing <ProvenanceBadge cls="observed" title="Concentrations measured by NOAA; forcing computed from them with IPCC AR6 expressions" /><DepthSwitch /></h1>
           <p className="note">NOAA: in 2025 these gases meant “an additional 3.59 W m-2 of heat being retained by Earth's climate system relative to preindustrial times.” <SourceLinks ids={['noaa-aggi']} /> In both formulas below the forcing grows with the logarithm of the concentration, so each doubling adds about the same amount.</p></div>
+        <MetS9 id="radiation-forcing" route="radiation" />
         <svg viewBox="0 0 560 200" role="img" aria-label="Forcing by gas, 2025" style={{ width: '100%', maxWidth: 560 }}>
           {gases.map(([g, f], i) => <g key={g}><text x={60} y={28 + i * 28} textAnchor="end" fontSize={12} fill="var(--text)">{g}</text><rect x={70} y={16 + i * 28} width={(f / A.co2) * 400} height={18} fill={ON} opacity={0.75} /><text x={76 + (f / A.co2) * 400} y={30 + i * 28} fontSize={11} fill="var(--text-dim)">{f} W/m²</text></g>)}
         </svg>
@@ -176,6 +180,7 @@ function Ozone() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>The ozone layer <ProvenanceBadge cls="observed" title="WMO/NOAA assessment, 2022" /><DepthSwitch /></h1>
           <p className="note">“{O.make}” <SourceLinks ids={[O.source]} /></p></div>
+        <MetS9 id="radiation-ozone" route="radiation" />
         <svg viewBox="0 0 560 110" role="img" aria-label="Ultraviolet bands" style={{ width: '100%', maxWidth: 560 }}>
           {[[100, 280, 'UV-C', 1], [280, 315, 'UV-B', 0.75], [315, 400, 'UV-A (not stated)', 0]].map(([a, b, l, abs]) => { const x = (n: number) => 20 + ((n as number) - 100) / 300 * 520; return <g key={l as string}><rect x={x(a as number)} y={20} width={x(b as number) - x(a as number)} height={40} fill="#b18cff" opacity={0.15 + 0.6 * (abs as number)} /><text x={(x(a as number) + x(b as number)) / 2} y={45} textAnchor="middle" fontSize={12} fill="var(--text)">{l as string}</text><text x={x(a as number)} y={78} fontSize={10} fill="var(--text-dim)">{a as number} nm</text></g>; })}
           <text x={540} y={78} textAnchor="end" fontSize={10} fill="var(--text-dim)">400 nm</text>
@@ -199,6 +204,7 @@ function Aerosols() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Aerosols: dust, smoke, salt and sulfate <ProvenanceBadge cls="observed" title="NASA Earth Observatory synthesis; one statement is model output (labelled)" /><DepthSwitch /></h1>
           <p className="note">“{A.effect}” <SourceLinks ids={[A.source]} /></p></div>
+        <MetS9 id="radiation-aerosols" route="radiation" />
         <p className="note">Seeds for clouds: “{A.ccn}” <SourceLinks ids={[A.source]} /></p>
         <AtDepth level="understand"><p className="note">Understand — single-scattering albedo: “{A.ssa}” <SourceLinks ids={[A.source]} /></p></AtDepth>
         <AtDepth level="research"><p className="note">Research — model output (labelled as such by NASA): “{A.model}” <SourceLinks ids={[A.source]} /></p></AtDepth>

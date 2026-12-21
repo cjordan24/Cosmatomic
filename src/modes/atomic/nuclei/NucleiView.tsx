@@ -17,6 +17,7 @@ import { qValueMeV, rmsResidual, semf, semfTerms } from '@/core/physics/nuclear'
 import nuclideMasses from '@datasets/atomic/nuclides.json';
 import { FIT, NUCS, findNuc, nucLabel } from './bindingData';
 import data from '@datasets/atomic/nuclear.json';
+import { DecayS9, NuclideS9, StarsS9 } from '../s9/S9Routes'; // Phase 32 Stage 9
 
 const ND = data as unknown as {
   semf: { source: string; formula: string; formulaQuote: string; printed: { source: string; label: string; av: number; as: number; ac: number; aa: number; ap: number; pairing: string; coulomb: string }[] };
@@ -79,6 +80,7 @@ function BindingTab() {
           </tbody>
         </table>
         <p className="note"><SourceLinks ids={[ND.semf.source]} /> The 1936 set predates the modern masses it is tested against here.</p>
+        <NuclideS9 nucs={NUCS} metric="perA" Z={sel.Z} A={sel.A} label={nucLabel} />
       </div>
       <Panel id="bind-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate(`/atomic/element/${sel.Z}`)}>Element {sel.Z} →</button>
@@ -107,6 +109,7 @@ function ChartTab() {
         <div className="stage-head"><h1>Every known nucleus <ProvenanceBadge cls="observed" title="NUBASE2020 ground states" /></h1>
           <p className="note">Protons up, neutrons across: {NUCS.length.toLocaleString('en-US')} ground states with masses, {NUCS.filter((n) => n.stable).length} of them stable. <SourceLinks ids={NUBASE} /></p></div>
         <ScatterPlot ariaLabel="Chart of nuclides" width={640} height={460} points={pts} selected={`${sel.Z}-${sel.A}`} onPick={(k) => { const [z, a] = k.split('-'); setQuery({ z, a }); }} xLabel="neutrons N" yLabel="protons Z" lines={[{ points: [[0, 0], [120, 120]], color: '#55607a', label: 'N = Z', dashed: true }]} />
+        <NuclideS9 nucs={NUCS} metric="halflife" Z={sel.Z} A={sel.A} label={nucLabel} />
       </div>
       <Panel id="chart-detail" className="right-panel" title="Related"><RelatedLinks id="instrument:nuclei" limit={4} /></Panel>
     </>
@@ -130,6 +133,7 @@ function DecayTab() {
           {chain.steps.map((s, i) => { const n = findNuc(s.Z, s.A); return <li key={i}><button className="link-btn" onClick={() => setQuery({ tab: 'chart', z: String(s.Z), a: String(s.A) })}>{nucLabel(s)}</button> <span className="note">{n ? (n.stable ? 'stable' : n.halfLife) : '—'}{i < chain.steps.length - 1 ? ` → ${s.mode}` : ''}</span></li>; })}
         </ol>
         <p className="note">Half-lives: NUBASE2020. <SourceLinks ids={[chain.source, ...NUBASE]} /></p>
+        <DecayS9 steps={chain.steps.map((s) => { const n = findNuc(s.Z, s.A); return { ...s, stable: n?.stable ?? false, halfLifeS: n?.halfLifeS ?? null, halfLife: n ? (n.stable ? 'stable' : n.halfLife) : '—' }; })} label={nucLabel} />
       </div>
       <Panel id="decay-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/atomic/quantum?tab=tunnel')}>Tunnelling →</button>
@@ -168,6 +172,7 @@ function StarsTab() {
           <text x={10} y={20} fontSize={11} fill="var(--text-dim)">step 1 (twice)</text><text x={210} y={20} fontSize={11} fill="var(--text-dim)">step 2 (twice)</text><text x={410} y={20} fontSize={11} fill="var(--text-dim)">step 3</text>
         </svg>
         <p className="note">The CNO cycle is not drawn: no open source listing all its steps was found. PDG names its neutrino sources: “{s.cnoNeutrinos}” <SourceLinks ids={['pdg-2025']} /></p>
+        <StarsS9 steps={PP_STEPS} />
       </div>
       <Panel id="stars-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/cosmic/stars/hr')}>Stars on the HR diagram →</button>

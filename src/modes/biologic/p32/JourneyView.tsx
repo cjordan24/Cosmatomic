@@ -198,7 +198,7 @@ export default function JourneyView() {
               <li>Next step: the aorta, {transition(JOURNEY[0], JOURNEY[1]).ratio.toFixed(1)} × smaller than the heart. Next again: a red blood cell, about {Math.round(transition(JOURNEY[1], JOURNEY[2]).ratio).toLocaleString('en-GB')} × smaller still.</li>
               <li>Return to the heart: the same part is still selected.</li>
             </ol>
-            <p className="note">Baseline: one adult model heart, mean aorta diameter of adults without aortic disease, a typical red cell size range. Not modelled: blood flow, pressure, heart motion, smaller vessels. Related: <a href="#/biologic/circulation">circulation values</a> · <a href="#/biologic/body?do=coverage">anatomy coverage</a> · <a href="#/biologic/cells?do=division">cell division in 3D</a> · <a href="#/sim/game-of-life?p=biologic" data-testid="biologic-p32-life">Game of Life experiment</a></p>
+            <p className="note">Baseline: one adult model heart, mean aorta diameter of adults without aortic disease, a typical red cell size range. Not modelled: blood flow, pressure, heart motion, smaller vessels. Related: <a href="#/biologic/circulation">circulation values</a> · <a href="#/biologic/body?do=coverage">anatomy coverage</a> · <a href="#/biologic/cells?do=division">cell division in 3D</a> · <a href="#/sim/game-of-life?p=biologic" data-testid="biologic-p32-life">Game of Life experiment</a> · <a href="#/sim/game-of-life?p=biologic-journey" data-testid="biologic-s9-journey-life">Game of Life experiment (this page)</a></p>
           </section>
         </div>
       </div>

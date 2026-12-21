@@ -15,6 +15,7 @@ import { LinePlot } from '@/ui/plots';
 import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { formatSig } from '@/core/units/units';
 import data from '@datasets/meteorology/records.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -49,6 +50,7 @@ export default function RecordsView() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>The global temperature record <ProvenanceBadge cls="observed" title="Observation-based analysis (NOAAGlobalTemp v6.1.0); running means, ranks and decade means derived" /><DepthSwitch /></h1>
           <p className="note">“{D.title}”, {D.years[0]}–{D.years[D.years.length - 1]}, NOAA. <SourceLinks ids={[D.source]} /> Each point is one year's departure from the average of a reference period; the line is a 10-year running mean (our calculation).</p></div>
+        <MetS9 id="records" route="records" />
         <LinePlot ariaLabel="Global temperature departures" width={620} height={300} xLabel="year" yLabel={`°C from ${base === 1991 ? '1991–2020' : '1901–2000'} mean`} series={[{ points: Y.map((y, i) => [y, A[i]] as [number, number]), color: '#9aa6c8', label: 'annual' }, { points: run, color: '#ff7a90', label: '10-year mean' }]} markers={[{ x: year, y: A[yi], color: '#f5c76b' }]} />
         <table className="table-mini" aria-label="Decade means" style={{ maxWidth: 620 }}>
           <thead><tr>{decades.slice(-9).map(([d]) => <th key={d}>{d}s</th>)}</tr></thead>

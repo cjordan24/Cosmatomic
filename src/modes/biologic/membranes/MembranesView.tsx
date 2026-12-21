@@ -14,6 +14,7 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { LinePlot } from '@/ui/plots';
 import { celsiusToKelvin, hodgkinKatzE, nernst, thermalVoltage, type Ions } from '@/core/biology/membrane';
 import data from '@datasets/biology/membranes.json';
+import { S9Link, S9View } from '../s9/entry';
 
 interface Sol { id: string; K: number; Na: number; Cl: number; reference: 'sea' | 'artificial' }
 interface State { id: string; label: string; P: Ions; observed: number[]; calculated: number[] }
@@ -180,8 +181,10 @@ function BilayerTab() {
 export default function MembranesView() {
   const { query } = useRoute();
   const tab = query.get('tab') === 'bilayer' ? 'bilayer' : 'potential';
+  if (query.get('do') === '3d') return <S9View route="membranes" tab={tab} />;
   return (
     <>
+      <S9Link route="membranes" />
       <nav className="view-switch" aria-label="Membrane sections">
         <button className={tab === 'potential' ? 'active' : ''} onClick={() => setQuery({ tab: null })}>Membrane potential</button>
         <button className={tab === 'bilayer' ? 'active' : ''} onClick={() => setQuery({ tab: 'bilayer' })}>Lipid bilayer</button>

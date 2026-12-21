@@ -304,6 +304,7 @@ export default function ProbeLab() {
         <ul className="plab-small plab-list">
           <li><a href="#/spectral/fields">Fields</a> · <a href="#/spectral/room">Room</a> · <a href="#/spectral/optics">Optics</a> · <a href="#/spectral/waveoptics?tab=two">Wave optics: two sources</a> · <a href="#/spectral/acoustics">Acoustics</a> · <a href="#/spectral/roomacoustics">Room acoustics</a></li>
           <li><a href="#/sim/game-of-life?p=spectral" data-testid="spectral-p32-life">Game of Life experiment</a>: colliding Life patterns do not pass through each other or add up. Here two waves overlap, add, and go on unchanged (the medium is linear). That is where the analogy fails.</li>
+          <li><a href="#/sim/game-of-life?p=spectral-lab" data-testid="spectral-s9-lab-life">Game of Life experiment</a> (Stage 9): a glider and a spaceship cross one board; each keeps a speed and shape set by its own pattern under one rule, not by a medium as a wave's speed is here.</li>
         </ul>
       </Panel>
     </>

@@ -17,6 +17,8 @@ import { CU_KA1, cellVolume, coordination, formulaUnits, getCrystal, packingFrac
 import { CrystalScene } from './CrystalScene';
 import { MATERIALS, getMaterial, interpT, pointValue, refractiveIndex, type Material } from './materials';
 import { prettyFormula } from '../molecules/molecules';
+import { S9LifeLink, S9Wrap } from '../s9/S9Panel'; // Phase 32 Stage 9: 2D fallback + Life link
+import { FlatStage, ProjectionSvg, crystalAtoms } from '../s9/S9Fallbacks';
 
 const R = CONSTANTS.NA.value * CONSTANTS.kB.value;
 
@@ -132,9 +134,11 @@ export default function MaterialsView({ id }: { id: string | null }) {
   return (
     <>
       {x ? (
-        <Viewport key={x.id} camera={{ position: [x.a * n * 1.2, x.a * n * 0.9, x.a * n * 1.7], fov: 40 }}>
-          <CrystalScene x={x} n={n} showCell={showCell} showBonds={showBonds} hkl={hkl} />
-        </Viewport>
+        <S9Wrap route="materials" fallback={<FlatStage><ProjectionSvg atoms={crystalAtoms(x, n)} label={`${m.name}, ${n}×${n}×${n} cells`} testid="atomic-s9-materials-flat" /></FlatStage>}>
+          <Viewport key={x.id} camera={{ position: [x.a * n * 1.2, x.a * n * 0.9, x.a * n * 1.7], fov: 40 }}>
+            <CrystalScene x={x} n={n} showCell={showCell} showBonds={showBonds} hkl={hkl} />
+          </Viewport>
+        </S9Wrap>
       ) : (
         <div className="center-stage"><div className="stage-head"><h1>{m.name}</h1><p className="note">{m.category} · no crystal structure bundled. Properties are on the right.</p></div></div>
       )}
@@ -169,6 +173,7 @@ export default function MaterialsView({ id }: { id: string | null }) {
         <div className="slider-row"><span>T</span><input type="range" min={200} max={1500} step={1} value={T} onChange={(e) => setT(Number(e.target.value))} aria-label="Material temperature in kelvin" /><span style={{ fontFamily: 'var(--mono)' }}>{T.toFixed(0)} K</span></div>
         {x && <CrystalPanel m={m} />}
         <PropertyPanel m={m} T={T} />
+        <p className="note" data-testid="atomic-s9-materials-readout">{x ? `Drawn: ${n}×${n}×${n} cells, ${n ** 3 * x.sites.length} atom positions (${x.sites.length} per cell).` : 'No crystal structure is drawn for this material.'} <S9LifeLink route="materials" /></p>
         <RelatedLinks id={`material:${m.id}`} />
         <p className="note" style={{ marginTop: 10 }}>Unknown means no cited value is bundled. Nothing is estimated or copied from another material. Each value is valid only under its stated conditions (temperature, pressure, wavelength).</p>
       </Panel>

@@ -23,6 +23,8 @@ import {
 import { heliocentric } from '@/modes/cosmic/solar-system/ephemeris';
 import { getBody } from '@/modes/cosmic/solar-system/bodies';
 import { jdFromDate } from '@/core/simulation/clock';
+import { S9Panel } from '../s9/S9Panel';
+import { fieldsLayer } from '../s9/builders';
 
 type LayerKey = 'gravity' | 'coulomb' | 'wave' | 'heat';
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -226,6 +228,12 @@ export default function FieldsView() {
               <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: 'var(--mono)' }}><span>{formatSig(k === 'heat' ? T0 : gr.min, 3)}</span><span>{formatSig(gr.max, 3)}</span></div>
             </div>); })}
         </div>
+        {enabled.length > 0 && (() => {
+          const k3 = (enabled as string[]).includes(query.get('l3') ?? '') ? (query.get('l3') as LayerKey) : enabled[0];
+          const g3 = grids[k3];
+          return g3 ? <S9Panel route="fields" title="One layer of the slice as a landscape" control={{ key: 'l3', label: 'Layer', def: enabled[0], value: k3, options: enabled.map((k) => [k, LAYERS[k].label] as [string, string]) }}
+            build={() => fieldsLayer(g3, LAYERS[k3].transform, k3 === 'coulomb' || k3 === 'wave', LAYERS[k3].label, LAYERS[k3].units, k3 === 'coulomb' ? (Math.abs(ctx.coulomb.charges[0].q) * COULOMB_K) / half : undefined, k3 === 'heat' ? T0 : undefined)} dep={g3} /> : null;
+        })()}
       </div>
 
       <Panel id="fields-readout" className="right-panel" title="Readout & layer metadata">

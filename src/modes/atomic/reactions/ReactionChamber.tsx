@@ -20,6 +20,7 @@ import { use3DAvailable } from '@/rendering/Scene3D';
 import { SourceLinks } from '@/ui/SourcesView';
 import { elementBySymbol } from '../atoms/elements';
 import { ATOMIC_LIFE_HREF } from '../context';
+import { S9LifeLink } from '../s9/S9Panel'; // Phase 32 Stage 9: the route's own Life experiment
 import { prettySpecies } from './formula';
 import {
   CHAMBER_REACTIONS, DEFAULT_RX, MAX_AMOUNT, chamberConservation, checkAmount, checkChamberInput, defaultAmounts, encodeAmounts, firstProductIndex,
@@ -136,7 +137,7 @@ export default function ReactionChamber({ initialRx }: { initialRx: string | nul
     <div className="chamber" data-testid="atomic-chamber">
       <div className="stage-head">
         <h1>Reaction chamber</h1>
-        <p className="note">Run a curated reaction with your own amounts, predict what runs out, and check that every atom and charge is still there afterwards. <a href={ATOMIC_LIFE_HREF} data-testid="atomic-life-link">Game of Life experiment</a></p>
+        <p className="note">Run a curated reaction with your own amounts, predict what runs out, and check that every atom and charge is still there afterwards. <a href={ATOMIC_LIFE_HREF} data-testid="atomic-life-link">Game of Life experiment</a> (mode) · <S9LifeLink route="reactions" /> (is anything conserved?)</p>
       </div>
 
       <ol className="chamber-steps" aria-label="Guided path">

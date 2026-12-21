@@ -17,6 +17,7 @@ import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { formatSig } from '@/core/units/units';
 import { coriolisAccel, coriolisParam, dropletsPerDrop, fallTime, inertialRadius, OMEGA, RAYLEIGH_FREE, rayleighThreshold, turntablePath } from '@/core/meteorology/motion';
 import data from '@datasets/meteorology/motion.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -53,6 +54,7 @@ function Coriolis() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>The Coriolis effect <ProvenanceBadge cls="illustrative" title="Turntable: exact kinematics of straight-line motion seen from a rotating frame" /><DepthSwitch /></h1>
           <p className="note">A puck slides straight out from the centre of a spinning table. Seen from the room it moves in a straight line; seen by someone riding the table, its track bends. Air moving over the turning Earth does the same.</p></div>
+        <MetS9 id="motion-coriolis" route="motion" />
         <svg viewBox="-180 -180 360 360" role="img" aria-label="Turntable path" style={{ width: '100%', maxWidth: 360 }}>
           <circle r={R} fill="none" stroke="var(--line)" /><circle r={3} fill="var(--text-dim)" />
           <line x1={0} y1={0} x2={1.6 * sc} y2={0} stroke="#9aa6c8" strokeDasharray="5 4" />
@@ -95,6 +97,7 @@ function Convection() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Convection <ProvenanceBadge cls="derived" title="Rayleigh's 1916 criterion with his own air values; cells drawn schematically" /><DepthSwitch /></h1>
           <p className="note">Warm air below cold air is top-heavy, but viscosity and heat conduction resist overturning. Past a threshold the layer breaks into rolls: warm air rises, cool air sinks.</p></div>
+        <MetS9 id="motion-convection" route="motion" />
         <svg viewBox="0 0 560 170" role="img" aria-label="Convection cells" style={{ width: '100%', maxWidth: 560 }}>
           <rect x={10} y={20} width={540} height={110} fill="url(#cvg)" stroke="var(--line)" />
           <defs><linearGradient id="cvg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stopColor="#ff7a90" stopOpacity={0.35} /><stop offset="1" stopColor={ON} stopOpacity={0.25} /></linearGradient></defs>
@@ -133,6 +136,7 @@ function Clouds() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Clouds <ProvenanceBadge cls="observed" title="Base heights: NWS (approximate, mid-latitudes)" /><DepthSwitch /></h1>
           <p className="note">NWS: a cloud is “{D.clouds.cloudDef}” <SourceLinks ids={['nws-glossary']} /> Bars show each genus's typical base height. “{Z.note}” <SourceLinks ids={[Z.source]} /></p></div>
+        <MetS9 id="motion-clouds" route="motion" />
         <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Cloud base heights" style={{ width: '100%', maxWidth: W }}>
           {[0, 10000, 20000, 30000].map((ft) => <g key={ft}><line x1={60} x2={W - 10} y1={y(ft)} y2={y(ft)} stroke="var(--line)" /><text x={54} y={y(ft) + 4} textAnchor="end" fontSize={10} fill="var(--text-dim)">{ft.toLocaleString('en-US')} ft</text></g>)}
           {G.map((x, i) => { const cx = 80 + i * 51; return <g key={x.g} style={{ cursor: 'pointer' }} onClick={() => setQuery({ cloud: x.g })}><rect x={cx} y={y(x.base[1])} width={34} height={Math.max(3, y(x.base[0]) - y(x.base[1]))} rx={8} fill={LVL_COL[x.lvl]} opacity={x.g === sel.g ? 0.9 : 0.4} /><text x={cx + 17} y={H - 12} textAnchor="middle" fontSize={9} fill="var(--text)" transform={`rotate(-25 ${cx + 17} ${H - 12})`}>{x.g}</text></g>; })}
@@ -165,6 +169,7 @@ function Rain() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>How rain forms <ProvenanceBadge cls="observed" title="Drop sizes and fall speeds after Lull (1959), via USGS" /><DepthSwitch /></h1>
           <p className="note">“{Z.droplet}” “{Z.fall}” “{Z.million}” <SourceLinks ids={[Z.source]} /></p></div>
+        <MetS9 id="motion-rain" route="motion" />
         <table className="table-mini" aria-label="Precipitation size and speed">
           <thead><tr><th>intensity</th><th>cm/h</th><th>median diameter (mm)</th><th>fall speed (m/s)</th><th>drops per m² per s</th></tr></thead>
           <tbody>{U.rows.map((r: [string, number, number, number, number]) => <tr key={r[0]}><td>{r[0]}</td><td>{r[1]}</td><td>{r[2]}</td><td>{r[3]}</td><td>{r[4].toLocaleString('en-US')}</td></tr>)}</tbody>
@@ -200,6 +205,7 @@ function Water() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Where Earth's water is <ProvenanceBadge cls="observed" title="An estimate (Shiklomanov 1993) via USGS" /><DepthSwitch /></h1>
           <p className="note">“{U.quote}” Bars are on a logarithmic scale — each step is ten times more. <SourceLinks ids={[U.source]} /></p></div>
+        <MetS9 id="motion-water" route="motion" />
         <svg viewBox="0 0 600 300" role="img" aria-label="Water reservoirs" style={{ width: '100%', maxWidth: 600 }}>
           {U.rows.map((r: [string, number, number], i: number) => <g key={r[0]}><text x={210} y={22 + i * 27} textAnchor="end" fontSize={11} fill="var(--text)">{r[0]}</text><rect x={218} y={10 + i * 27} width={(Math.log10(r[1]) / max) * 300} height={16} fill={r[0] === 'Atmosphere' ? '#f5c76b' : ON} opacity={0.75} /><text x={224 + (Math.log10(r[1]) / max) * 300} y={22 + i * 27} fontSize={10} fill="var(--text-dim)">{r[1].toLocaleString('en-US')} km³ ({r[2]} %)</text></g>)}
         </svg>
@@ -233,6 +239,7 @@ function Circulation() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>The global circulation <ProvenanceBadge cls="illustrative" title="Three-cell picture from NWS training material; a simplification of the real circulation" /><DepthSwitch /></h1>
           <p className="note">“{Z.winds}” <SourceLinks ids={[Z.source]} /></p></div>
+        <MetS9 id="motion-circulation" route="motion" />
         <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Three-cell circulation" style={{ width: '100%', maxWidth: W }}>
           <rect x={40} y={200} width={W - 80} height={14} fill="#3b5a3a" opacity={0.6} />
           {cells.map(([n, a, b, direct]) => { const cx = (x(a) + x(b)) / 2, rx = (x(b) - x(a)) / 2 - 6; return <g key={n}><ellipse cx={cx} cy={140} rx={rx} ry={52} fill="none" stroke={direct ? '#ff7a90' : ON} strokeWidth={2} /><text x={cx} y={144} textAnchor="middle" fontSize={13} fill="var(--text)">{n}</text></g>; })}

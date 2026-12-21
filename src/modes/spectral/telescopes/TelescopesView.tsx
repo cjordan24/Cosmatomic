@@ -18,6 +18,8 @@ import {
   airyAngle, airyFirstRing, airyHalfLight, airyIntensity, airyIntensityFast, airyRadiusFocal, airyZero, doubleStar, focalLength, plateScaleArcsecPerMm,
   slitPairMidpoint, toArcsec,
 } from '@/core/physics/optics/telescopes';
+import { S9Panel } from '../s9/S9Panel';
+import { telescopeAiry, telescopeInstruments, telescopeResolve } from '../s9/builders';
 
 type Tab = 'airy' | 'resolve' | 'instruments';
 const TABS: [Tab, string][] = [['airy', 'Airy pattern'], ['resolve', 'Resolving two stars'], ['instruments', 'Hubble and JWST']];
@@ -67,6 +69,7 @@ function AiryTab() {
           <div style={{ flex: '1 1 340px', maxWidth: 380 }}><LinePlot ariaLabel="Airy intensity" width={360} height={240} xLabel="Airy's n = (2π/λ) a sin θ" yLabel="intensity / centre" yLog yDomain={[1e-4, 1.2]} series={[{ points: ns.map((n) => [n, Math.max(airyIntensity(n), 1e-5)] as [number, number]), color: wavelengthToColor(wl) }]}
             vLines={[{ x: 3.832, label: '3·832', color: '#888' }, { x: 7.14, label: '', color: '#ff7a90' }, { x: airyZero(2), label: '7.016 / Airy 7·14', color: '#7df9ff' }]} /></div>
         </div>
+        <S9Panel route="telescopes" tab="airy" title="Airy pattern on a patch of sky" control={{ key: 'wl', label: 'Wavelength', unit: 'nm', def: 550, value: wl, min: 380, max: 750, step: 1 }} build={() => telescopeAiry(D, wl)} />
         <p className="note" style={{ fontSize: 10.5 }}>Airy's own table puts the second black ring at n = 7·14; his integral, computed here, vanishes at n = 7.016 (both marked). His third black ring, 10·17, agrees with the integral.</p>
       </div>
       <Panel id="ts-airy-readout" className="right-panel" title="Rings">
@@ -110,6 +113,7 @@ function ResolveTab() {
           <Image2D f={f} extent={9} color={wavelengthToColor(wl)} label="Two stars (log brightness)" />
           <div style={{ flex: '1 1 340px', maxWidth: 380 }}><LinePlot ariaLabel="Profile through both stars" width={360} height={240} xLabel="angle along the pair (″)" yLabel="relative intensity" yDomain={[0, 1.05]} series={[{ points: xs.map((x, i) => [toArcsec(x), prof[i] / peak] as [number, number]), color: wavelengthToColor(wl) }]} /></div>
         </div>
+        <S9Panel route="telescopes" tab="resolve" title="Two stars as a surface" control={{ key: 'sep', label: 'Separation (× first dark ring)', def: 1, value: sep, min: 0.2, max: 3, step: 0.01 }} build={() => telescopeResolve(D, wl, sep)} />
       </div>
       <Panel id="ts-res-readout" className="right-panel" title="Resolution">
         <dl className="kv" aria-label="Resolution result">
@@ -151,6 +155,7 @@ function InstrumentsTab() {
           <tbody>{SCOPES.map((s) => { const inR = wl >= s.range[0] && wl <= s.range[1]; return <tr key={s.id}><td style={{ fontFamily: 'var(--font)' }}>{s.name}</td><td>{s.D}</td><td>{s.N}</td><td>{formatSig(s.F ?? focalLength(s.N, s.D), 4)}{s.F ? ' (stated)' : ''}</td><td>{formatSig(plateScaleArcsecPerMm(s.F ?? focalLength(s.N, s.D)), 3)}</td><td>{inR ? formatSig(toArcsec(airyAngle(wl * 1e-6, s.D)), 3) : <span className="unknown">outside its range</span>}</td><td>{inR ? formatSig(airyRadiusFocal(wl * 1e-6, s.N) * 1e6, 3) : ''}</td></tr>; })}</tbody>
         </table>
         {SCOPES.map((s) => <p key={s.id} className="note" style={{ fontSize: 10.5 }}>{s.name}: {s.note} <SourceLinks ids={[s.source]} /></p>)}
+        <S9Panel route="telescopes" tab="instruments" title="Diffraction limit against wavelength" control={{ key: 'wl', label: 'Wavelength', unit: 'µm', def: 1, value: wl, min: 0.1, max: 28, log: true }} build={() => telescopeInstruments(wl, SCOPES)} />
       </div>
       <Panel id="ts-ins-readout" className="right-panel" title="Checks">
         <dl className="kv" aria-label="Instrument result">
