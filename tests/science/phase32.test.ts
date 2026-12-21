@@ -99,7 +99,7 @@ describe('address state', () => {
 
 describe('Phase 32 privacy', () => {
   it('new views neither store nor send data', () => {
-    for (const dir of ['src/modes/sim/life', 'src/modes/sim/dimensions', 'src/modes/sim/perception', 'src/rendering', 'src/shared/simulation', 'src/modes/environments/traditions']) {
+    for (const dir of ['src/modes/sim/life', 'src/modes/sim/dimensions', 'src/modes/sim/perception', 'src/rendering', 'src/shared/simulation', 'src/modes/environments/traditions', 'src/modes/sim/quantum', 'src/modes/sim/frontier', 'src/modes/sim/cosmos', 'src/modes/sim/timekeeping', 'src/modes/sim/senses', 'src/modes/sim/attention', 'src/modes/biologic/p32']) {
       for (const f of readdirSync(dir).filter((x) => /\.tsx?$/.test(x))) {
         const code = readFileSync(`${dir}/${f}`, 'utf8');
         expect(code, `${dir}/${f}`).not.toMatch(/localStorage|sessionStorage|indexedDB|fetch\(|XMLHttpRequest|sendBeacon|WebSocket/);
@@ -114,12 +114,16 @@ describe('Phase 32 coverage', () => {
     const s = coverageSummary(SPECS);
     expect(s.placements).toBe(93);
     expect(s.sections).toBe(23);
-    expect(s.sectionsDone).toEqual(['dimensions/geometry', 'time/relativity', 'perception/memory', 'traditions/origins', 'traditions/myth', 'traditions/mind', 'traditions/society', 'traditions/science']);
-    // 3 + 6 + 3 from the first three hubs, then every Traditions section: 5 + 3 + 6 + 3 + 4
-    const size = (spec: EnvironmentSpec, id: string) => spec.sections.find((x) => x.id === id)!.concepts.length;
-    const expected = size(DIM, 'geometry') + size(TIME, 'relativity') + size(PER, 'memory') + TRA.sections.reduce((n, x) => n + x.concepts.length, 0);
-    expect(expected).toBe(33);
+    // a section counts as done only when every one of its concepts has an action and the section has a lead and a Life experiment
+    const done = SPECS.flatMap((sp) => sp.sections.filter((x) => x.action && x.life && x.concepts.every((c) => x.actions?.[c])).map((x) => `${sp.id}/${x.id}`));
+    expect(s.sectionsDone).toEqual(done);
+    expect(s.sectionsDone).toEqual(expect.arrayContaining(['dimensions/geometry', 'time/relativity', 'perception/memory', 'traditions/origins', 'traditions/myth', 'traditions/mind', 'traditions/society', 'traditions/science']));
+    const expected = SPECS.flatMap((sp) => sp.sections).filter((x) => x.action && x.life).reduce((n, x) => n + x.concepts.filter((c) => x.actions?.[c]).length, 0);
     expect(s.covered).toBe(expected);
+    // Stage 7: every placement of the four hubs is covered
+    expect(s.covered).toBe(93);
+    expect(s.sectionsDone).toHaveLength(23);
+    for (const sp of SPECS) for (const d of sp.distinctions ?? []) expect(d.action, `${sp.id} card ${d.title}`).toBeDefined();
     for (const r of coverageRows(SPECS)) if (r.status === 'covered') expect(r.action).toMatch(/^#\//);
   });
 });

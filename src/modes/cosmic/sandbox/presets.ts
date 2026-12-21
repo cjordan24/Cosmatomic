@@ -17,7 +17,7 @@ const SUN_MASS = getBody('sun')!.massKg!;
  * monthly wobble about the barycentre (±4 670 km, ±12.5 m/s), which is wrong for a point mass
  * orbiting alone.
  */
-function fromEphemeris(ids: string[], jd: number): SBody[] {
+export function fromEphemeris(ids: string[], jd: number): SBody[] {
   const h = 0.01; // days
   const withMoon = ids.includes('moon');
   return toBarycentric(ids.map((id) => {

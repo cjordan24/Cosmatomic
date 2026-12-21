@@ -15,6 +15,9 @@ import { LinePlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { sphereArea, sphereVolume, surfaceToVolume, volumeRatio } from '@/core/biology/cellGeometry';
 import data from '@datasets/biology/cells.json';
+import { lazy, Suspense } from 'react';
+/** Phase 32: #/biologic/cells?do=division opens cell division in 3D */
+const DivisionView = lazy(() => import('../p32/DivisionView'));
 
 interface Def { term: string; text: string; url?: string }
 const D = data as unknown as { nigms: Def[]; nhgri: Def[]; comparison: { caption: string; rows: [string, string][]; where: string }; fractions: { id: string; label: string; share: { value: number; kind: string }; quote: string; where: string }[]; membrane: { quote: string; where: string } };
@@ -203,6 +206,12 @@ function ScalingTab() {
 }
 
 export default function CellsView() {
+  const { query } = useRoute();
+  if (query.get('do') === 'division') return <Suspense fallback={null}><DivisionView /></Suspense>;
+  return <CellsPage />;
+}
+
+function CellsPage() {
   const { query } = useRoute();
   const tab = query.get('tab') === 'scaling' ? 'scaling' : 'compare';
   return (

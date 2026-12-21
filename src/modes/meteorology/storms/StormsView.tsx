@@ -13,6 +13,11 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { efScale, heatIndexF, isBlizzard, ktToMph, saffirSimpson, windChillF } from '@/core/meteorology/storms';
 import data from '@datasets/meteorology/storms.json';
+import { lazy, Suspense } from 'react';
+
+/** Phase 32, Stage 8: the 3D thunderstorm cross-section (lazy; shown with ?do=cross or ?do=region). */
+const StormCrossLab = lazy(() => import('./StormCrossLab'));
+const P32_DO = ['cross', 'region'];
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -144,7 +149,8 @@ function Lab({ id }: { id: string }) {
 export default function StormsView() {
   const { query } = useRoute();
   const S = D.storms as any[];
-  const st = S.find((x) => x.id === query.get('storm')) ?? S[0];
+  const p32 = P32_DO.includes(query.get('do') ?? '');
+  const st = S.find((x) => x.id === (query.get('storm') ?? (p32 ? 'thunderstorm' : null))) ?? S[0];
   const stage = Math.round(num(query, 'stage', 1, 0, Math.max(0, st.stages.length - 1)));
   return (
     <>
@@ -177,6 +183,11 @@ export default function StormsView() {
           {st.id === 'hurricane' ? <p className="note">“{D.sshws.q}” <SourceLinks ids={[D.sshws.s]} /> Finding: {D.sshws.oldFinding}</p> : null}
           {st.id === 'winter' ? <p className="note">NWS: “{st.blizzard.q}” <SourceLinks ids={[st.blizzard.s]} /></p> : null}
         </AtDepth>
+        {p32 && st.id === 'thunderstorm'
+          ? <Suspense fallback={<p className="note">Loading the storm cross-section…</p>}><StormCrossLab /></Suspense>
+          : ['thunderstorm', 'tornado', 'monsoon'].includes(st.id)
+            ? <p><button className="chip" data-testid="met-p32-open" onClick={() => setQuery({ storm: 'thunderstorm', do: 'cross' })}>Explore a thunderstorm in 3D: from atmosphere to storm →</button></p>
+            : null}
       </div>
       <Panel id="st-detail" className="right-panel" title="When, where and when it happened">
         {st.season ? <p className="note"><b>Where and when:</b> “{st.season.q}” {st.season.q2 ? <>“{st.season.q2}” </> : null}<SourceLinks ids={[st.season.s]} /></p> : null}

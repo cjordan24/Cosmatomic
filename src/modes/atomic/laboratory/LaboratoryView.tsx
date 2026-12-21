@@ -13,6 +13,7 @@ import { LabScene } from './LabScene';
 import { useLab, type Tool, type OptInfo } from './store';
 import { VGFF_VERSION } from './forcefield';
 import type { Structure as S } from './builder';
+import { LabHandOff } from '../HandOff'; // Phase 32: element context from the atom viewer
 
 let optWorker: Worker | null = null;
 let optRun = 0;
@@ -114,6 +115,7 @@ export default function LaboratoryView() {
       </Viewport>
 
       <Panel id="lab-tools" className="left-panel" title="Laboratory · builder">
+        <LabHandOff />
         <div className="section-title" style={{ marginTop: 0 }}>Tool</div>
         <div className="chip-row" role="toolbar" aria-label="Builder tools">
           {TOOLS.map((t) => <button key={t.id} className={`chip ${tool === t.id ? 'active' : ''}`} title={t.hint} onClick={() => lab.set({ tool: t.id, pendingAtom: null, selectedBond: null, notice: null })}>{t.label}</button>)}

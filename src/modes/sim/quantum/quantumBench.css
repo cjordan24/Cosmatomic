@@ -1,0 +1,12 @@
+/* Phase 32, Stage 7: quantum-bench */
+.qb-wrap { position: relative; width: 100%; }
+.qb-flat { display: block; width: 100%; max-width: 720px; margin: 0 auto; aspect-ratio: 600 / 340; }
+.qb-panel { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.qb-panel h3:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.qb-lines { margin: 6px 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px; }
+.qb-steps { margin: 6px 0; padding-left: 20px; font-size: 13px; display: grid; gap: 2px; }
+.qb-concept { margin: 10px 0 0; border-left: 3px solid var(--line); padding-left: 10px; }
+.qb-concept blockquote { margin: 4px 0; }
+.qb-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; list-style: none; padding: 0; margin: 6px 0; font-size: 12px; }
+.qb-swatch { display: inline-block; width: 12px; height: 4px; margin-right: 6px; vertical-align: 3px; }
+.qb-panel .chip.primary { color: var(--text); border-color: var(--accent); }

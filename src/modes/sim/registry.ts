@@ -15,6 +15,13 @@ import { SPECS as PERCEPTION_SPECS } from './perception/specs';
 // Phase 32
 import { SPECS as LIFE_SPECS } from './life/specs';
 import { SPECS as TRADITIONS_SPECS } from './traditions/specs';
+// Phase 32, Stage 7
+import { SPECS as QUANTUM_SPECS } from './quantum/specs';
+import { SPECS as SENSES_SPECS } from './senses/specs';
+import { SPECS as FRONTIER_SPECS } from './frontier/specs';
+import { SPECS as ATTENTION_SPECS } from './attention/specs';
+import { SPECS as TIMEKEEPING_SPECS } from './timekeeping/specs';
+import { SPECS as COSMOS_SPECS } from './cosmos/specs';
 
 export const SIMULATIONS: SimulationSpec[] = [
   ...BIOLOGY_SPECS,
@@ -26,6 +33,12 @@ export const SIMULATIONS: SimulationSpec[] = [
   ...PERCEPTION_SPECS,
   ...LIFE_SPECS,
   ...TRADITIONS_SPECS,
+  ...QUANTUM_SPECS,
+  ...SENSES_SPECS,
+  ...FRONTIER_SPECS,
+  ...ATTENTION_SPECS,
+  ...TIMEKEEPING_SPECS,
+  ...COSMOS_SPECS,
   ...EXISTING_SIMS,
 ];
 

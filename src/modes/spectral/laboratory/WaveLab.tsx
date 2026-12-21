@@ -9,7 +9,7 @@
 import { Probe, TimeSeriesView } from '@/ui/instruments';
 import { TimeSeries } from '@/shared/instruments/instruments';
 import { RelatedLinks } from '@/ui/RelatedLinks';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
@@ -212,7 +212,16 @@ function Canvas2D({ c, s, tRef }: { c: LabConfig; s: Setup; tRef: React.MutableR
   return <canvas ref={ref} width={560} height={360} className="wave-canvas" aria-label={c.demo === 'interference' ? 'Two-source interference field' : 'Doppler wavefronts'} />;
 }
 
+const ProbeLab = lazy(() => import('./ProbeLab'));
+
+/** #/spectral/lab?do=probe opens the Phase 32 probe experiment; every other address is the demonstration lab below. */
 export default function WaveLab() {
+  const { query } = useRoute();
+  if (query.get('do') === 'probe') return <Suspense fallback={<div className="center-stage"><p className="note">Loading the probe experiment…</p></div>}><ProbeLab /></Suspense>;
+  return <WaveLabDemos />;
+}
+
+function WaveLabDemos() {
   const { query } = useRoute();
   const c = useMemo(() => readConfig(query), [query]);
   const s = useSetup(c);
@@ -294,6 +303,7 @@ export default function WaveLab() {
         </select>
         <p className="note" style={{ fontSize: 10.5 }}>{s.med.model}. <SourceLinks ids={s.med.sources} /></p>
         <RelatedLinks id={`wave:sound-${s.med.id}`} title={null} />
+        <p className="note" style={{ fontSize: 11 }}><a href="#/spectral/lab?do=probe" data-testid="spectral-p32-probe-link">Probe experiment (3D): emitter, obstacle and probe</a> · <a href="#/sim/game-of-life?p=spectral">Game of Life experiment</a></p>
         {s.med.validity.map((v) => <p key={v} className="note" style={{ fontSize: 10.5, margin: '2px 0' }}>• {v}</p>)}
       </Panel>
 

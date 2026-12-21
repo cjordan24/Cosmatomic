@@ -4,7 +4,7 @@ Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-as
 
 ## Working state
 
-- Worktree `~/Desktop/voyager ventures/Cosmatomic-phase32`, branch `phase32/interactive-3d`, from `main` at `423856b`. Stages 1–5 committed (`5e8aa32`, `16eafb8`, `3396915`, Stage 5 = `5273f28`, handoff `e92810a`). Stage 6 = `23409b8`. Stages 1–6 are all pushed to origin (2026-12-20). No PR, nothing deployed. Each commit, push and deploy needs the owner's approval.
+- Worktree `~/Desktop/voyager ventures/Cosmatomic-phase32`, branch `phase32/interactive-3d`, from `main` at `423856b`. Stages 7–8 added 2026-12-21 (see below). Stages 1–5 committed (`5e8aa32`, `16eafb8`, `3396915`, Stage 5 = `5273f28`, handoff `e92810a`). Stage 6 = `23409b8`. Stages 1–6 are all pushed to origin (2026-12-20). No PR, nothing deployed. Each commit, push and deploy needs the owner's approval.
 - Other worktrees (`Cosmatomic`, `-phase31`, `-research`, `-expansion`) untouched.
 - After any browser run: `git checkout -- screenshots` (tracked Phase 28/31 captures get rewritten). New captures go to `screenshots/phase-32/` (untracked).
 
@@ -105,9 +105,59 @@ These come from `src/App.tsx`. Audit each before building. The lead experience f
 - The `game-of-life` sim has no source yet (`sources: []`). A citation needs to go through the research pipeline.
 - `agency-field` and `misdirection-stage` have no source and add no factual claim. Readings and guesses are React state inside `data-private`.
 
+### Stages 7–8 (2026-12-21): every hub section, and the six modes' leading experiences
+
+Built by parallel builders, each in its own folder, then integrated (registry, hub specs, Life presets, tests). All new 3D goes through `Scene3D` (on-demand, camera buttons, text description, 2D fallback with `gl=off` / no WebGL / "Flat view"). Procedural geometry only; no new assets. Statements about theories, findings and history are pulled at runtime from the concept pages (`getConcept`) and shown as "From the concept page"; numbers are labelled as a model's calculation or as illustrative.
+
+**Stage 7 — new hub simulations (15 sections, one sim per section unless noted)**
+
+| Section | Sim (folder) | Entries (`do=`) |
+|---|---|---|
+| dimensions/quantum | `quantum-bench` (`sim/quantum`) | slit, phase, whichpath, decohere, bell, uncertainty, box, tunnel, photo |
+| dimensions/interpretations | `measurement-chain` (`sim/frontier`) | chain, overlay, branch, box, friend |
+| dimensions/extra | `compact-dimension` (`sim/frontier`) | zoom, count, search |
+| dimensions/hidden | `hidden-evidence` (`sim/cosmos`, SPARC data reused) | rotation, expansion, detector, bands |
+| dimensions/multiverse | `testability-map` (`sim/frontier`) | bubbles, test |
+| time/arrow | `entropy-box` (`sim/cosmos`, urn model reused) | urn, trials, reverse |
+| time/cosmic | `expansion-grid` (`sim/cosmos`) | age, hubble |
+| time/keeping | `clock-chain` (`sim/timekeeping`) | second, utc, gps, calendar, tick |
+| time/body | `day-cycle` (`sim/timekeeping`) | shift, stage |
+| time/mind | `attention-room` (`sim/attention`, shared with perception/attention) | interval, cue, replay |
+| time/philosophy | `block-universe` (`sim/timekeeping`) | views, loop |
+| perception/senses | `sense-path` (`sim/senses`, HH / GHK / reduced eye reused) | light, adapt, sync, spike, synapse, rest, receptors |
+| perception/attention | `attention-room` | track, illusion, reveal, hick |
+| perception/sleep | `sleep-night` (`sim/senses`) | theories, scrub, reports, compare |
+| perception/belief | `pattern-evidence` (`sim/attention`) | select, placebo, cluster, motion, imitate |
+
+Every section has a lead action, one action per concept and its own Life experiment; every intro card of the four hubs has an action. **Coverage: 93 / 93 placements, 23 / 23 sections** (`phase32.test.ts` asserts it).
+
+**Life lab**: new options `sameRun`, `groups`, `spreadB`, `subsampleB`, `patch`, `driftB` (illustrative), `regions`, `rules` (switchable, variants labelled: `B3/S1234`), `curve` (live-count chart). 15 new section presets + one per mode (`atomic`, `biologic`, `engineering`, `meteorology`, `cosmic`, `spectral`, at `#/sim/game-of-life?p=<mode>`). Their stated outcomes are checked in `tests/science/phase32-stage7-life.test.ts` (e.g. eater absorbs the glider, one cell along it breaks; head-on gliders annihilate; beacon totals 64↔48 vs constant 56).
+
+**Stage 8 — the six modes' leading experiences**
+
+| Mode | Address | What |
+|---|---|---|
+| Atomic | `#/atomic?sel=<Z>`, `#/atomic/element/<Z>?back=…`, `#/atomic/lab?el=<Z>`; `#/atomic/reactions?do=chamber&rx=…&n=…` | element hand-off table → atom → lab and back; reaction chamber (52 curated reactions, amounts, private prediction, run/step, 3D before/after, atom and charge conservation table, rejected input kept) |
+| Biologic | `#/biologic/zoom?do=journey`, `#/biologic/cells?do=division`, `#/biologic/body?do=coverage` | heart → aorta → red cell with scale bars and return; 3D mitosis stages with healthy/affected toggle (sourced text); anatomy coverage table (8 animals × 12 systems) |
+| Engineering | `#/engineering/machines?tab=mechanisms&do=winch` | assembly builder (gears, axles, drum, levers, ramps, linkages), rejections with reasons, undo, `asm=` description; 12→36 exact: reverses, ⅓ speed, 3× torque; losses separate |
+| Meteorology | `#/meteorology/storms?do=cross` / `do=region` | parcel-theory storm cross-section (CAPE, LFC, EL, w_max = √(2·CAPE) labelled upper bound), life-cycle scrub, flow-line picker, four kinds kept apart; no sourced case in the app (slot says so) |
+| Cosmic | `#/cosmic/sandbox?do=compare&scenario=…` (map planets link to it) | baseline vs one change (speed, mass, remove a body) with the existing n-body integrator |
+| Spectral | `#/spectral/lab?do=probe` | emitter / obstacle / probe on the app's FDTD solver; probe trace + DFT; λ measured in the field |
+
+Fixes during integration: drei `Html` labels in the timekeeping scenes threw `removeChild` on unmount → replaced by `TextSprite`; the pattern-evidence 3D chunk was statically imported → shared types moved to `patternScene.ts`.
+
+Test results (2026-12-21): `npm run typecheck` clean · `npm test` 2,005 / 2,005 (131 files) · `npm run data:validate` passes · `npm run build` passes · new `tests/e2e/phase32-stage7.spec.ts` 92 / 92 (every new entry: 3D canvas not blank, an interaction where given, `gl=off` fallback; every new Life preset; map → sandbox and lab → probe links; coverage page). Full browser suite **279 / 279 passed** (17.8 min, headless Chromium with SwiftShader).
+
+Honesty notes and open decisions:
+- Visible range in `sense-path` comes from ISO 21348 band data already in the app (380–760 nm); no concept page states a range.
+- `day-cycle` cites the two two-process sources the existing `circadian-two-process` sim cites; `hidden-evidence` cites `lelli-2016-sparc` and `nfw-1997` (used by the reused SPARC explorer). No concept page cites these; strict reading would set `sources: []`.
+- Illustrative values are labelled: GPS−TAI 19 s, 32 768 Hz quartz, H₀ = 70 in the dark-energy entry, work function φ, detector event, band layers' example sources.
+- No multi-species 3D anatomy: no verified species models exist; the coverage table shows the gap.
+- Not checked on a real device; 390 px not checked for the new pages beyond the existing layout tests. Snapshot dialog not exercised.
+
 ## Next exact task
 
-Stage 7: the open sections of Dimensions (quantum, interpretations, extra, hidden, multiverse), Time (arrow, cosmic, keeping, body, mind, philosophy) and Perception (senses, attention, sleep, belief), in testable batches (brief lines 85-328), then the six remaining modes. Items still open from Stages 5–6: the visuals `mys2-vis-transmission-evidence`, `mys-evidence-ladder`, `mys2-vis-archaeological-layer`, `mys2-vis-institutions-and-records` (the trace is related but not built to that spec), `mys2-vis-mechanism-vs-appearance` (the agency field is related) and `mys-chymistry-workflow` are NOT built; no link has kind `reference`; the evidence desk has no sample or method field; at 390 px the 3D archive carries no in-scene names.
+Phase 32 is feature-complete against the brief's coverage registry. Remaining polish: browser/visual review of each new scene at 390 px and 1440 px; per-route coverage of the six modes' other tabs (only each mode's leading experience was built); the open visual specs listed above; mark the old `reaction-time`, `muller-lyer` and `time-reproduction` readouts `data-private`.
 
 ## Resume
 

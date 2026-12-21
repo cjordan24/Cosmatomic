@@ -6,7 +6,7 @@
  * organ's quoted facts (NCI SEER, NHLBI, NIDDK) and the model's own size and volume from the full-resolution files.
  * The ten organ systems are listed as SEER names them.
  */
-import { Suspense, useEffect, useMemo } from 'react';
+import { lazy, Suspense, useEffect, useMemo } from 'react';
 import * as THREE from 'three';
 import { OrbitControls, useGLTF } from '@react-three/drei';
 import { useThree } from '@react-three/fiber';
@@ -16,6 +16,9 @@ import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { Viewport } from '@/rendering/Viewport';
 import data from '@datasets/biology/body.json';
+
+/** Phase 32: #/biologic/body?do=coverage opens the anatomy coverage table */
+const CoverageView = lazy(() => import('../p32/CoverageView'));
 
 interface Fact { text: string; source: string; url: string }
 interface Organ { id: string; label: string; system: string; note: string | null; facts: Fact[]; model: { files: number; volumeCm3: number; extentMm: number[]; boundsMm: { min: number[]; max: number[] }; trianglesFull: number; trianglesDecimated: number } }
@@ -84,6 +87,12 @@ function BodyModel({ sel, hidden, iso }: { sel: string | null; hidden: Set<strin
 
 export default function BodyView() {
   const { query } = useRoute();
+  if (query.get('do') === 'coverage') return <Suspense fallback={null}><CoverageView /></Suspense>;
+  return <HumanBody />;
+}
+
+function HumanBody() {
+  const { query } = useRoute();
   const sel = ORGANS.some((o) => o.id === query.get('sel')) ? query.get('sel') : null;
   const hidden = new Set((query.get('hide') ?? '').split(',').filter(Boolean));
   const iso = query.get('iso') === '1';
@@ -108,6 +117,7 @@ export default function BodyView() {
         <h4 style={{ margin: '12px 0 4px' }}>Organ systems</h4>
         <p className="note" style={{ margin: 0 }}>“{B.systems.quote}” {B.systems.list.join(' · ')} <SourceLinks ids={['seer-training']} /></p>
         <p className="note">Shown here: {[...new Set(ORGANS.map((x) => x.system))].join(', ')}. Muscles, glands, vessels and the reproductive and lymphatic organs are not in this model.</p>
+        <p className="note" data-testid="biologic-p32-body-links"><a href="#/biologic/body?do=coverage">Anatomy coverage: 8 animals × systems</a> · <a href="#/biologic/zoom?do=journey">Heart → vessel → blood cell</a> · <a href="#/biologic/cells?do=division">Cell division in 3D</a> · <a href="#/sim/game-of-life?p=biologic">Game of Life experiment</a></p>
       </Panel>
       <div className="center-stage" style={{ padding: 0 }}>
         <div style={{ position: 'absolute', inset: 0 }} aria-label="3D human body" data-ready="1">

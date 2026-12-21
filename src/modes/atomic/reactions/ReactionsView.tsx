@@ -12,8 +12,10 @@ import { prettySpecies } from './formula';
 import { REACTIONS, analyseInput, getReaction, toEquation, type Analysis, type CuratedReaction } from './library';
 import { SourceLinks } from '@/ui/SourcesView';
 import manifest from '@datasets/manifests/reactions.manifest.json';
+import { chamberHref } from '../context';
 
 const Thermo = lazy(() => import('./ThermoPanel'));
+const ReactionChamber = lazy(() => import('./ReactionChamber')); // Phase 32: #/atomic/reactions?do=chamber
 
 const CONTEXTS = ['all', 'combustion', 'industrial', 'acid-base', 'precipitation', 'redox', 'atmospheric', 'interstellar', 'biological', 'geochemical'];
 
@@ -105,6 +107,8 @@ function SpeciesCards({ r }: { r: CuratedReaction }) {
 }
 
 export default function ReactionsView({ id }: { id: string | null }) {
+  const { query } = useRoute();
+  const chamber = query.get('do') === 'chamber';
   const [ctx, setCtx] = useState('all');
   const [filter, setFilter] = useState('');
   const r = (id && getReaction(id)) || null;
@@ -127,7 +131,7 @@ export default function ReactionsView({ id }: { id: string | null }) {
       </Panel>
 
       <div className="center-stage">
-        {r && eq ? (
+        {chamber ? <Suspense fallback={<p className="note">Loading the reaction chamber…</p>}><ReactionChamber initialRx={id} /></Suspense> : r && eq ? (
           <>
             <div className="stage-head">
               <h1>{r.name}</h1>
@@ -138,6 +142,7 @@ export default function ReactionsView({ id }: { id: string | null }) {
               </div>
             </div>
             <EquationText eq={eq} big />
+            <p className="note"><a href={`#${chamberHref(r.id)}`} data-testid="atomic-open-chamber">Run this reaction in the chamber</a> (your amounts, a prediction, before/after and a conservation check)</p>
             <SpeciesCards r={r} />
             <div className="stage-grid">
               <div>
@@ -151,6 +156,7 @@ export default function ReactionsView({ id }: { id: string | null }) {
           <div className="stage-head">
             <h1>Chemical reactions</h1>
             <p className="note">Choose a curated reaction, or check your own equation on the right. Voyager balances and verifies conservation; it never predicts products.</p>
+            <p className="note"><a href={`#${chamberHref()}`} data-testid="atomic-open-chamber">Open the reaction chamber</a></p>
           </div>
         )}
       </div>

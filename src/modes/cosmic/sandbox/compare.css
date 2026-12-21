@@ -1,0 +1,23 @@
+/* Phase 32 (Cosmic): gravity sandbox, baseline vs one change (#/cosmic/sandbox?do=compare) */
+.center-stage.cmp-stage { left: 12px; right: 12px; }
+.cmp-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); gap: 14px; align-items: start; }
+@media (max-width: 1000px) { .cmp-grid { grid-template-columns: minmax(0, 1fr); } }
+.cmp-scene { position: relative; width: 100%; border: 1px solid var(--line); border-radius: var(--radius, 12px); background: #020309; overflow: hidden; }
+.cmp-flat { display: block; width: 100%; max-width: 640px; margin: 0 auto; aspect-ratio: 1; }
+.cmp-side { display: grid; gap: 10px; }
+.cmp-box { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.cmp-box h2, .cmp-box h3 { font-size: 13px; margin: 0 0 6px; }
+.cmp-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0; font-size: 13px; }
+.cmp-row label { display: flex; align-items: center; gap: 6px; }
+.cmp-row select, .cmp-row input[type='range'] { min-height: 28px; }
+.cmp-row input[type='range'] { flex: 1 1 140px; }
+.cmp-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.cmp-table th, .cmp-table td { border-bottom: 1px solid var(--line); padding: 4px 6px; text-align: left; vertical-align: top; }
+.cmp-table td.num { font-family: var(--mono); }
+.cmp-key { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; padding: 0; margin: 6px 0 0; font-size: 12px; }
+.cmp-swatch { display: inline-block; width: 18px; height: 0; border-top: 2px solid #fff; margin-right: 6px; vertical-align: middle; }
+.cmp-swatch.ghost { border-top-style: dashed; opacity: 0.55; }
+.cmp-steps { margin: 4px 0 0; padding-left: 20px; font-size: 13px; }
+.cmp-steps li { margin: 3px 0; }
+.cmp-steps li[aria-current='step'] { color: var(--text); font-weight: 600; }
+.cmp-illus { border-left: 3px solid #ffb36b; padding: 4px 8px; font-size: 12.5px; }

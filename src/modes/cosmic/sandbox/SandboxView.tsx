@@ -4,7 +4,7 @@
  */
 import { Probe, Ruler, TimeSeriesView } from '@/ui/instruments';
 import { TimeSeries, ruler } from '@/shared/instruments/instruments';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
@@ -174,7 +174,15 @@ function FrameCamera({ extent }: { extent: number }) {
 /** Energy-error recorder: [simulated time (yr), ΔE/E₀], starting from zero at the baseline. */
 function seedSeries(t: number) { const ts = new TimeSeries(400); ts.push(t / 86400 / 365.25, 0); return ts; }
 
+/** #/cosmic/sandbox?do=compare → baseline vs one change (Phase 32); anything else → the classic sandbox */
+const CompareView = lazy(() => import('./CompareView'));
 export default function SandboxView() {
+  const { query } = useRoute();
+  if (query.get('do') === 'compare') return <Suspense fallback={<p className="note" style={{ padding: 16 }}>Loading the comparison…</p>}><CompareView /></Suspense>;
+  return <SandboxClassic />;
+}
+
+function SandboxClassic() {
   const { query } = useRoute();
   const compare = query.get('mode') === 'compare';
   const jdNow = useVoyager((s) => s.clock.jd);
@@ -350,6 +358,7 @@ export default function SandboxView() {
           <button className="chip" onClick={restartFromInitial} title="Re-run from the stored initial conditions (deterministic)">Restart from initial conditions</button>
           <button className="chip" onClick={() => navigate('/notebook')}>Open notebook →</button>
         </div>
+        <p className="note"><a href="#/cosmic/sandbox?do=compare" data-testid="cosmic-sandbox-compare-entry">Baseline vs one change: compare two runs side by side →</a></p>
         {savedMsg && <p className="note" role="status">{savedMsg}</p>}
       </Panel>
 

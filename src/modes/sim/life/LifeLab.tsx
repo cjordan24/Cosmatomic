@@ -13,7 +13,7 @@ import { useSimClock } from '@/shared/simulation/useSimClock';
 import { useCanvas2D, themeColor } from '@/shared/simulation/canvas';
 import { useSimQuery } from '@/shared/simulation/useSimQuery';
 import type { ControlDef, Preset, Readout } from '@/shared/simulation/contract';
-import { CONWAY, clearBlocked, getCell, liveCount, liveIn, setCell, step, type Boundary, type LifeGrid } from '@/core/simulation/life';
+import { CONWAY, clearBlocked, getCell, liveCount, liveIn, setCell, step, type Boundary, type LifeGrid, type LifeRule } from '@/core/simulation/life';
 import { SPECS } from './specs';
 import { PRESETS, getPreset, seedOf, type LifePreset, type Rect } from './presets';
 import './life.css';
@@ -28,6 +28,46 @@ const BOUNDARIES: { value: Boundary; label: string }[] = [
 function diffCount(a: LifeGrid, b: LifeGrid): number { let n = 0; for (let i = 0; i < a.cells.length; i++) if (a.cells[i] !== b.cells[i]) n++; return n; }
 function diffIn(a: LifeGrid, b: LifeGrid, r: Rect): number { let n = 0; for (let y = r.y0; y <= r.y1; y++) for (let x = r.x0; x <= r.x1; x++) if (getCell(a, x, y) !== getCell(b, x, y)) n++; return n; }
 
+/** blocks of k × k cells holding at least one live cell */
+function occupiedGroups(g: LifeGrid, k: number): number {
+  let n = 0;
+  for (let by = 0; by < g.h; by += k) for (let bx = 0; bx < g.w; bx += k) {
+    let any = false;
+    for (let y = by; y < Math.min(g.h, by + k) && !any; y++) for (let x = bx; x < Math.min(g.w, bx + k); x++) if (getCell(g, x, y)) { any = true; break; }
+    if (any) n++;
+  }
+  return n;
+}
+/** a coarse sensor image: one pixel per k × k block, lit when any cell in the block is live */
+export function subsample(g: LifeGrid, k: number): LifeGrid {
+  const w = Math.ceil(g.w / k), h = Math.ceil(g.h / k), out: LifeGrid = { w, h, cells: new Uint8Array(w * h) };
+  for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w; x++) if (getCell(g, x, y)) out.cells[Math.floor(y / k) * w + Math.floor(x / k)] = 1;
+  return out;
+}
+
+/** every live cell one column to the right, wrapping (the illustrative drift variant) */
+function drift(g: LifeGrid): LifeGrid {
+  const out: LifeGrid = { w: g.w, h: g.h, cells: new Uint8Array(g.w * g.h) };
+  for (let y = 0; y < g.h; y++) for (let x = 0; x < g.w; x++) if (g.cells[y * g.w + x]) out.cells[y * g.w + ((x + 1) % g.w)] = 1;
+  return out;
+}
+
+/** live count per generation, as a small line chart */
+function Curve({ series, labels, upTo }: { series: number[][]; labels: string[]; upTo: number }) {
+  const W = 320, H = 90, n = Math.max(2, ...series.map((s) => s.length)), max = Math.max(1, ...series.flat());
+  const colours = ['#6fd3ff', '#f5c76b'];
+  return (
+    <figure className="life-curve">
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Live cells per generation up to generation ${upTo}: ${series.map((s, i) => `${labels[i]} now ${s[Math.min(upTo, s.length - 1)] ?? 0}, highest ${Math.max(0, ...s)}`).join('; ')}.`}>
+        <rect x={0} y={0} width={W} height={H} fill="rgba(255,255,255,0.03)" />
+        {series.map((s, i) => <polyline key={i} fill="none" stroke={colours[i]} strokeWidth={1.6} points={s.map((v, k) => `${(k / (n - 1)) * W},${H - 4 - (v / max) * (H - 8)}`).join(' ')} />)}
+        <line x1={(upTo / (n - 1)) * W} x2={(upTo / (n - 1)) * W} y1={0} y2={H} stroke="#fff" strokeOpacity={0.4} />
+      </svg>
+      <figcaption className="note">Live cells per generation: {labels.map((l, i) => <span key={l} style={{ color: colours[i] }}>{i ? ' · ' : ''}{l}</span>)}</figcaption>
+    </figure>
+  );
+}
+
 /** the walls of a preset, one per board (null: none) */
 const wallsOf = (p: LifePreset): [Uint8Array | null, Uint8Array | null] => [p.compare?.blocked?.[0]?.(p.w, p.h) ?? null, p.compare?.blocked?.[1]?.(p.w, p.h) ?? null];
 /** first boards of a preset for a seed, with any wall cells cleared */
@@ -39,7 +79,7 @@ function startOf(p: LifePreset, seed: number): [LifeGrid, LifeGrid | null] {
 }
 
 /** one board on a canvas, drawable */
-function Board({ grid, label, onPaint, mask, guess, revealed, cursor, setCursor, view, blocked }: {
+function Board({ grid, label, onPaint, mask, guess, revealed, cursor, setCursor, view, blocked, group, spread = 1 }: {
   grid: LifeGrid; label: string;
   onPaint?: (x: number, y: number, v: number) => void;
   mask?: LifePreset['mask']; guess?: LifeGrid; revealed?: boolean;
@@ -48,6 +88,10 @@ function Board({ grid, label, onPaint, mask, guess, revealed, cursor, setCursor,
   view?: Rect;
   /** wall cells (always dead), drawn hatched */
   blocked?: Uint8Array;
+  /** grouping overlay: lines every `group` cells */
+  group?: number;
+  /** display spacing: each cell is drawn 1/spread of its square (the grid and its neighbours are unchanged) */
+  spread?: number;
 }) {
   const painting = useRef<number | null>(null);
   const ref = useCanvas2D((ctx, { width, height }) => {
@@ -73,15 +117,20 @@ function Board({ grid, label, onPaint, mask, guess, revealed, cursor, setCursor,
         ctx.fillRect(ox + x * s + 0.5, oy + y * s + 0.5, s - 1, s - 1);
         continue;
       }
-      if (v) { ctx.fillStyle = live; ctx.fillRect(ox + x * s + 0.5, oy + y * s + 0.5, s - 1, s - 1); }
+      if (v) { const c = s / spread; ctx.fillStyle = live; ctx.fillRect(ox + x * s + (s - c) / 2 + 0.5, oy + y * s + (s - c) / 2 + 0.5, Math.max(1, c - 1), Math.max(1, c - 1)); }
     }
     ctx.strokeStyle = 'rgba(255,255,255,0.06)'; ctx.lineWidth = 1;
     for (let x = 0; x <= grid.w; x++) { ctx.beginPath(); ctx.moveTo(ox + x * s, oy); ctx.lineTo(ox + x * s, oy + grid.h * s); ctx.stroke(); }
     for (let y = 0; y <= grid.h; y++) { ctx.beginPath(); ctx.moveTo(ox, oy + y * s); ctx.lineTo(ox + grid.w * s, oy + y * s); ctx.stroke(); }
+    if (group) {
+      ctx.strokeStyle = 'rgba(245,199,107,0.55)'; ctx.lineWidth = 1.5;
+      for (let x = 0; x <= grid.w; x += group) { ctx.beginPath(); ctx.moveTo(ox + x * s, oy); ctx.lineTo(ox + x * s, oy + grid.h * s); ctx.stroke(); }
+      for (let y = 0; y <= grid.h; y += group) { ctx.beginPath(); ctx.moveTo(ox, oy + y * s); ctx.lineTo(ox + grid.w * s, oy + y * s); ctx.stroke(); }
+    }
     if (view) { ctx.strokeStyle = '#9fd0ff'; ctx.lineWidth = 1.5; ctx.strokeRect(ox + view.x0 * s, oy + view.y0 * s, (view.x1 - view.x0 + 1) * s, (view.y1 - view.y0 + 1) * s); }
     if (mask) { ctx.strokeStyle = '#f5c76b'; ctx.lineWidth = 1.5; ctx.strokeRect(ox + mask.x0 * s, oy + mask.y0 * s, (mask.x1 - mask.x0 + 1) * s, (mask.y1 - mask.y0 + 1) * s); }
     if (cursor) { ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2; ctx.strokeRect(ox + cursor[0] * s + 1, oy + cursor[1] * s + 1, s - 2, s - 2); }
-  }, [grid, mask, guess, revealed, cursor, view, blocked]);
+  }, [grid, mask, guess, revealed, cursor, view, blocked, group, spread]);
 
   const cellAt = (e: PointerEvent<HTMLCanvasElement>): [number, number] | null => {
     const r = e.currentTarget.getBoundingClientRect();
@@ -128,12 +177,16 @@ export default function LifeLab() {
   const [cursorA, setCursorA] = useState<[number, number] | null>(null);
   const [cursorB, setCursorB] = useState<[number, number] | null>(null);
   const [cut, setCut] = useState(0);
+  const [rule, setRule] = useState<LifeRule>(() => preset.rule);
 
   useEffect(() => { q.write({ p: preset.id, seed, b: boundary }, { p: 'classic', seed: seedOf(preset), b: preset.boundary }); }, [preset, seed, boundary]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const boundaryB = preset.compare?.boundaryB ?? boundary;
   const [wallA, wallB] = useMemo(() => wallsOf(preset), [preset]);
   const windows = preset.compare?.windows;
+  const cmp = preset.compare;
+  const sameRun = !!(cmp?.sameRun || cmp?.spreadB || cmp?.subsampleB);
+  const patch = cmp?.patch;
   const predicting = preset.presentation === 'predict';
   const latest = historyA.length - 1;
   const atLatest = shown === latest;
@@ -141,10 +194,10 @@ export default function LifeLab() {
   const advance = () => {
     setHistoryA((h) => {
       const base = h.slice(0, shown + 1);          // stepping from a replayed generation starts a new branch
-      const next = [...base, step(base[base.length - 1], preset.rule, boundary, wallA ?? undefined)];
+      const next = [...base, step(base[base.length - 1], rule, boundary, wallA ?? undefined)];
       return next.length > MAX_HISTORY ? next.slice(next.length - MAX_HISTORY) : next;
     });
-    if (preset.compare) setHistoryB((h) => { const base = h.slice(0, shown + 1); const next = [...base, step(base[base.length - 1], preset.rule, boundaryB, wallB ?? undefined)]; return next.length > MAX_HISTORY ? next.slice(next.length - MAX_HISTORY) : next; });
+    if (preset.compare) setHistoryB((h) => { const base = h.slice(0, shown + 1); let nb = step(base[base.length - 1], rule, boundaryB, wallB ?? undefined); if (preset.compare?.driftB && base.length % preset.compare.driftB === 0) nb = drift(nb); const next = [...base, nb]; return next.length > MAX_HISTORY ? next.slice(next.length - MAX_HISTORY) : next; });
     setShown((s) => Math.min(s + 1, MAX_HISTORY - 1));
     if (predicting) { setGuess(null); setRevealed(false); }
   };
@@ -157,16 +210,17 @@ export default function LifeLab() {
     setHistoryB(b ? [b] : []);
     setShown(0); setGuess(null); setRevealed(false); setCut(0);
   };
-  const choosePreset = (id: string) => { const p = getPreset(id); const s = seedOf(p); setPresetState(p); setSeed(s); setBoundary(p.boundary); restart(p, s); };
+  const choosePreset = (id: string) => { const p = getPreset(id); const s = seedOf(p); setPresetState(p); setSeed(s); setBoundary(p.boundary); setRule(p.rule); restart(p, s); };
 
   const gridA = historyA[Math.min(shown, latest)];
   const sampleEvery = preset.compare?.sampleEvery ?? 1;
   const shownB = preset.compare ? Math.floor(Math.min(shown, historyB.length - 1) / sampleEvery) * sampleEvery : 0;
   // two observers watch board A's own run; a sampled board is board A's run shown less often
-  const gridB = preset.compare ? (windows ? gridA : historyB[shownB]) : null;
-  const viewOfA = sampleEvery !== 1 || !!windows;
+  const gridB = preset.compare ? (windows || sameRun ? gridA : historyB[shownB]) : null;
+  const viewOfA = sampleEvery !== 1 || !!windows || sameRun;
+  const sensor = useMemo(() => (cmp?.subsampleB && gridB ? subsample(gridB, cmp.subsampleB) : null), [cmp, gridB]);
   // predict: the generation after the one on screen, under the (hidden) rule
-  const nextA = useMemo(() => (predicting ? step(gridA, preset.rule, boundary) : null), [predicting, gridA, preset, boundary]);
+  const nextA = useMemo(() => (predicting ? step(gridA, rule, boundary) : null), [predicting, gridA, rule, boundary]);
 
   /** drawing edits the generation on screen and drops anything recorded after it */
   const paintA = (x: number, y: number, v: number) => {
@@ -202,6 +256,7 @@ export default function LifeLab() {
 
   const controls: ControlDef[] = [
     { kind: 'select', id: 'preset', label: 'Experiment', value: preset.id, options: PRESETS.map((p) => ({ value: p.id, label: p.key ? `${p.key} · ${p.title}` : p.title })), onChange: choosePreset },
+    ...(preset.rules ? [{ kind: 'select', id: 'rule', label: 'Rule', value: rule.id, options: preset.rules.map((r) => ({ value: r.id, label: r.label })), onChange: (v: string) => { setRule(preset.rules!.find((r) => r.id === v) ?? preset.rule); setHistoryA((h) => h.slice(0, shown + 1)); setHistoryB((h) => h.slice(0, shown + 1)); } } as ControlDef] : []),
     { kind: 'select', id: 'b', label: 'Edges', value: boundary, options: BOUNDARIES, onChange: (v) => { setBoundary(v as Boundary); setHistoryA((h) => h.slice(0, shown + 1)); setHistoryB((h) => h.slice(0, shown + 1)); } },
     { kind: 'slider', id: 'gen', label: 'Generation shown (replay)', min: 0, max: latest, step: 1, value: Math.min(shown, latest), onChange: (v) => { clock.pause(); setShown(v); },
       hint: atLatest ? undefined : 'Replaying. Step or Play continues from here and replaces the later generations.' },
@@ -211,20 +266,35 @@ export default function LifeLab() {
     { id: 'reseed', label: 'New seed', description: 'Same experiment, next seed', apply: () => { const s = (seed + 1) >>> 0; setSeed(s); restart(preset, s); } },
     { id: 'restart', label: 'Back to the start', apply: () => restart(preset, seed) },
     { id: 'clear', label: 'Clear board', apply: () => { clock.pause(); setHistoryA([{ w: preset.w, h: preset.h, cells: new Uint8Array(preset.w * preset.h) }]); setHistoryB(preset.compare ? [{ w: preset.w, h: preset.h, cells: new Uint8Array(preset.w * preset.h) }] : []); setShown(0); setGuess(null); setRevealed(false); } },
+    ...(patch ? [{ id: 'reveal', label: revealed ? 'Show only the patch again' : 'Reveal both whole boards', apply: () => setRevealed((r) => !r) }] : []),
     ...(preset.presentation === 'mask' || predicting ? [
       { id: 'reveal', label: revealed ? 'Hide again' : predicting ? 'Reveal the next generation and the rule' : 'Reveal the hidden cells', apply: () => setRevealed((r) => !r) },
       { id: 'clear-guess', label: 'Clear my guess', apply: () => { setGuess(null); setRevealed(false); } },
     ] : []),
   ];
   const readouts: Readout[] = [
-    { label: 'Rule', value: predicting && !revealed ? 'hidden until you reveal' : preset.rule.id === 'B3/S23' ? 'B3/S23 (classic)' : `${preset.rule.id} (variant)` },
+    { label: 'Rule', value: predicting && !revealed ? 'hidden until you reveal' : rule.id === 'B3/S23' ? 'B3/S23 (classic)' : `${rule.id} (variant)` },
     { label: 'Seed', value: String(seed) },
     { label: 'Generation', value: String(shown) },
     { label: preset.compare ? `Live · ${preset.compare.labels[0]}` : 'Live cells', value: String(liveCount(gridA)) },
     ...(gridB ? [
       { label: `Live · ${preset.compare!.labels[1]}`, value: String(liveCount(gridB)) },
-      ...(windows ? [] : sampleEvery === 1 ? [{ label: 'Cells that differ', value: String(diffCount(gridA, gridB)) }] : [{ label: 'Generation shown on B', value: String(shownB) }]),
+      ...(windows || sameRun ? [] : sampleEvery === 1 ? [{ label: 'Cells that differ', value: String(diffCount(gridA, gridB)) }] : [{ label: 'Generation shown on B', value: String(shownB) }]),
     ] : []),
+    ...(cmp?.groups && gridB ? [
+      { label: `Occupied ${cmp.groups[0]}×${cmp.groups[0]} groups · ${cmp.labels[0]}`, value: String(occupiedGroups(gridA, cmp.groups[0])) },
+      { label: `Occupied ${cmp.groups[1]}×${cmp.groups[1]} groups · ${cmp.labels[1]}`, value: String(occupiedGroups(gridB, cmp.groups[1])) },
+    ] : []),
+    ...(cmp?.spreadB ? [{ label: 'Display spacing on B', value: `× ${cmp.spreadB} (neighbours unchanged)` }] : []),
+    ...(sensor ? [{ label: `Sensor pixels lit (of ${sensor.w * sensor.h})`, value: String(liveCount(sensor)) }] : []),
+    ...(patch && gridB ? [
+      { label: 'Cells that differ inside the patch', value: String(diffIn(gridA, gridB, patch)) },
+      { label: 'Cells that differ on the whole boards', value: revealed ? String(diffCount(gridA, gridB)) : 'hidden until you reveal' },
+    ] : []),
+    ...(preset.regions ?? []).flatMap((r) => [
+      { label: `${r.label}${cmp ? ` · ${cmp.labels[0]}` : ''}`, value: String(liveIn(gridA, r.rect)) },
+      ...(gridB && !sameRun ? [{ label: `${r.label} · ${cmp!.labels[1]}`, value: String(liveIn(gridB, r.rect)) }] : []),
+    ]),
     ...(windows && gridB ? [
       { label: `Seen · ${preset.compare!.labels[0]}`, value: String(liveIn(gridA, windows[0])) },
       { label: `Seen · ${preset.compare!.labels[1]}`, value: String(liveIn(gridA, windows[1])) },
@@ -263,12 +333,16 @@ export default function LifeLab() {
           </div>
         ) : preset.compare && gridB ? (
           <div className="life-pair">
-            <Board grid={gridA} label={preset.compare.labels[0]} onPaint={paintA} cursor={cursorA} setCursor={setCursorA} view={windows?.[0]} blocked={wallA ?? undefined} />
-            <Board grid={gridB} label={preset.compare.labels[1]} onPaint={viewOfA ? undefined : paintB} cursor={cursorB} setCursor={setCursorB} view={windows?.[1]} blocked={wallB ?? undefined} />
+            <Board grid={gridA} label={preset.compare.labels[0]} onPaint={paintA} cursor={cursorA} setCursor={setCursorA} view={windows?.[0] ?? (patch && !revealed ? patch : undefined)} blocked={wallA ?? undefined} group={cmp?.groups?.[0]} />
+            <Board grid={sensor ?? gridB} label={preset.compare.labels[1]} onPaint={viewOfA ? undefined : paintB} cursor={cursorB} setCursor={setCursorB} view={windows?.[1] ?? (patch && !revealed ? patch : undefined)} blocked={wallB ?? undefined} group={cmp?.groups?.[1]} spread={cmp?.spreadB} />
           </div>
         ) : (
           <Board grid={gridA} label={preset.presentation === 'mask' ? (revealed ? 'Revealed: green = hit, red = missed, amber = extra' : 'Watch, pause, then paint your guess inside the amber square') : 'Draw on the board'}
             onPaint={paintA} mask={preset.mask} guess={guess ?? undefined} revealed={revealed} cursor={cursorA} setCursor={setCursorA} />
+        )}
+        {preset.curve && (
+          <Curve upTo={shown} labels={preset.compare ? preset.compare.labels : ['Board']}
+            series={[historyA.map(liveCount), ...(preset.compare && !sameRun ? [historyB.map(liveCount)] : [])]} />
         )}
       </div>
     </SimShell>

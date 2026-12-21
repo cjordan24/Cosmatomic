@@ -1,0 +1,25 @@
+/* Phase 32, Stage 7: hidden-evidence, expansion-grid, entropy-box */
+.csim-wrap { position: relative; width: 100%; }
+.csim-flat { display: block; width: 100%; max-width: 640px; margin: 0 auto; }
+.csim-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.csim-tabs .chip[aria-pressed='true'] { color: var(--text); border-color: var(--accent); }
+.csim-panel { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.csim-panel h3:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.csim-row { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 6px 0; font-size: 13px; }
+.csim-row label { display: inline-flex; gap: 6px; align-items: center; min-height: 26px; }
+.csim-result { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px 14px; margin: 8px 0; font-size: 13px; }
+.csim-result div { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+.csim-result dt { color: var(--text-dim); font-size: 12px; }
+.csim-result dd { margin: 0; font-size: 15px; font-variant-numeric: tabular-nums; }
+.csim-quote { border-left: 3px solid var(--accent); margin: 8px 0; padding: 4px 10px; font-size: 13px; }
+.csim-quote p { margin: 4px 0; }
+.csim-tag { display: inline-block; font-size: 11px; padding: 1px 6px; border: 1px solid var(--line); border-radius: 10px; margin-left: 6px; color: var(--text-dim); }
+.csim-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; padding: 0; margin: 8px 0; font-size: 13px; }
+.csim-dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; border: 1px solid rgba(255, 255, 255, 0.5); }
+.csim-steps { font-size: 13px; margin: 6px 0; padding-left: 20px; }
+.csim-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 700px) { .csim-pair { grid-template-columns: 1fr; } }
+.csim-pair figure { margin: 0; }
+.csim-pair figcaption { font-size: 12px; text-align: center; color: var(--text-dim); }
+.csim-bands { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; }
+.csim-bands label { display: inline-flex; gap: 6px; align-items: center; min-height: 26px; }
