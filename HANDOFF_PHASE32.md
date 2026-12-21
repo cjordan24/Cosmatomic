@@ -175,6 +175,8 @@ Stage 9 covers every route and tab of the six modes (206/240 covered; the partia
 
 Release (2026-12-21, at the owner's request): PR #3 merged to `main` (`42e13dd`); `npx --yes vercel deploy --prod --yes` from the `Cosmatomic` main checkout → `voyager-ventures-iea8pl6ze` (https://voyager-ventures.vercel.app). Rollback: `voyager-ventures-l5xdfeia4`. Live browser suite (`playwright.live.config.ts`) **280 / 280 passed** (21.2 min).
 
+Release 2 (2026-12-21, at the owner's request, Stage 9): PR #4 merged to `main` (`b6700fa`); production `voyager-ventures-e0sdep2am`. Rollback: `voyager-ventures-iea8pl6ze`. Live browser suite **286 / 286 passed** (28.2 min).
+
 ## Resume
 
 Read this file, `npm run build`, then `npx playwright test --config tests/e2e/playwright.config.ts phase32.spec.ts` to confirm the working routes (`#/dimensions/hypercube-projection?do=slice&mode=slice`, `#/time/relativistic-clocks?do=gps`, `#/perception/memory-room`, `#/traditions/timeline?do=compare&sel=first-ghost-dance-tavibo&cmp=wovoka-ghost-dance`, `#/traditions/evidence?c=ritual-and-social-cohesion&show=limits`, `#/traditions/timeline?do=trace&sel=first-ghost-dance-tavibo`, `#/traditions/agency-field`, `#/traditions/misdirection-stage`). Then open the next section of the brief and continue.
