@@ -15,6 +15,7 @@ import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { formatSig } from '@/core/units/units';
 import { LAYER_NAMES, scaleHeight, standardAtmosphere, USSA } from '@/core/meteorology/atmosphere';
 import data from '@datasets/meteorology/atmosphere.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -51,6 +52,7 @@ export default function StructureView() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>The structure of the atmosphere <ProvenanceBadge cls="illustrative" title="U.S. Standard Atmosphere 1976: an idealised reference model, evaluated from its layer table" /><DepthSwitch /></h1>
           <p className="note">Temperature falls, then rises, then falls again with height; pressure and density fall all the way. Move the slider or pick a height.</p></div>
+        <MetS9 id="structure" route="structure" />
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
           <div style={{ flex: '0 0 260px' }}><LinePlot ariaLabel="Temperature against altitude" width={300} height={300} xLabel="temperature (K)" yLabel="altitude (km)" series={[{ points: prof.map((p) => [p.T, p.z] as [number, number]), color: ON, label: 'T' }]} markers={[{ x: s.T, y: z / 1000, color: '#f5c76b' }]} /></div>
           <div style={{ flex: '0 0 260px' }}><LinePlot ariaLabel="Pressure against altitude" width={300} height={300} xLog xLabel="pressure (hPa, log)" yLabel="altitude (km)" series={[{ points: prof.map((p) => [p.P, p.z] as [number, number]), color: '#5cf2a6', label: 'P' }]} markers={[{ x: s.P / 100, y: z / 1000, color: '#f5c76b' }]} /></div>

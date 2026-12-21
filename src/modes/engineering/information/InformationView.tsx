@@ -11,6 +11,8 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { formatSig } from '@/core/units/units';
 import { CODESPACE, codePoints, hex2, textEntropy, uPlus, utf8, utf8OfCodePoint } from '@/core/computing/information';
 import data from '@datasets/engineering/information.json';
+import { EngS9 } from '../s9/EngS9';
+import { infoScene } from '../s9/scenes';
 
 const D = data as unknown as { shannon: { source: string; where: string; theorem: string; quote: string; digit: { where: string; quote: string } }; unicode: { source: string; codespace: string; d92: string; example: string; versions: { v: string; date: string; total: number }[]; note: string } };
 const SAMPLES = ['abracadabra', 'Voyager → Ψ 銀河 🚀', 'to be or not to be that is the question', 'AAAAAAAAAAAAAAAA'];
@@ -57,6 +59,7 @@ export default function InformationView() {
           </tbody>
         </table>
         <p className="note">Table drawn for this page from the encoding it implements.</p>
+        <EngS9 id="information" title="Characters as stacks of bytes" scene={infoScene(text)} control={{ kind: 'options', key: 't', label: 'sample text', value: SAMPLES.includes(text) ? text : '', options: [...(SAMPLES.includes(text) ? [] : [['', 'your own text'] as [string, string]]), ...SAMPLES.map((x) => [x, x] as [string, string])] }} />
       </div>
       <Panel id="info-detail" className="right-panel" title="How many characters">
         <dl className="kv" aria-label="Unicode values">

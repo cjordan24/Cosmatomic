@@ -14,6 +14,8 @@ import { LinePlot } from '@/ui/plots';
 import { wavelengthToColor } from '@/modes/atomic/atoms/spectrum';
 import { planckLambda, peakWavelength } from '@/core/physics/thermal/radiation';
 import { LANDSAT_89, RAYLEIGH_1899, airMass, loschmidt, molecularDepth, rayleighExtinction, rayleighRelative } from '@/core/physics/atmosphere/radiation';
+import { S9Panel } from '../s9/S9Panel';
+import { atmosphereExtinction, atmosphereLandsat, atmosphereSky } from '../s9/builders';
 
 type Tab = 'sky' | 'extinction' | 'landsat';
 const TABS: [Tab, string][] = [['sky', 'Blue sky'], ['extinction', 'Extinction and air mass'], ['landsat', 'Landsat bands']];
@@ -48,6 +50,7 @@ function SkyTab() {
         <div style={{ display: 'flex', height: 18, maxWidth: 600, borderRadius: 4, overflow: 'hidden', border: '1px solid var(--line)' }} aria-label="Scattered light by wavelength" role="img">
           {scattered.map(([l, v]) => <div key={l} style={{ flex: 1, background: wavelengthToColor(l), opacity: v }} />)}
         </div>
+        <S9Panel route="atmosphere" tab="sky" title="Sunlight and scattered light" control={{ key: 'wl', label: 'Wavelength', unit: 'nm', def: 450, value: wl, min: 380, max: 750, step: 1 }} build={() => atmosphereSky(wl)} />
         <p className="note" style={{ fontSize: 10.5 }}>The strip shows each wavelength with the brightness of the scattered light (a display aid, not a perceived colour).</p>
       </div>
       <Panel id="at-sky-readout" className="right-panel" title="Scattering">
@@ -92,6 +95,7 @@ function ExtinctionTab() {
           <div style={{ flex: '1 1 300px', maxWidth: 360 }}><LinePlot ariaLabel="Transmission" width={340} height={220} xLabel="wavelength (nm)" yLabel="transmitted fraction" yDomain={[0, 1]} series={[{ points: trans, color: '#7df9ff' }]} hLines={[{ y: 0.8, label: 'Bouguer ·8 (zenith)', color: '#f5c76b' }]} /></div>
           <div style={{ flex: '1 1 300px', maxWidth: 360 }}><LinePlot ariaLabel="Sunlight above and below the atmosphere" width={340} height={220} xLabel="wavelength (nm)" yLabel="relative" yDomain={[0, 1.05]} legend="br" series={[{ points: sunTop, color: '#f5c76b', label: 'top of atmosphere' }, { points: sunGround, color: '#ff9a5c', label: 'after the path' }]} /></div>
         </div>
+        <S9Panel route="atmosphere" tab="extinction" title="Transmission over wavelength and angle from the zenith" control={{ key: 'z', label: 'Zenith angle', unit: '°', def: 0, value: z, min: 0, max: 85, step: 1 }} build={() => atmosphereExtinction(z, n)} />
       </div>
       <Panel id="at-ext-readout" className="right-panel" title="Transmission">
         <dl className="kv" aria-label="Extinction result">
@@ -131,6 +135,7 @@ function LandsatTab() {
           <thead><tr><th>band</th><th>name</th><th>wavelength (µm)</th><th>resolution (m)</th></tr></thead>
           <tbody>{LANDSAT_89.map((b) => <tr key={b.band}><td>{b.band}</td><td style={{ fontFamily: 'var(--font)' }}>{b.name}</td><td>{b.lo.toFixed(2)} – {b.hi.toFixed(2)}</td><td>{b.res}</td></tr>)}</tbody>
         </table>
+        <S9Panel route="atmosphere" tab="landsat" title="Sunlight, surface emission and the bands" control={{ key: 'Ts', label: 'Surface temperature', unit: 'K', def: 288, value: Ts, min: 200, max: 350, step: 1 }} build={() => atmosphereLandsat(Ts, LANDSAT_89)} />
         <p className="note" style={{ fontSize: 10.5 }}>As printed by USGS; the thermal bands are acquired at 100 m and resampled to 30 m for Level-1 products. Band 8 (panchromatic, 0.50–0.68 µm) is not drawn.</p>
       </div>
       <Panel id="at-ls-readout" className="right-panel" title="Thermal">

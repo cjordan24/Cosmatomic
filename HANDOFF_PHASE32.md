@@ -84,15 +84,28 @@ The 35 proposals are in `~/Desktop/Voyager_Ventures_Research_Complete/visuals.js
 
 The Traditions timeline has **34** records, not the brief's 35 (`timelineData.ts` is generated; unchanged).
 
-## Remaining six modes: routes to audit
+## Stage 9 (2026-12-21): every route and tab of the six modes
 
-These come from `src/App.tsx`. Audit each before building. The lead experience for each is in the brief.
-- Atomic: element, molecules, lab, reactions, materials, phases, particles, quantum, nuclei, scale
-- Cosmic: map, plasma, grtests, models, sandbox, relativity, compact, lensing, galaxies, nebulae, universe, ladder, cmb, darkmatter, gw, stars
-- Spectral: lab, fields, compare, antennas, rf, room, modulation, acoustics, audio, roomacoustics, optics, waveoptics, polarisation, spectroscopy, thermal, telescopes, atmosphere
-- Biologic: molecules, proteins, cells, membranes, transport, plants, body, movement, circulation, nerves, systems, zoom, senses, imaging
-- Engineering: semiconductors, chips, architecture, information, network, datacentres, production, ai, machines, space, systems
-- Meteorology: air, radiation, motion, storms, atlas, climates, records, planets, iceages, deeptime, oceans, human, future, sandbox, validation
+The coverage table is `src/modes/modeCoverage.ts`. It gathers each mode's `src/modes/<mode>/p32coverage.ts`, and `tests/science/phase32-modes.test.ts` checks it. **240 rows: 206 covered, 34 partial, 0 open.**
+
+| mode | rows | covered | partial: why |
+|---|---|---|---|
+| atomic | 16 | 16 | none (gaps: no flat fallback for molecule dynamics `md=1`; flat lab view cannot drag or rotate bonds; Lennard-Jones fluid still starts running) |
+| biologic | 46 | 42 | endocrine and blood tabs (no sourced geometry or quantities); zoom with another animal and the anatomy coverage table (no verified species models) |
+| engineering | 39 | 39 | none (the NASA spacecraft viewer still has no own fallback) |
+| meteorology | 43 | 37 | aerosols, human ozone, future kinds, sandbox guide and saved, validation (text, tables or link lists with no model to vary) |
+| cosmic | 46 | 23 | 23 tabs of text, tables or 2D-only data (CMB spectrum and power, H0 ladder steps, GW catalogue, dark-matter overview tabs, etc.); the free sandbox `?preset=` has no flat view |
+| spectral | 50 | 49 | plain `#/spectral/lab` demonstrations (existing Viewport, no fallback) |
+
+How it works:
+- Each mode has a lazy `s9/` folder: pure scene builders that use the route's own model or data, a `Scene3D` view and a flat SVG fallback of the same shapes.
+- Opened by `do=3d` (or an "Open in 3D" control). Controls write the route's existing query keys.
+- Scenes start still, and nothing is stored or sent.
+- Life experiments: one per route, in `src/modes/sim/life/modes/<mode>.ts`. Each is linked as "Game of Life experiment", and each `expect` claim is checked in `tests/science/phase32-s9-<mode>.test.ts`.
+- Test ids: `<mode>-s9-<route>-scene` with `data-renderer`; each mode's `-readout`, `-reset` and `-life` (details in the builders' reports, summarised in each `s9/` file header).
+
+Checks: unit 2,253/2,253; type-check and build clean; full local browser suite 284 passed with 2 failures that were fixed and re-run green (spectral panel name clashed with an older 'Zenith angle' label; a cosmic map link timing flake that passed 3/3 on re-run); `tests/e2e/phase32-stage9.spec.ts` opens every covered entry, checks the canvas is drawn, then `gl=off` gives the flat view, with no page errors: 6/6 modes pass.
+By eye (sample of 8 scenes at 1440 and 390 px): the cosmic 3D panel was see-through and sat off-screen at 390 px, so it is now opaque and portalled to `<body>`. The atomic binding-energy landscape reads as a wall from its starting camera at 390 px (open polish). Not checked: every scene by eye; real devices.
 
 ## Rules carried forward
 
@@ -158,7 +171,7 @@ Honesty notes and open decisions:
 
 ## Next exact task
 
-Phase 32 is feature-complete against the brief's coverage registry. Remaining polish: browser/visual review of each new scene at 390 px and 1440 px; per-route coverage of the six modes' other tabs (only each mode's leading experience was built); the open visual specs listed above.
+Stage 9 covers every route and tab of the six modes (206/240 covered; the partial rows say why). Remaining: a by-eye review of the new Stage 9 scenes at 390 px and 1440 px; flat fallbacks for the older 3D viewers that still lack one (molecule panel, PDB viewer, GLB body, NASA viewer, free gravity sandbox, plain spectral lab, molecule dynamics); multi-species anatomy (needs verified models); the open visual specs listed above.
 
 Release (2026-12-21, at the owner's request): PR #3 merged to `main` (`42e13dd`); `npx --yes vercel deploy --prod --yes` from the `Cosmatomic` main checkout → `voyager-ventures-iea8pl6ze` (https://voyager-ventures.vercel.app). Rollback: `voyager-ventures-l5xdfeia4`. Live browser suite (`playwright.live.config.ts`) **280 / 280 passed** (21.2 min).
 

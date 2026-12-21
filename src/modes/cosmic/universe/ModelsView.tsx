@@ -18,6 +18,7 @@ import { G_DAGGER, UPSILON_BULGE, UPSILON_DISK, fitGDagger, rarPredict, rarScatt
 import { ACCEL_SI_PER_KMS2_KPC } from '@/core/physics/darkMatter';
 import sparc from '@datasets/astronomical/sparc-galaxies.json';
 import adv from '@datasets/astronomical/advanced.json';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 const S = sparc as unknown as { galaxies: { name: string; Q: number; inc: number; T: number; Vflat: number | null }[]; curves: Record<string, number[][]> };
 const R = (adv as unknown as { rar: { eq4: string; gDagger: string; cuts: string; upsilon: string; caution: string; mond: { quote: string; note: string } }; friedmann: { eq5: string; eq6: string } });
@@ -98,7 +99,7 @@ export default function ModelsView() {
       <nav className="view-switch" aria-label="Model comparison sections">
         <button className={tab === 'rar' ? 'active' : ''} onClick={() => setQuery({ tab: null })}>All galaxies</button>
         <button className={tab === 'galaxy' ? 'active' : ''} onClick={() => setQuery({ tab: 'galaxy' })}>One galaxy</button>
-      </nav>
+      <CosmicS9 route="models" /></nav>
       {tab === 'galaxy' ? <GalaxyTab /> : <RarTab />}
     </>
   );

@@ -22,6 +22,7 @@ import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { formatSig } from '@/core/units/units';
 import { f2c, hydrogenRatio, m2ft, usWarmingF } from '@/core/meteorology/future';
 import data from '@datasets/meteorology/future.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -43,6 +44,7 @@ function Kinds() {
       </Panel>
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Forecasts, projections and scenarios <ProvenanceBadge cls="illustrative" title="Definitions from the NCA5 glossary, NOAA GFDL and NASA" /><DepthSwitch /></h1></div>
+        <MetS9 id="future-kinds" route="future" />
         <div aria-label="Definition" style={{ maxWidth: 640 }}>
           <div className="section-title">{k.name}</div>
           <p className="note">“{k.q}” <SourceLinks ids={[k.s]} /></p>
@@ -96,6 +98,7 @@ function Levels() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>At {g} °C of global warming <ProvenanceBadge cls="simulated" title="CMIP6 projections by warming level (NCA5); likelihood words as printed" /><DepthSwitch /></h1>
           <Conditional /></div>
+        <MetS9 id="future-levels" route="future" />
         <ul aria-label="Projections at this level" style={{ fontSize: 13, paddingLeft: 18, maxWidth: 640 }}>
           {items.length ? items.map((b: any) => <li key={b.topic + b.v}><b>{b.topic}</b>: {b.v} — “{b.q}” <SourceLinks ids={[b.s ?? W.s]} /></li>) : <li>NCA5 ties no specific statement to {g} °C; see the neighbouring levels.</li>}
           {col >= 0 ? <li><b>Sea level, chance of exceeding each scenario in 2100</b>: {D.sea.scenarios.map((s: any) => `${s.name} ${D.sea.exceed[s.id][col]}`).join(' · ')} <SourceLinks ids={[D.sea.s2]} /></li> : null}
@@ -149,6 +152,7 @@ function Sea() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Sea level: five scenarios <ProvenanceBadge cls="simulated" title="Scenarios built from IPCC AR6 projections; to 2050 from observed rates and acceleration (Sweet et al. 2022)" /><DepthSwitch /></h1>
           <Conditional /></div>
+        <MetS9 id="future-sea" route="future" />
         <LinePlot ariaLabel="Sea level scenarios" width={620} height={260} xLabel="year" yLabel={`${region === 'gmsl' ? 'global mean' : 'contiguous US'} rise since 2000 (${ft ? 'ft' : 'm'})`} series={series} markers={series.flatMap((s: any) => s.points.slice(1).map(([px, py]: [number, number]) => ({ x: px, y: py, color: s.color })))} />
         <p className="note">Points are the tabulated years; straight lines between them are only a guide. “{S.def}” “{S.noProb}” <SourceLinks ids={[S.s2]} /></p>
         <div className="section-title">Chance of exceeding each scenario in 2100 (NCA5)</div>
@@ -186,6 +190,7 @@ function Earth() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Ocean, ice and life <ProvenanceBadge cls="simulated" title="Model projections under stated scenarios (NCA5; Bernie et al. 2010); ice-sheet volumes from NSIDC" /><DepthSwitch /></h1>
           <Conditional /></div>
+        <MetS9 id="future-earth" route="future" />
         <p className="note">“{P.q1}” “{P.q2}” “{P.q3}” <SourceLinks ids={[P.s]} /></p>
         <div className="section-title">Ice sheets: what is stored</div>
         <dl className="kv" aria-label="Ice sheet values" style={{ maxWidth: 520 }}><KV k="Greenland, if all melted" v={`about ${E.ice.sle.greenland} m of sea level`} /><KV k="Antarctica, if all melted" v={`about ${E.ice.sle.antarctic} m`} /></dl>
@@ -221,6 +226,7 @@ function Known() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>What is known, and what isn’t <ProvenanceBadge cls="derived" title="Assessed ranges combining several lines of evidence (NCA5)" /><DepthSwitch /></h1>
           <p className="note">“{T.unknown}” <SourceLinks ids={[T.s]} /></p></div>
+        <MetS9 id="future-known" route="future" />
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16, maxWidth: 680 }}>
           <div aria-label="Well established"><div className="section-title">Well established</div>{T.solid.map((x2: any) => <p key={x2.q} className="note">“{x2.q}” <SourceLinks ids={[x2.s]} /></p>)}</div>
           <div aria-label="Under investigation"><div className="section-title">Still under investigation</div>{T.open.map((x2: any) => <p key={x2.q} className="note">“{x2.q}” <SourceLinks ids={[x2.s]} /></p>)}</div>

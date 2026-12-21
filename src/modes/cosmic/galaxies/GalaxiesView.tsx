@@ -12,6 +12,7 @@ import { SourceLinks } from '@/ui/SourcesView';
 import {
   DISTANCE_METHOD, H0_KMS_MPC, HUBBLE_TYPE, MW, UPSILON_DEFAULT, chi2Baryons, fitNFW, keplerV, loadSparc, mwParam, vBar, vNFW, type CurvePoint, type Sparc,
 } from './galaxies';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 type Tab = 'curves' | 'mw';
 const COL = { obs: '#ffffff', gas: '#5cf2a6', disk: '#7df9ff', bul: '#ff7a90', bar: '#f5c76b', halo: '#b18cff' };
@@ -154,7 +155,7 @@ export default function GalaxiesView() {
       <nav className="view-switch" aria-label="Galaxy sections">
         <button className={tab === 'curves' ? 'active' : ''} onClick={() => setQuery({ tab: null })}>Rotation curves (SPARC)</button>
         <button className={tab === 'mw' ? 'active' : ''} onClick={() => setQuery({ tab: 'mw' })}>Milky Way</button>
-      </nav>
+      <CosmicS9 route="galaxies" /></nav>
       {tab === 'mw' ? <MilkyWayTab /> : sparc ? <CurvesTab sparc={sparc} /> : <Loading label="Loading SPARC rotation curves" />}
     </>
   );

@@ -28,6 +28,8 @@ import { isForbidden, loadNistSpectra, type NistSpectra } from '@/modes/atomic/a
 import { elementBySymbol } from '@/modes/atomic/atoms/elements';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { spectrumId , getEntity } from '@/shared/scientific-relationships/registry';
+import { S9Panel } from '../s9/S9Panel';
+import { atlasBands, atlasBlackbody, atlasLines, atlasWave } from '../s9/builders';
 
 const C = CONSTANTS.c.value;
 type Tab = 'spectrum' | 'wave' | 'blackbody' | 'lines';
@@ -102,6 +104,13 @@ export default function SpectralAtlas() {
         {tab === 'wave' && <WaveTab ph={ph} pol={pol} E0={E0} setE0={setE0} />}
         {tab === 'blackbody' && <BlackbodyTab T={T} lambda={lambda} onPick={setLambda} />}
         {tab === 'lines' && <LinesTab lambda={lambda} onPick={setLambda} spec={query.get('spec') ?? 'H I'} />}
+        {tab === 'spectrum' && <S9Panel route="atlas" tab="spectrum" title="Every band convention on one axis" control={{ key: 'lambda', label: 'Vacuum wavelength', unit: 'm', def: 550e-9, value: lambda, min: 1e-15, max: 1e5, log: true }}
+          build={() => atlasBands(lambda, CONVENTIONS.filter((cv) => cv.bands).map((cv) => ({ short: cv.short, bands: cv.bands!.map((b) => { const [lo, hi] = bandWavelengthsM(cv, b); return { lo, hi, hit: bandsAt(cv, lambda).some((h) => h.band.id === b.id) }; }) })), LMIN, LMAX,
+            CONVENTIONS.map((cv) => bandsAt(cv, lambda).map((h) => h.band.symbol ?? h.band.name)).flat().filter((x, i, a) => a.indexOf(x) === i).join(', ') || 'no band in the bundled conventions')} />}
+        {tab === 'wave' && <S9Panel route="atlas" tab="wave" title="E and c·B along the propagation direction" control={{ key: 'pol', label: 'Polarisation', def: 'linear-x', value: pol, options: (Object.keys(POLARISATIONS) as PolId[]).map((k) => [k, POL_LABEL[k]] as [string, string]) }}
+          build={() => atlasWave(POLARISATIONS[pol], POL_LABEL[pol])} />}
+        {tab === 'blackbody' && <S9Panel route="atlas" tab="blackbody" title="Planck curves over temperature" control={{ key: 'T', label: 'Temperature', unit: 'K', def: 5772, value: T, min: 3, max: 30000, log: true }}
+          build={() => atlasBlackbody(T)} />}
       </div>
 
       <Panel id="spectral-readout" className="right-panel" title="Quantities & band names">
@@ -461,6 +470,8 @@ function LinesTab({ lambda, onPick, spec }: { lambda: number; onPick: (l: number
         <RelatedLinks id={spectrumId(spec)} />
         <ProvenanceBadge cls="observed" title="Measured/evaluated lines from the NIST Atomic Spectra Database" />
       </>)}
+      <S9Panel route="atlas" tab="lines" title="The spectrum's lines as bars" control={{ key: 'spec', label: 'NIST spectrum', def: 'H I', value: spec, options: keys.map((k) => [k, k] as [string, string]) }}
+        dep={nist} build={() => atlasLines(lines, lo, hi, spec, wavelengthToColor)} />
     </div>
   );
 }

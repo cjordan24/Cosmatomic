@@ -21,6 +21,7 @@ import {
   BBN, BULLET, COMA, coma, comaDispersion, comaFit, comaTotalVirialRadius, cosmicBudget, outerDiscrepancy, quantile, radialAccelerations, type Quote,
 } from './darkmatter';
 import { fmtE, logGrid } from './universe';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 type Tab = 'overview' | 'galaxies' | 'lensing' | 'clusters' | 'cosmic';
 const TABS: [Tab, string][] = [['overview', 'Overview'], ['galaxies', 'Galaxies'], ['lensing', 'Lensing'], ['clusters', 'Clusters'], ['cosmic', 'Cosmic']];
@@ -449,7 +450,7 @@ export default function DarkMatterView() {
     <>
       <nav className="view-switch" aria-label="Dark-matter sections">
         {TABS.map(([t, label]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'overview' ? null : t })}>{label}</button>)}
-      </nav>
+      <CosmicS9 route="darkmatter" /></nav>
       {tab === 'galaxies' ? (sparc ? <GalaxiesTab sparc={sparc} /> : <Loading label="Loading SPARC rotation curves" />)
         : tab === 'lensing' ? <LensingTab /> : tab === 'clusters' ? <ClustersTab /> : tab === 'cosmic' ? <CosmicTab /> : <OverviewTab />}
     </>

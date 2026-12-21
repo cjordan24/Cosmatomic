@@ -10,6 +10,8 @@ import { KV, Panel, ProvenanceBadge } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import data from '@datasets/engineering/chips.json';
+import { EngS9 } from '../s9/EngS9';
+import { chipsScene } from '../s9/scenes';
 
 interface Pat { source: string; number: string; title: string; filed: string; granted: string; assignee: string; image: string; imageCaption: string; quotes: string[] }
 const D = data as unknown as { kilby: Pat; noyce: Pat & { steps: { title: string; quote: string }[]; scale: { quote: string } } };
@@ -66,6 +68,7 @@ export default function ChipsView() {
           <img src={pat.image} alt={`US patent ${pat.number}, ${pat.imageCaption}`} style={{ maxWidth: '100%', maxHeight: 520, background: '#fff', borderRadius: 6 }} />
           <figcaption className="note">US {pat.number}, {pat.imageCaption}. United States Patent Office (public domain).</figcaption>
         </figure>
+        <EngS9 id="chips" title="Noyce's layers as a block" scene={chipsScene(s, which)} control={{ kind: 'range', key: 's', label: 'process step', min: 0, max: 3, step: 1, value: s, show: String(s + 1) }} />
       </div>
       <Panel id="chips-detail" className="right-panel" title="How small">
         <p className="note">Noyce: “{D.noyce.scale.quote}” For comparison, a mitochondrion is “Typically 1–2 micrometers but can be up to 7 micrometers long”. <SourceLinks ids={['nigms-inside-the-cell']} /></p>

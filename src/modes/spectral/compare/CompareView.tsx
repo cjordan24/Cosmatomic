@@ -22,6 +22,8 @@ import {
   decadeTicks, firasPerLog, formatAxis, lambdaAtPosition, lambdaOfAxis, nebulaBars, parseLayers, redshifted, sampleBlackbody, sampleIndex, serializeLayers,
   type AxisKind, type LayerDef,
 } from './layers';
+import { S9Panel } from '../s9/S9Panel';
+import { compareRows } from '../s9/builders';
 
 const CATALOGUE = catalogue(CMB.t0.value, CMB.t0.source);
 const BY_ID = new Map(CATALOGUE.map((l) => [l.id, l]));
@@ -131,6 +133,8 @@ export default function CompareView() {
         <p className="note" style={{ fontSize: 10.5 }}>
           Continuum track: radiance per logarithmic interval, λB_λ = νB_ν (W m⁻² sr⁻¹), the same number on all three axes, so curves and points share one log scale. Blackbodies are the <em>surface</em> radiance of an ideal emitter, not the brightness seen from Earth. Its peak lies at λ = hc/(3.92 kT), between the per-wavelength and per-frequency Wien peaks. Line tracks: bar height is the NIST relative intensity on a log scale (not comparable between spectra). n(λ) is drawn only where its formula is valid. The colour strip is an illustrative sRGB rendering. <SourceLinks ids={['codata-2018']} />
         </p>
+        <S9Panel route="compare" title="Each layer in its own row" control={{ key: 'z', label: 'Redshift z', def: 0, value: Math.min(z, 3), min: 0, max: 3, step: 0.01 }} dep={nist}
+          build={() => compareRows(layers.map((id) => s9Row(BY_ID.get(id)!, z, lo, hi, nist)), lo, hi, z)} />
       </div>
 
       <Panel id="compare-readout" className="right-panel" title="Readout">
@@ -152,6 +156,17 @@ function AddSelect({ label, group, layers, onAdd }: { label: string; group: Laye
       </select>
     </label>
   );
+}
+
+/** one layer's samples (observed frame) for the Stage 9 3D rows: the same functions the 2-D plot uses */
+function s9Row(l: LayerDef, z: number, lo: number, hi: number, nist: NistSpectra | null): { label: string; kind: 'curve' | 'bars'; pts: [number, number][] } {
+  const k = l.shiftable && z > 0 ? 1 + z : 1;
+  if (l.group === 'cmb') return { label: l.label, kind: 'curve', pts: FIRAS.map((p) => firasPerLog(p, CMB.firas.referenceT)).map((p) => [p.lambda, p.y] as [number, number]) };
+  if (l.group === 'blackbody') return { label: l.label, kind: 'curve', pts: sampleBlackbody(l.T!, 10 ** lo / k, 10 ** hi / k).map(([lam, v]) => [lam * k, v] as [number, number]) };
+  if (l.group === 'index') { const m = getMaterial(l.id.slice(2))!; return { label: l.label, kind: 'curve', pts: sampleIndex(m, 10 ** lo, 10 ** hi) }; }
+  if (!nist) return { label: l.label, kind: 'bars', pts: [] };
+  if (l.group === 'atomic') return { label: l.label, kind: 'bars', pts: atomicBars(nist, l.id.slice(2).replace('-', ' ')).map((b) => [b.lambda * k, b.s] as [number, number]) };
+  return { label: l.label, kind: 'bars', pts: nebulaBars(nist, l.id.slice(4)).placed.map((b) => [b.lambda * k, 0.6] as [number, number]) };
 }
 
 function Redshift({ z }: { z: number }) {

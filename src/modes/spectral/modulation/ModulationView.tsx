@@ -17,6 +17,8 @@ import { LinePlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { amplitudeSpectrum } from '@/core/physics/signals/dsp';
 import { amSignal, capacity, fmBandwidth, fmLines, fmSignal, simulate, theoreticalBer, type Scheme } from '@/core/physics/signals/modulation';
+import { S9Panel } from '../s9/S9Panel';
+import { modAnalog, modCapacity, modDigital } from '../s9/builders';
 
 type Tab = 'analog' | 'digital' | 'capacity';
 const TABS: [Tab, string][] = [['analog', 'AM & FM'], ['digital', 'Digital (BPSK, FSK)'], ['capacity', 'Channel capacity']];
@@ -86,6 +88,7 @@ function AnalogTab() {
           series={[{ points: specPts, color: '#7df9ff', width: 1.2, label: 'FFT (65 536 points, Hanning window)' }]}
           markers={kind === 'fm' ? lines.map((l) => ({ x: (fc + l.n * fm) / 1000, y: dB(Math.abs(l.amp)), color: '#f5c76b' })) : [{ x: fc / 1000, y: 0, color: '#f5c76b' }, { x: (fc - fm) / 1000, y: dB(m / 2), color: '#f5c76b' }, { x: (fc + fm) / 1000, y: dB(m / 2), color: '#f5c76b' }]} />
         <p className="note" style={{ fontSize: 10.5 }}>Gold dots: the predicted lines ({kind === 'am' ? 'carrier and two sidebands of A_c m/2' : '|J_n(β)| at f_c + n f_m'}); cyan: the FFT of the computed signal (Johnson §5.9, Hanning window §5.10). The floor around the lines is the window's leakage, not noise. <SourceLinks ids={J} /></p>
+        <S9Panel route="modulation" tab="analog" title={kind === 'am' ? 'AM spectra for a range of indices' : 'FM spectra for a range of β'} control={kind === 'am' ? { key: 'm', label: 'Modulation index m', def: 0.6, value: m, min: 0, max: 1.5, step: 0.01 } : { key: 'dev', label: 'Peak deviation', unit: 'Hz', def: 1000, value: dev, min: 0, max: 20000, step: 50 }} build={() => modAnalog(kind, fc, fm, m, dev)} />
       </div>
       <Panel id="mod-analog-readout" className="right-panel" title={kind === 'fm' ? 'FM sidebands' : 'AM spectrum'}>
         {kind === 'fm'
@@ -150,6 +153,7 @@ function DigitalTab() {
             markers={[...(sim.errors > 0 ? [{ x: eb, y: sim.ber, color: '#f5c76b', label: 'this run' }] : []), ...(curve?.sch === sch ? curve.pts.map(([x, y]) => ({ x, y, color: '#5cf2a6' })) : [])]} /></div>
         </div>
         <p className="note" style={{ fontSize: 10.5 }}>The decision statistic of each bit (correlation with s₀ minus correlation with s₁) forms two noisy clusters; errors are the bits that land on the wrong side of zero. Green points: measured error rates. Q(x) = ½ erfc(x/√2) (DLMF 7.2.2). <SourceLinks ids={['nist-dlmf']} /></p>
+        <S9Panel route="modulation" tab="digital" title="Error rate against signal energy" control={{ key: 'eb', label: 'E_b/N₀', unit: 'dB', def: 4, value: eb, min: -4, max: 14, step: 0.5 }} build={() => modDigital(sch, eb)} />
       </div>
       <Panel id="mod-digital-readout" className="right-panel" title="Validity">
         <ul className="note" style={{ paddingLeft: 16, fontSize: 10.5 }}><li>Additive white Gaussian noise only; no fading, interference or timing error (α = 1)</li><li>Coherent receiver that knows the carrier phase and bit timing</li><li>Discrete-time simulation with {cfg.spb} samples per bit; a run's error rate scatters around the theory by about √(p(1 − p)/n)</li><li>Not modelled: QAM and other multi-level signal sets, channel coding</li></ul>
@@ -182,6 +186,7 @@ function CapacityTab() {
         </div>
         <LinePlot ariaLabel="Capacity per hertz against SNR" width={720} height={280} xLabel="signal-to-noise ratio (dB)" yLabel="C / W (bit/s per Hz)" series={[{ points: curve, color: '#7df9ff', label: 'W log₂(1 + SNR) / W' }]} markers={[{ x: snrDb, y: C / W, label: `${formatSig(C / W, 3)} bit/s/Hz`, color: '#f5c76b' }]} />
         <p className="note" style={{ fontSize: 10.5 }}>Above 0 dB the capacity exceeds the bandwidth (more than one bit per second per hertz), which needs multi-level signal sets; BPSK and FSK carry less than one bit per second per hertz (Johnson §6.31). <SourceLinks ids={J} /></p>
+        <S9Panel route="modulation" tab="capacity" title="Capacity over bandwidth and SNR" control={{ key: 'snr', label: 'Signal-to-noise ratio', unit: 'dB', def: 30, value: snrDb, min: -10, max: 60, step: 1 }} build={() => modCapacity(W, snrDb)} />
       </div>
     </>
   );

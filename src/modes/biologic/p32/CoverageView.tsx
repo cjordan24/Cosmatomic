@@ -57,7 +57,7 @@ export default function CoverageView() {
         <button className="chip" onClick={() => navigate('/biologic/body')}>← The human body (3D)</button>
         <button className="chip" onClick={() => navigate('/biologic/zoom?do=journey')}>Heart → vessel → blood cell →</button>
         <a href="#/biologic/cells?do=division">Cell division in 3D</a>
-        <a href="#/sim/game-of-life?p=biologic" data-testid="biologic-p32-life">Game of Life experiment</a>
+        <a href="#/sim/game-of-life?p=biologic" data-testid="biologic-p32-life">Game of Life experiment</a> · <a href="#/sim/game-of-life?p=biologic-coverage" data-testid="biologic-s9-coverage-life">Game of Life experiment (this page)</a>
       </div>
       <dl className="kv" aria-label="Coverage counts" data-testid="biologic-p32-coverage-counts">
         <dt>Named structures shown</dt><dd>{listed.length}</dd>

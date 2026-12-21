@@ -29,6 +29,8 @@ import {
   BAR_ANGLE, CMB_DIPOLE, HUDF_DIR, LANIAKEA, LONG_BAR, OORT_RANGE_AU, armSample, barAxis, boundaryCrossings, bulgeSample, clusterObjects, distantObjects,
   fact, fv, galacticUnit, globularObjects, kuiperSample, loadSurvey, oortSample, type Survey,
 } from './mapDeep';
+import { hasWebGL, webglDisabledByQuery } from '@/rendering/webgl';
+import { MapFallback } from '@/modes/cosmic/s9/Fallbacks';
 
 const Z_MIN = 10.6, Z_MAX = 27.2;
 /** Visible range of each layer in log₁₀(R / m): fully visible between b and c, fading over a–b and c–d. */
@@ -220,6 +222,7 @@ function MapScene({ zRef, objects, orbits, labelLayer, visible, selected, extras
 // ------------------------------------------------------------------ view
 export default function UniverseMapView() {
   const { query } = useRoute();
+  const gl3d = !webglDisabledByQuery(query) && hasWebGL(); // Phase 32 S9: flat fallback without WebGL / gl=off
   useEncyclopedia();
   const jd = useVoyager((s) => s.clock.jd);
   const z0 = Number(query.get('z'));
@@ -298,13 +301,13 @@ export default function UniverseMapView() {
   return (
     <>
       <div className="map-stage" onWheel={onWheel} style={{ position: 'absolute', inset: 0 }}>
-        <Viewport camera={{ fov: 50, near: 0.001, far: 100, position: [0.4, -2.2, 1.3] }}>
+        {gl3d ? <><Viewport camera={{ fov: 50, near: 0.001, far: 100, position: [0.4, -2.2, 1.3] }}>
           <color attach="background" args={['#02030a']} />
           <MapScene zRef={zRef} objects={objects} orbits={orbits} labelLayer={labelLayer} visible={visible} selected={sel} extras={extras} survey={survey} />
           <OrbitControls enableZoom={false} enablePan={false} rotateSpeed={0.6} />
           <LabelProjector layer={labelLayer} />
         </Viewport>
-        <LabelOverlay layer={labelLayer} labels={labelItems} />
+        <LabelOverlay layer={labelLayer} labels={labelItems} /></> : <MapFallback objects={objects} R={R} selected={sel} onPick={select} />}
       </div>
       {tour !== null && (
         <div className="panel map-tour" role="region" aria-label="Tour" style={{ position: 'absolute', left: '50%', bottom: 18, transform: 'translateX(-50%)', width: 'min(560px, calc(100vw - 24px))', padding: '10px 14px', zIndex: 5 }}>
@@ -339,6 +342,7 @@ export default function UniverseMapView() {
         <div className="section-title">Layers</div>
         {Object.entries(LAYERS).map(([k, l]) => <label key={k} className="check-row" style={{ display: 'flex', gap: 6, fontSize: 11.5, alignItems: 'center' }}><input type="checkbox" checked={visible[k] !== false} onChange={(e) => setVisible((v) => ({ ...v, [k]: e.target.checked }))} /><span style={{ color: l.color }}>●</span> {l.label}</label>)}
         <p className="note" style={{ fontSize: 10.5 }}>Scroll to zoom, drag to turn. Galactic frame: the Galactic Centre lies along +x. Point sizes and colours are illustrative. The disc, bulge, Kuiper Belt and Oort Cloud are point samples of measured or stated sizes, not maps of real objects. Survey galaxies and quasars are placed by redshift (comoving distance, Planck 2018), so clusters look stretched along the line of sight.</p>
+        <p className="note" style={{ fontSize: 10.5 }}><a href="#/sim/game-of-life?p=cosmic-map" data-testid="cosmic-s9-map-life">Game of Life experiment</a> (patterns across scales; not catalogue positions)</p>
       </Panel>
       <Panel id="map-info" className="right-panel" title={sel ? sel.name : 'Universe map'}>
         {sel ? <>

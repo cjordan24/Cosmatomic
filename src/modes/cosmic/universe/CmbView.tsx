@@ -17,6 +17,7 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { SourceLinks } from '@/ui/SourcesView';
 import { CMB, FIRAS, bandAt, theoryDl } from './cmb';
 import { fmtE, logGrid, planckParam } from './universe';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 type Tab = 'spectrum' | 'history' | 'power';
 const TABS: [Tab, string][] = [['spectrum', 'Spectrum'], ['history', 'Temperature'], ['power', 'Power spectrum']];
@@ -243,7 +244,7 @@ export default function CmbView() {
     <>
       <nav className="view-switch" aria-label="CMB sections">
         {TABS.map(([t, label]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'spectrum' ? null : t })}>{label}</button>)}
-      </nav>
+      <CosmicS9 route="cmb" /></nav>
       {tab === 'history' ? <HistoryTab /> : tab === 'power' ? <PowerTab /> : <SpectrumTab />}
     </>
   );

@@ -12,6 +12,8 @@ import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { GATES, NAND_ONLY, fromTwosComplement, gateArity, rippleAdd, toBinary, toHex, truthTable, twosComplement, type Bit, type GateName } from '@/core/computing/logic';
 import data from '@datasets/engineering/logic.json';
+import { EngS9 } from '../s9/EngS9';
+import { adderScene, bitsScene, gateScene } from '../s9/scenes';
 
 interface Q { quote: string; source: string; where?: string }
 const D = data as unknown as { boole: Q & { identity: string }; shannon: { switching: Q & { convention: string }; bit: Q }; prefixes: { source: string; quote: string; rows: { name: string; symbol: string; factor: string; value: number }[] } };
@@ -51,6 +53,7 @@ function BitsTab() {
           <tbody>{D.prefixes.rows.map((r) => <tr key={r.symbol}><td>{r.name}</td><td>{r.symbol}</td><td>{r.factor}</td><td>{r.value.toLocaleString('en-US')}</td></tr>)}</tbody>
         </table>
         <p className="note">“{D.prefixes.quote}” <SourceLinks ids={[D.prefixes.source]} /></p>
+        <EngS9 id="logic-bits" title="A byte as eight columns" scene={bitsScene(v)} control={{ kind: 'range', key: 'v', label: 'byte value', min: 0, max: 255, step: 1, value: v }} />
       </div>
       <Panel id="bits-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => setQuery({ tab: 'gates' })}>Logic gates →</button>
@@ -99,6 +102,7 @@ function GatesTab() {
           <tbody>{([[0, 0], [0, 1], [1, 0], [1, 1]] as [Bit, Bit][]).map(([x, y]) => <tr key={`${x}${y}`}><td>{x}</td><td>{y}</td><td>{NAND_ONLY.NOT(x, y)}</td><td>{NAND_ONLY.AND(x, y)}</td><td>{NAND_ONLY.OR(x, y)}</td><td>{NAND_ONLY.XOR(x, y)}</td></tr>)}</tbody>
         </table>
         <p className="note">Each column is wired from NAND gates only (one, two, three and four of them) and matches the gate's own truth table — checked for all inputs in the tests.</p>
+        <EngS9 id="logic-gates" title="One gate with its wires" scene={gateScene(g, a, b)} control={[{ kind: 'options', key: 'g', label: 'gate', value: g, options: GATE_NAMES.map((x) => [x, x]) }, { kind: 'button', label: `Flip input A (now ${a})`, onClick: () => setQuery({ a: String(1 - a) }) }]} />
       </div>
       <Panel id="gates-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => setQuery({ tab: 'adder' })}>Adding with gates →</button>
@@ -140,6 +144,7 @@ function AdderTab() {
             </g>
           ))}
         </svg>
+        <EngS9 id="logic-adder" title="The ripple-carry adder" scene={adderScene(x, y)} control={[{ kind: 'range', key: 'x', label: 'first number A', min: 0, max: 15, step: 1, value: x }, { kind: 'range', key: 'y', label: 'second number B', min: 0, max: 15, step: 1, value: y }]} />
       </div>
       <Panel id="adder-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/')}>The same adder on the landing page →</button>

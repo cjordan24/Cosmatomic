@@ -146,7 +146,8 @@ export default function CompareView() {
         <p className="note">
           <a href="#/cosmic/map">← Universe Map</a>{' · '}
           <a href={`#/cosmic/sandbox?preset=${sc.id === 'binary' ? 'binary' : 'inner'}`}>Open the full sandbox</a>{' · '}
-          <a href="#/sim/game-of-life?p=cosmic" data-testid="cosmic-p32-gol">Game of Life experiment</a>
+          <a href="#/sim/game-of-life?p=cosmic" data-testid="cosmic-p32-gol">Game of Life experiment</a>{' · '}
+          <a href="#/sim/game-of-life?p=cosmic-sandbox" data-testid="cosmic-s9-sandbox-life">Game of Life experiment: a disturbed still life</a>
         </p>
       </div>
 

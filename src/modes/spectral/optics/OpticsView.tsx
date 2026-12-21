@@ -19,6 +19,8 @@ import {
   criticalAngle, lensmakerFocal, minimumDeviation, mirrorFocal, mirrorImage, prismDeviation, refractAngle, thinLensImage,
   traceLens, traceMirror, tracePrism, tracedFocus, tracedImage, type Lens, type Vec2,
 } from '@/core/physics/optics/geometric';
+import { S9Panel } from '../s9/S9Panel';
+import { opticsLens, opticsMirror, opticsPrism, opticsRefraction } from '../s9/builders';
 
 type Tab = 'refraction' | 'lens' | 'mirror' | 'prism';
 const TABS: [Tab, string][] = [['refraction', 'Refraction'], ['lens', 'Lens'], ['mirror', 'Mirror'], ['prism', 'Prism']];
@@ -87,6 +89,7 @@ function RefractionTab() {
           <text x={10} y={H - 8} style={{ fill: '#ccc', fontSize: 11 }}>{nameOf(m2)}, n = {n2 !== null ? n2.toFixed(4) : 'unknown'}</text>
           {b === null && n1 !== null && n2 !== null && <text x={cx + 10} y={cy + 24} style={{ fill: '#ff7a90', fontSize: 12 }}>total reflection</text>}
         </svg>
+        {n1 !== null && n2 !== null && <S9Panel route="optics" tab="refraction" title="Plane of incidence on the boundary" control={{ key: 'a', label: 'Angle of incidence', unit: '°', def: 40, value: a, min: 0, max: 89.9, step: 0.1 }} build={() => opticsRefraction(n1, n2, a)} />}
       </div>
       <Panel id="op-refr-readout" className="right-panel" title="Angles">
         <dl className="kv" aria-label="Refraction result">
@@ -149,6 +152,7 @@ function LensTab() {
           {rays.map((p, i) => <polyline key={i} points={poly(p, sx, sy)} fill="none" stroke={wavelengthToColor(wl)} strokeOpacity={0.85} />)}
           {fThin !== null && fThin > 0 && <g><line x1={sx(d / 2 + fThin)} y1={H / 2 - 6} x2={sx(d / 2 + fThin)} y2={H / 2 + 6} stroke="#f5c76b" strokeWidth={2} /><text x={sx(d / 2 + fThin) + 4} y={H / 2 + 18} style={{ fill: '#f5c76b', fontSize: 10 }}>thin-lens F</text></g>}
         </svg>
+        {L && <S9Panel route="optics" tab="lens" title="Ray fan through the lens" control={{ key: 'D', label: 'Lens diameter', unit: 'mm', def: 30, value: D, min: 2, max: 80, step: 1 }} build={() => opticsLens(L)} />}
       </div>
       <Panel id="op-lens-readout" className="right-panel" title="Focus and image">
         <dl className="kv" aria-label="Lens result">
@@ -196,6 +200,7 @@ function MirrorTab() {
           <line x1={sx(-f)} y1={H / 2 - 6} x2={sx(-f)} y2={H / 2 + 6} stroke="#7df9ff" strokeWidth={2} /><text x={sx(-f) + 4} y={H / 2 + 18} style={{ fill: '#7df9ff', fontSize: 10 }}>F</text>
           <line x1={sx(r)} y1={H / 2 - 6} x2={sx(r)} y2={H / 2 + 6} stroke="#b18cff" strokeWidth={2} /><text x={sx(r) + 4} y={H / 2 + 18} style={{ fill: '#b18cff', fontSize: 10 }}>C</text>
         </svg>
+        <S9Panel route="optics" tab="mirror" title="Reflected fan of rays" control={{ key: 'R', label: 'Radius of curvature', unit: 'mm', def: 200, value: Rr, min: 20, max: 2000, log: true }} build={() => opticsMirror(Rr, D)} />
       </div>
       <Panel id="op-mirror-readout" className="right-panel" title="Focus and image">
         <dl className="kv" aria-label="Mirror result">
@@ -237,6 +242,7 @@ function PrismTab() {
           <polygon points={poly(tri, sx, sy)} fill="#7df9ff" fillOpacity={0.15} stroke="#7df9ff" />
           {rows.map((r) => { if (r.n === null) return null; const t = tracePrism(r.n, A * deg, a * deg, depth); return <polyline key={r.w} points={poly(t.path, sx, sy)} fill="none" stroke={wavelengthToColor(r.w)} strokeWidth={1.6} />; })}
         </svg>
+        <S9Panel route="optics" tab="prism" title="Paths of seven colours" control={{ key: 'a', label: 'Angle of incidence', unit: '°', def: 50, value: a, min: 0, max: 89, step: 0.5 }} build={() => opticsPrism(A, a, PRISM_WLS, (nm) => indexOf(mat, nm / 1000), wavelengthToColor)} />
       </div>
       <Panel id="op-prism-readout" className="right-panel" title="Deviation">
         <table className="table-mini" aria-label="Prism deviation"><thead><tr><th>λ (nm)</th><th>n</th><th>ε (°)</th><th>ε₀ (°)</th></tr></thead>

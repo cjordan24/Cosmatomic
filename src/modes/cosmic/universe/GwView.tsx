@@ -21,6 +21,7 @@ import {
 } from './gw';
 import { ALL_H0, h0Sigma } from './ladder';
 import { fmtE } from './universe';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 type Tab = 'catalog' | 'chirp' | 'gw170817';
 const TABS: [Tab, string][] = [['catalog', 'Catalog'], ['chirp', 'Chirp model'], ['gw170817', 'GW170817']];
@@ -321,7 +322,7 @@ export default function GwView() {
     <>
       <nav className="view-switch" aria-label="Gravitational-wave sections">
         {TABS.map(([t, label]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'catalog' ? null : t })}>{label}</button>)}
-      </nav>
+      <CosmicS9 route="gw" /></nav>
       {tab === 'chirp' ? <ChirpTab /> : tab === 'gw170817' ? <Gw170817Tab /> : <CatalogTab />}
     </>
   );

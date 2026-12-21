@@ -10,6 +10,7 @@ import { Panel, ProvenanceBadge } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { CATEGORY_COLOR, CATEGORY_LABEL, LIFE_SIZES, formatLen, formatReport, lifeSize, reportCentre, reportSpan, type LifeCategory, type LifeSize } from './lifeSizes';
+import { S9Link, S9View } from '../s9/entry';
 
 const LOG_MIN = -10, LOG_MAX = -2;
 const W = 640, X0 = 24, X1 = 626, TOP = 30, LANE = 15, FONT = 11;
@@ -105,7 +106,13 @@ function Detail({ it }: { it: LifeSize }) {
   );
 }
 
+/** Phase 32 Stage 9: #/biologic/?do=3d opens the scale of life in 3D */
 export default function LifeAtlasView() {
+  const { query } = useRoute();
+  return query.get('do') === '3d' ? <S9View route="atlas" tab={null} /> : <LifeAtlasPage />;
+}
+
+function LifeAtlasPage() {
   const { query } = useRoute();
   const sel = lifeSize(query.get('sel') ?? '') ? query.get('sel') : null;
   const cmp = lifeSize(query.get('cmp') ?? '') && query.get('cmp') !== sel ? query.get('cmp') : null;
@@ -115,6 +122,7 @@ export default function LifeAtlasView() {
   const ratio = a && b ? reportCentre(b.reports[0]) / reportCentre(a.reports[0]) : null;
   return (
     <>
+      <S9Link route="atlas" />
       <Panel id="life-list" className="left-panel" title="Sizes">
         <div className="chip-row" style={{ flexWrap: 'wrap', gap: 4, marginBottom: 8 }} aria-label="Categories">
           {CATS.map((c) => (

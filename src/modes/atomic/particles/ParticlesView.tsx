@@ -10,6 +10,7 @@ import { KV, Panel, ProvenanceBadge } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import data from '@datasets/atomic/particles.json';
+import { ParticlesS9 } from '../s9/S9Routes'; // Phase 32 Stage 9
 
 interface P { id: string; name: string; symbol: string; group: 'quark' | 'lepton' | 'gauge' | 'scalar'; charge: string; spin: string; massMeV: number | null; mass: string; note: string }
 const D = data as unknown as { citation: string; schemes: string; particles: P[]; neutrinoCount: { quote: string }; doe: { url: string; quote: string }[] };
@@ -48,6 +49,7 @@ export default function ParticlesView() {
           ))}
         </svg>
         <p className="note">Masses span more than five powers of ten, from the electron to the top quark. Not drawn: the photon and gluon (massless or nearly) and the neutrinos (below 0.8 eV). Quark masses depend on how they are defined: “{D.schemes}” <SourceLinks ids={['pdg-2025']} /></p>
+        <ParticlesS9 particles={D.particles} colourOf={color} sel={sel.id} massLabel={sel.mass} />
       </div>
       <Panel id="particle-detail" className="right-panel" title={sel.name}>
         <dl className="kv" aria-label="Particle values">

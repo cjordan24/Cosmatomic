@@ -16,9 +16,11 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { LinePlot } from '@/ui/plots';
 import { AtDepth, DepthSwitch } from '@/ui/Depth';
 import { Viewport } from '@/rendering/Viewport';
+import { use3DAvailable } from '@/rendering/Scene3D';
 import { formatSig } from '@/core/units/units';
 import { areaMean, colour, decodeMonth, sample, SCALE_CSS, type Scale } from '@/core/meteorology/grid';
 import atlas from '@datasets/meteorology/atlas.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const A = atlas as any;
@@ -110,6 +112,8 @@ export default function AtlasView() {
   const layer = META[query.get('layer') ?? ''] || WIND[query.get('layer') ?? ''] ? (query.get('layer') as string) : 'sst';
   const month = Math.min(11, Math.max(0, Number(query.get('m') ?? 0) || 0));
   const view = query.get('view') === 'globe' ? 'globe' : 'map', wind = query.get('wind') ?? 'none';
+  // Phase 32, Stage 9: without WebGL (or with gl=off) the globe falls back to the 2D map of the same field
+  const three = use3DAvailable(), shown = view === 'globe' && three ? 'globe' : 'map';
   const pq = query.get('p')?.split(',').map(Number);
   const p: [number, number] | null = pq && pq.length === 2 && pq.every(Number.isFinite) ? [pq[0], pq[1]] : null;
   const field = useField(layer, month), windField = useWind(wind, month);
@@ -124,7 +128,7 @@ export default function AtlasView() {
     paint(canvas, field, show, coast, wind !== 'none' ? windField : null);
     setVersion((v) => v + 1);
     const out = shownRef.current; if (out) { const c = out.getContext('2d')!; c.clearRect(0, 0, out.width, out.height); c.drawImage(canvas, 0, 0, out.width, out.height); }
-  }, [field, coast, windField, wind, canvas, show, view]);
+  }, [field, coast, windField, wind, canvas, show, shown]);
   // timeline playback: steps a month at a time while playing (no CSS animation)
   const [playing, setPlaying] = useState(false);
   useEffect(() => { if (!playing) return; const h = setInterval(() => setQuery({ m: String((month + 1) % 12) }), 900); return () => clearInterval(h); }, [playing, month]);
@@ -159,16 +163,20 @@ export default function AtlasView() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Earth weather atlas <ProvenanceBadge cls={/reanalysis/.test(meta.kind) ? 'derived' : 'observed'} title={meta.kind} /><DepthSwitch /></h1>
           <p className="note"><b>{meta.title}</b> · {MONTHS[month]} {meta.period?.startsWith('2024') ? '2024' : meta.period === 'static' ? '' : '(1991–2020 average)'} · <i>{meta.kind}</i></p></div>
+        <MetS9 id="atlas" route="atlas" />
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 6 }}>
           <div role="radiogroup" aria-label="Projection" className="chip-row" style={{ gap: 4 }}>
             {[['map', '2D map'], ['globe', '3D globe']].map(([k, l]) => <button key={k} role="radio" aria-checked={view === k} className={`chip ${view === k ? 'active' : ''}`} onClick={() => setQuery({ view: k === 'map' ? null : k })}>{l}</button>)}
           </div>
           <button className="chip" aria-label={playing ? 'Pause' : 'Play months'} onClick={() => setPlaying((x) => !x)}>{playing ? '❚❚ pause' : '▶ play'}</button>
-          <label className="slider-row" style={{ flex: 1, minWidth: 240 }}><span>month</span><input type="range" min={0} max={11} step={1} value={month} aria-label="Month" onChange={(e) => { setPlaying(false); setQuery({ m: e.target.value }); }} /><span>{MONTHS[month]}</span></label>
+          <label className="slider-row" style={{ flex: 1, minWidth: 240 }}><span>month</span><input type="range" min={0} max={11} step={1} value={month} aria-label="Month" data-testid="met-s9-atlas-month" onChange={(e) => { setPlaying(false); setQuery({ m: e.target.value }); }} /><span>{MONTHS[month]}</span></label>
         </div>
-        {view === 'map'
+        {view === 'globe' && !three ? <p className="note" data-testid="met-s9-atlas-fallback">3D is not available here, so the same field is shown on the 2D map.</p> : null}
+        <div data-testid="meteorology-s9-atlas-scene" data-renderer={shown === 'globe' ? '3d' : '2d'}>
+        {shown === 'map'
           ? <canvas ref={shownRef} width={720} height={360} role="img" aria-label="Atlas map" onClick={pick} style={{ width: '100%', maxWidth: 720, cursor: 'crosshair', borderRadius: 6 }} />
           : <div style={{ height: 380, maxWidth: 720, position: 'relative' }}><Viewport className="atlas-globe" camera={{ position: [0, 0.6, 2.6], fov: 45 }}><Globe canvas={canvas} version={version} p={p} /></Viewport></div>}
+        </div>
         <div aria-label="Legend" style={{ maxWidth: 720, marginTop: 6 }}>
           <div style={{ height: 12, borderRadius: 3, background: SCALE_CSS(show.scale) }} />
           <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11, color: 'var(--text-dim)' }}><span>{show.lo} {meta.unit}</span><span>{(show.lo + show.hi) / 2} {meta.unit}</span><span>{show.hi} {meta.unit}</span></div>
@@ -178,7 +186,7 @@ export default function AtlasView() {
         <AtDepth level="research"><p className="note">Research — grid {meta.res}° ({meta.w} × {meta.h}), resampled by nearest neighbour and stored at one byte per cell: steps of {formatSig(meta.step, 2)} {meta.unit}. NASA NEO, the brief's suggested source, was decommissioned in September 2026; these layers come from NOAA PSL and NASA GIBS instead. <SourceLinks ids={['ncep-r1', 'nasa-gibs']} /></p></AtDepth>
       </div>
       <Panel id="at-inspect" className="right-panel" title="Inspect">
-        <dl className="kv" aria-label="Atlas values">
+        <dl className="kv" aria-label="Atlas values" data-testid="met-s9-atlas-readout">
           <KV k="Point" v={p ? `${p[0].toFixed(1)}°, ${p[1].toFixed(1)}°` : '— click the map'} />
           <KV k="Value there" v={p ? fmt(here) : '—'} />
           <KV k="Global area-weighted mean" v={fmt(mean)} title="mean over cells with data, weighted by cos latitude" />

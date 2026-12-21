@@ -13,6 +13,8 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { useVoyager } from '@/shared/store';
 import { OP_CLASS, PROGRAMS, boot, run, step, type Machine } from '@/core/computing/cpu';
 import data from '@datasets/engineering/architecture.json';
+import { EngS9 } from '../s9/EngS9';
+import { cpuScene } from '../s9/scenes';
 
 interface W { where: string; quote: string }
 const D = data as unknown as { source: string; parts: (W & { id: string })[]; stored: W & { mark: string }; classes: W; outputFromM: W; nerves: W };
@@ -78,6 +80,7 @@ export default function ArchitectureView() {
           ))}
         </div>
         <p className="note">Gold: the word CC fetches next. Each order is one of the report's four classes: {Object.entries(CLASS_LABEL).map(([k, l]) => `${l} — ${Object.entries(OP_CLASS).filter(([, c]) => c === k).map(([o]) => o).join(', ')}`).join('; ')}. “{D.classes.quote}” ({D.classes.where}) JZ, a jump taken only when the accumulator is zero, is our addition.</p>
+        <EngS9 id="architecture" title="Memory, counter and accumulator" scene={cpuScene(m)} control={[{ kind: 'button', label: 'One cycle (3D view)', disabled: m.halted || running, onClick: () => setM((x) => step(x)) }, { kind: 'button', label: 'Back to the start (3D view)', onClick: () => { setRunning(false); setM(boot(PROGRAMS[prog].mem)); } }]} />
       </div>
       <Panel id="arch-detail" className="right-panel" title="The five parts">
         {D.parts.map((p) => <p key={p.id} className="note"><strong style={{ color: ON }}>{p.id}</strong> — “{p.quote}” ({p.where})</p>)}

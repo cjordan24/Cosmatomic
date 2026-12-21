@@ -17,6 +17,7 @@ import { LinePlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { GULLSTRAND_REDUCED, einthovenLeads, helmholtzBlurMm, intensityFromLevel, intensityLevel, microWcm2ToWm2, reducedFocal, retinalImageMm } from '@/core/biology/senses';
 import data from '@datasets/biology/senses.json';
+import { S9Link, S9View } from '../s9/entry';
 
 const D = data as unknown as {
   eye: { nei: { lines: string[] }; helmholtz: { gullstrand: { quote: string }; listing: { focal1: number; focal2: number; radiusPrinted: number; principalMm: number; nodalBeforeLensBackMm: number; quote: string }; pupil: { quote: string }; blur: { quote: string; lMm: number; rMm: number } } };
@@ -177,8 +178,10 @@ function EcgTab() {
 export default function SensesView() {
   const { query } = useRoute();
   const tab = (['colour', 'hearing', 'ecg'] as const).find((t) => t === query.get('tab')) ?? 'eye';
+  if (query.get('do') === '3d') return <S9View route="senses" tab={tab} />;
   return (
     <>
+      <S9Link route="senses" />
       <nav className="view-switch" aria-label="Senses sections">
         {([['eye', 'The eye'], ['colour', 'Colour'], ['hearing', 'Hearing'], ['ecg', 'Heart signals']] as const).map(([t, l]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'eye' ? null : t })}>{l}</button>)}
       </nav>

@@ -22,6 +22,7 @@ import { formatLen, lifeSize, reportSpan } from '@/modes/biologic/atlas/lifeSize
 import { ORGANS } from '@/modes/biologic/body/BodyView';
 import AnimalZoom, { AnimalPicker } from './AnimalZoom';
 import { isAnimal } from './lifeZoom';
+import { S9Link, S9View } from '../s9/entry';
 
 interface Stop { id: string; label: string; w: number; h: number; size: number; pos: [number, number]; shape: 'rect' | 'ellipse'; color: string; quote: string; source: string; to: string }
 const skel = ORGANS.find((o) => o.id === 'skeleton')!.model.extentMm, mito = reportSpan(lifeSize('mitochondrion')!.reports[0]), ribo = reportSpan(lifeSize('ribosome')!.reports[0]);
@@ -46,6 +47,7 @@ export default function ZoomView() {
   const animal = query.get('animal');
   if (query.get('gallery')) return <Gallery />;
   if (query.get('do') === 'journey') return <Suspense fallback={null}><JourneyView /></Suspense>;
+  if (query.get('do') === '3d') return <S9View route="zoom" tab={null} />;
   return isAnimal(animal) ? <AnimalZoom key={animal} animal={animal} /> : <ClassicZoom />;
 }
 
@@ -75,6 +77,7 @@ function ClassicZoom() {
   const bar = 10 ** Math.floor(Math.log10(W / 4));
   return (
     <>
+      <S9Link route="zoom" />
       <Panel id="zoom-controls" className="left-panel" title="Zoom">
         <AnimalPicker animal={null} />
         <label className="slider-row"><span style={{ minWidth: 70 }}>view width</span><input type="range" min={Z_MIN} max={Z_MAX} step={0.01} value={z} aria-label="Zoom (log view width)" onChange={(e) => { setPlaying(false); setQuery({ z: e.target.value }); }} /><span>{formatLen(W)}</span></label>

@@ -16,6 +16,7 @@ import { CONSTANTS } from '@/core/constants/constants';
 import { lightDeflectionArcsec, perihelionArcsecPerCentury, SUN_GM } from '@/core/physics/grTests';
 import adv from '@datasets/astronomical/advanced.json';
 import elements from '@datasets/astronomical/planet-elements.json';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 const G = (adv as unknown as { gr: {
   einstein: { eq74: string; bending: string; bendingEn: string; eq75: string; eq75Words: string; mercury: string; mercuryEn: string };
@@ -120,7 +121,7 @@ export default function GrTestsView() {
     <>
       <nav className="view-switch" aria-label="Relativity test sections">
         {TABS.map(([t, l]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'perihelion' ? null : t })}>{l}</button>)}
-      </nav>
+      <CosmicS9 route="grtests" /></nav>
       {tab === 'light' ? <Light /> : tab === 'gpb' ? <Gpb /> : <Perihelion />}
     </>
   );

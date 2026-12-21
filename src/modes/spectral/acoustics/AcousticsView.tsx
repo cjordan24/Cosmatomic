@@ -15,6 +15,8 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { Probe } from '@/ui/instruments';
 import { formatSig } from '@/core/units/units';
 import { acousticMedia, coneAngle, dopplerShift, intensityAt, levelDb, pressureAmplitude, reflectedFraction, type AcousticMedium } from '@/core/physics/waves/acoustics';
+import { S9Panel } from '../s9/S9Panel';
+import { acousticsBoundary, acousticsLevel, acousticsMoving } from '../s9/builders';
 
 type Tab = 'level' | 'boundary' | 'moving';
 const TABS: [Tab, string][] = [['level', 'Sound level'], ['boundary', 'Impedance & boundaries'], ['moving', 'Moving sources']];
@@ -77,6 +79,7 @@ function LevelTab() {
           <circle cx={(lx / ROOM) * S} cy={S - (ly / ROOM) * S} r={7} fill="none" stroke="#5cf2a6" strokeWidth={2.5} />
         </svg>
         <div className="note" style={{ fontSize: 10.5, display: 'flex', gap: 6, alignItems: 'center' }}>{lo} dB<span style={{ display: 'inline-block', width: 180, height: 8, background: `linear-gradient(90deg, ${[0, 0.25, 0.5, 0.75, 1].map((u) => color(lo + (hi - lo) * u)).join(',')})` }} />{hi} dB · {ROOM} m × {ROOM} m, no walls or absorption</div>
+        <S9Panel route="acoustics" tab="level" title="Sound level over the floor" control={{ key: 'lx', label: 'Listener x', unit: 'm', def: 14, value: lx, min: 0, max: ROOM, step: 0.1 }} build={() => acousticsLevel(srcs, lx, ly, ROOM)} />
       </div>
       <Panel id="ac-level-readout" className="right-panel" title="Listener">
         <Probe title="At the listener" ariaLabel="Sound at the listener" provenance="derived"
@@ -130,6 +133,7 @@ function BoundaryTab() {
           <div className="note" style={{ marginTop: 6 }}>transmitted {formatSig((1 - a) * 100, 4)} %</div>{bar(1 - a, '#7df9ff')}
         </div>
         <p className="note" style={{ fontSize: 10.5 }}>{[m1, m2].map((m) => `${m.name}: ${m.note}`).join(' · ')}</p>
+        <S9Panel route="acoustics" tab="boundary" title="Impedances and the split of the intensity" control={{ key: 'm2', label: 'Second medium', def: 'water', value: m2.id, options: media.map((m) => [m.id, m.name] as [string, string]) }} build={() => acousticsBoundary({ name: m1.name, Z: m1.Z! }, { name: m2.name, Z: m2.Z! })} />
       </div>
       <Panel id="ac-bound-readout" className="right-panel" title="Result">
         <dl className="kv" aria-label="Boundary result">
@@ -176,6 +180,7 @@ function MovingTab() {
           <circle cx={sx} cy={H / 2} r={5} fill="#f5c76b" />
           <text x={sx + 10} y={H / 2 - 8} style={{ fill: '#f5c76b', fontSize: 11 }}>source → v_s</text>
         </svg>
+        <S9Panel route="acoustics" tab="moving" title="Wavefronts stacked by age" control={{ key: 'M', label: 'Mach number', def: 0.5, value: M, min: 0, max: 3, step: 0.01 }} build={() => acousticsMoving(M, f, v)} />
       </div>
       <Panel id="ac-moving-readout" className="right-panel" title="Shifts">
         <dl className="kv" aria-label="Moving source">

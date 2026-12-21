@@ -16,6 +16,7 @@ import { formatSig } from '@/core/units/units';
 import { sphereArea, sphereVolume, surfaceToVolume, volumeRatio } from '@/core/biology/cellGeometry';
 import data from '@datasets/biology/cells.json';
 import { lazy, Suspense } from 'react';
+import { S9Link, S9View } from '../s9/entry';
 /** Phase 32: #/biologic/cells?do=division opens cell division in 3D */
 const DivisionView = lazy(() => import('../p32/DivisionView'));
 
@@ -208,6 +209,7 @@ function ScalingTab() {
 export default function CellsView() {
   const { query } = useRoute();
   if (query.get('do') === 'division') return <Suspense fallback={null}><DivisionView /></Suspense>;
+  if (query.get('do') === '3d') return <S9View route="cells" tab={query.get('tab') === 'scaling' ? 'scaling' : 'compare'} />;
   return <CellsPage />;
 }
 
@@ -216,6 +218,7 @@ function CellsPage() {
   const tab = query.get('tab') === 'scaling' ? 'scaling' : 'compare';
   return (
     <>
+      <S9Link route="cells" />
       <nav className="view-switch" aria-label="Cell sections">
         <button className={tab === 'compare' ? 'active' : ''} onClick={() => setQuery({ tab: null })}>Eukaryote and prokaryote</button>
         <button className={tab === 'scaling' ? 'active' : ''} onClick={() => setQuery({ tab: 'scaling' })}>Size and surface</button>

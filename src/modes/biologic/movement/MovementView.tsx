@@ -14,6 +14,7 @@ import { LinePlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { hillOptimalLoad, hillPower, hillVelocity } from '@/core/biology/physiology';
 import data from '@datasets/biology/physiology.json';
+import { S9Link, S9View } from '../s9/entry';
 
 const D = data as unknown as {
   bones: { divisions: { quote: string; axial: number; appendicular: number; total: number }; types: { id: string; quote: string }[]; typesIntro: string };
@@ -105,8 +106,10 @@ function MuscleTab() {
 export default function MovementView() {
   const { query } = useRoute();
   const tab = query.get('tab') === 'muscle' ? 'muscle' : 'bones';
+  if (query.get('do') === '3d') return <S9View route="movement" tab={tab} />;
   return (
     <>
+      <S9Link route="movement" />
       <nav className="view-switch" aria-label="Movement sections">
         <button className={tab === 'bones' ? 'active' : ''} onClick={() => setQuery({ tab: null })}>Bones</button>
         <button className={tab === 'muscle' ? 'active' : ''} onClick={() => setQuery({ tab: 'muscle' })}>Muscle</button>

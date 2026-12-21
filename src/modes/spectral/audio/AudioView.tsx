@@ -19,6 +19,8 @@ import { formatSig } from '@/core/units/units';
 import { aliasFrequency, amplitudeSpectrum, spectrogram } from '@/core/physics/signals/dsp';
 import { SHAPE_LABEL, fourierCoefficients, harmonicAmplitude, partialSum, shapeValue, synthesize, type Shape } from '@/core/physics/signals/synthesis';
 import { audioContext, audioSampleRate, playSamples, stopAudio } from '@/ui/audio';
+import { S9Panel } from '../s9/S9Panel';
+import { audioSampling, audioSpectrogram, audioSynth } from '../s9/builders';
 
 type Tab = 'synth' | 'sampling' | 'spectrogram';
 const TABS: [Tab, string][] = [['synth', 'Fourier synthesis'], ['sampling', 'Sampling & aliasing'], ['spectrogram', 'Spectrogram']];
@@ -80,6 +82,7 @@ function SynthTab() {
           <div style={{ flex: '1 1 300px', maxWidth: 360 }}><LinePlot ariaLabel="Spectrum of the synthesized sound" width={360} height={200} xLog xLabel="frequency (Hz)" yLabel="amplitude (dB)" yDomain={[-90, 3]}
             series={[{ points: specPts, color: '#b18cff', width: 1 }]} /></div>
         </div>
+        <S9Panel route="audio" tab="synth" title="Partial sums, one row per harmonic count" control={{ key: 'n', label: 'Number of harmonics', def: 9, value: n, min: 1, max: 60, step: 1 }} build={() => audioSynth(coeffs, n, (u) => shapeValue(shape, u))} />
       </div>
       <Panel id="audio-synth-readout" className="right-panel" title="Coefficients">
         <table className="table-mini" aria-label="Fourier coefficients"><thead><tr><th>k</th><th>f (Hz)</th><th>a_k</th><th>b_k</th></tr></thead>
@@ -124,6 +127,7 @@ function SamplingTab() {
         <LinePlot ariaLabel="Signal, samples and the apparent sinusoid" width={720} height={260} xLabel="time (ms)" yLabel="amplitude" legend="tr" yDomain={[-1.3, 1.3]}
           series={[{ points: cont, color: 'rgba(125,249,255,0.6)', width: 1, label: `signal ${formatSig(f, 4)} Hz` }, { points: apparent, color: '#ff7a90', dashed: true, label: `apparent ${formatSig(alias, 4)} Hz` }]} markers={samples} />
         <p className="note" style={{ fontSize: 10.5 }}>Gold dots: the samples. They fit both the original (cyan) and the dashed apparent sinusoid; below the Nyquist frequency the two coincide. <SourceLinks ids={J} /></p>
+        <S9Panel route="audio" tab="sampling" title="Signal, alias and shared samples" control={{ key: 'f', label: 'Signal frequency', unit: 'Hz', def: 3000, value: f, min: 50, max: 20000, log: true }} build={() => audioSampling(f, fs)} />
       </div>
       <Panel id="audio-sampling-readout" className="right-panel" title="Johnson §5.3">
         <p className="note" style={{ fontSize: 11 }}>Johnson notes that sound cards sample at rates such as 44.1 kHz, whose Nyquist frequency is 22.05 kHz, and that many have no anti-aliasing filter. <SourceLinks ids={J} /></p>
@@ -203,6 +207,7 @@ function SpectrogramTab() {
         </div>
         {sg ? <canvas ref={ref} width={720} height={320} aria-label="Spectrogram" style={{ width: '100%', maxWidth: 720, borderRadius: 10, border: '1px solid var(--line)' }} /> : <p className="note">Press Record to capture 3 s from your microphone.</p>}
         <p className="note" style={{ fontSize: 10.5 }}>0–4 kHz shown; 0 to −90 dB colour range; 2 s of signal at 16 kHz.</p>
+        {sig !== 'mic' && sg && <S9Panel route="audio" tab="spectrogram" title="Spectrogram as a landscape" control={{ key: 'sig', label: 'Signal', def: 'chirp', value: sig, options: [['chirp', 'Chirp 100 → 4000 Hz'], ['step', '440 → 880 Hz step'], ['square', 'Square wave 220 Hz']] }} build={() => audioSpectrogram(sg, fs, sig === 'chirp' ? 'chirp' : sig === 'step' ? 'frequency step' : 'square wave')} />}
       </div>
       <Panel id="audio-sg-readout" className="right-panel" title="Reading it">
         <p className="note" style={{ fontSize: 11 }}>{sig === 'chirp' ? 'A chirp rises linearly in frequency, a straight sloping line.' : sig === 'step' ? 'The tone jumps an octave halfway; the transition frame contains both frequencies.' : sig === 'square' ? 'A square wave shows its odd harmonics as horizontal lines at 220, 660, 1100 … Hz.' : 'Your recording, frame by frame (decimated to 16 kHz without an anti-aliasing filter, so content above 8 kHz folds down).'}</p>

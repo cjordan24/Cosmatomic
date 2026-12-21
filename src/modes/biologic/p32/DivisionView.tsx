@@ -160,7 +160,7 @@ export default function DivisionView() {
               <li>Step to anaphase: the sisters part, and the chromosome count per cell doubles.</li>
               <li>Tick “DNA damage” in healthy tissue: the cell is held before mitosis. Switch to affected: it divides and both daughters carry the mark.</li>
             </ol>
-            <p className="note">Related: <a href="#/biologic/zoom?do=journey">heart → vessel → blood cell</a> · <a href="#/biologic/body?do=coverage">anatomy coverage</a> · <a href="#/sim/game-of-life?p=biologic" data-testid="biologic-p32-life">Game of Life experiment</a></p>
+            <p className="note">Related: <a href="#/biologic/zoom?do=journey">heart → vessel → blood cell</a> · <a href="#/biologic/body?do=coverage">anatomy coverage</a> · <a href="#/sim/game-of-life?p=biologic" data-testid="biologic-p32-life">Game of Life experiment</a> · <a href="#/sim/game-of-life?p=biologic-division" data-testid="biologic-s9-division-life">Game of Life experiment (this page)</a></p>
           </section>
         </div>
       </div>

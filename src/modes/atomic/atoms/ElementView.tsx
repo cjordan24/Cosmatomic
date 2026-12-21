@@ -15,6 +15,8 @@ import { ORBITAL_NAMES, orbitalName, type OrbitalId } from '../orbitals/hydrogen
 import { transitionLine, wavelengthToColor } from './spectrum';
 import { MOLECULES } from '../molecules/molecules';
 import { ElementHandOff } from '../HandOff'; // Phase 32: back to the table, on to the 3D lab
+import { S9LifeLink, S9Wrap } from '../s9/S9Panel'; // Phase 32 Stage 9: 2D fallback + Life link
+import { FlatStage } from '../s9/S9Fallbacks';
 
 const VIEWS: { id: AtomView; label: string; kind: string }[] = [
   { id: 'shell', label: 'Shell model', kind: 'educational' },
@@ -91,9 +93,11 @@ export default function ElementView({ Z }: { Z: number }) {
 
   return (
     <>
-      <Viewport camera={{ position: [0, 1.5, 7.5], fov: 45 }}>
-        <AtomSceneContents st={st} view={view} opacity={opacity} crossSection={xs} orbital={orbital} orbitalZ={orbitalZ} photon={photon} />
-      </Viewport>
+      <S9Wrap route="element" fallback={<FlatStage><div data-testid="atomic-s9-element-flat"><Diagram id={view === 'nucleus' ? 'nucleus' : 'bohr'} st={st} /></div></FlatStage>}>
+        <Viewport camera={{ position: [0, 1.5, 7.5], fov: 45 }}>
+          <AtomSceneContents st={st} view={view} opacity={opacity} crossSection={xs} orbital={orbital} orbitalZ={orbitalZ} photon={photon} />
+        </Viewport>
+      </S9Wrap>
 
       <nav className="view-switch" aria-label="Atomic representation">
         {VIEWS.map((v) => <button key={v.id} className={view === v.id ? 'active' : ''} onClick={() => setQuery({ view: v.id })} title={v.kind}>{v.label}</button>)}
@@ -111,10 +115,11 @@ export default function ElementView({ Z }: { Z: number }) {
           </div>
         </div>
         <ElementHandOff Z={element.Z} />
+        <p className="note" style={{ margin: '0 0 6px' }}><S9LifeLink route="element" /> · without WebGL the flat view shows the {view === 'nucleus' ? 'nucleus' : 'Bohr shell'} diagram of the same atom</p>
         <EntityBio entity={`element:${element.Z}`} what={element.name} />
 
         <div className="section-title">Composition</div>
-        <dl className="kv">
+        <dl className="kv" data-testid="atomic-s9-element-readout">
           <KV k="Protons" v={st.protons} />
           <KV k="Neutrons" v={st.neutrons} />
           <KV k="Electrons" v={st.electrons} />
@@ -126,7 +131,7 @@ export default function ElementView({ Z }: { Z: number }) {
         <div className="section-title">Isotope</div>
         {st.nuclides ? (
           <>
-            <select value={st.A ?? ''} onChange={(e) => setQuery({ A: e.target.value })} aria-label="Select isotope" style={{ width: '100%' }}>
+            <select value={st.A ?? ''} onChange={(e) => setQuery({ A: e.target.value })} aria-label="Select isotope" style={{ width: '100%' }} data-testid="atomic-s9-element-isotope">
               {groundStates(st.nuclides).map((n) => {
                 const nat = st.nuclides!.natural.find((x) => x.A === n.A);
                 return <option key={n.A} value={n.A}>{element.symbol}-{n.A} · N={n.A - Z} · {nat?.abundance ? `${(nat.abundance * 100).toPrecision(3)} % natural` : formatHalfLife(n)}</option>;

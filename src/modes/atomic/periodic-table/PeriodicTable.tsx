@@ -6,6 +6,7 @@ import { ramp } from '@/rendering/colors';
 import { ProvenanceBadge } from '@/ui/components';
 import { TableHandOff } from '../HandOff'; // Phase 32: selection hand-off to the atom viewer and lab
 import { elementHref, tableHref, validZ } from '../context';
+import { TableS9 } from '../s9/S9Table'; // Phase 32 Stage 9: trend landscape (do=3d) + Life link
 
 const BLOCKS = ['s', 'p', 'd', 'f'] as const;
 
@@ -70,6 +71,7 @@ export default function PeriodicTable() {
       </div>
 
       <TableHandOff />
+      <TableS9 />
 
       <div className="ptable" ref={gridRef} role="grid" aria-label="Periodic table of the elements">
         {ELEMENTS.map((e) => {

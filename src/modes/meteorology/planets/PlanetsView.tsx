@@ -21,6 +21,7 @@ import { emittedOverAbsorbed, greenhouseK, pressureAt, scaleHeightKm } from '@/c
 import data from '@datasets/meteorology/planets.json';
 import phys from '@datasets/astronomical/planet-physical.json';
 import rad from '@datasets/astronomical/planet-radiation.json';
+import MetS9 from '../s9/MetS9';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any, PH = phys as any, RB = (rad as any).bodies as any[];
@@ -64,6 +65,7 @@ function Library() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>{w.name} <ProvenanceBadge cls="observed" title="NSSDCA fact-sheet values and mission findings; each finding tagged" /><DepthSwitch /></h1>
           <p className="note">{w.ref === '1 bar' ? <>No solid surface: values are given at the level where pressure is 1 bar. NSSDCA: “{D.factsheet.definitionsP}”</> : 'Values at the surface.'} <SourceLinks ids={[w.pSource ?? D.factsheet.source]} /></p></div>
+        <MetS9 id="planets-library" route="planets" />
         <dl className="kv" aria-label="Atmosphere values" style={{ maxWidth: 620 }}>
           <KV k={w.ref === '1 bar' ? 'Pressure' : 'Surface pressure'} v={w.pText} />
           <KV k={w.ref === '1 bar' ? 'Temperature' : 'Average temperature'} v={w.tText} />
@@ -121,6 +123,7 @@ function Compare() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Compare atmospheres <ProvenanceBadge cls="observed" title="Fact-sheet values; curves derived" /><DepthSwitch /></h1>
           {mixed ? <p className="note" role="note" style={{ color: '#f5c76b' }}>Careful: giant planets have no solid surface, so their numbers are at the 1-bar level deep in the atmosphere, not at a surface you could stand on. NSSDCA: “{D.factsheet.definitionsT}”.</p> : null}</div>
+        <MetS9 id="planets-compare" route="planets" />
         <table className="table-mini" aria-label="Comparison" style={{ maxWidth: 680 }}>
           <thead><tr><th></th>{ws.map((w) => <th key={w.id} style={{ color: COL[w.kind] }}>{w.name}</th>)}</tr></thead>
           <tbody>{ROWS.map(([k, f]) => <tr key={k}><td>{k}</td>{ws.map((w) => <td key={w.id}>{f(w)}</td>)}</tr>)}</tbody>
@@ -148,6 +151,7 @@ function Energy() {
       <div className="center-stage hr-stage">
         <div className="stage-head"><h1>Energy, heat and escape <ProvenanceBadge cls="derived" title="Fact-sheet temperatures; differences and ratios derived" /><DepthSwitch /></h1>
           <p className="note">Venus averages 737 K, Mercury 440 K, though Venus is nearly twice as far from the Sun (fact-sheet values). NASA: “{W[1].phen[0].q}” <SourceLinks ids={[W[1].phen[0].s]} /></p></div>
+        <MetS9 id="planets-energy" route="planets" />
         <svg viewBox="0 0 600 220" role="img" aria-label="Black-body and observed temperatures" style={{ width: '100%', maxWidth: 600 }}>
           {W.filter((w) => radOf(w.id)).map((w, i) => { const tb = radOf(w.id).blackBodyTemperatureK, x = 40 + i * 62, y = (t: number) => 200 - (t / 760) * 180; return <g key={w.id}><rect x={x} y={y(tb)} width={20} height={200 - y(tb)} fill="#9aa6c8" opacity={0.6} /><rect x={x + 22} y={y(w.tK)} width={20} height={200 - y(w.tK)} fill={COL[w.kind]} opacity={0.85} /><text x={x + 21} y={214} textAnchor="middle" fontSize={10} fill="var(--text)">{w.name}</text></g>; })}
           <text x={590} y={14} textAnchor="end" fontSize={10} fill="var(--text-dim)">grey: black-body · colour: observed (surface, or 1 bar for giants)</text>

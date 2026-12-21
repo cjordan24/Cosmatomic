@@ -12,6 +12,7 @@ import planetPhysical from '@datasets/astronomical/planet-physical.json';
 import planetElements from '@datasets/astronomical/planet-elements.json';
 import { PC_IN_LY, adsUrl, distancePc, isBibcode, loadTenParsec, type NearbyObject } from './stars';
 import { bestMass, elementIssues, keplerCheck, loadExoplanets, orbitPath, toEarthRadius, type Exoplanet, type WithErr } from './exoplanets';
+import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
 const COLORS = ['#5cf2a6', '#7df9ff', '#f5c76b', '#ff8a5c', '#b18cff', '#ff7a90', '#9ec5ff'];
 const SOLAR = ['mercury', 'venus', 'earth', 'mars', 'jupiter'] as const;
@@ -137,7 +138,7 @@ export default function PlanetsView() {
   return (
     <>
       <div className="center-stage hr-stage">
-        <div className="stage-head"><h1>{sys.name} <span className="note">· {sys.planets.length} planet{sys.planets.length > 1 ? 's' : ''} · {sys.d !== null ? `${sys.d.toFixed(3)} pc (${(sys.d * PC_IN_LY).toFixed(2)} ly)` : ''}</span></h1>
+        <div className="stage-head"><h1>{sys.name} <span className="note">· {sys.planets.length} planet{sys.planets.length > 1 ? 's' : ''} · {sys.d !== null ? `${sys.d.toFixed(3)} pc (${(sys.d * PC_IN_LY).toFixed(2)} ly)` : ''}</span></h1><CosmicS9 route="planets" />
           <p className="note">Face-on view of each orbit in its own plane, star at the focus, drawn from the published a, e and ω. The shaded band spans a ± 1σ. Dashed orbits have no published e or ω, so the shape or orientation shown is a placeholder. Orbits are not to scale with the star or planets, and their orientation on the sky is unknown unless i (and the node) is published.</p></div>
         {withEls > 0 ? <OrbitDiagram planets={sys.planets} solar={solar} sel={selPlanet?.seq ?? null} /> : <p className="note warn">No orbital elements are bundled for this system.</p>}
         <label className="note" style={{ display: 'block', margin: '4px 0 12px' }}><input type="checkbox" checked={solar} onChange={(e) => setSolar(e.target.checked)} aria-label="Overlay Solar System orbits" /> Overlay the orbits of Mercury–Jupiter (JPL elements) for scale</label>

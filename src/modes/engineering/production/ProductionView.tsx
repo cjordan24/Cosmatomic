@@ -30,6 +30,9 @@ import {
 } from '@/core/computing/production';
 import { BayerMosaic, DiskDrive, FilmLayers, FlashCell, PixelSection } from './illustrations';
 import data from '@datasets/engineering/production.json';
+import { EngS9 } from '../s9/EngS9';
+import { sig } from '../s9/prims';
+import { computeScene, internetScene, lightScene, storageScene, wirelessScene } from '../s9/scenes';
 
 export interface Fact { value: number | string | number[] | null; unit: string | null; quote: string; where: string; source: string; note?: string }
 const D = data as unknown as { facts: Record<string, Fact> };
@@ -154,6 +157,7 @@ function LightTab() {
           <AtDepth level="research"><FactTable label="Film values" ids={['film-projection-24fps', 'sound-standard-24fps-late-1920s', 'phonofilm-coolidge-21fps', '35mm-perfs-per-frame', '35mm-introduced', '16mm-perfs-per-frame', '16mm-introduced', '8mm-introduced', 'super8-introduced', 'imax-width', 'nitrate-era-start', 'nitrate-end-year', 'nitrate-storage-temp', 'color-photo-cold-storage']} /></AtDepth>
         </>}
         <Readings tab="light" what="light and images" />
+        <EngS9 id="production-light" title="Pixel wells in a Bayer patch" scene={lightScene(el, fw, code, bits)} control={{ kind: 'range', key: 'e', label: 'light level (log₁₀ W/m²)', min: -6, max: 1, step: 0.01, value: lE }} />
       </div>
       <Panel id="light-detail" className="right-panel" title="Related">
         <ReadingChips tab="light" />
@@ -266,6 +270,7 @@ function WirelessTab() {
         </AtDepth>
         <AtDepth level="research"><FactTable label="Spectrum values" ids={['am-band-lower-edge', 'am-carrier-count', 'fm-first-channel-centre', 'fm-stereo-subchannel', 'tv-ch14', 'tv-ch36', 'atsc1-8vsb-data-rate', 'dvbt-cofdm-demo-data-rate', '8vsb-occupied-bandwidth', 'cofdm-demo-occupied-bandwidth', 'dvbt-8k-subcarriers', 'lpas-tv-vhf-power', 'lpas-tv-uhf-power', 'lpas-duplex-gap-power', 'lpas-non-tv-band-power', 'part15-mic-tv-band-power', 'part15-mic-co-channel-distance', 'unii1-indoor-ap-power', 'unii2-power', 'unii3-power', '6ghz-lpi-ap-eirp', '6ghz-standard-power-eirp', 'rf-spectrum-range']} /></AtDepth>
         <Readings tab="wireless" what="wireless and broadcast" />
+        <EngS9 id="production-wireless" title="A link budget in height" scene={wirelessScene(fM, p, d, bw)} control={{ kind: 'range', key: 'd', label: 'link distance (log₁₀ m)', min: 0, max: Math.log10(50000), step: 0.01, value: Math.log10(d), show: `${sig(d)} m`, map: (v: number) => (10 ** v).toPrecision(3) }} />
       </div>
       <Panel id="wl-detail" className="right-panel" title="Related">
         <ReadingChips tab="wireless" />
@@ -352,6 +357,7 @@ function InternetTab() {
         </AtDepth>
         <AtDepth level="research"><FactTable label="Network and video values" ids={['fcc-fixed-benchmark-upload', 'fcc-long-term-goal-download', 'fcc-4k-live-upload-min', 'fcc-4k-live-upload-max', 'fcc-graphics-telework', 'mba-idle-latency-fiber-range', 'mba-idle-latency-cable-range', 'mba-idle-latency-dsl-range', 'mba-weighted-avg-advertised-download', 'rfc6349-bdp-formula', 'rfc6349-min-rwnd-formula', 'rfc6349-100mb-file-100mbps', 'rfc7323-unscaled-window', 'rfc7323-max-scaled-window', 'bt709-active-lines', 'bt709-bit-depth', 'bt709-picture-rates', 'bt709-luma-sampling-60p', 'bt2020-frame-frequencies', 'bt2020-bit-depth', 'bt2020-422-definition', 'bt2020-420-definition', 'loc-422-samples-per-8-pixels', 'loc-prores-hq-vs-proxy']} /></AtDepth>
         <Readings tab="internet" what="internet and video formats" />
+        <EngS9 id="production-internet" title="Video and connection rates" scene={internetScene(raw, coded, up, down)} control={{ kind: 'options', key: 'fmt', label: 'picture format', value: String(fi), options: FORMATS.map((x, i) => [String(i), x.label]) }} />
       </div>
       <Panel id="net-detail" className="right-panel" title="Related">
         <ReadingChips tab="internet" />
@@ -399,6 +405,7 @@ function StorageTab() {
         </div>
         <StorageQuotes />
         <Readings tab="storage" what="storage" />
+        <EngS9 id="production-storage" title="A platter and a flash cell" scene={storageScene(rpm, track, bits, level)} control={[{ kind: 'range', key: 'bpc', label: 'bits per flash cell', min: 1, max: 4, step: 1, value: bits }, { kind: 'range', key: 'trk', label: 'head position', min: 0, max: 1, step: 0.01, value: track }]} />
       </div>
       <Panel id="st-detail" className="right-panel" title="Related">
         <ReadingChips tab="storage" />
@@ -444,6 +451,7 @@ function ComputeTab() {
         <p className="note">The serial part of a job caps the speed-up however many processors are added: with {Math.round(p * 100)} % parallel work the limit is {p < 1 ? formatSig(1 / (1 - p), 3) + '×' : 'unbounded'}.</p>
         <ComputeQuotes />
         <Readings tab="compute" what="computing speed" />
+        <EngS9 id="production-compute" title="Amdahl's law in columns" scene={computeScene(p, cores)} control={{ kind: 'range', key: 'n', label: 'number of cores', min: 1, max: 256, step: 1, value: cores }} />
       </div>
       <Panel id="cp-detail" className="right-panel" title="Related">
         <ReadingChips tab="compute" />

@@ -17,6 +17,7 @@ import { OrbitControls } from '@react-three/drei';
 import { centroid, principalExtents, radiusOfGyration } from '@/core/biology/structure';
 import { coords, heteroGroups, loadStructure, residues, sequences, ssFractions, type PdbStructure, type Residue } from '@/core/biology/pdb';
 import pdbIndex from '@datasets/biology/pdb-index.json';
+import { S9Link, S9View } from '../s9/entry';
 
 interface IndexEntry { id: string; title: string; molecules: { name: string; chains: string[] }[]; organisms: string[]; synthetic: boolean; resolutionA: number | null; atomCount: number }
 const ENTRIES = (pdbIndex as unknown as { entries: IndexEntry[] }).entries;
@@ -87,7 +88,13 @@ function StructureScene({ s, rs, style, color }: { s: PdbStructure; rs: Residue[
   );
 }
 
+/** Phase 32 Stage 9: #/biologic/proteins?do=3d opens the highlighted backbone view */
 export default function ProteinsView() {
+  const { query } = useRoute();
+  return query.get('do') === '3d' ? <S9View route="proteins" tab={null} /> : <ProteinsPage />;
+}
+
+function ProteinsPage() {
   const { query } = useRoute();
   const id = ENTRIES.some((e) => e.id === query.get('id')) ? query.get('id')! : '4HHB';
   const style = query.get('style') === 'atoms' ? 'atoms' : 'trace';
@@ -106,6 +113,7 @@ export default function ProteinsView() {
   const dna = id === '1BNA';
   return (
     <>
+      <S9Link route="proteins" />
       <Panel id="pdb-list" className="left-panel" title="Structures">
         <ol className="life-list" aria-label="PDB entries">
           {ENTRIES.map((e) => (

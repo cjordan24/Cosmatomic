@@ -1,0 +1,10 @@
+/* Phase 32, Stage 9: Meteorology route scenes */
+.met-s9 { margin: 6px 0 10px; }
+.met-s9-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 6px 0; }
+.met-s9-row .slider-row { flex: 1 1 260px; min-width: 0; }
+.met-s9-row select { max-width: 100%; }
+.met-s9-lab { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; max-width: 760px; }
+.met-s9-lab h2 { font-size: 17px; margin: 2px 0 4px; }
+.met-s9-kind { font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 9px; border: 1px solid var(--line); color: var(--text-dim); vertical-align: 2px; margin-left: 6px; }
+.met-s9-scene { position: relative; width: 100%; margin: 6px 0; }
+.met-s9-readout { max-width: 640px; }

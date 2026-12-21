@@ -18,6 +18,7 @@ import { useVoyager } from '@/shared/store';
 import { R_GAS, celsiusToKelvin } from '@/core/biology/membrane';
 import { diffusionTime, fickStep, gaussianProfile, michaelisMenten, osmoticPressure, randomWalk, rmsDisplacement, stokesEinsteinD } from '@/core/biology/transport';
 import data from '@datasets/biology/transport.json';
+import { S9Link, S9View } from '../s9/entry';
 
 interface Dif { id: string; name: string; formula: string; molecule: string | null; tC: number; e5: number; reliability: string; where: string }
 const T6 = data as unknown as {
@@ -215,8 +216,10 @@ function EnzymesTab() {
 export default function TransportView() {
   const { query } = useRoute();
   const tab = query.get('tab') === 'osmosis' ? 'osmosis' : query.get('tab') === 'enzymes' ? 'enzymes' : 'diffusion';
+  if (query.get('do') === '3d') return <S9View route="transport" tab={tab} />;
   return (
     <>
+      <S9Link route="transport" />
       <nav className="view-switch" aria-label="Transport sections">
         <button className={tab === 'diffusion' ? 'active' : ''} onClick={() => setQuery({ tab: null })}>Diffusion</button>
         <button className={tab === 'osmosis' ? 'active' : ''} onClick={() => setQuery({ tab: 'osmosis' })}>Osmosis</button>

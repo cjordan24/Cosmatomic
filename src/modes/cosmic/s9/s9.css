@@ -1,0 +1,10 @@
+/* Phase 32, Stage 9 (cosmic): the route 3D panel sits over the page so no existing layout changes. */
+.cosmic-s9 { position: fixed; right: 12px; top: 64px; width: min(560px, calc(100vw - 24px)); max-height: calc(100vh - 76px); overflow: auto; z-index: 30; padding: 10px 12px; background: var(--bg-2, #070b18); backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: 0 12px 40px rgba(0,0,0,0.6); }
+.cosmic-s9-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.cosmic-s9-head h2 { margin: 0; font-weight: 400; font-size: 16px; }
+.cosmic-s9-kind { margin: 4px 0 6px; font-size: 10.5px; }
+.cosmic-s9-controls { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-bottom: 8px; }
+.cosmic-s9-controls label { display: flex; gap: 6px; align-items: center; font-size: 12px; }
+.cosmic-s9-controls input[type='range'] { width: 160px; }
+.cosmic-s9 .scene3d-view { height: min(46vh, 380px); min-height: 220px; }
+.cosmic-s9-open { margin-left: 8px; font-size: 12px; }

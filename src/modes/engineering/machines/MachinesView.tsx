@@ -19,6 +19,9 @@ import { formatSig } from '@/core/units/units';
 import { carnot, coilEmf, coilEmfPeak, divider, gearPair, leverAdvantage, otto, parallel, rcCharge, rpmToRadS, shaftPower } from '@/core/engineering/machines';
 import data from '@datasets/engineering/machines.json';
 import MachineBuilder from './MachineBuilder';
+import { EngS9 } from '../s9/EngS9';
+import { BatteryS9 } from '../s9/mounts';
+import { circuitsScene, controlScene, enginesScene, gridScene } from '../s9/scenes';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const D = data as any;
@@ -58,6 +61,7 @@ function Circuits() {
         </svg>
         <p className="note">The three branch currents add up to what leaves the battery — Kirchhoff's first law. Charging a capacitor through R₁ with C = 1 mF: {formatSig(rcCharge(1, R1, 1e-3, tau) * 100, 3)} % after one time constant RC = {formatSig(tau, 3)} s.</p>
         <p className="note">Kirchhoff also gives the balance of a bridge: {D.kirchhoff.bridge} when no current flows through the meter between C and D.</p>
+        <EngS9 id="machines-circuits" title="Three branches, three currents" scene={circuitsScene(V, [R1, R2, R3])} control={[{ kind: 'range', key: 'r1', label: 'first resistor (Ω)', min: 10, max: 1000, step: 10, value: R1 }, { kind: 'range', key: 'V', label: 'source (V)', min: 1, max: 24, step: 0.5, value: V }]} />
       </div>
       <Panel id="c-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/engineering/semiconductors')}>Semiconductor junction →</button>
@@ -129,6 +133,7 @@ function Engines() {
         <LinePlot ariaLabel="Efficiency against compression ratio" width={560} height={240} xLabel="compression ratio r" yLabel="ideal Otto efficiency (%)" series={[{ points: Array.from({ length: 47 }, (_, i) => { const x = 2 + i * 0.5; return [x, otto(x, gamma) * 100] as [number, number]; }), color: ON, label: `γ = ${gamma}` }]} markers={[{ x: r, y: eO * 100, color: '#f5c76b' }]} />
         <p className="note">NASA Glenn: “{D.nasaOtto.compress}” Heating at constant volume and expanding by the same ratio gives efficiency 1 − r^(1−γ) (derived from those relations) — exactly the limit for an engine working between T₃ and T₂. “{D.nasaOtto.real}” <SourceLinks ids={[D.nasaOtto.source]} /></p>
         <p className="note">Finding: Rankine adds 461·2 to Fahrenheit degrees to get absolute temperature; today's value is 459.67.</p>
+        <EngS9 id="machines-engines" title="A compressed cylinder and two limits" scene={enginesScene(Th, Tc, r, gamma)} control={{ kind: 'range', key: 'r', label: 'compression ratio', min: 2, max: 25, step: 0.1, value: r }} />
       </div>
       <Panel id="e-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/spectral/thermal')}>Heat and radiation →</button>
@@ -163,6 +168,7 @@ function Grid() {
           {G.mix.map((m: { s: string; p: number }, i: number) => <div key={m.s} role="listitem" title={`${m.s} ${m.p}%`} style={{ width: `${m.p}%`, background: ['#9aa6c8', '#b18cff', '#55607a', '#7df9ff', '#f5c76b', '#5cf2a6', '#e8e2d0', '#ff7a90'][i] }} />)}
         </div>
         <p className="note">{G.mix.map((m: { s: string; p: number }) => `${m.s} about ${m.p}%`).join(' · ')}. {G.note} “{G.quote}” <SourceLinks ids={['eia-generation']} /></p>
+        <EngS9 id="machines-grid" title="A coil between two poles" scene={gridScene(N, B, A, f, Math.round(num(query, 's9a', 30, 0, 360)))} control={{ kind: 'range', key: 's9a', label: 'coil angle (°)', min: 0, max: 360, step: 5, value: Math.round(num(query, 's9a', 30, 0, 360)) }} />
       </div>
       <Panel id="g-detail" className="right-panel" title="Getting it to you">
         <p className="note">“{G.transformer.quote}” “{G.transformer.why}” <SourceLinks ids={[G.transformer.source]} /></p>
@@ -190,6 +196,7 @@ function Storage() {
           <tbody><tr><td>DOE Fact of the Week #1360 (2024)</td><td>87–91 %</td><td>about 30 %</td></tr><tr><td>EPA, Electric Vehicle Myths (2026)</td><td>about 87–91 %</td><td>about 16–25 %</td></tr></tbody>
         </table>
         <p className="note">DOE: “{V.doe.quote}” “{V.doe.wheels}” <SourceLinks ids={[V.doe.source]} /> EPA: “{V.epa.quote}” <SourceLinks ids={[V.epa.source]} /> The two agencies' gasoline figures differ (about 30 % against 16–25 %); both are shown. Regenerative braking — AFDC: “{V.regen.quote}” <SourceLinks ids={[V.regen.source]} /></p>
+        <BatteryS9 d2008={B.density.y2008} d2020={B.density.y2020} />
       </div>
       <Panel id="s-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/atomic/element/3')}>Lithium →</button>
@@ -228,6 +235,7 @@ function Control() {
         <LinePlot ariaLabel="Disturbance against time" width={560} height={240} xLabel="time (s)" yLabel="disturbance" yDomain={[-3, 3]} series={[{ points: pts, color: ON, label: 'x(t)' }]} />
         <ol className="life-reports" aria-label="Maxwell's four kinds">{M.kinds.map((t: string, i: number) => <li key={i} style={{ color: i === kind ? ON : undefined }}>{t}</li>)}</ol>
         <p className="note">“{M.stable}” Here: the roots of λ² + cλ + k = 0 must all have negative real parts. <SourceLinks ids={[M.source]} /></p>
+        <EngS9 id="machines-control" title="The disturbance and its roots" scene={controlScene(c, k)} control={[{ kind: 'range', key: 'c', label: "the x' coefficient c", min: -1, max: 4, step: 0.05, value: c }, { kind: 'range', key: 'k', label: 'the x coefficient k', min: -2, max: 10, step: 0.1, value: k }]} />
       </div>
       <Panel id="ct-detail" className="right-panel" title="Related">
         <button className="chip" onClick={() => navigate('/biologic/nerves')}>Nerves →</button>

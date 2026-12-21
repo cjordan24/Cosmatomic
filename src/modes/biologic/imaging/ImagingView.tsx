@@ -17,6 +17,7 @@ import { LinePlot } from '@/ui/plots';
 import { formatSig } from '@/core/units/units';
 import { abbeLimit, echoTimeS, electronWavelengthApproxM, electronWavelengthClassicalM, electronWavelengthM, fdaDeratingDb, gabriel, halfValueLayerCm, larmorMHz, photonWavelengthM, rayleighAmplitude, relativisticTerm, sar, skinDepthM, transmission, type ColeCole } from '@/core/biology/imaging';
 import data from '@datasets/biology/imaging.json';
+import { S9Link, S9View } from '../s9/entry';
 
 interface Mat { id: string; label: string; rho: number; muRho: number[]; kEdge?: { keV: number; below: number; above: number } }
 interface US { id: string; label: string; v: [number, number]; att: string; rho: number | null; rhoNote?: string }
@@ -267,8 +268,10 @@ const TABS: [string, string][] = [['tissue', 'Radio & tissue'], ['microscope', '
 export default function ImagingView() {
   const { query } = useRoute();
   const tab = TABS.find(([t]) => t === query.get('tab'))?.[0] ?? 'compare';
+  if (query.get('do') === '3d') return <S9View route="imaging" tab={tab} />;
   return (
     <>
+      <S9Link route="imaging" />
       <nav className="view-switch" aria-label="Imaging sections">
         {TABS.map(([t, l]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'compare' ? null : t })}>{l}</button>)}
       </nav>
