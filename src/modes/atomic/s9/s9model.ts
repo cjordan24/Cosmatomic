@@ -23,6 +23,8 @@ export interface S9Spec {
   selected?: string | null;
   /** half-width of the scene (for camera and the flat view) */
   extent: number;
+  /** starting camera position; default looks in from the front and above */
+  camera?: V3;
 }
 
 const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
@@ -135,12 +137,20 @@ export function halfLifeHeight(n: { stable: boolean; halfLifeS: number | null })
   return 0.05 + 2.45 * clamp((Math.log10(n.halfLifeS) + 9) / 29, 0, 1);
 }
 export const nzPos = (N: number, Z: number): [number, number] => [(N - 80) * NZ_SCALE, (60 - Z) * NZ_SCALE];
-/** metric 'perA': height = B/A × 0.3 (9 MeV ≈ 2.7); 'halflife': halfLifeHeight */
+/** unstable columns by B/A: dark blue at 7 MeV or less, through teal, to green at 8.8 MeV (stable stays white) */
+export function perAColour(perA: number): string {
+  const t = clamp((perA - 7) / 1.8, 0, 1);
+  const stops = [[0x2f, 0x3f, 0x86], [0x3f, 0x9f, 0xc9], [0x5c, 0xf2, 0xa6]];
+  const u = t * 2, k = Math.min(1, Math.floor(u)), f = u - k;
+  const c = stops[k].map((v, i) => Math.round(v + (stops[k + 1][i] - v) * f));
+  return `#${c.map((v) => v.toString(16).padStart(2, '0')).join('')}`;
+}
+/** metric 'perA': height = B/A × 0.3 (9 MeV ≈ 2.7), colour perAColour; 'halflife': halfLifeHeight */
 export function nuclideColumns(nucs: NucIn[], metric: 'perA' | 'halflife'): Column[] {
   return nucs.map((n) => {
     const [x, z] = nzPos(n.N, n.Z);
     const h = metric === 'perA' ? Math.max(0.02, n.perA * 0.3) : halfLifeHeight(n);
-    const color = metric === 'perA' ? (n.stable ? '#f5f5f5' : '#5cf2a6') : halfLifeColour(n);
+    const color = metric === 'perA' ? (n.stable ? '#f5f5f5' : perAColour(n.perA)) : halfLifeColour(n);
     return { key: `${n.Z}-${n.A}`, x, z, h, color, size: NZ_SCALE * 0.92 };
   });
 }

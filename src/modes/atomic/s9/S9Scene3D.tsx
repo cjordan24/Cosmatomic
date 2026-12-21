@@ -61,7 +61,7 @@ export default function S9Scene3D({ spec, description, announce, label, fallback
   const e = spec.extent;
   return (
     <Scene3D description={description} announce={announce ?? ''} label={label} fallback={fallback} toolbar={toolbar}
-      cameraPosition={[e * 0.9, e * 1.1, e * 1.9]} fov={45} minDistance={0.5} maxDistance={e * 8}>
+      cameraPosition={spec.camera ?? [e * 0.9, e * 1.1, e * 1.9]} fov={45} minDistance={0.5} maxDistance={e * 8}>
       <ambientLight intensity={0.7} />
       <directionalLight position={[5, 9, 6]} intensity={1.1} />
       {spec.columns && <Columns cols={spec.columns} selected={spec.selected} onPick={onPick} />}

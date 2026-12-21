@@ -123,6 +123,7 @@ test('46 phase diagram: water (IAPWS) probe at the normal boiling point; CO₂ w
 test('47 intermolecular forces: Lennard-Jones liquid argon with live g(r)', async ({ page }) => {
   await page.goto('/#/atomic/phases/lj?state=liquid');
   await expect(page.getByRole('img', { name: 'Lennard-Jones potential' })).toBeVisible();
+  await page.getByRole('button', { name: 'Run LJ simulation' }).click(); // the fluid starts still
   await page.waitForTimeout(4000);
   const t = await page.locator('.right-panel dt', { hasText: 'Simulated time' }).locator('xpath=following-sibling::dd[1]').innerText();
   expect(Number.parseFloat(t)).toBeGreaterThan(1);

@@ -27,7 +27,7 @@ export const COVERAGE_ATOMIC: ModeCoverageRow[] = [
     note: 'New 3D view of the bundled saturation table (T, log p, log ρ); the clickable 2D diagram is unchanged.' }),
   row({ route: 'phases/lj', title: 'Intermolecular forces (Lennard-Jones fluid)', entry: '#/atomic/phases/lj?state=liquid', scene: '3d', life: 'atomic-phases-lj', status: 'covered',
     action: 'Choose solid / liquid / gas or the thermostat: the particles and the live observables (temperature, pressure, MSD) change.',
-    note: 'Existing R3F simulation with a flat fallback that advances the same simulation on a timer. Like before, it starts running (pause button kept).' }),
+    note: 'Existing R3F simulation with a flat fallback that advances the same simulation on a timer. It starts still; ▶ Run sets it going (Phase 33).' }),
   row({ route: 'particles', title: 'Standard Model particles', entry: '#/atomic/particles?do=3d&sel=t', scene: '3d', life: 'atomic-particles', status: 'covered',
     action: 'Pick a particle (column or list): the highlighted column and the mass readout change.',
     note: 'New 3D view of the PDG masses already on the page (log height); particles without a single mass are flat.' }),
