@@ -4,7 +4,7 @@ Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-as
 
 ## Working state
 
-- Worktree `~/Desktop/voyager ventures/Cosmatomic-phase32`, branch `phase32/interactive-3d`, from `main` at `423856b`. Stages 1–5 committed (`5e8aa32`, `16eafb8`, `3396915`, Stage 5 = `308b58a`). Stages 1–4 are pushed to origin; Stage 5 is local only (not pushed). No PR, nothing deployed. Each commit, push and deploy needs the owner's approval.
+- Worktree `~/Desktop/voyager ventures/Cosmatomic-phase32`, branch `phase32/interactive-3d`, from `main` at `423856b`. Stages 1–5 committed (`5e8aa32`, `16eafb8`, `3396915`, Stage 5 = `5273f28`). Stages 1–4 are pushed to origin; Stage 5 is local only (not pushed). No PR, nothing deployed. Each commit, push and deploy needs the owner's approval.
 - Other worktrees (`Cosmatomic`, `-phase31`, `-research`, `-expansion`) untouched.
 - After any browser run: `git checkout -- screenshots` (tracked Phase 28/31 captures get rewritten). New captures go to `screenshots/phase-32/` (untracked).
 
