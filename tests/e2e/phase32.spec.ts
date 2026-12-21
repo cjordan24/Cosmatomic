@@ -324,6 +324,303 @@ test('32-13 memory concept actions: duration and density estimates stay private;
   await expect(page.locator('.room-wrap[data-renderer="2d"] svg.room-plan')).toBeVisible();
 });
 
+/** a capture with one part of a long page scrolled to the top (the 3D picture and the panels under it sit far apart) */
+const shotAt = async (page: Page, selector: string, name: string) => {
+  await page.locator(selector).first().evaluate((el) => el.scrollIntoView({ block: 'start' }));
+  await shot(page, name);
+};
+const NO_CONTACT = 'No source in this collection documents contact between';
+
+test('32-14 traditions hub: turn the archive, compare two records, documented links apart from resemblances; reload, Back, fallback', async ({ page }) => {
+  await page.goto('/#/traditions');
+  const lead = page.locator('.env-lead a');
+  await expect(lead).toHaveText(/Turn the archive of dated records/);
+  const order = await page.evaluate(`!!(document.querySelector('.env-lead').compareDocumentPosition(document.querySelector('.env-intro')) & Node.DOCUMENT_POSITION_FOLLOWING)`);
+  expect(order).toBe(true);
+  await lead.click();
+  await expect(page).toHaveURL(/#\/traditions\/timeline$/); // do=archive is the default state, so the address is clean
+  await expect(page.locator('.arch-scene[data-renderer="3d"] .scene3d[data-renderer="3d"]')).toBeVisible();
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+  await expect(page.locator('#arch-h')).toBeFocused();
+  // what the page had before is still there: heading, count, the list in date order and a citation on every entry
+  await expect(page.locator('h1#tl-h')).toHaveText('Timeline of documented traditions');
+  await expect(page.getByText('34 of 34 entries')).toBeVisible();
+  await expect(page.locator('ol.env-list > li')).toHaveCount(34);
+  expect(await page.locator('ol.env-list > li').evaluateAll((els) => els.every((li) => li.querySelector('button[data-source]')))).toBe(true);
+  await expect(page.getByTestId('archive-compare')).toContainText('Choose record A and record B');
+
+  // from the origins section, so that Back has a section to return to
+  await page.goBack();
+  await page.locator('#env-origins .env-actions').getByRole('link', { name: /Turn the archive: time, theme and record type/ }).click();
+  await expect(page.locator('.scene3d[data-renderer="3d"]')).toBeVisible();
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+
+  // a pair WITH a documented link, chosen with the two lists (reachable by keyboard)
+  const a = page.getByTestId('archive-a'), b = page.getByTestId('archive-b');
+  await expect(b).toBeDisabled();
+  await a.focus();
+  await a.selectOption('first-ghost-dance-tavibo');
+  await expect(page.getByTestId('archive-selected')).toContainText('First Ghost Dance (Tävibo)');
+  await b.focus();
+  await b.selectOption('wovoka-ghost-dance');
+  const documented = page.getByTestId('archive-documented'), resemblance = page.getByTestId('archive-resemblance');
+  await expect(documented.locator('ul.arch-links > li')).toHaveCount(1);
+  await expect(documented).toContainText('Wovoka revived the movement');
+  await expect(documented.locator('button[data-source]').first()).toBeVisible(); // the link carries its source
+  await expect(documented).not.toContainText(NO_CONTACT);
+  await expect(resemblance.locator('li').first()).toContainText('Both entries are filed under the theme "movement" in this collection.');
+  await expect(page.getByTestId('archive-dates')).toContainText('Earlier: First Ghost Dance (Tävibo)');
+  await expect(page).toHaveURL(/sel=first-ghost-dance-tavibo&cmp=wovoka-ghost-dance/);
+  await shotAt(page, '.arch-scene', 'stage5-timeline-3d-1440');
+  await shotAt(page, '[data-testid="archive-compare"]', 'stage5-timeline-compare-1440');
+
+  // a pair WITHOUT one: the documented block says so, and what the two share is listed apart as resemblance
+  await a.selectOption('atrahasis-sippar-tablet');
+  await b.selectOption('dasilva-tehrani-folktales-2016');
+  await expect(documented.locator('ul.arch-links')).toHaveCount(0);
+  await expect(documented).toContainText(`${NO_CONTACT} "Atrahasis epic tablet from Sippar" and "Folktale phylogeny study"`);
+  await expect(documented).toContainText('resemblance only');
+  await expect(resemblance.locator('li')).toHaveText(['Both entries are filed under the theme "mythology" in this collection.']);
+  await expect(page.getByTestId('archive-selected')).toContainText('No documented link in this collection touches this entry.');
+
+  // the two kinds of line switch on separately, and the legend counts them
+  const legend = page.getByTestId('archive-legend');
+  await expect(legend).toContainText('8 documented links are recorded in all');
+  await page.getByTestId('archive-links').check();
+  await expect(legend).toContainText('8 documented links drawn among the entries shown');
+  await expect(legend).not.toContainText('resemblance lines drawn');
+  await page.getByTestId('archive-like').check();
+  await expect(legend).toContainText(/\d+ resemblance lines drawn/);
+  await expect.poll(() => canvasNotBlank(page)).toBe(true);
+  await shotAt(page, '.arch-scene', 'stage5-timeline-3d-lines-1440');
+
+  // regrouping by region opens the table of counts; a cell sets the filters
+  await page.getByTestId('archive-by').selectOption('region');
+  const table = page.getByTestId('archive-crosstab').locator('table');
+  await expect(table).toBeVisible();
+  await expect(table.locator('thead th')).toHaveText(['Region', 'Archaeological record', 'Textual record', 'Institutional record', 'Scholarly interpretation']);
+  const cells = await table.locator('tbody td').allTextContents();
+  expect(cells.reduce((n, t) => n + Number(t), 0)).toBe(34);
+
+  // the address holds the whole view; a reload gives it back
+  await expect(page).toHaveURL(/sel=atrahasis-sippar-tablet/);
+  for (const part of ['cmp=dasilva-tehrani-folktales-2016', 'by=region', 'links=1', 'like=1']) expect(page.url()).toContain(part);
+  const shared = page.url();
+  await page.reload();
+  await expect(page.getByTestId('archive-a')).toHaveValue('atrahasis-sippar-tablet');
+  await expect(page.getByTestId('archive-b')).toHaveValue('dasilva-tehrani-folktales-2016');
+  await expect(page.getByTestId('archive-by')).toHaveValue('region');
+  await expect(page.getByTestId('archive-links')).toBeChecked();
+  await expect(page.getByTestId('archive-like')).toBeChecked();
+  await expect(page.getByTestId('archive-documented')).toContainText(NO_CONTACT);
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+  expect(page.url()).toBe(shared);
+
+  // a filter that leaves the chosen records out clears the choice and says so
+  await page.getByRole('group', { name: 'Filters' }).locator('select').first().selectOption('divination');
+  await expect(page.getByText('2 of 34 entries')).toBeVisible();
+  await expect(page.locator('ol.env-list > li')).toHaveCount(2);
+  await expect(page.getByTestId('archive-a')).toHaveValue('');
+  await expect(page.getByTestId('archive-notice')).toContainText(/no longer include records A and B, so those choices were cleared/);
+
+  // reset: clean address, nothing chosen, everything listed again
+  await page.getByTestId('archive-reset').click();
+  await expect(page).toHaveURL(/#\/traditions\/timeline$/);
+  await expect(page.getByTestId('archive-a')).toHaveValue('');
+  await expect(page.getByTestId('archive-links')).not.toBeChecked();
+  await expect(page.getByText('34 of 34 entries')).toBeVisible();
+
+  // Back returns to the section the action was in
+  await page.goBack();
+  await expect(page).toHaveURL(/#\/traditions\?s=origins/);
+  await expect(page.locator('#env-h-origins')).toBeFocused();
+
+  // without WebGL the same state is drawn flat and stays usable
+  await page.goto('/#/traditions/timeline?gl=off&sel=first-ghost-dance-tavibo&links=1');
+  await page.reload();
+  await expect(page.locator('.scene3d-canvas')).toHaveCount(0);
+  const flat = page.locator('.arch-scene[data-renderer="2d"] svg.arch-flat');
+  await expect(flat).toBeVisible();
+  await expect(flat.locator('.arch-link-line')).toHaveCount(8);
+  await expect(page.getByTestId('archive-a')).toHaveValue('first-ghost-dance-tavibo');
+  await page.getByRole('button', { name: 'Compare with this entry' }).first().click();
+  await expect(page.getByTestId('archive-documented').locator('ul.arch-links > li')).toHaveCount(1);
+  await expect(page.getByText('34 of 34 entries')).toBeVisible();
+  await expect(page.locator('ol.env-list > li')).toHaveCount(34);
+});
+
+test('32-15 traditions origins and myth: every hub action opens its own working state; evidence desk; Life; 390 px', async ({ page }) => {
+  const A = () => page.getByTestId('archive-a'), B = () => page.getByTestId('archive-b');
+  const cards = () => page.getByTestId('evidence-card');
+  const layer = (k: string) => page.getByTestId(`evidence-layer-${k}`);
+  const KINDS = ['term', 'finding', 'history', 'open', 'misconception', 'record'];
+  const subject = async (slug: string) => { await expect(page.locator('h1#ev-h')).toHaveText('Evidence desk'); await expect(page.getByTestId('evidence-concept')).toHaveValue(slug); };
+  const noLink = async (a: string, b: string) => {
+    await expect(A()).toHaveValue(a); await expect(B()).toHaveValue(b);
+    await expect(page.getByTestId('archive-documented')).toContainText(NO_CONTACT);
+    await expect(page.getByTestId('archive-documented').locator('ul.arch-links')).toHaveCount(0);
+    await expect(page.locator('#arch-compare-h')).toBeFocused();
+  };
+  /** [hub section or 'card', link text, what must be true on arrival] */
+  const journeys: [string, RegExp, () => Promise<void>][] = [
+    ['origins', /^Turn the archive: time, theme and record type in three dimensions/, async () => {
+      await expect(page.locator('.scene3d[data-renderer="3d"]')).toBeVisible();
+      await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+      await expect(page.locator('#arch-h')).toBeFocused();
+    }],
+    ['origins', /^Regroup the records by theme, region and type/, async () => {
+      await expect(page.getByTestId('archive-by')).toHaveValue('region');
+      await expect(page.getByTestId('archive-crosstab').locator('table tbody tr')).toHaveCount(15);
+      await expect(page.locator('#arch-crosstab-h')).toBeFocused();
+      await page.getByTestId('archive-by').selectOption('theme');
+      await expect(page.getByTestId('archive-crosstab').locator('table thead th').first()).toHaveText('Theme');
+    }],
+    ['origins', /^Put the two terms side by side with their sources/, async () => {
+      await subject('animism-and-shamanism');
+      await expect(layer('term')).toBeChecked(); await expect(layer('finding')).not.toBeChecked();
+      await expect(cards()).toHaveCount(2);
+      expect(await cards().evaluateAll((els) => els.map((e) => e.getAttribute('data-card-id')))).toEqual(['term.animism', 'term.shamanism']);
+      await expect(page.locator('.ev-slot[data-slot="A"]')).toHaveAttribute('data-card-id', 'term.animism');
+      await expect(page.locator('.ev-slot[data-slot="B"]')).toHaveAttribute('data-card-id', 'term.shamanism');
+      await expect(page.locator('.ev-slot button[data-source]')).toHaveCount(2);
+      await expect(page.getByTestId('evidence-compare-result')).toContainText('Same kind of statement');
+    }],
+    ['origins', /^Read the statements that carry stated limits/, async () => {
+      await subject('ritual-and-social-cohesion');
+      await expect(page.getByTestId('evidence-limits')).toBeChecked();
+      await expect(cards()).toHaveCount(2);
+      expect(await cards().evaluateAll((els) => els.every((e) => e.getAttribute('data-kind') === 'finding' && !!e.querySelector('.ev-limits') && !!e.querySelector('button[data-source]')))).toBe(true);
+      // the filter is real: switching it off and choosing all layers shows more
+      await page.getByTestId('evidence-reset').click();
+      await expect(cards()).toHaveCount(4);
+      await expect(page).toHaveURL(/#\/traditions\/evidence\?c=ritual-and-social-cohesion$/);
+    }],
+    ['origins', /^Read a divination record with its source/, async () => {
+      await expect(page.getByRole('group', { name: 'Filters' }).locator('select').first()).toHaveValue('divination');
+      await expect(page.getByText('2 of 34 entries')).toBeVisible();
+      await expect(A()).toHaveValue('shang-oracle-bones');
+      await expect(page.getByTestId('archive-selected')).toContainText('Shang oracle-bone divination');
+      await expect(page.getByTestId('archive-selected').locator('button[data-source]').first()).toBeVisible();
+      await expect(page.locator('.scene3d[data-renderer="3d"]')).toBeVisible();
+      await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+    }],
+    ['origins', /^Sort the statements into layers by kind/, async () => {
+      await subject('mysticism-and-mystical-experience');
+      for (const k of KINDS) await expect(layer(k)).toBeChecked();
+      await expect(page.locator('section[data-layer]')).toHaveCount(6);
+      await expect(cards()).toHaveCount(8);
+      await expect(page.getByText('No entries of this kind yet.')).toHaveCount(2);
+      await layer('finding').uncheck();
+      await expect(cards()).toHaveCount(3);
+    }],
+    ['myth', /^Compare two records and see what is documented between them/, async () => {
+      await expect(A()).toHaveValue('first-ghost-dance-tavibo'); await expect(B()).toHaveValue('wovoka-ghost-dance');
+      await expect(page.getByTestId('archive-documented').locator('ul.arch-links > li')).toHaveCount(1);
+      await expect(page.getByTestId('archive-documented')).not.toContainText(NO_CONTACT);
+      await expect(page.locator('#arch-compare-h')).toBeFocused();
+    }],
+    ['myth', /^Check two mythology records for a cited link/, async () => {
+      await expect(page.getByRole('group', { name: 'Filters' }).locator('select').first()).toHaveValue('mythology');
+      await noLink('atrahasis-sippar-tablet', 'dasilva-tehrani-folktales-2016');
+    }],
+    ['myth', /^Separate statements, open question and record/, async () => {
+      await subject('mesopotamian-flood-narratives-and-transmission');
+      for (const k of KINDS) await expect(layer(k)).toBeChecked();
+      await expect(page.locator('[data-testid="evidence-card"][data-kind="finding"]')).toHaveCount(2);
+      await expect(page.locator('[data-testid="evidence-card"][data-kind="open"]')).toHaveCount(1);
+      await expect(page.locator('[data-testid="evidence-card"][data-card-id="record.atrahasis-sippar-tablet"]')).toContainText('cites the same source');
+    }],
+    ['myth', /^Check two novels in the archive for a cited link/, async () => {
+      await noLink('twain-connecticut-yankee', 'zelazny-lord-of-light');
+      await expect(page.getByTestId('archive-resemblance')).toContainText('Both entries cite the same source.');
+    }],
+    ['card', /^Draw documented links apart from resemblances/, async () => {
+      await expect(page.getByTestId('archive-links')).toBeChecked(); await expect(page.getByTestId('archive-like')).toBeChecked();
+      await expect(page.getByTestId('archive-legend')).toContainText('8 documented links drawn');
+      await expect(page.locator('#arch-lines')).toBeFocused();
+    }],
+    ['card', /^Show only the three record layers of the archive/, async () => {
+      await expect(page.getByTestId('archive-layer-s')).not.toBeChecked();
+      for (const l of ['a', 't', 'i']) await expect(page.getByTestId(`archive-layer-${l}`)).toBeChecked();
+      await expect(page.locator('#arch-layers')).toBeFocused();
+    }],
+  ];
+  await page.goto('/#/traditions');
+  // the hub offers exactly these: one action per concept in the two sections, plus the section and Life links
+  await expect(page.locator('#env-origins a[data-action]')).toHaveCount(7);
+  await expect(page.locator('#env-myth a[data-action]')).toHaveCount(5);
+  for (const id of ['mind', 'society', 'science']) await expect(page.locator(`#env-${id} a[data-action]`)).toHaveCount(0);
+  for (const [where, name, check] of journeys) {
+    const scope = where === 'card' ? page.locator('.env-distinctions') : page.locator(`#env-${where}`);
+    await scope.getByRole('link', { name }).click();
+    await expect(page).toHaveURL(/#\/traditions\/(timeline|evidence)/);
+    await check();
+    await page.goto(where === 'card' ? '/#/traditions' : `/#/traditions?s=${where}`);
+    await expect(page.locator('.env-lead a')).toBeVisible();
+  }
+  // Back from an action returns to its section with the heading focused
+  await page.locator('#env-myth').getByRole('link', { name: /^Check two novels/ }).click();
+  await expect(B()).toHaveValue('zelazny-lord-of-light');
+  await page.goBack();
+  await expect(page).toHaveURL(/#\/traditions\?s=myth/);
+  await expect(page.locator('#env-h-myth')).toBeFocused();
+  // the evidence desk is also listed as a page of the section
+  await page.locator('#env-myth').getByRole('link', { name: 'Evidence desk' }).click();
+  await subject('defining-magic-religion-and-sorcery');
+
+  // both Life experiments open from their sections and run with two boards
+  for (const [id, preset, la, lb] of [['origins', 'traditions-origins', 'Live · Close spacing', 'Live · Wide spacing'], ['myth', 'traditions-myth', 'Live · Board A (seed motif-a)', 'Live · Board B (independent seed motif-b)']]) {
+    await page.goto('/#/traditions');
+    await page.locator(`#env-${id}`).getByRole('link', { name: /Life experiment/ }).click();
+    await expect(page).toHaveURL(new RegExp(`#/traditions/game-of-life\\?p=${preset}`));
+    await expectReadout(page, 'Generation', '0');
+    await expect(page.locator('canvas.life-canvas')).toHaveCount(2);
+    const a0 = await readoutValue(page, la), b0 = await readoutValue(page, lb);
+    expect(Number(a0)).toBeGreaterThan(0); expect(Number(b0)).toBeGreaterThan(0);
+    for (let i = 0; i < 6; i++) await page.getByRole('button', { name: 'Advance one step' }).click();
+    await expectReadout(page, 'Generation', '6');
+    expect(Number(await readoutValue(page, 'Cells that differ'))).toBeGreaterThan(0);
+    expect(Number(await readoutValue(page, la))).toBeGreaterThan(0);
+    await page.getByRole('slider', { name: /Generation shown/ }).fill('0');
+    await expectReadout(page, la, a0); await expectReadout(page, lb, b0);
+    if (id === 'origins') await shot(page, 'stage5-life-origins-1440');
+    await page.goBack();
+    await expect(page.locator(`#env-h-${id}`)).toBeFocused();
+  }
+
+  // a page keeps its state when only the address changes, so each capture starts from a reload (as the tests above do)
+  await page.goto('/#/traditions/evidence?c=mysticism-and-mystical-experience&show=layers');
+  await page.reload();
+  await subject('mysticism-and-mystical-experience');
+  await shot(page, 'stage5-evidence-1440');
+  await shotAt(page, '#ev-h-entries', 'stage5-evidence-layers-1440');
+  await page.goto('/#/traditions/evidence?c=animism-and-shamanism&show=terms');
+  await page.reload();
+  await subject('animism-and-shamanism');
+  await shotAt(page, '#ev-h-compare', 'stage5-evidence-terms-1440');
+  await page.goto('/#/traditions');
+  await shot(page, 'stage5-hub-1440');
+
+  // 390 × 844: nothing runs off the side
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const route of ['/#/traditions', '/#/traditions/timeline', '/#/traditions/timeline?do=compare&sel=first-ghost-dance-tavibo&cmp=wovoka-ghost-dance&links=1&like=1&flat=0', '/#/traditions/timeline?do=regroup', '/#/traditions/timeline?gl=off&flat=1&links=1',
+    '/#/traditions/evidence?c=animism-and-shamanism&show=terms', '/#/traditions/evidence?c=mysticism-and-mystical-experience&show=layers', '/#/traditions/game-of-life?p=traditions-myth']) {
+    await page.goto(route);
+    await page.reload();
+    await page.waitForTimeout(500);
+    const over = (await page.evaluate('document.documentElement.scrollWidth - window.innerWidth')) as number;
+    expect(over, route).toBeLessThanOrEqual(1);
+    // these pages scroll inside .env-page, so that box must not scroll sideways either, and no control may run past its edge
+    const inner = (await page.evaluate(`(() => { const el = document.querySelector('.env-page'); return el ? el.scrollWidth - el.clientWidth : 0; })()`)) as number;
+    expect(inner, `${route} (.env-page)`).toBeLessThanOrEqual(1);
+    const cut = (await page.evaluate(`[...document.querySelectorAll('.env-page select, .env-page button, .env-page a, .env-page p')].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && !e.closest('.arch-flat-scroll, .arch-table-scroll') && r.right > window.innerWidth + 1; }).map((e) => e.tagName + ':' + (e.textContent || '').slice(0, 40))`)) as string[];
+    expect(cut, `${route}: ${cut.join(' | ')}`).toEqual([]);
+    if (route.includes('do=compare')) { await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true); await shotAt(page, '.arch-scene', 'stage5-timeline-3d-390'); await shotAt(page, '[data-testid="archive-compare"]', 'stage5-timeline-compare-390'); }
+    if (route.includes('show=layers')) { await shot(page, 'stage5-evidence-390'); await shotAt(page, '#ev-h-entries', 'stage5-evidence-layers-390'); }
+    if (route.endsWith('show=terms')) await shotAt(page, '#ev-h-compare', 'stage5-evidence-terms-390');
+  }
+});
+
 for (const vp of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
   test(`32-09 layout at ${vp.width}×${vp.height}: no sideways overflow; the Simulation bar does not cover the scene`, async ({ page }) => {
     await page.setViewportSize(vp);

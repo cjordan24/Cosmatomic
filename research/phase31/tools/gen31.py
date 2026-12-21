@@ -9,6 +9,7 @@ verified foundational sentence ≤ 160 chars) and ≥ 3 foundational sentences s
   src/shared/knowledge/sources/p31.ts            sources actually cited by kept text (authorBio null: not checked)
   src/shared/knowledge/concepts/p31-<env>.ts      one file per environment
   src/shared/knowledge/glossary/p31.ts
+  src/modes/environments/traditions/timelineLinks.ts   documented links between timeline records (R8 "links")
   research/phase31/out/_dropped.json              everything dropped, with the reason
 Overrides (hand decisions, documented) are read from research/phase31/overrides.json if present.
 """
@@ -222,6 +223,43 @@ if os.path.exists(r8) and os.path.exists(os.path.join(OUT, '_verify-R8.json')):
         recs.append({'id': r['id'], 'label': r['label'], 'start': r['start'], 'end': r['end'], 'dateNote': r['dateNote'], 'region': r['region'],
                      'place': r.get('place') or None, 'recordType': r['recordType'], 'theme': r['theme'], 'summary': r['summary'], 'sources': sorted({canon(x) for x in s8})})
         used_sources.update(canon(x) for x in s8)
+# documented links between two kept records (R8 "links"): every cite verified, both ends kept, kind one of the four,
+# the earlier record first, one link per pair. Hand decisions come from overrides['links'][id]: {drop: reason} removes
+# a link; other fields (label, summary, kind) are merged like record fixes. A link that fails a shape check is dropped
+# with its reason, never repaired here: the direction of a link carries meaning, so the research file must be fixed.
+# Anything else between two records is only a resemblance.
+links = []
+LINK_KINDS = ('transmission', 'reference', 'continuity', 'connection')
+if os.path.exists(r8) and os.path.exists(os.path.join(OUT, '_verify-R8.json')):
+    LFIX = {k: v for k, v in overrides.get('links', {}).items() if not k.startswith('_')}
+    rec_by_id = {r['id']: r for r in recs}
+    raw_links = json.load(open(r8)).get('links', [])
+    for k in LFIX:
+        if k not in {l.get('id') for l in raw_links}: print(f'WARNING: overrides.links names no link in R8.json: {k}', file=sys.stderr)
+    seen_ids, seen_pairs = set(), set()
+    for l in raw_links:
+        fix = LFIX.get(l['id'], {})
+        def lose(reason): dropped.append([f"link:{l['id']}", reason])
+        if fix.get('drop'): lose(fix['drop']); continue
+        if l['id'] in seen_ids: lose('repeated link id'); continue
+        seen_ids.add(l['id'])
+        l8 = ok_cites(l, v8)
+        if l8 is None: lose(why(l, v8)); continue
+        l = {**l, **{k: v for k, v in fix.items() if k in ('label', 'summary', 'kind')}}
+        gone = [x for x in (l['from'], l['to']) if x not in rec_by_id]
+        if gone: lose('record not kept: ' + ', '.join(gone)); continue
+        if l['kind'] not in LINK_KINDS: lose(f"bad kind {l['kind']}"); continue
+        if l['from'] == l['to']: lose('a record cannot be linked to itself'); continue
+        f0, t0 = rec_by_id[l['from']]['start'], rec_by_id[l['to']]['start']
+        if f0 > t0 or (f0 == t0 and not l['from'] < l['to']): lose('wrong order: the earlier record must be "from" (same start year: smaller id first)'); continue
+        pair = frozenset((l['from'], l['to']))
+        if pair in seen_pairs: lose('a link between these two records already exists'); continue
+        if not str(l.get('label', '')).strip() or not str(l.get('summary', '')).strip(): lose('empty label or summary'); continue
+        seen_pairs.add(pair)
+        links.append({'id': l['id'], 'from': l['from'], 'to': l['to'], 'kind': l['kind'], 'label': l['label'], 'summary': l['summary'], 'sources': sorted({canon(x) for x in l8})})
+        used_sources.update(canon(x) for x in l8)
+with open(os.path.join(repo, 'src/modes/environments/traditions/timelineLinks.ts'), 'w') as fh:
+    fh.write(HEAD + "export interface TimelineLink { id: string; from: string; to: string; kind: 'transmission' | 'reference' | 'continuity' | 'connection'; label: string; summary: string; sources: string[] }\n\nexport const TIMELINE_LINKS: TimelineLink[] = " + ts(links) + ';\n')
 with open(os.path.join(repo, 'src/modes/environments/traditions/timelineData.ts'), 'w') as fh:
     fh.write(HEAD + "export interface TimelineRecord { id: string; label: string; start: number; end: number; dateNote: string; region: string; place: string | null; recordType: 'archaeological' | 'textual' | 'institutional' | 'scholarly-interpretation'; theme: string; summary: string; sources: string[] }\n\nexport const TIMELINE: TimelineRecord[] = " + ts(recs) + ';\n')
 for sid, fix in overrides.get('sources', {}).items():
@@ -251,4 +289,5 @@ with open(os.path.join(repo, 'src/shared/knowledge/glossary/p31.ts'), 'w') as fh
     fh.write(HEAD + "import type { GlossaryTerm } from '../schema';\n\nexport const TERMS: GlossaryTerm[] = " + ts(kept_terms) + ';\n')
 json.dump(dropped, open(os.path.join(OUT, '_dropped.json'), 'w'), indent=1, ensure_ascii=False)
 print(f'concepts {len(kept_concepts)}, terms {len(kept_terms)}, new sources {len(srcs_out)}, dropped items {len(dropped)}')
+print(f'records {len(recs)}, links {len(links)}')
 for env in ['time', 'dimensions', 'perception', 'traditions']: print(' ', env, [c['slug'] for c in kept_concepts.values() if c['_env'] == env])

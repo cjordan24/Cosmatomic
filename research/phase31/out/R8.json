@@ -2694,5 +2694,155 @@
   "Royal Society Open Science full text (da Silva & Tehrani 2016) returned 403; HRAF abstract used.",
   "lat/lon: no gazetteer pages fetched, all null.",
   "Smithsonian NMAAHC / NMAI and Library of Congress pages on Black churches and Ghost Dance not found in fetchable form; NPS, NLM, Stanford and University of Nebraska pages used."
+ ],
+ "links": [
+  {
+   "id": "gobekli-enclosures-enclosure-d",
+   "from": "gobekli-tepe-enclosures",
+   "to": "gobekli-tepe-enclosure-d-date",
+   "kind": "connection",
+   "label": "Enclosure D is one of the excavated enclosures",
+   "summary": "The source describes Enclosure D as one of four Layer III enclosures uncovered so far in the main excavation area.",
+   "cite": [
+    {
+     "src": "cambridge-haklay-gopher-2020-gobekli",
+     "quote": "Four Layer III enclosures (Enclosures A–D) were uncovered so far in the main excavation area"
+    },
+    {
+     "src": "cambridge-haklay-gopher-2020-gobekli",
+     "quote": "Enclosure D has been described as the largest and best preserved of the Layer III enclosures in the main excavation area"
+    }
+   ]
+  },
+  {
+   "id": "zhou-mandate-eastern-zhou",
+   "from": "zhou-mandate-of-heaven",
+   "to": "eastern-zhou-loss-of-favour",
+   "kind": "continuity",
+   "label": "Same dynasty: the claim, then the favour seen as lost",
+   "summary": "The source says the founders of the Zhou dynasty claimed their rule was mandated by Heaven, and that during the Eastern Zhou period it seemed the Zhou dynasty had lost Heaven’s favour.",
+   "cite": [
+    {
+     "src": "sep-mencius",
+     "quote": "The founders of the Zhou dynasty had justified their rule by claiming that it was mandated by Heaven (tiān)."
+    },
+    {
+     "src": "sep-mencius",
+     "quote": "However, during the Eastern Zhou period (770–221 BCE), it seemed increasingly clear that the Zhou dynasty had lost Heaven’s favor."
+    }
+   ]
+  },
+  {
+   "id": "buddha-buddhism-china",
+   "from": "buddha-lifetime",
+   "to": "buddhism-reaches-china",
+   "kind": "transmission",
+   "label": "Buddhist ideas carried to China",
+   "summary": "The source names the founder of Buddhism, sometimes referred to as Siddhartha Gautama, and says merchants, traders and Buddhist pilgrims helped spread Buddhist ideas to China by the second century CE.",
+   "cite": [
+    {
+     "src": "stanford-spice-buddhism",
+     "quote": "is the founder of Buddhism (he is also sometimes referred to as “Siddhartha Gautama”)"
+    },
+    {
+     "src": "stanford-spice-buddhism",
+     "quote": "Merchants, traders, and Buddhist pilgrims helped spread Buddhist ideas to China by the second century C.E."
+    }
+   ]
+  },
+  {
+   "id": "tavibo-wovoka",
+   "from": "first-ghost-dance-tavibo",
+   "to": "wovoka-ghost-dance",
+   "kind": "continuity",
+   "label": "Wovoka revived the movement",
+   "summary": "The source says Wovoka revived the movement in 1889 and was certainly influenced by Tävibo’s teachings.",
+   "cite": [
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "Another Paiute prophet, Wovoka, revived the movement in 1889."
+    },
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "Rumored to be Tävibo's son, and certainly influenced by his teachings, Wovoka experienced a vision of the Supreme Being in 1889"
+    }
+   ]
+  },
+  {
+   "id": "wovoka-wounded-knee",
+   "from": "wovoka-ghost-dance",
+   "to": "wounded-knee-massacre",
+   "kind": "transmission",
+   "label": "Spread to the Great Plains; adherents died at Wounded Knee",
+   "summary": "The source says Lakota bands sent emissaries to Wovoka about his teachings, and that the movement spread through much of the Great Plains, where hundreds of adherents died in the 1890 Wounded Knee Massacre.",
+   "cite": [
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "Several Lakota bands sent emissaries to interview Wovoka about his teachings."
+    },
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "then spread rapidly through much of the Great Plains, where hundreds of adherents died in the 1890 Wounded Knee Massacre"
+    },
+    {
+     "src": "unl-egp-wounded-knee",
+     "quote": "Born from the vision of a Paiute named Wovoka (aka Jack Wilson), the Ghost Dance"
+    }
+   ]
+  },
+  {
+   "id": "wovoka-revival-1970s",
+   "from": "wovoka-ghost-dance",
+   "to": "ghost-dance-revival-1970s",
+   "kind": "continuity",
+   "label": "The Ghost Dance was revived in the 1970s",
+   "summary": "The source describes both as revivals of the Ghost Dance: by Wovoka in 1889 and by Leonard Crow Dog during the 1970s.",
+   "cite": [
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "Another Paiute prophet, Wovoka, revived the movement in 1889."
+    },
+    {
+     "src": "unl-egp-ghost-dance",
+     "quote": "During the 1970s, Leonard Crow Dog, an Oglala Lakota holy man affiliated with the American Indian Movement, revived the Ghost Dance as part of the Red Power movement."
+    }
+   ]
+  },
+  {
+   "id": "free-african-society-mother-bethel",
+   "from": "free-african-society",
+   "to": "mother-bethel-ame",
+   "kind": "connection",
+   "label": "Richard Allen continued his ministry to the community",
+   "summary": "The source says Richard Allen, who formed the Free African Society with Absalom Jones in April 1787, continued to minister to the community by forming Mother Bethel church in 1794.",
+   "cite": [
+    {
+     "src": "nps-free-african-society",
+     "quote": "In April 1787 Richard Allen and Absalom Jones formed the Free African Society"
+    },
+    {
+     "src": "nps-free-african-society",
+     "quote": "Richard Allen continued to minister to the community through his formation of (Mother) Bethel African Methodist Episcopal Church in 1794."
+    }
+   ]
+  },
+  {
+   "id": "dexter-church-bus-boycott",
+   "from": "dexter-avenue-church-founded",
+   "to": "montgomery-bus-boycott",
+   "kind": "connection",
+   "label": "The boycott was decided at a meeting in this church",
+   "summary": "The source says a meeting on 2 December 1955 in the basement of the Dexter Avenue Church, founded in 1877, resulted in the decision to launch the Montgomery bus boycott.",
+   "cite": [
+    {
+     "src": "stanford-king-dexter-avenue",
+     "quote": "Founded in 1877, Dexter was originally called the Second Colored Baptist Church."
+    },
+    {
+     "src": "stanford-king-dexter-avenue",
+     "quote": "On 2 December 1955, King conducted a meeting in the basement of the Dexter Avenue Church, which resulted in the decision to launch the Montgomery bus boycott"
+    }
+   ]
+  }
  ]
 }

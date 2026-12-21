@@ -5,8 +5,10 @@
  *   const [n, setN] = useState(() => q.num('n', 4));     // read once, when the view mounts
  *   useEffect(() => q.write({ n, c }), [n, c]);          // keep the address in step (no history entries)
  *
- * Reading at mount covers a fresh load, a reload and Back/Forward, because each of those mounts the view with the
- * address already set. Only state that is safe to share goes here. Personal trial results (reaction times, memory
+ * Reading at mount covers a fresh load, a reload, and Back/Forward across another page, because each of those mounts
+ * the view with the address already set. It does NOT cover an address change while the view stays mounted (a pasted
+ * or hand-edited address in the same tab, or Back/Forward between two such addresses): a view that must follow those
+ * has to remount itself, as the Traditions pages do with useAddressEpoch. Only state that is safe to share goes here. Personal trial results (reaction times, memory
  * scores, estimates) must never be written to the address: keep them in React state.
  */
 import { useMemo } from 'react';

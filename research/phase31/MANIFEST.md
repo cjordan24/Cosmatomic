@@ -43,6 +43,7 @@ Support audits: `_audit-A1` (R1–R4), `_audit-A2` (R5–R7), `_audit-A3` (R8 in
 
 - `tools/verify31.py`: re-fetches each cited page into a cache, and checks every quote is on its page. Run as `PAGETEXT_CACHE=<cache dir> python3 -I research/phase31/tools/verify31.py "$PWD" R<n>`.
 - `tools/gen31.py`: writes the generated `src/shared/knowledge/{concepts/p31-*,glossary/p31,sources/p31}.ts` and `src/modes/environments/traditions/timelineData.ts` from the verified research files and `overrides.json`. Run as `python3 -I research/phase31/tools/gen31.py "$PWD"`.
+- Timeline links (Phase 32): `out/R8.json` key `links` holds documented links between two timeline records (`transmission`, `reference` or `continuity`), each with verbatim quotes; `gen31.py` writes the verified ones to `src/modes/environments/traditions/timelineLinks.ts` (8 links; drops go through `overrides.json` key `links`).
 - `tools/sample31.py`: prints N random (sentence, quotes) pairs from an agent file, for the orchestrator to read by hand: `python3 -I sample31.py <file> N seed`.
 - `overrides.json`: the hand-applied corrections. Edit it, or the research file, then regenerate. Do not edit generated files by hand.
 

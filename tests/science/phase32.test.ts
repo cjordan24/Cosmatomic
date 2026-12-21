@@ -10,6 +10,10 @@ import { getSimulation } from '@/modes/sim/registry';
 import { PRESETS, getPreset } from '@/modes/sim/life/presets';
 import { LIFE_SLUG } from '@/modes/sim/life/route';
 import { readQuery, encodeMap, decodeMap } from '@/shared/simulation/useSimQuery';
+import { TIMELINE } from '@/modes/environments/traditions/timelineData';
+import { TIMELINE_LINKS } from '@/modes/environments/traditions/timelineLinks';
+import { compareRecords, comparisonText, linksBetween } from '@/modes/environments/traditions/archiveModel';
+import { SHOW_STATES, buildCards, entryState, filterCards, hubConcepts } from '@/modes/environments/traditions/evidenceModel';
 
 const SPECS: EnvironmentSpec[] = [DIM, TIME, PER, TRA];
 
@@ -95,7 +99,7 @@ describe('address state', () => {
 
 describe('Phase 32 privacy', () => {
   it('new views neither store nor send data', () => {
-    for (const dir of ['src/modes/sim/life', 'src/modes/sim/dimensions', 'src/modes/sim/perception', 'src/rendering', 'src/shared/simulation']) {
+    for (const dir of ['src/modes/sim/life', 'src/modes/sim/dimensions', 'src/modes/sim/perception', 'src/rendering', 'src/shared/simulation', 'src/modes/environments/traditions']) {
       for (const f of readdirSync(dir).filter((x) => /\.tsx?$/.test(x))) {
         const code = readFileSync(`${dir}/${f}`, 'utf8');
         expect(code, `${dir}/${f}`).not.toMatch(/localStorage|sessionStorage|indexedDB|fetch\(|XMLHttpRequest|sendBeacon|WebSocket/);
@@ -110,8 +114,12 @@ describe('Phase 32 coverage', () => {
     const s = coverageSummary(SPECS);
     expect(s.placements).toBe(93);
     expect(s.sections).toBe(23);
-    expect(s.sectionsDone).toEqual(['dimensions/geometry', 'time/relativity', 'perception/memory']);
-    expect(s.covered).toBe(12);
+    expect(s.sectionsDone).toEqual(['dimensions/geometry', 'time/relativity', 'perception/memory', 'traditions/origins', 'traditions/myth']);
+    // 3 + 6 + 3 from the first three hubs, then 5 + 3 for Traditions origins and myth
+    const size = (spec: EnvironmentSpec, id: string) => spec.sections.find((x) => x.id === id)!.concepts.length;
+    const expected = size(DIM, 'geometry') + size(TIME, 'relativity') + size(PER, 'memory') + size(TRA, 'origins') + size(TRA, 'myth');
+    expect(expected).toBe(20);
+    expect(s.covered).toBe(expected);
     for (const r of coverageRows(SPECS)) if (r.status === 'covered') expect(r.action).toMatch(/^#\//);
   });
 });
@@ -142,5 +150,113 @@ describe('Perception · memory (Phase 32)', () => {
     expect((code.match(/data-private=""/g) ?? []).length).toBe(2);
     const snap = readFileSync('src/ui/Snapshot.tsx', 'utf8');
     expect((snap.match(/closest\(PRIVATE\)/g) ?? []).length).toBe(3);
+  });
+});
+
+describe('Traditions · origins and myth (Phase 32)', () => {
+  const sec = (id: string) => TRA.sections.find((s) => s.id === id)!;
+  const traditionsActions = actions(TRA).map(({ where, a }) => ({ where, a, slug: /^#\/traditions\/([a-z0-9-]+)/.exec(a.to)![1], q: new URLSearchParams(a.to.split('?')[1] ?? '') }));
+  const ids = new Set(TIMELINE.map((r) => r.id));
+
+  it('both sections are fully wired; the hub lead opens the archive; later sections are still open', () => {
+    for (const [id, preset] of [['origins', 'traditions-origins'], ['myth', 'traditions-myth']] as const) {
+      const s = sec(id);
+      expect(Object.keys(s.actions ?? {}).sort(), id).toEqual([...s.concepts].sort());
+      expect(s.action, id).toBeDefined();
+      expect(s.life?.preset, id).toBe(preset);
+      expect(s.life!.question.endsWith('?'), id).toBe(true);
+      expect(getPreset(preset).presentation, id).toBe('compare');
+    }
+    expect(TRA.lead?.to).toBe('#/traditions/timeline?do=archive');
+    expect(sec('origins').action?.to).toContain('#/traditions/timeline');
+    expect(TRA.distinctions?.find((d) => d.title === 'Transmission or resemblance')?.action?.to).toBe('#/traditions/timeline?do=links');
+    for (const id of ['mind', 'society', 'science']) { expect(sec(id).action, id).toBeUndefined(); expect(sec(id).actions, id).toBeUndefined(); expect(sec(id).life, id).toBeUndefined(); }
+    // the evidence desk is a registered page that sections list
+    expect(TRA.pages?.map((p) => p.slug)).toEqual(['timeline', 'evidence']);
+    expect(sec('origins').pages).toContain('evidence');
+    // concept actions sit on one line (the hub does not wrap them), so they must stay short enough for a 390 px screen
+    for (const id of ['origins', 'myth']) for (const [slug, act] of Object.entries(sec(id).actions ?? {})) expect(act.label.length, slug).toBeLessThanOrEqual(50);
+    // no action label uses an em dash
+    for (const { where, a } of traditionsActions) expect(a.label, where).not.toMatch(/\u2014/);
+  });
+
+  it('every value inside a timeline action address is one the page accepts', () => {
+    const themes = new Set(TIMELINE.map((r) => r.theme)), regions = new Set(TIMELINE.map((r) => r.region)), types = new Set<string>(TIMELINE.map((r) => r.recordType));
+    const tl = traditionsActions.filter((x) => x.slug === 'timeline');
+    expect(tl.length).toBeGreaterThanOrEqual(7);
+    for (const { where, q } of tl) {
+      for (const k of q.keys()) expect(['do', 'theme', 'type', 'region', 'sel', 'cmp', 'by', 'hide', 'links', 'like', 'flat'], `${where}: ${k}`).toContain(k);
+      if (q.has('do')) expect(['archive', 'compare', 'links', 'regroup', 'layers'], where).toContain(q.get('do'));
+      if (q.has('theme')) expect(themes.has(q.get('theme')!), where).toBe(true);
+      if (q.has('region')) expect(regions.has(q.get('region')!), where).toBe(true);
+      if (q.has('type')) expect(types.has(q.get('type')!), where).toBe(true);
+      if (q.has('hide')) expect(q.get('hide'), where).toMatch(/^[atis]{1,3}$/);
+      for (const k of ['sel', 'cmp']) if (q.has(k)) {
+        const r = TIMELINE.find((x) => x.id === q.get(k));
+        expect(r, `${where}: ${k}=${q.get(k)}`).toBeDefined();
+        // a chosen record must pass the filters the same address sets, or the page drops it
+        if (q.has('theme')) expect(r!.theme, where).toBe(q.get('theme'));
+      }
+      if (q.has('cmp')) { expect(q.has('sel'), where).toBe(true); expect(q.get('cmp'), where).not.toBe(q.get('sel')); }
+      if (q.get('do') === 'compare') expect(q.has('sel') && q.has('cmp'), where).toBe(true);
+    }
+  });
+
+  it('every evidence-desk action names a hub subject and an entry state that shows something', () => {
+    const hub = new Map(hubConcepts().map((c) => [c.slug, c]));
+    const ev = traditionsActions.filter((x) => x.slug === 'evidence');
+    expect(ev.length).toBeGreaterThanOrEqual(4);
+    for (const { where, q } of ev) {
+      expect([...q.keys()].sort(), where).toEqual(['c', 'show']);
+      const c = hub.get(q.get('c')!);
+      expect(c, `${where}: ${q.get('c')}`).toBeDefined();
+      expect(SHOW_STATES as readonly string[], where).toContain(q.get('show'));
+      const cards = buildCards(c!);
+      const st = entryState(q.get('show') as (typeof SHOW_STATES)[number], cards);
+      expect(filterCards(cards, { kinds: st.kinds, status: 'all', limitsOnly: st.limitsOnly, source: 'all' }).length, where).toBeGreaterThan(0);
+      // "two terms side by side" needs two terms
+      if (q.get('show') === 'terms') { expect(st.a, where).toBeTruthy(); expect(st.b, where).toBeTruthy(); }
+    }
+    // a concept action that opens the evidence desk opens it on its own concept
+    for (const s of [sec('origins'), sec('myth')]) for (const [slug, a] of Object.entries(s.actions ?? {})) if (a.to.includes('/evidence')) expect(a.to, slug).toContain(`c=${slug}&`);
+  });
+
+  it('a label promises a documented link only where the collection holds one, and the model never claims contact without one', () => {
+    for (const { where, a, q } of traditionsActions) {
+      if (!q.has('sel') || !q.has('cmp')) continue;
+      const linked = linksBetween(q.get('sel')!, q.get('cmp')!, TIMELINE_LINKS).length > 0;
+      // "check ... for a cited link" is honest either way; any other wording about a link needs a real one
+      if (!linked) expect(a.label, where).toMatch(/^Check two .* for a cited link$/);
+    }
+    // the myth section action shows a pair that has a documented link
+    const m = new URLSearchParams(sec('myth').action!.to.split('?')[1]);
+    expect(linksBetween(m.get('sel')!, m.get('cmp')!, TIMELINE_LINKS).length).toBeGreaterThan(0);
+    // every link joins two real records
+    for (const l of TIMELINE_LINKS) { expect(ids.has(l.from), l.id).toBe(true); expect(ids.has(l.to), l.id).toBe(true); expect(l.sources.length, l.id).toBeGreaterThan(0); }
+    // for every pair of records: documented wording if and only if a link exists
+    for (const a of TIMELINE) for (const b of TIMELINE) {
+      if (a.id === b.id) continue;
+      const c = compareRecords(a, b, TIMELINE_LINKS), text = comparisonText(c);
+      const linked = TIMELINE_LINKS.some((l) => (l.from === a.id && l.to === b.id) || (l.from === b.id && l.to === a.id));
+      expect(c.verdict === 'documented-link', `${a.id} / ${b.id}`).toBe(linked);
+      if (linked) expect(text, `${a.id} / ${b.id}`).toMatch(/^(A cited source in this collection documents a link|\d+ cited links in this collection document links) between /);
+      else { expect(text.startsWith('No source in this collection documents contact between '), `${a.id} / ${b.id}`).toBe(true); expect(text, `${a.id} / ${b.id}`).toMatch(/resemblance only\.$/); }
+    }
+  });
+
+  it('the hub states the number of documented links as it is, and the pages keep to shareable view state', () => {
+    const gap = sec('myth').gaps!.find((g) => g.includes('relationship map'))!;
+    expect(gap).toContain(`only the ${TIMELINE_LINKS.length} documented links recorded so far`);
+    expect(sec('myth').gaps).toContain('a theme-by-tradition comparison explorer');
+    const page = readFileSync('src/modes/environments/traditions/TimelinePage.tsx', 'utf8');
+    expect(page).toMatch(/data-testid="archive-documented"[\s\S]*data-testid="archive-resemblance"/);
+    const writes = [...page.matchAll(/q\.write\(/g)];
+    expect(writes).toHaveLength(1);
+    for (const f of ['TimelinePage.tsx', 'Archive3D.tsx', 'ArchiveFlat.tsx', 'EvidencePage.tsx', 'archiveModel.ts', 'evidenceModel.ts']) {
+      expect(readFileSync(`src/modes/environments/traditions/${f}`, 'utf8'), f).not.toMatch(/console\./);
+    }
+    // the hub spec does not pull the pages or the 3D scene into its own chunk
+    const hub = readFileSync('src/modes/environments/traditions.ts', 'utf8');
+    expect(hub).not.toMatch(/^import (?!type )/m);
   });
 });

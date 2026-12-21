@@ -11,7 +11,7 @@
  *
  * The scene's contents are ordinary React Three Fiber children. Keep the model in pure TypeScript and pass results in.
  */
-import { Component, useCallback, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import { Component, useCallback, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import { OrbitControls } from '@react-three/drei';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
 import { useRoute } from '@/shared/router';
@@ -50,11 +50,21 @@ export interface Scene3DProps {
   toolbar?: ReactNode;
   minDistance?: number;
   maxDistance?: number;
+  /**
+   * Optional. When given (an empty string counts), the polite live region carries this short text instead of the
+   * whole description, and the description becomes a quiet text that the scene points to with aria-describedby.
+   * For pages whose description is long and changes with every control. Without it nothing changes.
+   */
+  announce?: string;
+  /** Optional short name of the scene for its accessible label; used only together with `announce`. */
+  label?: string;
   children: ReactNode;
 }
 
-export function Scene3D({ description, fallback, cameraPosition = [4, 3, 6], fov = 45, orbit = true, onKey, toolbar, minDistance = 2, maxDistance = 40, children }: Scene3DProps) {
+export function Scene3D({ description, fallback, cameraPosition = [4, 3, 6], fov = 45, orbit = true, onKey, toolbar, minDistance = 2, maxDistance = 40, announce, label, children }: Scene3DProps) {
   const ok = use3DAvailable();
+  const descId = useId();
+  const quiet = announce !== undefined;
   const controls = useRef<OrbitControlsImpl | null>(null);
   const [resetKey, setResetKey] = useState(0);
 
@@ -91,13 +101,15 @@ export function Scene3D({ description, fallback, cameraPosition = [4, 3, 6], fov
   return (
     <SceneBoundary fallback={<div className="scene3d scene3d-fallback" data-renderer="2d">{fallback}</div>}>
       <div className="scene3d" data-renderer="3d">
-        <div className="scene3d-view" tabIndex={0} role="application" aria-label={`3D scene. ${description} Arrow keys turn the view; plus and minus zoom.`} onKeyDown={key}>
+        <div className="scene3d-view" tabIndex={0} role="application" aria-label={quiet ? `3D scene${label ? `: ${label}` : ''}. Arrow keys turn the view; plus and minus zoom.` : `3D scene. ${description} Arrow keys turn the view; plus and minus zoom.`} aria-describedby={quiet ? descId : undefined} onKeyDown={key}>
           <Viewport className="scene3d-canvas" frameloop="demand" camera={{ position: cameraPosition, fov, near: 0.1, far: 200 }}>
             <OrbitControls ref={controls} makeDefault enablePan={false} enableRotate={orbit} minDistance={minDistance} maxDistance={maxDistance} rotateSpeed={0.7} />
             {children}
           </Viewport>
         </div>
-        <p className="sr-only" aria-live="polite">{description}</p>
+        {quiet
+          ? <><p className="sr-only" id={descId} data-scene-description="">{description}</p><p className="sr-only" aria-live="polite">{announce}</p></>
+          : <p className="sr-only" aria-live="polite">{description}</p>}
         <div className="scene3d-bar" role="group" aria-label="Camera">
           <button className="chip" onClick={() => turn(-ORBIT_STEP, 0)} aria-label="Turn view left">◀</button>
           <button className="chip" onClick={() => turn(ORBIT_STEP, 0)} aria-label="Turn view right">▶</button>

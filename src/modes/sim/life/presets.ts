@@ -88,7 +88,7 @@ export const PRESETS: LifePreset[] = [
   {
     id: 'traditions-myth', key: 'traditions/myth', title: 'Copied or independent?',
     question: 'Two boards end up looking alike. Does that tell you one was copied from the other?',
-    expect: 'Board A and board B start from different seeds yet often settle into the same common shapes (blocks, blinkers, beehives). Only the record of the starting seeds shows which pair was copied.',
+    expect: 'Both boards were seeded independently, yet both settle into the same common shapes (blocks, blinkers, beehives). Looking alike at the end does not show that one was copied.',
     breaks: 'Shapes that recur under one rule are not stories passed between people. Whether two traditions were in contact is a question for dated, cited records, not for resemblance.',
     presentation: 'compare', w: 24, h: 24, boundary: 'dead', rule: CONWAY, seed: 'motif-a',
     start: (w, h, s) => seededGrid(w, h, s, 0.33),
@@ -97,7 +97,7 @@ export const PRESETS: LifePreset[] = [
   {
     id: 'traditions-origins', key: 'traditions/origins', title: 'Spacing and persistence',
     question: 'Does the same motif last longer when copies are spaced further apart?',
-    expect: 'Board A packs four gliders close together; they collide and most of the pattern dies or turns to debris. Board B spaces them out and all four survive longer.',
+    expect: 'Close spacing: the four gliders collide within about 20 generations and leave debris that grows, then settles. Wide spacing: the four gliders travel untouched for about 50 generations, until they reach the dead edge and stop. Count how long each board still shows a moving glider, not how many cells are left.',
     breaks: 'How long a pattern lasts on a grid says nothing about how long a ritual, belief or institution lasts.',
     presentation: 'compare', w: 30, h: 30, boundary: 'dead', rule: CONWAY, seed: 'spacing',
     start: (w, h) => gliders(w, h, [[2, 2], [6, 3], [3, 7], [7, 7]]),
