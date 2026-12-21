@@ -17,9 +17,15 @@ const text = (el: Element) => {
   return (c.textContent ?? '').replace(/\s+/g, ' ').trim();
 };
 
+/**
+ * Phase 32: personal trial results (e.g. the memory room) sit inside an element marked `data-private`. A snapshot
+ * never reads their readouts and never takes its screenshot from a canvas inside them.
+ */
+export const PRIVATE = '[data-private]';
+
 /** Downscaled JPEG of the largest canvas in the view (3D scenes and maps), or null. */
 function screenshot(root: Element): string | null {
-  const canvases = [...root.querySelectorAll('canvas')].filter((c) => c.width > 0 && c.height > 0).sort((a, b) => b.width * b.height - a.width * a.height);
+  const canvases = [...root.querySelectorAll('canvas')].filter((c) => c.width > 0 && c.height > 0 && !c.closest(PRIVATE)).sort((a, b) => b.width * b.height - a.width * a.height);
   const src = canvases[0];
   if (!src) return null;
   try {
@@ -35,6 +41,7 @@ export function captureView() {
   const root = document.querySelector('main.stage') ?? document.body;
   const readings: Reading[] = [];
   root.querySelectorAll('dl').forEach((dl) => {
+    if (dl.closest(PRIVATE)) return;
     const ctx = dl.getAttribute('aria-label');
     dl.querySelectorAll('dt').forEach((dt) => {
       const dd = dt.nextElementSibling;
@@ -45,6 +52,7 @@ export function captureView() {
   });
   // readouts that are not definition lists mark themselves: data-reading="label", value in [data-value]
   root.querySelectorAll('[data-reading]').forEach((el) => {
+    if (el.closest(PRIVATE)) return;
     const ctx = el.closest('[aria-label]:not([data-reading])')?.getAttribute('aria-label');
     const label = el.getAttribute('data-reading') ?? '', value = text(el.querySelector('[data-value]') ?? el);
     if (label && value) readings.push({ label: ctx ? `${ctx} · ${label}` : label, value });

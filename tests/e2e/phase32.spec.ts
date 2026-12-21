@@ -218,10 +218,116 @@ test('32-11 time concept actions: speed-only and gravity-only clocks; spacetime 
   await expect(page.locator('.clocks-wrap[data-renderer="2d"] canvas.sim-canvas')).toBeVisible();
 });
 
+async function storageState(page: Page): Promise<string> {
+  return page.evaluate(`(async () => JSON.stringify({ l: { ...localStorage }, s: { ...sessionStorage }, i: indexedDB.databases ? (await indexedDB.databases()).map((d) => d.name + ':' + d.version).sort() : [] }))()`) as Promise<string>;
+}
+
+test('32-12 perception hub: rebuild a room from memory; the trial changes no storage, no requests and no address', async ({ page }) => {
+  await page.goto('/#/perception');
+  await expect(page.locator('.env-lead a')).toHaveText(/Rebuild a room from memory/);
+  await page.locator('.env-lead a').click();
+  await expect(page).toHaveURL(/#\/perception\/memory-room$/);
+  await expect(page.locator('.room-wrap[data-renderer="3d"] .scene3d[data-renderer="3d"]')).toBeVisible();
+  await expect.poll(() => canvasNotBlank(page), { timeout: 15_000 }).toBe(true);
+  await expectReadout(page, 'Step', 'Study');
+  await expectReadout(page, 'Objects in the room', '6');
+  await shot(page, '32-12a-memory-study');
+
+  const url = page.url(), before = await storageState(page);
+  const requests: string[] = [];
+  page.on('request', (r) => { if (!/^(data|blob):/.test(r.url())) requests.push(r.url()); });
+
+  await page.getByRole('button', { name: 'Hide the room' }).click();
+  await expectReadout(page, 'Step', 'Hide');
+  await page.getByRole('button', { name: 'Rebuild from memory' }).click();
+  await expectReadout(page, 'Step', 'Rebuild');
+  // two objects, by keyboard-reachable controls only
+  await page.getByRole('button', { name: /^Row 1, column 1: empty/ }).click();
+  await page.getByLabel('Shape').selectOption('wedge');
+  await page.getByLabel('Colour').selectOption('green');
+  await page.getByRole('button', { name: /Turn 45° clockwise/ }).click();
+  await page.getByRole('button', { name: 'Place here' }).click();
+  await expect(page.getByRole('button', { name: 'Row 1, column 1: green wedge, turned 45°' })).toBeVisible();
+  await page.getByRole('button', { name: /^Row 3, column 4: empty/ }).click();
+  await page.getByLabel('Shape').selectOption('sphere');
+  await page.getByRole('button', { name: 'Place here' }).click();
+  await page.getByRole('button', { name: 'Overlay the original' }).click();
+  await expectReadout(page, 'Step', 'Overlay');
+  await expectReadout(page, 'Objects placed', '2 of 6');
+  const n = async (l: string) => Number(await readoutValue(page, l));
+  const total = (await n('Same cell and turn')) + (await n('Same cell, turned')) + (await n('Moved')) + (await n('Mixed up (right cell, other shape or colour)'));
+  expect(total + (await n('Added (not in the room)'))).toBe(2); // every placed object is accounted for once
+  expect(total + (await n('Missed'))).toBe(6); // and every original
+  await expect(page.locator('.room-diffs li')).toHaveCount(total + (await n('Added (not in the room)')) + (await n('Missed')));
+  await shot(page, '32-12b-memory-overlay');
+
+  // the trial left no trace outside React state
+  expect(page.url()).toBe(url);
+  expect(await storageState(page)).toBe(before);
+  expect(requests, requests.join(' ')).toEqual([]);
+  // a notebook snapshot would not read the private readouts
+  const leaked = await page.evaluate(`[...document.querySelectorAll('main.stage dl')].filter((d) => !d.closest('[data-private]')).some((d) => /Objects placed|Missed/.test(d.textContent))`);
+  expect(leaked).toBe(false);
+
+  await page.getByRole('button', { name: 'Clear' }).click();
+  await expectReadout(page, 'Step', 'Study');
+  await expect(page.locator('.room-result')).toHaveCount(0);
+  // reload: same room, no trial
+  await page.getByRole('button', { name: 'New room' }).click();
+  await expect(page).toHaveURL(/seed=2/);
+  await page.reload();
+  await expectReadout(page, 'Room number (seed)', '2');
+  await expectReadout(page, 'Step', 'Study');
+});
+
+test('32-13 memory concept actions: duration and density estimates stay private; Back; Life; fallback', async ({ page }) => {
+  await page.clock.install();
+  await page.goto('/#/perception');
+  await page.locator('#env-memory').getByRole('link', { name: /Estimate a scene’s length/ }).click();
+  await expect(page).toHaveURL(/do=duration/);
+  await expectReadout(page, 'Step', 'Ready');
+  const url = page.url();
+  await page.getByRole('button', { name: 'Start' }).click();
+  await expectReadout(page, 'Step', 'Watching');
+  await page.clock.runFor(13_000);
+  await expectReadout(page, 'Step', 'Estimating');
+  await page.getByRole('slider', { name: /Your estimate/ }).fill('7');
+  await page.getByRole('button', { name: 'Submit estimate' }).click();
+  await expectReadout(page, 'Your estimate', '7.0 s');
+  expect(['6.0 s', '8.0 s', '10.0 s', '12.0 s']).toContain(await readoutValue(page, 'Clock'));
+  expect(page.url()).toBe(url);
+  await page.getByRole('button', { name: /Replay the scene with the clock/ }).click();
+  await expect(page.locator('.room-clock')).toBeVisible();
+  await page.clock.runFor(13_000);
+  await expectReadout(page, 'Step', 'Compare');
+  await page.reload();
+  await expectReadout(page, 'Step', 'Ready');
+  await expect(page.locator('.room-result')).toHaveCount(0);
+
+  await page.goto('/#/perception');
+  await page.locator('#env-memory').getByRole('link', { name: /busy and a quiet scene/ }).click();
+  for (const est of ['6', '9']) {
+    await page.getByRole('button', { name: /^(Start|Play the next scene)$/ }).click();
+    await page.clock.runFor(9_000);
+    await page.getByRole('slider', { name: /Your estimate/ }).fill(est);
+    await page.getByRole('button', { name: 'Submit estimate' }).click();
+  }
+  await expectReadout(page, 'Few objects: clock', '8.0 s');
+  await expectReadout(page, 'Many objects: clock', '8.0 s');
+  expect(Math.abs(parseFloat(await readoutValue(page, 'Busy scene minus quiet scene (your estimates)')))).toBe(3);
+  await page.goBack();
+  await expect(page.locator('#env-h-memory')).toBeFocused();
+  await page.locator('#env-memory').getByRole('link', { name: /Life experiment/ }).click();
+  await expect(page).toHaveURL(/p=perception-memory/);
+  await page.goto('/#/perception/memory-room?gl=off');
+  await page.reload();
+  await expect(page.locator('.room-wrap[data-renderer="2d"] svg.room-plan')).toBeVisible();
+});
+
 for (const vp of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
   test(`32-09 layout at ${vp.width}×${vp.height}: no sideways overflow; the Simulation bar does not cover the scene`, async ({ page }) => {
     await page.setViewportSize(vp);
-    for (const route of ['/#/dimensions', '/#/dimensions/hypercube-projection?do=slice&mode=slice', '/#/dimensions/game-of-life?p=dimensions-geometry', '/#/perception/reaction-time', '/#/time/relativistic-clocks?do=gps']) {
+    for (const route of ['/#/dimensions', '/#/dimensions/hypercube-projection?do=slice&mode=slice', '/#/dimensions/game-of-life?p=dimensions-geometry', '/#/perception/reaction-time', '/#/time/relativistic-clocks?do=gps', '/#/perception/memory-room']) {
       await page.goto(route);
       await page.waitForTimeout(400);
       const over = (await page.evaluate('document.documentElement.scrollWidth - window.innerWidth')) as number;

@@ -95,7 +95,7 @@ describe('address state', () => {
 
 describe('Phase 32 privacy', () => {
   it('new views neither store nor send data', () => {
-    for (const dir of ['src/modes/sim/life', 'src/modes/sim/dimensions', 'src/rendering', 'src/shared/simulation']) {
+    for (const dir of ['src/modes/sim/life', 'src/modes/sim/dimensions', 'src/modes/sim/perception', 'src/rendering', 'src/shared/simulation']) {
       for (const f of readdirSync(dir).filter((x) => /\.tsx?$/.test(x))) {
         const code = readFileSync(`${dir}/${f}`, 'utf8');
         expect(code, `${dir}/${f}`).not.toMatch(/localStorage|sessionStorage|indexedDB|fetch\(|XMLHttpRequest|sendBeacon|WebSocket/);
@@ -110,8 +110,8 @@ describe('Phase 32 coverage', () => {
     const s = coverageSummary(SPECS);
     expect(s.placements).toBe(93);
     expect(s.sections).toBe(23);
-    expect(s.sectionsDone).toEqual(['dimensions/geometry', 'time/relativity']);
-    expect(s.covered).toBe(9);
+    expect(s.sectionsDone).toEqual(['dimensions/geometry', 'time/relativity', 'perception/memory']);
+    expect(s.covered).toBe(12);
     for (const r of coverageRows(SPECS)) if (r.status === 'covered') expect(r.action).toMatch(/^#\//);
   });
 });
@@ -122,5 +122,25 @@ describe('Time · relativity (Phase 32)', () => {
     expect(Object.keys(r.actions ?? {}).sort()).toEqual([...r.concepts].sort());
     expect(TIME.lead?.to).toContain('do=gps');
     expect(r.life?.preset).toBe('time-relativity');
+  });
+});
+
+describe('Perception · memory (Phase 32)', () => {
+  it('memory section is fully wired; the hub lead opens the memory room', () => {
+    const m = PER.sections.find((s) => s.id === 'memory')!;
+    expect(Object.keys(m.actions ?? {}).sort()).toEqual([...m.concepts].sort());
+    expect(PER.lead?.to).toBe('#/perception/memory-room');
+    expect(m.life?.preset).toBe('perception-memory');
+    expect(getSimulation('memory-room')?.limitations.join(' ')).toMatch(/not a clinical or diagnostic test[\s\S]*nothing is stored or sent/);
+  });
+  it('the memory room writes only seed, n and do to the address, and marks its results private', () => {
+    const code = readFileSync('src/modes/sim/perception/MemoryRoomView.tsx', 'utf8');
+    const writes = [...code.matchAll(/q\.write\(\{([^}]*)\}/g)].map((m) => m[1]);
+    expect(writes).toHaveLength(1);
+    expect(writes[0].split(',').map((x) => x.split(':')[0].trim()).sort()).toEqual(['n', 'seed']);
+    expect(code).not.toMatch(/console\.|setQuery\(\{(?![^}]*\bdo:)/);
+    expect((code.match(/data-private=""/g) ?? []).length).toBe(2);
+    const snap = readFileSync('src/ui/Snapshot.tsx', 'utf8');
+    expect((snap.match(/closest\(PRIVATE\)/g) ?? []).length).toBe(3);
   });
 });

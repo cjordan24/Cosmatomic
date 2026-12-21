@@ -137,3 +137,83 @@ describe('GPS clock (Phase 32 checks against the interface specification)', asyn
     expect(Math.abs(p.gravity + p.velocity - microsecondsPerDay(gps, ground)!)).toBeLessThan(0.01);
   });
 });
+
+describe('memory room (Phase 32, Stage 4)', async () => {
+  const M = await import('@/modes/sim/perception/roomModel');
+  const room = M.makeRoom(7, 6);
+  it('a seeded room: n objects, distinct cells and identities, same seed → same room, n clamped to 3–10', () => {
+    expect(room).toHaveLength(6);
+    expect(new Set(room.map((o) => M.cellIndex(o.cell))).size).toBe(6);
+    expect(new Set(room.map(M.identity)).size).toBe(6);
+    expect(M.makeRoom(7, 6)).toEqual(room);
+    expect(M.makeRoom(8, 6)).not.toEqual(room);
+    expect(M.makeRoom(1, 99)).toHaveLength(M.MAX_OBJECTS);
+    expect(M.makeRoom(1, 0)).toHaveLength(M.MIN_OBJECTS);
+    for (const o of room) { expect(o.turn % M.TURN_STEP).toBe(0); if (M.SYMMETRY[o.shape] === 0) expect(o.turn).toBe(0); }
+  });
+  it('turn differences respect symmetry', () => {
+    expect(M.turnDifference('sphere', 0, 135)).toBe(0);
+    expect(M.turnDifference('cube', 0, 90)).toBe(0);
+    expect(M.turnDifference('cube', 0, 45)).toBe(45);
+    expect(M.turnDifference('wedge', 0, 90)).toBe(90);
+    expect(M.turnDifference('wedge', 0, 270)).toBe(90);
+    expect(M.turnDifference('lblock', 315, 45)).toBe(90);
+    expect(M.turnDifference('pyramid', 45, 315)).toBe(0);
+  });
+  it('a perfect reconstruction is all exact; an empty one is all missed', () => {
+    const d = M.diffRoom(room, [...room].reverse());
+    expect(d.counts.exact).toBe(6); expect(d.meanDistance).toBe(0);
+    const e = M.diffRoom(room, []);
+    expect(e.counts.missed).toBe(6); expect(e.meanDistance).toBeNull(); expect(e.meanTurn).toBeNull();
+  });
+  const wedge = { cell: { col: 0, row: 0 }, shape: 'wedge' as const, colour: 'blue' as const, turn: 0 };
+  const ball = { cell: { col: 4, row: 4 }, shape: 'sphere' as const, colour: 'rose' as const, turn: 0 };
+  it('moved, turned, mixed up, added and missed are told apart', () => {
+    const d = M.diffRoom([wedge, ball], [{ ...wedge, cell: { col: 3, row: 4 } }]);
+    expect(d.items.map((i) => i.kind).sort()).toEqual(['missed', 'moved']);
+    const moved = d.items.find((i) => i.kind === 'moved')!;
+    expect(moved.distance).toBeCloseTo(5, 9);
+    expect(M.diffRoom([wedge], [{ ...wedge, turn: 180 }]).items[0]).toMatchObject({ kind: 'turned', turn: 180 });
+    const mix = M.diffRoom([wedge], [{ ...wedge, colour: 'green' }]).items[0];
+    expect(mix.kind).toBe('mixup'); expect(mix.wrong).toEqual(['colour']);
+    const add = M.diffRoom([wedge], [wedge, { ...ball, cell: { col: 2, row: 2 } }]);
+    expect(add.counts).toMatchObject({ exact: 1, added: 1, missed: 0 });
+    // the sphere's turn never counts; the wedge's does
+    const t = M.diffRoom([wedge, ball], [{ ...wedge, turn: 90 }, { ...ball, turn: 90 }]);
+    expect(t.counts).toMatchObject({ turned: 1, exact: 1 }); expect(t.meanTurn).toBe(90);
+  });
+  it('pairs the nearest copy first, and swapped identities are two mix-ups', () => {
+    const a = { ...wedge }, b = { ...ball, cell: { col: 1, row: 0 } };
+    const d = M.diffRoom([a, b], [{ ...a, cell: b.cell }, { ...b, cell: a.cell }]);
+    expect(d.counts).toMatchObject({ moved: 2, mixup: 0 });
+    const s = M.diffRoom([a, b], [{ ...a, shape: 'cube' }, { ...b, colour: 'amber' }]);
+    expect(s.counts).toMatchObject({ mixup: 2, added: 0, missed: 0 });
+  });
+  it('placing replaces whatever stood in the cell; turns are normalised', () => {
+    const r = M.place(M.place([], wedge), { ...ball, cell: wedge.cell, turn: -45 });
+    expect(r).toHaveLength(1); expect(r[0].shape).toBe('sphere'); expect(r[0].turn).toBe(315);
+    expect(M.removeAt(r, wedge.cell)).toHaveLength(0);
+  });
+  it('event times: sorted, inside the scene, seeded; timing scenes have the stated shape', () => {
+    const t = M.eventTimes(3, 8, 10);
+    expect(t).toHaveLength(8); expect([...t].sort((x, y) => x - y)).toEqual(t);
+    for (const x of t) { expect(x).toBeGreaterThan(0); expect(x).toBeLessThan(10); }
+    expect(M.eventTimes(3, 8, 10)).toEqual(t);
+    const [one] = M.durationScenes(5);
+    expect(M.DURATIONS).toContain(one.duration); expect(one.room).toHaveLength(8);
+    expect(M.visibleAt(one, 0)).toHaveLength(0); expect(M.visibleAt(one, one.duration)).toHaveLength(8);
+    const two = M.densityScenes(5);
+    expect(two.map((s) => s.duration)).toEqual([M.DENSITY_DURATION, M.DENSITY_DURATION]);
+    expect(two.map((s) => s.room.length).sort((x, y) => x - y)).toEqual([3, 10]);
+    const firsts = new Set(Array.from({ length: 20 }, (_, i) => M.densityScenes(i + 1)[0].room.length));
+    expect(firsts.size).toBe(2); // both orders occur
+  });
+});
+
+describe('memory room wording', async () => {
+  const M = await import('@/modes/sim/perception/roomModel');
+  it('uses "an" before a vowel', () => {
+    const o = { cell: { col: 0, row: 0 }, shape: 'pyramid' as const, colour: 'amber' as const, turn: 0 };
+    expect(M.describeItem(M.diffRoom([o], [{ ...o, colour: 'blue' }]).items[0])).toBe('At row 1, column 1: you placed a blue pyramid; the room had an amber pyramid (different colour).');
+  });
+});

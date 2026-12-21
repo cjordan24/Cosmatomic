@@ -75,4 +75,18 @@ export const SPECS: SimulationSpec[] = [
     sources: ['denton-2020-conformity-anticonformity', 'denton-2021-random-conformity'],
     load: () => import('./TransmissionView'),
   },
+  {
+    slug: 'memory-room', title: 'Rebuild a room from memory', discipline: 'psychology', fidelity: 'conceptual',
+    summary: 'Study a 3D room of plain geometric objects, hide it and put the objects back from memory, then overlay the original to see what moved, turned, swapped or went missing. Two timing variants compare how long a scene felt with the clock.',
+    limitations: [
+      PRIVATE,
+      'A puzzle for exploring reconstruction, not a memory test: it has no norms, and its counts describe one attempt at one room.',
+      'Placements, estimates and differences are kept in React state only. They are not put in the address or in notebook snapshots.',
+      'The rooms are seeded arrangements of original procedural shapes on a 5 × 5 floor; they model no real place or study.',
+    ],
+    concepts: ['reconstructive-memory-and-false-memory', 'subjective-time-perception', 'influences-on-felt-time'],
+    keywords: ['memory', 'reconstruction', 'false memory', 'recall', 'room', 'felt time', 'duration estimate', 'experiment'],
+    sources: [],
+    load: () => import('./MemoryRoomView'),
+  },
 ];
