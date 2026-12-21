@@ -33,3 +33,20 @@ describe('meteorology nav', () => {
     expect(metHere(['meteorology', 'structure', 'x'])).toBe('/meteorology/structure/x');
   });
 });
+
+describe('meteorology scene framing', () => {
+  it('bounds cover boxes, balls, lines and label cards; empty scenes fall back to a unit sphere', async () => {
+    const { sceneBounds } = await import('@/modes/meteorology/s9/model');
+    const b = sceneBounds([
+      { k: 'box', p: [0, 1, 0], s: [2, 2, 2], c: '#fff' },
+      { k: 'ball', p: [5, 0, 0], r: 1, c: '#fff' },
+      { k: 'line', pts: [[0, 0, -4], [0, 6, 0]], c: '#fff' },
+      { k: 'text', p: [-3, 0, 0], t: 'abcd', h: 1 },
+    ]);
+    expect(b.min).toEqual([-3 - 1.1, -1, -4]);
+    expect(b.max).toEqual([6, 6, 1]);
+    expect(b.center).toEqual([(6 - 4.1) / 2, 2.5, -1.5]);
+    expect(b.radius).toBeCloseTo(Math.hypot(10.1, 7, 5) / 2, 12);
+    expect(sceneBounds([]).radius).toBe(1);
+  });
+});
