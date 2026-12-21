@@ -4,14 +4,16 @@ Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-as
 
 ## Working state (2026-12-21, after release 2) — START HERE
 
-- **Phase 32 is released and live.** https://voyager-ventures.vercel.app = production `voyager-ventures-e0sdep2am` (Stage 9), built from `main` `b6700fa` (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-iea8pl6ze` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite 286/286.
+- **Phase 33 polish is released and live.** https://voyager-ventures.vercel.app = production `voyager-ventures-4n6i2gkg6`, built from `main` `ccb7528` (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-e0sdep2am` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite 290/290.
 - `main` (GitHub `cjordan24/Cosmatomic`) holds everything. The worktree `~/Desktop/voyager ventures/Cosmatomic-phase32` (branch `phase32/interactive-3d`) is fully merged; start new work from a fresh branch off `main`.
 - Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **206/240** route/tab rows covered, 34 partial, 0 open (`src/modes/modeCoverage.ts`).
 - Owner approves each merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Deploy = `npx --yes vercel deploy --prod --yes` from the `Cosmatomic` main checkout after `git pull --ff-only` (Vercel CLI is not installed globally). Record the current production deployment as rollback first, and run `npx playwright test --config tests/e2e/playwright.live.config.ts` afterwards (~28 min).
 - After any local browser run: `git checkout -- screenshots` (tracked Phase 28/31 captures get rewritten). New captures go to `screenshots/phase-32/` (untracked, ignore).
 - Local checks: `npx tsc -b` · `npx vitest run` (2,253 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~26 min, 286 tests).
 
-## Phase 33 polish (2026-12-21, branch `phase33/polish-gaps`, not pushed)
+## Phase 33 polish (2026-12-21) — RELEASED
+
+PR #5 merged to `main` (`ccb7528`) at the owner's request; `npx --yes vercel deploy --prod --yes` → production `voyager-ventures-4n6i2gkg6`. Rollback: `npx --yes vercel promote voyager-ventures-e0sdep2am`. Live browser suite **290 / 290 passed** (28.0 min).
 
 Owner picked "Polish + small gaps". Changes:
 - **Binding landscape** (`#/atomic/nuclei?do=3d`): starts from above (`S9Spec.camera`, new optional field), and unstable columns are coloured by B/A (`perAColour`: dark blue ≤ 7 MeV → teal → green 8.8 MeV; stable stays white). It no longer reads as a wall at 390 or 1440 px. The note text says what the colour means.
