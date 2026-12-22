@@ -16,6 +16,8 @@ export interface SceneSpec {
   extent: number;
   /** which plane the flat view shows: 'xz' (from above, default) or 'xy' (from the front) */
   flat?: 'xz' | 'xy';
+  /** 3D camera position in units of `extent` (default: above for 'xz', in front for 'xy') */
+  camera?: V3;
 }
 export interface S9Model {
   spec: SceneSpec;

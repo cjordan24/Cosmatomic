@@ -17,7 +17,9 @@ function PointCloud({ pts, color, size }: { pts: V3[]; color: string; size: numb
 
 export default function S9Scene3D({ spec, description, fallback, labels = true }: { spec: SceneSpec; description: string; fallback: ReactNode; labels?: boolean }) {
   const e = spec.extent;
-  const cam: [number, number, number] = spec.flat === 'xy' ? [e * 0.35, e * 0.35, e * 2.1] : [0, e * 1.5, e * 1.5];
+  // scenes with their own camera are framed for a wide canvas: on a narrow screen step back so the sides stay in view
+  const k = e * (typeof window !== 'undefined' && window.innerWidth < 600 ? 1.35 : 1);
+  const cam: [number, number, number] = spec.camera ? [spec.camera[0] * k, spec.camera[1] * k, spec.camera[2] * k] : spec.flat === 'xy' ? [e * 0.35, e * 0.35, e * 2.1] : [0, e * 1.5, e * 1.5];
   return (
     <Scene3D description={description} fallback={fallback} cameraPosition={cam} fov={45} minDistance={e * 0.4} maxDistance={e * 6}>
       <color attach="background" args={['#020309']} />

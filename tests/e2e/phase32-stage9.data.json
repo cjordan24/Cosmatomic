@@ -561,6 +561,10 @@
  },
  {
   "mode": "cosmic",
+  "entry": "#/cosmic/stars/hr?d=hr&do=3d"
+ },
+ {
+  "mode": "cosmic",
   "entry": "#/cosmic/stars/planets?do=3d"
  },
  {
@@ -577,11 +581,19 @@
  },
  {
   "mode": "cosmic",
+  "entry": "#/cosmic/relativity?tab=orbits&do=3d"
+ },
+ {
+  "mode": "cosmic",
   "entry": "#/cosmic/grtests?do=3d"
  },
  {
   "mode": "cosmic",
   "entry": "#/cosmic/grtests?tab=light&do=3d&b=1"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/grtests?tab=gpb&do=3d"
  },
  {
   "mode": "cosmic",
@@ -613,7 +625,15 @@
  },
  {
   "mode": "cosmic",
+  "entry": "#/cosmic/universe?tab=lensing&do=3d"
+ },
+ {
+  "mode": "cosmic",
   "entry": "#/cosmic/ladder?tab=parallax&do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/ladder?tab=cepheids&do=3d"
  },
  {
   "mode": "cosmic",
@@ -621,7 +641,15 @@
  },
  {
   "mode": "cosmic",
+  "entry": "#/cosmic/cmb?do=3d"
+ },
+ {
+  "mode": "cosmic",
   "entry": "#/cosmic/darkmatter?tab=lensing&do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/darkmatter?tab=clusters&do=3d"
  },
  {
   "mode": "cosmic",
@@ -629,7 +657,15 @@
  },
  {
   "mode": "cosmic",
+  "entry": "#/cosmic/models?tab=galaxy&do=3d"
+ },
+ {
+  "mode": "cosmic",
   "entry": "#/cosmic/gw?tab=chirp&do=3d"
+ },
+ {
+  "mode": "cosmic",
+  "entry": "#/cosmic/gw?do=3d"
  },
  {
   "mode": "spectral",

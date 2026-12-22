@@ -156,3 +156,70 @@ export function photonPath(b_over_rs: number, opts: { dphi?: number; maxSteps?: 
   const deflection = outcome === "escaped" ? phi - s0 - (Math.PI - 2 * s0) : null;
   return { points: pts, outcome, rMin, deflection, r0 };
 }
+
+/**
+ * Timelike geodesic in the equatorial plane of a non-rotating mass, in geometric units (r in GM/c², L̃ in GM/c),
+ * integrated in φ with u = 1/r:
+ *   d²u/dφ² = 1/L̃² − u + 3u²
+ * (the φ-derivative of (du/dφ)² = (Ẽ² − 1)/L̃² + 2u/L̃² − u² + 2u³, which is Ẽ²/2 = ½ṙ² + V(r) with Carroll's (7.48)).
+ * The particle starts at radius r0 with no radial motion (a turning point), so Ẽ² = (1 − 2/r0)(1 + L̃²/r0²).
+ * RK4 with fixed Δφ. Stops at the horizon (r ≤ 2), on escape (r ≥ rEscape, moving out) or after `orbits` radial periods.
+ */
+export interface MassiveOrbit {
+  /** [x, y] in GM/c² */
+  points: [number, number][];
+  outcome: 'bound' | 'plunges' | 'escapes';
+  rMin: number; rMax: number;
+  /** conserved specific energy Ẽ (per unit rest energy) */
+  E: number;
+  /** largest |Ẽ² − Ẽ₀²| met along the path (integration error) */
+  energyError: number;
+  /** advance of the turning point per radial period beyond one full turn (rad); null if not bound or circular */
+  precession: number | null;
+  circular: boolean;
+}
+export function massiveOrbit(L: number, r0: number, opts: { orbits?: number; dphi?: number; rEscape?: number; sample?: number } = {}): MassiveOrbit {
+  const orbits = opts.orbits ?? 6, rEscape = opts.rEscape ?? 400, sample = opts.sample ?? 8;
+  const E2 = (1 - 2 / r0) * (1 + (L * L) / (r0 * r0));
+  if (!(L > 0.02)) {
+    // (almost) no angular momentum: straight fall to the horizon
+    return { points: [[r0, 0], [2, 0]], outcome: 'plunges', rMin: 2, rMax: r0, E: Math.sqrt(Math.max(0, 1 - 2 / r0)), energyError: 0, precession: null, circular: false };
+  }
+  const dphi = Math.min(opts.dphi ?? 2e-3, 0.02 * L);
+  const k = 1 / (L * L);
+  const f = (u: number) => k - u + 3 * u * u;
+  let u = 1 / r0, w = 0, phi = 0;
+  let rMin = r0, rMax = r0, energyError = 0;
+  const pts: [number, number][] = [[r0, 0]];
+  const turns: number[] = []; // φ at each return to a turning point of the starting kind
+  let outcome: MassiveOrbit['outcome'] = 'bound';
+  const startsInward = f(u) > 0; // u grows first: r0 is the far turning point
+  const maxSteps = Math.ceil((2 * Math.PI * (orbits + 1) * 12) / dphi);
+  for (let i = 1; i <= maxSteps; i++) {
+    const wPrev = w;
+    const k1u = w, k1w = f(u);
+    const k2u = w + 0.5 * dphi * k1w, k2w = f(u + 0.5 * dphi * k1u);
+    const k3u = w + 0.5 * dphi * k2w, k3w = f(u + 0.5 * dphi * k2u);
+    const k4u = w + dphi * k3w, k4w = f(u + dphi * k3u);
+    u += (dphi / 6) * (k1u + 2 * k2u + 2 * k3u + k4u);
+    w += (dphi / 6) * (k1w + 2 * k2w + 2 * k3w + k4w);
+    phi += dphi;
+    if (u >= 0.5) { outcome = 'plunges'; rMin = 2; pts.push([2 * Math.cos(phi), 2 * Math.sin(phi)]); break; }
+    if (u <= 1 / rEscape && w < 0) { outcome = 'escapes'; rMax = rEscape; pts.push([rEscape * Math.cos(phi), rEscape * Math.sin(phi)]); break; }
+    const r = 1 / u;
+    rMin = Math.min(rMin, r); rMax = Math.max(rMax, r);
+    energyError = Math.max(energyError, Math.abs(L * L * w * w + (1 - 2 * u) * (1 + L * L * u * u) - E2));
+    // back at the starting kind of turning point: w crosses zero from − to + (started inward) or + to − (started outward)
+    if ((rMax - rMin) / rMin > 1e-6 && (startsInward ? wPrev < 0 && w >= 0 : wPrev > 0 && w <= 0)) {
+      turns.push(phi - dphi * (w / (w - wPrev)));
+      if (turns.length >= orbits) { pts.push([r * Math.cos(phi), r * Math.sin(phi)]); break; }
+    }
+    if (i % sample === 0) pts.push([r * Math.cos(phi), r * Math.sin(phi)]);
+    // a circular orbit has no radial period: stop after `orbits` turns of it
+    if (phi > 2 * Math.PI * orbits && (rMax - rMin) / rMin < 1e-6) break;
+    if (phi > 2 * Math.PI * orbits * 12) break;
+  }
+  const circular = outcome === 'bound' && (rMax - rMin) / rMin < 1e-6;
+  const precession = outcome === 'bound' && !circular && turns.length ? turns[0] - 2 * Math.PI : null;
+  return { points: pts, outcome, rMin, rMax, E: Math.sqrt(Math.max(0, E2)), energyError, precession, circular };
+}

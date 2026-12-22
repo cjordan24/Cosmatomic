@@ -50,6 +50,8 @@ describe('S9 cosmic coverage rows', () => {
       'stars/hr': 'hr', 'stars/planets': 'planets', plasma: 'plasma', relativity: 'relativity', 'relativity?tab=light': 'relativity-light', grtests: 'grtests', 'grtests?tab=light': 'grtests-light',
       compact: 'compact', lensing: 'lensing', 'lensing?tab=curve': 'lensing-curve', galaxies: 'galaxies', nebulae: 'nebulae', universe: 'universe', 'universe?tab=history': 'universe-history',
       'ladder?tab=parallax': 'ladder', 'cmb?tab=history': 'cmb', 'darkmatter?tab=lensing': 'darkmatter', models: 'models', 'gw?tab=chirp': 'gw',
+      'stars/hr?d=hr': 'hr-lt', 'relativity?tab=orbits': 'relativity-orbits', 'grtests?tab=gpb': 'grtests-gpb', 'universe?tab=lensing': 'universe-lensing', 'ladder?tab=cepheids': 'ladder-cepheids',
+      cmb: 'cmb-spectrum', 'darkmatter?tab=clusters': 'darkmatter-clusters', 'models?tab=galaxy': 'models-galaxy', gw: 'gw-catalog',
     };
     for (const r of COVERAGE_COSMIC.filter((x) => x.status === 'covered' && x.entry.includes('do=3d'))) {
       expect(slugOf[r.route], r.route).toBeTruthy();
