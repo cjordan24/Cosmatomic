@@ -5,14 +5,14 @@ Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-as
 ## Working state (2026-12-21, after Phase 33 round 2) — START HERE
 
 - **Live:** https://voyager-ventures.vercel.app = production `voyager-ventures-r3q1ilqwh`, built from `main` `9749cc4` (PR #6) (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-4n6i2gkg6` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite: 292 / 292 passed (28.0 min).
-- `main` (GitHub `cjordan24/Cosmatomic`) holds everything; nothing is in progress and no branch is open. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`. Start new work from a fresh branch off `main`.
+- `main` (GitHub `cjordan24/Cosmatomic`) holds everything; except Phase 34, which waits on `phase34/flat-fallbacks` for the owner's go-ahead. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`. Start new work from a fresh branch off `main`.
 - Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **208/240** route/tab rows covered on `phase34/flat-fallbacks` (206 live), 32 partial, 0 open (`src/modes/modeCoverage.ts`).
 - Owner approves each push, merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Release = PR → merge → `git pull --ff-only` in the `Cosmatomic` main checkout → note the current production deployment (`npx --yes vercel ls voyager-ventures --prod`) as rollback → `npx --yes vercel deploy --prod --yes` (Vercel CLI is not installed globally) → `npx playwright test --config tests/e2e/playwright.live.config.ts` (~28 min).
 - After any local browser run: `git checkout -- screenshots` (tracked Phase 1–31 captures get rewritten). New captures go to `screenshots/phase-32/` or `screenshots/phase-33/` (both untracked; leave them so).
-- Local checks: `npx tsc -b` · `npx vitest run` (2,259 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~26 min, 292 tests; `32-S7 link cosmic map → sandbox` is a known timing flake: re-run it alone).
+- Local checks: `npx tsc -b` · `npx vitest run` (2,277 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~27 min, 295 tests).
 - By-eye review recipe (used in Phase 33): a throwaway spec that loops over `tests/e2e/phase32-stage9.data.json`, screenshots each `*-s9-*-scene` element at 390 and 1440 px, then a Playwright page that tiles the PNGs into contact sheets. Delete the throwaway spec afterwards (the full suite runs every file in `tests/e2e`).
 
-## Phase 34: flat views for every 3D viewer (2026-12-22, branch `phase34/flat-fallbacks`) — STATUS34
+## Phase 34: flat views for every 3D viewer (2026-12-22, branch `phase34/flat-fallbacks`) — committed locally, NOT pushed, merged or deployed
 
 **Why it mattered more than planned:** without WebGL, every page with a bare `Viewport` was completely blank, the landing page included (the error took the whole React tree down). Checked on 12 routes in a browser started with 3D disabled.
 
@@ -21,9 +21,10 @@ Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-as
 - **Flat views:** molecular dynamics, biomolecule panel, PDB structures, human body (real mesh, click an organ), spacecraft (real mesh, light and wireframe work), free gravity sandbox (same integrator via `sandbox/live.ts`; trails, arrows, potential map, Lagrange points), wave-lab demonstrations, antenna patterns, radio room, plane wave, data explorer.
 - **Atomic lab, flat:** `laboratory/LabFlat.tsx` has every tool: drag an atom or fragment in the screen plane, bond clicks, rotate with the panel's slider, click to place, and the keyboard (Tab, Enter, arrow keys move by 0.1 Å). Click logic is shared with the 3D scene in `laboratory/tools.ts`.
 - **Bug found and fixed (it was live):** on `#/engineering/space` the 3D canvas covered the page, so Auto-rotate, Wireframe, Reset view and Sunlight could not be clicked. `.viewport` is `position: absolute; inset: 0`: always give it a positioned box.
+- **Router bug found and fixed:** `setQuery` between a link click and its `hashchange` event put the old address back and lost the click. This was the "known timing flake" `32-S7 link cosmic map → sandbox`; it is not a flake any more, so treat a failure there as real.
 - Coverage: the free sandbox and the plain wave lab are now covered rows.
 - Tests: `tests/science/phase34-flat.test.ts` (includes a check that no page has a bare viewport), `tests/e2e/phase34-flat.spec.ts` (WebGL removed from the browser, 14 routes and the landing page).
-- Checks: unit 2,275 / 2,275; type-check, data validation and build clean; full local browser suite: LOCAL34.
+- Checks: unit 2,277 / 2,277; type-check, data validation and build clean; full local browser suite: 295 passed (26.4m).
 
 ## Phase 33 polish (2026-12-21) — RELEASED (two releases)
 
