@@ -10,7 +10,7 @@ Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-as
 - Owner approves each push, merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Release = PR → merge → `git pull --ff-only` in the `Cosmatomic` main checkout → note the current production deployment (`npx --yes vercel ls voyager-ventures --prod`) as rollback → `npx --yes vercel deploy --prod --yes` (Vercel CLI is not installed globally) → `npx playwright test --config tests/e2e/playwright.live.config.ts` (~28 min).
 - After any local browser run: `git checkout -- screenshots` (tracked Phase 1–31 captures get rewritten). New captures go to `screenshots/phase-32/`, `phase-33/`, `phase-34/` and so on (untracked; leave them so).
 - Local checks: `npx tsc -b` · `npx vitest run` (2,277 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~27 min, 295 tests).
-- By-eye review recipe (used in Phase 33): a throwaway spec that loops over `tests/e2e/phase32-stage9.data.json`, screenshots each `*-s9-*-scene` element at 390 and 1440 px, then a Playwright page that tiles the PNGs into contact sheets. Delete the throwaway spec afterwards (the full suite runs every file in `tests/e2e`).
+- By-eye review: `node scripts/review/shots.mjs --out screenshots/phase-35 --stage9 cosmic '#/any/route'` screenshots routes at 1440 and 390 px and tiles them into `sheet-*.png`; `--no-webgl` uses a browser with 3D disabled (a text length of 0 means a blank page); `--base https://voyager-ventures.vercel.app` checks the live site. A local base needs `npx vite preview --port 4173 --strictPort` running on a fresh build.
 
 ## Phase 34: flat views for every 3D viewer (2026-12-22) — RELEASED
 
@@ -206,23 +206,35 @@ Honesty notes and open decisions:
 
 Nothing is in progress. Suggested order (value first, then size):
 
-1. **Cosmic partial rows with something real to draw (9 of the 32).** On these tabs "Open in 3D" shows a neighbouring tab's scene, which is confusing as well as incomplete. Each has a model or dataset already on its page:
-   - `relativity?tab=orbits`: the orbit itself in the plane plus the effective-potential curve (L̃, start radius);
-   - `stars/hr?d=hr`: stars over temperature, luminosity and radius, on the surface L = 4πR²σT⁴;
-   - `gw`: catalogue events by the two masses and distance; pick one;
-   - `grtests?tab=gpb`: the orbit and gyroscope with the two measured drifts;
-   - `ladder?tab=cepheids`: the period–metallicity–luminosity plane;
-   - `universe?tab=lensing`: the lensing distance ratio over lens and source redshift;
-   - `cmb`: the Planck curve over a range of temperatures;
-   - `darkmatter?tab=clusters`: Coma's enclosed mass over radius and profile slope;
-   - `models?tab=galaxy`: one galaxy's points against the relation.
-   Pattern to follow: `src/modes/cosmic/s9/` (`models.ts`, `S9Routes.tsx`), each with its own Life experiment, a flat view and tests.
-2. **The other 23 partial rows** stay as they are unless their page gains a model: text, tables, saved work, or content another route already draws. Reasons are in each `p32coverage.ts`. For those still offering "Open in 3D" on a cosmic tab, say on the button which scene it opens.
+1. **Nine cosmic scenes (suggested next round: Phase 35).** Proposed to the owner on 2026-12-22, who has not yet said yes or no: confirm, then branch `phase35/cosmic-scenes`. Full guide in the next section.
+2. **The other 23 partial rows** stay as they are unless their page gains a model: text, tables, saved work, or content another route already draws. Reasons are in each `p32coverage.ts`. On cosmic tabs without a scene, "Open in 3D" shows the route's main scene; the panel says so in small print (`NO_TAB` in `S9Routes.tsx`), but the button does not. Naming the scene on the button would be clearer.
 3. **Research increments** (from the Phase 31 research merge): 27 claims still wait for open copies of their sources (`research/phase31/HANDOFF_RESEARCH_MERGE.md`). Each goes R*.json → `verify31.py` → `gen31.py`; open copies via pmc.ncbi.nlm.nih.gov.
 4. **Owner decisions (sourcing):** the `sense-path` 380–760 nm range (from ISO 21348 band data, not a concept page); `day-cycle` two-process sources and `hidden-evidence` SPARC/NFW sources (cited by reused sims, not concept pages: a strict reading sets `sources: []`). Kept as is until the owner decides.
 5. **Blocked:** multi-species 3D anatomy (no verified, licensed models); a real-device check (emulation only so far: worth doing on one phone and one tablet before a bigger release); the visual specs above that wait on sources.
 
 Done and closed: flat views for every 3D viewer and the flat atomic lab (Phase 34); the by-eye review of all 206 Stage 9 entries (Phase 33); the binding-landscape camera; the LJ start; the meteorology tab switch, nav highlight and framing; the spectral dial; the engineering capacity and orbit scenes.
+
+## Phase 35 guide: the nine cosmic scenes
+
+How a cosmic scene is wired (all in `src/modes/cosmic/s9/`):
+1. `models.ts`: add a pure function that returns an `S9Model` (`spec`, `readout`, `description`) from the page's own physics and data. `spec` holds only spheres, lines and points plus `extent` (`spec.ts`); the same spec draws the 3D scene and the flat SVG, so the flat view comes free (`flat: 'xy'` for a front view, else from above). A surface has to be drawn as rows of lines, or `SceneSpec` extended in `spec.ts`, `S9Scene3D.tsx` and `FlatSpec` together.
+2. `S9Routes.tsx`: branch on `query.get('tab')` in the route's panel component and return an `S9Panel` with its own `slug`. Controls write the page's **existing** address keys (below), so page and scene stay linked; `resetKeys` clears them. Remove the `NO_TAB` note for that tab. `CosmicS9` is already mounted on every page.
+3. `p32coverage.ts`: change the row to `scene: '3d'`, `status: 'covered'`, and drop its `NO_OWN` note. Rows may share the route's Life preset, as covered tabs already do.
+4. Tests: add the slug to `slugOf` in `tests/science/phase32-s9-cosmic.test.ts`, add model checks there, and regenerate `tests/e2e/phase32-stage9.data.json` so it lists exactly the covered rows as `{mode, entry}` in table order (`phase32-modes.test.ts` compares them; JSON indent 1). `phase32-stage9.spec.ts` then opens each new entry in 3D and with `gl=off`.
+
+| tab (address) | scene | existing keys | physics and data |
+|---|---|---|---|
+| `relativity?tab=orbits` | the bound orbit in the plane, with the potential curve beside it | `L`, `r`, `m` / `logm` | `core/physics/relativity.ts`: `effectivePotential`, `newtonianEffectivePotential`, `iscoRadius`; page `relativity/RelativityView.tsx` `OrbitsTab`. A massive-particle orbit integrator is **not** there yet (the page only has the photon one): write it as a pure function and test energy conservation and the ISCO. Mind the units: this tab uses GM/c² (ISCO 6, `L` in GM/c, no circular orbit below √12), the other relativity scenes use r_s = 2GM/c² |
+| `stars/hr?d=hr` | stars by temperature, luminosity and radius, with constant-radius lines L = 4πR²σT⁴ | `d`, `bg`, `sel` | `star-systems/HrView.tsx`, `star-systems/hr.ts`. The current `Hr` panel is the colour–magnitude cloud, so branch on `d` |
+| `gw` (catalogue tab) | events by the two masses and distance; pick one | `ev`, `rel` | `universe/GwView.tsx` `CatalogTab`, `universe/gw.ts`. Some events lack a mass or distance: leave them out and state the count |
+| `grtests?tab=gpb` | orbit, gyroscope axis, and the geodetic and frame-dragging drifts at right angles, enlarged by a stated factor | none yet: add one for elapsed time | `relativity/GrTestsView.tsx` `Gpb` (`G.gpb.geodetic`, `G.gpb.frame`, measured against predicted) |
+| `ladder?tab=cepheids` | the plane of absolute magnitude over log period and metallicity, with the chosen star on it | `P`, `oh`, `m`, `at` | `core/physics/distanceLadder.ts`: `leavittAbsMag`, `cepheidMu`; `universe/LadderView.tsx` `CepheidsTab` |
+| `universe?tab=lensing` | the lensing distance ratio over lens and source redshift, with the chosen pair | `zl`, `zs`, `M`, `H0`, `om`, `ol` | `core/physics/cosmology.ts`: `angularDiameterDistanceBetweenMpc` (null when the source is nearer); `UniverseView.tsx` `LensingTab` |
+| `cmb` (spectrum tab) | Planck curves over temperature, with the chosen T and the FIRAS points | `T`, `err`, `gal` | `core/physics/em/em.ts` `planckNu`; `universe/cmb.ts`; `CmbView.tsx` `SpectrumTab` (T runs 2.6–2.85 K) |
+| `darkmatter?tab=clusters` | Coma as nested shells: gas, galaxies and total mass inside the chosen radius | `r`, `a` | `core/physics/darkMatter.ts` `comaModel`; `universe/darkmatter.ts` `coma(alpha)`, `comaFit`; `DarkMatterView.tsx` `ClustersTab` |
+| `models?tab=galaxy` | one galaxy's points against the relation, along its radius | `g` | `core/physics/rar.ts` `rarPredict`; `universe/ModelsView.tsx` `GalaxyTab` |
+
+Done when: coverage reads 217 / 240, each scene has a control that changes both the drawing and the readout, model tests cover the physics, the scenes have been looked at in 3D and flat at both widths, and the full local browser suite passes. Then ask the owner before pushing, merging or deploying.
 
 ## Release history
 
@@ -236,7 +248,7 @@ Phase 34: PR #7 (`17d868a`) → `voyager-ventures-drp3t7d66`, live 295/295.
 
 ## Resume
 
-1. Read "Working state" and "Next exact task" above. Skim Stage 9 for how the per-mode `s9/` folders work, and "Phase 33 polish" for the framing helpers (`S9Spec.camera`, meteorology `sceneBounds` / `fitDistance`, engineering `orbitCamera`).
+1. Read "Working state" and "Next exact task" above. Skim Stage 9 for how the per-mode `s9/` folders work, "Phase 34" for the flat toolkit and the viewport rules, and "Phase 33 polish" for the framing helpers (`S9Spec.camera`, meteorology `sceneBounds` / `fitDistance`, engineering `orbitCamera`).
 2. `cd ~/Desktop/voyager\ ventures/Cosmatomic && git pull --ff-only`, then make a new branch (or a new worktree) off `main`.
 3. `npm run build && npx vitest run` to confirm green. For a browser smoke test: `npx playwright test --config tests/e2e/playwright.config.ts phase32-stage9.spec.ts phase32-stage7.spec.ts` (every hub entry and every covered mode entry, ~10 min).
-4. Pick an item from "Next exact task" with the owner (item 1 is the suggested next round). Keep the honesty rules above: no new factual claims outside the research pipeline, procedural geometry only, personal results in `data-private` React state, and nothing stored or sent.
+4. Pick an item from "Next exact task" with the owner (item 1 is the suggested next round; its build guide is "Phase 35 guide"). Keep the honesty rules above: no new factual claims outside the research pipeline, procedural geometry only, personal results in `data-private` React state, and nothing stored or sent.
