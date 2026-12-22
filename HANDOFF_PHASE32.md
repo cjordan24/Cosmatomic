@@ -2,16 +2,15 @@
 
 Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-astro-man-desktop-cosma-virtual-flame-of-d7418664-c982-4e93-a646-3420b2d9e9b3.md`.
 
-## Working state (2026-12-22, after Phase 35 was built) — START HERE
+## Working state (2026-12-22, after the Phase 35 release) — START HERE
 
-- **Phase 35 is built on branch `phase35/cosmic-scenes` and is NOT live.** Local checks all pass: unit 2,294 / 2,294, type-check and build clean, full local browser suite 296 / 296 (27.0 min). It waits for the owner's word to push, open a PR, merge and deploy (steps in the "Owner approves" line below). Details: "Phase 35 results".
 
-- **Live:** https://voyager-ventures.vercel.app = production `voyager-ventures-drp3t7d66`, built from `main` `17d868a` (PR #7) (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-r3q1ilqwh` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite: 295 / 295 passed (28.5 min).
-- `main` (GitHub `cjordan24/Cosmatomic`) holds everything up to Phase 34; Phase 35 is on its branch. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`, `phase34/flat-fallbacks`. Start new work from a fresh branch off `main`.
-- Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **217/240** route/tab rows covered on the Phase 35 branch (208/240 on `main` and live), 23 partial, 0 open (`src/modes/modeCoverage.ts`).
+- **Live:** https://voyager-ventures.vercel.app = production `voyager-ventures-38rqtj3pk`, built from `main` `24bfea6` (PR #8, Phase 35) (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-drp3t7d66` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite: 296 / 296 passed (29.0 min).
+- `main` (GitHub `cjordan24/Cosmatomic`) holds everything; nothing is in progress. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`, `phase34/flat-fallbacks`, `phase35/cosmic-scenes`. Start new work from a fresh branch off `main`.
+- Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **217/240** route/tab rows covered, 23 partial, 0 open (`src/modes/modeCoverage.ts`).
 - Owner approves each push, merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Release = PR → merge → `git pull --ff-only` in the `Cosmatomic` main checkout → note the current production deployment (`npx --yes vercel ls voyager-ventures --prod`) as rollback → `npx --yes vercel deploy --prod --yes` (Vercel CLI is not installed globally) → `npx playwright test --config tests/e2e/playwright.live.config.ts` (~28 min).
 - After any local browser run: `git checkout -- screenshots` (tracked Phase 1–31 captures get rewritten). New captures go to `screenshots/phase-32/`, `phase-33/`, `phase-34/` and so on (untracked; leave them so).
-- Local checks: `npx tsc -b` · `npx vitest run` (2,294 tests on the Phase 35 branch) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~27 min, 296 tests on the Phase 35 branch).
+- Local checks: `npx tsc -b` · `npx vitest run` (2,294 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~27 min, 296 tests).
 - By-eye review: `node scripts/review/shots.mjs --out screenshots/phase-35 --stage9 cosmic '#/any/route'` screenshots routes at 1440 and 390 px and tiles them into `sheet-*.png`; `--no-webgl` uses a browser with 3D disabled (a text length of 0 means a blank page); `--base https://voyager-ventures.vercel.app` checks the live site. A local base needs `npx vite preview --port 4173 --strictPort` running on a fresh build.
 
 ## Phase 34: flat views for every 3D viewer (2026-12-22) — RELEASED
@@ -208,7 +207,7 @@ Honesty notes and open decisions:
 
 Suggested order (value first, then size):
 
-1. **Release Phase 35** (built 2026-12-22 at the owner's request, branch `phase35/cosmic-scenes`): ask the owner, then push, PR, merge, deploy and run the live suite. See "Phase 35 results".
+1. **Phase 35 follow-ups (small):** axis labels in the new 3D scenes are hard to read at 390 px; the Coma scene is small at its default radius. See "Phase 35 results".
 2. **The other 23 partial rows** stay as they are unless their page gains a model: text, tables, saved work, or content another route already draws. Reasons are in each `p32coverage.ts`. On cosmic tabs without a scene, "Open in 3D" shows the route's main scene; the panel says so in small print (`NO_TAB` in `S9Routes.tsx`), but the button does not. Naming the scene on the button would be clearer.
 3. **Research increments** (from the Phase 31 research merge): 27 claims still wait for open copies of their sources (`research/phase31/HANDOFF_RESEARCH_MERGE.md`). Each goes R*.json → `verify31.py` → `gen31.py`; open copies via pmc.ncbi.nlm.nih.gov.
 4. **Owner decisions (sourcing):** the `sense-path` 380–760 nm range (from ISO 21348 band data, not a concept page); `day-cycle` two-process sources and `hidden-evidence` SPARC/NFW sources (cited by reused sims, not concept pages: a strict reading sets `sources: []`). Kept as is until the owner decides.
@@ -238,9 +237,9 @@ How a cosmic scene is wired (all in `src/modes/cosmic/s9/`):
 
 Done when: coverage reads 217 / 240, each scene has a control that changes both the drawing and the readout, model tests cover the physics, the scenes have been looked at in 3D and flat at both widths, and the full local browser suite passes. Then ask the owner before pushing, merging or deploying.
 
-## Phase 35 results (2026-12-22): built, not released
+## Phase 35 results (2026-12-22) — RELEASED
 
-Branch `phase35/cosmic-scenes`. All nine tabs of the guide above now have their own scene; cosmic is 33/46 covered and the six modes 217/240.
+Branch `phase35/cosmic-scenes`, merged as PR #8. All nine tabs of the guide above now have their own scene; cosmic is 33/46 covered and the six modes 217/240.
 
 | tab | slug (`cosmic-s9-<slug>-scene`) | control → address key | what is drawn |
 |---|---|---|---|
@@ -278,6 +277,8 @@ Release 2 (2026-12-21, at the owner's request, Stage 9): PR #4 merged to `main` 
 Phase 33 release 1: PR #5 (`ccb7528`) → `voyager-ventures-4n6i2gkg6`, live 290/290. Release 2: PR #6 (`9749cc4`) → `voyager-ventures-r3q1ilqwh`, live 292 / 292 passed (28.0 min).
 
 Phase 34: PR #7 (`17d868a`) → `voyager-ventures-drp3t7d66`, live 295/295.
+
+Phase 35: PR #8 (`24bfea6`) → `voyager-ventures-38rqtj3pk`, live 296/296 (29.0 min). Rollback: `voyager-ventures-drp3t7d66`.
 
 ## Resume
 
