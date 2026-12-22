@@ -15,7 +15,7 @@ import { VGFF_VERSION } from './forcefield';
 import type { Structure as S } from './builder';
 import { LabHandOff } from '../HandOff'; // Phase 32: element context from the atom viewer
 import { S9LifeLink, S9Wrap } from '../s9/S9Panel'; // Phase 32 Stage 9: 2D fallback + Life link
-import { LabFlat } from '../s9/S9Fallbacks';
+import { LabFlat } from './LabFlat';
 
 let optWorker: Worker | null = null;
 let optRun = 0;

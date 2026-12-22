@@ -14,6 +14,7 @@ import { useFrame } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
 import { Viewport } from '@/rendering/Viewport';
+import { FlatCanvas, type FlatDraw } from '@/rendering/flat/FlatCanvas';
 import { setQuery, useRoute } from '@/shared/router';
 import { KV, Panel, ProvenanceBadge } from '@/ui/components';
 import { LinePlot } from '@/ui/plots';
@@ -93,17 +94,21 @@ function field(c: LabConfig, s: Setup, x: number, t: number, fd: FDString | null
 
 const NP = 121;
 const NPL = 61, ROWS = 7; // longitudinal particle grid (columns × rows)
+const LINE_W = 10; // scene width for the view window
+/** display choices shared by the 3D line and its flat view: which kind of motion, and how much it is exaggerated */
+function lineDisplay(c: LabConfig, s: Setup) {
+  const Amax = Math.max(1e-30, c.demo === 'superposition' || c.demo === 'beats' ? c.A + c.A2 : c.demo === 'standing' ? 2 * c.A : c.demo === 'pulse' ? 1 : c.A);
+  const longitudinal = c.demo === 'traveling' && c.wave === 'longitudinal' || s.med.waveType === 'longitudinal' && c.demo !== 'packet';
+  const spacing = LINE_W / (NPL - 1);
+  return { Amax, longitudinal, spacing, gainT: (LINE_W * 0.15) / Amax /* scene units per metre */, gainL: (spacing * 0.45) / Amax };
+}
 function Line1D({ c, s, tRef, fdRef }: { c: LabConfig; s: Setup; tRef: React.MutableRefObject<number>; fdRef: React.MutableRefObject<FDString | null> }) {
   const mesh = useRef<THREE.InstancedMesh>(null);
   const line = useRef<THREE.Line>(null);
   const o = useMemo(() => new THREE.Object3D(), []);
   const col = useMemo(() => new THREE.Color(), []);
-  const W = 10; // scene width for the view window
-  const Amax = Math.max(1e-30, c.demo === 'superposition' || c.demo === 'beats' ? c.A + c.A2 : c.demo === 'standing' ? 2 * c.A : c.demo === 'pulse' ? 1 : c.A);
-  const longitudinal = c.demo === 'traveling' && c.wave === 'longitudinal' || s.med.waveType === 'longitudinal' && c.demo !== 'packet';
-  const gainT = (W * 0.15) / Amax;               // transverse display gain (scene units per metre)
-  const spacing = W / (NPL - 1);
-  const gainL = (spacing * 0.45) / Amax;         // longitudinal display gain
+  const W = LINE_W;
+  const { Amax, longitudinal, gainT, gainL, spacing } = lineDisplay(c, s);
   const geom = useMemo(() => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(NP * 3), 3)); return g; }, []);
   useEffect(() => () => geom.dispose(), [geom]);
   useFrame(() => {
@@ -159,6 +164,29 @@ function Line1D({ c, s, tRef, fdRef }: { c: LabConfig; s: Setup; tRef: React.Mut
       <OrbitControls makeDefault enableRotate={false} />
     </>
   );
+}
+
+/** The 1D demonstrations without WebGL: the same field values, display gains and colours as Line1D, on a 2D canvas. */
+function Line1DFlat({ c, s, tRef, fdRef, label }: { c: LabConfig; s: Setup; tRef: React.MutableRefObject<number>; fdRef: React.MutableRefObject<FDString | null>; label: string }) {
+  const { Amax, longitudinal, gainT, gainL, spacing } = lineDisplay(c, s);
+  const draw: FlatDraw = (g, w, h) => {
+    const u = Math.min(w / (LINE_W + 1), h / 4.6), X = (x: number) => w / 2 + x * u, Y = (y: number) => h / 2 - y * u, t = tRef.current, fd = fdRef.current;
+    g.fillStyle = '#66708f'; g.fillRect(X(-LINE_W / 2), Y(-1.6), LINE_W * u, 1);
+    const dot = (x: number, y: number, r: number) => { g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); };
+    if (longitudinal) {
+      const step = s.view / (NPL - 1), kA = (TAU / s.lambda) * Amax || 1;
+      for (let i = 0; i < NPL; i++) {
+        const x = i * step, strain = -(field(c, s, x + step / 2, t, fd) - field(c, s, x - step / 2, t, fd)) / step;
+        g.fillStyle = `hsl(${360 * (0.58 - 0.25 * Math.max(-1, Math.min(1, strain / kA)))} 85% 60%)`;
+        for (let r = 0; r < ROWS; r++) dot(X(-LINE_W / 2 + i * spacing + field(c, s, x, t, fd) * gainL), Y((r - (ROWS - 1) / 2) * 0.32), Math.max(1.5, 0.05 * u));
+      }
+      return;
+    }
+    const pts = Array.from({ length: NP }, (_, i) => [X(-LINE_W / 2 + (i / (NP - 1)) * LINE_W), Y(field(c, s, (i / (NP - 1)) * s.view, t, fd) * gainT)]);
+    g.strokeStyle = 'rgba(245, 199, 107, 0.5)'; g.beginPath(); pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.stroke();
+    g.fillStyle = '#f5c76b'; for (const [x, y] of pts) dot(x, y, Math.max(1.5, 0.05 * u));
+  };
+  return <FlatCanvas label={label} draw={draw} animate turn={false} zoom={false} testid="spectral-lab-flat" />;
 }
 
 /** 2D canvas demos: two-source interference and Doppler wavefronts. */
@@ -303,7 +331,7 @@ function WaveLabDemos() {
         </select>
         <p className="note" style={{ fontSize: 10.5 }}>{s.med.model}. <SourceLinks ids={s.med.sources} /></p>
         <RelatedLinks id={`wave:sound-${s.med.id}`} title={null} />
-        <p className="note" style={{ fontSize: 11 }}><a href="#/spectral/lab?do=probe" data-testid="spectral-p32-probe-link">Probe experiment (3D): emitter, obstacle and probe</a> · <a href="#/sim/game-of-life?p=spectral">Game of Life experiment</a></p>
+        <p className="note" style={{ fontSize: 11 }}><a href="#/spectral/lab?do=probe" data-testid="spectral-p32-probe-link">Probe experiment (3D): emitter, obstacle and probe</a> · <a href="#/sim/game-of-life?p=spectral-lab">Game of Life experiment</a></p>
         {s.med.validity.map((v) => <p key={v} className="note" style={{ fontSize: 10.5, margin: '2px 0' }}>• {v}</p>)}
       </Panel>
 
@@ -319,7 +347,7 @@ function WaveLabDemos() {
           <p className="note" style={{ fontSize: 10.5 }}>{c.demo === 'interference' ? (c.view === 'intensity' ? 'Brightness = time-averaged intensity relative to one source (0 at dark fringes where Δr = (m + ½)λ, 4 at bright fringes where Δr = mλ). Spreading loss is ignored, so this shows the pattern only.' : 'Colour = instantaneous summed displacement: gold positive, blue negative. Dark radial bands are the nodal lines.') : 'Circles are wavefronts emitted one period apart. They bunch up ahead of the moving source (higher frequency) and spread out behind it (lower).'}</p>
         </>) : (
           <div style={{ position: 'relative', height: 260, borderRadius: 12, overflow: 'hidden', border: '1px solid var(--line)' }}>
-            <Viewport camera={{ position: [0, 0, 4.9], fov: 50 }} key={`${c.demo}-${c.wave}-${c.medium}`}><Line1D c={c} s={s} tRef={tRef} fdRef={fdRef} /></Viewport>
+            <Viewport camera={{ position: [0, 0, 4.9], fov: 50 }} key={`${c.demo}-${c.wave}-${c.medium}`} flatView={<Line1DFlat c={c} s={s} tRef={tRef} fdRef={fdRef} label={`${demo.label}: ${demo.model}`} />}><Line1D c={c} s={s} tRef={tRef} fdRef={fdRef} /></Viewport>
           </div>
         )}
         {s.v && !is2D && (

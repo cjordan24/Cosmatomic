@@ -252,12 +252,15 @@ describe('every covered row is wired into its view', () => {
   it('a S9Panel with the row’s route (and tab) exists in the route’s source', () => {
     const src = (dir: string) => readdirSync(join('src/modes/spectral', dir)).filter((f) => f.endsWith('.tsx')).map((f) => readFileSync(join('src/modes/spectral', dir, f), 'utf8')).join('\n');
     const dirOf: Record<string, string> = { atlas: 'atlas', antennas: 'antennas', lab: 'laboratory' };
-    for (const r of COVERAGE_SPECTRAL.filter((x) => x.status === 'covered' && x.route !== 'lab?do=probe')) {
+    for (const r of COVERAGE_SPECTRAL.filter((x) => x.status === 'covered' && x.route !== 'lab?do=probe' && x.route !== 'lab')) {
       const [route, q] = r.route.split('?'), tab = q?.startsWith('tab=') ? q.slice(4) : null;
       const text = src(dirOf[route] ?? route);
       expect(text, r.route).toContain(`S9Panel route="${route}"${tab ? ` tab="${tab}"` : ''}`);
     }
     expect(readFileSync('src/modes/spectral/laboratory/ProbeLab.tsx', 'utf8')).toContain('#/sim/game-of-life?p=spectral-lab');
+    // the demonstrations keep their own viewport, with a flat view of the same field (Phase 34)
+    const demos = readFileSync('src/modes/spectral/laboratory/WaveLab.tsx', 'utf8');
+    expect(demos).toContain('flatView={<Line1DFlat'); expect(demos).toContain('#/sim/game-of-life?p=spectral-lab');
   });
 });
 

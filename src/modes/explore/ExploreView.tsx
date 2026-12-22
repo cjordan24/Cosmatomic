@@ -15,6 +15,7 @@ import { KV, Loading, Panel, ProvenanceBadge } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
 import { Viewport } from '@/rendering/Viewport';
 import { TextSprite } from '@/rendering/labels';
+import { ScatterFlat } from './ScatterFlat';
 import { formatSig } from '@/core/units/units';
 import { DATASETS, PALETTE, correlation, datasetById, plotPoints, type FieldDef, type Row } from './datasets';
 
@@ -122,10 +123,14 @@ export default function ExploreView() {
     const ticks = scales.map((s) => s.ticks.map((v) => ({ v, p: s.map(v) ?? NaN })).filter((t) => Number.isFinite(t.p) && Math.abs(t.p) <= 1.0001).slice(0, 7)) as { v: number; p: number }[][];
     return { shown, pts, missing, colors, counts, order, catColor, range, ticks };
   }, [rows, search, hidden, colorCat, colorNum, fx, fy, fz, logs[0], logs[1], logs[2]]); // eslint-disable-line react-hooks/exhaustive-deps
+  const axisLabel = (f: FieldDef, lg: boolean) => `${f.label}${f.unit ? ` (${f.unit})` : ''}${lg ? ' · log' : ''}`;
+  const flat = useMemo(() => view && {
+    pts: view.pts.map((q) => ({ id: q.row.id, name: q.row.name, p: q.p })), colors: view.colors.map((c) => `#${c.getHexString()}`),
+    labels: [axisLabel(fx, logs[0]), axisLabel(fy, logs[1]), axisLabel(fz, logs[2])] as [string, string, string], ticks: view.ticks.map((a) => a.map((t) => ({ text: fmt(t.v), p: t.p }))),
+  }, [view]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const selected = rows?.find((r) => r.id === sel) ?? null;
   const corr = rows ? correlation(view?.shown ?? rows, fx, fy, logs[0], logs[1]) : null;
-  const axisLabel = (f: FieldDef, lg: boolean) => `${f.label}${f.unit ? ` (${f.unit})` : ''}${lg ? ' · log' : ''}`;
 
   return (
     <>
@@ -161,7 +166,8 @@ export default function ExploreView() {
           {view ? <p className="note" data-testid="explore-count">{view.pts.length.toLocaleString('en-US')} of {rows!.length.toLocaleString('en-US')} records drawn{view.missing ? `; ${view.missing.toLocaleString('en-US')} lack a value on a chosen axis (or are ≤ 0 on a log axis) and are not drawn` : ''}.{corr ? ` X–Y correlation r = ${formatSig(corr.r, 2)} over ${corr.n} records${logs[0] || logs[1] ? ' (on the log axes)' : ''} — a description of this sample, not a cause.` : ''}</p> : null}
         </div>
         {!view ? <Loading label="Loading catalogue" /> : (
-          <Viewport className="viewport explore-viewport" camera={{ position: [2.7, 1.9, 3.1], fov: 42, near: 0.01, far: 50 }} raycaster={{ params: { Points: { threshold: 0.03 }, Mesh: {}, Line: { threshold: 1 }, LOD: {}, Sprite: {} } }}>
+          <Viewport className="viewport explore-viewport" camera={{ position: [2.7, 1.9, 3.1], fov: 42, near: 0.01, far: 50 }} raycaster={{ params: { Points: { threshold: 0.03 }, Mesh: {}, Line: { threshold: 1 }, LOD: {}, Sprite: {} } }}
+            flatView={flat && <ScatterFlat {...flat} sel={sel} onPick={(id) => setQuery({ sel: id })} label={`${ds.label}: ${flat.pts.length} records by ${flat.labels.join(', ')}`} />}>
             <ambientLight intensity={1} />
             <Suspense fallback={null}>
               <Axes labels={[axisLabel(fx, logs[0]), axisLabel(fy, logs[1]), axisLabel(fz, logs[2])]} ticks={view.ticks} />

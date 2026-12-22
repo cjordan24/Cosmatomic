@@ -263,13 +263,15 @@ export function scaleNest(rungs: RungIn[], z: number): NestOut {
 
 export interface ProjAtom { x: number; y: number; z: number; r: number; color: string }
 /** orthographic view down −z: atoms sorted back to front, fitted into a w × h box with padding */
-export function projectAtoms(atoms: ProjAtom[], w: number, h: number, pad = 16): { cx: number; cy: number; r: number; color: string; i: number }[] {
+/** a fixed window on the atoms: centre and width in the atoms' own units */
+export interface AtomFrame { x: number; y: number; span: number }
+export function projectAtoms(atoms: ProjAtom[], w: number, h: number, pad = 16, frame?: AtomFrame): { cx: number; cy: number; r: number; color: string; i: number }[] {
   if (!atoms.length) return [];
   const xs = atoms.map((a) => a.x), ys = atoms.map((a) => a.y);
   const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
-  const span = Math.max(maxX - minX, maxY - minY, 1e-6);
+  const span = frame?.span ?? Math.max(maxX - minX, maxY - minY, 1e-6);
   const s = Math.min(w - 2 * pad, h - 2 * pad) / span;
-  const ox = w / 2 - ((minX + maxX) / 2) * s, oy = h / 2 + ((minY + maxY) / 2) * s;
+  const ox = w / 2 - (frame?.x ?? (minX + maxX) / 2) * s, oy = h / 2 + (frame?.y ?? (minY + maxY) / 2) * s;
   return atoms.map((a, i) => ({ cx: ox + a.x * s, cy: oy - a.y * s, r: Math.max(2, a.r * s), color: a.color, i, z: a.z }))
     .sort((p, q) => p.z - q.z).map(({ cx, cy, r, color, i }) => ({ cx, cy, r, color, i }));
 }

@@ -8,11 +8,14 @@
  * Model units are whatever each modeller used, so every model is framed to fit the view: sizes are NOT comparable
  * between craft. Sizes quoted from NASA pages are shown beside the model instead.
  */
-import { Suspense, useEffect, useMemo, useState } from 'react';
+import { Suspense, useCallback, useEffect, useMemo, useState } from 'react';
 import * as THREE from 'three';
 import { OrbitControls, useGLTF } from '@react-three/drei';
 import { useThree } from '@react-three/fiber';
 import { Viewport } from '@/rendering/Viewport';
+import { FlatMesh, trianglesOf } from '@/rendering/flat/FlatMesh';
+import { cameraFrom, projector, type V3 } from '@/rendering/flat/project';
+import { use3DAvailable } from '@/rendering/use3D';
 import { Loading } from '@/ui/components';
 
 const BASE = import.meta.env.BASE_URL;
@@ -78,16 +81,31 @@ function ResetOnChange({ k }: { k: string }) {
   return null;
 }
 
+const START = cameraFrom([1.9, 1.0, 2.3]);
+/** The same model without WebGL, drawn from its own triangles in each part's base colour (image textures are not applied). */
+function CraftFlat({ file, title, wire, sun, view, onStats }: { file: string; title: string; wire: boolean; sun: number; view: number; onStats: (s: ModelStats) => void }) {
+  const { scene } = useGLTF(`${BASE}${file}`, DRACO_PATH);
+  const { meshes, stats } = useMemo(() => { const c = scene.clone(true), st = frameModel(c); return { meshes: trianglesOf(c), stats: st }; }, [scene]);
+  useEffect(() => { onStats(stats); }, [stats, onStats]);
+  const light = useMemo<V3>(() => { const a = (sun * Math.PI) / 180; return projector(START)(Math.cos(a) * 4, 2, Math.sin(a) * 4); }, [sun]);
+  return <FlatMesh meshes={meshes} label={`Model of ${title}`} start={START} light={light} ambient={0.3} wire={wire} resetKey={`${file}:${view}`} testid="craft-flat" />;
+}
+
 export function SpacecraftModel({ file, title, craftId }: { file: string; title: string; craftId: string }) {
+  const three = use3DAvailable();
   const [spin, setSpin] = useState(true);
   const [wire, setWire] = useState(false);
   const [sun, setSun] = useState(40);
-  const [stats, setStats] = useState<ModelStats | null>(null);
+  const [loaded, setLoaded] = useState<{ file: string; stats: ModelStats } | null>(null);
+  const stats = loaded?.file === file ? loaded.stats : null;
+  const setStats = useCallback((s: ModelStats) => setLoaded({ file, stats: s }), [file]);
   const [view, setView] = useState(0);
-  useEffect(() => { setStats(null); }, [file]);
   return (
     <figure className="craft-model" aria-label={`Interactive 3D model of ${title}`} data-craft={craftId} style={{ margin: '8px 0', maxWidth: 640 }}>
-      <Viewport className="viewport craft-viewport" camera={{ position: [1.9, 1.0, 2.3], fov: 40, near: 0.01, far: 100 }} style={{ height: 340, borderRadius: 8, background: 'radial-gradient(circle at 50% 40%, #121a33, #03050c)' }}>
+      {/* `.viewport` fills its nearest positioned box: without this one it covered the whole page, controls included */}
+      <div style={{ position: 'relative', height: 340, borderRadius: 8, overflow: 'hidden', background: 'radial-gradient(circle at 50% 40%, #121a33, #03050c)' }}>
+      <Viewport className="viewport craft-viewport" camera={{ position: [1.9, 1.0, 2.3], fov: 40, near: 0.01, far: 100 }}
+        flatView={<Suspense fallback={null}><CraftFlat key={file} file={file} title={title} wire={wire} sun={sun} view={view} onStats={setStats} /></Suspense>}>
         <ambientLight intensity={0.35} />
         <hemisphereLight args={['#bcd2ff', '#1a1208', 0.5]} />
         <Sun azimuth={sun} />
@@ -97,15 +115,16 @@ export function SpacecraftModel({ file, title, craftId }: { file: string; title:
         <OrbitControls makeDefault enableDamping autoRotate={spin} autoRotateSpeed={0.8} minDistance={0.6} maxDistance={8} />
         <ResetOnChange k={`${file}:${view}`} />
       </Viewport>
+      </div>
       {!stats ? <Loading label="Loading 3D model…" /> : null}
       <div className="craft-model-controls" style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center', marginTop: 6 }}>
-        <button className={`chip ${spin ? 'active' : ''}`} aria-pressed={spin} onClick={() => setSpin((s) => !s)}>Auto-rotate</button>
+        {three && <button className={`chip ${spin ? 'active' : ''}`} aria-pressed={spin} onClick={() => setSpin((s) => !s)}>Auto-rotate</button>}
         <button className={`chip ${wire ? 'active' : ''}`} aria-pressed={wire} onClick={() => setWire((w) => !w)}>Wireframe</button>
         <button className="chip" onClick={() => setView((v) => v + 1)}>Reset view</button>
         <label className="slider-row" style={{ margin: 0 }}><span style={{ minWidth: 70 }}>Sunlight</span>
           <input type="range" min={0} max={360} step={5} value={sun} aria-label="Direction of the light" onChange={(e) => setSun(Number(e.target.value))} /><span>{sun}°</span></label>
       </div>
-      <figcaption className="note">Drag to turn, scroll or pinch to zoom, right-drag to pan.{stats ? ` ${stats.meshes} meshes, ${stats.triangles.toLocaleString('en-US')} triangles.` : ''} Framed to fit the view, so sizes are not comparable between craft.</figcaption>
+      <figcaption className="note">{three ? 'Drag to turn, scroll or pinch to zoom, right-drag to pan.' : 'Flat view: drag or use the buttons to turn. Parts are shown in their base colours, without image textures.'}{stats ? ` ${stats.meshes} meshes, ${stats.triangles.toLocaleString('en-US')} triangles.` : ''} Framed to fit the view, so sizes are not comparable between craft.</figcaption>
     </figure>
   );
 }

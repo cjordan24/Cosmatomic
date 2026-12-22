@@ -18,6 +18,8 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { LinePlot, PolarPlot } from '@/ui/plots';
 import { Probe } from '@/ui/instruments';
 import { Viewport } from '@/rendering/Viewport';
+import { FlatMesh } from '@/rendering/flat/FlatMesh';
+import { cameraFrom, type FlatTriangles } from '@/rendering/flat/project';
 import { formatSig } from '@/core/units/units';
 import { DIPOLE_LAYER, normalise, sampleGrid, type DipoleCtx } from '@/core/fields/fields';
 import {
@@ -170,25 +172,30 @@ function DipoleLegend() {
 }
 
 // ------------------------------------------------------------------ 3D pattern
-function PatternSurface({ U, nT = 72, nP = 96 }: { U: Pattern; nT?: number; nP?: number }) {
+/** the pattern as a surface (radius ∝ √U), shared by the 3D scene and its flat view */
+function patternMesh(U: Pattern, nT = 72, nP = 96) {
+  let max = 0;
+  const vals: number[] = [];
+  for (let i = 0; i <= nT; i++) for (let j = 0; j <= nP; j++) { const v = U((i / nT) * Math.PI, (j / nP) * 2 * Math.PI); vals.push(v); if (v > max) max = v; }
+  const pos: number[] = [], col: number[] = [], idx: number[] = [];
+  const c = new THREE.Color();
+  for (let i = 0; i <= nT; i++) for (let j = 0; j <= nP; j++) {
+    const th = (i / nT) * Math.PI, ph = (j / nP) * 2 * Math.PI, f = Math.sqrt(vals[i * (nP + 1) + j] / max) * 1.6;
+    // dipole axis = three.js y; array axis = three.js x
+    pos.push(f * Math.sin(th) * Math.cos(ph), f * Math.cos(th), -f * Math.sin(th) * Math.sin(ph));
+    c.setHSL(0.6 - 0.6 * (f / 1.6), 0.85, 0.55); col.push(c.r, c.g, c.b);
+  }
+  for (let i = 0; i < nT; i++) for (let j = 0; j < nP; j++) { const a = i * (nP + 1) + j, b = a + nP + 1; idx.push(a, b, a + 1, b, b + 1, a + 1); }
+  return { pos, col, idx };
+}
+function PatternSurface({ U }: { U: Pattern }) {
   const geo = useMemo(() => {
-    let max = 0;
-    const vals: number[] = [];
-    for (let i = 0; i <= nT; i++) for (let j = 0; j <= nP; j++) { const v = U((i / nT) * Math.PI, (j / nP) * 2 * Math.PI); vals.push(v); if (v > max) max = v; }
-    const pos: number[] = [], col: number[] = [], idx: number[] = [];
-    const c = new THREE.Color();
-    for (let i = 0; i <= nT; i++) for (let j = 0; j <= nP; j++) {
-      const th = (i / nT) * Math.PI, ph = (j / nP) * 2 * Math.PI, f = Math.sqrt(vals[i * (nP + 1) + j] / max) * 1.6;
-      // dipole axis = three.js y; array axis = three.js x
-      pos.push(f * Math.sin(th) * Math.cos(ph), f * Math.cos(th), -f * Math.sin(th) * Math.sin(ph));
-      c.setHSL(0.6 - 0.6 * (f / 1.6), 0.85, 0.55); col.push(c.r, c.g, c.b);
-    }
-    for (let i = 0; i < nT; i++) for (let j = 0; j < nP; j++) { const a = i * (nP + 1) + j, b = a + nP + 1; idx.push(a, b, a + 1, b, b + 1, a + 1); }
+    const { pos, col, idx } = patternMesh(U);
     const g = new THREE.BufferGeometry();
     g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
     g.setIndex(idx); g.computeVertexNormals();
     return g;
-  }, [U, nT, nP]);
+  }, [U]);
   return (
     <>
       <mesh geometry={geo}><meshStandardMaterial vertexColors side={THREE.DoubleSide} roughness={0.5} transparent opacity={0.9} /></mesh>
@@ -198,10 +205,26 @@ function PatternSurface({ U, nT = 72, nP = 96 }: { U: Pattern; nT?: number; nP?:
     </>
   );
 }
+const PATTERN_CAMERA: [number, number, number] = [2.6, 1.8, 3.2];
+const PATTERN_START = cameraFrom(PATTERN_CAMERA);
+function PatternFlat({ U, label }: { U: Pattern; label: string }) {
+  const meshes = useMemo<FlatTriangles[]>(() => {
+    const { pos, col, idx } = patternMesh(U), c = new THREE.Color(), rgb = { r: 0, g: 0, b: 0 };
+    const srgb = new Float32Array(col.length);
+    for (let i = 0; i < col.length; i += 3) { c.setRGB(col[i], col[i + 1], col[i + 2]).getRGB(rgb as THREE.RGB, THREE.SRGBColorSpace); srgb.set([rgb.r * 255, rgb.g * 255, rgb.b * 255], i); }
+    const bar = (id: string, color: [number, number, number], d: [number, number, number], from = -1): FlatTriangles => { // a thin double strip along d
+      const e = 0.012, u: [number, number, number] = d[0] ? [0, e, 0] : [e, 0, 0], v: [number, number, number] = d[2] ? [0, e, 0] : [0, 0, e];
+      const q = [u, v].flatMap((o) => [[from, 1], [from, -1], [1, 1], [1, 1], [from, -1], [1, -1]].flatMap(([k, side]) => d.map((x, i) => x * k + o[i] * side)));
+      return { id, pos: q, color };
+    };
+    return [{ id: 'pattern', pos, idx, color: [200, 200, 200], vertexColor: srgb }, bar('dipole', [255, 255, 255], [0, 0.45, 0]), bar('x', [255, 85, 85], [2, 0, 0], 0), bar('y', [85, 255, 85], [0, 2, 0], 0)];
+  }, [U]);
+  return <FlatMesh meshes={meshes} label={label} start={PATTERN_START} ambient={0.45} testid="spectral-pattern-flat" />;
+}
 function Pattern3D({ U, label }: { U: Pattern; label: string }) {
   return (
-    <div style={{ position: 'relative', height: 280, borderRadius: 12, overflow: 'hidden', border: '1px solid var(--line)' }} aria-label={label} role="img">
-      <Viewport camera={{ position: [2.6, 1.8, 3.2], fov: 45 }}><ambientLight intensity={0.6} /><directionalLight position={[3, 5, 4]} intensity={1.1} /><PatternSurface U={U} /></Viewport>
+    <div style={{ position: 'relative', height: 280, borderRadius: 12, overflow: 'hidden', border: '1px solid var(--line)' }} aria-label={label} role="group">
+      <Viewport camera={{ position: PATTERN_CAMERA, fov: 45 }} flatView={<PatternFlat U={U} label={label} />}><ambientLight intensity={0.6} /><directionalLight position={[3, 5, 4]} intensity={1.1} /><PatternSurface U={U} /></Viewport>
       <div className="note" style={{ position: 'absolute', left: 10, bottom: 6, fontSize: 10.5 }}>radius ∝ |E| (field pattern) · white: dipole axis · <span style={{ color: '#ff5555' }}>x</span> array axis · <span style={{ color: '#55ff55' }}>y</span> dipole axis</div>
     </div>
   );

@@ -7,7 +7,7 @@
  * power of a half-wave dipole is computed by the image method with TE/TM reflection coefficients
  * (src/core/physics/em/room.ts): over a plane (Web Worker) and, with every ray listed, at the receiver.
  */
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { Line, OrbitControls } from '@react-three/drei';
 import { navigate, setQuery, useRoute } from '@/shared/router';
@@ -17,6 +17,8 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { LinePlot } from '@/ui/plots';
 import { Probe } from '@/ui/instruments';
 import { Viewport } from '@/rendering/Viewport';
+import { FlatCanvas, type FlatDraw } from '@/rendering/flat/FlatCanvas';
+import { cameraFrom, fitScale, projector } from '@/rendering/flat/project';
 import { formatSig } from '@/core/units/units';
 import {
   FACES, FACE_LABEL, cabs, delaySpread, interfaceR, materialAt, permittivity, receivedPower, roomContext, slabRT, traceRays,
@@ -140,6 +142,39 @@ function RoomScene({ room, tx, rx, rays, cov, range }: { room: Room; tx: number[
   );
 }
 
+/** The room, its strongest 16 rays and the power map without WebGL: the same points, turned and drawn on a 2D canvas. */
+function RoomFlat({ room, tx, rx, rays, cov, range }: { room: Room; tx: number[]; rx: number[]; rays: Ray[]; cov: ReturnType<typeof useCoverage>; range: [number, number] }) {
+  const img = useMemo(() => {
+    if (!cov) return null;
+    const c = document.createElement('canvas'); c.width = cov.nx; c.height = cov.ny;
+    c.getContext('2d')!.putImageData(mapImage(cov.coherent, cov.nx, cov.ny, range[0], range[1]), 0, 0); // top row = largest y
+    return c;
+  }, [cov, range]);
+  const { L, W, H } = room;
+  const draw = useCallback<FlatDraw>((g, w, h, cam) => {
+    const P = projector(cam), s = fitScale({ min: [-L / 2, -H / 2, -W / 2], max: [L / 2, H / 2, W / 2] }, w, h, cam.el, 1.15) * cam.zoom;
+    const at = (p: ArrayLike<number>): [number, number] => { const [a, b] = P(p[0] - L / 2, p[2] - H / 2, -(p[1] - W / 2)); return [w / 2 + a * s, h / 2 - b * s]; };
+    const path = (pts: ArrayLike<number>[]) => { g.beginPath(); pts.forEach((p, i) => (i ? g.lineTo(...at(p)) : g.moveTo(...at(p)))); };
+    const wall: Record<Face, number[][]> = {
+      x0: [[0, 0, 0], [0, W, 0], [0, W, H], [0, 0, H]], x1: [[L, 0, 0], [L, W, 0], [L, W, H], [L, 0, H]], y0: [[0, 0, 0], [L, 0, 0], [L, 0, H], [0, 0, H]],
+      y1: [[0, W, 0], [L, W, 0], [L, W, H], [0, W, H]], z0: [[0, 0, 0], [L, 0, 0], [L, W, 0], [0, W, 0]], z1: [[0, 0, H], [L, 0, H], [L, W, H], [0, W, H]],
+    };
+    for (const f of FACES) {
+      const m = room.surfaces[f].material; path(wall[f]); g.closePath();
+      if (m !== 'Vacuum (≈ air)') { g.globalAlpha = f === 'z0' ? 0.25 : 0.1; g.fillStyle = MAT_COLOR[m] ?? '#888'; g.fill(); g.globalAlpha = 1; }
+      g.strokeStyle = '#8899aa'; g.lineWidth = 1; g.stroke();
+    }
+    if (img) {
+      const o = at([0, W, rx[2]]), a = at([L, W, rx[2]]), b = at([0, 0, rx[2]]);
+      g.save(); g.globalAlpha = 0.85; g.imageSmoothingEnabled = false;
+      g.transform((a[0] - o[0]) / img.width, (a[1] - o[1]) / img.width, (b[0] - o[0]) / img.height, (b[1] - o[1]) / img.height, o[0], o[1]); g.drawImage(img, 0, 0); g.restore();
+    }
+    rays.slice(0, 16).forEach((r) => { path(r.points); g.strokeStyle = ORDER_COLOR[Math.min(3, r.order)]; g.lineWidth = r.order === 0 ? 2.2 : 1.3; g.stroke(); });
+    ([[tx, '#ff5a5a'], [rx, '#5cf2a6']] as const).forEach(([p, c]) => { path([[p[0], p[1], p[2] - 0.2], [p[0], p[1], p[2] + 0.2]]); g.strokeStyle = c; g.lineWidth = 5; g.stroke(); });
+  }, [room, L, W, H, tx, rx, rays, img]);
+  return <FlatCanvas label={`Room ${L} × ${W} × ${H} m with ${Math.min(16, rays.length)} rays from transmitter to receiver`} draw={draw} start={cameraFrom([L * 0.9, H * 1.4, W * 1.3])} testid="spectral-room-flat" />;
+}
+
 // ------------------------------------------------------------------ view
 export default function RoomView() {
   const { query } = useRoute();
@@ -209,8 +244,8 @@ export default function RoomView() {
             {cov ? <TopMap cov={cov} room={room} tx={tx} rx={rx} show={show} range={range} onPick={(x, y) => setQuery({ rx: fmtV([x, y, rx[2]]) })} /> : <div className="wave-canvas" style={{ width: 460, height: 380 }} />}
             <div className="note" style={{ fontSize: 10.5, display: 'flex', alignItems: 'center', gap: 6 }}>{formatSig(range[0], 3)} dBm<span style={{ display: 'inline-block', width: 160, height: 8, background: `linear-gradient(90deg, ${[0, 0.35, 0.6, 0.82, 1].map((u) => `rgb(${ramp(u).map(Math.round).join(',')})`).join(',')})` }} />{formatSig(range[1], 3)} dBm · top view, north up · click to move the receiver</div>
           </div>
-          <div style={{ position: 'relative', flex: 1, minWidth: 280, height: 380, borderRadius: 12, overflow: 'hidden', border: '1px solid var(--line)' }} role="img" aria-label="3D room with rays">
-            <Viewport camera={{ position: [L * 0.9, H * 1.9, W * 1.3], fov: 50 }}><RoomScene room={room} tx={tx} rx={rx} rays={rays} cov={cov} range={range} /></Viewport>
+          <div style={{ position: 'relative', flex: 1, minWidth: 280, height: 380, borderRadius: 12, overflow: 'hidden', border: '1px solid var(--line)' }} role="group" aria-label="3D room with rays">
+            <Viewport camera={{ position: [L * 0.9, H * 1.9, W * 1.3], fov: 50 }} flatView={<RoomFlat room={room} tx={tx} rx={rx} rays={rays} cov={cov} range={range} />}><RoomScene room={room} tx={tx} rx={rx} rays={rays} cov={cov} range={range} /></Viewport>
             <div className="note" style={{ position: 'absolute', left: 8, bottom: 6, fontSize: 10.5 }}>strongest 16 rays: {ORDER_COLOR.slice(0, N + 1).map((c, i) => <span key={i} style={{ color: c }}>■ {i} refl. </span>)}</div>
           </div>
         </div>

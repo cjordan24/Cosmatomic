@@ -6,15 +6,16 @@
  * organ's quoted facts (NCI SEER, NHLBI, NIDDK) and the model's own size and volume from the full-resolution files.
  * The ten organ systems are listed as SEER names them.
  */
-import { lazy, Suspense, useEffect, useMemo } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo } from 'react';
 import * as THREE from 'three';
 import { OrbitControls, useGLTF } from '@react-three/drei';
 import { useThree } from '@react-three/fiber';
 import { navigate, setQuery, useRoute } from '@/shared/router';
-import { KV, Panel, ProvenanceBadge } from '@/ui/components';
+import { KV, Loading, Panel, ProvenanceBadge } from '@/ui/components';
 import { SourceLinks } from '@/ui/SourcesView';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { Viewport } from '@/rendering/Viewport';
+import { FlatMesh, trianglesOf } from '@/rendering/flat/FlatMesh';
 import data from '@datasets/biology/body.json';
 import { S9Link, S9View } from '../s9/entry';
 
@@ -86,6 +87,21 @@ function BodyModel({ sel, hidden, iso }: { sel: string | null; hidden: Set<strin
   );
 }
 
+/** The same organs without WebGL, drawn from the model's own triangles; click an organ to select it. */
+function BodyFlat({ sel, hidden, iso }: { sel: string | null; hidden: Set<string>; iso: boolean }) {
+  const { scene } = useGLTF(GLB);
+  const all = useMemo(() => trianglesOf(scene, (m) => ORGANS.find((x) => x.id === m.name || x.id === m.parent?.name)?.id ?? m.name), [scene]);
+  const key = [...hidden].join(',');
+  const meshes = useMemo(() => all.filter((m) => !key.split(',').includes(m.id) && (!iso || !sel || m.id === sel)).map((m) => {
+    const c = new THREE.Color(SYSTEM_COLOR[ORGANS.find((o) => o.id === m.id)?.system ?? 'Skeletal']);
+    if (m.id === sel) c.lerp(new THREE.Color('#5cf2a6'), 0.45);
+    const rgb = c.getRGB({ r: 0, g: 0, b: 0 } as THREE.RGB, THREE.SRGBColorSpace);
+    return { ...m, color: [rgb.r * 255, rgb.g * 255, rgb.b * 255] as const, opacity: m.id === 'skeleton' && sel && sel !== 'skeleton' ? 0.25 : 1 };
+  }), [all, key, sel, iso]);
+  const pick = useCallback((id: string) => setQuery({ sel: id }), []);
+  return <FlatMesh fill="stage" meshes={meshes} label={`The human body: ${meshes.length} parts shown${sel ? `, ${ORGANS.find((o) => o.id === sel)!.label} selected` : ''}`} onPick={pick} testid="bio-body-flat" />;
+}
+
 export default function BodyView() {
   const { query } = useRoute();
   if (query.get('do') === 'coverage') return <Suspense fallback={null}><CoverageView /></Suspense>;
@@ -124,7 +140,7 @@ function HumanBody() {
       </Panel>
       <div className="center-stage" style={{ padding: 0 }}>
         <div style={{ position: 'absolute', inset: 0 }} aria-label="3D human body" data-ready="1">
-          <Viewport camera={{ position: [0, 0.15, 2.8], fov: 40 }}>
+          <Viewport camera={{ position: [0, 0.15, 2.8], fov: 40 }} flatView={<Suspense fallback={<Loading label="Loading the body model" />}><BodyFlat sel={sel} hidden={hidden} iso={iso} /></Suspense>}>
             <ambientLight intensity={0.55} /><directionalLight position={[2, 3, 4]} intensity={1.6} /><directionalLight position={[-3, -1, -2]} intensity={0.5} />
             <Suspense fallback={null}><BodyModel sel={sel} hidden={hidden} iso={iso} /></Suspense>
             <OrbitControls makeDefault enablePan target={[0, 0.15, 0]} minDistance={0.3} maxDistance={6} />
