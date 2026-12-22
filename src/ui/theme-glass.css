@@ -109,7 +109,10 @@
 .wheel-centre-icon { font-size: 30px; color: var(--accent); text-shadow: 0 0 16px var(--accent-glow); }
 .wheel-centre-label { font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; }
 .wheel-hint { margin-top: 4px; font-size: 9px; color: var(--text-faint); letter-spacing: 0.06em; }
+/* Phase 33: room under the last controls, so a scene's camera bar can always scroll clear of the floating hub */
+.mode-spectral .center-stage { padding-bottom: 104px; }
 @media (max-width: 760px) {
+  .mode-spectral .center-stage { padding-bottom: 80px; }
   .wheel-hub { left: auto; right: 12px; bottom: calc(40% + 22px); transform: none; width: 52px; height: 52px; }
   .wheel { transform: scale(0.74); }
 }

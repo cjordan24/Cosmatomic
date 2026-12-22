@@ -68,6 +68,28 @@ export type Builder = (q: URLSearchParams) => S9Scene;
  * The box around everything a scene draws (labels as flat cards about 0.55 h wide per character), its centre and the
  * radius of the sphere through its corners. The 3D view centres this and moves the camera back until it fits.
  */
+/**
+ * Phase 33: the camera distance (along unit direction `dir`, looking at the origin) at which every corner of the
+ * centred bounds box is inside the view, for vertical field of view `vFov` (radians) and width/height `aspect`.
+ * Exact for the box; label cards always face the camera, so their box is a fair stand-in.
+ */
+export function fitDistance(min: V3, max: V3, dir: V3, vFov: number, aspect: number, margin = 1.06): number {
+  const n = Math.hypot(...dir) || 1, f: V3 = [dir[0] / n, dir[1] / n, dir[2] / n];
+  let up: V3 = [0, 1, 0];
+  const rx = up[1] * f[2] - up[2] * f[1], ry = up[2] * f[0] - up[0] * f[2], rz = up[0] * f[1] - up[1] * f[0];
+  const rn = Math.hypot(rx, ry, rz) || 1, right: V3 = [rx / rn, ry / rn, rz / rn];
+  up = [f[1] * right[2] - f[2] * right[1], f[2] * right[0] - f[0] * right[2], f[0] * right[1] - f[1] * right[0]];
+  const tv = Math.tan(vFov / 2), th = tv * aspect;
+  const c: V3 = [(min[0] + max[0]) / 2, (min[1] + max[1]) / 2, (min[2] + max[2]) / 2];
+  let d = 0;
+  for (const X of [min[0], max[0]]) for (const Y of [min[1], max[1]]) for (const Z of [min[2], max[2]]) {
+    const p: V3 = [X - c[0], Y - c[1], Z - c[2]];
+    const x = p[0] * right[0] + p[1] * right[1] + p[2] * right[2], y = p[0] * up[0] + p[1] * up[1] + p[2] * up[2], z = p[0] * f[0] + p[1] * f[1] + p[2] * f[2];
+    d = Math.max(d, z + (Math.abs(x) * margin) / th, z + (Math.abs(y) * margin) / tv);
+  }
+  return d;
+}
+
 export function sceneBounds(prims: Prim[]): { min: V3; max: V3; center: V3; radius: number } {
   const lo: V3 = [Infinity, Infinity, Infinity], hi: V3 = [-Infinity, -Infinity, -Infinity];
   const add = (p: V3, e: V3 = [0, 0, 0]) => { for (let i = 0; i < 3; i++) { lo[i] = Math.min(lo[i], p[i] - e[i]); hi[i] = Math.max(hi[i], p[i] + e[i]); } };

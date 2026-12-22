@@ -24,11 +24,15 @@ Owner picked "Polish + small gaps". Changes:
 
 Tests: `tests/science/phase33-polish.test.ts` (unit), `tests/e2e/phase33-polish.spec.ts` (browser).
 
-By-eye review: all 206 covered Stage 9 entries were captured at 1440 and 390 px (`screenshots/phase-33/s9/`, untracked; meteorology after the framing fix in `s9b/`). Still open after the review:
-- Spectral: the floating "Views" dial (bottom right) covers the scene's camera bar ("Reset view") at 390 px, and sits on it at 1440 px when the scene is scrolled to the bottom of the window.
-- Engineering capacity scene (`#/engineering/network?tab=capacity&do=3d`): dark-blue columns on a dark ground, low contrast. The orbit scene (`#/engineering/space?tab=orbits&do=3d`) is very small at its start.
-- A few meteorology scenes are now small at the start (wide label cards push the bounds out), e.g. `#/meteorology/motion?tab=rain&do=3d` and `#/meteorology/oceans?tab=circulation&do=3d`. Nothing is cut off.
-- The atomic lab entry (`#/atomic/lab?el=6…`) showed an empty build area in the capture (it waits for a user action; not a fault on its own).
+By-eye review: all 206 covered Stage 9 entries were captured at 1440 and 390 px (`screenshots/phase-33/`, untracked).
+
+### Round 2 (2026-12-21, branch `phase33/polish-2`): fixes for the review's findings
+- **Spectral Views dial:** `.mode-spectral .center-stage` gets extra bottom padding (104 px; 80 px on phones), so at the bottom of the stage every scene's camera bar sits clear of the floating dial. Mid-scroll the dial can still pass over content (it floats), as before.
+- **Engineering capacity scene:** columns shaded by height (`capacityShade`: slate → pale blue) instead of one dark blue.
+- **Engineering orbit scene:** starting camera fitted to the altitude in the address (`orbitCamera`): Earth fills the view for a low orbit; a geostationary ring still fits.
+- **Meteorology framing:** the fit now uses the exact projected corners of the bounds box (`fitDistance`), not the sphere around it, so wide or flat scenes start larger. Still nothing is cut off at 390 or 1440 px.
+- Checks (round 2): unit 2,259/2,259; type-check and build clean; full local browser suite 291 passed, 1 failed (the known cosmic map → sandbox link timing flake, `phase32-stage7.spec.ts`), which passed 3/3 on re-run.
+- Checked and left as is: the atomic lab entry (`#/atomic/lab?el=6…`) shows an empty build area until the user adds atoms (by design); the engineering systems-flow scene is a wide panel, not a framing fault.
 
 
 
@@ -182,7 +186,7 @@ Honesty notes and open decisions:
 Nothing is in progress. Open items, roughly by value:
 1. **Partial rows (34):** the reasons are in each `src/modes/<mode>/p32coverage.ts`. Cosmic has 23 (text, tables or 2D-only data tabs: CMB spectrum and power, distance-ladder steps, GW catalogue and GW170817, dark-matter overview tabs, the free sandbox `?preset=` with no flat view). Meteorology has 6 (aerosols, human ozone, future kinds, sandbox guide and saved, validation). Biologic has 4 (endocrine, blood, other-animal zoom, anatomy coverage table). Spectral has 1 (plain `#/spectral/lab`). Many are honest "nothing to model", so do not fake scenes.
 2. **Flat fallbacks for older 3D viewers:** molecule panel, PDB protein viewer, GLB body, NASA spacecraft viewer, free gravity sandbox, plain spectral lab, molecule dynamics (`md=1`).
-3. **By-eye review:** done in Phase 33 (all 206 entries at both widths). Remaining findings are listed under "Phase 33 polish" above (spectral Views dial over the camera bar; low-contrast engineering capacity scene; a few small starting views).
+3. **By-eye review:** done in Phase 33 (all 206 entries at both widths); its findings were fixed in round 2. Not done: real devices.
 4. **Smaller gaps:** the atomic flat lab view cannot drag or rotate bonds. (LJ start, meteorology tab switch and the structure nav highlight were fixed in Phase 33.)
 5. **Owner decisions (sourcing):** the `sense-path` 380–760 nm range (from ISO 21348 band data, not a concept page); `day-cycle` two-process sources and `hidden-evidence` SPARC/NFW sources (cited by reused sims, not concept pages: a strict reading sets `sources: []`). Kept as is for now.
 6. **Blocked:** multi-species 3D anatomy (no verified, licensed models); a real-device check (emulation only so far); the remaining visual specs listed above that wait on sources.
