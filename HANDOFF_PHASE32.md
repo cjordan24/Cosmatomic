@@ -1,19 +1,20 @@
-# Phase 32 handoff — interactive 3D update
+# Voyager Ventures handoff — Phase 32 (interactive 3D) and Phase 33 (polish)
 
 Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-astro-man-desktop-cosma-virtual-flame-of-d7418664-c982-4e93-a646-3420b2d9e9b3.md`.
 
-## Working state (2026-12-21, after release 2) — START HERE
+## Working state (2026-12-21, after Phase 33 round 2) — START HERE
 
-- **Phase 33 polish is released and live.** https://voyager-ventures.vercel.app = production `voyager-ventures-4n6i2gkg6`, built from `main` `ccb7528` (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-e0sdep2am` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite 290/290.
-- `main` (GitHub `cjordan24/Cosmatomic`) holds everything. The worktree `~/Desktop/voyager ventures/Cosmatomic-phase32` (branch `phase32/interactive-3d`) is fully merged; start new work from a fresh branch off `main`.
+- **Live:** https://voyager-ventures.vercel.app = production `voyager-ventures-r3q1ilqwh`, built from `main` `9749cc4` (PR #6) (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-4n6i2gkg6` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite: 292 / 292 passed (28.0 min).
+- `main` (GitHub `cjordan24/Cosmatomic`) holds everything; nothing is in progress and no branch is open. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`. Start new work from a fresh branch off `main`.
 - Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **206/240** route/tab rows covered, 34 partial, 0 open (`src/modes/modeCoverage.ts`).
-- Owner approves each merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Deploy = `npx --yes vercel deploy --prod --yes` from the `Cosmatomic` main checkout after `git pull --ff-only` (Vercel CLI is not installed globally). Record the current production deployment as rollback first, and run `npx playwright test --config tests/e2e/playwright.live.config.ts` afterwards (~28 min).
-- After any local browser run: `git checkout -- screenshots` (tracked Phase 28/31 captures get rewritten). New captures go to `screenshots/phase-32/` (untracked, ignore).
-- Local checks: `npx tsc -b` · `npx vitest run` (2,253 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~26 min, 286 tests).
+- Owner approves each push, merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Release = PR → merge → `git pull --ff-only` in the `Cosmatomic` main checkout → note the current production deployment (`npx --yes vercel ls voyager-ventures --prod`) as rollback → `npx --yes vercel deploy --prod --yes` (Vercel CLI is not installed globally) → `npx playwright test --config tests/e2e/playwright.live.config.ts` (~28 min).
+- After any local browser run: `git checkout -- screenshots` (tracked Phase 1–31 captures get rewritten). New captures go to `screenshots/phase-32/` or `screenshots/phase-33/` (both untracked; leave them so).
+- Local checks: `npx tsc -b` · `npx vitest run` (2,259 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~26 min, 292 tests; `32-S7 link cosmic map → sandbox` is a known timing flake: re-run it alone).
+- By-eye review recipe (used in Phase 33): a throwaway spec that loops over `tests/e2e/phase32-stage9.data.json`, screenshots each `*-s9-*-scene` element at 390 and 1440 px, then a Playwright page that tiles the PNGs into contact sheets. Delete the throwaway spec afterwards (the full suite runs every file in `tests/e2e`).
 
-## Phase 33 polish (2026-12-21) — RELEASED
+## Phase 33 polish (2026-12-21) — RELEASED (two releases)
 
-PR #5 merged to `main` (`ccb7528`) at the owner's request; `npx --yes vercel deploy --prod --yes` → production `voyager-ventures-4n6i2gkg6`. Rollback: `npx --yes vercel promote voyager-ventures-e0sdep2am`. Live browser suite **290 / 290 passed** (28.0 min).
+Release 1: PR #5 merged to `main` (`ccb7528`) at the owner's request; `npx --yes vercel deploy --prod --yes` → production `voyager-ventures-4n6i2gkg6`. Rollback: `npx --yes vercel promote voyager-ventures-e0sdep2am`. Live browser suite **290 / 290 passed** (28.0 min).
 
 Owner picked "Polish + small gaps". Changes:
 - **Binding landscape** (`#/atomic/nuclei?do=3d`): starts from above (`S9Spec.camera`, new optional field), and unstable columns are coloured by B/A (`perAColour`: dark blue ≤ 7 MeV → teal → green 8.8 MeV; stable stays white). It no longer reads as a wall at 390 or 1440 px. The note text says what the colour means.
@@ -26,7 +27,10 @@ Tests: `tests/science/phase33-polish.test.ts` (unit), `tests/e2e/phase33-polish.
 
 By-eye review: all 206 covered Stage 9 entries were captured at 1440 and 390 px (`screenshots/phase-33/`, untracked).
 
-### Round 2 (2026-12-21, branch `phase33/polish-2`): fixes for the review's findings
+### Round 2 (2026-12-21) — RELEASED: fixes for the review's findings
+
+Release 2: PR #6 merged to `main` (`9749cc4`) → production `voyager-ventures-r3q1ilqwh`. Rollback: `voyager-ventures-4n6i2gkg6`. Live suite: 292 / 292 passed (28.0 min).
+
 - **Spectral Views dial:** `.mode-spectral .center-stage` gets extra bottom padding (104 px; 80 px on phones), so at the bottom of the stage every scene's camera bar sits clear of the floating dial. Mid-scroll the dial can still pass over content (it floats), as before.
 - **Engineering capacity scene:** columns shaded by height (`capacityShade`: slate → pale blue) instead of one dark blue.
 - **Engineering orbit scene:** starting camera fitted to the altitude in the address (`orbitCamera`): Earth fills the view for a low orbit; a geostationary ring still fits.
@@ -35,6 +39,7 @@ By-eye review: all 206 covered Stage 9 entries were captured at 1440 and 390 px 
 - Checked and left as is: the atomic lab entry (`#/atomic/lab?el=6…`) shows an empty build area until the user adds atoms (by design); the engineering systems-flow scene is a wide panel, not a framing fault.
 
 
+## Phase 32 done (Stages 1–5)
 
 Stages 1–2 = `5e8aa32`, Stage 3 = `16eafb8`, Stage 4 = `3396915` (last two rows below). All pushed to origin `phase32/interactive-3d`.
 
@@ -181,23 +186,35 @@ Honesty notes and open decisions:
 - Layout: `32-S7 layout` test opens every new entry at 390 × 844 and 1440 × 900: no sideways overflow (VERIFIED in emulation; captures `screenshots/phase-32/s7-*`, sample looked at). Not checked on a real device. Snapshot dialog not exercised.
 - The older `reaction-time`, `muller-lyer` and `time-reproduction` self-experiments now pass `personal` to `SimShell`, which marks their readouts and drawing `data-private` (unit test in `phase32.test.ts`).
 
-## Next exact task (open list, owner to pick)
+## Next exact task (open list for the next development round, owner to pick)
 
-Nothing is in progress. Open items, roughly by value:
-1. **Partial rows (34):** the reasons are in each `src/modes/<mode>/p32coverage.ts`. Cosmic has 23 (text, tables or 2D-only data tabs: CMB spectrum and power, distance-ladder steps, GW catalogue and GW170817, dark-matter overview tabs, the free sandbox `?preset=` with no flat view). Meteorology has 6 (aerosols, human ozone, future kinds, sandbox guide and saved, validation). Biologic has 4 (endocrine, blood, other-animal zoom, anatomy coverage table). Spectral has 1 (plain `#/spectral/lab`). Many are honest "nothing to model", so do not fake scenes.
-2. **Flat fallbacks for older 3D viewers:** molecule panel, PDB protein viewer, GLB body, NASA spacecraft viewer, free gravity sandbox, plain spectral lab, molecule dynamics (`md=1`).
-3. **By-eye review:** done in Phase 33 (all 206 entries at both widths); its findings were fixed in round 2. Not done: real devices.
-4. **Smaller gaps:** the atomic flat lab view cannot drag or rotate bonds. (LJ start, meteorology tab switch and the structure nav highlight were fixed in Phase 33.)
-5. **Owner decisions (sourcing):** the `sense-path` 380–760 nm range (from ISO 21348 band data, not a concept page); `day-cycle` two-process sources and `hidden-evidence` SPARC/NFW sources (cited by reused sims, not concept pages: a strict reading sets `sources: []`). Kept as is for now.
-6. **Blocked:** multi-species 3D anatomy (no verified, licensed models); a real-device check (emulation only so far); the remaining visual specs listed above that wait on sources.
+Nothing is in progress. Suggested order (value first, then size):
+
+1. **Flat fallbacks for the older 3D viewers** (accessibility and no-WebGL devices; medium). Each needs a 2D view of the same state, opened by `gl=off` or a WebGL failure, like the Stage 9 `S9Svg` / `EngS9Flat` / meteorology `S9Flat`. Where they live:
+   - molecule panel and molecule dynamics (`md=1`): `src/modes/atomic/molecules/{MoleculeScene,MoleculeDynamics,MoleculeView}.tsx` (also used by `biologic/molecules/BiomoleculesView.tsx` and `atomic/laboratory/LabScene.tsx`);
+   - GLB body: `src/modes/biologic/body/BodyView.tsx`; NASA spacecraft: `src/modes/engineering/space/SpacecraftModel.tsx` (GLB assets: draw procedural outlines only; no new asset licences);
+   - free gravity sandbox `#/cosmic/sandbox?preset=`: `src/modes/cosmic/sandbox/SandboxView.tsx`;
+   - plain spectral lab demonstrations `#/spectral/lab`: see the partial row in `src/modes/spectral/p32coverage.ts`.
+   When one gains a fallback, update its `p32coverage.ts` row (status / note) and the gl=off check in `tests/e2e/phase32-stage9.spec.ts`.
+2. **Atomic flat lab: drag and rotate bonds** (small–medium). `src/modes/atomic/s9/S9Fallbacks.tsx` line ~83 shows "This tool needs the 3D view (dragging)". Add pointer and keyboard drag in the flat SVG (front view), writing the same lab state the 3D tool writes.
+3. **Partial rows (34)**, reasons in each `src/modes/<mode>/p32coverage.ts`: cosmic 23 (CMB spectrum and power, distance-ladder steps, GW catalogue and GW170817, dark-matter overview tabs, the free sandbox `?preset=` flat view), meteorology 6 (aerosols, human ozone, future kinds, sandbox guide and saved, validation), biologic 4 (endocrine, blood, other-animal zoom, anatomy coverage table), spectral 1 (plain `#/spectral/lab`, overlaps item 1). Many are honest "nothing to model": do not fake scenes. Only add one where the page already has a model or a dataset to vary.
+4. **Research increments** (from the Phase 31 research merge): 27 claims still wait for open copies of their sources (`research/phase31/HANDOFF_RESEARCH_MERGE.md`). Each goes R*.json → `verify31.py` → `gen31.py`; open copies via pmc.ncbi.nlm.nih.gov.
+5. **Owner decisions (sourcing):** the `sense-path` 380–760 nm range (from ISO 21348 band data, not a concept page); `day-cycle` two-process sources and `hidden-evidence` SPARC/NFW sources (cited by reused sims, not concept pages: a strict reading sets `sources: []`). Kept as is until the owner decides.
+6. **Blocked:** multi-species 3D anatomy (no verified, licensed models); a real-device check (emulation only so far: worth doing on one phone and one tablet before a bigger release); the visual specs above that wait on sources.
+
+Done and closed: the by-eye review of all 206 Stage 9 entries (Phase 33); the binding-landscape camera; the LJ start; the meteorology tab switch, nav highlight and framing; the spectral dial; the engineering capacity and orbit scenes.
+
+## Release history
 
 Release (2026-12-21, at the owner's request): PR #3 merged to `main` (`42e13dd`); `npx --yes vercel deploy --prod --yes` from the `Cosmatomic` main checkout → `voyager-ventures-iea8pl6ze` (https://voyager-ventures.vercel.app). Rollback: `voyager-ventures-l5xdfeia4`. Live browser suite (`playwright.live.config.ts`) **280 / 280 passed** (21.2 min).
 
 Release 2 (2026-12-21, at the owner's request, Stage 9): PR #4 merged to `main` (`b6700fa`); production `voyager-ventures-e0sdep2am`. Rollback: `voyager-ventures-iea8pl6ze`. Live browser suite **286 / 286 passed** (28.2 min).
 
+Phase 33 release 1: PR #5 (`ccb7528`) → `voyager-ventures-4n6i2gkg6`, live 290/290. Release 2: PR #6 (`9749cc4`) → `voyager-ventures-r3q1ilqwh`, live 292 / 292 passed (28.0 min).
+
 ## Resume
 
-1. Read "Working state" and "Next exact task" above. Skim Stage 9 for how the per-mode `s9/` folders work.
+1. Read "Working state" and "Next exact task" above. Skim Stage 9 for how the per-mode `s9/` folders work, and "Phase 33 polish" for the framing helpers (`S9Spec.camera`, meteorology `sceneBounds` / `fitDistance`, engineering `orbitCamera`).
 2. `cd ~/Desktop/voyager\ ventures/Cosmatomic && git pull --ff-only`, then make a new branch (or a new worktree) off `main`.
 3. `npm run build && npx vitest run` to confirm green. For a browser smoke test: `npx playwright test --config tests/e2e/playwright.config.ts phase32-stage9.spec.ts phase32-stage7.spec.ts` (every hub entry and every covered mode entry, ~10 min).
-4. Pick an item from "Next exact task" with the owner. Keep the honesty rules above: no new factual claims outside the research pipeline, procedural geometry only, personal results in `data-private` React state, and nothing stored or sent.
+4. Pick an item from "Next exact task" with the owner (item 1 is the suggested next round). Keep the honesty rules above: no new factual claims outside the research pipeline, procedural geometry only, personal results in `data-private` React state, and nothing stored or sent.
