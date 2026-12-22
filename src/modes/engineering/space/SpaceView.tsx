@@ -21,7 +21,7 @@ import { CONSTANTS } from '@/core/constants/constants';
 import { circularSpeed, decay, deltaV, dishGain, escapeSpeed, friis, G0, hohmann, lightTime, period, sunlightAt, toDb } from '@/core/engineering/spaceflight';
 import data from '@datasets/engineering/space.json';
 import { EngS9 } from '../s9/EngS9';
-import { attitudeScene, chainScene, fleetScene, linkScene, orbitScene, powerScene, rocketScene } from '../s9/scenes';
+import { attitudeScene, chainScene, fleetScene, linkScene, orbitCamera, orbitScene, powerScene, rocketScene } from '../s9/scenes';
 
 const SpacecraftModel = lazy(() => import('./SpacecraftModel'));
 
@@ -159,7 +159,7 @@ function Orbits() {
             <circle cx={-r2 * s} cy={0} r={5} fill={ON} /><text x={-r2 * s + 8} y={-8} fontSize={11} fill="var(--text)">{to}</text></>; })()}
         </svg>
         <p className="note">Basics of Space Flight: “{O.hohmann.quote}” “{O.hohmann.window}” <SourceLinks ids={[O.hohmann.source]} /> The burns are derived from Moulton's vis-viva equation (speed on the transfer ellipse minus circular speed at each end) — our calculation, not a quoted formula.</p>
-        <EngS9 id="space-orbits" camera={[0, 8, 13]} title="Earth and the orbit, to scale" scene={orbitScene(h, MU_E, RE)} control={{ kind: 'range', key: 'h', label: 'altitude (km)', min: 150, max: 36000, step: 50, value: h }} />
+        <EngS9 id="space-orbits" camera={orbitCamera(h, RE)} title="Earth and the orbit, to scale" scene={orbitScene(h, MU_E, RE)} control={{ kind: 'range', key: 'h', label: 'altitude (km)', min: 150, max: 36000, step: 50, value: h }} />
       </div>
       <Related><button className="chip" onClick={() => navigate('/cosmic')}>The solar system →</button><button className="chip" onClick={() => navigate('/cosmic/sandbox')}>Gravity sandbox →</button></Related>
     </>

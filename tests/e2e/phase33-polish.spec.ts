@@ -38,3 +38,17 @@ test('atomic: the binding landscape scene draws from its raised camera', async (
   await page.goto('/#/atomic/nuclei?do=3d');
   await expect(page.getByTestId('atomic-s9-nuclei-binding-scene')).toBeVisible();
 });
+
+for (const w of [390, 1440]) {
+  test(`spectral: at the bottom of the stage the scene's camera bar is clear of the Views dial (${w} px)`, async ({ page }) => {
+    await page.setViewportSize({ width: w, height: w < 600 ? 844 : 900 });
+    await page.goto('/#/spectral/acoustics?do=3d');
+    const reset = page.locator('.center-stage .scene3d-bar button', { hasText: 'Reset view' }).last();
+    await expect(reset).toBeVisible();
+    await page.locator('.center-stage').evaluate((e) => { e.scrollTop = e.scrollHeight; });
+    await page.waitForTimeout(300);
+    const hub = (await page.locator('.wheel-hub').boundingBox())!, r = (await reset.boundingBox())!;
+    const apart = r.y + r.height <= hub.y || r.x + r.width <= hub.x || r.x >= hub.x + hub.width || r.y >= hub.y + hub.height;
+    expect(apart).toBe(true);
+  });
+}

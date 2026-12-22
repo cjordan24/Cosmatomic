@@ -50,3 +50,34 @@ describe('meteorology scene framing', () => {
     expect(sceneBounds([]).radius).toBe(1);
   });
 });
+
+describe('Phase 33 round 2', () => {
+  it('capacity columns brighten with height; orbit camera fits the drawn orbit', async () => {
+    const S = await import('@/modes/engineering/s9/scenes');
+    expect(S.capacityShade(0)).toBe('#4a638c');
+    expect(S.capacityShade(1)).toBe('#a8d0ff');
+    expect(S.capacityShade(2)).toBe('#a8d0ff');
+    const RE = 6.371e6, len = (v: number[]) => Math.hypot(...v);
+    expect(len(S.orbitCamera(400, RE))).toBeCloseTo(5, 9); // low orbit: Earth fills the view
+    const geo = S.orbitCamera(35786, RE), R = ((RE + 35786e3) / RE) * 1.2;
+    expect(len(geo)).toBeCloseTo(Math.min(29, R * 2.2), 9);
+    expect(geo[1] / geo[2]).toBeCloseTo(8 / 13, 12);
+  });
+  it('fitDistance: every corner of the box lands inside the view', async () => {
+    const { fitDistance } = await import('@/modes/meteorology/s9/model');
+    const min: [number, number, number] = [-6, 0, -1], max: [number, number, number] = [6, 2, 1], dir: [number, number, number] = [0, 4, 13];
+    const v = (45 * Math.PI) / 180, aspect = 390 / 500;
+    const d = fitDistance(min, max, dir, v, aspect, 1);
+    const n = Math.hypot(...dir), f = dir.map((x) => x / n), cam = f.map((x) => x * d);
+    const right = [f[2], 0, -f[0]].map((x) => x / Math.hypot(f[2], f[0])), up = [f[1] * right[2] - f[2] * right[1], f[2] * right[0] - f[0] * right[2], f[0] * right[1] - f[1] * right[0]];
+    let worst = 0;
+    for (const X of [-6, 6]) for (const Y of [-1, 1]) for (const Z of [-1, 1]) {
+      const p = [X - cam[0], Y - cam[1], Z - cam[2]], depth = -(p[0] * f[0] + p[1] * f[1] + p[2] * f[2]);
+      const x = Math.abs(p[0] * right[0] + p[1] * right[1] + p[2] * right[2]) / (depth * Math.tan(v / 2) * aspect);
+      const y = Math.abs(p[0] * up[0] + p[1] * up[1] + p[2] * up[2]) / (depth * Math.tan(v / 2));
+      worst = Math.max(worst, x, y);
+    }
+    expect(worst).toBeLessThanOrEqual(1 + 1e-9);
+    expect(worst).toBeGreaterThan(0.999); // tight: one corner touches the edge
+  });
+});

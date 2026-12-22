@@ -151,6 +151,12 @@ export function handshakeScene(line: number, lines: string[]): S9Scene {
   };
 }
 
+/** Phase 33: the capacity columns brighten with height (dark slate low, pale blue high) so they read on the dark floor */
+export function capacityShade(t: number): string {
+  const u = Math.min(1, Math.max(0, t)), a = [0x4a, 0x63, 0x8c], b = [0xa8, 0xd0, 0xff];
+  return `#${a.map((v, i) => Math.round(v + (b[i] - v) * u).toString(16).padStart(2, '0')).join('')}`;
+}
+
 export function capacityScene(lW: number, db: number): S9Scene {
   const W = 10 ** lW, C = shannonCapacity(W, dbToRatio(db));
   const prims: Prim[] = [floor(9, 6)];
@@ -160,7 +166,7 @@ export function capacityScene(lW: number, db: number): S9Scene {
   ws.forEach((lw, i) => dbs.forEach((d, j) => {
     const c = shannonCapacity(10 ** lw, dbToRatio(d)), h = Math.max(0.03, ((Math.log10(c) - 2) / (top - 2)) * 3);
     const near = i === ni && j === nj;
-    prims.push({ k: 'box', p: [-3.5 + i, h / 2, -2.6 + j * 0.75], s: [0.8, h, 0.6], c: near ? ON : '#3f5a80', glow: near ? 0.6 : 0.05 });
+    prims.push({ k: 'box', p: [-3.5 + i, h / 2, -2.6 + j * 0.75], s: [0.8, h, 0.6], c: near ? ON : capacityShade(h / 3), glow: near ? 0.6 : 0.12 });
   }));
   prims.push({ k: 'text', p: [0, -0.4, 3.4], t: 'bandwidth 1 kHz → 10 GHz', h: 0.26 });
   prims.push({ k: 'text', p: [-5, 0, 0], t: 'S/N −10 → 60 dB', h: 0.26 });
@@ -574,6 +580,14 @@ export function rocketScene(isp: number, mr: number): S9Scene {
     description: `A stack of mass ratio ${sig(mr)}: the grey top is the dry mass (1/${sig(mr)} of the height), the cyan the propellant. The orange column is the ideal Δv = v_e ln(m₀/m_f) at Isp ${isp} s (1 unit per 4 km/s).`,
     readout: [['Δv', `${sig(dv / 1000)} km/s`], ['Exhaust speed', `${sig(ve / 1000)} km/s`], ['Propellant share', `${sig((1 - 1 / mr) * 100)} %`]],
   };
+}
+
+/** Phase 33: starting camera for the orbit scene, along the old [0, 8, 13] direction, backed off just enough to show
+ *  the orbit drawn for that altitude (Earth fills the view for a low orbit; a geostationary ring still fits). */
+export function orbitCamera(hKm: number, ReM: number): [number, number, number] {
+  const R = ((ReM + hKm * 1000) / 1e6) * (1.2 / (ReM / 1e6));
+  const d = Math.min(29, Math.max(5, R * 2.2)), n = Math.hypot(8, 13);
+  return [0, (8 / n) * d, (13 / n) * d];
 }
 
 export function orbitScene(hKm: number, muE: number, ReM: number): S9Scene {
