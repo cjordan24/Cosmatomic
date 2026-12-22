@@ -1,4 +1,4 @@
-# Voyager Ventures handoff — Phase 32 (interactive 3D) and Phase 33 (polish)
+# Voyager Ventures handoff — Phase 32 (interactive 3D), Phase 33 (polish), Phase 34 (flat views)
 
 Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-astro-man-desktop-cosma-virtual-flame-of-d7418664-c982-4e93-a646-3420b2d9e9b3.md`.
 
@@ -6,11 +6,24 @@ Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-as
 
 - **Live:** https://voyager-ventures.vercel.app = production `voyager-ventures-r3q1ilqwh`, built from `main` `9749cc4` (PR #6) (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-4n6i2gkg6` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite: 292 / 292 passed (28.0 min).
 - `main` (GitHub `cjordan24/Cosmatomic`) holds everything; nothing is in progress and no branch is open. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`. Start new work from a fresh branch off `main`.
-- Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **206/240** route/tab rows covered, 34 partial, 0 open (`src/modes/modeCoverage.ts`).
+- Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **208/240** route/tab rows covered on `phase34/flat-fallbacks` (206 live), 32 partial, 0 open (`src/modes/modeCoverage.ts`).
 - Owner approves each push, merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Release = PR → merge → `git pull --ff-only` in the `Cosmatomic` main checkout → note the current production deployment (`npx --yes vercel ls voyager-ventures --prod`) as rollback → `npx --yes vercel deploy --prod --yes` (Vercel CLI is not installed globally) → `npx playwright test --config tests/e2e/playwright.live.config.ts` (~28 min).
 - After any local browser run: `git checkout -- screenshots` (tracked Phase 1–31 captures get rewritten). New captures go to `screenshots/phase-32/` or `screenshots/phase-33/` (both untracked; leave them so).
 - Local checks: `npx tsc -b` · `npx vitest run` (2,259 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~26 min, 292 tests; `32-S7 link cosmic map → sandbox` is a known timing flake: re-run it alone).
 - By-eye review recipe (used in Phase 33): a throwaway spec that loops over `tests/e2e/phase32-stage9.data.json`, screenshots each `*-s9-*-scene` element at 390 and 1440 px, then a Playwright page that tiles the PNGs into contact sheets. Delete the throwaway spec afterwards (the full suite runs every file in `tests/e2e`).
+
+## Phase 34: flat views for every 3D viewer (2026-12-22, branch `phase34/flat-fallbacks`) — STATUS34
+
+**Why it mattered more than planned:** without WebGL, every page with a bare `Viewport` was completely blank, the landing page included (the error took the whole React tree down). Checked on 12 routes in a browser started with 3D disabled.
+
+- **Central guard:** `src/rendering/Viewport.tsx` checks for WebGL itself and takes a `flatView` prop. No WebGL, `gl=off` or a scene that throws → the flat view; no `flatView` → a one-line notice; `null` → nothing (decorative landing portals). `use3DAvailable` moved to `rendering/use3D.ts`, the boundary to `rendering/SceneBoundary.tsx` (`Scene3D` still re-exports the hook).
+- **Flat toolkit**, `src/rendering/flat/`: `project.ts` (pure: orthographic camera, fit, depth-buffered triangle rasteriser with picking, see-through meshes and wireframe), `FlatCanvas` (size, turn / zoom / reset buttons, drag, picking, `fill="page" | "stage"`), `FlatMesh` (draws any three.js object from its own triangles; glTF decoding needs no WebGL; image textures are not applied).
+- **Flat views:** molecular dynamics, biomolecule panel, PDB structures, human body (real mesh, click an organ), spacecraft (real mesh, light and wireframe work), free gravity sandbox (same integrator via `sandbox/live.ts`; trails, arrows, potential map, Lagrange points), wave-lab demonstrations, antenna patterns, radio room, plane wave, data explorer.
+- **Atomic lab, flat:** `laboratory/LabFlat.tsx` has every tool: drag an atom or fragment in the screen plane, bond clicks, rotate with the panel's slider, click to place, and the keyboard (Tab, Enter, arrow keys move by 0.1 Å). Click logic is shared with the 3D scene in `laboratory/tools.ts`.
+- **Bug found and fixed (it was live):** on `#/engineering/space` the 3D canvas covered the page, so Auto-rotate, Wireframe, Reset view and Sunlight could not be clicked. `.viewport` is `position: absolute; inset: 0`: always give it a positioned box.
+- Coverage: the free sandbox and the plain wave lab are now covered rows.
+- Tests: `tests/science/phase34-flat.test.ts` (includes a check that no page has a bare viewport), `tests/e2e/phase34-flat.spec.ts` (WebGL removed from the browser, 14 routes and the landing page).
+- Checks: unit 2,275 / 2,275; type-check, data validation and build clean; full local browser suite: LOCAL34.
 
 ## Phase 33 polish (2026-12-21) — RELEASED (two releases)
 
@@ -190,19 +203,23 @@ Honesty notes and open decisions:
 
 Nothing is in progress. Suggested order (value first, then size):
 
-1. **Flat fallbacks for the older 3D viewers** (accessibility and no-WebGL devices; medium). Each needs a 2D view of the same state, opened by `gl=off` or a WebGL failure, like the Stage 9 `S9Svg` / `EngS9Flat` / meteorology `S9Flat`. Where they live:
-   - molecule panel and molecule dynamics (`md=1`): `src/modes/atomic/molecules/{MoleculeScene,MoleculeDynamics,MoleculeView}.tsx` (also used by `biologic/molecules/BiomoleculesView.tsx` and `atomic/laboratory/LabScene.tsx`);
-   - GLB body: `src/modes/biologic/body/BodyView.tsx`; NASA spacecraft: `src/modes/engineering/space/SpacecraftModel.tsx` (GLB assets: draw procedural outlines only; no new asset licences);
-   - free gravity sandbox `#/cosmic/sandbox?preset=`: `src/modes/cosmic/sandbox/SandboxView.tsx`;
-   - plain spectral lab demonstrations `#/spectral/lab`: see the partial row in `src/modes/spectral/p32coverage.ts`.
-   When one gains a fallback, update its `p32coverage.ts` row (status / note) and the gl=off check in `tests/e2e/phase32-stage9.spec.ts`.
-2. **Atomic flat lab: drag and rotate bonds** (small–medium). `src/modes/atomic/s9/S9Fallbacks.tsx` line ~83 shows "This tool needs the 3D view (dragging)". Add pointer and keyboard drag in the flat SVG (front view), writing the same lab state the 3D tool writes.
-3. **Partial rows (34)**, reasons in each `src/modes/<mode>/p32coverage.ts`: cosmic 23 (CMB spectrum and power, distance-ladder steps, GW catalogue and GW170817, dark-matter overview tabs, the free sandbox `?preset=` flat view), meteorology 6 (aerosols, human ozone, future kinds, sandbox guide and saved, validation), biologic 4 (endocrine, blood, other-animal zoom, anatomy coverage table), spectral 1 (plain `#/spectral/lab`, overlaps item 1). Many are honest "nothing to model": do not fake scenes. Only add one where the page already has a model or a dataset to vary.
-4. **Research increments** (from the Phase 31 research merge): 27 claims still wait for open copies of their sources (`research/phase31/HANDOFF_RESEARCH_MERGE.md`). Each goes R*.json → `verify31.py` → `gen31.py`; open copies via pmc.ncbi.nlm.nih.gov.
-5. **Owner decisions (sourcing):** the `sense-path` 380–760 nm range (from ISO 21348 band data, not a concept page); `day-cycle` two-process sources and `hidden-evidence` SPARC/NFW sources (cited by reused sims, not concept pages: a strict reading sets `sources: []`). Kept as is until the owner decides.
-6. **Blocked:** multi-species 3D anatomy (no verified, licensed models); a real-device check (emulation only so far: worth doing on one phone and one tablet before a bigger release); the visual specs above that wait on sources.
+1. **Cosmic partial rows with something real to draw (9 of the 32).** On these tabs "Open in 3D" shows a neighbouring tab's scene, which is confusing as well as incomplete. Each has a model or dataset already on its page:
+   - `relativity?tab=orbits`: the orbit itself in the plane plus the effective-potential curve (L̃, start radius);
+   - `stars/hr?d=hr`: stars over temperature, luminosity and radius, on the surface L = 4πR²σT⁴;
+   - `gw`: catalogue events by the two masses and distance; pick one;
+   - `grtests?tab=gpb`: the orbit and gyroscope with the two measured drifts;
+   - `ladder?tab=cepheids`: the period–metallicity–luminosity plane;
+   - `universe?tab=lensing`: the lensing distance ratio over lens and source redshift;
+   - `cmb`: the Planck curve over a range of temperatures;
+   - `darkmatter?tab=clusters`: Coma's enclosed mass over radius and profile slope;
+   - `models?tab=galaxy`: one galaxy's points against the relation.
+   Pattern to follow: `src/modes/cosmic/s9/` (`models.ts`, `S9Routes.tsx`), each with its own Life experiment, a flat view and tests.
+2. **The other 23 partial rows** stay as they are unless their page gains a model: text, tables, saved work, or content another route already draws. Reasons are in each `p32coverage.ts`. For those still offering "Open in 3D" on a cosmic tab, say on the button which scene it opens.
+3. **Research increments** (from the Phase 31 research merge): 27 claims still wait for open copies of their sources (`research/phase31/HANDOFF_RESEARCH_MERGE.md`). Each goes R*.json → `verify31.py` → `gen31.py`; open copies via pmc.ncbi.nlm.nih.gov.
+4. **Owner decisions (sourcing):** the `sense-path` 380–760 nm range (from ISO 21348 band data, not a concept page); `day-cycle` two-process sources and `hidden-evidence` SPARC/NFW sources (cited by reused sims, not concept pages: a strict reading sets `sources: []`). Kept as is until the owner decides.
+5. **Blocked:** multi-species 3D anatomy (no verified, licensed models); a real-device check (emulation only so far: worth doing on one phone and one tablet before a bigger release); the visual specs above that wait on sources.
 
-Done and closed: the by-eye review of all 206 Stage 9 entries (Phase 33); the binding-landscape camera; the LJ start; the meteorology tab switch, nav highlight and framing; the spectral dial; the engineering capacity and orbit scenes.
+Done and closed: flat views for every 3D viewer and the flat atomic lab (Phase 34); the by-eye review of all 206 Stage 9 entries (Phase 33); the binding-landscape camera; the LJ start; the meteorology tab switch, nav highlight and framing; the spectral dial; the engineering capacity and orbit scenes.
 
 ## Release history
 

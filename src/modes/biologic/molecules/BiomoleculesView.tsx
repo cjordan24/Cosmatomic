@@ -14,6 +14,7 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import { EntityBio } from '@/ui/Encyclopedia';
 import { Viewport } from '@/rendering/Viewport';
 import { MoleculeSceneContents, cameraDistanceFor } from '@/modes/atomic/molecules/MoleculeScene';
+import { FlatStage, ProjectionSvg, molAtoms } from '@/modes/atomic/molecules/ProjectionSvg';
 import { prettyFormula } from '@/modes/atomic/molecules/molecules';
 import { cleanSequence, codonTable, degeneracy, differences, reverseComplement, toRna, translate, type NcbiCode } from '@/core/biology/geneticCode';
 import { AMINO_ACIDS, BASE_LETTER, GENETIC_CODES, GROUPS, STANDARD_CODE, VERT_MITO_CODE, aminoAcidByLetter, aminoAcidFor, glossary, molecule, type BioGroup } from './biomolecules';
@@ -38,7 +39,7 @@ function MoleculePanel({ id }: { id: string }) {
   return (
     <Panel id="bio-mol" className="right-panel" title={m.name}>
       <div style={{ position: 'relative', height: 210, flex: '0 0 210px', borderRadius: 10, overflow: 'hidden', background: 'rgba(0,0,0,0.25)' }} aria-label={`${m.name} in 3D`}>
-        <Viewport key={m.id} camera={{ position: [0, 0, cameraDistanceFor(m)], fov: 40 }}>
+        <Viewport key={m.id} camera={{ position: [0, 0, cameraDistanceFor(m)], fov: 40 }} flatView={<FlatStage><ProjectionSvg atoms={molAtoms(m.atoms)} bonds={m.bonds.map((b) => [b.a, b.b] as [number, number])} label={m.name} testid="bio-molecule-flat" /></FlatStage>}>
           <MoleculeSceneContents mol={m} display="ball-stick" selected={[]} onPick={() => {}} showLabels={false} />
         </Viewport>
       </div>

@@ -18,6 +18,7 @@ import { centroid, principalExtents, radiusOfGyration } from '@/core/biology/str
 import { coords, heteroGroups, loadStructure, residues, sequences, ssFractions, type PdbStructure, type Residue } from '@/core/biology/pdb';
 import pdbIndex from '@datasets/biology/pdb-index.json';
 import { S9Link, S9View } from '../s9/entry';
+import { StructureFlat } from './StructureFlat';
 
 interface IndexEntry { id: string; title: string; molecules: { name: string; chains: string[] }[]; organisms: string[]; synthetic: boolean; resolutionA: number | null; atomCount: number }
 const ENTRIES = (pdbIndex as unknown as { entries: IndexEntry[] }).entries;
@@ -88,6 +89,22 @@ function StructureScene({ s, rs, style, color }: { s: PdbStructure; rs: Residue[
   );
 }
 
+/** the 3D scene's trace and atoms as plain data, for the flat view */
+function ProteinFlat({ s, rs, style, color, label }: { s: PdbStructure; rs: Residue[]; style: string; color: string; label: string }) {
+  const { chains, atoms } = useMemo(() => {
+    const c = centroid(s.cols.xyz), at = (i: number): [number, number, number] => [(s.cols.xyz[3 * i] - c[0]) * SCALE, (s.cols.xyz[3 * i + 1] - c[1]) * SCALE, (s.cols.xyz[3 * i + 2] - c[2]) * SCALE];
+    const all = style === 'atoms';
+    return {
+      chains: all ? [] : [...new Set(rs.map((r) => r.chain))].map((ch, k) => {
+        const cr = rs.filter((r) => r.chain === ch);
+        return { points: cr.map((r) => at(r.trace)), colors: cr.map((r) => (color === 'chain' ? CHAIN_COLORS[k % CHAIN_COLORS.length] : SS_COLOR[r.ss])) };
+      }),
+      atoms: s.cols.name.map((_, i) => i).filter((i) => all || (s.cols.het[i] === 1 && s.cols.res[i] !== 'MSE')).map((i) => ({ p: at(i), color: EL_COLOR[s.cols.el[i]] ?? '#dddddd' })),
+    };
+  }, [s, rs, style, color]);
+  return <StructureFlat chains={chains} atoms={atoms} atomRadius={style === 'atoms' ? 0.075 : 0.09} label={label} />;
+}
+
 /** Phase 32 Stage 9: #/biologic/proteins?do=3d opens the highlighted backbone view */
 export default function ProteinsView() {
   const { query } = useRoute();
@@ -138,7 +155,7 @@ function ProteinsPage() {
       <div className="center-stage" style={{ padding: 0 }}>
         <div style={{ position: 'absolute', inset: 0 }} aria-label={`3D structure of ${id}`} data-loaded={s ? id : ''}>
           {s ? (
-            <Viewport key={id} camera={{ position: [0, 0, Math.max(4, (geo?.ext[0] ?? 40) * SCALE * 1.6)], fov: 45 }}>
+            <Viewport key={id} camera={{ position: [0, 0, Math.max(4, (geo?.ext[0] ?? 40) * SCALE * 1.6)], fov: 45 }} flatView={<ProteinFlat s={s} rs={rs} style={style} color={color} label={`${SHORT[id]}, PDB ${id}`} />}>
               <Suspense fallback={null}><StructureScene s={s} rs={rs} style={style} color={color} /></Suspense>
             </Viewport>
           ) : <Loading label="Loading structure" />}

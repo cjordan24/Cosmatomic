@@ -204,7 +204,7 @@ export default function Landing() {
         <p>A SCIENTIFIC SANDBOX FROM ATOMS TO GALAXIES, LIVING CELLS AND THE MACHINES WE BUILD</p>
       </div>
       <button className={`portal atomic ${leaving === 'atomic' ? 'zoom' : leaving ? 'fade' : ''}`} onClick={() => enter('atomic')} aria-label="Enter Atomic mode">
-        <Viewport className="portal-canvas" camera={{ position: [0, 0, 5.2], fov: 45 }}><AtomPortalScene /></Viewport>
+        <Viewport flatView={null} className="portal-canvas" camera={{ position: [0, 0, 5.2], fov: 45 }}><AtomPortalScene /></Viewport>
         <div className="portal-text">
           <h2>ATOMIC</h2>
           <p>Explore the building blocks of existence.</p>
@@ -212,7 +212,7 @@ export default function Landing() {
         </div>
       </button>
       <button className={`portal cosmic ${leaving === 'cosmic' ? 'zoom' : leaving ? 'fade' : ''}`} onClick={() => enter('cosmic')} aria-label="Enter Cosmic mode">
-        <Viewport className="portal-canvas" camera={{ position: [0, 3.2, 8.5], fov: 45 }}><CosmicPortalScene /></Viewport>
+        <Viewport flatView={null} className="portal-canvas" camera={{ position: [0, 3.2, 8.5], fov: 45 }}><CosmicPortalScene /></Viewport>
         <div className="portal-text">
           <h2>COSMIC</h2>
           <p>Explore the structure of the universe.</p>
@@ -220,7 +220,7 @@ export default function Landing() {
         </div>
       </button>
       <button className={`portal spectral ${leaving === 'spectral' ? 'zoom' : leaving ? 'fade' : ''}`} onClick={() => enter('spectral')} aria-label="Enter Spectral mode">
-        <Viewport className="portal-canvas" camera={{ position: [0, 0, 6.2], fov: 45 }}><SpectralPortalScene /></Viewport>
+        <Viewport flatView={null} className="portal-canvas" camera={{ position: [0, 0, 6.2], fov: 45 }}><SpectralPortalScene /></Viewport>
         <div className="portal-text">
           <h2>SPECTRAL</h2>
           <p>Waves, frequencies, radiation and energy.</p>
@@ -228,7 +228,7 @@ export default function Landing() {
         </div>
       </button>
       <button className={`portal biologic ${leaving === 'biologic' ? 'zoom' : leaving ? 'fade' : ''}`} onClick={() => enter('biologic')} aria-label="Enter Biologic mode">
-        <Viewport className="portal-canvas" camera={{ position: [0, 0, 6.2], fov: 45 }}><BiologicPortalScene /></Viewport>
+        <Viewport flatView={null} className="portal-canvas" camera={{ position: [0, 0, 6.2], fov: 45 }}><BiologicPortalScene /></Viewport>
         <div className="portal-text">
           <h2>BIOLOGIC</h2>
           <p>Molecules, cells and the machinery of life.</p>

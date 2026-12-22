@@ -549,6 +549,10 @@
  },
  {
   "mode": "cosmic",
+  "entry": "#/cosmic/sandbox?preset=inner"
+ },
+ {
+  "mode": "cosmic",
   "entry": "#/cosmic/stars?sel=1"
  },
  {
@@ -646,6 +650,10 @@
  {
   "mode": "spectral",
   "entry": "#/spectral/lab?do=probe"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/lab"
  },
  {
   "mode": "spectral",

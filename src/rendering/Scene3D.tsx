@@ -11,25 +11,15 @@
  *
  * The scene's contents are ordinary React Three Fiber children. Keep the model in pure TypeScript and pass results in.
  */
-import { Component, useCallback, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import { useCallback, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import { OrbitControls } from '@react-three/drei';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
-import { useRoute } from '@/shared/router';
 import { Viewport } from './Viewport';
-import { hasWebGL, webglDisabledByQuery } from './webgl';
+import { SceneBoundary } from './SceneBoundary';
+import { use3DAvailable } from './use3D';
 import './scene3d.css';
 
-class SceneBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { failed: boolean }> {
-  state = { failed: false };
-  static getDerivedStateFromError() { return { failed: true }; }
-  render() { return this.state.failed ? this.props.fallback : this.props.children; }
-}
-
-/** true when this page should draw in 3D */
-export function use3DAvailable(): boolean {
-  const { query } = useRoute();
-  return !webglDisabledByQuery(query) && hasWebGL();
-}
+export { use3DAvailable };
 
 const ORBIT_STEP = Math.PI / 12; // 15° per press
 const ZOOM_STEP = 1.2;

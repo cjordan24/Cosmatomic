@@ -11,7 +11,8 @@ import { cpkColor } from '@/rendering/colors';
 import { TextSprite } from '@/rendering/labels';
 import { ELEMENTS } from '../atoms/elements';
 import { Bond, vdwAngstrom } from '../molecules/MoleculeScene';
-import { addAtom, addBondedAtom, centroidOf, cycleCharge, deleteAtom, deleteBond, duplicateFragment, fragmentOf, moveAtom, replaceElement, toggleBond, translateAtoms, bondInRing, type Structure } from './builder';
+import { addAtom, centroidOf, type Structure } from './builder';
+import { applyToAtom, applyToBond, carried, isBondTool, isMoveTool, shifted } from './tools';
 import { useLab } from './store';
 import type { Vec3 } from '@/core/mathematics/vec3';
 
@@ -37,40 +38,28 @@ export function LabScene() {
   const controls = useThree((st) => st.controls) as unknown as { enabled: boolean } | null;
   const drag = useRef<{ idx: number[]; from: Structure; start: Vec3 } | null>(null);
   const [anchor, setAnchor] = useState(() => new THREE.Vector3(...centroidOf(s)));
-  const bondTool = tool === 'bond' || tool === 'delete' || tool === 'rotate';
+  const bondTool = isBondTool(tool);
 
   const onAtom = (i: number, e: ThreeEvent<MouseEvent>) => {
     e.stopPropagation();
     if (e.delta > 4) return; // it was an orbit drag
-    const st = lab();
-    switch (tool) {
-      case 'grow': st.apply(addBondedAtom(st.s, i, Z), `add ${ELEMENTS[Z - 1].symbol}`); break;
-      case 'bond':
-        if (st.pendingAtom === null) st.set({ pendingAtom: i, notice: 'Now click the second atom (click a bonded pair again to cycle 1 → 2 → 3).' });
-        else { if (st.pendingAtom !== i) st.apply(toggleBond(st.s, st.pendingAtom, i), 'bond'); st.set({ pendingAtom: null }); }
-        break;
-      case 'charge': st.apply(cycleCharge(st.s, i), 'charge'); break;
-      case 'replace': st.apply(replaceElement(st.s, i, Z), `replace with ${ELEMENTS[Z - 1].symbol}`); break;
-      case 'delete': st.apply(deleteAtom(st.s, i), 'delete'); break;
-      case 'duplicate': st.apply(duplicateFragment(st.s, i, [3.5, 0, 0]), 'duplicate'); break;
-      default: break;
-    }
+    applyToAtom(i);
   };
 
   const onAtomDown = (i: number, e: ThreeEvent<PointerEvent>) => {
-    if (tool !== 'move' && tool !== 'move-fragment') return;
+    if (!isMoveTool(tool)) return;
     e.stopPropagation();
     const st = lab();
     const a = st.s.atoms[i];
     setAnchor(new THREE.Vector3(a.x, a.y, a.z));
-    drag.current = { idx: tool === 'move' ? [i] : fragmentOf(st.s, i), from: st.s, start: [a.x, a.y, a.z] };
+    drag.current = { idx: carried(st.s, i, tool), from: st.s, start: [a.x, a.y, a.z] };
     if (controls) controls.enabled = false;
   };
   const onMove = (p: Vec3) => {
     const d = drag.current;
     if (!d) return;
     const delta: Vec3 = [p[0] - d.start[0], p[1] - d.start[1], p[2] - d.start[2]];
-    lab().preview(d.idx.length === 1 ? moveAtom(d.from, d.idx[0], [d.start[0] + delta[0], d.start[1] + delta[1], d.start[2] + delta[2]]) : translateAtoms(d.from, d.idx, delta));
+    lab().preview(shifted(d.from, d.idx, delta));
   };
   const onUp = () => {
     const d = drag.current;
@@ -87,13 +76,7 @@ export function LabScene() {
   const onBond = (k: number, e: ThreeEvent<MouseEvent>) => {
     e.stopPropagation();
     if (e.delta > 4) return;
-    const st = lab();
-    if (tool === 'delete') st.apply(deleteBond(st.s, k), 'delete bond');
-    else if (tool === 'bond') { const b = st.s.bonds[k]; st.apply(toggleBond(st.s, b.a, b.b), 'bond order'); }
-    else if (tool === 'rotate') {
-      if (bondInRing(st.s, k)) st.set({ notice: 'Ring bonds cannot be rotated.', selectedBond: null });
-      else st.set({ selectedBond: k, notice: null });
-    }
+    applyToBond(k);
   };
 
   return (

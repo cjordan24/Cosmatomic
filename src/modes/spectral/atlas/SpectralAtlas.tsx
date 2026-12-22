@@ -14,6 +14,8 @@ import { useFrame } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
 import { Viewport } from '@/rendering/Viewport';
+import { FlatCanvas, type FlatDraw } from '@/rendering/flat/FlatCanvas';
+import { cameraFrom, projector } from '@/rendering/flat/project';
 import { navigate, setQuery, useRoute } from '@/shared/router';
 import { KV, Panel, ProvenanceBadge } from '@/ui/components';
 import { LinePlot } from '@/ui/plots';
@@ -354,6 +356,30 @@ function PlaneWaveScene({ ph, p, reduced }: { ph: ReturnType<typeof photon>; p: 
   );
 }
 
+const WAVE_START = cameraFrom([3.2, 2.6, 6.2]);
+/** The plane wave without WebGL: the same field samples and axes, on a 2D canvas. */
+function PlaneWaveFlat({ ph, p, reduced, label }: { ph: ReturnType<typeof photon>; p: Polarisation; reduced: boolean; label: string }) {
+  const phase = useRef(0), last = useRef(0);
+  const draw: FlatDraw = (g, w, h, cam) => {
+    const now = performance.now(), dt = Math.min((now - last.current) / 1000, 0.1); last.current = now;
+    if (!reduced) phase.current += dt * Math.PI;
+    const t = phase.current / ph.omega, L = 8, A = 1.2, P = projector(cam), s = Math.min(w / 10.4, h / 5) * cam.zoom;
+    const at = (x: number, y: number, z: number): [number, number] => { const [a, b] = P(x, y, z); return [w / 2 + a * s, h / 2 - b * s]; };
+    const line = (a: [number, number], b: [number, number], c: string, k = 1.2) => { g.strokeStyle = c; g.lineWidth = k; g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.stroke(); };
+    const tips: [number, number][] = [];
+    for (let i = 0; i < NS; i++) {
+      const u = i / (NS - 1), X = -L / 2 + u * L, E = planeE(p, 1, ph.f, u * 2 * ph.lambda, t), B = planeB(E), tip = at(X, A * E[0], A * E[1]);
+      line(at(X, 0, 0), at(X, A * B[0] * C, A * B[1] * C), '#5fb8ff'); line(at(X, 0, 0), tip, '#ff6b6b'); tips.push(tip);
+    }
+    g.strokeStyle = '#ffb3b3'; g.lineWidth = 1; g.beginPath(); tips.forEach((q, i) => (i ? g.lineTo(...q) : g.moveTo(...q))); g.stroke();
+    const end = at(L / 2 + 0.8, 0, 0), back = at(L / 2 + 0.4, 0, 0), a = Math.atan2(end[1] - back[1], end[0] - back[0]);
+    line(at(-L / 2, 0, 0), end, '#f5c76b', 2);
+    g.fillStyle = '#f5c76b'; g.beginPath(); g.moveTo(...end); for (const k of [-0.45, 0.45]) g.lineTo(end[0] - 11 * Math.cos(a + k), end[1] - 11 * Math.sin(a + k)); g.fill();
+    line(at(-L / 2 - 0.6, 0, 0), at(-L / 2 - 0.6, 1.5, 0), '#ff6b6b', 2); line(at(-L / 2 - 0.6, 0, 0), at(-L / 2 - 0.6, 0, 1.5), '#5fb8ff', 2);
+  };
+  return <FlatCanvas label={label} draw={draw} animate start={WAVE_START} testid="spectral-plane-wave-flat" />;
+}
+
 function WaveTab({ ph, pol, E0, setE0 }: { ph: ReturnType<typeof photon>; pol: PolId; E0: number; setE0: (v: number) => void }) {
   const p = POLARISATIONS[pol];
   const cls = classify(p);
@@ -365,7 +391,7 @@ function WaveTab({ ph, pol, E0, setE0 }: { ph: ReturnType<typeof photon>; pol: P
         {(Object.keys(POLARISATIONS) as PolId[]).map((k) => <button key={k} role="radio" aria-checked={pol === k} className={`chip ${pol === k ? 'active' : ''}`} onClick={() => setQuery({ pol: k === 'linear-x' ? null : k })}>{POL_LABEL[k]}</button>)}
       </div>
       <div style={{ position: 'relative', height: 300, borderRadius: 12, overflow: 'hidden', border: '1px solid var(--line)' }}>
-        <Viewport camera={{ position: [3.2, 2.6, 6.2], fov: 50 }}><ambientLight /><PlaneWaveScene ph={ph} p={p} reduced={reduced} /></Viewport>
+        <Viewport camera={{ position: [3.2, 2.6, 6.2], fov: 50 }} flatView={<PlaneWaveFlat ph={ph} p={p} reduced={reduced} label={`Plane electromagnetic wave, ${cls.kind} polarisation`} />}><ambientLight /><PlaneWaveScene ph={ph} p={p} reduced={reduced} /></Viewport>
         <div className="note" style={{ position: 'absolute', left: 10, bottom: 8, fontSize: 11 }}><span style={{ color: '#ff6b6b' }}>■ E</span> · <span style={{ color: '#5fb8ff' }}>■ c·B</span> · <span style={{ color: '#f5c76b' }}>→ k (propagation)</span></div>
       </div>
       <dl className="kv" aria-label="Plane wave quantities" style={{ marginTop: 8 }}>

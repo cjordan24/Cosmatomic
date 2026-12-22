@@ -12,7 +12,7 @@ export const COVERAGE_ATOMIC: ModeCoverageRow[] = [
     note: 'Existing R3F atom scene, now with a flat fallback (Bohr or nucleus diagram of the same atom). Stage 8 hand-off to the lab kept.' }),
   row({ route: 'molecules', title: 'Molecules', entry: '#/atomic/molecules/pubchem-962', scene: '3d', life: 'atomic-molecules', status: 'covered',
     action: 'Click two atoms for a distance or three for an angle: the selection and the measurement readout change (also in the flat view).',
-    note: 'Existing R3F scene with a flat fallback; the compare sub-view also has one. The dynamics sub-view (md=1) still has no flat fallback.' }),
+    note: 'Existing R3F scene with a flat fallback; the compare sub-view also has one. So has the dynamics sub-view (md=1), stepping the same run (Phase 34).' }),
   row({ route: 'lab', title: '3D laboratory', entry: '#/atomic/lab?el=6&back=/atomic/element/6', scene: '3d', life: 'atomic-lab', status: 'covered',
     action: 'Place or grow atoms with the active tool: the structure and the atoms / bonds / mass readout change; undo and validation as before.',
     note: 'Existing builder; the flat fallback supports the click tools (grow, bond, charge, replace, delete, duplicate) but not dragging or bond rotation.' }),

@@ -12,9 +12,41 @@ import { KV, Panel, ProvenanceBadge } from '@/ui/components';
 import { optimise } from '../laboratory/forcefield';
 import { initMD, kineticEnergy, mdStep, temperature, totalEnergy, type MDState, type Thermostat } from '../laboratory/md';
 import { vdwAngstrom } from './MoleculeScene';
+import { FlatStage, ProjectionSvg, molAtoms } from './ProjectionSvg';
 import { centroid, type MoleculeRecord } from './molecules';
 
-function MDScene({ mol, md, running, dt, fsPerSec, thermostat, onTick }: { mol: MoleculeRecord; md: React.MutableRefObject<MDState>; running: boolean; dt: number; fsPerSec: number; thermostat: Thermostat; onTick: () => void }) {
+/** Advances the run by `fs` femtoseconds in whole steps; returns the part of a step still owed. */
+function runMD(st: MDState, carry: number, fs: number, dt: number, thermostat: Thermostat): number {
+  const owed = carry + fs, n = Math.floor(owed / dt);
+  for (let k = 0; k < Math.min(n, 3000); k++) mdStep(st, dt, thermostat);
+  return owed - n * dt;
+}
+
+interface MDProps { mol: MoleculeRecord; md: React.MutableRefObject<MDState>; running: boolean; dt: number; fsPerSec: number; thermostat: Thermostat; onTick: () => void }
+
+/** The same run without WebGL: stepped on a timer and drawn from the front in a frame that stays put. */
+function MDFlat({ mol, md, running, dt, fsPerSec, thermostat, onTick }: MDProps) {
+  const now = useRef({ dt, fsPerSec, thermostat, onTick }); now.current = { dt, fsPerSec, thermostat, onTick };
+  const carry = useRef(0);
+  useEffect(() => {
+    if (!running) return;
+    let last = performance.now();
+    const id = setInterval(() => {
+      const t = performance.now(), q = now.current;
+      carry.current = runMD(md.current, carry.current, q.fsPerSec * Math.min((t - last) / 1000, 0.1), q.dt, q.thermostat);
+      last = t; q.onTick();
+    }, 66);
+    return () => clearInterval(id);
+  }, [running, md]);
+  const frame = useMemo(() => {
+    const xs = mol.atoms.map((a) => a.x), ys = mol.atoms.map((a) => a.y), mid = (v: number[]) => (Math.min(...v) + Math.max(...v)) / 2, wide = (v: number[]) => Math.max(...v) - Math.min(...v);
+    return { x: mid(xs), y: mid(ys), span: Math.max(wide(xs), wide(ys)) + 2.5 };
+  }, [mol]);
+  const x = md.current.x;
+  return <FlatStage><ProjectionSvg atoms={molAtoms(mol.atoms.map((a, i) => ({ Z: a.Z, x: x[3 * i], y: x[3 * i + 1], z: x[3 * i + 2] })))} bonds={mol.bonds.map((b) => [b.a, b.b] as [number, number])} frame={frame} label={`${mol.name}, molecular dynamics`} testid="atomic-md-flat" /></FlatStage>;
+}
+
+function MDScene({ mol, md, running, dt, fsPerSec, thermostat, onTick }: MDProps) {
   const atoms = useRef<(THREE.Mesh | null)[]>([]);
   const bonds = useRef<(THREE.Mesh | null)[]>([]);
   const carry = useRef(0), last = useRef(0);
@@ -24,11 +56,7 @@ function MDScene({ mol, md, running, dt, fsPerSec, thermostat, onTick }: { mol: 
   useFrame((_, delta) => {
     const st = md.current;
     if (running) {
-      carry.current += fsPerSec * Math.min(delta, 0.1);
-      let n = Math.floor(carry.current / dt);
-      carry.current -= n * dt;
-      n = Math.min(n, 3000);
-      for (let k = 0; k < n; k++) mdStep(st, dt, thermostat);
+      carry.current = runMD(st, carry.current, fsPerSec * Math.min(delta, 0.1), dt, thermostat);
     }
     const x = st.x;
     atoms.current.forEach((m, i) => m?.position.set(x[3 * i] - c[0], x[3 * i + 1] - c[1], x[3 * i + 2] - c[2]));
@@ -103,7 +131,7 @@ export default function MoleculeDynamics({ mol }: { mol: MoleculeRecord }) {
 
   return (
     <>
-      <Viewport key={`md-${mol.id}`} camera={{ position: [0, 0, 9], fov: 40 }}>
+      <Viewport key={`md-${mol.id}`} camera={{ position: [0, 0, 9], fov: 40 }} flatView={<MDFlat mol={mol} md={md} running={running} dt={dt} fsPerSec={fsPerSec} thermostat={thermostat} onTick={onTick} />}>
         <MDScene mol={mol} md={md} running={running} dt={dt} fsPerSec={fsPerSec} thermostat={thermostat} onTick={onTick} />
       </Viewport>
       <Panel id="md-panel" className="right-panel" title="Molecular dynamics">

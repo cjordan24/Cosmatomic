@@ -17,15 +17,12 @@ import { formatJdUtc } from '@/core/simulation/clock';
 import { heliocentric } from '../solar-system/ephemeris';
 import { PRESETS } from './presets';
 import { VectorField, PotentialMap } from './instruments';
+import { AU, TRAIL, advanceLive, bodySize, type Live, type SceneProps } from './live';
+import { SandboxFlat } from './SandboxFlat';
 import { stateToElements } from '@/core/mathematics/kepler';
 import { listExperiments, saveExperiment, SANDBOX_SOLVER_VERSION, type Experiment } from '@/shared/notebook';
 import { formatSig } from '@/core/units/units';
 import { cloneState, diagnostics, escapeVelocity, G_KM, lagrangePoints, step, suggestDt, toBarycentric, type Integrator, type SimState } from './nbody';
-
-const AU = 149_597_870.7;
-const TRAIL = 600;
-
-interface Live { sim: SimState; initial: SimState; E0: number; L0: number; trails: Map<string, Float32Array>; trailN: Map<string, number>; drift: number[]; series: TimeSeries; modified: boolean; extentAu: number; trailEvery: number; sinceTrail: number }
 
 function makeLive(sim: SimState): Live {
   const d = diagnostics(sim.bodies);
@@ -35,22 +32,7 @@ function makeLive(sim: SimState): Live {
   return { sim, initial: cloneState(sim), E0: d.E, L0: Math.hypot(...d.L), trails: new Map(), trailN: new Map(), drift: [0], series: seedSeries(sim.t), modified: false, extentAu, trailEvery, sinceTrail: 0 };
 }
 
-function pushTrails(L: Live) {
-  for (const b of L.sim.bodies) {
-    let tr = L.trails.get(b.id);
-    if (!tr) { tr = new Float32Array(TRAIL * 3); L.trails.set(b.id, tr); L.trailN.set(b.id, 0); }
-    const n = L.trailN.get(b.id)!;
-    const p = [b.x[0] / AU, b.x[2] / AU, -b.x[1] / AU];
-    if (n < TRAIL) { tr.set(p, n * 3); L.trailN.set(b.id, n + 1); } else { tr.copyWithin(0, 3); tr.set(p, (TRAIL - 1) * 3); }
-  }
-}
-
-const MAX_STEPS_PER_FRAME = 4000;
-
-function SimScene({ live, running, dt, speedDaysPerSec, integrator, showL, lPair, compare, jd0, onTick, achieved, showVectors, showField, fieldOpacity }: {
-  live: React.MutableRefObject<Live>; running: boolean; dt: number; speedDaysPerSec: number; integrator: Integrator; showL: boolean; lPair: [string, string] | null; compare: boolean; jd0: number; onTick: () => void; showVectors: boolean; showField: boolean; fieldOpacity: number;
-  achieved: React.MutableRefObject<{ rate: number; capped: boolean }>;
-}) {
+function SimScene({ live, running, dt, speedDaysPerSec, integrator, showL, lPair, compare, jd0, onTick, achieved, showVectors, showField, fieldOpacity }: SceneProps) {
   const groups = useRef(new Map<string, THREE.Group>());
   const lines = useRef(new Map<string, THREE.Line>());
   const ghosts = useRef(new Map<string, THREE.Mesh>());
@@ -63,21 +45,7 @@ function SimScene({ live, running, dt, speedDaysPerSec, integrator, showL, lPair
   useFrame((_, delta) => {
     const L = live.current;
     if (running) {
-      // honour wall-clock time: simulated seconds owed this frame, integrated in whole fixed steps
-      carry.current += speedDaysPerSec * 86400 * Math.min(delta, 0.25);
-      let n = Math.floor(carry.current / dt);
-      const capped = n > MAX_STEPS_PER_FRAME;
-      if (capped) { n = MAX_STEPS_PER_FRAME; carry.current = 0; } else carry.current -= n * dt;
-      for (let k = 0; k < n; k++) {
-        step(L.sim, dt, integrator);
-        L.sinceTrail += dt;
-        if (L.sinceTrail >= L.trailEvery) { L.sinceTrail = 0; pushTrails(L); }
-      }
-      achieved.current = { rate: delta > 0 ? (n * dt) / 86400 / delta : 0, capped };
-      const d = diagnostics(L.sim.bodies);
-      L.drift.push((d.E - L.E0) / Math.abs(L.E0));
-      if (L.drift.length > 400) L.drift.shift();
-      L.series.push(L.sim.t / 86400 / 365.25, (d.E - L.E0) / Math.abs(L.E0));
+      carry.current = advanceLive(L, carry.current, delta, { dt, speedDaysPerSec, integrator, achieved });
     }
     // place bodies (y-up scene: physics z → scene y)
     for (const b of L.sim.bodies) {
@@ -117,7 +85,7 @@ function SimScene({ live, running, dt, speedDaysPerSec, integrator, showL, lPair
   useEffect(() => { force((x) => x + 1); }, [ids]);
   const bodies = live.current.sim.bodies;
   const ext = live.current.extentAu;
-  const size = (m: number) => ext * (m > 1e29 ? 0.03 : m > 1e26 ? 0.018 : m > 1e23 ? 0.012 : 0.007);
+  const size = (m: number) => bodySize(m, ext);
   // one trail line per body, rebuilt only when the set of bodies changes; GPU buffers disposed on change
   const trailObjs = useMemo(() => {
     const m = new Map<string, THREE.Line>();
@@ -285,11 +253,13 @@ function SandboxClassic() {
     markModified(); setTick((t) => t + 1);
   };
 
+  const scene: SceneProps = { live, running, dt, speedDaysPerSec: speed, achieved, integrator, showL, lPair, compare, jd0, onTick: () => setTick((t) => t + 1), showVectors, showField, fieldOpacity };
+
   return (
     <>
-      <Viewport camera={{ position: [0, 9, 6], fov: 45, near: 0.001, far: 2000 }}>
+      <Viewport camera={{ position: [0, 9, 6], fov: 45, near: 0.001, far: 2000 }} flatView={<SandboxFlat {...scene} />}>
         <color attach="background" args={['#020309']} />
-        <SimScene live={live} running={running} dt={dt} speedDaysPerSec={speed} achieved={achieved} integrator={integrator} showL={showL} lPair={lPair} compare={compare} jd0={jd0} onTick={() => setTick((t) => t + 1)} showVectors={showVectors} showField={showField} fieldOpacity={fieldOpacity} />
+        <SimScene {...scene} />
       </Viewport>
 
       <nav className="view-switch" aria-label="Cosmic environment">
@@ -308,6 +278,7 @@ function SandboxClassic() {
           {PRESETS.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
         </select>
         <p className="note">{preset.description}{preset.provenance === 'derived' && ` Epoch ${formatJdUtc(jd0)}.`}</p>
+        <p className="note"><a href="#/sim/game-of-life?p=cosmic-sandbox">Game of Life experiment</a>: a disturbed still life</p>
 
         <div className="chip-row" style={{ margin: '8px 0' }}>
           <button className="chip active" onClick={() => setRunning((r) => !r)} aria-label={running ? 'Pause simulation' : 'Run simulation'}>{running ? '❚❚ Pause' : '▶ Run'}</button>

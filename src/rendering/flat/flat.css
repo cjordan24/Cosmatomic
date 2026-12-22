@@ -1,0 +1,15 @@
+/* Phase 34: flat (2D canvas) views shown when WebGL is missing or off */
+.flat-view { position: absolute; inset: 0; overflow: hidden; }
+.flat-view canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.flat-view canvas.turnable { cursor: grab; touch-action: pan-y; }
+.flat-bar { position: absolute; left: 8px; top: 6px; display: flex; gap: 4px; z-index: 6; }
+.flat-bar .chip { min-width: 30px; min-height: 28px; justify-content: center; padding: 2px 8px; }
+.flat-tag { position: absolute; right: 8px; top: 6px; margin: 0; font-size: 10.5px; pointer-events: none; }
+.flat-view.stage .flat-tag, .flat-view.page .flat-tag { display: none; }
+.flat-view.stage .flat-bar, .flat-view.page .flat-bar { left: 50%; top: auto; bottom: 46px; transform: translateX(-50%); }
+@media (max-width: 760px) {
+  .flat-view.page { bottom: 40%; top: 52px; }
+  .flat-view.stage .flat-bar, .flat-view.page .flat-bar { left: 8px; bottom: 6px; transform: none; }
+  .flat-view.page .flat-bar { bottom: 44px; }
+  .flat-view.stage .flat-bar .chip, .flat-view.page .flat-bar .chip { min-width: 28px; padding: 2px 6px; }
+}

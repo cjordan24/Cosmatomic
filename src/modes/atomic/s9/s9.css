@@ -11,4 +11,9 @@
 .atomic-s9-svg { width: 100%; max-width: 560px; display: block; }
 .atomic-s9-wrap { display: contents; }
 .atomic-s9-flat-stage { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
-.atomic-s9-flat-stage svg { pointer-events: auto; max-width: min(560px, 60vw); max-height: 70vh; }
+.atomic-s9-flat-stage svg { pointer-events: auto; max-width: min(560px, 60vw, 100%); max-height: min(70vh, 100%); }
+
+@media (max-width: 760px) {
+  .atomic-s9-flat-stage { bottom: 40%; top: 100px; }
+  .atomic-s9-flat-stage svg { max-width: min(92vw, 100%); }
+}
