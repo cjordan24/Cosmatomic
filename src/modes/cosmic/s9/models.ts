@@ -17,8 +17,8 @@ import { skyOffsetArcsec } from '@/core/physics/darkMatter';
 import { orbitPath } from '@/modes/cosmic/star-systems/exoplanets';
 import { ring, ringXY, clamp, type S9Model, type SLine, type SSphere, type V3 } from './spec';
 
-const sig = (x: number, d = 3) => (Number.isFinite(x) ? (Math.abs(x) >= 1e5 || (Math.abs(x) < 1e-3 && x !== 0) ? x.toExponential(d - 1) : Number(x.toPrecision(d)).toLocaleString('en-US')) : '—');
-const fmtLen = (m: number) => (m >= 1e3 ? `${sig(m / 1e3)} km` : m >= 1 ? `${sig(m)} m` : m >= 1e-3 ? `${sig(m * 1e3)} mm` : `${sig(m * 1e6)} µm`);
+export const sig = (x: number, d = 3) => (Number.isFinite(x) ? (Math.abs(x) >= 1e5 || (Math.abs(x) < 1e-3 && x !== 0) ? x.toExponential(d - 1) : x.toLocaleString('en-US', { maximumSignificantDigits: d })) : '—');
+export const fmtLen = (m: number) => (m >= 1e3 ? `${sig(m / 1e3)} km` : m >= 1 ? `${sig(m)} m` : m >= 1e-3 ? `${sig(m * 1e3)} mm` : `${sig(m * 1e6)} µm`);
 
 // ------------------------------------------------------------------ plasma: gyration and Debye shielding
 /** electron gyroradius r_L = v_te / (2π f_ce) (m) */

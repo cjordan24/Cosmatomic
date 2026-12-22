@@ -3,7 +3,7 @@
  * #/cosmic/ladder. Physics lives in src/core/physics/distanceLadder.ts.
  */
 import data from '@datasets/astronomical/distance-ladder.json';
-import { quadrature } from '@/core/physics/distanceLadder';
+import { muFromMpc, quadrature } from '@/core/physics/distanceLadder';
 import { PLANCK, planckParam } from './universe';
 
 export interface Measured { value: number; sigma: number }
@@ -52,3 +52,11 @@ export const PLANCK_H0: H0Measurement[] = [
   { id: 'planck-2018', label: 'Planck 2018 (ΛCDM, no BAO)', method: 'CMB temperature, polarization and lensing, inferred in base ΛCDM', value: PLANCK.baselineH0.value, parts: [{ label: 'total', sigma: PLANCK.baselineH0.sigma }], interval: '68 %', unit: 'km/s/Mpc', source: 'planck-2018-vi', note: PLANCK.baselineH0.likelihood },
 ];
 export const ALL_H0: H0Measurement[] = [...PLANCK_H0, ...LADDER.h0];
+
+/** Places a source at the distance of a known object: the apparent magnitude follows from μ (derived). */
+export const PLACES = [
+  { id: 'lmc', label: 'LMC', mu: () => anchor('lmc').adoptedMu!.value, note: 'μ adopted by SH0ES from the eclipsing binaries', source: 'riess-2022' },
+  { id: 'n4258', label: 'NGC 4258', mu: () => muFromMpc(anchor('ngc4258').distance!.value), note: 'μ from the maser distance', source: 'reid-2019' },
+  { id: 'm101', label: 'M101 (SN 2011fe)', mu: () => LADDER.sne.calibrators.find((c) => c.sn === '2011fe')!.muCeph, note: 'Cepheid μ from SH0ES Table 6', source: 'riess-2022' },
+  { id: 'n0105', label: 'NGC 105 (SN 2007A)', mu: () => LADDER.sne.calibrators.find((c) => c.sn === '2007A')!.muCeph, note: 'the farthest calibrator in Table 6', source: 'riess-2022' },
+];

@@ -1,15 +1,17 @@
-# Voyager Ventures handoff — Phase 32 (interactive 3D), Phase 33 (polish), Phase 34 (flat views)
+# Voyager Ventures handoff — Phase 32 (interactive 3D), Phase 33 (polish), Phase 34 (flat views), Phase 35 (nine cosmic scenes)
 
 Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-astro-man-desktop-cosma-virtual-flame-of-d7418664-c982-4e93-a646-3420b2d9e9b3.md`.
 
-## Working state (2026-12-22, after Phase 34) — START HERE
+## Working state (2026-12-22, after Phase 35 was built) — START HERE
+
+- **Phase 35 is built on branch `phase35/cosmic-scenes` and is NOT live.** Local checks all pass: unit 2,294 / 2,294, type-check and build clean, full local browser suite 296 / 296 (27.0 min). It waits for the owner's word to push, open a PR, merge and deploy (steps in the "Owner approves" line below). Details: "Phase 35 results".
 
 - **Live:** https://voyager-ventures.vercel.app = production `voyager-ventures-drp3t7d66`, built from `main` `17d868a` (PR #7) (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-r3q1ilqwh` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite: 295 / 295 passed (28.5 min).
-- `main` (GitHub `cjordan24/Cosmatomic`) holds everything; nothing is in progress. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`, `phase34/flat-fallbacks`. Start new work from a fresh branch off `main`.
-- Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **208/240** route/tab rows covered, 32 partial, 0 open (`src/modes/modeCoverage.ts`).
+- `main` (GitHub `cjordan24/Cosmatomic`) holds everything up to Phase 34; Phase 35 is on its branch. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`, `phase34/flat-fallbacks`. Start new work from a fresh branch off `main`.
+- Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **217/240** route/tab rows covered on the Phase 35 branch (208/240 on `main` and live), 23 partial, 0 open (`src/modes/modeCoverage.ts`).
 - Owner approves each push, merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Release = PR → merge → `git pull --ff-only` in the `Cosmatomic` main checkout → note the current production deployment (`npx --yes vercel ls voyager-ventures --prod`) as rollback → `npx --yes vercel deploy --prod --yes` (Vercel CLI is not installed globally) → `npx playwright test --config tests/e2e/playwright.live.config.ts` (~28 min).
 - After any local browser run: `git checkout -- screenshots` (tracked Phase 1–31 captures get rewritten). New captures go to `screenshots/phase-32/`, `phase-33/`, `phase-34/` and so on (untracked; leave them so).
-- Local checks: `npx tsc -b` · `npx vitest run` (2,277 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~27 min, 295 tests).
+- Local checks: `npx tsc -b` · `npx vitest run` (2,294 tests on the Phase 35 branch) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~27 min, 296 tests on the Phase 35 branch).
 - By-eye review: `node scripts/review/shots.mjs --out screenshots/phase-35 --stage9 cosmic '#/any/route'` screenshots routes at 1440 and 390 px and tiles them into `sheet-*.png`; `--no-webgl` uses a browser with 3D disabled (a text length of 0 means a blank page); `--base https://voyager-ventures.vercel.app` checks the live site. A local base needs `npx vite preview --port 4173 --strictPort` running on a fresh build.
 
 ## Phase 34: flat views for every 3D viewer (2026-12-22) — RELEASED
@@ -204,9 +206,9 @@ Honesty notes and open decisions:
 
 ## Next exact task (open list for the next development round, owner to pick)
 
-Nothing is in progress. Suggested order (value first, then size):
+Suggested order (value first, then size):
 
-1. **Nine cosmic scenes (suggested next round: Phase 35).** Proposed to the owner on 2026-12-22, who has not yet said yes or no: confirm, then branch `phase35/cosmic-scenes`. Full guide in the next section.
+1. **Release Phase 35** (built 2026-12-22 at the owner's request, branch `phase35/cosmic-scenes`): ask the owner, then push, PR, merge, deploy and run the live suite. See "Phase 35 results".
 2. **The other 23 partial rows** stay as they are unless their page gains a model: text, tables, saved work, or content another route already draws. Reasons are in each `p32coverage.ts`. On cosmic tabs without a scene, "Open in 3D" shows the route's main scene; the panel says so in small print (`NO_TAB` in `S9Routes.tsx`), but the button does not. Naming the scene on the button would be clearer.
 3. **Research increments** (from the Phase 31 research merge): 27 claims still wait for open copies of their sources (`research/phase31/HANDOFF_RESEARCH_MERGE.md`). Each goes R*.json → `verify31.py` → `gen31.py`; open copies via pmc.ncbi.nlm.nih.gov.
 4. **Owner decisions (sourcing):** the `sense-path` 380–760 nm range (from ISO 21348 band data, not a concept page); `day-cycle` two-process sources and `hidden-evidence` SPARC/NFW sources (cited by reused sims, not concept pages: a strict reading sets `sources: []`). Kept as is until the owner decides.
@@ -235,6 +237,37 @@ How a cosmic scene is wired (all in `src/modes/cosmic/s9/`):
 | `models?tab=galaxy` | one galaxy's points against the relation, along its radius | `g` | `core/physics/rar.ts` `rarPredict`; `universe/ModelsView.tsx` `GalaxyTab` |
 
 Done when: coverage reads 217 / 240, each scene has a control that changes both the drawing and the readout, model tests cover the physics, the scenes have been looked at in 3D and flat at both widths, and the full local browser suite passes. Then ask the owner before pushing, merging or deploying.
+
+## Phase 35 results (2026-12-22): built, not released
+
+Branch `phase35/cosmic-scenes`. All nine tabs of the guide above now have their own scene; cosmic is 33/46 covered and the six modes 217/240.
+
+| tab | slug (`cosmic-s9-<slug>-scene`) | control → address key | what is drawn |
+|---|---|---|---|
+| `relativity?tab=orbits` | `relativity-orbits` | L̃ → `L`; start radius → `r` (kept in r_s, shown in GM/c²) | the integrated orbit with horizon, photon sphere and ISCO; below it the GR and Newtonian potentials with the particle's energy level |
+| `stars/hr?d=hr` | `hr-lt` | star → `sel` | the 10 pc stars by temperature, luminosity and radius (all on one plane), with constant-radius lines |
+| `gw` (catalogue) | `gw-catalog` | event → `ev` (hidden releases follow `rel`) | 282 of 391 events by both masses and distance, coloured by release; the selected event's 90 % ranges |
+| `grtests?tab=gpb` | `grtests-gpb` | elapsed time → `s9t` (new key, 0–3 yr) | Earth, the polar orbit, and the gyroscope axis moved by the two published rates (× 5,000 and × 500,000) |
+| `ladder?tab=cepheids` | `ladder-cepheids` | period → `P`; metallicity → `oh` (`m`, `at` read) | the Leavitt law as a plane, with the chosen star |
+| `universe?tab=lensing` | `universe-lensing` | lens → `zl`; source → `zs` (`M` and the model keys read) | the surface D_ds/D_s over both redshifts, the chosen pair, and the plain-difference value for contrast |
+| `cmb` (spectrum) | `cmb-spectrum` | temperature → `T` | Planck curves for 2.60–2.85 K, the chosen curve, and the FIRAS points at the reference temperature |
+| `darkmatter?tab=clusters` | `darkmatter-clusters` | radius → `r`; slope → `a` | Coma: the chosen radius as a shell, with gas and galaxy balls whose volumes are their mass shares |
+| `models?tab=galaxy` | `models-galaxy` | galaxy → `g` | one galaxy's points and the relation's prediction for it, along its radius |
+
+What changed in the code:
+- `src/core/physics/relativity.ts`: new `massiveOrbit(L, r0)` (RK4 in φ, geometric units). Tests: energy kept to 1e-8, turning points on the potential, a circular start stays circular, ISCO at 6, plunge below √12, escape, and the turn per radial period against 2π(1/√(1 − 6/r) − 1).
+- `src/modes/cosmic/s9/models35.ts`: the nine models. `S9Routes.tsx`: the nine panels (`Hr` and `Universe` are now small switches between two components, so hooks stay unconditional). `spec.ts` / `S9Scene3D.tsx`: optional `camera` on a `SceneSpec` (in units of `extent`); scenes that set it step back 1.35× on screens under 600 px.
+- `PLACES` (the Cepheid "place at" list) moved from `LadderView.tsx` to `universe/ladder.ts` so the scene can read it.
+- `sig()` in `s9/models.ts` now formats with `maximumSignificantDigits` (before, `toLocaleString` cut every value to 3 decimals, so 0.0372 showed as 0.037 and a 5-figure clock rate as 0.866). This changes some older cosmic readouts to show the digits they asked for.
+- Tests: `tests/science/phase35-cosmic.test.ts` (17), `tests/e2e/phase35-cosmic.spec.ts` (each scene: control changes readout and address, flat view, reset), the slug list in `phase32-s9-cosmic.test.ts`, and `phase32-stage9.data.json` (217 rows).
+
+Honesty notes:
+- Gravity Probe B is a schematic. The orbit height is the "400 miles" of the mission text already quoted on the page; the page's source gives drift rates, not directions, so the two drifts are drawn at right angles and the panel says so. The 0–3 year slider is not a claim about the mission's length.
+- No new factual sentence was added outside the pipeline: every number comes from the page's own data and physics modules.
+- Coma: the inner balls show amounts (volume share = mass share), not where the matter sits; the readout says so.
+- GW catalogue: 109 events without released masses or distance are left out and counted in the readout.
+
+By eye (2026-12-22): all nine looked at in 3D and flat at 1440 and 390 px, with controls at their defaults and moved (`screenshots/phase-35/panels-*/all.png`; `screenshots/phase-35/panels.mjs` captures only the drawing of each route). Fixed during the review: the orbit's potential strip was cut off, the gyroscope labels piled up, the box-shaped plots ran out of frame, and the Leavitt plane was seen edge-on. Still open: small axis labels in 3D are hard to read at 390 px (the flat view's are fine); the Coma scene is small at its default radius because it is to scale against 4 Mpc; not checked on a real device.
 
 ## Release history
 

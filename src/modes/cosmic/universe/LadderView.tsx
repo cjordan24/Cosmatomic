@@ -15,7 +15,7 @@ import { KV, Panel, ProvenanceBadge } from '@/ui/components';
 import { LinePlot, ScatterPlot } from '@/ui/plots';
 import { RelatedLinks } from '@/ui/RelatedLinks';
 import { SourceLinks } from '@/ui/SourcesView';
-import { ALL_H0, LADDER, PLANCK_H0, adoptedTrgb, anchor, anchorPc, h0Sigma, type H0Measurement } from './ladder';
+import { ALL_H0, LADDER, PLACES, PLANCK_H0, adoptedTrgb, anchor, anchorPc, h0Sigma, type H0Measurement } from './ladder';
 import { logGrid, planckParam } from './universe';
 import { CosmicS9 } from '@/modes/cosmic/s9/CosmicS9';
 
@@ -39,13 +39,6 @@ function useTenParsec() {
   return ten;
 }
 
-/** Places a source at the distance of a known object: the apparent magnitude follows from μ (derived). */
-const PLACES = [
-  { id: 'lmc', label: 'LMC', mu: () => LMC.adoptedMu!.value, note: 'μ adopted by SH0ES from the eclipsing binaries', source: 'riess-2022' },
-  { id: 'n4258', label: 'NGC 4258', mu: () => muFromMpc(N4258.distance!.value), note: 'μ from the maser distance', source: 'reid-2019' },
-  { id: 'm101', label: 'M101 (SN 2011fe)', mu: () => SN.calibrators.find((c) => c.sn === '2011fe')!.muCeph, note: 'Cepheid μ from SH0ES Table 6', source: 'riess-2022' },
-  { id: 'n0105', label: 'NGC 105 (SN 2007A)', mu: () => SN.calibrators.find((c) => c.sn === '2007A')!.muCeph, note: 'the farthest calibrator in Table 6', source: 'riess-2022' },
-];
 
 // ------------------------------------------------------------------ overview
 function Overview() {
