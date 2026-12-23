@@ -1,0 +1,61 @@
+import { test, expect } from '@playwright/test';
+
+test('Time navigation, keyboard, history and preserved sections', async ({page}) => {
+  await page.goto('/#/time');
+  const journey = page.locator('.tj');
+  await expect(journey.locator('[aria-current]').first()).toHaveText(/present/i);
+  await expect(journey.getByText(/Observation · December/)).toHaveCount(0);
+  await journey.getByRole('button',{name:/Advance/}).click();
+  await expect(journey).toContainText('Observation · December');
+  await page.reload();
+  await journey.getByRole('button',{name:/Rewind/}).click();
+  await expect(journey).not.toContainText('1759');
+  await journey.getByRole('link',{name:'Past'}).press('Enter');
+  await journey.getByRole('link',{name:'Light',exact:true}).click();
+  await expect(page).toHaveURL(/era=past&topic=cmb/);
+  await page.reload();
+  await expect(journey.locator('a[href*="tab=spectrum"]')).toBeVisible();
+  await page.goBack();
+  await expect(journey).toContainText('Five toes');
+  await page.goto('/#/time?era=bad&topic=cosmos');
+  await expect(journey).toContainText('Three comets');
+  await expect(page.locator('.env-section')).toHaveCount(7);
+  await expect(page.locator('.env-distinctions > div')).toHaveCount(4);
+  await expect(page.locator('.env-lead a')).toHaveAttribute('href','#/time/relativistic-clocks?do=gps');
+  await page.goto('/#/time?s=arrow');
+  await page.reload();
+  await expect(page.locator('#env-h-arrow')).toBeFocused();
+  await page.goto('/#/dimensions');
+  await expect(page.locator('.env-section').first()).toBeVisible();
+  await expect(journey).toHaveCount(0);
+});
+
+for (const width of [390,1440]) test(`Time chapters and controls at ${width}`, async ({page}) => {
+  await page.setViewportSize({width,height:850});
+  await page.emulateMedia({reducedMotion:'reduce',forcedColors:'active'});
+  await page.goto('/#/time?era=future&topic=work');
+  const j = page.locator('.tj');
+  await expect(j).toContainText('2 hours of overlap');
+  const url = page.url();
+  await j.getByRole('button',{name:'Mixed'}).click();
+  await j.getByRole('button',{name:/Republican/}).click();
+  await j.getByRole('button',{name:/Allow refusal/}).click();
+  await expect(j).toContainText('0 hours of overlap');
+  expect(page.url()).toBe(url);
+  await expect(page.locator('.env-page')).toHaveCSS('scroll-behavior','auto');
+  for (const topic of ['work','worlds','choices','signals','cosmos']) {
+    await j.locator(`nav a[href*="topic=${topic}"]`).last().click();
+    await expect(j.locator('nav a[aria-current]').last()).toHaveAttribute('href',new RegExp('topic='+topic));
+    await j.locator('details').evaluateAll(nodes => nodes.forEach(n => n.setAttribute('open','')));
+    expect(await page.locator('.env-page').evaluate(n => n.scrollWidth - n.clientWidth)).toBeLessThanOrEqual(1);
+    if (topic==='signals') {
+      await expect(j).toContainText('+200 yr');
+      await j.getByRole('slider').fill('37');
+      await expect(j).toContainText('+74 yr');
+    }
+  }
+  await j.getByRole('button',{name:/Big Rip/}).click();
+  await expect(j.locator('.tj-panel')).toContainText('phantom');
+  await j.getByRole('link',{name:/ancient light/}).click();
+  await expect(page).toHaveURL(/era=past&topic=cmb/);
+});
