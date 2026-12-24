@@ -25,8 +25,12 @@ export default function Journey() {
   const {era, topic, distance, step, returned} = readJourney(query);
   const overview = useRef<HTMLElement>(null);
   const section = query.get('s');
+  // an address that names a chapter opens at the journey, below the tab's living model (Phase 36 rule)
+  const opened = useRef(false);
   useEffect(() => {
-    if (!section && overview.current && overview.current.getBoundingClientRect().top < 0) {
+    const arriving = !opened.current && query.has('era');
+    opened.current = true;
+    if (!section && overview.current && (arriving || overview.current.getBoundingClientRect().top < 0)) {
       overview.current.scrollIntoView({block:'start'});
     }
   }, [era, topic, section]);

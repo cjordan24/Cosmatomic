@@ -24,6 +24,8 @@ import type { EnvAction, EnvironmentSpec, EnvSection } from './types';
 import '@/modes/index/index.css'; // fidelity badge styles
 import './env.css';
 
+const TabHero = lazy(() => import('@/ui/heroes/TabHero')); // Phase 36: the living model that opens each environment
+
 const PAGE_CACHE = new Map<string, LazyExoticComponent<ComponentType>>();
 
 /** sim slugs an environment lists (only these open in place) */
@@ -112,10 +114,12 @@ function Hub({ env, spec }: { env: EnvironmentId; spec: EnvironmentSpec }) {
   return (
     <>
       <header className="env-head">
-        <h1>{meta.title}</h1>
-        <p className="env-tagline">{meta.tagline}</p>
+        <TabHero tab={env}>
+          <h1>{meta.title}</h1>
+          <p className="env-tagline">{meta.tagline}</p>
+          {spec.lead && <p className="env-lead"><ActionLink action={spec.lead} className="chip env-lead-action" /></p>}
+        </TabHero>
         {Feature && <Feature />}
-        {spec.lead && <p className="env-lead"><ActionLink action={spec.lead} className="chip env-lead-action" /></p>}
         {spec.intro.map((p, i) => <p key={i} className="env-intro">{p}</p>)}
         {spec.distinctions?.length ? (
           <div className="env-distinctions">

@@ -59,3 +59,14 @@ for (const width of [390,1440]) test(`Time chapters and controls at ${width}`, a
   await j.getByRole('link',{name:/ancient light/}).click();
   await expect(page).toHaveURL(/era=past&topic=cmb/);
 });
+
+test('A chapter address opens at the journey; the plain tab opens at the living model', async ({page}) => {
+  const top = () => page.locator('.tj').evaluate(n => Math.round(n.getBoundingClientRect().top));
+  await page.goto('/#/time?era=future&topic=work');
+  await expect(page.locator('.tj')).toContainText('2 hours of overlap');
+  await expect.poll(top).toBeLessThan(200);
+  await page.goto('about:blank');
+  await page.goto('/#/time');
+  await expect(page.locator('.tj')).toBeVisible();
+  await expect.poll(top).toBeGreaterThan(400);
+});

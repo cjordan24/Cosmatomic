@@ -42,3 +42,5 @@
   .tj-line svg { stroke: CanvasText; }
   .tj .chip:is([aria-pressed=true],[aria-current]) { outline: 2px solid Highlight; }
 }
+/* the sticky time line rests below the page padding: stop short by that much, so it covers nothing on arrival */
+.tj { scroll-margin-top: 22px; }

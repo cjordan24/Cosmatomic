@@ -5,6 +5,8 @@ import { useVoyager } from '@/shared/store';
 import { TopBar } from '@/ui/TopBar';
 import { Loading } from '@/ui/components';
 import { environmentMeta, isEnvironment } from '@/shared/environments';
+import { HeroShell } from '@/ui/heroes/HeroShell';
+import { shellTab } from '@/ui/heroes/copy';
 
 const Landing = lazy(() => import('@/modes/landing/Landing'));
 const PeriodicTable = lazy(() => import('@/modes/atomic/periodic-table/PeriodicTable'));
@@ -174,7 +176,7 @@ export default function App() {
     <div className={`app mode-${mode} ${reducedMotion ? 'reduced-motion' : ''} ${highContrast ? 'high-contrast' : ''}`}>
       {mode !== 'landing' && <TopBar />}
       <main className="stage">
-        <Suspense fallback={<Loading />}><div className="route-fade" key={viewKey}>{view}</div></Suspense>
+        <Suspense fallback={<Loading />}><div className="route-fade" key={viewKey}><HeroShell tab={shellTab(path)}>{view}</HeroShell></div></Suspense>
         {mode === 'spectral' && <SpectralWheel />}
       </main>
       <Suspense fallback={null}><Librarian /></Suspense>
