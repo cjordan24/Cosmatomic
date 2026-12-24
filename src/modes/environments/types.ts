@@ -47,6 +47,7 @@ export interface EnvPage { slug: string; title: string; summary: string; load: (
 
 export interface EnvironmentSpec {
   id: EnvironmentId;
+  feature?: ComponentType;
   intro: string[];
   /** distinctions the environment must keep visible (e.g. physical vs experienced time) */
   distinctions?: { title: string; text: string; action?: EnvAction }[];

@@ -99,6 +99,7 @@ function Section({ env, spec, sec }: { env: EnvironmentId; spec: EnvironmentSpec
 }
 
 function Hub({ env, spec }: { env: EnvironmentId; spec: EnvironmentSpec }) {
+  const Feature = spec.feature;
   const meta = environmentMeta(env);
   const [legend, setLegend] = useState(false);
   const { query } = useRoute();
@@ -118,6 +119,7 @@ function Hub({ env, spec }: { env: EnvironmentId; spec: EnvironmentSpec }) {
           <p className="env-tagline">{meta.tagline}</p>
           {spec.lead && <p className="env-lead"><ActionLink action={spec.lead} className="chip env-lead-action" /></p>}
         </TabHero>
+        {Feature && <Feature />}
         {spec.intro.map((p, i) => <p key={i} className="env-intro">{p}</p>)}
         {spec.distinctions?.length ? (
           <div className="env-distinctions">
@@ -155,7 +157,7 @@ export default function EnvironmentView({ env, sub }: { env: EnvironmentId; sub?
       </div>
     );
   }
-  return <div className={`env-page${reduced ? ' env-reduced' : ''}`}><Hub env={env} spec={spec} /></div>;
+  return <div className={`env-page${reduced ? ' env-reduced' : ''}`}><Suspense fallback={<Loading label="Loading overview" />}><Hub env={env} spec={spec} /></Suspense></div>;
 }
 
 function EnvBack({ env }: { env: EnvironmentId }) {

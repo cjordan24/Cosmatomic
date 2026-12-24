@@ -1,0 +1,46 @@
+.tj { max-width: 960px; margin: 1rem auto 2rem; line-height: 1.55; font-size: 15px; overflow-wrap: anywhere; }
+.tj-line { position: sticky; top: 0; z-index: 2; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); background: var(--bg); }
+.tj-line a { position: relative; padding: 6px 0 0; min-height: 119px; text-align: center; text-decoration: none; border-top: 2px solid var(--line); }
+.tj-line strong { text-transform: capitalize; font-size: clamp(16px,2vw,21px); font-weight: 400; }
+.tj-line a[aria-current] { border-color: currentColor; background: color-mix(in srgb,var(--accent) 8%, transparent); }
+.tj-line a[aria-current] strong { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.tj-line svg { position: absolute; top: 43px; width: 100%; height: 72px; fill: none; stroke: var(--accent); stroke-width: 2; }
+.tj-point { position: absolute; left: 50%; top: 79px; transform: translate(-50%,-50%); background: var(--accent); border: 2px solid currentColor; width: 14px; height: 14px; border-radius: 50%; box-shadow: 0 0 16px var(--accent); }
+.tj-line small { position: absolute; top: 89px; left: 0; right: 0; font-size: 12px; color: var(--text); }
+.tj-line a:last-child small { top: 36px; left: 27%; text-align: left; line-height: 27px; }
+.tj article { max-width: 76ch; margin: 22px auto; }
+.tj h2 { font-size: clamp(22px,3vw,32px); line-height: 1.2; font-weight: 400; margin: 14px 0; }
+.tj h3 { font-size: 19px; color: var(--accent); margin: 14px 0; }
+.tj h4,.tj p { margin: 10px 0; }
+.tj-row { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0; }
+.tj nav.tj-row { justify-content: center; }
+.tj .chip { font-size: 13px; padding: 8px 13px; text-decoration: none; white-space: normal; }
+.tj .chip[aria-pressed=true],.tj .chip[aria-current] { color: var(--accent); border-color: currentColor; box-shadow: inset 0 -3px currentColor; font-weight: bold; }
+.tj-panel,.tj-grid > div { background: var(--glass); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin: 12px 0; }
+.tj-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: 8px; }
+.tj-grid strong,.tj-dates b { color: var(--accent); font-variant-numeric: tabular-nums; font-size: 1.2em; }
+.tj-dates { display: flex; align-items: center; gap: 6px; }
+.tj-dates span { flex: 1; text-align: center; border-bottom: 1px solid var(--accent); font-size: 12px; }
+.tj-strip { display: grid; grid-template-columns: 46px repeat(12,minmax(0,1fr)); margin: 6px 0; background: var(--bg); align-items: center; }
+.tj-strip b { background: var(--accent); color: var(--bg); text-align: center; font-size: 12px; padding: 5px 0; border: 1px solid currentColor; }
+.tj-strip + .tj-strip b { background: transparent; color: var(--accent); border-style: dashed; }
+.tj summary { cursor: pointer; color: var(--accent); padding: 10px 0; }
+.tj details { border-top: 1px solid var(--line); }
+.tj dt { font-weight: bold; margin-top: 10px; }
+.tj dd { margin-left: 0; }
+.tj label,.tj input { display: block; width: 100%; accent-color: var(--accent); }
+.tj figure { margin: 12px 0; }
+.tj figure svg { display: block; width: min(100%,460px); margin: auto; color: var(--accent); }
+.tj figcaption,.tj-reading,.tj > small { font-size: 13px; color: var(--text-dim); }
+.tj :is(button,a,summary,input) { scroll-margin-top: 130px; }
+.tj .link-btn { white-space: normal; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+  .env-page:has(.tj) { scroll-behavior: auto; }
+  .tj .chip { transition: none; }
+}
+@media (forced-colors: active) {
+  .tj-line svg { stroke: CanvasText; }
+  .tj .chip:is([aria-pressed=true],[aria-current]) { outline: 2px solid Highlight; }
+}
+/* the sticky time line rests below the page padding: stop short by that much, so it covers nothing on arrival */
+.tj { scroll-margin-top: 22px; }
