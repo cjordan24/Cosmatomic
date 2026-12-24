@@ -1,0 +1,15 @@
+/* One living model (Phase 36). The box that holds .automaton decides its size. */
+.automaton { position: relative; width: 100%; height: 100%; }
+.automaton-view { position: absolute; inset: 0; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.automaton-view[data-dragging] { cursor: grabbing; }
+.automaton-view:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.automaton-canvas { position: absolute; inset: 0; }
+.automaton-canvas canvas { touch-action: pan-y !important; }
+.automaton-flat { position: absolute; inset: 0; width: 100%; height: 100%; }
+.automaton-bar { position: absolute; right: 14px; bottom: 12px; display: flex; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid var(--line); background: var(--glass); opacity: 0.55; transition: opacity 200ms; }
+.automaton:hover .automaton-bar, .automaton-bar:focus-within { opacity: 1; }
+.automaton-bar button { width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--text-dim); font-size: 11px; line-height: 1; cursor: pointer; }
+.automaton-bar button:hover, .automaton-bar button[aria-pressed='true'] { color: var(--text); background: rgba(255, 255, 255, 0.1); }
+.high-contrast .automaton-bar { opacity: 1; }
+@media (hover: none) { .automaton-bar { opacity: 0.85; } .automaton-bar button { width: 34px; height: 34px; } }
+@media (max-width: 900px) { .automaton-view { bottom: 46px; } .automaton-bar { right: 50%; bottom: 2px; transform: translateX(50%); } }

@@ -1,0 +1,44 @@
+/* Openings of the primary tabs (Phase 36): copy and model side by side on wide screens, model above copy on phones. */
+.hero-shell { position: absolute; inset: 0; }
+.hero-shell.has-hero { overflow-x: hidden; overflow-y: auto; }
+.hero-page, .hero-page-body { position: absolute; inset: 0; }
+.has-hero > .hero-page { position: relative; inset: auto; height: 100%; }
+.has-hero:not(.hero-flow) .hero-page:has(> .hero-rail) > .hero-page-body { top: 28px; }
+.hero-rail { position: absolute; z-index: 15; top: 0; left: 0; right: 0; height: 28px; border: 0; border-top: 1px solid var(--line); background: rgba(5, 8, 18, 0.7); color: var(--text-dim); font-size: 11px; letter-spacing: 0.14em; cursor: pointer; }
+.hero-rail:hover { color: var(--text); }
+/* while the model is on screen and running the strip is only a divider; it speaks up once the page fills the window */
+.has-hero:has(.automaton[data-running='true']) .hero-rail:not(:hover, :focus-visible) { color: transparent; }
+/* the periodic table is an ordinary long page: let it scroll with the opening instead of inside its own box */
+.hero-flow > .hero-page { height: auto; }
+.hero-flow .hero-page-body { position: relative; inset: auto; }
+.hero-flow .ptable-wrap { position: relative; inset: auto; overflow-x: auto; overflow-y: hidden; }
+/* the home opening carries the name; the small copy over the portals would repeat it */
+.has-hero .landing-title { display: none; }
+
+.tab-hero { position: relative; display: grid; grid-template-columns: minmax(280px, 34%) 1fr; height: 78%; min-height: 420px; max-height: 860px; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(90% 120% at 72% 45%, color-mix(in srgb, var(--accent) 13%, transparent), transparent 65%); }
+.hero-copy { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 24px 0 24px max(28px, 5vw); }
+.hero-title { margin: 0; font-weight: 200; font-size: clamp(26px, 3.1vw, 50px); line-height: 1.12; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+.hero-line, .tab-hero .env-tagline { margin: 14px 0 22px; max-width: 34ch; font-size: 16px; line-height: 1.5; letter-spacing: 0.03em; color: var(--text); }
+.hero-cta { padding: 11px 20px; border: 1px solid var(--accent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--text); font-size: 13px; letter-spacing: 0.06em; cursor: pointer; }
+.hero-cta:hover { background: color-mix(in srgb, var(--accent) 26%, transparent); }
+.hero-about { margin: 26px 0 0; max-width: 40ch; font-size: 12px; line-height: 1.55; color: var(--text-dim); }
+.hero-rule { font-family: var(--mono); font-size: 11px; color: var(--text); white-space: nowrap; }
+.hero-rule::after { content: '.'; }
+.hero-model { position: relative; min-width: 0; }
+/* inside an environment the opening is the first thing in a padded, scrolling page: run it to the edges */
+.env-page .tab-hero { height: 74vh; margin: -22px calc(-1 * max(20px, 6vw)) 18px; }
+.env-page .tab-hero .env-lead { margin: 0; }
+.env-page .tab-hero h1 { margin: 0; font-weight: 200; font-size: clamp(24px, 2.5vw, 42px); line-height: 1.15; letter-spacing: 0.12em; }
+
+@media (max-width: 900px) {
+  .tab-hero { grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) auto; height: 88%; min-height: 480px; }
+  .hero-copy { order: 2; padding: 8px 20px 20px; }
+  .hero-line, .tab-hero .env-tagline { margin: 8px 0 14px; font-size: 14px; }
+  .hero-about { margin-top: 14px; }
+  .env-page .tab-hero { height: 80vh; }
+}
+@media (max-height: 520px) and (min-width: 600px) { /* a phone on its side */
+  .tab-hero { grid-template-columns: 42% 1fr; grid-template-rows: 1fr; height: 100%; min-height: 0; }
+  .hero-copy { order: 0; }
+  .hero-about { display: none; }
+}
