@@ -1,6 +1,15 @@
 # Phase 36: living models open the eleven primary tabs (2026-12-23)
 
-State: built and tested locally on branch `phase36/ca-heroes` (worktree `Cosmatomic-phase36`, from `main` `412e6dd`). Committed and pushed to that branch at the owner’s request; not merged or deployed. The owner approves each of those.
+State: **RELEASED 2026-12-24** at the owner's request: PR #9, merged to `main` as `7d242c9`. Built on branch `phase36/ca-heroes` (worktree `Cosmatomic-phase36`).
+
+| Site | Production deployment | Roll back to |
+|---|---|---|
+| voyager-ventures | `voyager-ventures-rj9vhvehb` (manual) | `voyager-ventures-38rqtj3pk` |
+| cosmatomic | `cosmatomic-f9h0fxc19` (built from the merge; later pushes to `main` build again) | `cosmatomic-f1f5keteg` |
+
+Live suite against voyager-ventures: 313 of 314 passed. The failure (test 77, "commit unknown" in notebook exports) came from the first deploy, `voyager-ventures-8iemj937f`, which was made from a linked git worktree; do not roll back to it. After a redeploy of the same code from a normal clone, `phase8.spec.ts` (7) and `phase36-heroes.spec.ts` (18) passed; the other 289 were not repeated. Notebook snapshots saved during that window may say "commit unknown". On cosmatomic, all eleven openings were looked at live at 390 px; the suite was not run there.
+
+**Deploy only from a normal checkout or a fresh clone, never a linked worktree:** there `.git` is a file, Vercel gets no commit, and `vite.config.ts` records "unknown".
 
 **One codebase, two sites.** `voyager-ventures.vercel.app` and `cosmatomic.vercel.app` are two Vercel projects built from this repository, so there is one implementation. `src/ui/heroes/site.ts` gives a `cosmatomic*` host other seeds, the opposite viewpoint and turn, and cooler, more matte light. `VITE_SITE=cosmatomic` shows that variant locally.
 

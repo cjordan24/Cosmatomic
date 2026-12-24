@@ -2,15 +2,15 @@
 
 Brief: `~/Desktop/Cosmatomic-3D-Claude-Code.md`. Plan: `~/.claude/plans/users-astro-man-desktop-cosma-virtual-flame-of-d7418664-c982-4e93-a646-3420b2d9e9b3.md`.
 
-## Working state (2026-12-22, after the Phase 35 release) — START HERE
+## Working state (2026-12-24, after the Phase 36 release) — START HERE
 
 
-- **Live:** https://voyager-ventures.vercel.app = production `voyager-ventures-38rqtj3pk`, built from `main` `24bfea6` (PR #8, Phase 35) (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-drp3t7d66` from `~/Desktop/voyager ventures/Cosmatomic`. Live suite: 296 / 296 passed (29.0 min).
-- `main` (GitHub `cjordan24/Cosmatomic`) holds everything; nothing is in progress. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`, `phase34/flat-fallbacks`, `phase35/cosmic-scenes`. Start new work from a fresh branch off `main`.
+- **Live:** https://voyager-ventures.vercel.app = production `voyager-ventures-rj9vhvehb`, built from `main` `7d242c9` (PR #9, Phase 36; see `HANDOFF_PHASE36.md`) (+ handoff-only commits after it). Rollback: `npx --yes vercel promote voyager-ventures-38rqtj3pk` from `~/Desktop/voyager ventures/Cosmatomic` (not `voyager-ventures-8iemj937f`). Merging to `main` also publishes https://cosmatomic.vercel.app by itself.
+- `main` (GitHub `cjordan24/Cosmatomic`) holds everything up to Phase 36; `feature/time-expansion` is not merged. Merged branches: `phase32/interactive-3d`, `phase33/polish-gaps`, `phase33/polish-2`, `phase34/flat-fallbacks`, `phase35/cosmic-scenes`, `phase36/ca-heroes`. Start new work from a fresh branch off `main`.
 - Coverage: 4 hubs **93/93** placements (23/23 sections); six modes **217/240** route/tab rows covered, 23 partial, 0 open (`src/modes/modeCoverage.ts`).
-- Owner approves each push, merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Release = PR → merge → `git pull --ff-only` in the `Cosmatomic` main checkout → note the current production deployment (`npx --yes vercel ls voyager-ventures --prod`) as rollback → `npx --yes vercel deploy --prod --yes` (Vercel CLI is not installed globally) → `npx playwright test --config tests/e2e/playwright.live.config.ts` (~28 min).
+- Owner approves each push, merge and production deploy. Auto mode blocks `gh pr merge` unless the owner has just said to merge. Release = PR → merge → `git pull --ff-only` in the `Cosmatomic` main checkout → note the current production deployment (`npx --yes vercel ls voyager-ventures --prod`) as rollback → `npx --yes vercel deploy --prod --yes` (Vercel CLI is not installed globally; never from a linked worktree, or the build loses its commit id) → `npx playwright test --config tests/e2e/playwright.live.config.ts` (~28 min; about 10 min as four parallel `--shard=N/4` runs, each with its own `--output`).
 - After any local browser run: `git checkout -- screenshots` (tracked Phase 1–31 captures get rewritten). New captures go to `screenshots/phase-32/`, `phase-33/`, `phase-34/` and so on (untracked; leave them so).
-- Local checks: `npx tsc -b` · `npx vitest run` (2,294 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~27 min, 296 tests).
+- Local checks: `npx tsc -b` · `npx vitest run` (2,335 tests) · `npm run data:validate` · `npm run build` (the e2e specs are type-checked by the build: do not import `src/` with `@/` aliases from `tests/e2e`) · `npx playwright test --config tests/e2e/playwright.config.ts` (~27 min, 314 tests).
 - By-eye review: `node scripts/review/shots.mjs --out screenshots/phase-35 --stage9 cosmic '#/any/route'` screenshots routes at 1440 and 390 px and tiles them into `sheet-*.png`; `--no-webgl` uses a browser with 3D disabled (a text length of 0 means a blank page); `--base https://voyager-ventures.vercel.app` checks the live site. A local base needs `npx vite preview --port 4173 --strictPort` running on a fresh build.
 
 ## Phase 34: flat views for every 3D viewer (2026-12-22) — RELEASED
@@ -279,6 +279,8 @@ Phase 33 release 1: PR #5 (`ccb7528`) → `voyager-ventures-4n6i2gkg6`, live 290
 Phase 34: PR #7 (`17d868a`) → `voyager-ventures-drp3t7d66`, live 295/295.
 
 Phase 35: PR #8 (`24bfea6`) → `voyager-ventures-38rqtj3pk`, live 296/296 (29.0 min). Rollback: `voyager-ventures-drp3t7d66`.
+
+Phase 36: PR #9 (`7d242c9`) → `voyager-ventures-rj9vhvehb`, live 313/314, then the one failure fixed by a redeploy (see `HANDOFF_PHASE36.md`). Rollback: `voyager-ventures-38rqtj3pk`.
 
 ## Resume
 
