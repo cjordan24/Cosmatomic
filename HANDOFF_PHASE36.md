@@ -51,5 +51,5 @@ Speed (`scripts/review/hero-perf.mjs`, this Mac): 60 fps on all tabs, main threa
 
 ## Open
 - Not tried on a physical phone, in Safari or in Firefox. The two-finger pinch and Safari's trackpad pinch are written but untested; the wheel zoom is tested.
-- `feature/time-expansion` also edits `EnvironmentView.tsx`; expect a small merge there.
+- `feature/time-expansion` was merged and released on 2026-12-24 (PR #10); see `HANDOFF_PHASE32.md`.
 - Pictures by eye: `node scripts/review/heroes.mjs <out-dir> <width> [url] [--no-webgl]`.
