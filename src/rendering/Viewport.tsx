@@ -17,7 +17,7 @@ import { use3DAvailable } from './use3D';
 
 const NO_3D = <p className="note" role="status" style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', margin: 0, padding: 16, textAlign: 'center' }}>This view needs 3D graphics (WebGL), which this browser does not offer or has turned off.</p>;
 
-interface ViewportProps extends Omit<CanvasProps, 'children'> { children: ReactNode; logDepth?: boolean; className?: string; /** shown instead of the 3D scene when WebGL is missing or off; `null` for a decorative scene */ flatView?: ReactNode }
+interface ViewportProps extends Omit<CanvasProps, 'children'> { children: ReactNode; logDepth?: boolean; /** upper limit for the render resolution (default 2 device pixels per CSS pixel) */ maxDpr?: number; className?: string; /** shown instead of the 3D scene when WebGL is missing or off; `null` for a decorative scene */ flatView?: ReactNode }
 
 export function Viewport({ flatView = NO_3D, ...props }: ViewportProps) {
   const three = use3DAvailable();
@@ -25,8 +25,8 @@ export function Viewport({ flatView = NO_3D, ...props }: ViewportProps) {
   return three ? <SceneBoundary fallback={off}><Viewport3D {...props} /></SceneBoundary> : off;
 }
 
-function Viewport3D({ children, logDepth = false, camera, className = 'viewport', ...rest }: Omit<ViewportProps, 'flatView'>) {
-  const [dpr, setDpr] = useState(Math.min(2, typeof window !== 'undefined' ? window.devicePixelRatio : 1));
+function Viewport3D({ children, logDepth = false, maxDpr = 2, camera, className = 'viewport', ...rest }: Omit<ViewportProps, 'flatView'>) {
+  const [dpr, setDpr] = useState(Math.min(maxDpr, typeof window !== 'undefined' ? window.devicePixelRatio : 1));
   return (
     <div className={className}>
       <Canvas
@@ -36,7 +36,7 @@ function Viewport3D({ children, logDepth = false, camera, className = 'viewport'
         onCreated={({ gl }) => { gl.toneMapping = THREE.ACESFilmicToneMapping; gl.outputColorSpace = THREE.SRGBColorSpace; }}
         {...rest}
       >
-        <PerformanceMonitor onDecline={() => setDpr((d) => Math.max(0.75, d - 0.25))} onIncline={() => setDpr((d) => Math.min(2, d + 0.25))} />
+        <PerformanceMonitor onDecline={() => setDpr((d) => Math.max(0.75, d - 0.25))} onIncline={() => setDpr((d) => Math.min(maxDpr, d + 0.25))} />
         <AdaptiveDpr pixelated={false} />
         {children}
       </Canvas>
