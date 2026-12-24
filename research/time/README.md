@@ -2,6 +2,8 @@
 
 Base 412e6dd. The new chapters are a review draft. Keep them out of release until the evidence gaps below are resolved.
 
+Status 2026-12-24: the code is on `main` but hidden (it was live for a short time that day). To show it again, import `lazy` from `react` and add `feature: lazy(() => import('./time/Journey'))` to `src/modes/environments/time.ts` and unskip `tests/e2e/time-journey.spec.ts`.
+
 ## Local evidence checked
 
 | Topic | Local evidence inspected | Limits |

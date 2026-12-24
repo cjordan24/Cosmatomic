@@ -1,5 +1,21 @@
 import { test, expect } from '@playwright/test';
 
+test('The Time journey stays hidden while its sources are unchecked', async ({page}) => {
+  for (const address of ['/#/time', '/#/time?era=future&topic=work']) {
+    await page.goto('about:blank');
+    await page.goto(address);
+    await expect(page.locator('.env-section')).toHaveCount(7);
+    await expect(page.locator('.tab-hero h1')).toBeVisible();
+    await expect(page.locator('.env-lead a')).toHaveAttribute('href','#/time/relativistic-clocks?do=gps');
+    await expect(page.locator('.tj')).toHaveCount(0);
+    await expect(page.getByText('Review draft')).toHaveCount(0);
+  }
+});
+
+// The journey's own tests: unskip them (and drop the one above) when it is shown again.
+test.describe('Time journey', () => {
+test.skip(true, 'hidden until its sources are checked: research/time/README.md');
+
 test('Time navigation, keyboard, history and preserved sections', async ({page}) => {
   await page.goto('/#/time');
   const journey = page.locator('.tj');
@@ -69,4 +85,5 @@ test('A chapter address opens at the journey; the plain tab opens at the living 
   await page.goto('/#/time');
   await expect(page.locator('.tj')).toBeVisible();
   await expect.poll(top).toBeGreaterThan(400);
+});
 });
