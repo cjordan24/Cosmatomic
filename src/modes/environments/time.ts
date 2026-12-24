@@ -1,10 +1,9 @@
 /** TIME environment (Gate 31B). Curates the knowledge registry; see ./types.ts. */
-import { lazy } from 'react';
 import type { EnvironmentSpec } from './types';
 
 export const SPEC: EnvironmentSpec = {
   id: 'time',
-  feature: lazy(() => import('./time/Journey')),
+  // The Time journey (./time/Journey) is hidden until its sources are checked: research/time/README.md
   lead: { label: 'Race a GPS clock against a ground clock', to: '#/time/relativistic-clocks?do=gps' },
   intro: [
     'Time is studied by physics, astronomy, biology, psychology, history and philosophy, and each asks a different question. This environment keeps those questions apart and links them where a source connects them.',
