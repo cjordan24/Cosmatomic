@@ -35,13 +35,16 @@ Run `node research/news/check-feeds.mjs` (all rows) or `node research/news/check
 1. the site's robots.txt was read and allows the feed's address for every client;
 2. the feed answers a plain request with HTTP 200 and dated items;
 3. if the feed's site or its article site names AI crawlers in robots.txt, it is read **through its public feed only**: it is never put in `PICTURES`, so its article pages are never opened (the owner's decision, 25 Dec 2026: "Allow RSS feeds only"). The checker marks these `FEED ONLY`, and fails if one is in `PICTURES`.
-Nothing is retried and no refusal is worked round. All 91 rows passed on 25 Dec 2026; 44 of them are feed only. A web page in place of a robots.txt (a robot check) counts as not read, never as a robots.txt without rules: Optica and Optics Express were taken out for this on 25 Dec 2026, although their feeds still answered.
+Nothing is retried and no refusal is worked round. All 93 rows passed on 25 Dec 2026; 44 of them are feed only. A web page in place of a robots.txt (a robot check) counts as not read, never as a robots.txt without rules: Optica and Optics Express were taken out for this on 25 Dec 2026, although their feeds still answered.
 
 Phys.org and Tech Xplore answer HTTP 429 when asked for many feeds many times at once (seen in testing with five pages open at the same moment). Do not test in bursts.
 
 Taken out on 25 Dec 2026: NASA's `science.nasa.gov/feed/` (lists every page it publishes, old archive pages included) and its technology feed, Astronomy Magazine (mostly sky guides), The Scientist, Smithsonian, Universe Today, and ScienceDaily (republishes releases from institutions now read directly).
 
+Sound (25 Dec 2026): the Acoustical Society of America's press releases (`acoustics.org/feed/`, only items it labels "… Press Release"; shown as "Lab or agency", the nearest of the four kinds for a learned society) and Physics World's acoustics section. The society's releases come in bursts around its two meetings a year, and Physics World has an acoustics story every month or two, so between meetings Spectral can again have nothing on sound.
+
 Tried on 24 and 25 Dec 2026 and not used:
+- for sound: the Journal of the Acoustical Society of America (`pubs.aip.org/asa/jasa` answers a script with a robot check, 403, so its feed address could not be read from it; the address was not guessed at), `acousticalsociety.org/feed/` (job adverts), Acoustics Today (a magazine issue twice a year, with obituaries and columns).
 - for Spectral in place of Optica: Frontiers in Photonics and in Acoustics (newest papers a month old), Physical Review Applied (mostly not about light), Advanced Photonics and Opto-Electronic Advances (no items at the addresses tried).
 - robots.txt disallows the feed: New Scientist, Sky & Telescope, Cold Spring Harbor.
 - robots.txt or the site refused or could not be read: **Nature** (robots.txt 503 on every try, though its feeds answer), JACS, A&A, IOP, Stanford, Oxford, Johns Hopkins, Columbia, Michigan, Pennsylvania, Toronto, UC Santa Cruz, UCL, Berkeley Lab, Argonne, JPL, PPPL, NOAA Research, USGS, Chemistry World, Symmetry, NIH.

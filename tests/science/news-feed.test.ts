@@ -181,6 +181,12 @@ describe('an article’s share picture', () => {
     expect(await ask(a, { [a]: [302, 'https://phys.org/x'] })).toEqual({ asked: [a], status: 200, img: null }); // read by feed only: never opened
     expect(await ask('https://phys.org/x', {})).toEqual({ asked: [], status: 400, img: null });
   });
+  it('reads the address to the quote it began with, in either order of the attributes', async () => {
+    const at = async (meta: string) => (await ask(a, { [a]: [200, `<head>${meta}</head>`] })).img;
+    expect(await at('<meta property="og:image" content="https://www.nasa.gov/saturn\'s-rings.jpg" />')).toBe("https://www.nasa.gov/saturn's-rings.jpg");
+    expect(await at("<meta content='https://www.nasa.gov/a.jpg?x=1&amp;y=2' property='og:image'>")).toBe('https://www.nasa.gov/a.jpg?x=1&y=2');
+    expect(await at('<meta property="og:image" content="/a.jpg">')).toBeNull();
+  });
 });
 
 describe('the page', () => {

@@ -59,7 +59,7 @@ test('A story can be filed in a list that survives a reload', async ({ page }) =
   await page.getByPlaceholder('New list').fill('Telescopes');
   await page.getByRole('button', { name: 'Create' }).click();
   await page.keyboard.press('Escape');
-  await expect(cards(page).first().getByRole('button', { name: 'Saved. Change its lists' })).toBeVisible();
+  await expect(cards(page).first().getByRole('button', { name: 'Saved. Change its lists' })).toBeFocused(); // Escape gives the keyboard back to the button
   await page.reload();
   await page.getByRole('button', { name: /Telescopes 1/ }).click();
   await expect(cards(page)).toHaveCount(1);
@@ -80,6 +80,28 @@ for (const height of [664, 568]) test(`On a phone ${height} high the list menu c
   await expect(page.getByPlaceholder('New list')).toBeInViewport({ ratio: 1 });
 });
 
+test('Leaving a list returns to the first story, and "Copied" does not follow to another list', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await serve(page);
+  await page.goto('/#/news/cosmic');
+  const first = await cards(page).first().getAttribute('data-u');
+  await cards(page).first().getByRole('button', { name: 'Add to a list' }).click();
+  await page.getByRole('dialog', { name: 'Add this story to a list' }).getByRole('button', { name: /Read later/ }).click();
+  await page.getByPlaceholder('New list').fill('Telescopes');
+  await page.getByRole('button', { name: 'Create' }).click();
+  await page.keyboard.press('Escape');
+  await page.locator('.news-feed').evaluate((el) => { el.scrollTop = el.clientHeight * 2; });
+  await page.getByRole('button', { name: /Read later 1/ }).click();
+  await page.getByRole('button', { name: 'Copy the list as text' }).click();
+  await expect(page.getByRole('button', { name: 'Copied' })).toBeVisible();
+  await page.getByRole('button', { name: /Telescopes 1/ }).click();
+  await expect(page.getByRole('button', { name: 'Copy the list as text' })).toBeVisible();
+  await page.locator('.news-feed').evaluate((el) => { el.scrollTop = el.scrollHeight; });
+  await page.getByRole('button', { name: 'Back to the feed' }).click();
+  await expect(cards(page).first()).toHaveAttribute('data-u', first!);
+  await expect.poll(() => page.locator('.news-feed').evaluate((el) => el.scrollTop)).toBe(0);
+});
+
 test('Remix puts unseen stories first; About lists the feeds and their answers', async ({ page }) => {
   await serve(page);
   await page.goto('/#/news/cosmic');
@@ -88,6 +110,8 @@ test('Remix puts unseen stories first; About lists the feeds and their answers',
   await page.getByRole('button', { name: /Remix/ }).click();
   await expect(page.locator('.news-note')).toContainText('remixed, unseen first');
   await expect(cards(page).first()).not.toHaveAttribute('data-u', first!);
+  const mixed = await cards(page).first().getAttribute('data-u');
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('vv.news.seen'))).toBe(JSON.stringify([first, mixed])); // the first card after Remix is seen too
   await page.getByRole('button', { name: 'About this feed' }).click();
   const about = page.getByRole('dialog', { name: 'About this feed' });
   await expect(about).toContainText('word for word');
@@ -99,6 +123,10 @@ test('Without the live feed the page says so and invents nothing', async ({ page
   await page.goto('/#/news');
   await expect(page.getByText('The live feed cannot be reached right now')).toBeVisible();
   await expect(cards(page)).toHaveCount(0);
+  await page.getByRole('button', { name: 'About this feed' }).click();
+  const about = page.getByRole('dialog', { name: 'About this feed' });
+  await expect(about).toContainText('not read');
+  await expect(about).not.toContainText('just now'); // nothing was read, so no time of reading is given
 });
 
 for (const width of [390, 1440]) test(`The feed fits the window at ${width}`, async ({ page }) => {

@@ -64,6 +64,7 @@ export const OUTLETS = {
   alma: ['ALMA Observatory', /^https:\/\/www\.almaobservatory\.org\//, 'lab'],
   fermilab: ['Fermilab', /^https:\/\/news\.fnal\.gov\//, 'lab'],
   nist: ['NIST', /^https:\/\/www\.nist\.gov\//, 'lab'],
+  asa: ['Acoustical Society of America', /^https:\/\/acoustics\.org\//, 'lab'], // a learned society: its releases on work shown at its meetings
   nsf: ['U.S. National Science Foundation', /^https:\/\/www\.nsf\.gov\//, 'lab'],
   noaa: ['NOAA', /^https:\/\/www\.noaa\.gov\//, 'lab'],
   scripps: ['Scripps Institution of Oceanography', /^https:\/\/scripps\.ucsd\.edu\//, 'lab'],
@@ -129,6 +130,7 @@ export const FILED = {
   wyss: { only: /^Press Releases$/ },
   noaa: { from: /^\/news(-release)?\// },
   physicsworld: { not: /^(Careers|Quiz)$/ },
+  asa: { only: /Press Release$/ }, // "191st Press Release": the meeting's number comes first
   ieee: { not: /^(Type-ti|Ieee-.*)$/i }, // "The Institute": IEEE's news for its own members
   techreview: { not: /^The Download$/, skip: /\/book-review/ },
   eos: { not: /^Eos en Español$/ }, // translations of stories already in the feed
@@ -142,7 +144,7 @@ export const FILED = {
  * Outlets whose feed carries no picture and whose article pages may be asked for their share picture (og:image) by
  * api/img.js: robots.txt allows the article for every client and names no AI crawler, and a plain request was answered.
  */
-export const PICTURES = ['nsf', 'nasa', 'esa', 'physicsworld', 'nist', 'fermilab', 'carbonbrief', 'eth', 'epfl', 'washington', 'ucla', 'illinois', 'alma', 'embl', 'wyss', 'scripps'];
+export const PICTURES = ['nsf', 'nasa', 'esa', 'physicsworld', 'nist', 'fermilab', 'carbonbrief', 'eth', 'epfl', 'washington', 'ucla', 'illinois', 'alma', 'embl', 'wyss', 'scripps', 'asa'];
 
 const etoc = (jc) => `https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=${jc}`;
 /** [outlet, feed address, topic] */
@@ -207,6 +209,8 @@ export const FEEDS = [
   ['mit', 'https://news.mit.edu/rss/topic/photonics', 'spectral'],
   ['physicsworld', 'https://physicsworld.com/c/optics-photonics/feed/', 'spectral'],
   ['physorg', 'https://phys.org/rss-feed/physics-news/optics-photonics/', 'spectral'],
+  ['asa', 'https://acoustics.org/feed/', 'spectral'], // sound: busiest around the society's two meetings a year
+  ['physicsworld', 'https://physicsworld.com/c/acoustics/feed/', 'spectral'], // sound: a story every month or two
 
   ['cell', 'https://www.cell.com/cell/inpress.rss', 'biologic'],
   ['currentbiology', 'https://www.cell.com/current-biology/inpress.rss', 'biologic'],

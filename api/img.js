@@ -26,8 +26,9 @@ export default async function handler(req, res) {
       let html = '';
       for await (const chunk of r.body) {
         html += dec.decode(chunk, { stream: true });
-        const m = html.match(/<meta[^>]+property=["']og:image["'][^>]*content=["']([^"']+)["']/i) || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*property=["']og:image["']/i);
-        if (m) { const v = ent(m[1]); if (/^https:\/\//.test(v)) img = v; break; }
+        // the address ends at the quote it began with: an apostrophe inside double quotes is part of it
+        const m = html.match(/<meta[^>]+property=["']og:image["'][^>]*?content=(?:"([^"]+)"|'([^']+)')/i) || html.match(/<meta[^>]+?content=(?:"([^"]+)"|'([^']+)')[^>]*property=["']og:image["']/i);
+        if (m) { const v = ent(m[1] ?? m[2]); if (/^https:\/\//.test(v)) img = v; break; }
         if (html.length > 4e5 || /<\/head>/i.test(html)) break;
       }
       ac.abort();

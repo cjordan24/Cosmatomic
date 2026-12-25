@@ -1,14 +1,14 @@
 # Handoff: science news feed
 
 ## Start here: instructions for the next phase (written 2026-12-25)
-The second version (better sources) is **released on both live sites** (25 Dec 2026, pull request #14, merge `6e58f7b`). Nothing is waiting to go out.
+The second version (better sources) is **released on both live sites** (25 Dec 2026, pull request #14, merge `6e58f7b`).
+**Waiting to go out:** the branch `news/sound-and-small-faults` (see "Third change" below): ask the owner, then pull request, preview, release.
 
 1. Start new work from a fresh branch off `origin/main`. Do not touch the main `Cosmatomic` folder or the other worktrees. This repository is **public**, and a merge to
    `main` publishes cosmatomic.vercel.app by itself; voyager-ventures is deployed by hand from a **fresh clone** (never a linked worktree). Ask the owner before each release.
 2. Open the live `#/news` once and look at "About this feed" for feeds that did not answer. Run `node research/news/check-feeds.mjs` once; a site that now refuses is taken out, as Optica was.
-3. Most useful next: something on sound for Spectral (4 feeds, 38 stories, none on sound). The Journal of the Acoustical Society of America at pubs.aip.org has not been tried: that
-   site's robots.txt allows feeds, but the journal's feed address was not found.
-4. Small faults ready to mend: the list under "Left as they are" below.
+3. Done on the branch: sound for Spectral, and the six small faults under "Left as they are" below.
+4. Next after that: the "Known leftovers" below (obituaries, sky guides and the like that still get through), and the owner's open points.
 
 ### Running the browser tests locally
 `npm run build`, then `npx vite preview --port 4199 --strictPort` and a temporary `tests/e2e/_tmp.config.ts`:
@@ -16,6 +16,21 @@ The second version (better sources) is **released on both live sites** (25 Dec 2
 Run it in four parts at once, evened out by the times in the last run's log (`file.spec.ts:line` arguments; about 9 minutes). `--shard=N/4` works too, but shard 3 holds a 7-minute test.
 `phase28.spec.ts:24` can fail while four parts run at once: run it again alone.
 Afterwards delete the temporary config, `git checkout -- screenshots`, remove the untracked `screenshots/phase-32/` the run creates, and stop the preview by its process id.
+
+## Third change: sound, and six small faults (2026-12-25, branch `news/sound-and-small-faults`, NOT released)
+On the branch, off `origin/main` at `c64ddd1`. Waiting for the owner's word before a pull request and a release.
+- Live `#/news` asked once before the work: all seven topics answered, 91 of 91 feeds, 816 stories. `check-feeds.mjs`: 91 of 91 passed, none refuses.
+- Sound for Spectral: the Acoustical Society of America's press releases (`acoustics.org/feed/`, 10 stories from 15 to 17 Dec, pictures from its article pages) and
+  Physics World's acoustics section (nothing in the last 14 days; its newest is 26 Nov). 93 feeds from 64 outlets. Spectral: 6 feeds, 48 stories.
+  The journal itself was not found: `pubs.aip.org/asa/jasa` answers a script with a robot check (403), and the feed address was not guessed at.
+- The society is shown as "Lab or agency", the nearest of the four kinds. The owner may want a fifth kind ("Society") instead.
+- Mended, each with a test that fails without the fix: "Copied" no longer follows to another list; leaving a list returns to the first story; the first card after Remix
+  is marked as seen; Escape in the list menu returns the keyboard to the + button; About gives no time of reading when nothing was read; an apostrophe in a share picture's address.
+
+VERIFIED on 25 Dec 2026: `npx tsc -b`, `npm run build`, `npm run data:validate` clean; `npx vitest run` 2,369 of 2,369; `check-feeds.mjs` 93 of 93;
+through the local preview the real Spectral feed and `/api/img` for a society article; browser suite against a local preview, four shards at once: 358 tests, 354 passed, 4 skipped, none failed (about 12 minutes);
+a society story seen by eye at 1440 and 390 px with its picture, no sideways scrolling, no page errors.
+UNKNOWN: not on a preview deployment; a real phone.
 
 ## Second version: better sources (2026-12-25, branch `news/better-sources`, released)
 The owner reported old archive pages shown as news and asked for university research, labs, journals and major media.

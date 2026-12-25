@@ -118,7 +118,7 @@ export default function NewsView({ topic }: { topic: string | null }) {
       if (!live) return;
       const good = res.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : []));
       setItems(spread(merge(good.map((a) => a.items))));
-      setInfo({ feeds: Object.assign({}, ...good.map((a) => a.feeds)) as Record<string, number | string>, at: Math.min(...good.map((a) => a.at)), missing: wanted.filter((_, i) => res[i].status === 'rejected') });
+      setInfo({ feeds: Object.assign({}, ...good.map((a) => a.feeds)) as Record<string, number | string>, at: good.length ? Math.min(...good.map((a) => a.at)) : 0, missing: wanted.filter((_, i) => res[i].status === 'rejected') });
       setState(good.length ? 'ok' : 'down');
       setMixed(false);
       setShown(BATCH);
@@ -127,7 +127,9 @@ export default function NewsView({ topic }: { topic: string | null }) {
     return () => { live = false; };
   }, [wanted, round]);
 
-  useLayoutEffect(() => { if (feed.current) feed.current.scrollTop = 0; }, [turn]);
+  // the first story again after each answer and whenever a list is opened or left
+  useLayoutEffect(() => { if (feed.current) feed.current.scrollTop = 0; }, [turn, open]);
+  useEffect(() => { setCopied(''); }, [open]);
 
   const list = open >= 0 ? lists[open] : null;
   const all = list ? list.items : items;
@@ -155,7 +157,8 @@ export default function NewsView({ topic }: { topic: string | null }) {
       }
     }, 500);
   }, [open]);
-  useEffect(() => { see(); return () => window.clearTimeout(timer.current); }, [see, cards.length, state]);
+  // `items` too: Remix changes the first card without a scroll
+  useEffect(() => { see(); return () => window.clearTimeout(timer.current); }, [see, cards.length, state, items]);
 
   const save = (next: StoryList[]) => { setLists(next); try { localStorage.setItem(LISTS_KEY, JSON.stringify(next)); } catch { /* storage full or off */ } };
   const toggle = (i: number, x: Story) => save(lists.map((l, j) => (j !== i ? l : { ...l, items: inList(l, x.u) ? l.items.filter((y) => y.u !== x.u) : [{ ...x, img: x.img || PICS.get(x.u) || '' }, ...l.items] })));
@@ -179,7 +182,12 @@ export default function NewsView({ topic }: { topic: string | null }) {
   useEffect(() => {
     if (!menu) return;
     const close = (e: Event) => { if (!(e.target as HTMLElement).closest?.('.news-menu, .news-add')) setMenu(null); };
-    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') setMenu(null); };
+    // Escape hands the keyboard back to the button that opened the menu, which would otherwise vanish with the focus in it
+    const esc = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      [...(feed.current?.querySelectorAll<HTMLElement>('.news-card[data-u]') ?? [])].find((c) => c.dataset.u === menu)?.querySelector<HTMLElement>('.news-add')?.focus();
+      setMenu(null);
+    };
     document.addEventListener('pointerdown', close);
     document.addEventListener('keydown', esc);
     return () => { document.removeEventListener('pointerdown', close); document.removeEventListener('keydown', esc); };
