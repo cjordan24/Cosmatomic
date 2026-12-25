@@ -1,0 +1,15 @@
+/* twelve tabs: they wrap over the middle column on wide screens and scroll sideways on phones (theme.css) */
+.camera-tabs { border-radius: 18px; }
+.camera-stage h2 { margin: 20px 0 4px; font-weight: 400; font-size: 15px; }
+.camera-stage svg.camera-svg { display: block; width: 100%; height: auto; background: #03050c; border-radius: 10px; border: 1px solid var(--line); }
+.camera-svg rect.tile { shape-rendering: crispEdges; }
+.camera-svg text { font-family: var(--font); font-size: 11px; fill: #c9d4e8; }
+.camera-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+@media (max-width: 600px) { .camera-svg text { font-size: 16px; } }
+@media (min-width: 901px) {
+  .camera-tabs { left: 354px; right: 444px; transform: none; flex-wrap: wrap; justify-content: center; }
+  .camera-tabs button { padding: 5px 9px; }
+  .center-stage.camera-stage { top: 84px; }
+  .camera-rays { grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); }
+}
+@media (min-width: 901px) and (max-width: 1240px) { .center-stage.camera-stage { top: 166px; } }

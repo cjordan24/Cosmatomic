@@ -1144,3 +1144,9 @@ Requested by the user: keep researching, add things that fit the subcategories, 
 - **Data explorer** (`src/modes/explore/`): six catalogues as one interface (`datasets.ts`), 3D scatter with log axes, category/number colouring, search, legend filtering, correlation and missing-value counts, deep-linkable state.
 - **Tests:** `tests/science/explore.test.ts` (8). Gate: tsc clean; vitest 1,517 passed; data:validate 0 failures; build ok. Playwright not run (browser download failed in this environment).
 
+## Light section: cameras (`#/spectral/camera`), 2026-12-25
+Requested by the owner: much more depth in the Light section, with pictures of the ways glass and camera tools bend light for a sensor or for film.
+- **View:** twelve tabs (pin-hole, aperture, aberrations, distortion, colour, long lenses, flare & coatings, filters, mirrors & prisms, shutters, sensor, film) in `src/modes/spectral/camera/`, each with drawings, sliders, readouts and a 3D scene (`s9/cameraBuilders.ts`). Physics in `core/physics/optics/camera.ts`.
+- **Sources added:** `southall-1918`, `derr-1906`, `mees-1921`, `nobel-2009-physics-background`. Every quotation was checked by script against the book texts.
+- **Registered:** Light menu, taxonomy, relationships, coverage rows and browser fixture, Life preset `spectral-camera`.
+- **Tests:** `tests/science/camera.test.ts` (27), one Life claim, `tests/e2e/camera.spec.ts` (3).

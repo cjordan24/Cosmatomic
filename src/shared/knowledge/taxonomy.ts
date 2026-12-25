@@ -128,6 +128,7 @@ export const TAXONOMY: TaxonomyNode[] = [
         id: 'observing', label: 'Observing the sky',
         children: [
           { id: 'telescopes', label: 'Telescopes', views: [{ label: 'Telescopes', route: '#/spectral/telescopes' }] },
+          { id: 'cameras', label: 'Cameras', views: [{ label: 'Cameras: glass, sensor & film', route: '#/spectral/camera' }] },
           { id: 'spectroscopy', label: 'Spectroscopy', views: [{ label: 'Spectroscopy', route: '#/spectral/spectroscopy' }] },
         ],
       },

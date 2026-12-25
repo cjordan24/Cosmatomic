@@ -201,6 +201,16 @@ export const PRESETS_SPECTRAL: LifePreset[] = [
     compare: { labels: ['Every cell', 'Coarse sensor (4 × 4)'], sameRun: true, subsampleB: 4 },
   },
   {
+    id: 'spectral-camera', key: 'spectral/camera', title: 'A stop with one opening',
+    question: 'Three spaceships fly at a wall with one opening. How many get through?',
+    expect: 'One. Without a wall all three pass: 27 live cells are behind it at generation 60. With the wall only the middle ship finds the opening: 9 live cells, one whole spaceship, are behind it. The other two leave 9 live cells in front.',
+    breaks: 'A camera’s stop lets through a cone of light and sets the blur and the brightness of the picture. Here a ship either fits the opening or breaks on the wall; there is no lens, no focus and no brightness.',
+    presentation: 'compare', w: 48, h: 24, boundary: 'dead', rule: CONWAY, seed: 'camera-stop', curve: true,
+    start: threeShips,
+    compare: { labels: ['No wall', 'Wall with one opening'], blocked: [null, (w, h) => s9Wall(w, h, 24, 7, 15)] },
+    regions: [{ label: 'Behind the wall (x ≥ 25)', rect: { x0: 25, y0: 0, x1: 47, y1: 23 } }],
+  },
+  {
     id: 'spectral-atmosphere', key: 'spectral/atmosphere', title: 'Ships through a haze',
     question: 'Three spaceships cross a band of scattered random cells. How many reach the far side?',
     expect: 'On board A, with a clear path, all three spaceships cross: 27 live cells are in the far region (x ≥ 30) at generation 60. On board B a sparse random band (10 % of its cells) stops them: only 4 live cells are in the far region at generation 60, while the board grows to 101 live cells.',

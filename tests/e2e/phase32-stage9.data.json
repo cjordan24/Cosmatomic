@@ -873,6 +873,54 @@
  },
  {
   "mode": "spectral",
+  "entry": "#/spectral/camera?do=3d&hole=1.5"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=aperture&do=3d&N=11"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=aberrations&do=3d&w1=8"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=distortion&do=3d&w2=15"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=colour&do=3d&fc=200"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=tele&do=3d&sep=70"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=flare&do=3d&nc=1.3"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=filters&do=3d&al=90"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=prisms&do=3d&tilt=6"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=shutter&do=3d&k=2"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=sensor&do=3d&Ns=16"
+ },
+ {
+  "mode": "spectral",
+  "entry": "#/spectral/camera?tab=film&do=3d&t=3"
+ },
+ {
+  "mode": "spectral",
   "entry": "#/spectral/atmosphere?do=3d&wl=650"
  },
  {
