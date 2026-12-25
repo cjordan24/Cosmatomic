@@ -69,7 +69,7 @@ describe('what counts as a source and as news', () => {
       row('guardian', 'Climate crisis made 12 extreme weather events worse in 2026, scientists find', 'https://www.theguardian.com/x'), row('bbc', 'Two species of butterfly declared extinct in UK this year', 'https://www.bbc.co.uk/news/articles/x'),
       row('physorg', 'Best of both worlds: Hybrid catalyst combines speed and stability', 'https://phys.org/x'), row('physorg', 'Watch a black hole tear apart a star in most detailed simulation yet', 'https://phys.org/x'),
       row('esa', 'Farewell, Gaia! Spacecraft operations come to an end', 'https://www.esa.int/x'), row('nasa', 'NASA’s Webb Telescope Turns 5', 'https://www.nasa.gov/x'),
-      row('optica', 'Correction of atmospheric turbulence with a deep neural network', 'https://opg.optica.org/x'), row('pnas', 'Retraction of dendritic spines during sleep consolidates memory', 'https://www.pnas.org/x'),
+      row('prl', 'Correction of atmospheric turbulence with a deep neural network', 'https://link.aps.org/x'), row('pnas', 'Retraction of dendritic spines during sleep consolidates memory', 'https://www.pnas.org/x'),
       row('caltech', 'Why some faces are remembered and others are not', 'https://www.caltech.edu/x'), row('ucla', 'How the brain moves its spotlight of attention', 'https://newsroom.ucla.edu/releases/x'),
     ]) expect(isNews(x), x.t).toBe(true);
   });

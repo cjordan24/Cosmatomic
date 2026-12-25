@@ -35,8 +35,6 @@ export const OUTLETS = {
   pnas: ['PNAS', /^https:\/\/www\.pnas\.org\//, 'journal'],
   prl: ['Physical Review Letters', /^https:\/\/link\.aps\.org\//, 'journal'],
   prx: ['Physical Review X', /^https:\/\/link\.aps\.org\//, 'journal'],
-  optica: ['Optica', /^https:\/\/opg\.optica\.org\//, 'journal'],
-  opex: ['Optics Express', /^https:\/\/opg\.optica\.org\//, 'journal'],
   cell: ['Cell', /^https:\/\/www\.cell\.com\//, 'journal'],
   currentbiology: ['Current Biology', /^https:\/\/www\.cell\.com\//, 'journal'],
   joule: ['Joule', /^https:\/\/www\.cell\.com\//, 'journal'],
@@ -205,8 +203,7 @@ export const FEEDS = [
   ['physorg', 'https://phys.org/rss-feed/physics-news/', 'atomic'],
   ['physorg', 'https://phys.org/rss-feed/chemistry-news/', 'atomic'],
 
-  ['optica', 'https://opg.optica.org/rss/optica_feed.xml', 'spectral'],
-  ['opex', 'https://opg.optica.org/rss/opex_feed.xml', 'spectral'],
+  ['prl', 'https://feeds.aps.org/rss/tocsec/PRL-AtomicMolecularandOpticalPhysics.xml', 'spectral'], // the journal's own section on light, atoms and molecules
   ['mit', 'https://news.mit.edu/rss/topic/photonics', 'spectral'],
   ['physicsworld', 'https://physicsworld.com/c/optics-photonics/feed/', 'spectral'],
   ['physorg', 'https://phys.org/rss-feed/physics-news/optics-photonics/', 'spectral'],

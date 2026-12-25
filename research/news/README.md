@@ -35,13 +35,14 @@ Run `node research/news/check-feeds.mjs` (all rows) or `node research/news/check
 1. the site's robots.txt was read and allows the feed's address for every client;
 2. the feed answers a plain request with HTTP 200 and dated items;
 3. if the feed's site or its article site names AI crawlers in robots.txt, it is read **through its public feed only**: it is never put in `PICTURES`, so its article pages are never opened (the owner's decision, 25 Dec 2026: "Allow RSS feeds only"). The checker marks these `FEED ONLY`, and fails if one is in `PICTURES`.
-Nothing is retried and no refusal is worked round. All 92 rows passed early on 25 Dec 2026; 45 of them are feed only. Later that day Optica's site answered its robots.txt with a robot check (its two feeds still answered): by rule 1 it then counts as not read, so the checker now gives 90 of 92. A web page in place of a robots.txt is never taken for one without rules.
+Nothing is retried and no refusal is worked round. All 91 rows passed on 25 Dec 2026; 44 of them are feed only. A web page in place of a robots.txt (a robot check) counts as not read, never as a robots.txt without rules: Optica and Optics Express were taken out for this on 25 Dec 2026, although their feeds still answered.
 
 Phys.org and Tech Xplore answer HTTP 429 when asked for many feeds many times at once (seen in testing with five pages open at the same moment). Do not test in bursts.
 
 Taken out on 25 Dec 2026: NASA's `science.nasa.gov/feed/` (lists every page it publishes, old archive pages included) and its technology feed, Astronomy Magazine (mostly sky guides), The Scientist, Smithsonian, Universe Today, and ScienceDaily (republishes releases from institutions now read directly).
 
 Tried on 24 and 25 Dec 2026 and not used:
+- for Spectral in place of Optica: Frontiers in Photonics and in Acoustics (newest papers a month old), Physical Review Applied (mostly not about light), Advanced Photonics and Opto-Electronic Advances (no items at the addresses tried).
 - robots.txt disallows the feed: New Scientist, Sky & Telescope, Cold Spring Harbor.
 - robots.txt or the site refused or could not be read: **Nature** (robots.txt 503 on every try, though its feeds answer), JACS, A&A, IOP, Stanford, Oxford, Johns Hopkins, Columbia, Michigan, Pennsylvania, Toronto, UC Santa Cruz, UCL, Berkeley Lab, Argonne, JPL, PPPL, NOAA Research, USGS, Chemistry World, Symmetry, NIH.
 - no feed at the addresses tried: CERN, SLAC, Oak Ridge, Brookhaven, Pacific Northwest, Ames, Max Planck, PSI, DESY, RIKEN, LIGO, HHMI, Allen Institute, ECMWF, Met Office, Cambridge, Imperial, Edinburgh, Manchester, Tokyo, Kyoto, Delft, Chicago, Brown, Duke, Rice, Carnegie Mellon, UC San Francisco, UC Davis.

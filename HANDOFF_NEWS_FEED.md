@@ -5,10 +5,6 @@ The second version (better sources) is **built and tested but uncommitted**. It 
 `~/Desktop/voyager ventures/Cosmatomic-news`, branch `news/better-sources`, based on `origin/main` `473b049`. Nothing is pushed or released;
 the live sites still run the first version, **including the NASA feed that shows old archive pages**.
 
-**Look at Optica first.** Its robots.txt was read early on 25 Dec 2026 (feeds allowed, AI crawlers named), then began to answer with a robot check, though its
-two feeds still answer. Run `node research/news/check-feeds.mjs https://opg.optica.org/rss/optica_feed.xml` once. If it is still not read, ask the owner whether to take both
-feeds out. Spectral would then have three feeds and no journal, which a unit test does not allow, so it would need another journal.
-
 1. In the worktree run `git status`, `git fetch` and `git log --oneline -3 origin/main`. If `main` moved, merge it into the branch and re-test.
    Do not touch the main `Cosmatomic` folder or the other worktrees.
 2. Tell the owner the state and ask before each of these: commit and push the branch; then a pull request; then the merge and the production deploy.
@@ -31,7 +27,7 @@ Afterwards delete the temporary config, `git checkout -- screenshots`, remove th
 The owner reported old archive pages shown as news and asked for university research, labs, journals and major media.
 The cause: NASA's `science.nasa.gov/feed/` lists every page it publishes, archive pages included; 7 of its 10 items were such pages.
 Owner's decision on sites that name AI crawlers: "Allow RSS feeds only" (read the public feed, never open an article page).
-- 92 feeds from 65 outlets: 17 journals, 10 universities, 13 laboratories and agencies, 25 news outlets (was 47 from 19). Each card names the kind.
+- 91 feeds from 63 outlets: 15 journals, 10 universities, 13 laboratories and agencies, 25 news outlets (was 47 from 19). Each card names the kind.
 - 14 days instead of 60. What is not news is left out by the outlets' own labels first, then by the form of the headline.
 - Newest day first, sources mixed within a day; the same headline from two outlets shown once; TeX in physics titles written as characters.
 - Rules, what was refused and what is still unchecked: `research/news/README.md`.
@@ -52,7 +48,7 @@ VERIFIED (commands run on 25 Dec 2026, after the review's fixes):
 - `npx tsc -b` and `npm run build` clean; `npx vitest run` 2,368 of 2,368; `npm run data:validate` passes.
 - Browser suite against a local preview: 357 tests, 353 passed the first time, 4 skipped (the hidden Time journey's own). Four parts evened out by the times of the last run took under 10 minutes.
   After it only `news.css` (the menu's width at 320 px) and the checker changed; the 10 news feed tests were run again and pass.
-- `node research/news/check-feeds.mjs`: 92 of 92, but Optica's two passed on a robot check (see above); the corrected checker refuses them. The other 55 sites' robots.txt were each read again: none was a robot check.
+- `node research/news/check-feeds.mjs`: all 91 feeds pass. Optica's two were taken out: its robots.txt began to answer with a robot check. The section of Physical Review Letters on atomic, molecular and optical physics took their place in Spectral. The other 55 sites' robots.txt were each read again: none was a robot check.
 - On saved copies of all feeds, before and after the review's fixes: the one story that left the page is the opinion piece.
 - Through the local preview: all seven topics answered, `/api/img` returned a picture for each outlet in `PICTURES` that had a story without one, and refused BBC, NYT, Phys.org and Science addresses (400).
 - The headlines each feed really sends were read by eye, both those kept and those dropped: about 770 stories, oldest 11 Dec 2026 (about 535 news, 160 papers, 45 university, 30 laboratory and agency).
@@ -60,8 +56,7 @@ VERIFIED (commands run on 25 Dec 2026, after the review's fixes):
 
 ### Not checked (UNKNOWN)
 - Whether Phys.org and the other new sites answer Vercel's servers: all readings so far were made from the owner's Mac. Read every topic on a preview before releasing.
-- Whether Optica's robot check is lasting.
-- The links of feed-only outlets (45 of the feeds) and of PNAS, BAMS, NOAA and Inside Climate News, which refuse scripts.
+- The links of feed-only outlets (44 of the feeds) and of PNAS, BAMS, NOAA and Inside Climate News, which refuse scripts.
 - A clean single load of `#/news` on this version: the only full page load showed 645 stories with 6 feeds not answering; the saved copies of the feeds give 772.
 - A real phone.
 
@@ -73,7 +68,7 @@ VERIFIED (commands run on 25 Dec 2026, after the review's fixes):
 
 ### Open with the owner
 - Commit, push, preview and release of this version: not yet approved.
-- Nature cannot be used while its robots.txt answers 503. Spectral has 5 feeds and nothing on sound.
+- Nature cannot be used while its robots.txt answers 503. Spectral has 4 feeds and nothing on sound.
 
 # First version (2026-12-24, released)
 
