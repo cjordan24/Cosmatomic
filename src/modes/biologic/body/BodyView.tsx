@@ -118,7 +118,7 @@ function HumanBody() {
   const toggle = (id: string) => { const h = new Set(hidden); h.has(id) ? h.delete(id) : h.add(id); setQuery({ hide: h.size ? [...h].join(',') : null }); };
   return (
     <>
-      <S9Link route="body" />
+      <S9Link route="body" low />
       <Panel id="body-list" className="left-panel" title="Organs">
         <ol className="life-list" aria-label="Organ list">
           {ORGANS.map((x) => (
@@ -138,15 +138,15 @@ function HumanBody() {
         <p className="note">Shown here: {[...new Set(ORGANS.map((x) => x.system))].join(', ')}. Muscles, glands, vessels and the reproductive and lymphatic organs are not in this model.</p>
         <p className="note" data-testid="biologic-p32-body-links"><a href="#/biologic/body?do=coverage">Anatomy coverage: 8 animals × systems</a> · <a href="#/biologic/zoom?do=journey">Heart → vessel → blood cell</a> · <a href="#/biologic/cells?do=division">Cell division in 3D</a> · <a href="#/sim/game-of-life?p=biologic">Game of Life experiment</a></p>
       </Panel>
-      <div className="center-stage" style={{ padding: 0 }}>
-        <div style={{ position: 'absolute', inset: 0 }} aria-label="3D human body" data-ready="1">
+      <div className="center-stage stage-split" style={{ padding: 0 }}>
+        <div className="stage-fill" aria-label="3D human body" data-ready="1">
           <Viewport camera={{ position: [0, 0.15, 2.8], fov: 40 }} flatView={<Suspense fallback={<Loading label="Loading the body model" />}><BodyFlat sel={sel} hidden={hidden} iso={iso} /></Suspense>}>
             <ambientLight intensity={0.55} /><directionalLight position={[2, 3, 4]} intensity={1.6} /><directionalLight position={[-3, -1, -2]} intensity={0.5} />
             <Suspense fallback={null}><BodyModel sel={sel} hidden={hidden} iso={iso} /></Suspense>
             <OrbitControls makeDefault enablePan target={[0, 0.15, 0]} minDistance={0.3} maxDistance={6} />
           </Viewport>
         </div>
-        <div className="stage-head" style={{ position: 'absolute', left: 16, top: 12, right: 16, pointerEvents: 'none' }}>
+        <div className="stage-head stage-head-over" style={{ top: 12 }}>
           <h1>The human body <ProvenanceBadge cls="observed" title="BodyParts3D 4.0 anatomical models (DBCLS), decimated for display" /></h1>
           <p className="note" style={{ maxWidth: 560 }}>Organs from BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (decimated). Drag to rotate, scroll to zoom, click an organ. <SourceLinks ids={['bodyparts3d']} /></p>
         </div>

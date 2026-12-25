@@ -263,8 +263,8 @@ export function TopBar() {
   const [moreOpen, setMoreOpen] = useState(false);
   return (
     <>
-      {/* environments (Phase 31) get the compact bar too: their env chip and the icon row otherwise overflow 1440 px */}
-      <header className={`topbar ${mode === 'cosmic' || mode === 'atomic' || mode === 'spectral' || mode === 'biologic' || mode === 'engineering' || mode === 'meteorology' || isEnvironment(mode) ? 'many-chips' : ''}`}>
+      {/* every page gets the compact bar: without it the tools ran past the edge on Explore, Index and Sources up to about 1690 px */}
+      <header className="topbar many-chips">
         <button className="brand" onClick={() => navigate('/')} aria-label="Voyager Ventures home"><Logo /><span className="wordmark">VOYAGER VENTURES</span></button>
         <nav className="mode-switch" aria-label="Mode">
           <button className={mode === 'atomic' ? 'active' : ''} onClick={() => navigate('/atomic')}>ATOMIC</button>
@@ -416,15 +416,15 @@ export function TopBar() {
           <button className={`icon-btn ${scaleOpen ? 'active' : ''}`} onClick={() => setScaleOpen((o) => !o)} aria-pressed={scaleOpen} aria-label="Scale" title="Universal scale navigator">⟷ <span className="hide-mobile">Scale</span></button>
           <button className="icon-btn" onClick={() => setSettingsOpen(true)} title="Settings & engine status" aria-label="Settings">⚙</button>
         </div>
-        {/* Phones: the five buttons above fold into one menu so the bar fits in 390 px */}
+        {/* Phones and windows below 1440 px: the buttons above fold into one menu so the bar fits (theme.css). Section links are for phones only. */}
         <div className="chip-menu mobile-only topbar-more">
           <button className={`icon-btn ${moreOpen ? 'active' : ''}`} aria-haspopup="menu" aria-expanded={moreOpen} aria-label="More" onClick={() => setMoreOpen((o) => !o)}>☰</button>
           {moreOpen && (
             <div className="chip-menu-list" role="menu" aria-label="More" style={{ right: 0, left: 'auto' }}>
               {mode === 'meteorology' && ([...METEOROLOGY_GROUPS.flatMap((g) => g.items), ...METEOROLOGY_CHIPS] as [string, string][]).map(([label, to]) =>
-                <button key={to} role="menuitem" className={metHere(path) === to ? 'active' : ''} onClick={() => { setMoreOpen(false); navigate(to); }}>☁ {label}</button>)}
+                <button key={to} role="menuitem" className={`phone-section ${metHere(path) === to ? 'active' : ''}`} onClick={() => { setMoreOpen(false); navigate(to); }}>☁ {label}</button>)}
               {mode === 'spectral' && ([['Atlas', '/spectral'], ...WAVE_ITEMS, ...RADIO_ITEMS, ...LIGHT_ITEMS, ['Fields', '/spectral/fields']] as [string, string][]).map(([label, to]) =>
-                <button key={to} role="menuitem" className={`/${path.join('/')}` === to ? 'active' : ''} onClick={() => { setMoreOpen(false); navigate(to); }}>〰 {label}</button>)}
+                <button key={to} role="menuitem" className={`phone-section ${`/${path.join('/')}` === to ? 'active' : ''}`} onClick={() => { setMoreOpen(false); navigate(to); }}>〰 {label}</button>)}
               {([['⌕ Librarian', () => window.dispatchEvent(new Event('librarian:open'))], ['🗂 Index', () => navigate('/index')], ['📖 Encyclopedia', () => setQuery({ enc: query.has('enc') ? null : 'index' })], ['🔗 Relationships', () => navigate('/relations')], ['📊 Data explorer', () => navigate('/explore')], ['📚 Sources', () => navigate('/sources')], ['📓 Notebook', () => navigate('/notebook')], ['📸 Snapshot this view', () => setSnapOpen(true)],
                 ['⟷ Scale', () => setScaleOpen((o) => !o)], ['⚙ Settings', () => setSettingsOpen(true)]] as [string, () => void][]).map(([label, act]) =>
                 <button key={label} role="menuitem" onClick={() => { setMoreOpen(false); act(); }}>{label}</button>)}

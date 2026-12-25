@@ -6,18 +6,16 @@ import { paths } from './model';
 export function Civilizations({ distance }: { distance: number }) {
   return <>
     <h3>Could civilizations miss one another?</h3>
-    <p>Fermi’s paradox asks why, if technological life spreads widely, we have no confirmed evidence of it. How long would two societies need to keep listening?</p>
+    <p>How long would two societies need to keep listening?</p>
     <Signal distance={distance}/>
     <p>The original sender could fall silent before we hear them. Their station must be listening when our reply arrives, and ours when their answer returns.</p>
-    <details><summary>Four ways to read silence</summary>
+    <details><summary>Two ways to read silence</summary>
       <StatusBadge status="speculative"/>
       <dl>
         <dt>Rare technology</dt><dd>Count independent detections in a well-defined sample of nearby systems.</dd>
-        <dt>Limited coverage</dt><dd>Measure the sky, frequencies and times actually searched at a given sensitivity.</dd>
-        <dt>Brief detectable phases</dt><dd>Revisit a candidate signal over years to check persistence.</dd>
-        <dt>Little expansion</dt><dd>Compare isolated signatures with clusters around neighboring stars.</dd>
+        <dt>Brief communicating phases</dt><dd>Some suggest a civilization might communicate for only a few hundred years, others far longer. Little is known about the real range.</dd>
       </dl>
-      <p>Each test misses some signals. Silence alone cannot tell us that every civilization meets the same fate.</p>
+      <p>Silence alone cannot tell us that every civilization meets the same fate.</p>
     </details>
   </>;
 }
@@ -43,8 +41,6 @@ export function Cosmos() {
       <h4>{name}</h4><p>{condition}</p><strong>How could we check?</strong><p>{test}</p>
     </div>
     <p><a href="#/time/entropy-box">Explore entropy</a> · <a href="#/time/expansion-grid">Model expansion up to today</a> · <a href="#/cosmic/universe">Inspect cosmic history</a></p>
-    <h4>Could future astronomers discover the Big Bang?</h4>
-    <p>If accelerated expansion continues long enough, the cosmic microwave background could stretch beyond local detection. Which observations should we preserve?</p>
     <a href="#/time?era=past&topic=cmb">Return to the ancient light →</a>
   </>;
 }

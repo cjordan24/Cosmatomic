@@ -32,8 +32,8 @@ export function schedule(refuse: boolean) {
 }
 
 export const paths = [
-  ['Standard · Continued expansion', 'M180 75 Q250 58 350 30', 'A positive cosmological constant (Λ) keeps expansion going. As stars fade, heat death becomes possible. Energy can remain even as the differences needed to do work disappear.', 'Do supernova distances across redshifts agree with a constant Λ?'],
+  ['Standard · Continued expansion', 'M180 75 Q250 58 350 30', 'A positive cosmological constant (Λ) keeps expansion going. One possible end is what Clausius called heat death: energy remains, spread evenly at a low temperature, and can no longer do work.', 'Do supernova distances across redshifts agree with a constant Λ?'],
   ['Alternative · Big Crunch', 'M180 75 Q280 47 330 145', 'Expansion would have to stop and reverse. A decrease in acceleration alone would leave galaxies moving apart.', 'Compare the expansion rate inferred from galaxy clustering at different epochs with models that allow a turnaround.'],
-  ['Alternative · Big Rip', 'M180 75 Q265 54 269 6', 'If phantom dark energy grows in density sufficiently and persistently, even bound systems could come apart in finite time.', 'Do distances and clustering together allow the sustained growth in density this would require?'],
-  ['Alternative · Bounce or cycles', 'M180 75 Q252 58 288 122 Q310 153 352 86', 'A contraction would need new physics to restart expansion. Repeating the process requires an additional mechanism.', 'Test a specific bounce model’s predictions for primordial fluctuations against the microwave sky.'],
+  ['Alternative · Big Rip', 'M180 75 Q265 54 269 6', 'If dark energy grew stronger, it could tear the universe apart, down to its atoms.', 'Do distances and clustering together allow the sustained growth in density this would require?'],
+  ['Alternative · Bounce or cycles', 'M180 75 Q252 58 288 122 Q310 153 352 86', 'A contraction would need new physics to restart expansion.', 'Test a specific bounce model’s predictions for primordial fluctuations against the microwave sky.'],
 ];

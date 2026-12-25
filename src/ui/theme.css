@@ -283,6 +283,8 @@ input[type='range'] { accent-color: var(--accent); }
 /* ---------- Phase 4: centre stage between side panels (reactions, materials, labs) ---------- */
 .text-input { flex: 1; width: 100%; height: 30px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.05); color: var(--text); font: inherit; font-size: 12.5px; }
 .center-stage { position: absolute; z-index: 5; top: 12px; bottom: 12px; left: 354px; right: 444px; overflow: auto; padding: 8px 8px 40px; }
+.stage-fill { position: absolute; inset: 0; }
+.stage-head-over { position: absolute; left: 16px; right: 16px; pointer-events: none; } /* a heading laid over a full-stage 3D view (body, proteins) */
 .stage-head h1 { margin: 4px 0 8px; font-weight: 300; font-size: 22px; letter-spacing: 0.04em; }
 .stage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 10px; }
 .equation { font-family: var(--mono); font-size: 14px; line-height: 1.6; color: var(--text); }
@@ -299,6 +301,10 @@ input[type='range'] { accent-color: var(--accent); }
 .plot text { fill: var(--text-dim); font-family: var(--font); font-size: 10px; }
 @media (max-width: 900px) {
   .center-stage { left: 8px; right: 8px; top: 8px; bottom: calc(40% + 16px); }
+  /* phones: the heading goes above the 3D view instead of over it, where it covered the model */
+  .center-stage.stage-split { display: flex; flex-direction: column; overflow: hidden; }
+  .stage-split > .stage-head-over { position: static; order: -1; margin: 0 16px; }
+  .stage-split > .stage-fill { position: relative; inset: auto; flex: 1; min-height: 0; }
 }
 .sources-page { position: absolute; inset: 0; overflow: auto; padding: 22px max(20px, 8vw) 60px; }
 .sources-page h1 { margin: 0 0 8px; font-weight: 300; letter-spacing: 0.24em; font-size: 16px; text-transform: uppercase; }
@@ -313,10 +319,12 @@ input[type='range'] { accent-color: var(--accent); }
 .topbar .search { min-width: 110px; flex-shrink: 1; }
 @media (max-width: 1500px) { .search { width: min(280px, 24vw); } }
 @media (max-width: 1280px) { .topbar .icon-btn .hide-mobile { display: none; } }
-/* Cosmic and Atomic have the most section chips: icon-only buttons below 1500 px so nothing overflows (Gates 7.1, E.1) */
-/* Five modes (Phase 15): below 1700 px the wordmark gives way to the logo and the mode buttons tighten, so section chips and tools still fit */
-@media (max-width: 1700px) { .topbar.many-chips .brand .wordmark { display: none; } .topbar.many-chips .mode-switch button { padding: 6px 10px; letter-spacing: 0.1em; } }
-@media (max-width: 1500px) { .topbar.many-chips .icon-btn .hide-mobile { display: none; } .topbar.many-chips .topbar-actions { gap: 4px; } .topbar.many-chips .icon-btn { padding: 0 7px; } .topbar.many-chips .search { width: min(116px, 8vw); min-width: 60px; } } /* two more icons (Librarian, Index) since the expansion merge, and the Phase 31 environment chip since the research merge: the search box gives up room so the biologic chips still fit at 1440 px */
+/* Cosmic and Atomic have the most section chips: icon-only buttons below 2200 px so nothing overflows (Gates 7.1, E.1) */
+/* Five modes (Phase 15): below 1800 px the wordmark gives way to the logo and the mode buttons tighten, so section chips and tools still fit */
+@media (max-width: 1799px) { .topbar.many-chips .brand .wordmark { display: none; } .topbar.many-chips .mode-switch button { padding: 6px 10px; letter-spacing: 0.1em; } }
+/* the tool names need about 2200 px beside the longest section row (Cosmic); below that the tools are icons and the search box shrinks to fit */
+@media (max-width: 2199px) { .topbar.many-chips .icon-btn .hide-mobile { display: none; } .topbar.many-chips .topbar-actions { gap: 4px; } .topbar.many-chips .icon-btn { padding: 0 7px; } .topbar.many-chips .search { min-width: 60px; } }
+@media (max-width: 1500px) { .topbar.many-chips .search { width: min(116px, 8vw); } } /* two more icons (Librarian, Index) since the expansion merge, and the Phase 31 environment chip since the research merge: the search box gives up room so the biologic chips still fit at 1440 px */
 .mode-spectral { --accent: #f5c76b; --accent-2: #ffb347; --accent-3: #ffe2a8; --accent-glow: rgba(245, 199, 107, 0.35); --bg-2: #160f05; }
 .mode-switch button.spectral.active { background: #f5c76b; color: #1a1205; }
 /* Biologic (Phase 11): emerald */
@@ -483,4 +491,17 @@ svg g[role="button"]:focus-visible { outline: 1px dashed var(--accent); }
   .portal.time, .portal.dimensions, .portal.perception, .portal.traditions { grid-column: auto; }
   .portal.time, .portal.dimensions, .portal.perception, .portal.traditions { border-left: 0; }
   .portal.time .portal-text, .portal.dimensions .portal-text, .portal.perception .portal-text, .portal.traditions .portal-text { bottom: 10%; }
+}
+
+/* ---------- laptop top bar: below 1440 px the tools fold into ☰, below 1200 px the modes fold into one menu, so nothing runs off the right edge ---------- */
+@media (min-width: 901px) {
+  .topbar-more .phone-section { display: none; }
+}
+@media (min-width: 901px) and (max-width: 1439px) {
+  .topbar .topbar-actions { display: none; }
+  .topbar .topbar-more { display: inline-flex !important; }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  .topbar .mode-switch { display: none; }
+  .topbar .mode-menu { display: inline-flex !important; }
 }

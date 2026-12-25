@@ -26,10 +26,10 @@ export const readings = {
   cmb: { concepts: ['cosmic-time-and-age-of-universe'], sources: ['planck-2018-vi'], pending: 'Last scattering and structure formation' },
   comet: { concepts: ['keplers-laws-of-planetary-motion', 'relativity-of-simultaneity', 'light-cones-and-causality', 'influences-on-felt-time'], sources: [], pending: 'Historical comet reports and return' },
   work: { concepts: [], sources: [], pending: 'Ethical perspectives' },
-  worlds: { concepts: ['reconstructive-memory-and-false-memory'], sources: [], pending: 'The four works and future thinking studies' },
-  choices: { concepts: [], sources: ['nca5-front'], pending: 'Demographic revision and task exposure' },
-  signals: { concepts: ['light-cones-and-causality'], sources: [], pending: 'Detectability and search coverage' },
-  cosmos: { concepts: ['expanding-universe-hubble-law', 'arrow-of-time'], sources: ['planck-2018-vi'], pending: 'Alternative endings and future detectability' },
+  worlds: { concepts: ['reconstructive-memory-and-false-memory'], sources: [], pending: 'The three works and future thinking studies' },
+  choices: { concepts: [], sources: ['nca5-front'], pending: 'Kinds of future' },
+  signals: { concepts: ['light-cones-and-causality'], sources: [], pending: 'Length of communicating phases' },
+  cosmos: { concepts: ['expanding-universe-hubble-law', 'arrow-of-time'], sources: ['planck-2018-vi'], pending: 'Alternative endings' },
 };
 
 export function Reading({ topic }: { topic: keyof typeof readings }) {

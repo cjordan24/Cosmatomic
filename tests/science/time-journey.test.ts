@@ -54,9 +54,20 @@ test('offline rendering includes investigations, links, social comparisons and a
     }
   }
   expect(renderToStaticMarkup(createElement(Work))).toContain('2 hours of overlap');
-  expect(renderToStaticMarkup(createElement(Worlds))).toContain('Metropolis');
+  expect(renderToStaticMarkup(createElement(Worlds))).toContain('Parable of the Sower');
   expect(renderToStaticMarkup(createElement(Choices))).toContain('What has to hold?');
   expect(renderToStaticMarkup(createElement(Civilizations,{distance:100}))).toContain('+200');
   const cosmos = renderToStaticMarkup(createElement(Cosmos));
   for (const [name] of paths) expect(cosmos).toContain(name);
+});
+
+test('claims cut by the source ruling stay out, and case links follow their cases', () => {
+  const choices = renderToStaticMarkup(createElement(Choices));
+  const html = [Worlds, Cosmos].map(C => renderToStaticMarkup(createElement(C))).join('') + choices
+    + renderToStaticMarkup(createElement(Civilizations,{distance:100})) + paths.flat().join(' ');
+  expect(html).not.toMatch(/Metropolis|California|700 million|80% chance|layoffs|feared future|Fermi|Little expansion|Limited coverage|As stars fade|phantom|additional mechanism|beyond local detection/i);
+  const [, coasts, automation, breakdown] = choices.split('<summary>');
+  expect(coasts).toContain('tab=sea');
+  expect(automation).toContain('topic=work');
+  expect(breakdown).not.toContain('<a ');
 });
