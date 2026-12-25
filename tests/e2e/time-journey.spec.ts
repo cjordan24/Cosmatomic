@@ -71,7 +71,7 @@ for (const width of [390,1440]) test(`Time chapters and controls at ${width}`, a
     }
   }
   await j.getByRole('button',{name:/Big Rip/}).click();
-  await expect(j.locator('.tj-panel')).toContainText('phantom');
+  await expect(j.locator('.tj-panel')).toContainText('tear the universe apart');
   await j.getByRole('link',{name:/ancient light/}).click();
   await expect(page).toHaveURL(/era=past&topic=cmb/);
 });

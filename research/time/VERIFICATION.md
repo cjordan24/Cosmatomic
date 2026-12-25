@@ -2,7 +2,7 @@
 
 **This is not an independent review.** The same assistant chose the sources, judged whether they support the text, and rechecked its own work. All 57 quotes were found again on 41 freshly downloaded pages, but that proves only that the words are there. Someone else should compare the quotes with the claims before release.
 
-The journey is still hidden. No site text, code or source records were changed; every wording below is a proposal. All claims, quotes and URLs are in `evidence.json`. Pages were read only with `research/expansion/tools/pagetext.py`; sites that refused it were not reached another way.
+The journey is still hidden. The ruling below has since been applied to its code (2026-12-24); no source records were changed. "Now" in the numbered list means the wording before that. All claims, quotes and URLs are in `evidence.json`. Pages were read only with `research/expansion/tools/pagetext.py`; sites that refused it were not reached another way.
 
 ## Owner's ruling, 2026-12-24
 The owner said to "rule against any sources that can't be verified". This is applied to **all 12 borderline sources: none is allowed**. Their quotes were found on the pages, but none is a source type the brief clearly accepts. Where this section differs from the text below, this section holds; every "alternative" below is dropped.
@@ -28,7 +28,12 @@ After the ruling: **30 claims keep their wording, 8 are reworded, 11 are cut.** 
 
 The Big Rip wording rests on NASA, The Fate of the Universe: Three Scenarios: <https://science.nasa.gov/asset/hubble/the-fate-of-the-universe-three-scenarios/>, "if Dark Energy became stronger than Einstein's predictions, the universe would be torn apart".
 
-None of this has been applied to the hidden journey's code yet.
+**Applied to the hidden journey's code on 2026-12-24.** Text that depended on a cut claim went with it:
+- Parable of the Sower: the reading's lines on unequal safety and finding safety in strangers, which relied on the cut plot.
+- Automation: "What is measured?" now says "Nothing yet. Both workplaces are imagined."
+- Silence: "Limited coverage" and "Little expansion" are gone, so the heading says two ways, not four. "Each test misses some signals" is gone too.
+- Cosmic fates: the heading "Could future astronomers discover the Big Bang?" is gone, and two pointers to that paragraph were reworded.
+- The "Pending source verification" notes no longer name cut topics. The notes themselves, and "Review draft", remain.
 
 ## Result before the ruling: 49 claims
 - 40 supported: 30 by source types the brief lists, 10 resting at least partly on a source type the owner has not ruled on
@@ -153,4 +158,4 @@ Kept as a record of the arguments; the last column applies, as refined in the ru
 - Shrikanth et al. (2018) itself was not read, only descriptions of it in later papers.
 
 ## Before showing the journey
-Independent review; the rewordings and cuts applied to the journey; source records through the pipeline (R*.json, verify31.py, gen31.py); replacing the "Pending source verification" and "Review draft" lines; then the README steps and tests.
+Independent review; source records through the pipeline (R*.json, verify31.py, gen31.py); replacing the "Pending source verification" and "Review draft" lines; then the README steps and tests.

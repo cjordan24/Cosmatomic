@@ -15,7 +15,7 @@ function Future({ topic, distance }: { topic: string; distance: number }) {
   const key = topic as keyof typeof pages;
   return <>
     <h2>Who gets to call a future good?</h2>
-    <p>Start with a working day, compare imagined societies, then test projections. Or ask how far a signal can reach and what evidence will last.</p>
+    <p>Start with a working day, compare imagined societies, then test projections. Or ask how far a signal can reach and what could happen to the universe.</p>
     {pages[key]}<Reading topic={key}/>
   </>;
 }

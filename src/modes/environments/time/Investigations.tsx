@@ -27,9 +27,9 @@ export function Past({ light, step }: { light: boolean; step: number }) {
       <p>Read the peaks as strength of temperature variation by angular scale. Higher multipoles correspond to finer patterns on the sky.</p></>,
     <><p>The photons trace a surface of last scattering. They cannot show the initial instant or settle how expansion ends.</p>
       <strong>What would change this interpretation?</strong><p>Compare the clustering of galaxies today with what the early fluctuations should have grown into.</p>
-      <a href="#/time?era=future&topic=cosmos">Will the evidence survive?</a></>,
+      <a href="#/time?era=future&topic=cosmos">What could happen to the universe?</a></>,
   ] : [
-    <><Track/><p>Count the toe marks. The foot pressed into sediment. Burial protected the impression as the layers hardened into rock.</p></>,
+    <><Track/><p>Count the toe marks. The foot pressed into sediment. The sediment could dry and harden, and new sediment could fill the print.</p></>,
     <p>Look beyond a single print. Repeated pairs of front and hind impressions suggest a four-footed animal walking across the surface. Can that tell us its species?</p>,
     <><p>The rock predates the known tortoise fossil record. That makes the old tortoise attribution hard to defend. <i>Chelichnus</i> names a kind of trace. Different animals could leave similar prints.</p>
       <strong>What would change this interpretation?</strong><p>Could associated bones fit the toes, stride and age of this trackway?</p></>,
