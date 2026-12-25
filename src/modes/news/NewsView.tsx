@@ -9,7 +9,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type FormEvent, type RefObject } from 'react';
 import { navigate } from '@/shared/router';
 import { FEEDS, PICTURES, TOPICS, type TopicKey } from '@/shared/news/feeds';
-import { LISTS_KEY, SEEN_KEY, TOPIC_COLOR, TOPIC_KEYS, ago, day, inList, isTopic, listText, merge, outletName, readLists, readSeen, remix, stories, type Story, type StoryList } from './model';
+import { LISTS_KEY, SEEN_KEY, TOPIC_COLOR, TOPIC_KEYS, ago, day, inList, isTopic, kindName, listText, merge, outletName, readLists, readSeen, remix, spread, stories, type Story, type StoryList } from './model';
 import './news.css';
 
 type Answer = { at: number; items: Story[]; feeds: Record<string, number | string> };
@@ -55,7 +55,7 @@ function Picture({ x, root }: { x: Story; root: RefObject<HTMLDivElement | null>
   if (gone) return null;
   return (
     <figure className={`news-fig ${src ? '' : 'wait'}`} ref={fig}>
-      {src && <img src={src} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setGone(true)} />}
+      {src && <img src={src} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setGone(true)} onLoad={(e) => { if (e.currentTarget.naturalWidth <= 260) fig.current?.classList.add('small'); }} />}
       <figcaption>Picture: {outletName(x.o)}</figcaption>
     </figure>
   );
@@ -68,8 +68,17 @@ function SaveMenu({ x, lists, toggle, create }: { x: Story; lists: StoryList[]; 
     if (input.value.trim()) create(input.value, x);
     input.value = '';
   };
+  // the menu may be longer than a short card, so it is moved up as far as it takes to stay on the screen
+  const box = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const m = box.current, f = m?.closest('.news-feed');
+    if (!m || !f) return;
+    m.style.marginTop = '0';
+    const past = m.getBoundingClientRect().bottom - f.getBoundingClientRect().bottom + 8;
+    if (past > 0) m.style.marginTop = `${-past}px`;
+  }, [lists.length]);
   return (
-    <div className="news-menu" role="dialog" aria-label="Add this story to a list">
+    <div ref={box} className="news-menu" role="dialog" aria-label="Add this story to a list">
       <p>Add to a list</p>
       {lists.map((l, i) => (
         <button key={l.n} type="button" aria-pressed={inList(l, x.u)} onClick={() => toggle(i, x)}>
@@ -108,7 +117,7 @@ export default function NewsView({ topic }: { topic: string | null }) {
     Promise.allSettled(wanted.map(ask)).then((res) => {
       if (!live) return;
       const good = res.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : []));
-      setItems(merge(good.map((a) => a.items)));
+      setItems(spread(merge(good.map((a) => a.items))));
       setInfo({ feeds: Object.assign({}, ...good.map((a) => a.feeds)) as Record<string, number | string>, at: Math.min(...good.map((a) => a.at)), missing: wanted.filter((_, i) => res[i].status === 'rejected') });
       setState(good.length ? 'ok' : 'down');
       setMixed(false);
@@ -181,7 +190,7 @@ export default function NewsView({ topic }: { topic: string | null }) {
   const note = list ? `Saved in this browser: ${list.n}`
     : state === 'loading' ? 'Reading the feeds…'
     : state === 'down' ? 'The live feed cannot be reached'
-    : `${mixed ? 'Remixed, unseen first' : 'Newest first'} · ${items.length} stories · ${key === 'all' ? 'all topics' : TOPICS[key][1].toLowerCase()}${failed ? ` · ${failed} ${failed > 1 ? 'feeds' : 'feed'} did not answer` : ''}${info.missing.length ? ` · not reached: ${info.missing.map((k) => TOPICS[k][0]).join(', ')}` : ''}`;
+    : `${items.length} stories · ${key === 'all' ? 'all topics' : TOPICS[key][1].toLowerCase()} · ${mixed ? 'remixed, unseen first' : 'newest first'}${failed ? ` · ${failed} ${failed > 1 ? 'feeds' : 'feed'} did not answer` : ''}${info.missing.length ? ` · not reached: ${info.missing.map((k) => TOPICS[k][0]).join(', ')}` : ''}`;
 
   return (
     <div className="news-page" style={{ '--accent': color } as CSSProperties}>
@@ -214,13 +223,14 @@ export default function NewsView({ topic }: { topic: string | null }) {
           const isSaved = lists.some((l) => inList(l, x.u));
           return (
             <article className="news-card" key={x.u} data-u={x.u} aria-posinset={i + 1} aria-setsize={-1} style={{ '--k': TOPIC_COLOR[x.k] } as CSSProperties}>
-              <div className="news-clip">
+              <div className={`news-clip ${menu === x.u ? 'open' : ''}`}>
                 <button type="button" className={`news-add ${isSaved ? 'in' : ''}`} aria-haspopup="dialog" aria-expanded={menu === x.u} aria-label={isSaved ? 'Saved. Change its lists' : 'Add to a list'} title={isSaved ? 'Saved. Change its lists' : 'Add to a list'} onClick={() => setMenu(menu === x.u ? null : x.u)}>{isSaved ? '✓' : '+'}</button>
                 {menu === x.u && <SaveMenu x={x} lists={lists} toggle={toggle} create={create} />}
                 <Picture x={x} root={feed} />
                 <div className="news-in">
                   <div className="news-meta">
                     <span className="pub">{outletName(x.o)}</span>
+                    <span className="kind">{kindName(x.o)}</span>
                     <button type="button" className="k" onClick={() => go(x.k)} title={`Only ${TOPICS[x.k][1].toLowerCase()}`}>{TOPICS[x.k][0]}</button>
                     <span>{ago(x.ts) ? `${ago(x.ts)} · ` : ''}{day(x.d)}</span>
                   </div>
@@ -276,6 +286,7 @@ export default function NewsView({ topic }: { topic: string | null }) {
           <div className="news-about-in">
             <h2>About this feed</h2>
             <p>These are live headlines from the outlets' own RSS feeds, read again at most every 15 minutes. Each headline is the outlet's, word for word, and links to its article. The short summary and the picture are the outlet's too, taken from its feed or from its article's share picture, and credited. No article text is copied and nothing here is written or checked by Voyager Ventures: a headline is news, not one of this site's sourced values.</p>
+            <p>Sources are scientific journals, major universities, laboratories and agencies, and established news outlets, and each card says which. The newest day comes first; within a day, outlets and kinds of source are mixed so that no single one fills the screen. Stories older than two weeks are left out. So are corrections, pictures of the day, podcasts, videos, opinion, paid pieces, lists of the year, and universities' news about their own people: first by the outlet's own labels, then by the form of the headline, so an odd one can still slip through. A journal entry is the paper itself, not a news report about it.</p>
             <p>A story's topic is the section its outlet filed it under, never a guess from its words. Only feeds whose sites allow them to be read are used. Lists and seen stories stay in this browser; there are no accounts.</p>
             {(key === 'all' ? TOPIC_KEYS : [key]).map((k) => (
               <section key={k}>
@@ -283,7 +294,7 @@ export default function NewsView({ topic }: { topic: string | null }) {
                 <ul>
                   {FEEDS.filter((f) => f[2] === k).map(([o, url]) => {
                     const got = info.feeds[url];
-                    return <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{outletName(o)}</a> <code>{url.replace(/^https:\/\/(www\.)?/, '')}</code> <span className={typeof got === 'number' ? 'ok' : 'bad'}>{typeof got === 'number' ? `${got} ${got === 1 ? 'story' : 'stories'}` : got ? `did not answer (${got})` : state === 'ok' && !info.missing.includes(k) ? 'no answer recorded' : 'not read'}</span></li>;
+                    return <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{outletName(o)}</a> <em>{kindName(o)}</em> <code>{url.replace(/^https:\/\/(www\.)?/, '')}</code> <span className={typeof got === 'number' ? 'ok' : 'bad'}>{typeof got === 'number' ? `${got} ${got === 1 ? 'story' : 'stories'}` : got ? `did not answer (${got})` : state === 'ok' && !info.missing.includes(k) ? 'no answer recorded' : 'not read'}</span></li>;
                   })}
                 </ul>
               </section>

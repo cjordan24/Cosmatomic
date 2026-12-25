@@ -25,6 +25,7 @@ test('All science merges the topics, newest first, and names what could not be r
   await expect(cards(page).first()).toContainText('Headline eso 1');
   await expect(cards(page).first().locator('.k')).toHaveText('Cosmic'); // filed under two topics: shown once, under the narrower one
   await expect(cards(page).first().getByRole('link', { name: 'Headline eso 1' })).toHaveAttribute('href', 'https://www.eso.org/story-1');
+  await expect(cards(page).first().locator('.kind')).toHaveText('Lab or agency');
   await expect(cards(page)).toHaveCount(24); // the first batch of 33
   await expect(page.locator('.news-note')).toContainText('33 stories');
   await expect(page.locator('.news-note')).toContainText('not reached: Meteorology');
@@ -65,13 +66,27 @@ test('A story can be filed in a list that survives a reload', async ({ page }) =
   await expect(page.getByText('1 saved in “Telescopes”')).toBeVisible();
 });
 
+for (const height of [664, 568]) test(`On a phone ${height} high the list menu can be reached to its end`, async ({ page }) => {
+  await page.setViewportSize({ width: height === 568 ? 320 : 390, height });
+  await serve(page);
+  await page.route('**/api/news?topic=cosmic', (route) => route.fulfill({ json: { at: new Date().toISOString(), topic: 'cosmic', feeds: {}, items: [row('eso', 'www.eso.org', 1, { s: '' }), row('eso', 'www.eso.org', 2)] } }));
+  await page.addInitScript(() => localStorage.setItem('vv.news.lists', JSON.stringify(['One', 'Two', 'Three'].map((n) => ({ n, items: [] })))));
+  await page.goto('/#/news/cosmic');
+  await cards(page).first().getByRole('button', { name: 'Add to a list' }).click();
+  await page.getByPlaceholder('New list').click({ timeout: 5000 }); // a short card used to cut the menu off above this
+  await page.getByPlaceholder('New list').fill('Telescopes');
+  await page.getByRole('button', { name: 'Create' }).click({ timeout: 5000 });
+  await expect(page.locator('.news-menu').getByRole('button', { name: /Telescopes/, pressed: true })).toBeVisible();
+  await expect(page.getByPlaceholder('New list')).toBeInViewport({ ratio: 1 });
+});
+
 test('Remix puts unseen stories first; About lists the feeds and their answers', async ({ page }) => {
   await serve(page);
   await page.goto('/#/news/cosmic');
   const first = await cards(page).first().getAttribute('data-u');
-  await page.waitForTimeout(900); // the first story has been on screen: it is seen
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('vv.news.seen'))).toBe(JSON.stringify([first])); // on screen for half a second: seen
   await page.getByRole('button', { name: /Remix/ }).click();
-  await expect(page.locator('.news-note')).toContainText('Remixed, unseen first');
+  await expect(page.locator('.news-note')).toContainText('remixed, unseen first');
   await expect(cards(page).first()).not.toHaveAttribute('data-u', first!);
   await page.getByRole('button', { name: 'About this feed' }).click();
   const about = page.getByRole('dialog', { name: 'About this feed' });

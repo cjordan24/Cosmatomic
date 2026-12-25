@@ -20,9 +20,12 @@
 .news-fig { order: 2; flex: 0 0 42%; min-width: 0; margin: 0; }
 .news-fig img { display: block; width: 100%; aspect-ratio: 4 / 3; max-height: calc(100dvh - 260px); object-fit: cover; border-radius: 10px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.04); }
 .news-fig.wait::before { content: ""; display: block; aspect-ratio: 4 / 3; max-height: calc(100dvh - 260px); border-radius: 10px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.04); }
+/* a feed's thumbnail is shown near its own size rather than stretched into a blur */
+.news-fig.small { flex-basis: 260px; }
 .news-fig figcaption { margin-top: 6px; text-align: right; font-size: 11px; color: var(--text-faint); }
 .news-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; padding-right: 34px; font-size: 12.5px; color: var(--text-dim); }
 .news-meta .pub { font-weight: 600; color: var(--text); }
+.news-meta .kind { padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px; font-size: 11px; }
 .news-meta .k { border: 0; background: none; padding: 0; cursor: pointer; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--k, var(--accent)); }
 .news-meta .k:hover { text-decoration: underline; }
 .news-h { display: block; margin: 12px 0 14px; font-weight: 500; font-size: clamp(23px, 3.1vw, 42px); line-height: 1.12; letter-spacing: -0.01em; color: var(--text); text-decoration: none; text-wrap: balance; }
@@ -40,7 +43,7 @@
 .news-add { position: absolute; top: 10px; right: 10px; z-index: 3; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line-strong); background: var(--glass-strong); color: var(--text); font-size: 20px; line-height: 1; cursor: pointer; }
 .news-add:hover, .news-add[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
 .news-add.in { background: var(--accent); border-color: var(--accent); color: #04101a; font-size: 16px; }
-.news-menu { position: absolute; top: 54px; right: 10px; z-index: 4; width: min(290px, calc(100% - 20px)); max-height: min(60dvh, 360px); overflow: auto; display: grid; gap: 2px; padding: 10px; border: 1px solid var(--line-strong); border-radius: 12px; background: #0a0f1f; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5); }
+.news-menu { position: absolute; top: 54px; right: 10px; z-index: 4; width: min(290px, calc(100% - 20px)); max-height: min(60dvh, 360px); overflow: auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; padding: 10px; border: 1px solid var(--line-strong); border-radius: 12px; background: #0a0f1f; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5); }
 .news-menu p { margin: 0 0 6px; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-faint); }
 .news-menu > button { display: flex; align-items: center; gap: 8px; padding: 9px 8px; border: 0; border-radius: 7px; background: none; color: var(--text-dim); font-size: 13.5px; text-align: left; cursor: pointer; }
 .news-menu > button:hover { background: rgba(255, 255, 255, 0.06); color: var(--text); }
@@ -50,7 +53,7 @@
 .news-menu .n { margin-left: auto; font-family: var(--mono); font-size: 11px; opacity: 0.7; }
 .news-menu form { display: flex; gap: 6px; margin-top: 8px; }
 .news-menu input { flex: 1; min-width: 0; height: 34px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.05); color: var(--text); font: inherit; font-size: 16px; }
-.news-menu form button { padding: 0 12px; border-radius: 8px; border: 1px solid var(--line-strong); background: rgba(255, 255, 255, 0.06); cursor: pointer; }
+.news-menu form button { flex: none; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line-strong); background: rgba(255, 255, 255, 0.06); cursor: pointer; }
 
 .news-nav { position: absolute; right: 14px; bottom: 22px; z-index: 2; display: grid; gap: 8px; }
 .news-nav button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--glass-strong); color: var(--text); font-size: 17px; cursor: pointer; }
@@ -65,6 +68,7 @@
 .news-about p { margin: 0 0 10px; font-size: 13px; line-height: 1.55; color: var(--text-dim); }
 .news-about ul { list-style: none; margin: 0; padding: 0; }
 .news-about li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 12.5px; }
+.news-about li em { font-style: normal; color: var(--text-faint); font-size: 11.5px; }
 .news-about code { font-family: var(--mono); font-size: 11px; color: var(--text-faint); overflow-wrap: anywhere; }
 .news-about li span { margin-left: auto; font-size: 11.5px; white-space: nowrap; }
 .news-about li .ok { color: var(--accent-3); }
@@ -77,10 +81,12 @@
   .news-note { text-align: left; padding: 0 14px; flex: none; }
   .news-card { padding: 12px 10px; }
   .news-clip { flex-direction: column; align-items: stretch; gap: 12px; max-height: 100%; padding: 16px 14px; overflow: hidden; }
+  .news-clip.open { overflow: visible; z-index: 2; } /* or the list menu is cut off at the end of a short card */
   .news-in { flex: none; padding-left: 14px; }
   .news-fig { order: 0; flex: none; }
   .news-fig img, .news-fig.wait::before { aspect-ratio: 16 / 9; max-height: 30dvh; }
   .news-h { font-size: clamp(21px, 6vw, 30px); }
   .news-s { font-size: 14.5px; margin-bottom: 12px; }
   .news-foot .hint, .news-nav { display: none; }
+  .news-fig.small { width: 200px; flex: none; }
 }

@@ -1,6 +1,6 @@
 # Science news feed (`#/news`)
 
-Live headlines from science outlets' own RSS and Atom feeds: all of science at `#/news`, and one feed per topic at
+Live headlines from journals', universities', laboratories' and news outlets' own RSS and Atom feeds: all of science at `#/news`, and one feed per topic at
 `#/news/<topic>` (general, cosmic, atomic, spectral, biologic, engineering, meteorology). Brought over from the Lodestar
 Network Feed on 24 Dec 2026 at the owner's request.
 
@@ -11,6 +11,16 @@ Network Feed on 24 Dec 2026 at the owner's request.
   site's sourced values, and the page says so under "About this feed".
 - A story's topic is the section its outlet filed it under, never a keyword guess. A story in two topics is shown once
   under the mode's topic rather than "General science".
+- Four kinds of source, shown on each card (`KINDS`; the owner's request, 25 Dec 2026): journals, universities, laboratories and agencies, news outlets.
+- Nothing older than 14 days. At most 25 stories a feed, 12 for a journal.
+- What is not news is left out by `isNews()` in `api/_feed.js`, in this order:
+  1. **the outlet's own filing** (`FILED` in `feeds.js`): MIT, Harvard, Berkeley and Washington only what they label Research, EMBL only Science & Technology, journals that mark item types only papers and reviews, NOAA only its news pages, and not IEEE's member news, C&EN's games, Space.com's film pages or MIT Technology Review's newsletter;
+  2. labels and addresses that mean the same everywhere: sponsored, podcast, video, opinion and editorial, picture pages, NASA's `/soma/` archive. Physics Magazine's "Viewpoints" stay: each explains a new paper;
+  3. **the form of the headline**, for what no label shows: "– podcast", "Photo of the day", "The 9 wildest … of 2026", "Correction:", and campus notices such as prizes and appointments. Never the subject.
+  An odd one still gets through and a real story can be lost. When changing a rule, save the feeds once and read what it drops *and* what it keeps: the first version of these rules dropped "Biggest supermoon of 2026" and an EPFL study, the second would have dropped "12 extreme weather events worse in 2026", "Best of both worlds: …" and an agency's farewell to a spacecraft. ETH labels grants and appointments "Research" too, so that label alone does not let a story in.
+- Order (`spread()` in `model.ts`): newest day first; within a day newest first with outlets and kinds mixed.
+- The same headline from two outlets (a university's release at Phys.org) is shown once, from whichever had it first. When one outlet uses a headline again, its newest story is shown.
+- Headlines are the outlet's, so nothing that carries meaning may be lost in reading them: TeX is written as characters, overlines and roots included (an antineutrino is not a neutrino), and `CO<sub>2</sub>` stays one word.
 - If the live feed cannot be reached the page says so and shows nothing in its place.
 
 ## Files
@@ -23,18 +33,25 @@ Network Feed on 24 Dec 2026 at the owner's request.
 ## Rules for a feed
 Run `node research/news/check-feeds.mjs` (all rows) or `node research/news/check-feeds.mjs <address>` (a candidate). A feed is used only if:
 1. the site's robots.txt was read and allows the feed's address for every client;
-2. that robots.txt does not turn away AI crawlers by name, from the whole site or any part of it (the owner's rule: such a site is a refusal for every script);
-3. the feed answers a plain request with HTTP 200 and dated items.
-Nothing is retried and no refusal is worked round. All 47 rows passed on 24 Dec 2026.
+2. the feed answers a plain request with HTTP 200 and dated items;
+3. if the feed's site or its article site names AI crawlers in robots.txt, it is read **through its public feed only**: it is never put in `PICTURES`, so its article pages are never opened (the owner's decision, 25 Dec 2026: "Allow RSS feeds only"). The checker marks these `FEED ONLY`, and fails if one is in `PICTURES`.
+Nothing is retried and no refusal is worked round. All 92 rows passed early on 25 Dec 2026; 45 of them are feed only. Later that day Optica's site answered its robots.txt with a robot check (its two feeds still answered): by rule 1 it then counts as not read, so the checker now gives 90 of 92. A web page in place of a robots.txt is never taken for one without rules.
 
-Left out on 24 Dec 2026, with the reason:
-- robots.txt names AI crawlers: Phys.org and Tech Xplore (barred from `/news/` only; found late, after one article page of each had been asked for a picture: that was a mistake and is not repeated), Science News, Scientific American, Ars Technica, BBC, The New York Times, The Guardian, IEEE Spectrum, Space.com, Live Science, MIT Technology Review, C&EN, SpaceNews, The Conversation, Yale Climate Connections, Copernicus, EurekAlert.
-- robots.txt disallows the feed: New Scientist, Sky & Telescope.
-- robots.txt or the site could not be read: Nature (503), NPR, APS Physics (403 on articles), Chemistry World (403), Symmetry (403), NIH (403), JPL feed (403), The Engineer (403).
-- no working feed found: CERN, NRAO, Optica, SPIE, WMO, ECMWF, UCAR, NOAA Climate.gov, Met Office blog, AAS Nova (600 items a request: too heavy).
+Phys.org and Tech Xplore answer HTTP 429 when asked for many feeds many times at once (seen in testing with five pages open at the same moment). Do not test in bursts.
 
-Pictures: `api/img.js` opens an article only for outlets in `PICTURES`, each checked the same way. The Scientist and NOAA
-answered 403 to that request and are never asked.
+Taken out on 25 Dec 2026: NASA's `science.nasa.gov/feed/` (lists every page it publishes, old archive pages included) and its technology feed, Astronomy Magazine (mostly sky guides), The Scientist, Smithsonian, Universe Today, and ScienceDaily (republishes releases from institutions now read directly).
+
+Tried on 24 and 25 Dec 2026 and not used:
+- robots.txt disallows the feed: New Scientist, Sky & Telescope, Cold Spring Harbor.
+- robots.txt or the site refused or could not be read: **Nature** (robots.txt 503 on every try, though its feeds answer), JACS, A&A, IOP, Stanford, Oxford, Johns Hopkins, Columbia, Michigan, Pennsylvania, Toronto, UC Santa Cruz, UCL, Berkeley Lab, Argonne, JPL, PPPL, NOAA Research, USGS, Chemistry World, Symmetry, NIH.
+- no feed at the addresses tried: CERN, SLAC, Oak Ridge, Brookhaven, Pacific Northwest, Ames, Max Planck, PSI, DESY, RIKEN, LIGO, HHMI, Allen Institute, ECMWF, Met Office, Cambridge, Imperial, Edinburgh, Manchester, Tokyo, Kyoto, Delft, Chicago, Brown, Duke, Rice, Carnegie Mellon, UC San Francisco, UC Davis.
+- readable but mostly campus news, other outlets' articles or out of date: Georgia Tech, Purdue, Wisconsin, Texas, Colorado, Northwestern, Princeton, Cornell, Arizona, Woods Hole, Janelia, UCAR (2018), Salk, Sanger.
+
+Links: on 25 Dec 2026 the two newest links of each outlet whose pages may be opened were opened (one each for UCLA and Illinois, added later). All that answered were live, and where a page gave a date it matched the feed's (one Yale page was four days older). PNAS, BAMS, NOAA and Inside Climate News answered 403 to a script, so theirs are unchecked, as are those of every feed-only outlet: for these only the address is checked (it must be on the outlet's own site).
+
+A feed address that answers 200 with a web page (a robot check, say) is shown as "did not answer (not a feed)", never as a feed with no stories.
+
+Pictures: `api/img.js` opens an article only for outlets in `PICTURES`, and follows a redirect only to another such address; the checker fails if one of them is feed only or if robots.txt disallows its articles. Yale is left out because its stories are spread over many hosts.
 
 ## Kept in the reader's browser only
 `vv.news.lists` (named lists, whole cards) and `vv.news.seen` (the newest 3,000 addresses seen, for Remix). No accounts.
