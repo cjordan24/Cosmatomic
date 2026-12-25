@@ -1,0 +1,877 @@
+{
+ "checked": "2026-12-24",
+ "results": {
+  "supported": "quote supports the claim",
+  "reword": "source says less than, or differs from, the journey text; see proposal",
+  "cut": "no readable source in a clearly listed class; cutting proposed"
+ },
+ "claims": [
+  {
+   "chapter": "stone",
+   "claim": "Five toes, four-legged maker",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://home.nps.gov/articles/chelichnus-tracks.htm",
+     "quote": "made during the Permian Period by a four-legged animal with five toes on each foot",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "stone",
+   "claim": "Tortoise attribution fails; maker unknown",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://home.nps.gov/articles/chelichnus-tracks.htm",
+     "quote": "that is now known to be incorrect because tortoises had not yet evolved when these tracks were made",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "stone",
+   "claim": "Names are for traces, not species",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://home.nps.gov/articles/chelichnus-tracks.htm",
+     "quote": "it is often impossible to know for sure which species made them",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "stone",
+   "claim": "Soft sediment takes the print; infill preserves it",
+   "result": "reword",
+   "quotes": [
+    {
+     "url": "https://www.nps.gov/zion/learn/nature/fossil-footprints.htm",
+     "quote": "the sediment may dry out and harden",
+     "found": true
+    },
+    {
+     "url": "https://www.nps.gov/zion/learn/nature/fossil-footprints.htm",
+     "quote": "if it is rapidly filled in by other sediment, a natural cast may be created",
+     "found": true
+    }
+   ],
+   "file": "src/modes/environments/time/Investigations.tsx",
+   "current": "Burial protected the impression as the layers hardened into rock.",
+   "proposal": "The sediment could dry and harden, and new sediment could fill the print.",
+   "note": "Found on recheck. The page is about Zion, describes the general process, and does not say burial protected this trackway.",
+   "sourceClass": "listed",
+   "final": "reword"
+  },
+  {
+   "chapter": "light",
+   "claim": "Light last scattered at about 380,000 years",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://science.nasa.gov/universe/glossary/",
+     "quote": "at a time when it was only about 380,000 years old",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "light",
+   "claim": "Density fluctuations grew into structure",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+     "quote": "small density fluctuations ultimately led to the large-scale structure",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "present",
+   "claim": "Reports of 1531, 1607, 1682; Halley, 1705",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+     "quote": "in 1705, Halley used Isaac Newton's theories of gravitation and planetary motions to compute the orbits of several comets",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "present",
+   "claim": "Return forecast for 1758",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.esa.int/articles/about-us/directorates/science/comet-interceptor/what-types-of-comets-are-there",
+     "quote": "correctly predicted that this comet would next appear in the sky in 1758",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "present",
+   "claim": "Seen in December 1758",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/",
+     "quote": "on 25 December 1758, the comet was sighted",
+     "citation": "O'Connor, J. J. and Robertson, E. F. (2008). Nicole-Reine Lepaute. MacTutor, University of St Andrews.",
+     "found": true
+    }
+   ],
+   "note": "Replaces the Linda Hall Library page.",
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "present",
+   "claim": "Closest approach to the Sun came later, in 1759",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/",
+     "quote": "on 25 December 1758, the comet was sighted",
+     "citation": "O'Connor, J. J. and Robertson, E. F. (2008). Nicole-Reine Lepaute. MacTutor, University of St Andrews.",
+     "found": true
+    },
+    {
+     "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Clairaut/",
+     "quote": "the actual date of perihelion turned out to be 13 March",
+     "citation": "O'Connor, J. J. and Robertson, E. F. (1998). Alexis Claude Clairaut. MacTutor, University of St Andrews.",
+     "found": true
+    }
+   ],
+   "file": "src/modes/environments/time/Investigations.tsx",
+   "proposal": "Keep the present wording. Give the year only: the Clairaut page says 13 March 1759, the Lepaute page 13 April 1759.",
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "present",
+   "claim": "Moving observers disagree about simultaneity",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.einstein-online.info/en/relativity_space_time/",
+     "quote": "simultaneity is a relative concept",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "present",
+   "claim": "A light-year is one year of light travel",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+     "quote": "Light-year is the distance light travels in one year",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "work",
+   "claim": "Utilitarian lens",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://plato.stanford.edu/entries/consequentialism/",
+     "quote": "The paradigm case of consequentialism is utilitarianism",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "work",
+   "claim": "Capability lens",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://plato.stanford.edu/entries/capability-approach/",
+     "quote": "the substantial opportunity to achieve it",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "work",
+   "claim": "Non-domination lens",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://plato.stanford.edu/entries/republicanism/",
+     "quote": "the arbitrary or uncontrolled power of a master",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "Utopia 1516, six-hour day",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.digitalhistory.uh.edu/disp_textbook.cfm?psid=54&smtid=3",
+     "quote": "appoint and assign only six of those hours to work",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "Utopia rests on enslaved labour",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.digitalhistory.uh.edu/disp_textbook.cfm?psid=54&smtid=3",
+     "quote": "the prosperity and well-being of More's ideal society ultimately rests on slave labor",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "Sultana’s Dream 1905, men secluded",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://exhibits.lib.lehigh.edu/exhibits/show/austen/gothic_scifi/sultanas_dream",
+     "quote": "Hossain imagines a feminist utopia called Ladyland in which men are secluded from greater society",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "Women scientists harness solar heat",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://digital.library.upenn.edu/women/sultana/dream/dream.html",
+     "quote": "They invented an instrument by which they could collect as much sun-heat as they wanted",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "“A working day lasts two hours”",
+   "result": "reword",
+   "quotes": [
+    {
+     "url": "https://digital.library.upenn.edu/women/sultana/dream/dream.html",
+     "quote": "I do not stick to the laboratory all day long. I finish my work in two hours.",
+     "citation": "Hossain, R. S. (1905). Sultana's Dream. The Indian Ladies' Magazine, Madras. A Celebration of Women Writers, University of Pennsylvania.",
+     "found": true
+    }
+   ],
+   "file": "src/modes/environments/time/Society.tsx",
+   "current": "A working day lasts two hours.",
+   "proposal": "The visitor’s guide says she finishes her laboratory work in two hours.",
+   "sourceClass": "listed",
+   "final": "reword"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "“Written in British India”",
+   "result": "reword",
+   "quotes": [
+    {
+     "url": "https://www.cambridge.org/core/product/7389A97D7C6786E8AEFDF90EC97F3357/core-reader",
+     "quote": "Written by a Muslim woman in English in a society defined by British colonialism",
+     "citation": "Williams, R. and Wickes, B. (2024). Sultana Dreams of Infrastructure. Victorian Literature and Culture. https://doi.org/10.1017/S1060150323000992 (open access, CC BY).",
+     "found": true
+    },
+    {
+     "url": "https://digital.library.upenn.edu/women/sultana/dream/dream.html",
+     "quote": "The Indian Ladies' Magazine",
+     "citation": "Hossain, R. S. (1905). Sultana's Dream. The Indian Ladies' Magazine, Madras. A Celebration of Women Writers, University of Pennsylvania.",
+     "found": true
+    }
+   ],
+   "file": "src/modes/environments/time/Society.tsx",
+   "current": "Written in British India, the story takes us to Ladyland.",
+   "proposal": "Written in India under British colonial rule, the story takes us to Ladyland.",
+   "sourceClass": "listed",
+   "final": "reword"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "Metropolis 1927, towers above and workers below",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.uni-wuppertal.de/en/transfer/science-communication/jahr100wissen-/-100-years-ago/2025/visionaere-monumentalfilm-metropolis/",
+     "quote": "the workers are forced to live and produce under the city proper, in underground mass housing",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "university interview"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut the Metropolis card. No accepted source was read for its title, director, year or setting."
+  },
+  {
+   "chapter": "worlds",
+   "claim": "Parable of the Sower: 1993, set from 2024",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.radcliffe.harvard.edu/event/2024-parable-of-the-sower-lecture-virtual",
+     "quote": "was first published in 1993 but takes place beginning in 2024",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "California; community destroyed; survivors build another",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://sites.middlebury.edu/es215aclimatefiction/?p=51",
+     "quote": "The group concludes that they will stay on the land and form a self-sufficient community there",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "course site, appears to be student work"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut the plot sentences (California, community destroyed, survivors rebuild). Keep only: published in 1993, begins in 2024 (Harvard Radcliffe page)."
+  },
+  {
+   "chapter": "worlds",
+   "claim": "Memory supplies pieces of imagined events",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5289412/",
+     "quote": "future simulations are built on retrieved details of specific past experiences that are recombined into novel events",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "Fluency task: personal positive, national negative",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122249/",
+     "quote": "whereas participants predominantly imagined positive events for their own future, they imagined predominantly negative events for their country’s future",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "“A Canadian sample showed a similar pattern”",
+   "result": "reword",
+   "quotes": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122249/",
+     "quote": "US and Canadian participants were given 1 min to imagine as many events as they could",
+     "citation": "Mert, N., Hou, Y. and Wang, Q. (2022). What lies ahead of us? Collective future thinking in Turkish, Chinese, and American adults. Memory & Cognition 51(3), 773–790. https://doi.org/10.3758/s13421-022-01321-2 (describes Shrikanth et al. 2018, which was not read; a correction to this article is noted on its page).",
+     "found": true
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122249/",
+     "quote": "whereas participants predominantly imagined positive events for their own future, they imagined predominantly negative events for their country’s future",
+     "citation": "Mert, N., Hou, Y. and Wang, Q. (2022). What lies ahead of us? Collective future thinking in Turkish, Chinese, and American adults. Memory & Cognition 51(3), 773–790. https://doi.org/10.3758/s13421-022-01321-2 (describes Shrikanth et al. 2018, which was not read; a correction to this article is noted on its page).",
+     "found": true
+    }
+   ],
+   "file": "src/modes/environments/time/Society.tsx",
+   "current": "US participants leaned positive about personal futures and negative about national ones. A Canadian sample showed a similar pattern.",
+   "proposal": "The participants, from the United States and Canada, mostly imagined positive events for themselves and negative ones for their country.",
+   "sourceClass": "listed",
+   "final": "reword"
+  },
+  {
+   "chapter": "worlds",
+   "claim": "“The pattern depended on ties to the group”",
+   "result": "reword",
+   "quotes": [
+    {
+     "url": "https://scholars.duke.edu/publication/1629750",
+     "quote": "The futures of highly central collectives were rated more positive than negative",
+     "citation": "Berntsen, D. and Rubin, D. C. (2024). Collectives closer to the self are anticipated to have a brighter future. Journal of Experimental Psychology: General 153(5), 1226–1235. https://doi.org/10.1037/xge0001550 (abstract only, on Scholars@Duke).",
+     "found": true
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122249/",
+     "quote": "They found that participants rated future events more positively than past events",
+     "citation": "Mert, N., Hou, Y. and Wang, Q. (2022). What lies ahead of us? Collective future thinking in Turkish, Chinese, and American adults. Memory & Cognition 51(3), 773–790. https://doi.org/10.3758/s13421-022-01321-2 (describes Shrikanth et al. 2018, which was not read; a correction to this article is noted on its page).",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "file": "src/modes/environments/time/Society.tsx",
+   "current": "The pattern depended on ties to the group.",
+   "proposal": "Cut, and use: The pattern is not fixed. In another US study, with no time limit, people rated their country’s future events more positively than its past ones.",
+   "alternative": "If the Duke abstract page is allowed: A later study by Berntsen and Rubin found that people expected brighter futures for groups closer to their own identity.",
+   "undecidedBecause": [
+    "abstract page of a journal article"
+   ],
+   "ruling": "not allowed",
+   "final": "reword",
+   "finalWording": "Cut, and use: The pattern is not fixed. In another US study, with no time limit, people rated their country’s future events more positively than its past ones."
+  },
+  {
+   "chapter": "worlds",
+   "claim": "Does not hold for every community",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1704285/full",
+     "quote": "The negativity bias in collective future thinking appears to be non-universal",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "social",
+   "claim": "2100 population 700 million below estimate of a decade earlier",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/",
+     "quote": "six per cent lower—or 700 million fewer—than anticipated a decade ago",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "United Nations"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut the population case."
+  },
+  {
+   "chapter": "social",
+   "claim": "80% chance of a peak this century; fertility",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.un.org/development/desa/pd/node/4324",
+     "quote": "the size of the global population now appears likely to peak within the current century (probability of 80 per cent)",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "United Nations"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut the population case."
+  },
+  {
+   "chapter": "social",
+   "claim": "Task exposure does not count layoffs",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.ilo.org/resource/news/ilo-releases-new-brief-ai-exposure-measurement",
+     "quote": "these measures should not be interpreted, on their own, as predictions of job losses or labour market outcomes",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "International Labour Organization"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut “They cannot count future layoffs.” and the exposure sentence before it. The scenario is presented as imagined."
+  },
+  {
+   "chapter": "social",
+   "claim": "“Preferred or feared future” as a kind of future",
+   "result": "cut",
+   "quotes": [
+    {
+     "url": "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+     "quote": "A tool for determining the steps that need to be taken to deliver a preferred future",
+     "citation": "Government Office for Science (updated 29 August 2024). The Futures Toolkit. GOV.UK.",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "file": "src/modes/environments/time/Society.tsx",
+   "current": "A preferred or feared future expresses a judgment about what matters.",
+   "proposal": "Cut the sentence.",
+   "alternative": "If GOV.UK is allowed: Planners can also describe a preferred future, then work out the steps towards it. (No source was found for “feared”.)",
+   "undecidedBecause": [
+    "UK Government Office for Science"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut the sentence."
+  },
+  {
+   "chapter": "civilizations",
+   "claim": "Fermi’s question",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.seti.org/research/seti-101/fermi-paradox",
+     "quote": "“where is everybody?”",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "SETI Institute"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut the explanation of Fermi’s question."
+  },
+  {
+   "chapter": "civilizations",
+   "claim": "Little expansion as an explanation",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.seti.org/research/seti-101/fermi-paradox",
+     "quote": "One possible explanation is that interstellar travel is just too costly",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "SETI Institute"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut travel cost as an explanation."
+  },
+  {
+   "chapter": "civilizations",
+   "claim": "Only a small part of the search space covered",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://arxiv.org/abs/1809.07252",
+     "quote": "the fraction of it searched to date is also very small",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "arXiv abstract page"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut the search-coverage claim."
+  },
+  {
+   "chapter": "civilizations",
+   "claim": "Brief detectable phases",
+   "result": "reword",
+   "quotes": [
+    {
+     "url": "https://www.cambridge.org/core/product/2EA2808C50F4CDB4C3CB4AFA7CB3E3E2/core-reader",
+     "quote": "L will be brief, no greater than a few hundred years",
+     "citation": "Kipping, D., Frank, A. and Scharf, C. (2020). Contact inequality: first contact will likely be with an older civilization. International Journal of Astrobiology. https://doi.org/10.1017/S1473550420000208",
+     "found": true
+    },
+    {
+     "url": "https://www.cambridge.org/core/product/2EA2808C50F4CDB4C3CB4AFA7CB3E3E2/core-reader",
+     "quote": "Little is known about the possible range that this value can take",
+     "citation": "Kipping, D., Frank, A. and Scharf, C. (2020). Contact inequality: first contact will likely be with an older civilization. International Journal of Astrobiology. https://doi.org/10.1017/S1473550420000208",
+     "found": true
+    }
+   ],
+   "file": "src/modes/environments/time/Space.tsx",
+   "current": "Brief detectable phases · Revisit a candidate signal over years to check persistence.",
+   "proposal": "Brief communicating phases · Some suggest a civilization might communicate for only a few hundred years, others far longer. Little is known about the real range.",
+   "note": "The paper reports this as a pessimistic view, not a finding. The test now shown there (revisit a signal) is our own suggestion and has no source.",
+   "sourceClass": "listed",
+   "final": "reword"
+  },
+  {
+   "chapter": "fates",
+   "claim": "Supernova brightness gives distance",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://science.nasa.gov/dark-energy/",
+     "quote": "Scientists can determine distance (and speed) using an objects' brightness",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "fates",
+   "claim": "Clustering scale is a standard ruler",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.desi.lbl.gov/2026/07/30/new-desi-dr2-lyman-alpha-results-shed-light-on-dark-energy/",
+     "quote": "Measuring the apparent size of this standard ruler tells us how the Universe has expanded over time",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "fates",
+   "claim": "No ending has been measured",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/expand-our-knowledge-of-dark-energy/",
+     "quote": "we cannot predict the fate of the Universe",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "fates",
+   "claim": "Λ keeps expansion going",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://science.nasa.gov/asset/hubble/the-fate-of-the-universe-three-scenarios/",
+     "quote": "Dark Energy would prove Einstein's cosmological constant is real, the universe would continue to expand",
+     "found": true
+    }
+   ],
+   "note": "NASA page used in place of the Nobel popular page.",
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "fates",
+   "claim": "Heat death: energy remains, no work possible",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.terpconnect.umd.edu/~lvrmr/History/Irreversibility.html",
+     "quote": "all energy is uniformly diffused throughout space at a low temperature, so that no mechanical work can be done",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "fates",
+   "claim": "“As stars fade”",
+   "result": "cut",
+   "quotes": [
+    {
+     "url": "https://math.ucr.edu/home/baez/end.html",
+     "quote": "all the stars will eventually burn out",
+     "citation": "Baez, J. (2012). The End of the Universe. Personal page, Department of Mathematics, University of California, Riverside.",
+     "found": true
+    },
+    {
+     "url": "https://www.terpconnect.umd.edu/~lvrmr/History/Irreversibility.html",
+     "quote": "all energy is uniformly diffused throughout space at a low temperature, so that no mechanical work can be done",
+     "citation": "Irreversibility (1867–1875). History pages, University of Maryland (updated 24 August 2001).",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "file": "src/modes/environments/time/model.ts",
+   "current": "As stars fade, heat death becomes possible. Energy can remain even as the differences needed to do work disappear.",
+   "proposal": "One possible end is what Clausius called heat death: energy remains, spread evenly at a low temperature, and can no longer do work.",
+   "alternative": "If the Baez page is allowed, add: By then all the stars would have burned out.",
+   "undecidedBecause": [
+    "personal faculty page"
+   ],
+   "ruling": "not allowed",
+   "final": "reword",
+   "finalWording": "One possible end is what Clausius called heat death: energy remains, spread evenly at a low temperature, and can no longer do work."
+  },
+  {
+   "chapter": "fates",
+   "claim": "Crunch needs expansion to stop and reverse",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://science.nasa.gov/asset/hubble/the-fate-of-the-universe-three-scenarios/",
+     "quote": "when Dark Energy fades away and flips in force, it would pull the universe together",
+     "found": true
+    }
+   ],
+   "note": "NASA page used in place of the Nobel popular page.",
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "fates",
+   "claim": "Phantom energy tears bound systems apart in finite time",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://authors.library.caltech.edu/records/2jkg9-4yr41",
+     "quote": "The positive phantom-energy density becomes infinite in finite time",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "abstract page of a journal article"
+   ],
+   "ruling": "not allowed",
+   "final": "reword",
+   "finalWording": "If dark energy grew stronger, it could tear the universe apart, down to its atoms. (Drops “phantom”, “bound systems” and “finite time”.)",
+   "replacementQuote": {
+    "url": "https://science.nasa.gov/asset/hubble/the-fate-of-the-universe-three-scenarios/",
+    "quote": "if Dark Energy became stronger than Einstein's predictions, the universe would be torn apart",
+    "found": true
+   }
+  },
+  {
+   "chapter": "fates",
+   "claim": "A bounce needs new physics",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.mdpi.com/2218-1997/3/1/1",
+     "quote": "either the Einstein equations are modified or where matter fields that violate the null energy condition are included",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "fates",
+   "claim": "A bounce model can be tested by its fluctuations",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://www.mdpi.com/2218-1997/3/1/1",
+     "quote": "these models predict a positive running of the scalar index",
+     "found": true
+    },
+    {
+     "url": "https://www.mdpi.com/2218-1997/3/1/1",
+     "quote": "could potentially be falsified by future observations",
+     "found": true
+    }
+   ],
+   "sourceClass": "listed",
+   "final": "keep"
+  },
+  {
+   "chapter": "fates",
+   "claim": "Repeating cycles need an additional mechanism",
+   "result": "cut",
+   "quotes": [
+    {
+     "url": "https://arxiv.org/abs/hep-th/0111098",
+     "quote": "the acceleration insures that the cycle can repeat",
+     "citation": "Steinhardt, P. J. and Turok, N. (2002). Cosmic Evolution in a Cyclic Universe. Physical Review D 65, 126003. https://doi.org/10.1103/PhysRevD.65.126003 (abstract only, on arXiv).",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "file": "src/modes/environments/time/model.ts",
+   "current": "Repeating the process requires an additional mechanism.",
+   "proposal": "Cut the sentence.",
+   "alternative": "If the arXiv abstract is allowed: In one proposed cyclic model, accelerating expansion clears the debris of each cycle so that the next can begin.",
+   "undecidedBecause": [
+    "arXiv abstract page"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut the sentence."
+  },
+  {
+   "chapter": "fates",
+   "claim": "Microwave background could stretch beyond detection",
+   "result": "supported",
+   "quotes": [
+    {
+     "url": "https://news.vanderbilt.edu/2007/05/24/award-winning-essay-predicts-dark-energy-will-be-the-death-of-cosmology-58595",
+     "quote": "red-shifted to longer and longer wavelengths until it becomes undetectable",
+     "found": true
+    }
+   ],
+   "sourceClass": "undecided",
+   "undecidedBecause": [
+    "university press release"
+   ],
+   "ruling": "not allowed",
+   "final": "cut",
+   "finalWording": "Cut the paragraph on the microwave background stretching beyond detection."
+  }
+ ],
+ "independentReview": false,
+ "reviewNote": "The same assistant chose the sources, judged support and rechecked. Finding a quote again proves only that the words are on the page. This is not an independent review.",
+ "sourceClass": {
+  "listed": "fits a source type named in research/phase31/BRIEF.md, in the assistant’s reading",
+  "undecided": "at least one cited source is not clearly allowed; the owner decides, nothing has been accepted"
+ },
+ "ownerRuling": {
+  "date": "2026-12-24",
+  "instruction": "rule against any sources that can’t be verified",
+  "appliedAs": "All 12 borderline sources are not allowed. The assistant applied the instruction to all of them: their quotes were found, but none is a source type the brief clearly accepts.",
+  "fields": "“final” and “finalWording” replace “result”, “proposal” and “alternative” where they differ. “sourceClass: undecided” is the state before the ruling."
+ }
+}

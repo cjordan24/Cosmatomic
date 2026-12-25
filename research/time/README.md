@@ -16,6 +16,8 @@ The feature reads existing concepts and source IDs through Reading.tsx. No gener
 
 ## Pending verification
 
+**Update 2026-12-24:** the leads have now been read; see `VERIFICATION.md` for results and remaining gaps. The text below is the earlier state.
+
 All 33 leads in leads.json failed DNS resolution in the prescribed pagetext.py fetch step. No web search result counts as a verified source. No new verifiedOn dates or source records were assigned. Follow research/phase31/BRIEF.md for allowed replacements, verbatim quote checks and fresh-cache verification before promoting any of these claims.
 
 | Chapter | Claims to check against the leads |
