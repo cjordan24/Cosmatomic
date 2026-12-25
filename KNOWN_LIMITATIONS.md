@@ -281,6 +281,12 @@
 * **Semiconductors (15.2):** the ideal (Shockley) junction only — no series resistance, breakdown, recombination current or temperature dependence of I_s; I_s is a free parameter; no MOSFET or CMOS yet (no openly readable primary source found so far); silicon values from a CC BY-NC-SA course text (no open US-government source found).
 * **Bits and logic (15.1):** ideal Boolean logic — no voltages, timing, propagation delay or fan-out (transistor behaviour comes in 15.2); NIST prefixes stop at exbi (zebi/yobi not on the NIST page); Shannon's 1938 thesis is view-only (the AIEE paper is used).
 
+## Cameras (`#/spectral/camera`)
+- Left out for want of a checked source: optical low-pass filters, microlenses and chief-ray angle, circular polarisers, film and sensor speed (ISO), pentaprisms in named cameras, the usual coating materials (fluorite stands in as a low-index layer).
+- Lenses are single elements or thin pairs, not real camera objectives. Crown and flint glasses are given only by their ν: the site has no dispersion formula for them.
+- Drawn, not measured: the edge of the yellow filter, the colour ranges of the films, the depths of the colours in silicon, the shape of the film curve between Mees's bounds. Each is labelled Illustrative or says so.
+- The 1902–1921 books were read in the scans' text layers, not on the page images.
+
 ## Phase 14 (Advanced Foundations)
 * **Particles (14.1):** values only — no interactions, decays, Feynman diagrams or hadrons; no generations grouping (no public-domain source); Fermilab pages are behind a bot challenge.
 * **Quantum lab (14.2):** one dimension, time-independent, one particle; hard walls at the plot edges; no time evolution or spin.

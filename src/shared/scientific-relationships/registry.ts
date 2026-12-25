@@ -311,6 +311,11 @@ registerEntity(E('instrument:telescopes', 'Telescopes and cameras', '#/spectral/
 registerRelationship({ from: 'instrument:telescopes', to: 'instrument:wave-optics', type: 'part-of', context: 'the image of a star through a circular aperture is a diffraction pattern (Airy 1835)', source: 'airy-1835' });
 registerRelationship({ from: 'instrument:telescopes', to: 'wave:em-visible', type: 'explains', context: 'the smallest resolvable angle is about 1·2197 λ/D', source: 'rayleigh-scientific-papers-1' });
 registerRelationship({ from: 'instrument:telescopes', to: 'wave:em-infrared', type: 'explains', context: 'JWST observes from 0.6 to beyond 28 µm with a ~6.5 m mirror', source: 'stsci-jwst-jdox' });
+registerEntity(E('instrument:camera', 'Cameras: glass, sensor and film', '#/spectral/camera', 'pin-hole, aperture, aberrations, distortion, colour, long lenses, coatings, filters, prisms, shutters, sensor and film'));
+registerRelationship({ from: 'instrument:camera', to: 'instrument:geometric-optics', type: 'part-of', context: 'a photographic lens refracts at each surface by the same law; its errors are traced ray by ray', source: 'southall-1918' });
+registerRelationship({ from: 'instrument:camera', to: 'instrument:polarisation', type: 'part-of', context: 'a polarising filter removes the reflected light at Brewster’s angle', source: 'drude-1902' });
+registerRelationship({ from: 'instrument:camera', to: 'instrument:telescopes', type: 'part-of', context: 'the smallest spot a lens can make on a sensor is Airy’s disc', source: 'airy-1835' });
+registerRelationship({ from: 'instrument:camera', to: 'wave:em-visible', type: 'explains', context: 'silver salts see mainly blue light; dyes make film sensitive to the other colours', source: 'mees-1921' });
 
 // ---------------------------------------------------------------- Phase 10, Gate 10.7: atmosphere and remote sensing
 registerEntity(E('instrument:atmosphere', 'Atmospheric radiation and remote sensing', '#/spectral/atmosphere', 'Rayleigh scattering and the blue sky, molecular extinction and air mass, Landsat 8–9 bands (Gate 10.7)'));

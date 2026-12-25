@@ -36,7 +36,7 @@ const part = (g: LifeGrid, r: { x0: number; y0: number; x1: number; y1: number }
 
 describe('spectral Life experiments: shape of each preset', () => {
   it('one per route, ids spectral-<route>, keys spectral/<route>, distinct questions, breaks > 40 chars', () => {
-    const routes = ['atlas', 'lab', 'fields', 'compare', 'antennas', 'rf', 'room', 'modulation', 'acoustics', 'audio', 'roomacoustics', 'optics', 'waveoptics', 'polarisation', 'spectroscopy', 'thermal', 'telescopes', 'atmosphere'];
+    const routes = ['atlas', 'lab', 'fields', 'compare', 'antennas', 'rf', 'room', 'modulation', 'acoustics', 'audio', 'roomacoustics', 'optics', 'waveoptics', 'polarisation', 'spectroscopy', 'thermal', 'telescopes', 'camera', 'atmosphere'];
     expect(PRESETS_SPECTRAL.map((p) => p.id).sort()).toEqual(routes.map((r) => `spectral-${r}`).sort());
     for (const p of PRESETS_SPECTRAL) {
       expect(p.key).toBe(p.id.replace('spectral-', 'spectral/'));
@@ -154,6 +154,10 @@ describe('spectral Life experiments: every expect claim holds in the engine', ()
     expect(liveCount(s)).toBe(4);
     const lit = Array.from({ length: s.w }, (_, x) => getCell(s, x, 1));
     expect(lit).toEqual([0, 1, 1, 0, 1, 0, 1, 0]);
+  });
+  it('camera: 27 cells pass without a wall; with it one spaceship (9 cells) passes and 9 cells stay in front', () => {
+    const p = P('spectral-camera'), far = p.regions![0].rect, A = histA('spectral-camera', 60)[60], B = histB('spectral-camera', 60)[60];
+    expect(liveIn(A, far)).toBe(27); expect(liveIn(B, far)).toBe(9); expect(liveCount(B)).toBe(18);
   });
   it('atmosphere: clear path 27 in the far region at 60; through the haze 4, board total 101', () => {
     const p = P('spectral-atmosphere'), far = p.regions![0].rect, A = histA('spectral-atmosphere', 60), B = histB('spectral-atmosphere', 60);
