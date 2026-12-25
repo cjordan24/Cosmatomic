@@ -316,9 +316,12 @@ input[type='range'] { accent-color: var(--accent); }
 /* Cosmic and Atomic have the most section chips: icon-only buttons below 2200 px so nothing overflows (Gates 7.1, E.1) */
 /* Five modes (Phase 15): below 1800 px the wordmark gives way to the logo and the mode buttons tighten, so section chips and tools still fit */
 @media (max-width: 1799px) { .topbar.many-chips .brand .wordmark { display: none; } .topbar.many-chips .mode-switch button { padding: 6px 10px; letter-spacing: 0.1em; } }
-/* the tool names need about 2200 px beside the longest section row (Cosmic); below that the tools are icons and the search box shrinks to fit */
-@media (max-width: 2199px) { .topbar.many-chips .icon-btn .hide-mobile { display: none; } .topbar.many-chips .topbar-actions { gap: 4px; } .topbar.many-chips .icon-btn { padding: 0 7px; } .topbar.many-chips .search { min-width: 60px; } }
-@media (max-width: 1500px) { .topbar.many-chips .search { width: min(116px, 8vw); } } /* two more icons (Librarian, Index) since the expansion merge, and the Phase 31 environment chip since the research merge: the search box gives up room so the biologic chips still fit at 1440 px */
+/* the tool names need about 2240 px (2200 until the News tool joined the row) beside the longest section row (Cosmic); below that the tools are icons and the search box shrinks to fit */
+@media (max-width: 2239px) { .topbar.many-chips .icon-btn .hide-mobile { display: none; } .topbar.many-chips .topbar-actions { gap: 4px; } .topbar.many-chips .icon-btn { padding: 0 7px; } .topbar.many-chips .search { min-width: 60px; } }
+@media (max-width: 1500px) { .topbar.many-chips .search { width: min(116px, 8vw); } }
+/* one more tool (News) since the science news feed: from 1440 to 1499 px the tools sit closer and the search box gives up a little more, so the row still ends inside the window */
+@media (min-width: 1440px) and (max-width: 1499px) { .topbar.many-chips .topbar-actions { gap: 3px; } .topbar.many-chips .icon-btn { padding: 0 5px; min-width: 30px; } .topbar.many-chips .search { width: 96px; } .topbar.many-chips { gap: 10px; } }
+ /* two more icons (Librarian, Index) since the expansion merge, and the Phase 31 environment chip since the research merge: the search box gives up room so the biologic chips still fit at 1440 px */
 .mode-spectral { --accent: #f5c76b; --accent-2: #ffb347; --accent-3: #ffe2a8; --accent-glow: rgba(245, 199, 107, 0.35); --bg-2: #160f05; }
 .mode-switch button.spectral.active { background: #f5c76b; color: #1a1205; }
 /* Biologic (Phase 11): emerald */

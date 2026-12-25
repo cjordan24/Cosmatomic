@@ -6,7 +6,7 @@
  * page from inside it. The page is never remounted when the opening comes or goes.
  */
 import { lazy, Suspense, useLayoutEffect, useRef, type ReactNode } from 'react';
-import { useRoute } from '@/shared/router';
+import { navigate, useRoute } from '@/shared/router';
 import { useVoyager } from '@/shared/store';
 import { HERO_COPY, type ShellTab } from './copy';
 import './hero.css';
@@ -35,6 +35,8 @@ export function HeroShell({ tab, children }: { tab: ShellTab | null; children: R
             <p className="hero-title">{copy.title}</p>
             <p className="hero-line">{copy.line}</p>
             <button className="hero-cta" onClick={() => go(page.current)}>{copy.action} <span aria-hidden="true">↓</span></button>
+            {/* live headlines: all of science from the home opening, the mode's own field from a mode's */}
+            <button className="hero-news" onClick={() => navigate(tab === 'home' ? '/news' : `/news/${tab}`)}>{tab === 'home' ? 'Latest science news' : `Latest ${copy.title.toLowerCase()} news`} <span aria-hidden="true">→</span></button>
           </TabHero>
         </Suspense>
       )}

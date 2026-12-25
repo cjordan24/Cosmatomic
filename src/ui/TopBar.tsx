@@ -254,6 +254,9 @@ function SettingsModal({ onClose }: { onClose: () => void }) {
   );
 }
 
+/** the news feed for the page being left: a mode opens its own topic, every other page the whole feed */
+const newsRoute = (mode: string | undefined): string => (mode && ['atomic', 'cosmic', 'spectral', 'biologic', 'engineering', 'meteorology'].includes(mode) ? `/news/${mode}` : '/news');
+
 export function TopBar() {
   const { path, query } = useRoute();
   const mode = path[0];
@@ -409,6 +412,7 @@ export function TopBar() {
         <div className="topbar-actions">
           <button className="icon-btn" aria-label="Ask the Librarian" onClick={() => window.dispatchEvent(new Event('librarian:open'))} title="The Librarian: ask for a concept, simulation or view (Ctrl/⌘+K)">⌕ <span className="hide-mobile">Librarian</span></button>
           <button className={`icon-btn ${mode === 'index' ? 'active' : ''}`} aria-label="Index" onClick={() => navigate('/index')} title="Index: table of contents, A–Z, glossary and simulations">🗂 <span className="hide-mobile">Index</span></button>
+          <button className={`icon-btn ${mode === 'news' ? 'active' : ''}`} aria-label="Science news" onClick={() => navigate(newsRoute(mode))} title="Science news: live headlines, for all of science or for this mode's field">📰</button>
           <EncyclopediaButton />
           <ExploreMenu mode={mode} />
           <button className="icon-btn" aria-label="Sources" onClick={() => navigate('/sources')} title="Source index: every citation, link and author note">📚 <span className="hide-mobile">Sources</span></button>
@@ -425,7 +429,7 @@ export function TopBar() {
                 <button key={to} role="menuitem" className={`phone-section ${metHere(path) === to ? 'active' : ''}`} onClick={() => { setMoreOpen(false); navigate(to); }}>☁ {label}</button>)}
               {mode === 'spectral' && ([['Atlas', '/spectral'], ...WAVE_ITEMS, ...RADIO_ITEMS, ...LIGHT_ITEMS, ['Fields', '/spectral/fields']] as [string, string][]).map(([label, to]) =>
                 <button key={to} role="menuitem" className={`phone-section ${`/${path.join('/')}` === to ? 'active' : ''}`} onClick={() => { setMoreOpen(false); navigate(to); }}>〰 {label}</button>)}
-              {([['⌕ Librarian', () => window.dispatchEvent(new Event('librarian:open'))], ['🗂 Index', () => navigate('/index')], ['📖 Encyclopedia', () => setQuery({ enc: query.has('enc') ? null : 'index' })], ['🔗 Relationships', () => navigate('/relations')], ['📊 Data explorer', () => navigate('/explore')], ['📚 Sources', () => navigate('/sources')], ['📓 Notebook', () => navigate('/notebook')], ['📸 Snapshot this view', () => setSnapOpen(true)],
+              {([['⌕ Librarian', () => window.dispatchEvent(new Event('librarian:open'))], ['🗂 Index', () => navigate('/index')], ['📰 Science news', () => navigate(newsRoute(mode))], ['📖 Encyclopedia', () => setQuery({ enc: query.has('enc') ? null : 'index' })], ['🔗 Relationships', () => navigate('/relations')], ['📊 Data explorer', () => navigate('/explore')], ['📚 Sources', () => navigate('/sources')], ['📓 Notebook', () => navigate('/notebook')], ['📸 Snapshot this view', () => setSnapOpen(true)],
                 ['⟷ Scale', () => setScaleOpen((o) => !o)], ['⚙ Settings', () => setSettingsOpen(true)]] as [string, () => void][]).map(([label, act]) =>
                 <button key={label} role="menuitem" onClick={() => { setMoreOpen(false); act(); }}>{label}</button>)}
             </div>
