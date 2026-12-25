@@ -20,6 +20,8 @@
 .hero-title { margin: 0; font-weight: 200; font-size: clamp(26px, 3.1vw, 50px); line-height: 1.12; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
 .hero-line, .tab-hero .env-tagline { margin: 14px 0 22px; max-width: 34ch; font-size: 16px; line-height: 1.5; letter-spacing: 0.03em; color: var(--text); }
 .hero-cta { padding: 11px 20px; border: 1px solid var(--accent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--text); font-size: 13px; letter-spacing: 0.06em; cursor: pointer; }
+.hero-news { display: block; margin: 6px 0 0; padding: 8px 0; border: 0; background: none; color: var(--text-dim); font-size: 13px; letter-spacing: 0.06em; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 4px; }
+.hero-news:hover { color: var(--accent); }
 .hero-cta:hover { background: color-mix(in srgb, var(--accent) 26%, transparent); }
 .hero-about { margin: 26px 0 0; max-width: 40ch; font-size: 12px; line-height: 1.55; color: var(--text-dim); }
 .hero-rule { font-family: var(--mono); font-size: 11px; color: var(--text); white-space: nowrap; }

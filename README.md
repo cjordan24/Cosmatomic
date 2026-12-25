@@ -14,6 +14,8 @@ A **Source Index** (`#/sources`) lists every source with its link, institution a
 
 A **Data explorer** (`#/explore`, 📊 in the top bar) plots any three numeric fields of six bundled catalogues — elements, stars within 10 pc, exoplanets within 10 pc, gravitational-wave events, globular clusters and SPARC galaxies — as a rotatable 3D scatter, with log axes, colour by a category or a number, a search box, a correlation readout, a count of records left out for missing values, and a link from each point to its own view. The spacecraft fleet (`#/engineering/space`) shows an interactive 3D model for 15 of its 18 craft, from NASA 3D Resources.
 
+**Science news** (`#/news`, 📰 in the top bar): live headlines from science outlets' own RSS feeds, one story a screen, for all of science or one topic (`#/news/cosmic`, `atomic`, `spectral`, `biologic`, `engineering`, `meteorology`, `general`). Headlines, summaries and pictures are the outlets' own, linked and credited; nothing is rewritten and no article text is copied. This is the one part of the site that is not static: it needs the two functions in `api/` (served by Vercel, and by `npm run dev` / `npm run preview`). See `research/news/README.md`.
+
 ---
 
 ## Quick start
@@ -36,7 +38,7 @@ npm run dev          # http://localhost:5173
 | `npm run data:validate` | Verify every dataset against its manifest (SHA-256, size, JSON) |
 | `npm run models:build` | Rebuild the Voyager 3D model in Blender (headless) → `public/models/voyager.glb` |
 
-The built app is fully static — the curated datasets ship with it, so it works offline.
+The built app is static apart from the news feed — the curated datasets ship with it, so everything else works offline.
 
 ### Deep links
 `#/atomic/element/26?view=cloud&q=2` · `#/atomic/element/1?view=orbital&orb=3,2,0` · `#/atomic/molecules/pubchem-2519` · `#/cosmic/saturn` · `#/cosmic/voyager-1` · `#/cosmic/stars?sel=1&frame=icrs&bg=1` · `#/cosmic/stars/hr?d=hr` · `#/cosmic/stars/planets?sys=1` · `#/explore?d=stars&x=bpRp&y=absG&z=dPc` · `#/explore?d=gw&x=m1&y=m2&z=dL`

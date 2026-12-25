@@ -114,6 +114,7 @@ const IndexView = lazy(() => import('@/modes/index/IndexView'));
 const SimView = lazy(() => import('@/modes/sim/SimView'));
 const Librarian = lazy(() => import('@/ui/Librarian'));
 // Phase 31: the four interdisciplinary environments share one hub/router component (src/modes/environments)
+const NewsView = lazy(() => import('@/modes/news/NewsView'));
 const EnvironmentView = lazy(() => import('@/modes/environments/EnvironmentView'));
 
 export default function App() {
@@ -133,7 +134,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    document.title = mode === 'atomic' ? 'Atomic · Voyager Ventures' : mode === 'cosmic' ? 'Cosmic · Voyager Ventures' : mode === 'spectral' ? 'Spectral · Voyager Ventures' : mode === 'biologic' ? 'Biologic · Voyager Ventures' : mode === 'engineering' ? 'Engineering · Voyager Ventures' : mode === 'meteorology' ? 'Meteorology · Voyager Ventures' : mode === 'scale' ? 'Scale · Voyager Ventures' : mode === 'relations' ? 'Relationships · Voyager Ventures' : mode === 'index' ? 'Index · Voyager Ventures' : mode === 'sim' ? 'Simulation · Voyager Ventures' : mode === 'explore' ? 'Data explorer · Voyager Ventures' : isEnvironment(mode) ? `${environmentMeta(mode).title} · Voyager Ventures` : 'Voyager Ventures';
+    document.title = mode === 'atomic' ? 'Atomic · Voyager Ventures' : mode === 'cosmic' ? 'Cosmic · Voyager Ventures' : mode === 'spectral' ? 'Spectral · Voyager Ventures' : mode === 'biologic' ? 'Biologic · Voyager Ventures' : mode === 'engineering' ? 'Engineering · Voyager Ventures' : mode === 'meteorology' ? 'Meteorology · Voyager Ventures' : mode === 'scale' ? 'Scale · Voyager Ventures' : mode === 'relations' ? 'Relationships · Voyager Ventures' : mode === 'index' ? 'Index · Voyager Ventures' : mode === 'sim' ? 'Simulation · Voyager Ventures' : mode === 'explore' ? 'Data explorer · Voyager Ventures' : mode === 'news' ? 'Science news · Voyager Ventures' : isEnvironment(mode) ? `${environmentMeta(mode).title} · Voyager Ventures` : 'Voyager Ventures';
   }, [mode]);
 
   let view;
@@ -166,6 +167,8 @@ export default function App() {
   else if (mode === 'perception') view = <EnvironmentView env="perception" sub={path[1]} />;
   else if (mode === 'traditions') view = <EnvironmentView env="traditions" sub={path[1]} />;
   else if (mode === 'explore') view = <ExploreView />;
+  // live science headlines: #/news (every topic), #/news/<topic>
+  else if (mode === 'news') view = <NewsView topic={path[1] ?? null} />;
   else view = <Landing />;
 
   // fade between views: keyed by the view, not the full path, so picking a planet or an element does not remount a 3D scene
