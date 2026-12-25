@@ -31,5 +31,13 @@ All on 25 Dec 2026, on this worktree:
 - All twelve tabs looked at by eye at 1440 px; on phones (390 px) all were checked for overflow and errors, ten by eye. All twelve 3D scenes were looked at in a software renderer. Not tried: a real phone, Safari, a screen reader.
 - Quotations checked by script against the book texts. No second reader has checked the page numbers.
 
-## Release
-Recorded after the deploy, in a follow-up commit.
+## Release (25 Dec 2026, approved by the owner)
+Pull request #16, merge commit `0cb4d03`. It was first combined with #15 (Engineering computing and AI) and tested: 2,411 of 2,411 unit tests.
+
+| Site | Live | Roll back to |
+|---|---|---|
+| voyager-ventures (by hand, fresh clone) | `voyager-ventures-rax0w8xxl` | `voyager-ventures-7ziv0eoos` |
+| cosmatomic (from `main`) | `cosmatomic-r4c29th7p` | `cosmatomic-3ivdz8m8y` |
+
+- Both rollback versions keep #15 and lack only the Cameras page. Any later commit on `main` rebuilds cosmatomic under a new id.
+- Live browser suite on voyager-ventures: 366 tests, 361 passed, 4 skipped, 1 failed (`phase32.spec.ts:225`, Perception), which passed when run alone against the live site. On cosmatomic only `camera.spec.ts` and `computing-now.spec.ts` were run (9 of 9).
