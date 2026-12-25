@@ -1,9 +1,10 @@
 /**
- * Data centres — #/engineering/datacentres?it=<MW>&pue=<ratio>   (Phase 15, Gate 15.7)
+ * Data centres — #/engineering/datacentres?tab=electricity|needs|cloud&it=<MW>&pue=<ratio>   (Phase 15, Gate 15.7)
  *
  * U.S. data-centre electricity from Lawrence Berkeley National Laboratory's 2025 Update (CC BY 4.0): the 2024
  * estimate and the Reference Case and Compounded Uncertainty range to 2030, with LBNL's definition of PUE and a
- * calculator for one facility (IT load × PUE → facility power and annual energy).
+ * calculator for one facility (IT load × PUE → facility power and annual energy). The tabs “Needs and materials” and
+ * “How a cloud runs” are in ../now/ComputingNow.tsx.
  */
 import { navigate, setQuery, useRoute } from '@/shared/router';
 import { KV, Panel, ProvenanceBadge } from '@/ui/components';
@@ -14,6 +15,7 @@ import { annualTWh, averageGW, facilityPowerMW, infrastructureShare } from '@/co
 import data from '@datasets/engineering/datacentres.json';
 import { EngS9 } from '../s9/EngS9';
 import { dcScene } from '../s9/scenes';
+import { CloudNow, NeedsNow } from '../now/ComputingNow';
 
 interface Y { twh: number; where: string; quote: string; share?: number; low?: number; high?: number; lowShare?: number; highShare?: number }
 const D = data as unknown as { source: string; scope: string; y2024: Y; y2028: Y; y2030: Y; pue: { where: string; definition: string; national: string; from: number; to: number; ai: { y2024: number; y2030: number; quote: string } } };
@@ -21,7 +23,7 @@ const clamp = (x: number, a: number, b: number) => Math.min(b, Math.max(a, x));
 const num = (q: URLSearchParams, k: string, d: number, a: number, b: number) => { const v = Number(q.get(k)); return q.has(k) && Number.isFinite(v) ? clamp(v, a, b) : d; };
 const ON = '#ff8a65', SRC = ['lbnl-2025-datacentre'];
 
-export default function DataCentresView() {
+function Electricity() {
   const { query } = useRoute();
   const it = num(query, 'it', 10, 0.1, 1000), pue = num(query, 'pue', 1.45, 1.0, 3.0);
   const fac = facilityPowerMW(it, pue), year = annualTWh(fac);
@@ -68,6 +70,20 @@ export default function DataCentresView() {
         <button className="chip" onClick={() => navigate('/spectral/thermal')}>Heat and radiation →</button>
         <RelatedLinks id="instrument:datacentres" limit={3} />
       </Panel>
+    </>
+  );
+}
+
+export const DC_TABS: [string, string][] = [['electricity', 'Electricity'], ['needs', 'Needs and materials'], ['cloud', 'How a cloud runs']];
+export default function DataCentresView() {
+  const { query } = useRoute();
+  const tab = DC_TABS.find(([t]) => t === query.get('tab'))?.[0] ?? 'electricity';
+  return (
+    <>
+      <nav className="view-switch" aria-label="Data centre sections">
+        {DC_TABS.map(([t, l]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'electricity' ? null : t })}>{l}</button>)}
+      </nav>
+      {tab === 'needs' ? <NeedsNow /> : tab === 'cloud' ? <CloudNow /> : <Electricity />}
     </>
   );
 }

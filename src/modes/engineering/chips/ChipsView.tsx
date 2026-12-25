@@ -1,5 +1,5 @@
 /**
- * Integrated circuits — #/engineering/chips?p=kilby|noyce&s=<step>   (Phase 15, Gate 15.3)
+ * Integrated circuits — #/engineering/chips?tab=origins|llm&p=kilby|noyce&s=<step>   (Phase 15, Gate 15.3; tab llm: ../now/ComputingNow.tsx)
  *
  * The two 1959 patents that put a whole circuit into one piece of semiconductor, read on the USPTO page images:
  * Kilby (US 3,138,743) and Noyce (US 2,981,877), with their original drawing sheets (public domain) and a
@@ -12,6 +12,7 @@ import { RelatedLinks } from '@/ui/RelatedLinks';
 import data from '@datasets/engineering/chips.json';
 import { EngS9 } from '../s9/EngS9';
 import { chipsScene } from '../s9/scenes';
+import { LlmHardwareNow } from '../now/ComputingNow';
 
 interface Pat { source: string; number: string; title: string; filed: string; granted: string; assignee: string; image: string; imageCaption: string; quotes: string[] }
 const D = data as unknown as { kilby: Pat; noyce: Pat & { steps: { title: string; quote: string }[]; scale: { quote: string } } };
@@ -36,7 +37,7 @@ function Section({ s }: { s: number }) {
   );
 }
 
-export default function ChipsView() {
+function Origins() {
   const { query } = useRoute();
   const which = query.get('p') === 'kilby' ? 'kilby' : 'noyce';
   const pat: Pat = which === 'kilby' ? D.kilby : D.noyce;
@@ -78,6 +79,20 @@ export default function ChipsView() {
         <p className="note">Moore's 1965 observation on how the number of components per chip grows is not shown: the only copy found is on a site whose terms forbid automated access.</p>
         <RelatedLinks id="instrument:chips" limit={3} />
       </Panel>
+    </>
+  );
+}
+
+export const CHIP_TABS: [string, string][] = [['origins', 'First chips'], ['llm', 'Built for language models']];
+export default function ChipsView() {
+  const { query } = useRoute();
+  const tab = CHIP_TABS.find(([t]) => t === query.get('tab'))?.[0] ?? 'origins';
+  return (
+    <>
+      <nav className="view-switch" aria-label="Chip sections">
+        {CHIP_TABS.map(([t, l]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'origins' ? null : t })}>{l}</button>)}
+      </nav>
+      {tab === 'llm' ? <LlmHardwareNow /> : <Origins />}
     </>
   );
 }

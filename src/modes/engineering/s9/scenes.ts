@@ -11,6 +11,7 @@ import { shannonCapacity, dbToRatio } from '@/core/computing/network';
 import { diodeCurrent, thermalVoltage } from '@/core/computing/semiconductor';
 import { OP_CLASS, type Machine } from '@/core/computing/cpu';
 import { facilityPowerMW, annualTWh, infrastructureShare } from '@/core/computing/datacentre';
+import { chipsForWeights, spareForOneZone, tokenCeiling, weightsGB, zoneLoad, type Format } from '@/core/computing/scale';
 import { attention } from '@/core/computing/neural';
 import { amdahl, bayerAt, fsplDb, receivedDbm, thermalNoiseDbm, rotationalLatencyS, flashLevels } from '@/core/computing/production';
 import { carnot, otto, coilEmf, coilEmfPeak, parallel } from '@/core/engineering/machines';
@@ -700,5 +701,68 @@ export function mapScene(systems: { name: string; flows: string[] }[], flows: re
     prims,
     description: `${systems.length} systems (rows, back to front) × ${flows.length} flows (columns); a block marks a flow through a system (our classification, as in the table). “${flows[sel]}” is raised: ${carriers.length} systems carry it.`,
     readout: [['Flow', flows[sel]], ['Systems carrying it', String(carriers.length)], ['Which', carriers.map((s) => s.name).join('; ') || '—']],
+  };
+}
+
+// ------------------------------------------------------------------ computing now (needs, cloud, language-model chips, race)
+
+export function mineralsScene(items: { name: string; part: string; pct: number }[], sel: number): S9Scene {
+  // two rows, the first half in front, so the whole set fits a phone; names sit on top of the columns
+  const half = Math.ceil(items.length / 2), prims: Prim[] = [floor(half * 1.3 + 0.4, 3.6)];
+  [items.slice(0, half), items.slice(half)].forEach((row, r) => {
+    const z = r ? -1 : 1, b = bars(row.map((m, i) => ({ label: m.name, value: m.pct, c: r * half + i === sel ? GO : CY, hi: r * half + i === sel })), { scaleMax: 100, gap: 1.3, z, labels: false });
+    prims.push(...b.prims);
+    row.forEach((m, i) => prims.push({ k: 'text', p: [(i - (row.length - 1) / 2) * 1.3, b.heights[i] + 0.22, z], t: m.name, h: 0.22, c: r * half + i === sel ? '#ffffff' : '#c9d2ea' }));
+  });
+  const m = items[sel];
+  return {
+    prims,
+    description: `One column per mineral; height is the share of U.S. use that is imported, from 0 to 100 %. ${m.name} (${m.part}) is highlighted at ${m.pct} %.`,
+    readout: [['Mineral', m.name], ['Used in', m.part], ['U.S. use met by imports', `${m.pct} %`]],
+  };
+}
+
+export function zonesScene(zones: number, down: number): S9Scene {
+  const load = zoneLoad(zones, down), over = load > 1 + 1e-9, u = Math.min(1.7, 5.4 / zones), w = u * 0.6, e = u * 0.4, prims: Prim[] = [floor(zones * u + 0.3, 2)];
+  for (let i = 0; i < zones; i++) {
+    const x = (i - (zones - 1) / 2) * u, off = i < down, h = off ? 0.06 : Math.min(2.6, load * 2);
+    prims.push({ k: 'box', p: [x, h / 2, 0], s: [w, h, w], c: off ? OFF : over ? RD : GR, glow: off ? 0 : 0.2 });
+    // the frame shows what one zone can carry
+    prims.push({ k: 'line', pts: [[x - e, 2, e], [x + e, 2, e], [x + e, 2, -e], [x - e, 2, -e], [x - e, 2, e]], c: GREY });
+    prims.push({ k: 'text', p: [x, -0.3, 0.8], t: off ? 'down' : `zone ${i + 1}`, h: 0.22, c: off ? RD : '#c9d2ea' });
+  }
+  const state = down >= zones ? 'nothing left running' : over ? 'too much for the zones left' : 'all work carried';
+  return {
+    prims,
+    description: `${zones} equal zones, ${down} down. Each column is the load on a working zone; the square outline marks the most it can carry. Built to survive the loss of one zone: ${state}.`,
+    readout: [['Zones working', `${zones - Math.min(down, zones)} of ${zones}`], ['Load on each', down >= zones ? '—' : `${Math.round(load * 100)} %`], ['Spare capacity bought', `${Math.round(spareForOneZone(zones) * 100)} %`], ['Result', state]],
+  };
+}
+
+export const FORMAT_LABEL: Record<Format, string> = { fp16: '16-bit (FP16)', fp8: '8-bit (FP8)', nvfp4: '4-bit (NVFP4)' };
+export const DRAWN_CHIPS = 72;
+export function llmChipsScene(billions: number, f: Format, chip: { name: string; gb: number; tbs: number }): S9Scene {
+  const gb = weightsGB(billions, f), n = chipsForWeights(gb, chip.gb), shown = Math.min(n, DRAWN_CHIPS), cols = Math.min(12, Math.ceil(Math.sqrt(shown * 1.5))), rows = Math.ceil(shown / cols);
+  // u scales the grid so that 1 chip or 72 fill about the same width
+  const u = Math.min(1.8, 5.2 / cols), prims: Prim[] = [floor((cols + 0.4) * u, (rows + 0.4) * u)];
+  for (let i = 0; i < shown; i++) {
+    const x = ((i % cols) - (cols - 1) / 2) * u, z = (Math.floor(i / cols) - (rows - 1) / 2) * u, fill = i < n - 1 ? 1 : gb / chip.gb - (n - 1);
+    prims.push({ k: 'box', p: [x, 0.05 * u, z], s: [0.8 * u, 0.1 * u, 0.8 * u], c: GREY });
+    prims.push({ k: 'box', p: [x, 0.6 * u, z], s: [0.62 * u, u, 0.62 * u], c: DIM, o: 0.3 });
+    prims.push({ k: 'box', p: [x, (0.1 + Math.max(0.02, fill) / 2) * u, z], s: [0.6 * u, Math.max(0.02, fill) * u, 0.6 * u], c: CY, glow: 0.25 });
+  }
+  return {
+    prims,
+    description: `${n} × ${chip.name}: each column is one chip's memory and the cyan part is filled by the model's weights (${sig(gb)} GB for ${sig(billions)} billion parameters, ${FORMAT_LABEL[f]}).${n > shown ? ` Only the first ${shown} are drawn.` : ''}`,
+    readout: [['Weights', `${sig(gb)} GB`], ['Chips to hold them', String(n)], ['Upper limit, one answer', `${sig(tokenCeiling(n, chip.tbs, gb))} tokens/s`]],
+  };
+}
+
+export function ratesScene(rates: { name: string; short: string; x: number }[], years: number): S9Scene {
+  const b = bars(rates.map((r, i) => ({ label: r.short, value: r.x ** years, c: [ON, GO, GR, CY][i % 4], hi: true })), { log: true, logMin: 1, scaleMax: Math.max(...rates.map((r) => r.x)) ** 5, gap: 1.4 });
+  return {
+    prims: [floor(rates.length * 1.4 + 0.4, 2), ...b.prims],
+    description: `What each yearly rate gives after ${years} year${years === 1 ? '' : 's'} if it stayed the same. Heights are on a log scale: equal steps up are equal multiplications. An illustration of the rates, not a forecast.`,
+    readout: rates.map((r) => [r.name, `× ${sig(r.x ** years)}`]),
   };
 }
