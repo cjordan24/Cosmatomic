@@ -284,6 +284,8 @@ Phase 36: PR #9 (`7d242c9`) → `voyager-ventures-rj9vhvehb`, live 313/314, then
 
 Time journey: PR #10 (`7a554a1`) → `voyager-ventures-luvpn3g59`, local 318/318, live 318/318 (14 min, six parallel parts). Rollback: `voyager-ventures-rj9vhvehb`. On cosmatomic, `cosmatomic-1m8b4lknx` (rollback `cosmatomic-mfslk83lq`): only the Time tab was opened, at 1440 and 390 px. The journey sits below the tab's living model, and an address with `?era=` opens at the journey. Hidden again the same day in a second release.
 
+Toolbar fit and small faults: PR #12 (`09c51cd`) → `voyager-ventures-boym9afpt`, live 337 passed, 3 passed on rerun, 4 skipped. Rollback: `voyager-ventures-p3ee9w0fi`. On cosmatomic, `cosmatomic-caa14ovac` (rollback `cosmatomic-iv6t00cip`). The Time journey stays hidden. Details: `HANDOFF_TOOLBAR_TIME.md`, which is newer than the "Live" line at the top of this file.
+
 ## Resume
 
 1. Read "Working state" and "Next exact task" above. Skim Stage 9 for how the per-mode `s9/` folders work, "Phase 34" for the flat toolkit and the viewport rules, and "Phase 33 polish" for the framing helpers (`S9Spec.camera`, meteorology `sceneBounds` / `fitDistance`, engineering `orbitCamera`).
