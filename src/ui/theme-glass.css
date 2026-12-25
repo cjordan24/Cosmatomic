@@ -115,6 +115,7 @@
   .mode-spectral .center-stage { padding-bottom: 80px; }
   .wheel-hub { left: auto; right: 12px; bottom: calc(40% + 22px); transform: none; width: 52px; height: 52px; }
   .wheel { transform: scale(0.74); }
+  .mode-spectral .panel-mobile-toggle { right: 72px; } /* beside the Views hub, not under it */
 }
 
 /* ---------- Cosmic: space-age ---------- */

@@ -130,7 +130,7 @@ function ProteinsPage() {
   const dna = id === '1BNA';
   return (
     <>
-      <S9Link route="proteins" />
+      <S9Link route="proteins" low />
       <Panel id="pdb-list" className="left-panel" title="Structures">
         <ol className="life-list" aria-label="PDB entries">
           {ENTRIES.map((e) => (
@@ -152,15 +152,15 @@ function ProteinsPage() {
           {style === 'trace' ? <><span style={{ color: SS_COLOR.H }}>■</span> helix <span style={{ color: SS_COLOR.E }}>■</span> strand <span style={{ color: SS_COLOR.C }}>■</span> other, as assigned in the PDB file. Spheres: hetero groups (ions, haem, chromophore).</> : <>Every non-water atom: C green, N blue, O red, S yellow, P orange, Fe rust, Zn violet, Se amber. Hydrogens are not in these X-ray files.</>}
         </p>
       </Panel>
-      <div className="center-stage" style={{ padding: 0 }}>
-        <div style={{ position: 'absolute', inset: 0 }} aria-label={`3D structure of ${id}`} data-loaded={s ? id : ''}>
+      <div className="center-stage stage-split" style={{ padding: 0 }}>
+        <div className="stage-fill" aria-label={`3D structure of ${id}`} data-loaded={s ? id : ''}>
           {s ? (
             <Viewport key={id} camera={{ position: [0, 0, Math.max(4, (geo?.ext[0] ?? 40) * SCALE * 1.6)], fov: 45 }} flatView={<ProteinFlat s={s} rs={rs} style={style} color={color} label={`${SHORT[id]}, PDB ${id}`} />}>
               <Suspense fallback={null}><StructureScene s={s} rs={rs} style={style} color={color} /></Suspense>
             </Viewport>
           ) : <Loading label="Loading structure" />}
         </div>
-        <div className="stage-head" style={{ position: 'absolute', left: 16, top: 56, right: 16, pointerEvents: 'none' }}>
+        <div className="stage-head stage-head-over" style={{ top: 56 }}>
           <h1>{SHORT[id]} <ProvenanceBadge cls="observed" title="X-ray crystal structure deposited in the Protein Data Bank" /></h1>
           <p className="note" style={{ maxWidth: 560 }}>{s?.title.toLowerCase().replace(/^\w/, (c) => c.toUpperCase())} — PDB {id}. Drag to rotate, scroll to zoom.</p>
         </div>

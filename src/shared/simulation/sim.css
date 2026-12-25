@@ -38,7 +38,7 @@
 .sim-control { margin: 4px 0; }
 .sim-control-label { min-width: 96px; }
 .sim-control-value { min-width: 64px; text-align: right; font-family: var(--mono); font-size: 12px; color: var(--text); }
-.sim-control .slider-row select { flex: 1; }
+.sim-control .slider-row select { flex: 1; min-width: 0; } /* min-width: a long option (the Clocks "Central body" list) otherwise pushes the menu past its panel */
 .sim-toggle { cursor: pointer; }
 .sim-toggle input { flex: none; }
 .sim-hint { margin: -4px 0 6px; }
