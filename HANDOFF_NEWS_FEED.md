@@ -3,7 +3,7 @@
 Older background: `HANDOFF_TOOLBAR_TIME.md`. How the feed works and its rules: `research/news/README.md`.
 
 ## State
-- Branch `feature/science-news-feed`, in the worktree `../Cosmatomic-news`, made from `origin/fix/toolbar-cutoff` at `26917ff` (not from `main`), because the News tool sits in the top bar that branch repairs. **Local only and uncommitted: nothing is committed, pushed, merged or deployed.** The live sites do not have the feed.
+- Branch `feature/science-news-feed`, in the worktree `../Cosmatomic-news`, made from `origin/fix/toolbar-cutoff` at `26917ff` (not from `main`), because the News tool sits in the top bar that branch repairs. **Committed (`8ec7920`) and pushed to `origin/feature/science-news-feed` on 2026-12-24 with the owner's word; preview deployment `voyager-ventures-2n3qjxac7` (behind Vercel sign-in). Not merged, not in production.** `origin/fix/toolbar-cutoff` has since moved to `6a3b11b`; this branch does not have that commit. The live sites do not have the feed.
 - The main `Cosmatomic` folder was not touched; it had another session's uncommitted work.
 
 ## What was built
@@ -20,7 +20,7 @@ Older background: `HANDOFF_TOOLBAR_TIME.md`. How the feed works and its rules: `
 - By eye at 1440 and 390 px against the real feeds through the local preview: about 600 stories in "All science", every topic answered in about a second, no page errors.
 
 ## Not checked (UNKNOWN)
-- **The functions have never run on Vercel.** `package.json` has `"type": "module"` and the functions are ES modules importing `../src/shared/news/feeds.js`; this should deploy as written, but only a preview deployment proves it. Check `/api/news?topic=cosmic` and `/api/img?u=<a ScienceDaily article>` there first.
+- VERIFIED on the preview (`npx vercel curl`): all seven topics answered, every feed read (51 of 51 feed requests), and `/api/img` returned a ScienceDaily picture. Before that the note read: the functions have never run on Vercel. `package.json` has `"type": "module"` and the functions are ES modules importing `../src/shared/news/feeds.js`; this should deploy as written, but only a preview deployment proves it. Check `/api/news?topic=cosmic` and `/api/img?u=<a ScienceDaily article>` there first.
 - Whether any outlet answers differently to Vercel's servers than to this machine.
 - A real phone.
 
