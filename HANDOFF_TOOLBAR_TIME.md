@@ -3,7 +3,7 @@
 Older background: `HANDOFF_PHASE32.md` (release steps, live sites). This file is newer where they differ.
 
 ## State
-- Branch `fix/toolbar-cutoff`, made from `main` at `161f6f8`. **Three commits, pushed to `origin/fix/toolbar-cutoff` on 2026-12-24 at the owner's request; nothing is merged or deployed to production.** The live sites (https://voyager-ventures.vercel.app, https://cosmatomic.vercel.app) still have the old toolbar.
+- Branch `fix/toolbar-cutoff`, made from `main` at `161f6f8`. **Four commits, pushed to `origin/fix/toolbar-cutoff` on 2026-12-24 at the owner's request.** The owner then said to deploy; the release record is at the end of this file once it is done. The live sites (https://voyager-ventures.vercel.app, https://cosmatomic.vercel.app) still have the old toolbar.
 - The Time journey is still hidden. The source ruling is applied to its code in the third commit: six files in `src/modes/environments/time/`, `tests/science/time-journey.test.ts`, `tests/e2e/time-journey.spec.ts`, `research/time/VERIFICATION.md` and this file.
 - The first two commits:
   1. Toolbar (`c927467`): `src/ui/TopBar.tsx`, `src/ui/theme.css`, `tests/e2e/toolbar-fit.spec.ts` (new).
@@ -26,10 +26,12 @@ Tools ran past the right edge of the window, on Explore, Index and Sources as we
 
 Left before the journey can be shown: independent review; source records through the pipeline (`R*.json`, `verify31.py`, `gen31.py`); replace the "Pending source verification" and "Review draft" lines; then the steps in `research/time/README.md`.
 
-## 3. Small faults seen on the live site, not fixed
-- `#/time/relativistic-clocks`: at 1265 px the "Central body" menu runs about 54 px past its panel.
-- Phone (390 px): the 3D model covers intro text on `#/biologic/body` and `#/biologic/proteins`; "Open in 3D" covers the body page's credit line; "Views" covers "Parameters & measurements" on `#/spectral/lab`.
+## 3. Small faults seen on the live site: fixed (fourth commit)
+- `#/time/relativistic-clocks`: the "Central body" menu ran about 54 px past its panel at 1265 px. A select in a simulation control row may now shrink (`sim.css`).
+- Phone, `#/biologic/body` and `#/biologic/proteins`: the heading and credit lay over the 3D model. On phones the heading now sits above the model (`stage-split`, `stage-fill`, `stage-head-over` in `theme.css`), and "Open in 3D" sits at the foot of the stage on the left (`low` on `S9Link`). Desktop is unchanged.
+- Phone, spectral pages: the details button ("Parameters & measurements" on `#/spectral/lab`) now sits beside the Views hub, not under it (`theme-glass.css`).
+- Test: `tests/e2e/small-faults.spec.ts` (4).
+- Checks: type-check, build and data validation clean; unit 2,341 / 2,341; full local browser suite from a scratch copy, four parallel parts: 338 passed, 4 skipped (the hidden journey), 2 failed and then passed twice each on an idle machine. Test 148 (universe map tour) timed out under the parallel load. Test 77 needs a commit id, which a scratch copy without `.git` lacks; it passed once the build was given one.
 
 ## Open with the owner
-- Not chosen yet: fix the small faults (section 3).
 - The owner has approved each push, merge and production deploy separately. Merging to `main` publishes cosmatomic.vercel.app by itself.

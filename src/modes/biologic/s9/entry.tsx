@@ -12,9 +12,10 @@ export function S9View({ route, tab }: { route: string; tab: string | null }) {
   return <Suspense fallback={null}><S9Page route={route} tab={tab} /></Suspense>;
 }
 
-export function S9Link({ route }: { route: string }) {
+/** `low`: on phones the link sits at the foot of the stage, for pages whose heading takes the top (body, proteins). */
+export function S9Link({ route, low }: { route: string; low?: boolean }) {
   const { query } = useRoute();
   const q = new URLSearchParams(query);
   q.set('do', '3d');
-  return <a className="bio9-open chip" href={`#/biologic/${route === 'atlas' ? '' : route}?${q.toString()}`} data-testid="biologic-s9-open">Open in 3D</a>;
+  return <a className={`bio9-open chip ${low ? 'bio9-low' : ''}`} href={`#/biologic/${route === 'atlas' ? '' : route}?${q.toString()}`} data-testid="biologic-s9-open">Open in 3D</a>;
 }
