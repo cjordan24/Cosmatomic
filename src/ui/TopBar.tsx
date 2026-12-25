@@ -366,13 +366,16 @@ export function TopBar() {
               { label: 'Networks', to: '/engineering/network', active: path[1] === 'network' },
             ]} />
             <ChipMenu label="AI" items={[
-              ['history', 'History'], ['learning', 'Train a network'], ['attention', 'Attention & scaling'], ['models', 'Model families'], ['agents', 'Coding agents'], ['energy', 'Energy'],
+              ['history', 'History'], ['learning', 'Train a network'], ['attention', 'Attention & scaling'], ['models', 'Model families'], ['agents', 'Coding agents'], ['energy', 'Energy'], ['race', 'The AI race now'],
             ].map(([t, l]) => ({ label: l, to: t === 'history' ? '/engineering/ai' : `/engineering/ai?tab=${t}`, active: path[1] === 'ai' && (query.get('tab') ?? 'history') === t }))} />
             <ChipMenu label="Hardware" items={[
               { label: 'Semiconductors', to: '/engineering/semiconductors', active: path[1] === 'semiconductors' },
-              { label: 'Chips', to: '/engineering/chips', active: path[1] === 'chips' },
+              { label: 'Chips', to: '/engineering/chips', active: path[1] === 'chips' && query.get('tab') !== 'llm' },
+              { label: 'Hardware for language models', to: '/engineering/chips?tab=llm', active: path[1] === 'chips' && query.get('tab') === 'llm' },
               { label: 'Stored-program computer', to: '/engineering/architecture', active: path[1] === 'architecture' },
-              { label: 'Data centres', to: '/engineering/datacentres', active: path[1] === 'datacentres' },
+              { label: 'Data centres', to: '/engineering/datacentres', active: path[1] === 'datacentres' && !['needs', 'cloud'].includes(query.get('tab') ?? '') },
+              { label: 'What a data centre needs', to: '/engineering/datacentres?tab=needs', active: path[1] === 'datacentres' && query.get('tab') === 'needs' },
+              { label: 'How a cloud like AWS runs', to: '/engineering/datacentres?tab=cloud', active: path[1] === 'datacentres' && query.get('tab') === 'cloud' },
               { label: 'Production science (video, film, broadcast)', to: '/engineering/production', active: path[1] === 'production' },
               { label: 'Machines & electricity', to: '/engineering/machines', active: path[1] === 'machines' },
               { label: 'Spacecraft & space systems', to: '/engineering/space', active: path[1] === 'space' },

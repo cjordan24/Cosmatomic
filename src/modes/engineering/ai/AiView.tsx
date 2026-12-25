@@ -1,5 +1,5 @@
 /**
- * Machine learning and AI — #/engineering/ai?tab=history|learning|attention|models|agents|energy   (Phase 16)
+ * Machine learning and AI — #/engineering/ai?tab=history|learning|attention|models|agents|energy|race   (Phase 16)
  *
  *  history    a timeline of documented results, kept apart from predictions and conjectures
  *  learning   a small network trained live by gradient descent and backpropagation (Cauchy 1847; Widrow & Hoff 1960)
@@ -7,6 +7,7 @@
  *  models     four model families: what each developer discloses, and what it does not
  *  agents     how a coding agent works, as an educational step-through (Claude Code docs; MCP specification)
  *  energy     energy per prompt and per 1,000 inferences, labelled company-reported, measured or estimated
+ *  race       computing and AI as of the date read: chips, models, money and rules (../now/ComputingNow.tsx)
  */
 import { useEffect, useMemo, useState } from 'react';
 import { navigate, setQuery, useRoute } from '@/shared/router';
@@ -19,11 +20,12 @@ import { useVoyager } from '@/shared/store';
 import { accuracy, attention, initNet, loss, makeData, parameterCount, predict, trainStep, type Net } from '@/core/computing/neural';
 import data from '@datasets/engineering/ai.json';
 import { EngS9 } from '../s9/EngS9';
+import { RaceNow } from '../now/ComputingNow';
 import { AiHistoryS9, AiModelsS9 } from '../s9/mounts';
 import { agentsScene, attentionScene, energyScene, learningScene } from '../s9/scenes';
 
 interface Ev { year: number; kind: 'documented' | 'prediction' | 'conjecture'; title: string; source: string; quote: string; en?: string; note?: string }
-interface Fam { family: string; source: string; weights: string; disclosed: string[]; undisclosed: string[]; note?: string }
+interface Fam { family: string; source: string; also?: string[]; weights: string; disclosed: string[]; undisclosed: string[]; note?: string }
 const D = data as unknown as {
   timeline: Ev[];
   learning: { cauchy: { source: string; where: string; eq: string; converge: string; en: string }; widrow: { source: string; where: string; eq: string; quote: string; stable: string }; d2l: { source: string; gd: string; backprop: string } };
@@ -170,7 +172,7 @@ function Models() {
         <p className="note">Independent estimates of undisclosed figures exist; they are shown only on the Energy tab, labelled as estimates.</p>
       </Panel>
       <div className="center-stage hr-stage">
-        <div className="stage-head"><h1>Four model families <ProvenanceBadge cls="observed" title="Each developer's own documents, read 2026-11-28" /></h1></div>
+        <div className="stage-head"><h1>Four model families <ProvenanceBadge cls="observed" title="Each developer's own documents, read 2026-11-28; Claude and Gemini again on 2026-12-25" /></h1></div>
         <div className="stage-grid">
           {D.models.map((m) => (
             <section key={m.family} aria-label={m.family} className="panel" style={{ position: 'relative', padding: 12 }}>
@@ -179,7 +181,7 @@ function Models() {
               <ul className="life-reports" aria-label={`${m.family} disclosed`}>{m.disclosed.map((d) => <li key={d} style={{ color: '#cfe' }}>{d}</li>)}</ul>
               <p className="note" style={{ color: '#ff7a90' }}>Not disclosed: {m.undisclosed.join('; ')}.</p>
               {m.note && <p className="note">{m.note}</p>}
-              <SourceLinks ids={[m.source]} />
+              <SourceLinks ids={[m.source, ...(m.also ?? [])]} />
             </section>
           ))}
         </div>
@@ -273,7 +275,7 @@ function Energy() {
   );
 }
 
-export const AI_TABS: [string, string][] = [['history', 'History'], ['learning', 'Training'], ['attention', 'Attention'], ['models', 'Models'], ['agents', 'Agents'], ['energy', 'Energy']];
+export const AI_TABS: [string, string][] = [['history', 'History'], ['learning', 'Training'], ['attention', 'Attention'], ['models', 'Models'], ['agents', 'Agents'], ['energy', 'Energy'], ['race', 'The race now']];
 export default function AiView() {
   const { query } = useRoute();
   const tab = AI_TABS.find(([t]) => t === query.get('tab'))?.[0] ?? 'history';
@@ -282,7 +284,7 @@ export default function AiView() {
       <nav className="view-switch" aria-label="AI sections">
         {AI_TABS.map(([t, l]) => <button key={t} className={tab === t ? 'active' : ''} onClick={() => setQuery({ tab: t === 'history' ? null : t })}>{l}</button>)}
       </nav>
-      {tab === 'learning' ? <Learning /> : tab === 'attention' ? <Attention /> : tab === 'models' ? <Models /> : tab === 'agents' ? <Agents /> : tab === 'energy' ? <Energy /> : <History />}
+      {tab === 'learning' ? <Learning /> : tab === 'attention' ? <Attention /> : tab === 'models' ? <Models /> : tab === 'agents' ? <Agents /> : tab === 'energy' ? <Energy /> : tab === 'race' ? <RaceNow /> : <History />}
     </>
   );
 }

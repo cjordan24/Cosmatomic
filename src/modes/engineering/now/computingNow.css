@@ -1,0 +1,15 @@
+.cn-grid { align-items: start; }
+.cn-card h3 { margin: 0 0 6px; font-size: 15px; }
+.cn-claim { padding: 8px 0; border-top: 1px solid var(--line); }
+.cn-claim p { margin: 0 0 4px; font-size: 14px; line-height: 1.5; }
+.cn-claim details { font-size: 12px; }
+.cn-claim summary { cursor: pointer; color: var(--text-dim); }
+.cn-claim summary > span + span { margin-left: 8px; }
+.cn-label { display: inline-block; padding: 1px 7px; border: 1px solid currentColor; border-radius: 999px; font-size: 11px; }
+.cn-company { color: #f5c76b; }
+.cn-estimate { color: #7df9ff; }
+.cn-official { color: #5cf2a6; }
+.cn-scroll { overflow-x: auto; }
+.cn-claim button { text-align: left; }
+.cn-date { white-space: nowrap; }
+.cn-gap { margin: 8px 0 10px; }

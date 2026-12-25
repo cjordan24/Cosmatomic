@@ -1,0 +1,36 @@
+{
+  "dataset": "computing-now",
+  "version": "1.0.0",
+  "records": 69,
+  "sources": [
+    {
+      "institution": "Amazon Web Services: infrastructure, EC2, Nitro and sustainability documentation; Builders’ Library",
+      "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
+      "notes": "company-reported; facts and short quotations"
+    },
+    {
+      "institution": "NVIDIA, Google Cloud, AMD, SK hynix product pages and documentation",
+      "url": "https://cloud.google.com/tpu/docs/system-architecture-tpu-vm",
+      "notes": "company-reported peak figures"
+    },
+    {
+      "institution": "U.S. DOE (FEMP), EPA, USGS, BIS (Federal Register); European Commission",
+      "url": "https://www.usgs.gov/media/images/key-minerals-data-centers-infographic",
+      "notes": "cooling, power, minerals, rules"
+    },
+    {
+      "institution": "Stanford HAI AI Index 2026; Epoch AI; TOP500 (November 2026)",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+      "notes": "independent estimates and counts"
+    }
+  ],
+  "adapter": "scripts/ingestion/curated-computing-now.ts",
+  "warnings": [
+    "Read on 2026-12-25; the race section dates quickly.",
+    "OpenAI and Meta pages were not read: their terms or notices bar automated collection."
+  ],
+  "output": "datasets/engineering/computing-now.json",
+  "retrievedAt": "2026-12-25T18:41:13.167Z",
+  "bytes": 17763,
+  "sha256": "89a9707bc9be135f7d5de2138c105b8c6efa0e8c0f82ac90acae8ae254946744"
+}
