@@ -12,8 +12,16 @@ export default async function handler(req, res) {
   let img = null;
   try {
     const ac = new AbortController(), timer = setTimeout(() => ac.abort(), 8000);
-    const r = await fetch(u, { headers: { 'user-agent': UA, accept: 'text/html' }, signal: ac.signal });
-    if (r.ok && allowed(r.url)) {
+    // a redirect is followed only to an address that may itself be opened, so it can never lead to an outlet we read by feed only
+    let at = u, r;
+    for (let hop = 0; hop < 4; hop++) {
+      r = await fetch(at, { headers: { 'user-agent': UA, accept: 'text/html' }, redirect: 'manual', signal: ac.signal });
+      const to = r.status >= 300 && r.status < 400 ? r.headers.get('location') : null;
+      if (!to) break;
+      at = new URL(to, at).toString();
+      if (!allowed(at)) break;
+    }
+    if (r.ok) {
       const dec = new TextDecoder();
       let html = '';
       for await (const chunk of r.body) {
