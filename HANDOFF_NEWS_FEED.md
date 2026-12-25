@@ -1,29 +1,23 @@
 # Handoff: science news feed
 
 ## Start here: instructions for the next phase (written 2026-12-25)
-The second version (better sources) is **built and tested but uncommitted**. It exists only as 14 changed files in the worktree
-`~/Desktop/voyager ventures/Cosmatomic-news`, branch `news/better-sources`, based on `origin/main` `473b049`. Nothing is pushed or released;
-the live sites still run the first version, **including the NASA feed that shows old archive pages**.
+The second version (better sources) is **released on both live sites** (25 Dec 2026, pull request #14, merge `6e58f7b`). Nothing is waiting to go out.
 
-1. In the worktree run `git status`, `git fetch` and `git log --oneline -3 origin/main`. If `main` moved, merge it into the branch and re-test.
-   Do not touch the main `Cosmatomic` folder or the other worktrees.
-2. Tell the owner the state and ask before each of these: commit and push the branch; then a pull request; then the merge and the production deploy.
-   This repository is **public**. A merge to `main` publishes cosmatomic.vercel.app by itself.
-3. After the push, make a Vercel preview and read all seven topics there, because Phys.org and the other new sites have only been read from the
-   owner's Mac: `npx --yes vercel curl "/api/news?topic=cosmic" --deployment <preview url>` (it may create a Deployment Protection bypass secret).
-   Then load `#/news` on the preview **once, alone**, and note the story count and any feed that did not answer. That has not been done cleanly yet.
-4. If feeds fail there: Phys.org and Tech Xplore answered HTTP 429 when five pages loaded at once. `api/news.js` also lets the CDN keep an answer
-   with failed feeds for the full 15 minutes; a shorter time for such answers is a possible small change (considered, not made).
-5. Release: PR, merge, note both current production deployments for rollback, deploy voyager-ventures from a **fresh clone** (never a linked
-   worktree), check both live sites, run the live browser suite (`tests/e2e/playwright.live.config.ts`), then update this file.
+1. Start new work from a fresh branch off `origin/main`. Do not touch the main `Cosmatomic` folder or the other worktrees. This repository is **public**, and a merge to
+   `main` publishes cosmatomic.vercel.app by itself; voyager-ventures is deployed by hand from a **fresh clone** (never a linked worktree). Ask the owner before each release.
+2. Open the live `#/news` once and look at "About this feed" for feeds that did not answer. Run `node research/news/check-feeds.mjs` once; a site that now refuses is taken out, as Optica was.
+3. Most useful next: something on sound for Spectral (4 feeds, 38 stories, none on sound). The Journal of the Acoustical Society of America at pubs.aip.org has not been tried: that
+   site's robots.txt allows feeds, but the journal's feed address was not found.
+4. Small faults ready to mend: the list under "Left as they are" below.
 
 ### Running the browser tests locally
 `npm run build`, then `npx vite preview --port 4199 --strictPort` and a temporary `tests/e2e/_tmp.config.ts`:
 `import base from './playwright.config'; export default { ...base, webServer: undefined, use: { ...base.use, baseURL: 'http://localhost:4199' } };`
-Run `npx playwright test --config tests/e2e/_tmp.config.ts --shard=N/4` four at once. Shard 3 holds a 7-minute file and is the slowest.
+Run it in four parts at once, evened out by the times in the last run's log (`file.spec.ts:line` arguments; about 9 minutes). `--shard=N/4` works too, but shard 3 holds a 7-minute test.
+`phase28.spec.ts:24` can fail while four parts run at once: run it again alone.
 Afterwards delete the temporary config, `git checkout -- screenshots`, remove the untracked `screenshots/phase-32/` the run creates, and stop the preview by its process id.
 
-## Second version: better sources (2026-12-25, branch `news/better-sources`, NOT released)
+## Second version: better sources (2026-12-25, branch `news/better-sources`, released)
 The owner reported old archive pages shown as news and asked for university research, labs, journals and major media.
 The cause: NASA's `science.nasa.gov/feed/` lists every page it publishes, archive pages included; 7 of its 10 items were such pages.
 Owner's decision on sites that name AI crawlers: "Allow RSS feeds only" (read the public feed, never open an article page).
@@ -54,10 +48,15 @@ VERIFIED (commands run on 25 Dec 2026, after the review's fixes):
 - The headlines each feed really sends were read by eye, both those kept and those dropped: about 770 stories, oldest 11 Dec 2026 (about 535 news, 160 papers, 45 university, 30 laboratory and agency).
 - By eye at 1440 and 390 px: no cut cards, no sideways scrolling, no page errors.
 
+### Released (VERIFIED, 25 Dec 2026)
+- On the preview `voyager-ventures-b55iq0icv`, all seven topics asked at once: 91 of 91 feeds answered, 763 stories, oldest 11 Dec. `/api/img` returned a UCLA picture and refused Phys.org.
+- voyager-ventures: `voyager-ventures-rnxaevycy`; roll back to `voyager-ventures-cckt50j9x`. cosmatomic: `cosmatomic-7kh33m9rv` (the commit of this file rebuilds it with the same code); roll back to `cosmatomic-jgcm3s4yy`.
+- Both live sites loaded once each: 763 stories, 91 of 91 feeds, no page errors; `#/news/spectral` at 390 px 38 stories.
+- Live browser suite on voyager-ventures: 357 tests, 352 passed, 4 skipped, 1 failed. The one, `phase28.spec.ts:24` (the universe map tour,
+  which does not touch the news feed), failed with four parts running at once and then passed 3 of 3 alone against the live site.
+
 ### Not checked (UNKNOWN)
-- Whether Phys.org and the other new sites answer Vercel's servers: all readings so far were made from the owner's Mac. Read every topic on a preview before releasing.
 - The links of feed-only outlets (44 of the feeds) and of PNAS, BAMS, NOAA and Inside Climate News, which refuse scripts.
-- A clean single load of `#/news` on this version: the only full page load showed 645 stories with 6 feeds not answering; the saved copies of the feeds give 772.
 - A real phone.
 
 ### Known leftovers
@@ -67,7 +66,7 @@ VERIFIED (commands run on 25 Dec 2026, after the review's fixes):
   MIT biology (a student award), Fermilab (links to other outlets and a year in review).
 
 ### Open with the owner
-- Commit, push, preview and release of this version: not yet approved.
+- Reading the preview may have created a Deployment Protection bypass secret on voyager-ventures; the owner may revoke it in the project settings.
 - Nature cannot be used while its robots.txt answers 503. Spectral has 4 feeds and nothing on sound.
 
 # First version (2026-12-24, released)
