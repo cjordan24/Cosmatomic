@@ -445,6 +445,15 @@ registerRelationship({ from: 'instrument:datacentres', to: 'instrument:thermal-r
 // ---------------- Phase 16: machine learning & AI ----------------
 registerEntity(E('instrument:ai', 'Machine learning and AI', '#/engineering/ai', 'History, a network trained live, attention, model families, coding agents and energy (Phase 16)'));
 registerRelationship({ from: 'instrument:ai', to: 'instrument:nerves', type: 'explains', context: '“A perceptron is first and foremost a brain model, not an invention for pattern recognition.” (Rosenblatt 1961)', source: 'rosenblatt-1961' });
+// computing now (2026-12-25): four sourced tabs, src/modes/engineering/now/
+registerEntity(E('instrument:datacentre-needs', 'What a data centre needs', '#/engineering/datacentres?tab=needs', 'Power, cooling, water, materials and minerals, and reuse, each with its source'));
+registerEntity(E('instrument:cloud', 'How a cloud like AWS runs', '#/engineering/datacentres?tab=cloud', 'Regions, zones, servers, sharing and planning for failure, from Amazon’s own documentation'));
+registerEntity(E('instrument:llm-hardware', 'Machines built for language models', '#/engineering/chips?tab=llm', 'GPUs, TPUs, high-bandwidth memory, short number formats and fast links, with a memory calculator'));
+registerEntity(E('instrument:ai-race', 'Computing and the AI race now', '#/engineering/ai?tab=race', 'Dated statements on computing power, chips, models, money and rules, read 25 December 2026'));
+registerRelationship({ from: 'instrument:datacentre-needs', to: 'instrument:datacentres', type: 'part-of', context: '“Data centers require large amounts of energy and mineral resources to build” (USGS)', source: 'usgs-dc-minerals' });
+registerRelationship({ from: 'instrument:cloud', to: 'instrument:datacentres', type: 'part-of', context: 'a Region is where AWS clusters data centres', source: 'aws-regions-az' });
+registerRelationship({ from: 'instrument:llm-hardware', to: 'instrument:chips', type: 'part-of', context: 'GPUs and TPUs are integrated circuits built for matrix multiplication', source: 'google-tpu-architecture' });
+registerRelationship({ from: 'instrument:ai-race', to: 'instrument:ai', type: 'part-of', context: 'frontier models, their computing power and their makers in 2026', source: 'ai-index-2026' });
 registerRelationship({ from: 'instrument:ai', to: 'instrument:datacentres', type: 'part-of', context: 'Llama 3 training caused “instant fluctuations of power consumption across the data center on the order of tens of megawatts” (Meta 2024)', source: 'llama3-2024' });
 registerRelationship({ from: 'instrument:architecture', to: 'instrument:ai', type: 'part-of', context: 'Turing (1950): “I PROPOSE to consider the question, ‘Can machines think ?’”', source: 'turing-1950' });
 // ---------------- Phase 17: mechanical & electrical engineering ----------------

@@ -285,6 +285,10 @@
  },
  {
   "mode": "engineering",
+  "entry": "#/engineering/ai?tab=race&yr=3&do=3d"
+ },
+ {
+  "mode": "engineering",
   "entry": "#/engineering/semiconductors?v=0.6&T=300&do=3d"
  },
  {
@@ -293,11 +297,23 @@
  },
  {
   "mode": "engineering",
+  "entry": "#/engineering/chips?tab=llm&b=70&do=3d"
+ },
+ {
+  "mode": "engineering",
   "entry": "#/engineering/architecture?prog=countdown&do=3d"
  },
  {
   "mode": "engineering",
   "entry": "#/engineering/datacentres?it=10&pue=1.45&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/datacentres?tab=needs&m=4&do=3d"
+ },
+ {
+  "mode": "engineering",
+  "entry": "#/engineering/datacentres?tab=cloud&z=3&down=1&do=3d"
  },
  {
   "mode": "engineering",

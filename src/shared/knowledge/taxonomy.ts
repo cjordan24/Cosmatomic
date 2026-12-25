@@ -389,7 +389,7 @@ export const TAXONOMY: TaxonomyNode[] = [
         children: [
           { id: 'circuit-analysis', label: 'Circuit analysis', views: [{ label: 'Circuits', route: '#/engineering/machines?tab=circuits' }] },
           { id: 'power-systems', label: 'Generators, power and the grid', views: [{ label: 'Generators and the grid', route: '#/engineering/machines?tab=grid' }] },
-          { id: 'semiconductor-devices', label: 'Semiconductor devices', views: [{ label: 'Semiconductors', route: '#/engineering/semiconductors' }, { label: 'Chips', route: '#/engineering/chips' }] },
+          { id: 'semiconductor-devices', label: 'Semiconductor devices', views: [{ label: 'Semiconductors', route: '#/engineering/semiconductors' }, { label: 'Chips', route: '#/engineering/chips' }, { label: 'Built for language models', route: '#/engineering/chips?tab=llm' }] },
         ],
       },
       {
@@ -405,9 +405,9 @@ export const TAXONOMY: TaxonomyNode[] = [
         id: 'computing', label: 'Computing',
         children: [
           { id: 'digital-logic', label: 'Digital logic', views: [{ label: 'Bits and logic', route: '#/engineering' }] },
-          { id: 'computer-architecture', label: 'Computer architecture', views: [{ label: 'Stored-program computer', route: '#/engineering/architecture' }, { label: 'Data centres', route: '#/engineering/datacentres' }] },
+          { id: 'computer-architecture', label: 'Computer architecture', views: [{ label: 'Stored-program computer', route: '#/engineering/architecture' }, { label: 'Data centres', route: '#/engineering/datacentres' }, { label: 'What a data centre needs', route: '#/engineering/datacentres?tab=needs' }, { label: 'How a cloud like AWS runs', route: '#/engineering/datacentres?tab=cloud' }] },
           { id: 'networks', label: 'Networks and communication', views: [{ label: 'Networks', route: '#/engineering/network' }, { label: 'Radio frequency', route: '#/spectral/rf' }] },
-          { id: 'artificial-intelligence', label: 'Artificial intelligence', views: [{ label: 'AI', route: '#/engineering/ai' }] },
+          { id: 'artificial-intelligence', label: 'Artificial intelligence', views: [{ label: 'AI', route: '#/engineering/ai' }, { label: 'The AI race now', route: '#/engineering/ai?tab=race' }] },
         ],
       },
       {

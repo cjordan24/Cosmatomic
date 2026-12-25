@@ -28,7 +28,7 @@ const firstEmpty = (h: LifeGrid[]) => h.findIndex((g, i) => liveCount(g) === 0 &
 
 describe('coverage rows', () => {
   const routes = ['logic', 'logic?tab=gates', 'logic?tab=adder', 'information', 'network', 'network?tab=handshake', 'network?tab=capacity',
-    'ai', 'ai?tab=learning', 'ai?tab=attention', 'ai?tab=models', 'ai?tab=agents', 'ai?tab=energy', 'semiconductors', 'chips', 'architecture', 'datacentres',
+    'ai', 'ai?tab=learning', 'ai?tab=attention', 'ai?tab=models', 'ai?tab=agents', 'ai?tab=energy', 'ai?tab=race', 'semiconductors', 'chips', 'chips?tab=llm', 'architecture', 'datacentres', 'datacentres?tab=needs', 'datacentres?tab=cloud',
     'production', 'production?tab=wireless', 'production?tab=internet', 'production?tab=storage', 'production?tab=compute',
     'machines', 'machines?tab=mechanisms', 'machines?tab=engines', 'machines?tab=grid', 'machines?tab=storage', 'machines?tab=control',
     'space', 'space?tab=rocket', 'space?tab=orbits', 'space?tab=power', 'space?tab=link', 'space?tab=attitude', 'space?tab=chain',
